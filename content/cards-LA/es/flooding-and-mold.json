@@ -1,0 +1,63 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Busque su dirección exacta en el Flood Map Service Center (centro de mapas de inundación) de FEMA, que es gratis, para ver su zona de inundación. Recuerde: estar fuera de una zona de alto riesgo no es 'cero riesgo'.",
+      "cost": "gratis",
+      "source": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "step": "Primero pare el agua: arregle las fugas y seque por completo lo que esté mojado. Talle el moho de las superficies duras con detergente y agua. No pinte ni ponga sellador encima del moho, y no use un sistema de aire acondicionado que pueda tener moho.",
+      "cost": "unos $5-20",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "Tire las alfombras empapadas, las paneles del techo (plafones) y otras cosas blandas que se quedan con moho. Si el agua de la inundación vino del drenaje (aguas negras), llame a un profesional.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "¿Renta en Luisiana? Mientras dure el contrato, su arrendador (landlord) debe hacer las reparaciones que se vuelvan necesarias para que la casa siga en condiciones para vivir. Avísele del problema a su arrendador lo antes posible, por escrito. Guarde fotos y copias.",
+      "cost": "gratis",
+      "source": "https://www.legis.la.gov/Legis/Law.aspx?d=109753"
+    },
+    {
+      "step": "Si su arrendador no hace una reparación necesaria en un tiempo razonable después de que usted se la pidió, la ley de Luisiana puede permitirle mandarla a hacer a un precio justo y descontar el costo de la renta. Guarde los presupuestos y los recibos. Hable con un servicio de ayuda legal gratis antes de hacerlo.",
+      "cost": "gratis",
+      "source": "https://legis.la.gov/Legis/Law.aspx?d=109756"
+    },
+    {
+      "step": "Si renta una vivienda, su contrato no puede quitarle al arrendador la obligación de arreglar los problemas que afectan seriamente su salud o su seguridad.",
+      "cost": "gratis",
+      "source": "https://legis.la.gov/Legis/Law.aspx?d=109761"
+    },
+    {
+      "step": "¿Va a comprar una casa en Luisiana? El vendedor debe darle un formulario de declaración sobre la propiedad (property disclosure) a más tardar cuando usted haga una oferta. El formulario del estado pregunta si la casa o el terreno se han inundado alguna vez, su zona de inundación y los reclamos anteriores al seguro de inundación. Las respuestas son lo que el vendedor sabe de buena fe, no una garantía, así que de todos modos pida una inspección.",
+      "cost": "gratis",
+      "source": "https://www.legis.la.gov/Legis/Law.aspx?d=179430"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "FEMA Flood Map Service Center",
+      "why": "Mapa de inundaciones gratis para su dirección.",
+      "url": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "name": "Louisiana Law Help",
+      "why": "Información legal gratis para inquilinos de Luisiana, y una solicitud en línea para pedir ayuda legal gratis.",
+      "url": "https://louisianalawhelp.org/"
+    },
+    {
+      "name": "Código Civil de Luisiana sobre reparaciones del arrendador",
+      "why": "La ley del estado sobre las reparaciones que debe hacer el arrendador.",
+      "url": "https://www.legis.la.gov/Legis/Law.aspx?d=109753"
+    },
+    {
+      "name": "Louisiana Real Estate Commission (la comisión de bienes raíces de Luisiana)",
+      "why": "El formulario de declaración sobre la propiedad que deben usar los vendedores de casas, con preguntas sobre inundaciones anteriores.",
+      "url": "https://lrec.gov/blog/2026-mandatory-forms-now-online"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/flooding-and-mold.json); see its reviewer_notes for sources. Kept word for word from the Texas Spanish card where the English overlay kept the Texas English item."
+}

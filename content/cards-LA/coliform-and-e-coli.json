@@ -1,0 +1,105 @@
+{
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Louisiana.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If your well tests positive for coliform, the Louisiana Department of Health (LDH) says not to drink it or cook with it until a new test comes back negative. Use bottled water or another safe supply until then.",
+      "cost": "free",
+      "source": "https://ldh.la.gov/news/francine-well-water"
+    },
+    {
+      "step": "Test your well for bacteria at least once a year. LDH also says to test after a hurricane, flood or heavy rain, and any time the water's color, smell or taste changes.",
+      "cost": "varies",
+      "source": "https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWllBro_2022.pdf"
+    },
+    {
+      "step": "LDH tests well water for bacteria for $40 a sample. Get a sterile kit at your parish health unit or an LDH lab, or order one online for $40 plus a $3.50 fee. The sample must be tested within 30 hours, and testing is done Monday through Thursday only, so check drop-off days and times first.",
+      "cost": "$40",
+      "source": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "step": "If the test is positive, disinfect the well with unscented household bleach (shock chlorination) using LDH's free step-by-step guide. Don't drink, cook with or make ice from the water until a new test is clean. Test again 7 to 14 days later. If it keeps coming back positive, a licensed well contractor can check and clean the well.",
+      "cost": "about the cost of bleach; more for repairs",
+      "source": "https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/ShockChlorination.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "LDH private well testing (1-888-293-7020)",
+      "why": "Bacteria test kits, drop-off sites and help with well questions.",
+      "url": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "name": "LDH Central Laboratory, Baton Rouge (225-219-5207)",
+      "why": "State lab that tests well samples for bacteria. LDH also has labs in Amite, Shreveport, Lake Charles and Alexandria.",
+      "url": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "name": "LDH Private Well Initiative",
+      "why": "State program with free guides for well owners. Same phone: 1-888-293-7020.",
+      "url": "https://ldh.la.gov/PWI"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Help reading results and what to do next.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Louisiana overlay written 2026-12-23. Facts used and where verified: 1) Don't use for potable purposes until negative for coliform; use bottled water or another safe supply: LDH news page https://ldh.la.gov/news/francine-well-water (also gives 1-888-293-7020). Boiling is NOT mentioned by LDH, so the Texas '2 minute boil' advice was dropped. 2) Test yearly; also after hurricane, flood or major rainfall and after changes in color, odor or taste: LDH Private Water Well brochure 2022 https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWllBro_2022.pdf. 3) $40 kit and analysis; online kit $40 + $3.50 fee; sample no more than 30 hours old at testing; testing Mon to Thu at 2 p.m.; lab addresses and phones (Central Lab 225-219-5207; also Amite 985-748-2011, Shreveport 318-676-7807, Lake Charles 337-475-3236, Alexandria 318-487-5282); parish health units are drop-off sites: https://ldh.la.gov/page/2908. 4) Shock chlorination steps, unscented bleach, no drinking/cooking/ice until tested, first retest 7 to 14 days after, clean again if it keeps failing: https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/ShockChlorination.pdf (hosted on ldh.la.gov under the PWI folder; the PDF itself does not print a publisher name). 5) PWI phone 1-888-293-7020: https://ldh.la.gov/PWI. Not verified / left out: LDH page/2416 says sanitarian-collected testing costs $150, while page/2908 says $75 to $100 plus fee online; the two disagree, so no sanitarian price is given. No LDH list of certified microbiology labs for private wells was found (only a chemistry list). The shock guide gives LDNR (225) 342-5540 for licensed well pros, but page/2416 names LDENR Office of Conservation (225) 342-8244; agency was renamed, so no number was given. The Texas card's UV-system line was dropped because no Louisiana page said it. Whether results take 2 to 3 days in Louisiana was not stated, so left out. Health item 3: changed only 'Other states, including Texas, haven't been studied this way' to 'It is not known if the same is true in Louisiana.' No Louisiana study of this kind was searched for exhaustively, so neutral wording was used. OPEN ISSUE for the lead editor: the 'limits' field still cites TCEQ GI-433 for 'What a well test should show: absent'. Per the rule not to change limits, the overlay leaves it untouched, so Louisiana users will see a TCEQ source there. LDH's Francine page supports the same point ('until the water is confirmed to be negative for coliform bacteria, it should not be used for potable purposes') if you choose to swap the source. || 2026-12-23 coordinator: limits copied from the Texas card with the well-test row's source changed from TCEQ GI-433 to LDH's well water page, which says water should not be used for potable purposes until a test is negative for coliform.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "Any total coliform found means don't use the water until the well is disinfected and a new test is clean.",
+      "source": "https://ldh.la.gov/news/francine-well-water"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ]
+}

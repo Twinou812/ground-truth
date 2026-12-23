@@ -1,0 +1,77 @@
+{
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde el nacimiento o la infancia en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la única manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos. El Departamento de Salud de Luisiana también dice que una prueba de plomo en la sangre es la mejor manera de saber.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html",
+        "https://ldh.la.gov/lead-poisoning-prevention"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pregunte al médico de su hijo sobre una prueba de plomo en la sangre. Si su hijo tiene Medicaid de Luisiana, la prueba a los 12 y a los 24 meses es obligatoria y gratis, y a cualquier niño de 24 meses a 6 años al que nunca le hicieron la prueba se le debe hacer. Si tiene otro seguro, pregunte en la clínica cuánto cuesta.",
+      "cost": "gratis con Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa construida antes de 1978? Le deben dar un formulario de divulgación sobre el plomo, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato de renta. Los compradores tienen 10 días para hacer revisar la casa.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo (tampoco en seco). Para reparaciones, contrate a un contratista con certificación de la EPA para trabajar de forma segura con plomo (lead-safe), y mantenga a los niños y a las mujeres embarazadas lejos hasta que termine la limpieza.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Programa de Luisiana de Hogares Saludables y Prevención del Envenenamiento por Plomo en Niños (888-293-7020)",
+      "why": "Ayuda después de un resultado alto. Para niños de 6 años o menos con un nivel alto de plomo en la sangre, el programa puede revisar la casa para ver si hay plomo sin costo.",
+      "url": "https://cdc.gov/lead-prevention/success-stories-by-state/louisiana.html"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Preguntas sobre el plomo, y si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/lead-paint-old-homes.json); see its reviewer_notes for sources."
+}

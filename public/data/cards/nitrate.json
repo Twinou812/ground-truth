@@ -1,0 +1,112 @@
+{
+  "id": "nitrate",
+  "name": "Nitrate",
+  "category": "well",
+  "what_it_is": "Nitrate is a form of nitrogen, a nutrient plants use. In water it has no color, taste or smell, so you need a test to know.",
+  "where_it_comes_from": "Nitrate gets into groundwater mostly from farm fertilizer, septic systems and animal waste. Shallow wells, and wells near fields, feedlots or septic tanks, are more likely to have it.",
+  "health": [
+    {
+      "statement": "Babies under 6 months who drink formula made with water high in nitrate (above 10 mg/L) can become seriously ill. Their blood can't carry enough oxygen, which can turn the skin bluish ('blue baby syndrome'). Without treatment it can be fatal.",
+      "certainty": "strong",
+      "who_studied": "EPA set its drinking water limit to protect against this illness, based on decades of infant cases. The Minnesota Department of Health says bottle-fed babies under 6 months are at highest risk.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+      ]
+    },
+    {
+      "statement": "Drinking nitrate over many years may be linked to colon cancer, thyroid disease and some birth defects (of the spine and brain), sometimes at levels below the legal limit. This isn't proven yet.",
+      "certainty": "low",
+      "who_studied": "A 2018 review by U.S. National Cancer Institute and other scientists of more than 30 newer studies of people. The authors said better studies are needed.",
+      "sources": [
+        "PMID:30041450",
+        "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+      ]
+    },
+    {
+      "statement": "High nitrate in a well may also be a sign that other things from the surface, like germs from septic or animal waste, can reach the water.",
+      "certainty": "moderate",
+      "who_studied": "CDC guidance for private well owners.",
+      "sources": [
+        "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies under 6 months who drink formula made with well water. Pregnant people may also want to know their levels. Families on shallow wells in farm country or near septic systems are more likely to have high nitrate.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL, enforceable for public water systems. Some labs report 'as nitrate' instead; 10 mg/L as nitrogen is about 45 mg/L as nitrate, so check which one your report uses.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Nitrite legal limit (public water)",
+      "value": "1",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL. Nitrite is a related form with the same infant risk.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 10 mg/L as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of nitrate. Boiling makes nitrate more concentrated.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Bring a well sample to a Texas Well Owner Network screening run by Texas A&M AgriLife. It tests nitrate, bacteria and salt for about $15 a sample. Watch for dates in your county.",
+      "cost": "about $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "Test your well for nitrate at least once a year, and before a baby comes home or if someone becomes pregnant.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "If your well is above 10 mg/L, use bottled water for baby formula until the problem is fixed.",
+      "cost": "varies",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "For treatment, reverse osmosis is the type NSF lists as certified for nitrate. Keep septic systems, fertilizer and animal pens away from the well.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Low-cost well screenings and well owner trainings. Phone 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "Texas A&M AgriLife Extension county office",
+      "why": "Ask when the next well screening is in your county.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    },
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab for a full nitrate test.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Your groundwater conservation district",
+      "why": "Local well data and guidance.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    }
+  ],
+  "honest_limits": "Nitrate can change with seasons, rain and nearby farming, so one test is a snapshot. Area data can't tell you your own well's level. A screening is a quick check; if it shows a problem, a certified lab test can confirm it.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) The 10 mg/L as N ≈ 45 mg/L as nitrate conversion is standard chemistry (molar mass ratio 62/14 ≈ 4.43) but was not taken from a fetched page; verify or add a source. 2) TWON 'about' page did not say whether trainings are free, so the card doesn't say so. 3) 'Before a baby comes home' is from Minnesota Dept. of Health; 'if someone becomes pregnant' is from CDC. 4) The 'sign of other contamination' statement is CDC's wording ('may also signal other contaminants'); certainty 'moderate' is my judgment. 5) The septic/fertilizer setback advice is general; no specific Texas setback distances were retrieved (TCEQ/TDLR well rules could be added). 6) The $15 TWON fee is from a 2025 Williamson/Milam County event notice; fees may vary by event. || 2026-12-23 science review: Verified EPA NPDWR (10 and 1 mg/L as N, infants under 6 months may die if untreated), MDH nitrate page (fatal, boiling concentrates, test before baby comes home), CDC well testing page (yearly test, pregnancy, nitrate may signal other contaminants), PMID 30041450, TWRI $15 screening notice (a 2025 county event; fees may vary). Removed 'mostly in the U.S. and Europe' from who_studied: not in the abstract."
+}

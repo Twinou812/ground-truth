@@ -1,0 +1,121 @@
+{
+  "id": "lead",
+  "name": "Lead",
+  "category": "water",
+  "what_it_is": "Lead is a heavy metal. You can't see, smell or taste it in water, so the only way to know is a test.",
+  "where_it_comes_from": "Lead usually gets into water from pipes, faucets, solder and brass parts in the home or in the line from the street, not from the river or aquifer. Homes built before 1986 are more likely to have lead plumbing, and private wells can pick up lead from well parts and household plumbing.",
+  "health": [
+    {
+      "statement": "Lead does harm children's growing brains, even at low levels. No safe level of lead in a child's blood has been found.",
+      "certainty": "strong",
+      "who_studied": "The CDC and EPA, based on many years of research on children; one key study pooled data from 1,333 children followed from birth or infancy in 7 long-term studies in several countries, and found lower IQ scores as blood lead went up, even at low levels.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+        "https://www.cdc.gov/mmwr/volumes/70/wr/mm7043a4.htm",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "During pregnancy, lead can pass to the baby and likely raises the chance of a smaller baby or an early birth.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of health research on lead.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+      ]
+    },
+    {
+      "statement": "In adults, long-term lead exposure is linked to higher blood pressure and kidney problems.",
+      "certainty": "strong",
+      "who_studied": "EPA's summary of health research on lead in adults.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Children in homes on private wells likely get somewhat more lead than children on city water, probably because well water is rarely treated to keep it from eating at pipes.",
+      "certainty": "moderate",
+      "who_studied": "Blood lead records of 59,483 children in North Carolina, matched to whether their home used a private well or city water. Children on wells had 25% higher odds of elevated blood lead. This is one state, so other places may differ.",
+      "sources": [
+        "PMID:32631989"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children and pregnant people. Formula made with tap water is a big source for babies. Families in older homes and families on private wells, which no one else tests, are more likely to be exposed without knowing it.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA set it at zero because lead can harm health even at low levels.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "EPA action level (public water)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Action level, not a safe level. If more than 1 in 10 home samples in a water system are above it, the system must act. Drops to 10 ppb on November 1, 2027 under the Lead and Copper Rule Improvements, unless a pending court case changes that.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The well owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use only cold tap water for drinking, cooking and baby formula. Boiling does not remove lead.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "If water has sat in the pipes for hours, run the cold tap before drinking. Clean the little screen (aerator) on the faucet now and then, since lead bits can collect there.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Test your tap water at a lab accredited by TCEQ (see 'who to call'). EPA says a lead test usually costs $20 to $100. On city water, you can also call your water utility and ask about lead.",
+      "cost": "about $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "If lead is found, use a filter certified to reduce lead (the box should say it is certified to an NSF/ANSI standard for lead reduction). Change the cartridge on time and don't run hot water through it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    },
+    {
+      "step": "Ask your child's doctor or clinic about a blood lead test. CDC says children on Medicaid should be tested at ages 1 and 2.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water utility",
+      "why": "On city water: ask whether your home has a lead service line and how to get your water tested. The number is on your water bill.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab that can test your water for lead.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Texas Childhood Lead Poisoning Prevention Program (DSHS)",
+      "why": "Texas program that tracks children's blood lead tests and works with local lead programs.",
+      "url": "https://dshs.texas.gov/blood-lead-surveillance-group/educational-materials/texas-childhood-lead-poisoning"
+    },
+    {
+      "name": "EPA Safe Drinking Water Hotline",
+      "why": "Questions about drinking water rules and testing: 800-426-4791.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "honest_limits": "Lead almost always comes from the pipes in a building, so a water system's report or a map of your area can't tell you what comes out of your own tap. Only a test of your tap can. One test can also miss lead that comes and goes.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) The Medicaid ages 1 and 2 line is CDC's (federal) guidance; the Texas DSHS page fetched did not list Texas-specific testing ages. 2) The 10 ppb action level on Nov 1, 2027 comes from EPA's NPDWR table footnote; check it hasn't changed (LCRI litigation/extensions). 3) NSF pages did not state the standard numbers outright (they use codes 053 and 058 for lead reduction); the card avoids naming numbers. If the app wants 'NSF/ANSI 53', confirm on nsf.org. 4) The 'pregnancy' statement is from EPA's summary only (no PubMed study retrieved); certainty set to moderate. 5) The EPA Hotline number came from CDC's well testing page. || 2026-12-23 science review: Verified EPA NPDWR (action level 0.015 mg/L; footnote: 0.010 mg/L from LCRI compliance date Nov 1, 2027), EPA lead basics page (pregnancy, adults, pre-1986, $20-$100, cold water, aerator), CDC BLRV page (3.5 µg/dL, Medicaid 12 and 24 months, last reviewed Aug 25, 2026), PMIDs 16002379 and 32631989. Added 'unless a pending court case changes that' to the action level note: AWWA v. EPA (D.C. Cir. No. 24-1376) was argued Sept 30, 2026 with no decision as of mid-Dec 2026 (per leadpipehelp.org, not an official source). Recheck after any ruling."
+}

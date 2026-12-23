@@ -1,0 +1,53 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of nitrate. Boiling makes nitrate more concentrated.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Get your well tested for nitrate at a lab on the Louisiana Department of Health's list of certified drinking water labs. LDH's own low-cost well test checks for bacteria only, so ask a lab for nitrate separately.",
+      "cost": "varies",
+      "source": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "step": "Test your well for nitrate at least once a year, and before a baby comes home or if someone becomes pregnant.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "If your well is above 10 mg/L, use bottled water for baby formula until the problem is fixed.",
+      "cost": "varies",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "For treatment, reverse osmosis is the type NSF lists as certified for nitrate. Keep septic systems, fertilizer and animal pens away from the well.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Louisiana Private Well Initiative (LDH)",
+      "why": "Call 1-888-293-7020 to reach your parish health unit sanitarian. The sanitarian can tell you about known well problems near you and point you to labs.",
+      "url": "https://ldh.la.gov/PWI"
+    },
+    {
+      "name": "LDH list of certified drinking water labs",
+      "why": "Find a lab certified to test drinking water for nitrate.",
+      "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "name": "LDH \"Aquifer Quality Near My Well\" map",
+      "why": "Shows test results from wells near an address. Data is thin in many places.",
+      "url": "https://ldh.la.gov/page/louisiana-well-owner-network"
+    },
+    {
+      "name": "LDEQ Aquifer Sampling and Assessment Program",
+      "why": "The state samples about 200 wells, each one every 3 years, including nitrate. Joining is voluntary and free to the well owner. LDEQ's main line is 1-866-896-5337.",
+      "url": "https://www.deq.louisiana.gov/page/aquifer-sampling-and-assessment-program"
+    }
+  ],
+  "reviewer_notes": "Louisiana overlay written 2026-12-23. It replaces only the Texas-specific fields; the science review notes for health, limits and certainty are in the Texas card (cards/<id>.json) and still apply. Sources verified for Louisiana facts (fetched 2026-12-23; several came back as stored copies with no retrieval date, so a person should open each once before launch): (a) LDH Private Well Initiative https://ldh.la.gov/PWI : phone 1-888-293-7020; says well owners are responsible for checking and testing their water; lists arsenic, fluoride and nitrates/nitrites among chemicals found at unsafe levels in private well studies. (b) LDH Private Well Testing Information https://ldh.la.gov/page/2416 : contact parish health unit sanitarian; bacteriological test $40 per sample if you collect it yourself; licensed well professionals through LDENR Office of Conservation (225) 342-8244. The same page lists $150 for a sanitarian-collected test, but LDH's ordering page https://www.la.egov.com/ldh/privatewell/ lists $75 for that and $150 for letters, and the LDH FAQ https://ldh.la.gov/faq/category/124 says about $75. Because of this conflict no sanitarian price is used. LDH flyers (https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Test-Your-Private--Water-Well.pdf and PWI_LAB_flyer_2_19_24.pdf) say a limited number of no-cost bacteria kits are available; it is unclear whether that is still true. (c) LDH lender testing guide https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/lender-testing-requirements_privatewells.pdf : LDH's lab does total coliform/E. coli; for nitrate, arsenic and other chemicals it points owners to a list of certified labs. (d) LDH list 'Certified Drinking Water Chemistry Laboratories as of 10/17/25' https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf : analytes listed are total coliform, arsenic, cadmium, chloride, chromium, copper, lead, manganese, nitrates/nitrites. Fluoride and sulfate are NOT on the list. Many listed labs are out of state. Read from a PDF table that was hard to parse; check which labs show arsenic/nitrate before relying on it. LDH lab certification program page https://ldh.la.gov/page/490 (phone 225-219-5200). (e) LDH Private Well Owner Network page https://ldh.la.gov/page/louisiana-well-owner-network : names the 'Aquifer Quality Near My Well' and 'Private Water Well Sample Drop Off Sites' map tools (no direct tool URL was found). (f) LDH Private Well brochure 2022 https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/PrvtWtrWllBro_2022.pdf : test yearly; parish sanitarian can advise on known local problems, do some tests or refer you to labs; recommends nitrate/nitrite and arsenic testing; says arsenic occurs naturally in some Louisiana alluvial aquifers (Red and Mississippi River systems); lists LSU AgCenter for well testing information; says after a flood a licensed professional should disinfect and test the well. (g) LDH fact sheet https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWell_FactSht_2017_WEB.pdf : call 1-888-293-7020 to find your parish health unit, reach a sanitarian, or get a list of state-certified labs. (h) LDEQ ASSET https://www.deq.louisiana.gov/page/aquifer-sampling-and-assessment-program : about 200 wells, 14 aquifers, each well every three years, no cost to the owner, voluntary, includes domestic wells; tests metals and nutrients; LDEQ general phone 1-866-896-5337 (not a program line). Not verified / left out: a statewide parish health unit directory URL (only regional directory pages loaded); LSU AgCenter parish offices giving well advice (the AgCenter 'Our Offices' page https://www.lsuagcenter.com/portals/our_offices lists parishes, and the LDH brochure points to LSU AgCenter, but no AgCenter page about home well help was found); LSU AgCenter labs: the soil lab's water test says it is not for drinking water, the Callegari Environmental Center page lists only non-potable well water, and an older AgCenter price sheet (watertest.pdf, undated) was not used. No Louisiana equivalent of Texas Well Owner Network screenings was found. NITRATE CARD: replaced only the Texas Well Owner Network step (item 2 of what_you_can_do) and who_to_call; other steps copied word for word. The sanitarian line comes from (f) the LDH brochure. LDEQ ASSET tests 'nutrients' (h); the 2021 Triennial Report https://www.deq.louisiana.gov/assets/docs/Water/Triennial_reports/ASSET2018_2021Triennials/TriennialSummaryReport2021FINAL.pdf lists nitrite-nitrate with a statewide average 0.21 mg/L and maximum 7.40 mg/L, none reported over 10 mg/L. USGS WRI 03-4122 found no Chicot domestic wells over 10 mg/L (max about 2.3 mg/L as N). Neither number is used in the card. 'Low-cost' for the LDH bacteria test refers to the $40 self-collected fee in (b).",
+  "last_checked": "2026-12-23"
+}

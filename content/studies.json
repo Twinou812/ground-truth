@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "built": "2026-12-23",
+  "notes": "Each entry describes one published measurement study at named places. It shows only when a looked-up place is inside a stated radius of where the study measured. These are snapshots in time, not statewide or county scores. Findings are summarized in our own words; read the source for full detail.",
+  "sources": [
+   {
+    "name": "TCEQ, Ambient Monitoring of Particulates, Including Crystalline Silica, Near APO Facilities, Final Report AS-506 (October 2024)",
+    "url": "https://www.tceq.texas.gov/downloads/toxicology/research-projects/finalapo.pdf"
+   },
+   {
+    "name": "Yacovitch et al., Air Pollutant Mapping with a Mobile Laboratory During the BEE-TEX Field Study, Environmental Health Insights 9(S4), 2015",
+    "url": "https://doi.org/10.4137/EHI.S15660"
+   },
+   {
+    "name": "Environmental Defense Fund, Houston air quality maps: findings",
+    "url": "https://www.edf.org/airqualitymaps/houston/findings"
+   },
+   {
+    "name": "Miller et al., Characterizing Elevated Urban Air Pollutant Spatial Patterns with Mobile Monitoring in Houston, Texas, Environmental Science & Technology 54(4), 2020",
+    "url": "https://doi.org/10.1021/acs.est.9b05523"
+   },
+   {
+    "name": "Robinson et al., Total cancer risk estimates from measured concentrations of volatile organic compounds in industrialized southeastern Louisiana, PNAS 122(41), 2025",
+    "url": "https://doi.org/10.1073/pnas.2504770122"
+   },
+   {
+    "name": "Robinson et al., Ethylene Oxide in Southeastern Louisiana's Petrochemical Corridor, Environmental Science & Technology 58(25), 2024",
+    "url": "https://doi.org/10.1021/acs.est.3c10579"
+   },
+   {
+    "name": "U.S. EPA and LDEQ, Air Monitoring for Chloroprene Concentrations near the Denka Performance Elastomer LLC Facility in LaPlace, Louisiana (September 2020)",
+    "url": "https://www.epa.gov/sites/default/files/2020-09/documents/final_epa_community_ambient_air_monitoring_data_summary_report_9-24-20_with_attachment.pdf"
+   },
+   {
+    "name": "U.S. EPA, LaPlace air monitoring presentation (July 7, 2016), for the 0.2 µg/m³ long-term screening level",
+    "url": "https://19january2021snapshot.epa.gov/sites/static/files/2016-07/documents/epa_air_monitoring_presentation_7_7_16.pdf"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "tceq-silica-2024-jarrell",
+   "state": "TX",
+   "who": "Texas Commission on Environmental Quality",
+   "who_kind": "state agency",
+   "places": [
+    {
+     "name": "TCEQ monitor at 4831 FM 487, Jarrell",
+     "lat": 30.8161,
+     "lon": -97.6787,
+     "radius_miles": 3
+    }
+   ],
+   "en": {
+    "title": "Silica dust near a quarry on FM 487, Jarrell",
+    "when": "June 2022 to July 2023",
+    "found": "TCEQ measured crystalline silica dust small enough to breathe deep (PM4) at a monitor near a quarry on FM 487. The yearly average was 0.34 µg/m³, close to the Austin comparison site at 0.31 µg/m³. Both were above TCEQ's cancer-based screening value of 0.27 µg/m³ and below its silicosis value of 2 µg/m³.",
+    "cant_tell": "This is one monitor from June 2022 to July 2023. 77% of samples here were too low for the lab to detect (under 0.3 µg/m³), and TCEQ counted each of those as half that amount, which can raise the average. Saharan dust on some summer days raised silica at every site, and without those days the average here was 0.23 µg/m³.",
+    "distance_note": "Measured about 4.4 miles west of Jarrell, next to the FM 487 quarry. It is not a measurement of the air in town."
+   },
+   "es": {
+    "title": "Polvo de sílice cerca de una cantera en la FM 487, Jarrell",
+    "when": "junio de 2022 a julio de 2023",
+    "found": "La TCEQ midió polvo de sílice cristalina lo bastante fino para llegar a los pulmones (PM4) en un monitor cerca de una cantera en la FM 487. El promedio anual fue de 0.34 µg/m³, parecido al sitio de comparación en Austin, con 0.31 µg/m³. Ambos quedaron por encima del valor de evaluación de la TCEQ basado en cáncer, de 0.27 µg/m³, y por debajo de su valor para silicosis, de 2 µg/m³.",
+    "cant_tell": "Es un solo monitor, de junio de 2022 a julio de 2023. El 77% de las muestras aquí fueron demasiado bajas para que el laboratorio las detectara (menos de 0.3 µg/m³), y la TCEQ contó cada una como la mitad de esa cantidad, lo que puede subir el promedio. El polvo del Sahara en algunos días de verano subió la sílice en todos los sitios, y sin esos días el promedio aquí fue de 0.23 µg/m³.",
+    "distance_note": "Se midió a unas 4.4 millas al oeste de Jarrell, junto a la cantera de la FM 487. No es una medición del aire en el pueblo."
+   },
+   "url": "https://www.tceq.texas.gov/downloads/toxicology/research-projects/finalapo.pdf",
+   "checked": "2026-12-23",
+   "also_zips": [
+    "76537"
+   ]
+  },
+  {
+   "id": "tceq-silica-2024-camp-bullis",
+   "state": "TX",
+   "who": "Texas Commission on Environmental Quality",
+   "who_kind": "state agency",
+   "places": [
+    {
+     "name": "TCEQ Camp Bullis monitor, north San Antonio",
+     "lat": 29.632,
+     "lon": -98.565,
+     "radius_miles": 3
+    }
+   ],
+   "en": {
+    "title": "Silica dust near quarries at Camp Bullis, San Antonio",
+    "when": "June 2022 to July 2023",
+    "found": "TCEQ measured crystalline silica dust small enough to breathe deep (PM4) at Camp Bullis, near a large limestone quarry and rock, cement and asphalt operations. The yearly average was 0.30 µg/m³, close to the Austin comparison site at 0.31 µg/m³. Both were above TCEQ's cancer-based screening value of 0.27 µg/m³ and below its silicosis value of 2 µg/m³.",
+    "cant_tell": "This is one monitor from June 2022 to July 2023. 83% of samples here were too low for the lab to detect (under 0.3 µg/m³), and TCEQ counted each of those as half that amount, which can raise the average. Saharan dust on some summer days raised silica at every site, and without those days the average here was 0.18 µg/m³."
+   },
+   "es": {
+    "title": "Polvo de sílice cerca de canteras en Camp Bullis, San Antonio",
+    "when": "junio de 2022 a julio de 2023",
+    "found": "La TCEQ midió polvo de sílice cristalina lo bastante fino para llegar a los pulmones (PM4) en Camp Bullis, cerca de una gran cantera de piedra caliza y de operaciones de roca, cemento y asfalto. El promedio anual fue de 0.30 µg/m³, parecido al sitio de comparación en Austin, con 0.31 µg/m³. Ambos quedaron por encima del valor de evaluación de la TCEQ basado en cáncer, de 0.27 µg/m³, y por debajo de su valor para silicosis, de 2 µg/m³.",
+    "cant_tell": "Es un solo monitor, de junio de 2022 a julio de 2023. El 83% de las muestras aquí fueron demasiado bajas para que el laboratorio las detectara (menos de 0.3 µg/m³), y la TCEQ contó cada una como la mitad de esa cantidad, lo que puede subir el promedio. El polvo del Sahara en algunos días de verano subió la sílice en todos los sitios, y sin esos días el promedio aquí fue de 0.18 µg/m³."
+   },
+   "url": "https://www.tceq.texas.gov/downloads/toxicology/research-projects/finalapo.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "tceq-silica-2024-von-ormy",
+   "state": "TX",
+   "who": "Texas Commission on Environmental Quality",
+   "who_kind": "state agency",
+   "places": [
+    {
+     "name": "TCEQ Von Ormy Highway 16 monitor, 17534 N State Hwy 16 (Atascosa County)",
+     "lat": 29.1629,
+     "lon": -98.5891,
+     "radius_miles": 3
+    }
+   ],
+   "en": {
+    "title": "Silica dust near sand pits on Highway 16, south of San Antonio",
+    "when": "June 2022 to July 2023",
+    "found": "TCEQ measured crystalline silica dust small enough to breathe deep (PM4) at a monitor near several sand mining pits. The yearly average was 1.01 µg/m³, the highest of the four sites and the only one above the Austin comparison site (0.31 µg/m³). It was above TCEQ's cancer-based screening value of 0.27 µg/m³ and below its silicosis value of 2 µg/m³.",
+    "cant_tell": "This is one monitor from June 2022 to July 2023. Only 27% of samples here were too low to detect, so this average leans less on estimates than the other sites. Saharan dust on some summer days raised silica at every site, and without those days the average here was 0.79 µg/m³."
+   },
+   "es": {
+    "title": "Polvo de sílice cerca de minas de arena en la Carretera 16, al sur de San Antonio",
+    "when": "junio de 2022 a julio de 2023",
+    "found": "La TCEQ midió polvo de sílice cristalina lo bastante fino para llegar a los pulmones (PM4) en un monitor cerca de varias minas de arena. El promedio anual fue de 1.01 µg/m³, el más alto de los cuatro sitios y el único por encima del sitio de comparación en Austin (0.31 µg/m³). Quedó por encima del valor de evaluación de la TCEQ basado en cáncer, de 0.27 µg/m³, y por debajo de su valor para silicosis, de 2 µg/m³.",
+    "cant_tell": "Es un solo monitor, de junio de 2022 a julio de 2023. Solo el 27% de las muestras aquí fueron demasiado bajas para detectarse, así que este promedio depende menos de estimaciones que en los otros sitios. El polvo del Sahara en algunos días de verano subió la sílice en todos los sitios, y sin esos días el promedio aquí fue de 0.79 µg/m³."
+   },
+   "url": "https://www.tceq.texas.gov/downloads/toxicology/research-projects/finalapo.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "tceq-silica-2024-austin",
+   "state": "TX",
+   "who": "Texas Commission on Environmental Quality",
+   "who_kind": "state agency",
+   "places": [
+    {
+     "name": "TCEQ Austin North Hills Drive monitor (comparison site)",
+     "lat": 30.354,
+     "lon": -97.76,
+     "radius_miles": 2
+    }
+   ],
+   "en": {
+    "title": "Silica dust at TCEQ's Austin comparison monitor",
+    "when": "June 2022 to July 2023",
+    "found": "TCEQ used this Austin monitor, with no quarry or sand pit within a mile, as its comparison site for crystalline silica dust small enough to breathe deep (PM4). The yearly average was 0.31 µg/m³. That is above TCEQ's cancer-based screening value of 0.27 µg/m³ and below its silicosis value of 2 µg/m³.",
+    "cant_tell": "This is one monitor, sampled every sixth day from June 2022 to July 2023. 79% of samples here were too low for the lab to detect (under 0.3 µg/m³), and TCEQ counted each of those as half that amount, which can raise the average. Saharan dust on some summer days raised silica here too, and without those days the average was 0.19 µg/m³."
+   },
+   "es": {
+    "title": "Polvo de sílice en el monitor de comparación de la TCEQ en Austin",
+    "when": "junio de 2022 a julio de 2023",
+    "found": "La TCEQ usó este monitor de Austin, sin canteras ni minas de arena a menos de una milla, como sitio de comparación para el polvo de sílice cristalina lo bastante fino para llegar a los pulmones (PM4). El promedio anual fue de 0.31 µg/m³. Eso está por encima del valor de evaluación de la TCEQ basado en cáncer, de 0.27 µg/m³, y por debajo de su valor para silicosis, de 2 µg/m³.",
+    "cant_tell": "Es un solo monitor, con muestras cada seis días de junio de 2022 a julio de 2023. El 79% de las muestras aquí fueron demasiado bajas para que el laboratorio las detectara (menos de 0.3 µg/m³), y la TCEQ contó cada una como la mitad de esa cantidad, lo que puede subir el promedio. El polvo del Sahara en algunos días de verano también subió la sílice aquí, y sin esos días el promedio fue de 0.19 µg/m³."
+   },
+   "url": "https://www.tceq.texas.gov/downloads/toxicology/research-projects/finalapo.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "beetex-houston-ship-channel-2015",
+   "state": "TX",
+   "who": "Aerodyne Research and Montana State University, for the BEE-TEX study led by the Houston Advanced Research Center",
+   "who_kind": "nonprofit",
+   "places": [
+    {
+     "name": "Manchester neighborhood, Houston",
+     "lat": 29.7207,
+     "lon": -95.262,
+     "radius_miles": 1
+    },
+    {
+     "name": "Harrisburg neighborhood, Houston",
+     "lat": 29.7193,
+     "lon": -95.2754,
+     "radius_miles": 1
+    },
+    {
+     "name": "Galena Park",
+     "lat": 29.7358,
+     "lon": -95.2468,
+     "radius_miles": 1.5
+    }
+   ],
+   "en": {
+    "title": "Air toxics measured by a mobile lab along the Houston Ship Channel",
+    "when": "February 2 to 18, 2015",
+    "found": "A mobile lab drove neighborhood streets and measured benzene, 1,3-butadiene, toluene, styrene and nitrogen dioxide. The most common 1,3-butadiene level was 0.17 ppb in Manchester, above the EPA level tied to a 1 in 100,000 lifetime cancer risk (0.14 ppb), with 0.13 ppb in Galena Park and 0.07 ppb in Harrisburg. Benzene ran from 0.33 ppb (Harrisburg) to 0.78 ppb (Galena Park), below or within EPA's matching range of 0.4 to 1.4 ppb.",
+    "cant_tell": "These are about two and a half weeks of winter readings, mostly in daylight, taken from a moving van. Harrisburg and Galena Park had far fewer readings than Manchester, and many Galena Park readings were on a major road. Levels can change with season, wind and plant activity, and this is a 2015 snapshot."
+   },
+   "es": {
+    "title": "Contaminantes tóxicos del aire medidos por un laboratorio móvil junto al Canal de Navegación de Houston",
+    "when": "del 2 al 18 de febrero de 2015",
+    "found": "Un laboratorio móvil recorrió las calles de los vecindarios y midió benceno, 1,3-butadieno, tolueno, estireno y dióxido de nitrógeno. El nivel más común de 1,3-butadieno fue de 0.17 ppb en Manchester, por encima del nivel de la EPA ligado a un riesgo de cáncer de por vida de 1 en 100,000 (0.14 ppb), con 0.13 ppb en Galena Park y 0.07 ppb en Harrisburg. El benceno fue de 0.33 ppb (Harrisburg) a 0.78 ppb (Galena Park), por debajo o dentro del rango correspondiente de la EPA, de 0.4 a 1.4 ppb.",
+    "cant_tell": "Son unas dos semanas y media de lecturas de invierno, casi todas de día, tomadas desde una camioneta en movimiento. Harrisburg y Galena Park tuvieron muchas menos lecturas que Manchester, y muchas lecturas de Galena Park fueron en una vía principal. Los niveles pueden cambiar con la estación, el viento y la actividad de las plantas, y esto es una muestra de 2015."
+   },
+   "url": "https://doi.org/10.4137/EHI.S15660",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "edf-houston-streetview-fifth-ward",
+   "state": "TX",
+   "who": "Environmental Defense Fund, with Rice University",
+   "who_kind": "nonprofit",
+   "places": [
+    {
+     "name": "Fifth Ward, Houston",
+     "lat": 29.776,
+     "lon": -95.3367,
+     "radius_miles": 1.5
+    }
+   ],
+   "en": {
+    "title": "Street-by-street air mapping in Houston's Fifth Ward",
+    "when": "About nine months of weekday daytime driving, shared in November 2018 (exact dates not published)",
+    "found": "EDF drove two Google Street View cars fitted with air sensors on Houston streets and measured nitrogen oxides, black carbon and fine particles. EDF reported that nitrogen dioxide (NO2) in Fifth Ward was 48% higher than in the rest of the city.",
+    "cant_tell": "EDF's pages do not give the dates of driving, and the related research paper describes about nine months of weekday daytime runs. Readings were taken on the street while driving, so they do not show nights, weekends or indoor air. The 48% figure is an average for the neighborhood, not for any one block, and air may have changed since then."
+   },
+   "es": {
+    "title": "Mapa del aire calle por calle en el Fifth Ward de Houston",
+    "when": "Unos nueve meses de recorridos de día entre semana, publicados en noviembre de 2018 (sin fechas exactas publicadas)",
+    "found": "EDF recorrió calles de Houston con dos autos de Google Street View equipados con sensores de aire y midió óxidos de nitrógeno, carbono negro y partículas finas. EDF informó que el dióxido de nitrógeno (NO2) en el Fifth Ward fue 48% más alto que en el resto de la ciudad.",
+    "cant_tell": "Las páginas de EDF no dan las fechas de los recorridos, y el artículo científico relacionado describe unos nueve meses de recorridos de día entre semana. Las lecturas se tomaron en la calle mientras el auto avanzaba, así que no muestran noches, fines de semana ni el aire dentro de las casas. La cifra de 48% es un promedio del vecindario, no de una cuadra en particular, y el aire puede haber cambiado desde entonces."
+   },
+   "url": "https://www.edf.org/airqualitymaps/houston/findings",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "jhu-hapmap-river-parishes-2023",
+   "state": "LA",
+   "who": "Johns Hopkins University, with Aerodyne Research",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Study base near Donaldsonville (St. James Parish)",
+     "lat": 30.089,
+     "lon": -90.9344,
+     "radius_miles": 3
+    },
+    {
+     "name": "Near the chloroprene plant at LaPlace and Reserve (St. John the Baptist Parish)",
+     "lat": 30.057,
+     "lon": -90.5335,
+     "radius_miles": 3
+    }
+   ],
+   "en": {
+    "title": "Cancer-causing gases measured along the river industrial corridor",
+    "when": "February 2023",
+    "found": "A mobile lab measured 17 cancer-causing gases along an 81 km stretch of the corridor between Baton Rouge and New Orleans. In 14 of the 15 census tracts it covered, the cancer risk estimated from these measurements was higher than EPA's AirToxScreen model, typically about 5 times higher (median 310 in a million versus 60 in a million). Ethylene oxide made up the largest share of the estimated risk, followed by chloroprene and formaldehyde.",
+    "cant_tell": "Readings were taken in one winter month, mostly from public roads, and the risk numbers assume those levels last a lifetime. The researchers note ethylene oxide may run higher in summer, and chloroprene near LaPlace has been falling since 2018. Only parts of Ascension, Iberville, St. James and St. John the Baptist parishes were covered."
+   },
+   "es": {
+    "title": "Gases que causan cáncer medidos a lo largo del corredor industrial del río",
+    "when": "febrero de 2023",
+    "found": "Un laboratorio móvil midió 17 gases que causan cáncer a lo largo de 81 km del corredor entre Baton Rouge y Nueva Orleans. En 14 de los 15 sectores censales que cubrió, el riesgo de cáncer estimado con estas mediciones fue mayor que el del modelo AirToxScreen de la EPA, por lo general unas 5 veces mayor (mediana de 310 en un millón frente a 60 en un millón). El óxido de etileno fue la mayor parte del riesgo estimado, seguido del cloropreno y el formaldehído.",
+    "cant_tell": "Las lecturas se tomaron durante un mes de invierno, casi todas desde carreteras públicas, y las cifras de riesgo suponen que esos niveles duran toda la vida. Los investigadores señalan que el óxido de etileno podría ser más alto en verano, y que el cloropreno cerca de LaPlace ha bajado desde 2018. Solo se cubrieron partes de las parroquias de Ascension, Iberville, St. James y St. John the Baptist."
+   },
+   "url": "https://doi.org/10.1073/pnas.2504770122",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "epa-chloroprene-laplace-2016-2020",
+   "state": "LA",
+   "who": "U.S. Environmental Protection Agency, with the Louisiana Department of Environmental Quality",
+   "who_kind": "federal agency",
+   "places": [
+    {
+     "name": "EPA community air monitors in Reserve and LaPlace (Chad Baker St site)",
+     "lat": 30.057,
+     "lon": -90.5335,
+     "radius_miles": 3
+    }
+   ],
+   "en": {
+    "title": "Chloroprene in the air near the LaPlace neoprene plant",
+    "when": "May 25, 2016 to July 16, 2020",
+    "found": "EPA took 24-hour air samples for chloroprene every third day, later every sixth day, at six spots in the neighborhoods near the plant. Before new emission controls in March 2018, site averages ranged from 1.8 to 8.4 µg/m³; after, they ranged from 0.4 to 2.0 µg/m³, a drop of 68% to 78%. Both ranges are above the long-term screening level of 0.2 µg/m³ that EPA used for this monitoring.",
+    "cant_tell": "These are 24-hour samples on set days at six fixed spots, so short spikes between sample days were missed. The numbers describe 2016 to mid 2020 only, and later EPA and company monitoring is not covered here. No samples were taken during the August 2016 flood."
+   },
+   "es": {
+    "title": "Cloropreno en el aire cerca de la planta de neopreno de LaPlace",
+    "when": "25 de mayo de 2016 a 16 de julio de 2020",
+    "found": "La EPA tomó muestras de aire de 24 horas para medir cloropreno cada tres días, y luego cada seis días, en seis puntos de los vecindarios cerca de la planta. Antes de los nuevos controles de emisiones de marzo de 2018, los promedios por sitio fueron de 1.8 a 8.4 µg/m³; después, fueron de 0.4 a 2.0 µg/m³, una baja de 68% a 78%. Ambos rangos están por encima del nivel de evaluación a largo plazo de 0.2 µg/m³ que la EPA usó en este monitoreo.",
+    "cant_tell": "Son muestras de 24 horas en días fijos y en seis puntos fijos, así que no captan picos cortos entre un día de muestra y otro. Las cifras describen solo de 2016 a mediados de 2020, y aquí no se incluye el monitoreo posterior de la EPA ni de la empresa. No se tomaron muestras durante la inundación de agosto de 2016."
+   },
+   "url": "https://www.epa.gov/sites/default/files/2020-09/documents/final_epa_community_ambient_air_monitoring_data_summary_report_9-24-20_with_attachment.pdf",
+   "checked": "2026-12-23"
+  }
+ ]
+}

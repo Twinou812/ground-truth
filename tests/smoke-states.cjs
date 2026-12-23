@@ -1,0 +1,64 @@
+// Optional page check for the Texas/Louisiana choice (needs jsdom and the built
+// site served on port 8765): JSDOM_PATH=/path/to/jsdom node tests/smoke-states.cjs
+const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+async function open() {
+  const vc = new VirtualConsole(); const errs = [];
+  vc.on("jsdomError", (e) => errs.push("jsdomError " + e.message.slice(0, 200)));
+  vc.on("error", (e) => errs.push("console.error " + String(e).slice(0, 200)));
+  const dom = await JSDOM.fromURL("http://localhost:8765/", {
+    runScripts: "dangerously", resources: "usable", pretendToBeVisual: true, virtualConsole: vc,
+    beforeParse(w) {
+      w.fetch = (u, o) => fetch(new URL(u, "http://localhost:8765/").href, o);
+      w.matchMedia = () => ({ matches: false, addListener() {}, removeListener() {}, addEventListener() {}, removeEventListener() {} });
+      w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = function () {};
+      for (const k of ["TextEncoder","TextDecoder","ReadableStream","TransformStream","WritableStream","MessageChannel","structuredClone","Response","Request","Headers","AbortController"]) if (!w[k]) w[k] = globalThis[k];
+      w.crypto.subtle = globalThis.crypto.subtle; w.requestIdleCallback = (f) => setTimeout(f, 1);
+    },
+  });
+  await wait(3500);
+  return { w: dom.window, d: dom.window.document, errs };
+}
+const text = (d) => d.body.textContent.replace(/\s+/g, " ");
+(async () => {
+  // 1. Pick Louisiana, then a parish and a ZIP.
+  let { w, d, errs } = await open();
+  const setSel = (el, v) => { Object.getOwnPropertyDescriptor(w.HTMLSelectElement.prototype, "value").set.call(el, v); el.dispatchEvent(new w.Event("change", { bubbles: true })); };
+  const la = d.querySelector('input[name="gt-state"][value="LA"]');
+  console.log("state radios:", d.querySelectorAll('input[name="gt-state"]').length);
+  la.click(); await wait(1500);
+  console.log("map label:", d.querySelector("svg[aria-label], [aria-label^='Map of']")?.getAttribute("aria-label"));
+  const c = d.getElementById("gt-county");
+  console.log("parish label:", d.querySelector('label[for="gt-county"]')?.textContent, "options:", c && c.options.length);
+  setSel(c, "St. James"); await wait(300);
+  const zs = d.getElementById("gt-county-zip");
+  console.log("zips:", zs && [...zs.options].map((o) => o.value).filter(Boolean).join(","));
+  setSel(zs, "70086"); await wait(200);
+  [...d.querySelectorAll("button")].find((b) => /ZIP 70086/.test(b.textContent)).click(); await wait(1500);
+  let t = text(d);
+  console.log("report St. James Parish:", /St\. James Parish/.test(t), "| grade:", /gave this system a C for 2025/.test(t), "| hurricane:", /Hurricane risk/.test(t));
+  console.log("LDH link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://ldh.la.gov/drinkingwaterwatch"));
+  console.log("source lines:", /Reported by EPA\./.test(t), /Worked out by Ground Truth from EPA's water service area maps/.test(t), /Reported by the Louisiana Department of Health/.test(t), /low grade doesn't by itself/.test(t), "| not affiliated:", /independent project/.test(t));
+  console.log("LDEQ action:", /1-866-896-5337/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
+  console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+  // 2. A Louisiana ZIP typed while Texas is showing.
+  ({ w, d, errs } = await open());
+  const zip = d.getElementById("zip");
+  Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(zip, "70068");
+  zip.dispatchEvent(new w.Event("input", { bubbles: true }));
+  await wait(100);
+  d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2000);
+  t = text(d);
+  console.log("typed 70068 -> LaPlace water:", /Sample LaPlace Water/.test(t), "| parish:", /St\. John the Baptist Parish/.test(t));
+  // 3. Texas still says county.
+  ({ w, d, errs } = await open());
+  const zip2 = d.getElementById("zip");
+  Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(zip2, "76537");
+  zip2.dispatchEvent(new w.Event("input", { bubbles: true }));
+  await wait(100);
+  d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2000);
+  t = text(d);
+  console.log("typed 76537 -> Williamson County:", /Williamson County/.test(t), "| TCEQ viewer link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://www.tceq.texas.gov/goto/dwv"));
+  console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+  process.exit(0);
+})();

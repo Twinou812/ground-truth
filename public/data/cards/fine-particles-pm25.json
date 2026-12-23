@@ -1,0 +1,101 @@
+{
+  "id": "fine-particles-pm25",
+  "name": "Fine particles in the air (PM2.5)",
+  "category": "air",
+  "what_it_is": "PM2.5 is tiny bits of dust, soot and smoke floating in the air. They are so small (about 30 times thinner than a hair) that they can go deep into your lungs and even into your blood.",
+  "where_it_comes_from": "Car and truck exhaust, power plants, factories, diesel engines, burning wood or trash, wildfire smoke and dust. Smoke from far away fires can also drift in.",
+  "health": [
+    {
+      "statement": "Breathing fine particles for years does raise the risk of early death and of heart problems like heart attacks and strokes.",
+      "certainty": "strong",
+      "who_studied": "The U.S. EPA's 2019 science assessment, which weighed thousands of studies of people, labeled these effects 'causal' (its highest level). A 2022 EPA update of newer studies said the new evidence supports that call.",
+      "sources": [
+        "https://www.swisstph.ch/fileadmin/user_upload/SwissTPH/Institute/Ludok/Aktuelle_Berichte/US_EPA2022_PM_ISA_Supplementto2019.pdf",
+        "https://www.epa.gov/node/271417"
+      ]
+    },
+    {
+      "statement": "Breathing fine particles for years likely harms the lungs, likely raises the risk of lung cancer, and likely affects the brain and nerves.",
+      "certainty": "moderate",
+      "who_studied": "The same EPA 2019 science assessment labeled lung, cancer and nervous system effects 'likely to be causal' (its second-highest level).",
+      "sources": [
+        "https://www.swisstph.ch/fileadmin/user_upload/SwissTPH/Institute/Ludok/Aktuelle_Berichte/US_EPA2022_PM_ISA_Supplementto2019.pdf"
+      ]
+    },
+    {
+      "statement": "Running an air cleaner with a good filter at home likely lowers blood pressure a little, by about 2 to 4 points on the top number, in the short term.",
+      "certainty": "moderate",
+      "who_studied": "Reviews that pooled small trials where people used a real filter or a fake one: 10 trials with 604 people (2020), and 17 studies with about 880 people (2023). Most trials lasted days to weeks. One 2021 review rated the evidence quality 'very low', so we don't know whether this prevents heart attacks.",
+      "sources": [
+        "PMID:32475316",
+        "PMID:37421892",
+        "PMID:34058577"
+      ]
+    },
+    {
+      "statement": "A box fan with a MERV 13 furnace filter taped on does clean smoke out of a room about as well as a small store-bought air cleaner, at much lower cost, though it is louder.",
+      "certainty": "strong",
+      "who_studied": "EPA lab tests with fake wildfire smoke in a test room, plus a 2026 study testing 10 air cleaners in a real home. These measured particles in the air, not people's health.",
+      "sources": [
+        "PMID:36437679",
+        "PMID:42960271",
+        "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+      ]
+    }
+  ],
+  "most_at_risk": "People with heart or lung disease (like asthma or COPD), people with diabetes, older adults, children, and people with lower incomes. People who live near busy roads or work outdoors breathe more of it.",
+  "limits": [
+    {
+      "label": "EPA national standard, yearly average (outdoor air)",
+      "value": "9.0",
+      "unit": "µg/m³",
+      "note": "Set in 2024 (was 12.0). Averaged over 3 years. A federal appeals court upheld it in June 2026. Appeals to the U.S. Supreme Court were still pending in December 2026.",
+      "source": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-overview.pdf"
+    },
+    {
+      "label": "EPA national standard, 24-hour",
+      "value": "35",
+      "unit": "µg/m³",
+      "note": "Unchanged in 2024. Based on the 98th percentile of days, averaged over 3 years.",
+      "source": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-overview.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Check the air each day at AirNow (website or free app), and sign up for free EnviroFlash email alerts. On bad days, keep windows shut and do hard exercise indoors.",
+      "cost": "free",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "Make a box fan air cleaner: tape a 20 x 20 inch MERV 13 furnace filter to a box fan (2012 or newer, with a UL or ETL mark). A cardboard shroud helps. Change the filter when it looks dirty, because a clogged filter barely works.",
+      "cost": "about $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    },
+    {
+      "step": "For more cleaning power, build a Corsi-Rosenthal box: four MERV 13 filters taped into a cube with a box fan on top. In EPA tests it cleaned about 3.6 times as much air as one filter on a fan.",
+      "cost": "about $60-120",
+      "source": "PMID:36437679"
+    },
+    {
+      "step": "If you can, use a HEPA air cleaner in the room where you sleep, sized for that room.",
+      "cost": "varies",
+      "source": "PMID:37421892"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "Today's air quality and forecast for your area, fire and smoke map, email alerts.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "If you have heart or lung disease, ask what to do on bad air days.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "honest_limits": "Air data for your area comes from monitors or models, often miles away. It is not a measurement of the air in your home or on your street. Air near a busy highway or a burning pile can be much worse than the area number. The health findings are about long-term averages across many people; they can't tell you your own risk.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Status of the 2024 annual standard: EPA asked the D.C. Circuit to vacate it (late 2025); per Harvard EELP (July 8, 2026) the court unanimously upheld it in June 2026. Check for any later appeal/rehearing or new EPA rulemaking before launch (source: https://eelp.law.harvard.edu/d-c-circuit-upholds-epas-2024-fine-particulate-matter-standard/). 2) EPA ISA causal labels were read from Table 2-1 as reproduced in the 2022 ISA Supplement PDF hosted by Swiss TPH; better to cite the EPA-hosted ISA document directly if found. 3) WHO 2021 guideline (5 µg/m³ annual) not included because WHO pages fetched didn't show the number in text; add if verified. 4) Cost ranges for DIY filters are from 2022 studies (PMID:35580674 gives $35-$120 for single-filter builds) and may have changed. 5) '3.6 times' derived from the reported +261% CADR for the CR box vs a single taped-on MERV 13 filter (PMID:36437679). 6) EPA DIY page says UL 'or EIL' marking; I wrote ETL, which is the common listing mark; verify wording. || 2026-12-23 science review: Verified EPA ISA causal/likely-causal labels (2022 Supplement, Table 2-1), EPA DIY air cleaner page ('as effective as a small commercial air cleaner', 'louder'), PMIDs 32475316, 37421892, 34058577, 36437679, 42960271. Standard status: D.C. Circuit upheld the 9.0 standard in June 2026; cert petitions Kentucky v. EPA (No. 26-277) and Chamber v. EPA (No. 26-298) are distributed for the Jan 8, 2027 Supreme Court conference (supremecourt.gov docket), so the note now says appeals are pending. Recheck after Jan 8, 2027."
+}

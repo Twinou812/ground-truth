@@ -1,0 +1,100 @@
+{
+  "id": "lead-paint-old-homes",
+  "name": "Pintura con plomo en casas viejas",
+  "category": "home",
+  "what_it_is": "El plomo es un metal que se mezclaba en la pintura de casas hasta 1978. Cuando esa pintura vieja se pela, se descascara o se roza, hace un polvo que los niños pequeños pueden tragar o respirar.",
+  "where_it_comes_from": "Las casas construidas antes de 1978 probablemente tienen algo de pintura con plomo, muchas veces debajo de capas más nuevas. El polvo se junta en las repisas de las ventanas, los pisos, los porches y las escaleras, y lijar o raspar pintura vieja durante reparaciones lo esparce.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde el nacimiento o la infancia en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la única manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC y del Texas DSHS (el departamento de salud de Texas) para padres y médicos.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html",
+        "https://www.dshs.texas.gov/lead/Test-Child.aspx"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños menores de 6 años, sobre todo los bebés que gatean y los niños pequeños que se meten las manos y los juguetes a la boca, y las mujeres embarazadas (el plomo puede pasar al bebé). Las familias en viviendas de renta viejas con pintura pelada tienen el mayor riesgo.",
+  "limits": [
+    {
+      "label": "Valor de referencia de los CDC para plomo en la sangre (niños)",
+      "value": "3.5",
+      "unit": "µg/dL",
+      "note": "No es un nivel seguro. Marca a los niños que tienen más plomo que el 97.5% de los niños de EE. UU. de 1 a 5 años, para que reciban seguimiento.",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    },
+    {
+      "label": "Casas cubiertas por la regla de divulgación sobre el plomo",
+      "value": "1978",
+      "unit": "built before",
+      "note": "Los vendedores y los arrendadores de la mayoría de las casas construidas antes de 1978 deben decirle lo que saben sobre la pintura con plomo antes de que usted firme.",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pregunte al médico de su hijo sobre una prueba de plomo en la sangre. Si su hijo tiene Medicaid (Texas Health Steps), la prueba a los 12 y a los 24 meses es obligatoria y gratis, y a cualquier niño de 24 meses a 6 años al que nunca le hicieron la prueba se le debe hacer. Si tiene CHIP u otro seguro, pregunte en la clínica cuánto cuesta.",
+      "cost": "gratis con Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa construida antes de 1978? Le deben dar un formulario de divulgación sobre el plomo, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato de renta. Los compradores tienen 10 días para hacer revisar la casa.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo (tampoco en seco). Para reparaciones, contrate a un contratista con certificación de la EPA para trabajar de forma segura con plomo (lead-safe), y mantenga a los niños y a las mujeres embarazadas lejos hasta que termine la limpieza.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "DSHS de Texas: prevención del envenenamiento por plomo en niños",
+      "why": "Guía sobre las pruebas para niños de Texas y ayuda después de un resultado alto.",
+      "url": "https://www.dshs.texas.gov/lead/Test-Child.aspx"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Preguntas sobre el plomo, y si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "honest_limits": "Solo podemos adivinar a partir del año en que se construyeron las casas de su zona. Eso no le dice si su casa tiene pintura con plomo ni si se está pelando. Solo una inspección de la pintura o una evaluación de riesgos puede decirlo sobre su casa, y solo una prueba de sangre puede decirlo sobre su hijo. El plomo también viene de la tierra, de tuberías viejas de agua, de algunas especias importadas, de trastes de barro y de algunos remedios, que esta tarjeta no cubre.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

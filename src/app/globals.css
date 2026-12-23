@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/* System fonts only: no font is downloaded from anyone else's server. */
+:root {
+  --background: #f7f3ea;
+  --foreground: #1f1b16;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  /* 18 px body text, and long words (web addresses, DOIs) wrap instead of overflowing. */
+  font-size: 1.125rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+svg[tabindex]:focus-visible {
+  outline: 3px solid #b4441f;
+  outline-offset: 2px;
+}
+
+/* The map sits in a clipped box, so draw its focus ring inside the edge. */
+svg[tabindex]:focus-visible {
+  outline-offset: -5px;
+}
+
+/* Headings that receive focus from code (so screen readers read them) need no ring. */
+h1[tabindex="-1"]:focus,
+main:focus {
+  outline: none;
+}
+
+
+/* Dark theme: the same page with each color's light and dark ends swapped,
+   so every text and border keeps its contrast. Chosen with the Dark button,
+   or the phone's own setting until someone picks. */
+:root {
+  --panel: #fbf8f1;
+  --panel-2: #f4efe4;
+  --map-land: #fbf8f1;
+  --map-hover: #efe3c4;
+  --map-line: #8a7f6a;
+  --map-dot: #44403b;
+  --map-text: #1c1917;
+  --map-focus: #065f46;
+  --pin: #b4441f;
+  --pin-edge: #ffffff;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #14110e;
+  --foreground: #ece6da;
+  --panel: #1f1b17;
+  --panel-2: #191612;
+  --map-land: #262019;
+  --map-hover: #3a2f20;
+  --map-line: #8a7f6a;
+  --map-dot: #d6d3d1;
+  --map-text: #f5f5f4;
+  --map-focus: #6ee7b7;
+  --pin: #f0855e;
+  --pin-edge: #14110e;
+  --color-white: #1c1917;
+  --color-black: #f5f5f4;
+  --color-stone-50: #0c0a09;
+  --color-stone-100: #1c1917;
+  --color-stone-200: #292524;
+  --color-stone-300: #44403c;
+  --color-stone-400: #57534e;
+  --color-stone-500: #78716c;
+  --color-stone-600: #a8a29e;
+  --color-stone-700: #d6d3d1;
+  --color-stone-800: #e7e5e4;
+  --color-stone-900: #f5f5f4;
+  --color-stone-950: #fafaf9;
+  --color-emerald-50: #022c22;
+  --color-emerald-100: #064e3b;
+  --color-emerald-200: #065f46;
+  --color-emerald-300: #047857;
+  --color-emerald-400: #059669;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #34d399;
+  --color-emerald-700: #6ee7b7;
+  --color-emerald-800: #a7f3d0;
+  --color-emerald-900: #d1fae5;
+  --color-emerald-950: #ecfdf5;
+  --color-amber-50: #451a03;
+  --color-amber-100: #78350f;
+  --color-amber-200: #92400e;
+  --color-amber-300: #b45309;
+  --color-amber-400: #d97706;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #fbbf24;
+  --color-amber-700: #fcd34d;
+  --color-amber-800: #fde68a;
+  --color-amber-900: #fef3c7;
+  --color-amber-950: #fffbeb;
+  --color-red-50: #450a0a;
+  --color-red-100: #7f1d1d;
+  --color-red-200: #991b1b;
+  --color-red-300: #b91c1c;
+  --color-red-400: #dc2626;
+  --color-red-500: #ef4444;
+  --color-red-600: #f87171;
+  --color-red-700: #fca5a5;
+  --color-red-800: #fecaca;
+  --color-red-900: #fee2e2;
+  --color-red-950: #fef2f2;
+  --color-sky-50: #082f49;
+  --color-sky-100: #0c4a6e;
+  --color-sky-200: #075985;
+  --color-sky-300: #0369a1;
+  --color-sky-400: #0284c7;
+  --color-sky-500: #0ea5e9;
+  --color-sky-600: #38bdf8;
+  --color-sky-700: #7dd3fc;
+  --color-sky-800: #bae6fd;
+  --color-sky-900: #e0f2fe;
+  --color-sky-950: #f0f9ff;
+  --color-violet-50: #2e1065;
+  --color-violet-100: #4c1d95;
+  --color-violet-200: #5b21b6;
+  --color-violet-300: #6d28d9;
+  --color-violet-400: #7c3aed;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #a78bfa;
+  --color-violet-700: #c4b5fd;
+  --color-violet-800: #ddd6fe;
+  --color-violet-900: #ede9fe;
+  --color-violet-950: #f5f3ff;
+}
+:root[data-theme="dark"] a:focus-visible,
+:root[data-theme="dark"] button:focus-visible,
+:root[data-theme="dark"] input:focus-visible,
+:root[data-theme="dark"] summary:focus-visible,
+:root[data-theme="dark"] svg[tabindex]:focus-visible {
+  outline-color: #f0855e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 12pt;
+  }
+  details > summary {
+    list-style: none;
+  }
+  details:not([open]) {
+    display: none;
+  }
+  li {
+    break-inside: avoid;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+}

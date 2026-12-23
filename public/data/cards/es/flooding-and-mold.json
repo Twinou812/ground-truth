@@ -1,0 +1,92 @@
+{
+  "id": "flooding-and-mold",
+  "name": "Inundaciones y moho",
+  "category": "home",
+  "what_it_is": "Una inundación es cuando el agua sube a lugares que normalmente están secos, por lluvias fuertes, ríos o tormentas. Después de que entra agua a una casa, el moho (un hongo) puede empezar a crecer en paredes, pisos y muebles mojados, y la casa se puede quedar húmeda.",
+  "where_it_comes_from": "Lluvias fuertes, arroyos y ríos que se desbordan, marejada ciclónica cerca de la costa y mal drenaje. Adentro, las goteras y fugas del techo, de las tuberías y de los aires acondicionados pueden causar humedad y moho aunque no haya inundación.",
+  "health": [
+    {
+      "statement": "Las personas que viven en casas húmedas o con moho claramente tienen más tos, silbido en el pecho y otros síntomas respiratorios, más infecciones del pecho y más ataques de asma.",
+      "certainty": "strong",
+      "who_studied": "Las guías de 2009 de la World Health Organization (Organización Mundial de la Salud) sobre el aire en interiores, escritas por un panel de expertos que revisó estudios de personas en edificios húmedos, encontraron 'evidencia suficiente' de que las casas húmedas se relacionan con estos problemas. No pudieron decir exactamente qué parte de la humedad o del moho los causa.",
+      "sources": [
+        "https://www.Cdc.Gov/mold/pdfs/summary-of-2009-WHO-Guidelines-for-Indoor-Air-Quality-Dampness-and-Mould_508.pdf"
+      ]
+    },
+    {
+      "statement": "La humedad y el moho en la casa probablemente aumentan la probabilidad de que una persona tenga asma por primera vez. El olor a moho (a humedad) mostró la relación más fuerte.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2012 que combinó 16 estudios (11 que siguieron a personas a lo largo del tiempo, 5 de casos y controles) y encontró un riesgo de asma nueva más o menos 30-50% más alto.",
+      "sources": [
+        "PMID:23144822"
+      ]
+    },
+    {
+      "statement": "Arreglar una casa dañada por el moho probablemente reduce el silbido en el pecho y otros síntomas respiratorios en los adultos. En los niños, la evidencia es menos clara.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2015 de 12 estudios con unas 8,000 personas, en casas, oficinas y escuelas. La calidad de la evidencia iba de moderada a muy baja.",
+      "sources": [
+        "PMID:25715323"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con asma, alergias u otras enfermedades de los pulmones, las personas con el sistema inmunitario débil, los bebés y niños pequeños, y las familias en viviendas de renta viejas o mal cuidadas. Las personas que limpian después de una inundación tienen más exposición.",
+  "limits": [
+    {
+      "label": "Área de moho que normalmente puede limpiar usted mismo",
+      "value": "10",
+      "unit": "square feet or less",
+      "note": "Más o menos un parche de 3 pies por 3 pies. Las áreas más grandes, o el agua que viene del drenaje (aguas negras), requieren más cuidado o un profesional.",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "label": "Zona de alto riesgo de inundación (FEMA)",
+      "value": "1%",
+      "unit": "chance of flooding each year",
+      "note": "Zonas que empiezan con A o V. Aun así, FEMA dice que más o menos un tercio o más de los reclamos al seguro de inundación vienen de fuera de estas zonas.",
+      "source": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su dirección exacta en el Flood Map Service Center (centro de mapas de inundación) de FEMA, que es gratis, para ver su zona de inundación. Recuerde: estar fuera de una zona de alto riesgo no es 'cero riesgo'.",
+      "cost": "gratis",
+      "source": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "step": "Primero pare el agua: arregle las fugas y seque por completo lo que esté mojado. Talle el moho de las superficies duras con detergente y agua. No pinte ni ponga sellador encima del moho, y no use un sistema de aire acondicionado que pueda tener moho.",
+      "cost": "unos $5-20",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "Tire las alfombras empapadas, las paneles del techo (plafones) y otras cosas blandas que se quedan con moho. Si el agua de la inundación vino del drenaje (aguas negras), llame a un profesional.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "¿Renta en Texas? Su arrendador (landlord) debe arreglar los problemas que afectan seriamente la salud o la seguridad de un inquilino común, lo que puede incluir moho y goteras, si usted está al corriente con la renta y le avisa. Mande un aviso por escrito (lo mejor es por correo certificado), guarde fotos y copias, y dé un tiempo razonable (muchas veces al menos 7 días, a menos que sea urgente). Hay reglas diferentes justo después de daños por tormentas o inundaciones.",
+      "cost": "gratis",
+      "source": "https://texaslawhelp.org/article/right-to-repairs-as-a-tenant"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "FEMA Flood Map Service Center",
+      "why": "Mapa de inundaciones gratis para su dirección.",
+      "url": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "name": "TexasLawHelp.org",
+      "why": "Guías gratis para inquilinos de Texas y un buscador de ayuda legal para problemas de reparaciones.",
+      "url": "https://texaslawhelp.org/article/right-to-repairs-as-a-tenant"
+    },
+    {
+      "name": "Texas State Law Library",
+      "why": "Explicaciones sencillas de la ley de Texas sobre las reparaciones que debe hacer el arrendador.",
+      "url": "https://www.sll.texas.gov/faqs/landlord-duty-to-repair"
+    }
+  ],
+  "honest_limits": "El National Risk Index (índice nacional de riesgo) de FEMA califica el riesgo de inundación de todo un condado o sector censal comparado con el resto del país, usando registros de inundaciones pasadas y pérdidas típicas. No es una calificación de su casa, y no predice el próximo año. Los mapas de inundación pueden estar desactualizados, y algunas áreas no tienen mapa. Ninguno de los dos le puede decir si su casa tiene moho; eso solo se sabe mirando, oliendo y buscando agua.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

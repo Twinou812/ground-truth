@@ -1,0 +1,86 @@
+{
+  "id": "toxic-release-facilities",
+  "name": "Fábricas que reportan emisiones de químicos tóxicos (TRI)",
+  "category": "industry",
+  "what_it_is": "El Toxics Release Inventory (TRI, inventario de emisiones tóxicas) es una lista pública de la EPA que muestra cuánto de ciertos químicos tóxicos dicen algunas fábricas y plantas que soltaron al aire, al agua o a la tierra cada año. Cubre más de 800 químicos y grupos de químicos.",
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de electricidad y plantas de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías.",
+  "health": [
+    {
+      "statement": "Un número grande de emisiones no quiere decir, por sí solo, que usted esté respirando o tomando ese químico. Que las personas sufran daño depende de qué tan tóxico es, a dónde va después de soltarse y cuánto llega a las personas.",
+      "certainty": "strong",
+      "who_studied": "La propia guía de la EPA sobre cómo leer los datos del TRI.",
+      "sources": [
+        "https://epa.gov/toxics-release-inventory-tri-program/tri-and-estimating-potential-risk",
+        "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+      ]
+    },
+    {
+      "statement": "Vivir a menos de unas 3 millas (5 km) de una refinería o planta química puede aumentar el riesgo de leucemia. Para los cánceres de la sangre más raros, no se sabe.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2020 que combinó 16 estudios de unas 187,000 personas que vivían cerca de plantas petroquímicas en varios países. Encontró un riesgo de leucemia cerca de 30% más alto que en zonas sin esas plantas. Estos estudios comparan lugares, no la exposición real de cada persona.",
+      "sources": [
+        "PMID:32430062"
+      ]
+    },
+    {
+      "statement": "Vivir cerca de sitios industriales contaminados puede estar relacionado con bajo peso al nacer y defectos de nacimiento, pero los estudios tienen fallas y no pueden comprobar la causa.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2017 de 41 estudios en países ricos sobre personas que vivían cerca de plantas industriales, rellenos sanitarios y sitios de desechos peligrosos. No encontró un aumento claro de muertes de bebés.",
+      "sources": [
+        "PMID:28558782"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que viven pegadas a la cerca de plantas grandes, las mujeres embarazadas, los niños pequeños y las personas con enfermedades de los pulmones o del corazón. Los trabajadores dentro de las plantas normalmente tienen más exposición que los vecinos.",
+  "limits": [
+    {
+      "label": "Quién debe reportar al TRI",
+      "value": "10",
+      "unit": "full-time workers or more",
+      "note": "Solo ciertas industrias, y solo si pasan de ciertas cantidades anuales de químicos. No se cuentan los negocios más pequeños, los carros y camiones ni los productos de la casa.",
+      "source": "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Si huele olores, o ve humo, polvo o derrames, anote la fecha, la hora, la dirección del viento y lo que nota. Tome fotos o video desde su propia propiedad o desde un lugar público. Un registro de olores le ayuda al investigador.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "step": "Ponga una queja con la Texas Commission on Environmental Quality (TCEQ, la agencia ambiental de Texas): por el formulario en línea, por correo electrónico a complaint@tceq.texas.gov o llamando al 888-777-3186. Reciben quejas las 24 horas del día. Puede poner la queja sin dar su nombre, pero entonces puede que TCEQ no le pueda decir lo que encontró.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/downloads/publications/gi/environmental-complaint-gi-278.pdf"
+    },
+    {
+      "step": "Guarde su número de queja y el nombre del investigador, y dé seguimiento a su queja en el sitio web de TCEQ.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "TCEQ: quejas ambientales (888-777-3186)",
+      "why": "Reporte olores, humo, derrames o posibles infracciones en Texas, las 24 horas, todos los días.",
+      "url": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI también deja fuera los negocios pequeños, el tráfico y muchos químicos, así que un lugar sin instalaciones del TRI todavía puede tener contaminación.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

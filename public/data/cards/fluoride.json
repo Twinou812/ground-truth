@@ -1,0 +1,140 @@
+{
+  "id": "fluoride",
+  "name": "Fluoride (naturally high, in wells)",
+  "category": "well",
+  "what_it_is": "Fluoride is a natural mineral found in many rocks and in most water at some level. A small amount helps protect teeth from cavities, but too much while a child's teeth are forming can mark them for life.",
+  "where_it_comes_from": "In Texas, high fluoride in wells is almost always natural, from minerals in the rock. It is most common in the Panhandle and High Plains, and also shows up in Central Texas aquifers like the Edwards and Trinity, including parts of Williamson and Bell counties.",
+  "health": [
+    {
+      "statement": "Too much fluoride while teeth are still forming under the gums does cause dental fluorosis. Mild cases look like white flecks, spots or lines. Severe cases cause pitting of the enamel, and pitted areas can stain yellow to dark brown.",
+      "certainty": "strong",
+      "who_studied": "CDC, based on national dental surveys of U.S. children and teens, and EPA's drinking water guidance.",
+      "sources": [
+        "https://cdc.gov/oral-health/about/about-dental-fluorosis.html",
+        "https://www.cdc.gov/nchs/products/databriefs/db53.htm",
+        "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+      ]
+    },
+    {
+      "statement": "Dental fluorosis only happens while permanent teeth are forming, from birth to about age 8. Once teeth are formed, fluoride in water does not cause it. Most U.S. cases are mild and cosmetic, not painful.",
+      "certainty": "strong",
+      "who_studied": "CDC's summary of dental research.",
+      "sources": [
+        "https://cdc.gov/oral-health/about/about-dental-fluorosis.html",
+        "https://www.cdc.gov/fluoridation/faq"
+      ]
+    },
+    {
+      "statement": "Drinking water with very high fluoride for many years can cause bone problems (skeletal fluorosis), with bone pain and stiffness. In studies, the risk went up as fluoride went up, and the more serious forms were seen mostly at about 5 mg/L or higher.",
+      "certainty": "moderate",
+      "who_studied": "EPA's drinking water standards, and a 2023 review that combined 23 studies of people. Many of those studies had quality problems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "PMID:37861949"
+      ]
+    },
+    {
+      "statement": "Children exposed to higher fluoride, above about 1.5 mg/L in drinking water, likely score a bit lower on IQ tests.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 U.S. National Toxicology Program review, which rated its own confidence as 'moderate,' and a 2025 review that combined 74 studies, most of them done in China and India at higher fluoride levels than most U.S. water. Many of the studies had quality problems.",
+      "sources": [
+        "PMID:39172715",
+        "PMID:39761023"
+      ]
+    },
+    {
+      "statement": "Whether the lower fluoride levels added to many city water systems affect children's IQ is debated, and we don't know yet. The 2025 review found no clear link below 1.5 mg/L when it looked at all studies, but did find one in the better-quality studies. EPA began a new review of fluoride in 2025.",
+      "certainty": "contested",
+      "who_studied": "The same 2025 review of 74 studies; its authors' 2025 reply to critics; and EPA's review notices from 2025 and 2026.",
+      "sources": [
+        "PMID:39761023",
+        "PMID:41393310",
+        "https://epa.gov/sdwa/fluoride-drinking-water"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies and children up to about age 8, whose teeth are still forming, especially babies fed formula mixed with high-fluoride well water. People who drink very high-fluoride water for many years are at risk for bone problems.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL, enforceable for public water systems, set to protect against bone disease.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA secondary level",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secondary (guideline), set to protect against tooth discoloration. Not enforceable, but community water systems between 2 and 4 mg/L must notify customers. EPA advises other water for children 8 and under above this level.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "World Health Organization guideline",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Guideline value; the level the 2024 NTP review used as its reference point.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use the public levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If you have a young child and you're on a well, get the well tested for fluoride at a certified lab. Fluoride can only be found by a lab test.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "If your well is above 2 mg/L, give children 8 and under a different drinking water. Bottled water labeled 'purified,' 'distilled,' 'de-ionized' or 'demineralized' has little or no fluoride.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "For babies on formula, ready-to-feed formula has little fluoride, or mix powder with low-fluoride bottled water.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "To treat well water at one tap, a reverse osmosis system certified for fluoride reduction is the type NSF lists for fluoride. Retest after installing.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "Tell your child's dentist your water's fluoride level, so they can advise on toothpaste and other fluoride products.",
+      "cost": "free",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab that tests well water for fluoride.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Texas A&M AgriLife Soil, Water and Forage Testing Lab",
+      "why": "Tests water for metals and fluoride. Call 979-845-4816 (number from TWDB's well testing guide).",
+      "url": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "name": "Your groundwater conservation district",
+      "why": "May know fluoride levels in wells near you.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    },
+    {
+      "name": "Texas A&M AgriLife Extension county office",
+      "why": "Local help with well care and treatment choices.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "This card is about fluoride that is naturally high in well water. Whether cities should add fluoride to water is a separate policy debate, and this card doesn't take a side. Fluoride also comes from toothpaste, food and drinks, so water is only part of the picture. Tooth damage has many causes, like sugar, poor access to dental care and dry mouth, so stained or decayed teeth don't by themselves mean the water is to blame.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Texas pattern (Ogallala/High Plains highest; Edwards BFZ ~17% and Trinity ~18% of samples over 2 mg/L; Williamson and Bell counties named) comes from the UT Bureau of Economic Geology 2021 fluoride assessment for TCEQ: https://www.beg.utexas.edu/files/content/beg/research/water/2021%20Assessment%20of%20Fluoride%20in%20Groundwater%20and%20Public%20Water%20Supply.pdf. 2) The 'about 5 mg/L' skeletal fluorosis figure is from one meta-analysis (Veneri 2023) whose dose-response curve leveled off at 5 mg/L, and whose RR for moderate-severe forms increased at 5 mg/L; check this wording. 3) The 'EPA advises alternative water for children 8 and under above 2 mg/L' is quoted by CDC's fluoridation FAQ as EPA's recommendation. 4) Annals of Global Health 2025 paper (PMID 41393310) is by the same NTP/NIEHS authors defending their work; critics' papers were not retrieved, so the 'contested' statement leans on EPA's ongoing review to show the debate. Consider adding a critique (e.g., from a dental or public-health group) for balance. 5) EPA review status as of the fetched EPA page: Jan 2026 assessment plan, Aug 3, 2026 protocol; no conclusions yet. Recheck before publishing. 6) 'Tell your dentist' step is a mild extrapolation from CDC's fluorosis page; consider a direct source. 7) The honest_limits line on other causes of tooth decay is general knowledge, not from a fetched source; it was added because users may attribute 'rotten teeth' to well water. Reviewer may want an ADA/CDC cavity-causes source. || 2026-12-23 science review: Verified EPA NPDWR (4.0 mg/L), EPA secondary (2.0 mg/L, 2-4 mg/L notice), CDC fluoridation FAQ (children 8 and under, bottled water, formula), EPA fluoride review page (Apr 7 2025 announcement, Jan 22 2026 plan, Aug 3 2026 protocol, no conclusions), PMIDs 39172715, 39761023, 41393310, 37861949. Reworded skeletal fluorosis: Veneri 2023 found a near-linear rise up to 5 mg/L with no substantial increase above, and moderate-severe forms rising at 5 mg/L, so 'climbs toward 5 mg/L and above' was changed. Removed 'mostly from places with very high natural fluoride' from who_studied because the abstract doesn't say where the 23 studies were done."
+}

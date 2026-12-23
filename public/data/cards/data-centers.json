@@ -1,0 +1,124 @@
+{
+  "id": "data-centers",
+  "name": "Data centers",
+  "category": "industry",
+  "what_it_is": "A data center is a large building full of computers that run websites, apps and AI. Big ones use as much electricity as a small city and need cooling all day and night.",
+  "where_it_comes_from": "Texas has become one of the busiest places in the country to build them, because of land, power and state tax breaks. ERCOT, the Texas grid operator, counted 429 planned data center facilities asking for grid power in its December 2026 report.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. ERCOT's 2026 report found that about half of planned on-site generating capacity is for backup power. No study of neighbors of Texas data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: ERCOT's 2026 survey found only 22% of planned facilities had done a noise study. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "Planned data center water use is small statewide, but we don't know the effect on any one town's water supply, because much of the data is missing or private.",
+      "certainty": "unknown",
+      "who_studied": "Developer self-reports to ERCOT (2026): about 4.4 billion gallons a year planned, about 0.1% of Texas's 2024 water use, mostly at nine sites, with about a quarter of facilities not reporting. State water surveys got answers from only about one-third of data centers in 2024 and 17% in 2025.",
+      "sources": [
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+        "https://www.texastribune.org/2026/06/23/texas-data-centers-puc-water-survey/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. ERCOT's 2026 report did not model bills.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but far fewer lasting ones, and the state gives up over $1 billion a year in sales tax breaks while gaining a large new property tax base.",
+      "certainty": "contested",
+      "who_studied": "Developer self-reports to ERCOT (about 598,000 peak construction jobs vs about 74,000 permanent jobs, statewide plans, unverified); a Rice University Baker Institute working paper (Oct 2026, not yet reviewed) using Comptroller and appraisal data.",
+      "sources": [
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+        "https://www.bakerinstitute.org/research/how-data-center-boom-affects-texas-tax-base"
+      ]
+    }
+  ],
+  "most_at_risk": "Unknown for health. People most likely to notice effects are close neighbors (noise, lights, traffic, generator testing), rural areas that depend on the same groundwater, and communities where tax deals or power line costs are decided with little public notice.",
+  "limits": [
+    {
+      "label": "Texas 'large load' size under SB 6 (2025)",
+      "value": "75",
+      "unit": "megawatts or more",
+      "note": "Large loads must tell their utility about backup generators, and ERCOT can direct them to switch to backup power or cut use in grid emergencies.",
+      "source": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00006H.HTM"
+    },
+    {
+      "label": "Data centers that must report monthly water use to the Texas Water Development Board",
+      "value": "10 million",
+      "unit": "gallons per year or more",
+      "note": "You can ask for this data with a public information request.",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Watch your city council, county commissioners court, school board and appraisal district agendas. Zoning, land deals and tax breaks must be voted on in open meetings. Go, or send a written comment.",
+      "cost": "free",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "step": "Ask the Texas Water Development Board for a data center's monthly water use with a public information request (it covers sites using 10 million gallons a year or more). Also ask your water utility or groundwater district.",
+      "cost": "free",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "step": "Search TCEQ's online records for the site's air permits and pending permits. Note: diesel backup generators can be allowed under a 'permit by rule' with no public comment and sometimes no registration, so you may not find them.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-w/portable_power.html"
+    },
+    {
+      "step": "If generators, noise, dust or smoke bother you, keep a log (date, time, what you saw or heard) and file a complaint with TCEQ (888-777-3186) or your city.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/downloads/publications/gi/environmental-complaint-gi-278.pdf"
+    },
+    {
+      "step": "Look up who owns the land at your county appraisal district and county clerk; projects often use shell company names.",
+      "cost": "free",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Water Development Board",
+      "why": "Monthly water use for data centers using 10 million+ gallons a year (by public information request).",
+      "url": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "name": "TCEQ",
+      "why": "Air permits, water rights, wastewater permits and complaints.",
+      "url": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "name": "ERCOT",
+      "why": "Statewide and county-level data on power requests (not single projects).",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+    },
+    {
+      "name": "Your city council, county commissioners court and appraisal district",
+      "why": "Zoning, land sales and tax abatements are decided here.",
+      "url": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "honest_limits": "Much about data centers in Texas is not public. ERCOT keeps each project's power use private. Water utilities can withhold one customer's water use. Developers may use shell companies, officials may sign nondisclosure agreements, and backup generators may have no public permit file. ERCOT's 2026 numbers are developers' own plans, not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Be careful with tone: card is meant to be neutral. Check that nothing reads as for or against data centers. 2) ERCOT 'Data Center State and Community Impact Report 2026' (Dec 10, 2026) figures are developer self-reports, anonymized, unverified, plans at full buildout; only the first 100k characters of the PDF were read. 3) SB 6 (89R, 2025): enrolled-bill summary lists effective date June 20, 2025; the 75 MW threshold and backup-generator disclosure come from the House committee bill analysis (C.S.S.B. 6), not the final enrolled text. Confirm against the enrolled bill and current PUCT rules. 4) TWDB 10-million-gallon threshold and public-information-request route are from the Texas Tribune Aug 11, 2026 guide (as the coordinator specified); not confirmed on a TWDB page. TWDB surveys are mandatory (Class C misdemeanor for noncompliance) per Tribune June 23, 2026. 5) PBR 106.511 page says no registration or fee is required; hour limits not checked (see 30 TAC 106.511). 6) Diesel/IARC and traffic-noise evidence are NOT about data centers; health statements are labeled 'unknown' on purpose. 7) Baker Institute paper is a working paper without editorial review. 8) Columbia CGEP review (June 23, 2026) is the main source for the bill-effects dispute; Texas/ERCOT-specific bill evidence not found. 9) Not yet covered: lighting, traffic, hazardous materials storage (ERCOT: about half of facilities planning hazmat storage hadn't taken emergency-responder prep steps), grid reliability during emergencies. || 2026-12-23 science review: Verified ERCOT Dec 2026 report figures (429 facilities, 245 large loads; 22% noise studies; 4.4 billion gal/yr, 104 not reporting; 598,000/74,000 jobs; backup = about 93 of 185 GW on-site), IARC 2012 press release, PMID 29470452. Fixed 'most planned on-site capacity is backup' to 'about half', and '429 planned large facilities' to '429 planned data center facilities' (only 245 are 75 MW+). Columbia, Baker Institute and Texas Tribune sources were not rechecked."
+}

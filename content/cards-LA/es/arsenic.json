@@ -1,0 +1,45 @@
+{
+  "where_it_comes_from": "El arsénico en el agua de pozo normalmente viene de rocas y sedimentos naturales bajo tierra. El Departamento de Salud de Luisiana dice que aparece de forma natural en algunos acuíferos aluviales del estado (capas de arena y grava de río) a lo largo de los ríos Rojo y Misisipi. En el sur de Luisiana, un estudio del USGS (Servicio Geológico de los EE. UU.) de 2000 a 2001 en 60 pozos de casa de los acuíferos Chicot encontró 1 por encima del límite. Los niveles pueden cambiar mucho entre pozos cercanos.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años en zonas con mucho arsénico. Luisiana no tiene un conteo estatal de cuántos pozos de casa pasan el límite, así que analizar su propio pozo es la única forma de saberlo. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "Si usa un pozo, haga analizar el agua para ver si tiene arsénico en un laboratorio de la lista de laboratorios certificados para agua potable del Departamento de Salud de Luisiana (LDH). Ojo: el análisis de pozo del propio LDH revisa solo bacterias, no arsénico, así que pida aparte a un laboratorio una prueba de arsénico.",
+      "cost": "varía",
+      "source": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "step": "Busque los resultados de pozos cercanos en el mapa \"Aquifer Quality Near My Well\" (calidad del acuífero cerca de mi pozo) de LDH, en la página de la Private Well Owner Network (red de dueños de pozos privados). Los datos del estado sobre pozos en Luisiana son pocos, así que no pueden decirle qué hay en su propio pozo.",
+      "cost": "gratis",
+      "source": "https://ldh.la.gov/page/louisiana-well-owner-network"
+    },
+    {
+      "step": "Si su pozo tiene arsénico alto, use otra fuente de agua para tomar y cocinar (como agua embotellada) hasta que pueda tratarla, ya que el riesgo principal viene de tragar arsénico con el tiempo.",
+      "cost": "varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios certificados de LDH para agua potable",
+      "why": "Laboratorios certificados para analizar el arsénico en el agua potable. Algunos están en Luisiana y muchos están fuera del estado. Llame primero al laboratorio para preguntar el precio y cómo enviar la muestra.",
+      "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "name": "Louisiana Private Well Initiative (programa de pozos privados del Departamento de Salud de Luisiana, LDH)",
+      "why": "Llame al 1-888-293-7020 para encontrar al sanitario (inspector de salud) de la unidad de salud de su parroquia o para pedir una lista de laboratorios certificados por el estado.",
+      "url": "https://ldh.la.gov/PWI"
+    },
+    {
+      "name": "Aquifer Sampling and Assessment Program de LDEQ (programa de muestreo de acuíferos de la agencia ambiental de Luisiana)",
+      "why": "El estado toma muestras de unos 200 pozos, cada uno cada 3 años, y revisa metales como el arsénico. Participar es voluntario y no le cuesta al dueño del pozo. La línea principal de LDEQ es 1-866-896-5337.",
+      "url": "https://www.deq.louisiana.gov/page/aquifer-sampling-and-assessment-program"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of cards/LA/arsenic.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

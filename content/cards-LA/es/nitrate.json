@@ -1,0 +1,53 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el nitrato. Hervirla hace que el nitrato quede más concentrado.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Haga analizar el nitrato de su pozo en un laboratorio de la lista de laboratorios certificados para agua potable del Departamento de Salud de Luisiana (LDH). El análisis de pozo de bajo costo del propio LDH revisa solo bacterias, así que pida aparte a un laboratorio una prueba de nitrato.",
+      "cost": "varía",
+      "source": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "step": "Haga analizar el nitrato de su pozo al menos una vez al año, y antes de que llegue un bebé a casa o si alguien queda embarazada.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "Si su pozo pasa de 10 mg/L, use agua embotellada para la fórmula del bebé hasta que se arregle el problema.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Para tratar el agua, la ósmosis inversa es el tipo que NSF tiene en su lista como certificado para nitrato. Mantenga las fosas sépticas, los fertilizantes y los corrales de animales lejos del pozo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Louisiana Private Well Initiative (programa de pozos privados del Departamento de Salud de Luisiana, LDH)",
+      "why": "Llame al 1-888-293-7020 para comunicarse con el sanitario (inspector de salud) de la unidad de salud de su parroquia. El sanitario le puede decir si hay problemas conocidos en los pozos cerca de usted y recomendarle laboratorios.",
+      "url": "https://ldh.la.gov/PWI"
+    },
+    {
+      "name": "Lista de laboratorios certificados de LDH para agua potable",
+      "why": "Encuentre un laboratorio certificado para analizar el nitrato en el agua potable.",
+      "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "name": "Mapa \"Aquifer Quality Near My Well\" de LDH (calidad del acuífero cerca de mi pozo)",
+      "why": "Muestra resultados de pozos cerca de una dirección. En muchos lugares hay pocos datos.",
+      "url": "https://ldh.la.gov/page/louisiana-well-owner-network"
+    },
+    {
+      "name": "Aquifer Sampling and Assessment Program de LDEQ (programa de muestreo de acuíferos de la agencia ambiental de Luisiana)",
+      "why": "El estado toma muestras de unos 200 pozos, cada uno cada 3 años, y revisa el nitrato. Participar es voluntario y no le cuesta al dueño del pozo. La línea principal de LDEQ es 1-866-896-5337.",
+      "url": "https://www.deq.louisiana.gov/page/aquifer-sampling-and-assessment-program"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of cards/LA/nitrate.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

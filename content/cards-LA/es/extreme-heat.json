@@ -1,0 +1,58 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Conozca las señales de peligro. Llame al 911 si hay un golpe de calor: temperatura de 103°F o más, piel caliente y roja, confusión o desmayo. Lleve a la persona a un lugar fresco, enfríela con trapos mojados o un baño fresco, y no le dé nada de tomar. Si hay agotamiento por calor (mucho sudor, piel fresca y húmeda, calambres, mareo), vaya a un lugar fresco y tome agua a sorbos; busque atención médica si hay vómito, si empeora o si dura más de una hora.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Pregunte cómo están sus vecinos y familiares mayores al menos una vez al día durante las olas de calor. Mantenerse en contacto se relaciona con un menor riesgo de morir.",
+      "cost": "gratis",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "Encuentre un centro de enfriamiento. En la parroquia de Orleans (Orleans Parish), llame al 311. En otras partes de Luisiana, ponga atención a las noticias locales, o llame a Louisiana 211 (marque 211, o mande un mensaje de texto con su código postal al 898-211) para preguntar qué ayuda hay cerca de usted. Las bibliotecas y los centros comerciales también ayudan. Aunque sean unas pocas horas en un lugar fresco, cuenta.",
+      "cost": "gratis",
+      "source": "https://ldh.la.gov/heat"
+    },
+    {
+      "step": "En Luisiana, las compañías de electricidad y las cooperativas eléctricas que están bajo la Public Service Commission (la comisión de servicios públicos del estado) no pueden cortarle la luz a una casa por una factura sin pagar cuando el Servicio Nacional de Meteorología tiene un aviso de calor (heat advisory) para su parroquia. Las compañías de gas solo están incluidas si usted enfría su casa con gas. Las compañías de luz de las ciudades siguen sus propias reglas, así que pregunte a la suya. Téngalo en cuenta si recibe un aviso de corte en el verano.",
+      "cost": "gratis",
+      "source": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=q44uNzWA0ZI%3d"
+    },
+    {
+      "step": "Pida ayuda con las facturas de luz para poder usar el aire acondicionado: el programa LIHEAP de Luisiana funciona a través de una agencia local en cada parroquia, la mayoría son agencias de acción comunitaria (community action agencies). Encuentre la suya en la página de ayuda con la energía de la Louisiana Housing Corporation (la agencia de vivienda de Luisiana), o llámeles al 225-763-8700. Puede ayudar con las facturas del aire acondicionado y con arreglar los equipos de calefacción o de aire acondicionado. El dinero se puede acabar, así que haga su solicitud pronto.",
+      "cost": "gratis",
+      "source": "https://www.lhc.la.gov/energy-assistance"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Señales de golpe de calor: confusión, desmayo, temperatura del cuerpo muy alta.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "Louisiana 211",
+      "why": "Ayuda local, como ayuda con las facturas. Marque 211 o mande un mensaje de texto con su código postal al 898-211.",
+      "url": "https://www.louisiana211.org/"
+    },
+    {
+      "name": "Louisiana Housing Corporation: ayuda con la energía LIHEAP (225-763-8700)",
+      "why": "Ayuda para pagar las facturas de luz para hogares de bajos ingresos, a través de una agencia local en su parroquia.",
+      "url": "https://www.lhc.la.gov/energy-assistance"
+    },
+    {
+      "name": "Louisiana Public Service Commission (800-256-2397)",
+      "why": "Quejas sobre compañías de electricidad y cooperativas eléctricas, como un corte de luz durante un aviso de calor.",
+      "url": "https://www.lpsc.louisiana.gov/Complaints"
+    },
+    {
+      "name": "Servicio Nacional de Meteorología: HeatRisk (riesgo por calor)",
+      "why": "Pronóstico de 7 días de qué tan peligroso es el calor donde usted vive.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/overview.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/extreme-heat.json); see its reviewer_notes for sources. Kept word for word from the Texas Spanish card where the English overlay kept the Texas English item."
+}

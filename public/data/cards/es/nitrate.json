@@ -1,0 +1,111 @@
+{
+  "id": "nitrate",
+  "name": "Nitrato",
+  "category": "well",
+  "what_it_is": "El nitrato es una forma de nitrógeno, un nutriente que usan las plantas. En el agua no tiene color, sabor ni olor, así que necesita una prueba para saber si hay.",
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo por los fertilizantes de los cultivos, los sistemas sépticos y los desechos de animales. Los pozos poco profundos, y los pozos cerca de campos de cultivo, corrales de engorda o fosas sépticas, tienen más probabilidad de tenerlo.",
+  "health": [
+    {
+      "statement": "Los bebés menores de 6 meses que toman fórmula preparada con agua con mucho nitrato (más de 10 mg/L) se pueden enfermar gravemente. Su sangre no puede llevar suficiente oxígeno, lo que puede poner la piel azulada ('síndrome del bebé azul'). Sin tratamiento, puede causar la muerte.",
+      "certainty": "strong",
+      "who_studied": "La EPA fijó su límite para el agua potable para proteger contra esta enfermedad, con base en décadas de casos en bebés. El Minnesota Department of Health (departamento de salud de Minnesota) dice que los bebés menores de 6 meses que toman biberón tienen el mayor riesgo.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+      ]
+    },
+    {
+      "statement": "Tomar nitrato por muchos años puede estar relacionado con cáncer de colon, enfermedades de la tiroides y algunos defectos de nacimiento (de la columna y del cerebro), a veces en niveles por debajo del límite legal. Esto todavía no está comprobado.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 hecha por científicos del U.S. National Cancer Institute (instituto nacional del cáncer) y otros, de más de 30 estudios recientes en personas. Los autores dijeron que se necesitan mejores estudios.",
+      "sources": [
+        "PMID:30041450",
+        "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+      ]
+    },
+    {
+      "statement": "Mucho nitrato en un pozo también puede ser una señal de que otras cosas de la superficie, como gérmenes de fosas sépticas o de desechos de animales, pueden llegar al agua.",
+      "certainty": "moderate",
+      "who_studied": "Guía de los CDC para dueños de pozos privados.",
+      "sources": [
+        "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés menores de 6 meses que toman fórmula preparada con agua de pozo. Las personas embarazadas también podrían querer saber sus niveles. Las familias con pozos poco profundos en zonas de cultivo o cerca de sistemas sépticos tienen más probabilidad de tener nitrato alto.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL (nivel máximo de contaminante), obligatorio para los sistemas de agua pública. Algunos laboratorios reportan 'como nitrato' (as nitrate); 10 mg/L como nitrógeno son unos 45 mg/L como nitrato, así que revise cuál usa su reporte.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de nitrito (agua pública)",
+      "value": "1",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL. El nitrito es una forma relacionada con el mismo riesgo para los bebés.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use 10 mg/L como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el nitrato. Hervirla hace que el nitrato quede más concentrado.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Lleve una muestra de su pozo a un análisis rápido de la Texas Well Owner Network (red de dueños de pozos de Texas), organizado por Texas A&M AgriLife. Revisa nitrato, bacterias y sal por unos $15 por muestra. Esté pendiente de las fechas en su condado.",
+      "cost": "unos $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "Haga analizar el nitrato de su pozo al menos una vez al año, y antes de que llegue un bebé a casa o si alguien queda embarazada.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "Si su pozo pasa de 10 mg/L, use agua embotellada para la fórmula del bebé hasta que se arregle el problema.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Para tratar el agua, la ósmosis inversa es el tipo que NSF tiene en su lista como certificado para nitrato. Mantenga las fosas sépticas, los fertilizantes y los corrales de animales lejos del pozo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Análisis de pozos de bajo costo y capacitaciones para dueños de pozos. Teléfono 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "Oficina de Texas A&M AgriLife Extension en su condado",
+      "why": "Pregunte cuándo es el próximo análisis de pozos en su condado.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    },
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas para una prueba completa de nitrato.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Su distrito de conservación de agua subterránea",
+      "why": "Datos y orientación locales sobre pozos.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    }
+  ],
+  "honest_limits": "El nivel de nitrato puede cambiar con las estaciones, la lluvia y los cultivos cercanos, así que una prueba es como una foto de un solo momento. Los datos de la zona no le pueden decir el nivel de su propio pozo. Un análisis rápido (screening) es solo una revisión inicial; si muestra un problema, una prueba en un laboratorio certificado lo puede confirmar.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

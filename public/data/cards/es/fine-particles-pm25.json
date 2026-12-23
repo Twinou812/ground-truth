@@ -1,0 +1,100 @@
+{
+  "id": "fine-particles-pm25",
+  "name": "Partículas finas en el aire (PM2.5)",
+  "category": "air",
+  "what_it_is": "PM2.5 son pedacitos muy pequeños de polvo, hollín y humo que flotan en el aire. Son tan pequeños (unas 30 veces más delgados que un cabello) que pueden llegar a lo profundo de sus pulmones y hasta su sangre.",
+  "where_it_comes_from": "El humo del escape de carros y camiones, las plantas de electricidad, las fábricas, los motores de diésel, la quema de leña o de basura, el humo de incendios forestales y el polvo. El humo de incendios lejanos también puede llegar con el viento.",
+  "health": [
+    {
+      "statement": "Respirar partículas finas por años sí aumenta el riesgo de muerte temprana y de problemas del corazón, como ataques al corazón y derrames cerebrales.",
+      "certainty": "strong",
+      "who_studied": "La evaluación científica de 2019 de la EPA de EE. UU., que analizó miles de estudios en personas, calificó estos efectos como 'causales' (su nivel más alto). Una actualización de la EPA de 2022 con estudios más nuevos dijo que la nueva evidencia apoya esa conclusión.",
+      "sources": [
+        "https://www.swisstph.ch/fileadmin/user_upload/SwissTPH/Institute/Ludok/Aktuelle_Berichte/US_EPA2022_PM_ISA_Supplementto2019.pdf",
+        "https://www.epa.gov/node/271417"
+      ]
+    },
+    {
+      "statement": "Respirar partículas finas por años probablemente daña los pulmones, probablemente aumenta el riesgo de cáncer de pulmón y probablemente afecta el cerebro y los nervios.",
+      "certainty": "moderate",
+      "who_studied": "La misma evaluación científica de 2019 de la EPA calificó los efectos en los pulmones, el cáncer y el sistema nervioso como 'probablemente causales' (su segundo nivel más alto).",
+      "sources": [
+        "https://www.swisstph.ch/fileadmin/user_upload/SwissTPH/Institute/Ludok/Aktuelle_Berichte/US_EPA2022_PM_ISA_Supplementto2019.pdf"
+      ]
+    },
+    {
+      "statement": "Usar en casa un purificador de aire con un buen filtro probablemente baja un poco la presión arterial, unos 2 a 4 puntos en el número de arriba, a corto plazo.",
+      "certainty": "moderate",
+      "who_studied": "Revisiones que combinaron ensayos pequeños en los que las personas usaron un filtro real o uno falso: 10 ensayos con 604 personas (2020) y 17 estudios con unas 880 personas (2023). La mayoría de los ensayos duraron de días a semanas. Una revisión de 2021 calificó la calidad de la evidencia como 'muy baja', así que no sabemos si esto previene los ataques al corazón.",
+      "sources": [
+        "PMID:32475316",
+        "PMID:37421892",
+        "PMID:34058577"
+      ]
+    },
+    {
+      "statement": "Un ventilador de caja con un filtro de calefacción MERV 13 pegado con cinta sí limpia el humo de un cuarto casi tan bien como un purificador de aire pequeño de tienda, a un costo mucho menor, aunque hace más ruido.",
+      "certainty": "strong",
+      "who_studied": "Pruebas de laboratorio de la EPA con humo de incendio falso en un cuarto de prueba, más un estudio de 2026 que probó 10 purificadores de aire en una casa real. Estas pruebas midieron las partículas en el aire, no la salud de las personas.",
+      "sources": [
+        "PMID:36437679",
+        "PMID:42960271",
+        "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con enfermedades del corazón o de los pulmones (como asma o EPOC), las personas con diabetes, los adultos mayores, los niños y las personas de bajos ingresos. Las personas que viven cerca de calles con mucho tráfico o que trabajan al aire libre respiran más de estas partículas.",
+  "limits": [
+    {
+      "label": "Norma nacional de la EPA, promedio anual (aire exterior)",
+      "value": "9.0",
+      "unit": "µg/m³",
+      "note": "Fijada en 2024 (antes era 12.0). Es un promedio de 3 años. Una corte federal de apelaciones la confirmó en junio de 2026. En diciembre de 2026 todavía había apelaciones pendientes ante la Corte Suprema de EE. UU.",
+      "source": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-overview.pdf"
+    },
+    {
+      "label": "Norma nacional de la EPA, 24 horas",
+      "value": "35",
+      "unit": "µg/m³",
+      "note": "No cambió en 2024. Se basa en el percentil 98 de los días, con un promedio de 3 años.",
+      "source": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-overview.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Revise la calidad del aire cada día en AirNow (sitio web o app gratis) y regístrese para recibir alertas gratis de EnviroFlash por correo electrónico. En los días malos, mantenga las ventanas cerradas y haga el ejercicio fuerte adentro.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "Haga un purificador con un ventilador de caja: pegue con cinta un filtro de calefacción MERV 13 de 20 x 20 pulgadas a un ventilador de caja (de 2012 o más nuevo, con la marca UL o ETL). Una cubierta de cartón ayuda. Cambie el filtro cuando se vea sucio, porque un filtro tapado casi no funciona.",
+      "cost": "unos $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    },
+    {
+      "step": "Para limpiar más aire, arme una caja Corsi-Rosenthal: cuatro filtros MERV 13 pegados con cinta en forma de cubo, con un ventilador de caja encima. En pruebas de la EPA limpió cerca de 3.6 veces más aire que un solo filtro en un ventilador.",
+      "cost": "unos $60-120",
+      "source": "PMID:36437679"
+    },
+    {
+      "step": "Si puede, use un purificador de aire HEPA en el cuarto donde duerme, del tamaño adecuado para ese cuarto.",
+      "cost": "varía",
+      "source": "PMID:37421892"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "La calidad del aire de hoy y el pronóstico para su zona, un mapa de incendios y humo, y alertas por correo electrónico.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si tiene una enfermedad del corazón o de los pulmones, pregunte qué hacer en los días de aire malo.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "honest_limits": "Los datos del aire de su zona vienen de monitores o de modelos, muchas veces a millas de distancia. No son una medición del aire de su casa o de su calle. El aire cerca de una autopista con mucho tráfico o de un montón de cosas quemándose puede estar mucho peor que el número de la zona. Los resultados de salud son sobre promedios de largo plazo en muchas personas; no le pueden decir su propio riesgo.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

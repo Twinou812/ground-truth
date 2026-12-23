@@ -1,0 +1,105 @@
+{
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Luisiana.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si su pozo sale positivo para coliformes, el Departamento de Salud de Luisiana (LDH) dice que no tome el agua ni cocine con ella hasta que una nueva prueba salga negativa. Mientras tanto, use agua embotellada u otra fuente de agua segura.",
+      "cost": "gratis",
+      "source": "https://ldh.la.gov/news/francine-well-water"
+    },
+    {
+      "step": "Haga analizar el agua de su pozo para ver si tiene bacterias al menos una vez al año. El LDH también dice que haga la prueba después de un huracán, una inundación o mucha lluvia, y cada vez que cambie el color, el olor o el sabor del agua.",
+      "cost": "varía",
+      "source": "https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/PrvtWtrWllBro_2022.pdf"
+    },
+    {
+      "step": "El LDH analiza el agua de pozo para ver si tiene bacterias por $40 por muestra. Pida un kit estéril en la unidad de salud de su parroquia o en un laboratorio del LDH, o pídalo por internet por $40 más un cargo de $3.50. La muestra se tiene que analizar en menos de 30 horas, y las pruebas se hacen solo de lunes a jueves, así que pregunte primero qué días y a qué horas la reciben.",
+      "cost": "$40",
+      "source": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "step": "Si la prueba sale positiva, desinfecte el pozo con cloro de casa sin aroma (cloración de choque) siguiendo la guía gratis paso a paso del LDH. No tome el agua, no cocine con ella ni haga hielo hasta que una nueva prueba salga limpia. Vuelva a hacer la prueba de 7 a 14 días después. Si sigue saliendo positiva, un contratista de pozos con licencia puede revisar y limpiar el pozo.",
+      "cost": "más o menos lo que cuesta el cloro; más si hay reparaciones",
+      "source": "https://www.ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Documents/ShockChlorination.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Pruebas de pozos privados del LDH (1-888-293-7020)",
+      "why": "Kits para pruebas de bacterias, lugares para entregar la muestra y ayuda con preguntas sobre su pozo.",
+      "url": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "name": "Laboratorio Central del LDH, Baton Rouge (225-219-5207)",
+      "why": "Laboratorio del estado que analiza muestras de pozos para ver si tienen bacterias. El LDH también tiene laboratorios en Amite, Shreveport, Lake Charles y Alexandria.",
+      "url": "https://ldh.la.gov/page/2908"
+    },
+    {
+      "name": "Iniciativa de Pozos Privados del LDH (Private Well Initiative)",
+      "why": "Programa del estado con guías gratis para dueños de pozos. El mismo teléfono: 1-888-293-7020.",
+      "url": "https://ldh.la.gov/PWI"
+    },
+    {
+      "name": "Su departamento de salud local",
+      "why": "Ayuda para entender los resultados y saber qué hacer después.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/coliform-and-e-coli.json); see its reviewer_notes for sources and open issues.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si se encuentra cualquier cantidad de coliformes totales, no use el agua hasta que el pozo se desinfecte y una nueva prueba salga limpia.",
+      "source": "https://ldh.la.gov/news/francine-well-water"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ]
+}

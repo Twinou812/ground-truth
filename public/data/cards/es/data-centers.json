@@ -1,0 +1,123 @@
+{
+  "id": "data-centers",
+  "name": "Centros de datos",
+  "category": "industry",
+  "what_it_is": "Un centro de datos es un edificio grande lleno de computadoras que hacen funcionar sitios web, aplicaciones e inteligencia artificial (IA). Los grandes usan tanta electricidad como una ciudad pequeña y necesitan enfriarse día y noche.",
+  "where_it_comes_from": "Texas se ha vuelto uno de los lugares del país donde más se construyen, por el terreno, la electricidad y las rebajas de impuestos del estado. ERCOT, el operador de la red eléctrica de Texas, en su informe de diciembre de 2026, contó 429 instalaciones de centros de datos planeadas que estaban pidiendo electricidad de la red.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, WHO) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. El informe de ERCOT de 2026 encontró que más o menos la mitad de la capacidad de generación planeada en los sitios es para electricidad de respaldo. No se encontró ningún estudio de vecinos de centros de datos en Texas.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la WHO (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: la encuesta de ERCOT de 2026 encontró que solo el 22% de las instalaciones planeadas habían hecho un estudio de ruido. No se encontraron estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "El uso de agua planeado por los centros de datos es pequeño a nivel estatal, pero no sabemos el efecto en el suministro de agua de un pueblo en particular, porque muchos datos faltan o son privados.",
+      "certainty": "unknown",
+      "who_studied": "Reportes de los propios desarrolladores a ERCOT (2026): unos 4.4 mil millones de galones al año planeados, cerca del 0.1% del uso de agua de Texas en 2024, sobre todo en nueve sitios, y cerca de una cuarta parte de las instalaciones no reportaron. Las encuestas de agua del estado recibieron respuesta de solo cerca de un tercio de los centros de datos en 2024 y del 17% en 2025.",
+      "sources": [
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+        "https://www.texastribune.org/2026/06/23/texas-data-centers-puc-water-survey/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. El informe de ERCOT de 2026 no hizo cálculos sobre las facturas.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Los constructores esperan muchos empleos de construcción pero muchos menos empleos duraderos, y el estado deja de cobrar más de $1 mil millones al año por rebajas del impuesto sobre las ventas, mientras gana una gran base nueva de impuestos a la propiedad.",
+      "certainty": "contested",
+      "who_studied": "Reportes de los propios desarrolladores a ERCOT (cerca de 598,000 empleos de construcción en el momento más alto vs. cerca de 74,000 empleos permanentes, planes a nivel estatal, sin verificar); un documento de trabajo del Rice University Baker Institute (octubre de 2026, todavía sin revisión) que usa datos del Comptroller (contralor del estado) y de tasación de propiedades.",
+      "sources": [
+        "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+        "https://www.bakerinstitute.org/research/how-data-center-boom-affects-texas-tax-base"
+      ]
+    }
+  ],
+  "most_at_risk": "No se sabe en cuanto a la salud. Las personas con más probabilidad de notar efectos son los vecinos más cercanos (ruido, luces, tráfico, pruebas de generadores), las zonas rurales que dependen de la misma agua subterránea y las comunidades donde los acuerdos de impuestos o los costos de las líneas eléctricas se deciden con poco aviso al público.",
+  "limits": [
+    {
+      "label": "Tamaño de 'carga grande' en Texas según la ley SB 6 (2025)",
+      "value": "75",
+      "unit": "megawatts or more",
+      "note": "Las cargas grandes deben informar a su compañía de electricidad sobre sus generadores de respaldo, y ERCOT puede ordenarles que pasen a electricidad de respaldo o que reduzcan su uso en emergencias de la red.",
+      "source": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00006H.HTM"
+    },
+    {
+      "label": "Centros de datos que deben reportar su uso mensual de agua a la Texas Water Development Board (la junta de agua de Texas)",
+      "value": "10 million",
+      "unit": "gallons per year or more",
+      "note": "Usted puede pedir estos datos con una solicitud de información pública.",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Revise las agendas de su concejo municipal, la corte de comisionados del condado, la junta escolar y el distrito de tasación (appraisal district). La zonificación, la venta de terrenos y las rebajas de impuestos deben votarse en reuniones abiertas al público. Vaya, o envíe un comentario por escrito.",
+      "cost": "gratis",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "step": "Pida a la Texas Water Development Board el uso mensual de agua de un centro de datos con una solicitud de información pública (cubre los sitios que usan 10 millones de galones al año o más). También pregunte a su compañía de agua o a su distrito de agua subterránea.",
+      "cost": "gratis",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "step": "Busque en los registros en línea de TCEQ (la agencia ambiental de Texas) los permisos de aire del sitio y los permisos pendientes. Ojo: los generadores de respaldo de diésel se pueden permitir con un 'permiso por regla' (permit by rule) sin comentarios del público y a veces sin registro, así que puede que no los encuentre.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/permitting/air/permitbyrule/subchapter-w/portable_power.html"
+    },
+    {
+      "step": "Si los generadores, el ruido, el polvo o el humo le molestan, lleve un registro (fecha, hora, lo que vio u oyó) y ponga una queja con TCEQ (888-777-3186) o con su ciudad.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/downloads/publications/gi/environmental-complaint-gi-278.pdf"
+    },
+    {
+      "step": "Averigüe quién es el dueño del terreno en el distrito de tasación de su condado y con el secretario del condado (county clerk); los proyectos muchas veces usan nombres de empresas fantasma.",
+      "cost": "gratis",
+      "source": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Water Development Board",
+      "why": "Uso mensual de agua de los centros de datos que usan 10 millones de galones o más al año (con una solicitud de información pública).",
+      "url": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    },
+    {
+      "name": "TCEQ",
+      "why": "Permisos de aire, derechos de agua, permisos de aguas residuales y quejas.",
+      "url": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "name": "ERCOT",
+      "why": "Datos estatales y por condado sobre las solicitudes de electricidad (no de proyectos individuales).",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+    },
+    {
+      "name": "Su concejo municipal, la corte de comisionados del condado y el distrito de tasación",
+      "why": "Aquí se deciden la zonificación, la venta de terrenos y las rebajas de impuestos.",
+      "url": "https://www.texastribune.org/2026/08/11/texas-data-centers-how-to-find-information/"
+    }
+  ],
+  "honest_limits": "Mucho de lo que pasa con los centros de datos en Texas no es público. ERCOT mantiene en privado el uso de electricidad de cada proyecto. Las compañías de agua pueden no dar a conocer el uso de agua de un cliente. Los desarrolladores pueden usar empresas fantasma, los funcionarios pueden firmar acuerdos de confidencialidad, y puede que los generadores de respaldo no tengan un expediente de permiso público. Los números de ERCOT de 2026 son los planes de los propios desarrolladores, no mediciones. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es una señal de daño ni de seguridad. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

@@ -1,0 +1,48 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Look up a nearby facility in EPA's ECHO by city, zip code or name. Its Detailed Facility Report shows inspections, violations, enforcement actions, permits and TRI releases for the last 5 to 10 years.",
+      "cost": "free",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "If you smell odors, see smoke, dust, or spills, write down the date, time, wind direction and what you notice. Take photos or video from your own property or a public place. An odor log helps an investigator.",
+      "cost": "free",
+      "source": "https://deq.louisiana.gov/page/complaint-procedures"
+    },
+    {
+      "step": "File a complaint with the Louisiana Department of Environmental Quality (LDEQ). Use LDEQ's online citizen complaint form, or call LDEQ at 225-219-3640 or 888-763-5424. Phones are answered Monday to Friday, 8 AM to 4:30 PM. After hours, leave a voicemail. Tell them the exact place, and the company if you know it.",
+      "cost": "free",
+      "source": "https://deq.louisiana.gov/page/complaint-procedures"
+    },
+    {
+      "step": "The online form asks for your name, phone and email. To complain without giving your name, call 225-219-3640 instead. On the online form, you can ask for a follow-up on what the inspector found. Write down the day you filed.",
+      "cost": "free",
+      "source": "https://internet.deq.louisiana.gov/portal/ONLINESERVICES/FORMS/FILE-A-CITIZEN-COMPLAINT"
+    },
+    {
+      "step": "If there is a fire, an explosion or someone is hurt, call 911 first.",
+      "cost": "free",
+      "source": "https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "LDEQ environmental complaints (225-219-3640)",
+      "why": "Report odors, smoke, spills or suspected violations in Louisiana. Weekdays 8 AM to 4:30 PM, or file online any time.",
+      "url": "https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "See a facility's inspections, violations and enforcement record.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "EPA Toxics Release Inventory program",
+      "why": "Explains what TRI numbers mean and don't mean.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Louisiana overlay written 2026-12-23. Replaces what_you_can_do and who_to_call only (the other fields have no Texas wording). Facts used and where verified: 1) LDEQ 'File a Complaint / Report an Incident' page lists the online 'File an Environmental Citizen Complaint' form (https://internet.deq.louisiana.gov/portal/ONLINESERVICES/FORMS/FILE-A-CITIZEN-COMPLAINT), a 24-hour Radiation Emergency Hotline 225-765-0160 (radiological only, not put on card), and 1-866-896-LDEQ in the footer: https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident. 2) LDEQ Complaint Procedures page: complaints to SPOC by phone '225-219-3640 or 888-763-5424', hours 8:00 AM to 4:30 PM Monday to Friday; complainants must be specific about location and the entities involved: https://deq.louisiana.gov/page/complaint-procedures. 3) Citizen complaint form: 'Do Not Use This Form For Anonymous Complaints. To submit an anonymous complaint, please call the Single Point of Contact (SPOC) at 225-219-3640'; name, phone and email are starred; a Yes/No field 'I request a follow-up on inspector findings'; no tracking number is mentioned: same form URL. 4) SPOC page: lines manned M-F 8:00 AM to 4:30 PM; 'If calls are made after hours, leave a voice mail'; for emergency incident notification facilities must call the Louisiana State Police Hazmat Hotline 225-925-6595 (that line is framed for facilities reporting releases, so it was NOT put on the card; reviewer may want to add it): https://www.deq.louisiana.gov/emergency-radiation/single-point-of-contact. 5) 1-866-896-LDEQ is listed as 'Customer Service', M-F 8 to 4:30, on https://www.deq.louisiana.gov/contact-us; not used as the complaint number because LDEQ's pages point complaints to SPOC. Not verified / gaps: LDEQ has no 24-hour line for ordinary (non-radiation) complaints that I could find; no complaint tracking number or online status lookup was found for citizen complaints (EDMS public records search exists but its page could not be fetched, robots blocked). The '911 first' line is general safety wording, not an LDEQ statement; its source is the LDEQ complaint page, which tells callers to call a hotline at once for radiological emergencies. Odor-log step text kept from Texas; LDEQ's procedures page supports giving specific location and details but does not mention wind direction or photos."
+}

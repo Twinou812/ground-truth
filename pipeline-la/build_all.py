@@ -1,0 +1,18 @@
+"""Run every Louisiana pipeline step in order: .venv/bin/python pipeline-la/build_all.py
+Ends with pipeline/check_violations.py LA; a non-zero exit from it (or any step) stops the build with a non-zero exit."""
+import subprocess, sys, time
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import geography, water, wells, facilities, hazards, export_site, extras, publish, checks
+
+for step in (geography, water, wells, facilities, hazards, export_site, extras, publish, checks):
+    t = time.time()
+    print(f"== {step.__name__}", flush=True)
+    step.main()
+    print(f"   {time.time() - t:.0f}s", flush=True)
+
+print("== check_violations", flush=True)
+rc = subprocess.run([sys.executable, "-I", str(HERE.parent / "pipeline" / "check_violations.py"), "LA"]).returncode
+if rc:
+    sys.exit(f"check_violations failed for LA (exit {rc}): site-data/LA/site must not be published")

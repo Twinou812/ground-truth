@@ -1,0 +1,87 @@
+{
+  "id": "toxic-release-facilities",
+  "name": "Factories that report toxic chemical releases (TRI)",
+  "category": "industry",
+  "what_it_is": "The Toxics Release Inventory (TRI) is a public EPA list of how much of certain toxic chemicals some factories and plants say they released into the air, water or land each year. It covers over 800 chemicals and chemical groups.",
+  "where_it_comes_from": "Facilities in certain industries (like chemical plants, refineries, power plants and metal plants) with 10 or more full-time workers must report if they use more than set amounts of a listed chemical. The numbers are mostly the companies' own yearly estimates.",
+  "health": [
+    {
+      "statement": "A big release number does not by itself mean you are breathing or drinking that chemical. Whether people are harmed depends on how toxic it is, where it goes after release, and how much reaches people.",
+      "certainty": "strong",
+      "who_studied": "EPA's own guidance on how to read TRI data.",
+      "sources": [
+        "https://epa.gov/toxics-release-inventory-tri-program/tri-and-estimating-potential-risk",
+        "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+      ]
+    },
+    {
+      "statement": "Living within about 3 miles (5 km) of a refinery or chemical plant may raise the risk of leukemia. For rarer blood cancers, we don't know.",
+      "certainty": "low",
+      "who_studied": "A 2020 review that pooled 16 studies covering about 187,000 people living near petrochemical plants in several countries. It found about 30% higher leukemia risk than in areas without such plants. These studies compare places, not each person's actual exposure.",
+      "sources": [
+        "PMID:32430062"
+      ]
+    },
+    {
+      "statement": "Living near polluted industrial sites may be linked to low birth weight and birth defects, but the studies have gaps and can't prove cause.",
+      "certainty": "low",
+      "who_studied": "A 2017 review of 41 studies in wealthy countries of people living near industrial plants, landfills and hazardous waste sites. It found no clear rise in infant deaths.",
+      "sources": [
+        "PMID:28558782"
+      ]
+    }
+  ],
+  "most_at_risk": "People who live right next to the fence line of large plants, pregnant women, young children, and people with lung or heart disease. Workers inside plants usually have higher exposures than neighbors.",
+  "limits": [
+    {
+      "label": "Who must report to TRI",
+      "value": "10",
+      "unit": "full-time workers or more",
+      "note": "Only certain industries, and only above yearly chemical amount thresholds. Smaller shops, cars and trucks, and household products are not counted.",
+      "source": "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up a nearby facility in EPA's ECHO by city, zip code or name. Its Detailed Facility Report shows inspections, violations, enforcement actions, permits and TRI releases for the last 5 to 10 years.",
+      "cost": "free",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "If you smell odors, see smoke, dust, or spills, write down the date, time, wind direction and what you notice. Take photos or video from your own property or a public place. An odor log helps an investigator.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "step": "File a complaint with the Texas Commission on Environmental Quality (TCEQ): online form, email complaint@tceq.texas.gov, or call 888-777-3186. They take complaints 24 hours a day. You can file without giving your name, but then TCEQ may not be able to tell you what it found.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/downloads/publications/gi/environmental-complaint-gi-278.pdf"
+    },
+    {
+      "step": "Save your complaint number and the investigator's name, and track your complaint on TCEQ's website.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "TCEQ environmental complaints (888-777-3186)",
+      "why": "Report odors, smoke, spills or suspected violations in Texas, 24/7.",
+      "url": "https://www.tceq.texas.gov/compliance/complaints/index.html"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "See a facility's inspections, violations and enforcement record.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "EPA Toxics Release Inventory program",
+      "why": "Explains what TRI numbers mean and don't mean.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "TRI numbers are yearly estimates the companies report themselves. They don't show when releases happened, they aren't air or water measurements, and they don't tell you what reached your home. Many releases are allowed under permits. Distance alone doesn't mean harm. TRI also leaves out small businesses, traffic and many chemicals, so a place with no TRI facilities can still have pollution.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Phone 888-777-3186 and email complaint@tceq.texas.gov are from TCEQ publication GI-278 (fetched copy dated Nov 2026); the main complaints webpage itself didn't list a phone and directs to the Regional Directory. Confirm the number is still current. 2) TCEQ may ask a complainant who submits their own evidence to sign an affidavit or testify; the complaints page wording suggested a notarized affidavit for citizen-collected-evidence complaints. Not put on the card; reviewer may want to add a plain note. 3) TCEQ says drone footage won't be considered; not included. 4) The petrochemical leukemia review is mostly non-U.S. ecological/cohort studies of fenceline communities; kept as 'low' certainty. 5) Health statements are general because TRI covers 800+ chemicals; the app should not imply any specific chemical risk from a TRI listing alone. || 2026-12-23 science review: Verified TCEQ complaints page (24 hours, complaint@tceq.texas.gov), GI-278 (888-777-3186; the copy is Rev. 11/21, not Nov 2026), PMIDs 32430062 and 28558782. Anonymity line now follows GI-278: anonymous complaints are allowed but TCEQ may not be able to report back."
+}

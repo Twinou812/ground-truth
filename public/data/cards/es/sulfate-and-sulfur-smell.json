@@ -1,0 +1,116 @@
+{
+  "id": "sulfate-and-sulfur-smell",
+  "name": "Sulfato y olor a azufre (huevo podrido)",
+  "category": "well",
+  "what_it_is": "Son dos cosas relacionadas. El sulfuro de hidrógeno es un gas que hace que el agua huela a huevo podrido. El sulfato es una sal mineral natural en el agua que no se puede oler, pero en niveles altos puede hacer que el agua sepa salada o amarga.",
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente.",
+  "health": [
+    {
+      "statement": "El olor a huevo podrido normalmente no es un riesgo para la salud en los niveles que hay en el agua de pozo. Más que nada afecta el sabor y el olor, y la gente lo puede notar en niveles muy bajos.",
+      "certainty": "moderate",
+      "who_studied": "Guías de Penn State Extension y del Minnesota Department of Health (departamento de salud de Minnesota) para dueños de pozos. No hay un límite federal de salud para el sulfuro de hidrógeno en el agua potable.",
+      "sources": [
+        "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells",
+        "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+      ]
+    },
+    {
+      "statement": "En raras ocasiones, el olor puede venir del drenaje (aguas negras) o de otra contaminación. Por eso, a un pozo que huele mal también se le deben hacer pruebas de bacterias coliformes y de nitrato.",
+      "certainty": "moderate",
+      "who_studied": "Guía del Minnesota Department of Health para dueños de pozos.",
+      "sources": [
+        "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+      ]
+    },
+    {
+      "statement": "El agua con mucho sulfato (más de unos 500 mg/L) puede tener un efecto laxante y causar heces sueltas, sobre todo en personas que acaban de empezar a tomar esa agua. La mayoría de los adultos se acostumbran en más o menos una semana.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de la EPA sobre la investigación del sulfato, que incluye un número pequeño de estudios y reportes en personas, y un panel de expertos convocado por la EPA y los CDC.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf",
+        "PMID:10983999"
+      ]
+    },
+    {
+      "statement": "Los bebés que toman fórmula preparada con agua con mucho sulfato pueden tener más probabilidad de tener diarrea, pero la evidencia es débil. Un estudio de 274 familias de Dakota del Sur no encontró una relación clara en los niveles que midió, y la revisión de un científico de los CDC dijo que no se sabe a qué nivel causa daño.",
+      "certainty": "low",
+      "who_studied": "Un estudio de los CDC de 274 madres y sus bebés en condados de Dakota del Sur con mucho sulfato, y una revisión de la investigación hecha por los CDC.",
+      "sources": [
+        "PMID:9891115",
+        "PMID:10983999",
+        "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y los visitantes o nuevos residentes que no están acostumbrados al agua con mucho sulfato. El gas de sulfuro de hidrógeno se puede acumular en espacios cerrados como los fosos y las casetas de pozo, así que solo personas capacitadas deben entrar en ellos.",
+  "limits": [
+    {
+      "label": "Nivel secundario de la EPA para el sulfato",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secundario (guía para el sabor), no es obligatorio y no es un límite de salud.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel de aviso de salud sugerido para el sulfato",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Sugerido en 2003 por un panel de expertos de la EPA y los CDC para prevenir la diarrea en los bebés. No es un límite legal.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Sulfuro de hidrógeno",
+      "value": "none",
+      "unit": "",
+      "note": "No hay una norma federal para el agua potable. La guía de olor de la EPA (3 en el número de umbral de olor) cubre el olor a huevo podrido y otros olores.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, abra la llave del agua fría y luego la del agua caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Haga analizar el agua del pozo para ver si tiene bacterias coliformes y nitrato, para descartar aguas negras. Un análisis rápido de la Texas Well Owner Network (red de dueños de pozos de Texas) revisa las dos cosas por unos $15.",
+      "cost": "unos $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "Si el sulfato está alto, use agua embotellada para preparar la fórmula del bebé.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Análisis de bajo costo para bacterias, nitrato y sal; teléfono 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas que analice sulfato y sulfuro de hidrógeno.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Guía de TCEQ para desinfectar un pozo privado (GI-432)",
+      "why": "Paso a paso para la cloración de choque, o cuándo llamar a un perforador de pozos con licencia.",
+      "url": "https://www.tceq.texas.gov/goto/gi-432"
+    },
+    {
+      "name": "Oficina de Texas A&M AgriLife Extension en su condado",
+      "why": "Ayuda local con las opciones de tratamiento.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "El olor es una pista, no una prueba. Un pozo puede oler bien y aun así tener gérmenes u otros problemas, y un pozo que huele mal puede ser seguro. El sulfuro de hidrógeno se escapa del agua rápido, así que una muestra para el laboratorio se tiene que manejar de forma especial; pregunte al laboratorio cómo hacerlo.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

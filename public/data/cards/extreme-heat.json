@@ -1,0 +1,104 @@
+{
+  "id": "extreme-heat",
+  "name": "Extreme heat",
+  "category": "climate",
+  "what_it_is": "Extreme heat means days that are much hotter than normal for your area, often with high humidity and warm nights. When your body can't cool itself by sweating, you can get sick fast.",
+  "where_it_comes_from": "Hot weather and heat waves, made worse in places with lots of pavement and few trees, in homes without working air conditioning, and in upstairs rooms or mobile homes that trap heat.",
+  "health": [
+    {
+      "statement": "Heat stroke is a medical emergency. Signs are a body temperature of 103°F or higher, hot red skin, a fast strong pulse, confusion, or passing out.",
+      "certainty": "strong",
+      "who_studied": "CDC public health guidance on heat-related illness.",
+      "sources": [
+        "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+      ]
+    },
+    {
+      "statement": "During heat waves, people who are bedbound, can't care for themselves, rarely leave home, or have mental illness, heart disease or lung disease are much more likely to die. Working air conditioning at home, time in cool places, and regular contact with others are linked to much lower risk.",
+      "certainty": "moderate",
+      "who_studied": "A 2007 review that pooled 6 case-control studies of 1,065 heat-wave deaths. Air conditioning at home was linked to about 77% lower odds of death. These are observational studies, not trials.",
+      "sources": [
+        "PMID:17698676"
+      ]
+    },
+    {
+      "statement": "Experts disagree about electric fans in very hot weather. One modeling study says fans don't make heat stress worse for healthy older adults up to about 100°F (38°C), or about 98°F (37°C) for older adults on some medicines. A 2024 review says fans don't cool the body enough above 95°F (35°C), especially for people 65 and older, who sweat less. To be safe, older adults should not rely on a fan alone when it's over 95°F.",
+      "certainty": "contested",
+      "who_studied": "A 2021 computer model of heat stress for young adults, older adults and older adults on certain medicines, using 13 years of weather from 108 cities; and a 2024 expert review of the lab studies behind newer fan advice.",
+      "sources": [
+        "PMID:34119011",
+        "PMID:38580427"
+      ]
+    }
+  ],
+  "most_at_risk": "Adults 65 and older, babies and young children, pregnant people, people with long-term health conditions (such as heart, lung or mental health conditions), outdoor workers, people who exercise in the heat, people living alone, and anyone without working air conditioning.",
+  "limits": [
+    {
+      "label": "Heat stroke body temperature",
+      "value": "103",
+      "unit": "°F or higher",
+      "note": "With confusion or passing out, call 911.",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "label": "Point above which fans alone may not help older adults",
+      "value": "95",
+      "unit": "°F (35°C) air temperature",
+      "note": "Contested. Cautious line from a 2024 review; a 2021 modeling study puts it higher.",
+      "source": "PMID:38580427"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Know the danger signs. Call 911 for heat stroke: 103°F+ temperature, hot red skin, confusion or passing out. Move the person somewhere cool, cool them with wet cloths or a cool bath, and give them nothing to drink. For heat exhaustion (heavy sweating, cool clammy skin, cramps, dizziness), move somewhere cool and sip water; get medical help if vomiting, getting worse, or lasting over an hour.",
+      "cost": "free",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Check on older neighbors and relatives at least once a day during heat waves. Staying in contact is linked to lower risk of dying.",
+      "cost": "free",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "Find a cooling center: call 2-1-1 or search 'Extreme Heat Cooling Centers' on Texas 2-1-1. Libraries and malls also help. Even a few hours in a cool place counts.",
+      "cost": "free",
+      "source": "https://nchh.org/information-and-evidence/learn-about-healthy-housing/emergencies/extreme-heat/cooling-centers-by-state/"
+    },
+    {
+      "step": "Texas electric utilities covered by state rules can't cut off your power for nonpayment on a day when there's a heat advisory for any county in their area, or in the 2 days after one. City-owned utilities and electric co-ops may follow their own rules, so ask yours. Know this if you get a shutoff notice in summer.",
+      "cost": "free",
+      "source": "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-29"
+    },
+    {
+      "step": "Get help with power bills so you can run the A/C: Texas's CEAP program (paid for by federal LIHEAP) works through local agencies in every county. Use TDHCA's 'Help for Texans' search, choose Utility Bill Payment Help, and enter your city or county. Funds can run out, so apply early.",
+      "cost": "free",
+      "source": "https://tdhca.texas.gov/help-for-texans"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Signs of heat stroke: confusion, passing out, very high body temperature.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "Texas 2-1-1",
+      "why": "Cooling centers and local help with bills.",
+      "url": "https://tdhca.texas.gov/help-for-texans"
+    },
+    {
+      "name": "TDHCA Comprehensive Energy Assistance Program (CEAP)",
+      "why": "Help paying electric bills for lower-income households.",
+      "url": "https://tdhca.texas.gov/comprehensive-energy-assistance-program-ceap"
+    },
+    {
+      "name": "National Weather Service HeatRisk",
+      "why": "7-day forecast of how risky the heat is where you live.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/overview.html"
+    }
+  ],
+  "honest_limits": "Heat forecasts are for your area, not the inside of your home. A home without air conditioning, an upstairs room or a mobile home can be much hotter than the outdoor reading. This card can't tell you your own risk; that depends on your health and medicines, so ask your doctor or pharmacist if any of your medicines make heat more dangerous.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Fan guidance is genuinely contested (Morris 2021, PMID:34119011, vs Meade 2024, PMID:38580427). Card takes the cautious line for older adults above 95°F (35°C). Check whether CDC or WHO has updated fan advice in 2025-26. 2) 16 TAC §25.29(i) heat-advisory disconnection ban applies to utilities under PUCT jurisdiction in that chapter (retail electric providers/TDUs); many electric co-ops and city-owned utilities (e.g., Austin Energy, CPS Energy) may set their own rules. Verify which Texans are covered and consider adding 'ask your utility' wording. Text was read from Cornell LII copy; confirm against PUCT's current Chapter 25. 3) CEAP income limits not stated on the TDHCA page fetched; check the CA Income Guidelines page. Also confirm LIHEAP funding status for FY2027. 4) The Texas 2-1-1 cooling-center tip comes from NCHH's state list, not from 211texas.org directly. 5) The 77% lower odds figure is from OR 0.23 for working home air conditioning in Bouchama 2007. 6) 'Pregnant people' wording follows CDC's risk-factors page (https://www.cdc.gov/heat-health/risk-factors/index.html). || 2026-12-23 science review: Verified CDC heat illness PDF, 16 TAC §25.29(i) (Cornell LII copy), PMIDs 17698676, 34119011, 38580427. Fixed the fan statement: Morris 2021 modeled when fans would NOT worsen heat stress (healthy older adults <38°C/100°F; older adults on anticholinergic medicines <37°C/98.6°F), not that fans 'help most people'. Added 'city-owned utilities and co-ops may follow their own rules' to the shutoff step pending confirmation of §25.29 scope."
+}

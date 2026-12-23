@@ -1,0 +1,117 @@
+{
+  "id": "arsenic",
+  "name": "Arsenic",
+  "category": "well",
+  "what_it_is": "Arsenic is a natural element found in some rocks and soil. In water it has no color, smell or taste, so you need a lab test to know.",
+  "where_it_comes_from": "In Texas, most arsenic in groundwater comes from natural rock, such as old volcanic ash buried in some aquifers. Levels are highest in the southern Gulf Coast, the southern High Plains (Ogallala), and parts of the Trinity aquifer in Central Texas around Waco and nearby counties.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Years of high arsenic does cause skin changes, like dark patches and hard, wart-like bumps on the palms, soles and body.",
+      "certainty": "strong",
+      "who_studied": "ATSDR's review of studies of people with long-term exposure.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Arsenic in water likely raises the risk of heart and blood vessel disease, and this may start below the 10 ppb legal limit.",
+      "certainty": "moderate",
+      "who_studied": "A review that combined 12 studies of about 409,000 people in several countries; risk went up as arsenic went up. A second review looked only at levels under 10 ppb and also found more heart disease, but the low-level evidence is thinner.",
+      "sources": [
+        "PMID:29040626",
+        "PMID:32272785"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether low levels (under about 100-150 ppb) raise cancer risk. Some reviews found no clear rise in bladder or lung cancer at these levels; health agencies still treat any arsenic as a cancer risk.",
+      "certainty": "contested",
+      "who_studied": "Reviews that combined 5 to 9 studies each of bladder and lung cancer at lower arsenic levels. One of them was written by scientists at a consulting firm; we did not check who paid for either review.",
+      "sources": [
+        "PMID:31384239",
+        "PMID:24462659",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "There is some evidence that arsenic exposure in early childhood may be linked to lower IQ, but this isn't settled.",
+      "certainty": "low",
+      "who_studied": "ATSDR's summary of human studies, which it calls 'some evidence.'",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated private well water for many years in areas with high arsenic. A 2024 University of Texas study estimated about 81,000 Texans drink from home wells above the legal limit. Pregnant people and young children may be more sensitive.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If you use a well, get it tested for arsenic at a lab accredited by TCEQ. Note: the low-cost AgriLife well screenings test bacteria, nitrate and salt, not arsenic, so ask a lab for arsenic separately.",
+      "cost": "varies",
+      "source": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "step": "Ask your local groundwater conservation district or the Texas Water Development Board whether wells near you have had high arsenic. TWDB samples some private wells for arsenic as part of state monitoring.",
+      "cost": "free",
+      "source": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "step": "If your well is high, use a different water source for drinking and cooking (like bottled water) until you can treat it, since the main risk comes from swallowing arsenic over time.",
+      "cost": "varies",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "For treatment at one tap, look for a reverse osmosis system or filter certified for arsenic. NSF lists certified products for arsenic (the 'pentavalent' form) at levels up to 50 ppb. Retest after installing.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab that tests well water for arsenic.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Your groundwater conservation district",
+      "why": "Local well data and advice. Find yours on TWDB's district map or the TAGD index.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    },
+    {
+      "name": "Texas Water Development Board, groundwater monitoring",
+      "why": "State sampling of wells, including arsenic. Call 512-475-3302 (number from TWDB's well testing guide).",
+      "url": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "name": "Texas A&M AgriLife Extension county office",
+      "why": "Local help on well care and treatment choices.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock layer it draws from. Area maps show risk, not your water. Only a test of your own well tells you.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) The 81,000 domestic-well figure and the regional pattern come from the UT Bureau of Economic Geology 2024 updated arsenic assessment for TCEQ (https://www.beg.utexas.edu/files/content/beg/research/water/2024%20Updated%20Assessment%20of%20Arsenic%20in%20Groundwater%20and%20Public%20Water.pdf); the report says the Trinity estimate north of McLennan County may be high. It did not mention Williamson or Bell counties for arsenic specifically. 2) The low-level cancer reviews (Boffetta & Borron 2019; Tsuji et al. 2014) come from authors with industry/consulting affiliations (Exponent); funding was not checked. Keep the 'contested' label and consider adding an independent review. 3) TWDB phone 512-475-3302 is from an older TWDB PDF; verify it's current. 4) The NSF guide lists arsenic products only for 'pentavalent' arsenic at <=50 ppb; trivalent arsenic may need pre-oxidation. Consider asking a water treatment expert to review the treatment step. 5) 'Use another source for drinking and cooking' is a common agency recommendation but is reasoned here from ATSDR's ingestion-based cancer statement; consider adding an explicit agency source. || 2026-12-23 science review: Verified ATSDR ToxFAQ, EPA NPDWR (0.010 mg/L), PMIDs 29040626, 32272785, 31384239, 24462659. Corrected the funding line: PubMed lists only Tsuji et al. 2014 at Exponent; Boffetta & Borron 2019 list Mount Sinai affiliations. Card now says 'one of them' (was 'several'). The UT BEG 81,000 figure was not rechecked."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "sulfate-and-sulfur-smell",
+  "name": "Sulfate and sulfur (rotten egg) smell",
+  "category": "well",
+  "what_it_is": "Two related things. Hydrogen sulfide is a gas that makes water smell like rotten eggs. Sulfate is a natural mineral salt in the water that you can't smell, but at high levels it can taste salty or bitter.",
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells.",
+  "health": [
+    {
+      "statement": "The rotten egg smell usually is not a health risk at the levels found in well water. It mostly affects taste and smell, and people can notice it at very low levels.",
+      "certainty": "moderate",
+      "who_studied": "Guidance from Penn State Extension and the Minnesota Department of Health for well owners. There is no federal drinking water health limit for hydrogen sulfide.",
+      "sources": [
+        "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells",
+        "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+      ]
+    },
+    {
+      "statement": "Rarely, the smell may come from sewage or other pollution. That's why a smelly well should also be tested for coliform bacteria and nitrate.",
+      "certainty": "moderate",
+      "who_studied": "Minnesota Department of Health guidance for well owners.",
+      "sources": [
+        "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+      ]
+    },
+    {
+      "statement": "Water high in sulfate (above about 500 mg/L) can have a laxative effect and cause loose stools, mostly in people who just switched to that water. Most adults get used to it in about a week.",
+      "certainty": "moderate",
+      "who_studied": "An EPA review of sulfate research, including a small number of human studies and reports, and a panel of experts convened by EPA and CDC.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf",
+        "PMID:10983999"
+      ]
+    },
+    {
+      "statement": "Babies on formula mixed with high-sulfate water may be more likely to get diarrhea, but the evidence is thin. One study of 274 South Dakota families found no clear link at the levels it measured, and a CDC scientist's review said the level that causes harm isn't known.",
+      "certainty": "low",
+      "who_studied": "A CDC study of 274 mothers and their babies in South Dakota counties with high sulfate, and a CDC review of the research.",
+      "sources": [
+        "PMID:9891115",
+        "PMID:10983999",
+        "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies on formula mixed with well water, and visitors or new residents not used to high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Find where the smell comes from. After a few hours away, run the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause, and a plumber can swap its anode rod.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Get the well tested for coliform bacteria and nitrate to rule out sewage. A Texas Well Owner Network screening does both for about $15.",
+      "cost": "about $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "If sulfate is high, use bottled water to mix baby formula.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself: an activated carbon filter can work for low levels (under about 1 mg/L); higher levels need other treatment, like oxidizing filters or chlorination. Shock chlorinating the well can help, but the smell often comes back.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Low-cost screenings for bacteria, nitrate and salt; phone 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab that tests sulfate and hydrogen sulfide.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "TCEQ guide to disinfecting a private well (GI-432)",
+      "why": "Step-by-step shock chlorination, or when to call a licensed water well driller.",
+      "url": "https://www.tceq.texas.gov/goto/gi-432"
+    },
+    {
+      "name": "Texas A&M AgriLife Extension county office",
+      "why": "Local help with treatment choices.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "Smell is a clue, not a test. A well can smell fine and still have germs or other problems, and a smelly well can be safe. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) The brief said sulfate above 250 mg/L can have a laxative effect; the sources retrieved put the laxative concern at about 500 mg/L and call 250 mg/L a taste guideline. The card follows the sources. 2) The brief said infants are the main concern; the evidence on infants is weak (CDC South Dakota study found no significant link; EPA's 500 mg/L HRL is aimed at infants and says formula-fed infants are a sensitive group). The card labels the infant statement 'low' certainty. 3) EPA sulfate report (support_cc1_sulfate_dwreport.pdf) is a 2003-era Contaminant Candidate List regulatory determination support document; confirm the 500 mg/L advisory is still current EPA guidance. 4) Hydrogen sulfide 'not a health risk' statement is from extension/state health guidance, not peer-reviewed studies; no PubMed study on drinking water H2S health effects was retrieved. 5) No Texas-specific sulfate data were retrieved (the LCRA test list in TWDB's guide includes sulfate). 6) The 'rarely sewage' statement is Minnesota Dept. of Health's wording. || 2026-12-23 science review: Verified EPA 2003 sulfate support document (EPA-815-R-03-16: >500 mg/L laxative effect; HA suggested above 500 mg/L to prevent infant osmotic diarrhea; acclimation in about 7-10 days), EPA secondary (250 mg/L, 3 TON), MN hydrogen sulfide page, Penn State page, PMIDs 10983999 and 9891115. Relabeled the 500 mg/L row: the document calls it a suggested health advisory, not an EPA health reference level."
+}

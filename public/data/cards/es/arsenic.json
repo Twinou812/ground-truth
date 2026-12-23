@@ -1,0 +1,116 @@
+{
+  "id": "arsenic",
+  "name": "Arsénico",
+  "category": "well",
+  "what_it_is": "El arsénico es un elemento natural que se encuentra en algunas rocas y en la tierra. En el agua no tiene color, olor ni sabor, así que necesita una prueba de laboratorio para saber si hay.",
+  "where_it_comes_from": "En Texas, la mayor parte del arsénico en el agua subterránea viene de rocas naturales, como ceniza volcánica antigua enterrada en algunos acuíferos. Los niveles más altos están en el sur de la Costa del Golfo, en el sur de las Altas Planicies (High Plains, acuífero Ogallala) y en partes del acuífero Trinity en el centro de Texas, cerca de Waco y de condados vecinos.",
+  "health": [
+    {
+      "statement": "Tomar agua con mucho arsénico por muchos años sí aumenta el riesgo de cáncer de piel, de vejiga, de pulmón y de hígado. El arsénico está en la lista de causas conocidas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "Agencias federales de salud (ATSDR, EPA y el U.S. Department of Health and Human Services, el departamento de salud de EE. UU.) y la agencia de cáncer de la World Health Organization (Organización Mundial de la Salud), con base en décadas de estudios de personas que tomaron agua con mucho arsénico.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Muchos años de arsénico alto sí causan cambios en la piel, como manchas oscuras y bultos duros, parecidos a verrugas, en las palmas de las manos, las plantas de los pies y el cuerpo.",
+      "certainty": "strong",
+      "who_studied": "La revisión de ATSDR de estudios de personas expuestas por mucho tiempo.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "El arsénico en el agua probablemente aumenta el riesgo de enfermedades del corazón y de los vasos sanguíneos, y esto puede empezar por debajo del límite legal de 10 ppb.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión que combinó 12 estudios de unas 409,000 personas en varios países; el riesgo subió a medida que subía el arsénico. Una segunda revisión miró solo niveles por debajo de 10 ppb y también encontró más enfermedades del corazón, pero la evidencia sobre niveles bajos es más débil.",
+      "sources": [
+        "PMID:29040626",
+        "PMID:32272785"
+      ]
+    },
+    {
+      "statement": "Los científicos no están de acuerdo sobre si los niveles bajos (menos de unos 100-150 ppb) aumentan el riesgo de cáncer. Algunas revisiones no encontraron un aumento claro de cáncer de vejiga o de pulmón en estos niveles; las agencias de salud todavía tratan cualquier cantidad de arsénico como un riesgo de cáncer.",
+      "certainty": "contested",
+      "who_studied": "Revisiones que combinaron de 5 a 9 estudios cada una sobre cáncer de vejiga y de pulmón con niveles más bajos de arsénico. Una de ellas la escribieron científicos de una empresa de consultoría; no revisamos quién pagó ninguna de las dos.",
+      "sources": [
+        "PMID:31384239",
+        "PMID:24462659",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Hay alguna evidencia de que la exposición al arsénico en la primera infancia puede estar relacionada con un IQ (coeficiente intelectual) más bajo, pero esto no está resuelto.",
+      "certainty": "low",
+      "who_studied": "El resumen de ATSDR de estudios en personas, que lo llama 'alguna evidencia'.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años en zonas con mucho arsénico. Un estudio de 2024 de la University of Texas calculó que unos 81,000 texanos toman agua de pozos de casa que pasan el límite legal. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante, 0.010 mg/L), obligatorio para los sistemas de agua pública desde 2006. La meta de salud (MCLG) es 0.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El límite público de 10 ppb es una buena referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si usa un pozo, haga analizar el agua para ver si tiene arsénico en un laboratorio acreditado por TCEQ (la agencia ambiental de Texas). Ojo: los análisis de pozo de bajo costo de AgriLife revisan bacterias, nitrato y sal, no arsénico, así que pida aparte a un laboratorio una prueba de arsénico.",
+      "cost": "varía",
+      "source": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "step": "Pregunte a su distrito local de conservación de agua subterránea o a la Texas Water Development Board (TWDB, la junta de agua de Texas) si los pozos cerca de usted han tenido arsénico alto. TWDB toma muestras de algunos pozos privados para medir el arsénico como parte del monitoreo del estado.",
+      "cost": "gratis",
+      "source": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "step": "Si su pozo tiene arsénico alto, use otra fuente de agua para tomar y cocinar (como agua embotellada) hasta que pueda tratarla, ya que el riesgo principal viene de tragar arsénico con el tiempo.",
+      "cost": "varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas que analice agua de pozo para arsénico.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Su distrito de conservación de agua subterránea",
+      "why": "Datos y consejos locales sobre pozos. Encuentre el suyo en el mapa de distritos de TWDB o en el índice de TAGD.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    },
+    {
+      "name": "Texas Water Development Board: monitoreo del agua subterránea",
+      "why": "Muestreo estatal de pozos, incluido el arsénico. Llame al 512-475-3302 (número de la guía de análisis de pozos de TWDB).",
+      "url": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "name": "Oficina de Texas A&M AgriLife Extension en su condado",
+      "why": "Ayuda local sobre el cuidado del pozo y las opciones de tratamiento.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "El arsénico puede estar alto en un pozo y bajo en otro pozo a poca distancia, porque depende de qué tan profundo es el pozo y de qué capa de roca saca el agua. Los mapas de la zona muestran el riesgo, no su agua. Solo un análisis de su propio pozo se lo puede decir.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

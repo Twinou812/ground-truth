@@ -1,0 +1,93 @@
+{
+  "id": "flooding-and-mold",
+  "name": "Flooding and mold",
+  "category": "home",
+  "what_it_is": "Flooding is water rising into places that are usually dry, from heavy rain, rivers or storms. After water gets into a home, mold (a fungus) can start growing on wet walls, floors and furniture, and the home can stay damp.",
+  "where_it_comes_from": "Heavy rain, overflowing creeks and rivers, storm surge near the coast, and poor drainage. Inside, leaks from roofs, pipes and air conditioners can cause dampness and mold even without a flood.",
+  "health": [
+    {
+      "statement": "People who live in damp or moldy homes clearly have more coughing, wheezing and other breathing symptoms, more chest infections, and more asthma flare-ups.",
+      "certainty": "strong",
+      "who_studied": "The World Health Organization's 2009 indoor air guidelines, written by an expert panel that reviewed studies of people in damp buildings, found 'sufficient evidence' linking damp homes to these problems. It could not say exactly which part of the dampness or mold causes them.",
+      "sources": [
+        "https://www.Cdc.Gov/mold/pdfs/summary-of-2009-WHO-Guidelines-for-Indoor-Air-Quality-Dampness-and-Mould_508.pdf"
+      ]
+    },
+    {
+      "statement": "Dampness and mold at home likely raise the chance of getting asthma for the first time. A musty mold smell showed the strongest link.",
+      "certainty": "moderate",
+      "who_studied": "A 2012 review that pooled 16 studies (11 that followed people over time, 5 case-control) and found roughly 30-50% higher risk of new asthma.",
+      "sources": [
+        "PMID:23144822"
+      ]
+    },
+    {
+      "statement": "Fixing a mold-damaged home likely reduces wheezing and other breathing symptoms in adults. For children, the evidence is less clear.",
+      "certainty": "moderate",
+      "who_studied": "A 2015 Cochrane review of 12 studies with about 8,000 people, including homes, offices and schools. Evidence quality ranged from moderate to very low.",
+      "sources": [
+        "PMID:25715323"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma, allergies or other lung disease, people with weak immune systems, babies and young children, and families in older or poorly kept rental housing. People who clean up after floods face extra exposure.",
+  "limits": [
+    {
+      "label": "Mold area you can usually clean yourself",
+      "value": "10",
+      "unit": "square feet or less",
+      "note": "About a 3 ft by 3 ft patch. Bigger areas, or water from sewage, call for more care or a professional.",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "label": "High-risk flood zone (FEMA)",
+      "value": "1%",
+      "unit": "chance of flooding each year",
+      "note": "Zones starting with A or V. Even so, FEMA says about a third or more of flood insurance claims come from outside these zones.",
+      "source": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your exact address on FEMA's free Flood Map Service Center to see your flood zone. Remember: outside a high-risk zone is not 'no risk.'",
+      "cost": "free",
+      "source": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "step": "Stop the water first: fix leaks and dry wet things completely. Scrub mold off hard surfaces with detergent and water. Don't paint or caulk over mold, and don't run an A/C system that may have mold in it.",
+      "cost": "about $5-20",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "Throw out soaked carpet, ceiling tiles and other soft items that stay moldy. If flood water came from sewage, get a professional.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "Renting in Texas? Your landlord must repair problems that seriously affect an ordinary tenant's health or safety, which can include mold and leaks, if you are current on rent and give notice. Send written notice (certified mail is best), keep photos and copies, and allow a reasonable time (often at least 7 days unless it's urgent). Different rules apply right after storm or flood damage.",
+      "cost": "free",
+      "source": "https://texaslawhelp.org/article/right-to-repairs-as-a-tenant"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "FEMA Flood Map Service Center",
+      "why": "Free flood map for your address.",
+      "url": "https://msc.fema.gov/portal/howto"
+    },
+    {
+      "name": "TexasLawHelp.org",
+      "why": "Free Texas renter guides and legal aid finder for repair problems.",
+      "url": "https://texaslawhelp.org/article/right-to-repairs-as-a-tenant"
+    },
+    {
+      "name": "Texas State Law Library",
+      "why": "Plain explanations of Texas landlord repair law.",
+      "url": "https://www.sll.texas.gov/faqs/landlord-duty-to-repair"
+    }
+  ],
+  "honest_limits": "FEMA's National Risk Index rates flood risk for a whole county or census tract compared with the rest of the country, using past flood records and typical losses. It is not a rating of your house, and it doesn't predict next year. Flood maps can be out of date, and some areas aren't mapped. Neither can tell you whether your home has mold; only looking, smelling and checking for water can.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) IOM 2004 'Damp Indoor Spaces and Health' was not retrieved; the WHO 2009 summary (CDC-hosted PDF) was used instead. 2) Texas renter rights: TexasLawHelp and the Texas State Law Library (summarizing Prop. Code §92.052) were fetched. The State Law Library lists mold as a possible covered problem; the statute itself wasn't read directly. TexasLawHelp says remedies include ending the lease or suing in Justice Court (up to one month's rent plus $500, costs, fees). Also note §92.054 (casualty loss) gives different rules after floods; not researched. Retaliation protection (6 months) not added to card; consider adding. 3) 'Roughly 30-50% higher risk' summarizes Quansah 2012's pooled estimates (1.27-1.48). 4) NRI caveats come from FEMA NRI FAQ and riverine flooding page (24-year record, relative scores). 5) EPA mold page didn't state a 24-48 hour drying window or specific masks; protective gear guidance is on a linked EPA page not fetched. || 2026-12-23 science review: Verified CDC-hosted WHO 2009 summary, PMIDs 23144822 and 25715323, EPA mold cleanup page, FEMA NFIP Q&A brochure (SFHA = 1%-annual-chance, zones A/V; 'about 40%' of claims outside) and FloodSmart ('1 in 3'). Changed WHO statement from causal 'does raise the risk' to 'clearly have more' because WHO reports sufficient evidence of association and says causal agents aren't identified. Fixed Quansah: mold odor (1.73) was the strongest link; visible mold (1.29) was not stronger than dampness (1.33). FEMA limit now cites the brochure, which states the 1% figure (FloodSmart's page didn't). Texas renter-repair step was not rechecked."
+}

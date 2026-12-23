@@ -1,0 +1,25 @@
+// Water system names come from EPA in capitals ("CITY OF GEORGETOWN"), which is
+// slow to read and some screen readers spell out. Show them in ordinary case,
+// but keep the short district letters people see on their bill (WSC, MUD, SUD).
+const KEEP = new Set([
+  "WSC", "SUD", "MUD", "WCID", "FWSD", "PUD", "UD", "WSD", "MWD", "RV", "LLC", "LP", "LLP", "II", "III", "IV",
+  "USA", "US", "TX", "ISD", "HOA", "POA", "WS", "WSA", "SSUD", "RUD", "MHP", "MHC", "RVP", "WTP",
+]);
+const SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR", "DE", "DEL", "LA", "LAS", "LOS", "EL", "Y"]);
+
+export function niceName(raw: string): string {
+  if (!raw || /[a-z]/.test(raw)) return raw; // already mixed case
+  return raw
+    .split(/(\s+|-|\/)/)
+    .map((w, i) => {
+      if (/^\s+$|^-$|^\/$/.test(w) || w === "") return w;
+      const bare = w.replace(/[^A-Z0-9]/g, "");
+      if (KEEP.has(bare)) return w;
+      if (/^\d/.test(w)) return w;
+      if (i > 0 && SMALL.has(bare)) return w.toLowerCase();
+      if (!/[AEIOUY]/.test(bare) && bare.length <= 4) return w; // letters with no vowels are an abbreviation
+      // O'DONNELL → O'Donnell
+      return (w.charAt(0) + w.slice(1).toLowerCase()).replace(/^(\w')(\w)/, (_, a, b) => a + b.toUpperCase());
+    })
+    .join("");
+}

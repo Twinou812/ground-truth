@@ -1,0 +1,101 @@
+{
+  "id": "lead-paint-old-homes",
+  "name": "Lead paint in older homes",
+  "category": "home",
+  "what_it_is": "Lead is a metal that was mixed into house paint until 1978. When that old paint peels, chips or gets rubbed, it makes dust that young children can swallow or breathe.",
+  "where_it_comes_from": "Homes built before 1978 likely have some lead paint, often under newer layers. Dust builds up on windowsills, floors, porches and stairs, and sanding or scraping old paint during repairs spreads it.",
+  "health": [
+    {
+      "statement": "Lead does harm children's learning and attention, even at low levels, and some of the harm can be permanent. No safe blood lead level in children has been found.",
+      "certainty": "strong",
+      "who_studied": "CDC's review for its 2021 blood lead reference value update, and a pooled study of 1,333 children followed from birth or infancy in seven countries, which found lower IQ scores as blood lead rose, including at levels under 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Most children with lead in their blood don't look or act sick, so a blood test is the only way to know.",
+      "certainty": "strong",
+      "who_studied": "CDC and Texas DSHS guidance for parents and doctors.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html",
+        "https://www.dshs.texas.gov/lead/Test-Child.aspx"
+      ]
+    },
+    {
+      "statement": "In studies, teaching families about lead or extra dust cleaning, by themselves, did not clearly lower children's blood lead. Cleaning is still recommended, but it doesn't replace fixing peeling paint and getting your child tested.",
+      "certainty": "moderate",
+      "who_studied": "A 2020 Cochrane review of 17 trials with 3,282 children under 6, mostly in low-income city neighborhoods in North America. Education or dust-control alone showed no clear drop in blood lead. The reviewers said better trials that fix several lead sources at once are needed.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Children under 6, especially crawling babies and toddlers who put hands and toys in their mouths, and pregnant women (lead can pass to the baby). Families in older rental housing with peeling paint face the most risk.",
+  "limits": [
+    {
+      "label": "CDC blood lead reference value (children)",
+      "value": "3.5",
+      "unit": "µg/dL",
+      "note": "Not a safe level. It flags children with more lead than 97.5% of U.S. kids ages 1-5 so they get follow-up.",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    },
+    {
+      "label": "Homes covered by the lead disclosure rule",
+      "value": "1978",
+      "unit": "built before",
+      "note": "Sellers and landlords of most homes built before 1978 must tell you what they know about lead paint before you sign.",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your child's doctor about a blood lead test. If your child has Medicaid (Texas Health Steps), testing at 12 and 24 months is required and free, and any child 24 months to 6 years who was never tested should be tested. With CHIP or other insurance, ask the clinic about cost.",
+      "cost": "free with Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Clean weekly with water: wet-mop floors and wipe windowsills and window wells with a damp cloth. Don't dry sweep. Wash children's hands and toys often, and take shoes off at the door.",
+      "cost": "free",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Keep kids away from peeling paint and from surfaces they chew, like windowsills. Cover spots with contact paper or duct tape until they're fixed.",
+      "cost": "about $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Renting or buying a pre-1978 home? You should get a lead disclosure form, the 'Protect Your Family From Lead' booklet and a lead warning in the lease. Buyers get 10 days to have the home checked.",
+      "cost": "free",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Don't sand, scrape or dry-scrape old paint yourself. For repairs, hire an EPA lead-safe certified contractor, and keep children and pregnant women away until cleanup is done.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas DSHS Childhood Lead Poisoning Prevention",
+      "why": "Testing guidance for Texas children and help after a high result.",
+      "url": "https://www.dshs.texas.gov/lead/Test-Child.aspx"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Questions about lead, and if you didn't get the lead disclosure form when renting or buying an older home.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "Your child's doctor or clinic",
+      "why": "Ask about a blood lead test.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "honest_limits": "We can only guess from the year homes in your area were built. That doesn't tell you whether your home has lead paint or whether it's peeling. Only a paint inspection or risk assessment can tell about your home, and only a blood test can tell about your child. Lead also comes from soil, old water pipes, some imported spices, pottery and remedies, which this card doesn't cover.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Texas Medicaid 12- and 24-month testing VERIFIED on both Texas DSHS (Test-Child page) and Medicaid.gov (EPSDT lead screening; also any child 24-72 months never tested). 2) The Cochrane 2020 finding (no clear blood-lead drop from education or dust control alone) is included for honesty; reviewer should confirm the wording doesn't discourage cleaning, which EPA and CDC still recommend. 3) HUD page lists 1-800-424-LEAD for people who didn't get the disclosure form; it doesn't call it the National Lead Information Center. Confirm the name. 4) Disclosure rule exemptions (zero-bedroom units, leases of 100 days or less, elderly/disabled housing without kids under 6, lead-free certified, foreclosure sales) are not listed on the card; consider adding a short note. 5) EPA's 2026 'Protect Your Family' pamphlet exists (https://www.epa.gov/system/files/documents/2026-02/protectyourfamily_pamphlet_2026_3.pdf), not fetched. 6) Texas-specific renter repair rights for peeling paint not researched here. || 2026-12-23 science review: Verified CDC paint page, DSHS Test-Child page, Medicaid.gov EPSDT page, PMIDs 16002379 and 33022752, EPA National Lead Information Center page (name and 1-800-424-5323 confirmed). Rewrote the Cochrane statement so it doesn't read as 'cleaning doesn't help' (Cochrane: education and dust control alone showed no difference in blood lead, moderate certainty) and added CDC as source for fixing paint. Removed CHIP from the Medicaid testing line: DSHS and Medicaid.gov state the 12/24-month requirement for Medicaid/Texas Health Steps; Texas CHIP is a separate program and its rule wasn't confirmed."
+}

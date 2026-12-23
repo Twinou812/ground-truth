@@ -1,0 +1,102 @@
+{
+  "where_it_comes_from": "Large data centers are being planned and built in Louisiana. Meta is building a big campus in Richland Parish, and Amazon plans three data centers in Caddo and Bossier parishes. The state offers data centers a sales tax exemption. Louisiana is not on the Texas grid. Its big power companies, like Entergy, are part of MISO, a grid operator that runs power across 15 states.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. In Louisiana, the state air permit for Meta's data center in Richland Parish covers 31 emergency diesel generators, according to 2026 news reporting. No study of neighbors of Louisiana data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies at Louisiana data centers was found. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water Louisiana's data centers will use, or the effect on any one town's water supply, because much of the data is missing or private.",
+      "certainty": "unknown",
+      "who_studied": "No statewide count of data center water use in Louisiana was found. In 2026, Amazon said it would pay up to $400 million for public water systems serving its three planned data centers in northwest Louisiana, and would keep cooling water use low. These are company promises, not measurements.",
+      "sources": [
+        "https://lailluminator.com/2026/08/18/amazons-data-center-network-in-northwest-louisiana-is-going-to-get-bigger/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In Louisiana, the Public Service Commission voted 4 to 1 in December 2026 to approve Entergy's plan for seven new gas power plants to serve Meta's Richland Parish data center; some speakers worried residents could end up paying if plans change. In northwest Louisiana, Amazon said it will fully pay for the new power equipment and grid upgrades its data centers need.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/",
+        "https://lailluminator.com/2026/08/18/amazons-data-center-network-in-northwest-louisiana-is-going-to-get-bigger/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but far fewer lasting ones, and the state gives up sales tax through a data center tax exemption.",
+      "certainty": "contested",
+      "who_studied": "Company and state announcements for Amazon's northwest Louisiana data centers (August 2026): about 2,250 construction jobs expected vs 750 permanent direct jobs, unverified. The state's economic development site lists a Data Center Sales and Use Tax Exemption. No independent study of Louisiana's data center tax deals was found.",
+      "sources": [
+        "https://lailluminator.com/2026/08/18/amazons-data-center-network-in-northwest-louisiana-is-going-to-get-bigger/",
+        "https://www.opportunitylouisiana.gov/data-center"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your parish government, city council, school board and other local boards. Their meetings are open to the public, votes are taken out loud, and you can usually comment before a vote. Go, or send a written comment.",
+      "cost": "free",
+      "source": "https://legis.la.gov/Legis/Law.aspx?d=99481"
+    },
+    {
+      "step": "Ask your water system, parish government or city for records about a data center's water use, land deals or tax deals with a public records request. Any adult can ask to see public records.",
+      "cost": "free",
+      "source": "https://legis.la.gov/Legis/Law.aspx?p=y&d=99691"
+    },
+    {
+      "step": "Check LDEQ's public notices for proposed air and water permits, with comment deadlines. You can sign up to get permit notices by email.",
+      "cost": "free",
+      "source": "https://www.deq.louisiana.gov/public-notices"
+    },
+    {
+      "step": "If generators, dust or smoke bother you, keep a log (date, time, what you saw or heard) and file a complaint with LDEQ (225-219-3640, weekdays 8 AM to 4:30 PM, or online). For noise, call your parish or city government.",
+      "cost": "free",
+      "source": "https://deq.louisiana.gov/page/complaint-procedures"
+    },
+    {
+      "step": "Look up who owns the land at your parish assessor's office and clerk of court. Projects often use company names that are not the builder's. For example, the air permit for Meta's Richland Parish data center was issued to Laidley LLC.",
+      "cost": "free",
+      "source": "https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "LDEQ public notices",
+      "why": "Proposed air and water permits, and how to comment.",
+      "url": "https://www.deq.louisiana.gov/public-notices"
+    },
+    {
+      "name": "LDEQ complaints (225-219-3640)",
+      "why": "Report smoke, dust, spills or suspected violations.",
+      "url": "https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident"
+    },
+    {
+      "name": "Louisiana Public Service Commission (800-256-2397)",
+      "why": "Votes on power plants and power deals for big users, and takes complaints about power companies.",
+      "url": "https://www.lpsc.louisiana.gov/Complaints"
+    },
+    {
+      "name": "Your parish government, city council and school board",
+      "why": "Zoning, land sales and tax deals are decided here, in open meetings.",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=99481"
+    }
+  ],
+  "honest_limits": "Much about data centers in Louisiana is not public. The Public Service Commission let Meta keep some of its job and power need numbers private. Developers may use other company names, officials may sign nondisclosure agreements, and company promises about water and power are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Louisiana overlay written 2026-12-23. Replaces where_it_comes_from, health, limits, what_you_can_do, who_to_call and honest_limits. In health only the Texas-specific wording was changed: statements 1, 2 and 4 are word for word; statement 3 ('small statewide' was Texas data) and the tax sentence of statement 5 ('over $1 billion a year' was Texas) were rewritten; all certainty labels kept; IARC, PMID:29470452 and Columbia sources kept; ERCOT, Texas Tribune and Baker Institute sources removed with the Texas facts. limits is empty: both Texas rows (SB 6 75 MW large load, TWDB 10 million gallon reporting) are Texas law and no sourced Louisiana equivalent was found. Facts used and where verified: 1) Meta Richland Parish air permit: LDEQ minor source permit issued to Laidley LLC (real estate entity), 31 emergency diesel generators, diesel fire system, 44 gas boilers added by amendment; 96.83 tpy NOx and 98.94 tpy CO; Sierra Club says generator emergency hours were left out and seeks a major source permit and hearing; Meta says the generators are emergency backups; LDEQ did not comment: Louisiana Illuminator, Aug 4, 2026, https://lailluminator.com/2026/08/04/meta-data-center-pollution-permit-doesnt-account-for-all-its-emissions-sierra-club-says/ (the permit dispute was kept off the card for neutrality). 2) Amazon: three data centers in Caddo and Bossier parishes (third at Resilient Tech Park, Shreveport), $18 billion total, 540 + 210 = 750 permanent direct jobs, construction jobs 1,500 to 2,250 (Stack Infrastructure), up to $400 million for public water infrastructure and pledge to minimize cooling water, SWEPCO power with Amazon fully funding new energy infrastructure and grid upgrades; LPSC let Meta keep job and electricity-need calculations confidential; concern about officials signing NDAs: Louisiana Illuminator, Aug 18, 2026, https://lailluminator.com/2026/08/18/amazons-data-center-network-in-northwest-louisiana-is-going-to-get-bigger/. 3) LPSC 4-1 vote Dec 16, 2026 (Shreveport) approving Entergy's seven gas plants for Meta, Commissioner Davante Lewis voting no; opponents worried residents could pay if Meta changes course; no MW or cost figures in that story: WAFB, https://www.wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/ (fetched the ?outputType=amp version). 4) Grid: 'MISO manages the flow of electricity across 15 states, including Louisiana'; 'Entergy New Orleans and other Louisiana utilities joined MISO in 2013': The Lens, Jan 6, 2026, https://thelensnola.org/2026/01/06/why-misos-2026-grid-analysis-matters-to-louisianans/. That source does not say what share of Louisiana is in MISO, so the card does not say 'most'. Not verified: that SWEPCO's northwest Louisiana area is in SPP rather than MISO; if so, the Amazon sites are outside MISO (the card does not claim otherwise). 5) Sales tax: 'Data Center Sales and Use Tax Exemption' and a 'Ratepayer & Community Protection Framework' named on Louisiana Economic Development's site, without details or Act number: https://www.opportunitylouisiana.gov/data-center. 6) Open meetings: R.S. 42:14 (meetings open, votes aloud and recorded, public comment before action on agenda items for noticed meetings; school boards follow R.S. 42:15): https://legis.la.gov/Legis/Law.aspx?d=99481. 7) Public records: R.S. 44:32, custodian must let any adult examine public records: https://legis.la.gov/Legis/Law.aspx?p=y&d=99691. Whether a utility's single-customer water use is exempt from disclosure in Louisiana was not checked. 8) LDEQ public notices: notice table with comment deadlines and Comment URL, email listserv signup, Public Records Center 8 to 4:30 weekdays, public participation questions (225) 219-5337: https://www.deq.louisiana.gov/public-notices. 9) LDEQ complaints 225-219-3640, weekdays 8 to 4:30: https://deq.louisiana.gov/page/complaint-procedures. LDEQ's pages do not mention noise, so noise goes to parish or city; whether Louisiana parishes have noise ordinances varies and was not checked. 10) LPSC complaints and phones 225-342-4999 / 800-256-2397: https://www.lpsc.louisiana.gov/Complaints. 'Parish assessor' and 'clerk of court' are named as the usual Louisiana offices for ownership and land records; not verified on a fetched page. Not found: any public Louisiana count of planned data centers like ERCOT's, any Louisiana water-use reporting rule for data centers, any Louisiana 'large load' law."
+}

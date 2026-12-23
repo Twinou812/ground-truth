@@ -1,0 +1,112 @@
+{
+  "id": "coliform-and-e-coli",
+  "name": "Bacterias coliformes y E. coli",
+  "category": "well",
+  "what_it_is": "Los coliformes son una gran familia de bacterias. La mayoría no hacen daño, pero encontrarlas en el agua significa que pueden estar entrando gérmenes. E. coli es un tipo de coliforme que viene del excremento (popó) de personas o animales, así que encontrarla significa que el agua probablemente está contaminada con desechos.",
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundaciones o agua de la superficie que se filtra por una tapa de pozo agrietada, un revestimiento (casing) dañado o un pozo que no se selló bien. Las inundaciones y las reparaciones del pozo son momentos comunes en que esto pasa.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. Otros estados, incluido Texas, no se han estudiado de esta forma.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés, los niños pequeños, los adultos mayores, las personas embarazadas y cualquier persona con el sistema inmunitario débil. Las familias con pozos privados, sobre todo después de inundaciones o con pozos viejos o mal sellados, y las comunidades que quedaron fuera de las líneas de agua de la ciudad.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si se encuentra cualquier cantidad de coliformes totales, no use el agua hasta que el pozo se desinfecte y una nueva prueba salga limpia.",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si su pozo sale positivo para coliformes, TCEQ (la agencia ambiental de Texas) dice que no use el agua para tomar, bañarse, cocinar, preparar comida o hielo, lavar los trastes ni limpiar. Hierva el agua con un hervor fuerte durante 2 minutos, o use agua embotellada, hasta que una nueva prueba salga limpia.",
+      "cost": "gratis",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "step": "Haga analizar el agua de su pozo para ver si tiene bacterias coliformes al menos una vez al año, y después de inundaciones, reparaciones del pozo o cualquier cambio de sabor, color u olor. Un análisis de la Texas Well Owner Network (red de dueños de pozos de Texas) revisa bacterias, nitrato y sal por unos $15.",
+      "cost": "unos $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "Para una prueba de laboratorio, pida una botella estéril a un laboratorio acreditado por TCEQ. El laboratorio tiene que analizar la muestra en menos de 30 horas después de que usted la tome, así que pregunte primero a qué horas la recibe. Los resultados suelen tardar de 2 a 3 días.",
+      "cost": "varía",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "step": "Si la prueba sale positiva, desinfecte el pozo con cloro de casa sin aroma (cloración de choque) siguiendo la guía gratis paso a paso de TCEQ, y luego vuelva a hacer la prueba. Si sigue saliendo positiva, un perforador de pozos con licencia puede revisar el pozo, y se puede agregar un sistema UV (de luz ultravioleta) certificado para bacterias.",
+      "cost": "más o menos lo que cuesta el cloro; más si hay reparaciones",
+      "source": "https://www.tceq.texas.gov/goto/gi-432"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Análisis de pozos de bajo costo para bacterias; teléfono 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas para pruebas de coliformes y E. coli, o llame a TCEQ al 512-239-3754.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Laboratorio del DSHS (microbiología)",
+      "why": "Laboratorio del estado en Austin que analiza agua potable para ver si tiene coliformes y E. coli; llame al 512-776-6464 para preguntar si aceptan muestras de pozos privados.",
+      "url": "https://www.dshs.texas.gov/laboratory-services/programs-laboratories/consumer-microbiology/consumer-microbiology-specimen-collection"
+    },
+    {
+      "name": "Su departamento de salud local",
+      "why": "Ayuda para entender los resultados y saber qué hacer después.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden aparecer y desaparecer, así que una prueba limpia no significa que el pozo siempre sea seguro. Una prueba normal de E. coli no le dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada sobre su propio pozo; solo las pruebas lo hacen.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

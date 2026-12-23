@@ -1,0 +1,53 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Haga analizar el agua de su llave en un laboratorio certificado por el Departamento de Salud de Luisiana (LDH) para plomo (vea 'a quién llamar'). La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Si tiene agua de la ciudad, también puede llamar a su compañía de agua y preguntar sobre el plomo.",
+      "cost": "unos $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (la caja debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo y no pase agua caliente por el filtro.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo sobre una prueba de plomo en la sangre. Los CDC dicen que a los niños con Medicaid se les debe hacer la prueba a la edad de 1 y de 2 años.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte si su casa tiene una línea de servicio de plomo y cómo hacer analizar su agua. El número está en su recibo del agua.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "name": "Laboratorios de agua potable certificados por el LDH",
+      "why": "Lista de laboratorios certificados por Luisiana para analizar agua potable. Busque una X en la columna del plomo (lead) y luego llame al laboratorio para preguntar si analizan el agua de su llave.",
+      "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "name": "Programa de Luisiana de Hogares Saludables y Prevención del Envenenamiento por Plomo en Niños (888-293-7020)",
+      "why": "Programa del estado que lleva el registro de las pruebas de plomo en la sangre de los niños y ayuda a las familias después de un resultado alto.",
+      "url": "https://cdc.gov/lead-prevention/success-stories-by-state/louisiana.html"
+    },
+    {
+      "name": "Línea de ayuda de la EPA sobre el agua potable",
+      "why": "Preguntas sobre las reglas del agua potable y las pruebas: 800-426-4791.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/lead.json); see its reviewer_notes for sources."
+}

@@ -1,0 +1,48 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Si huele olores, o ve humo, polvo o derrames, anote la fecha, la hora, la dirección del viento y lo que nota. Tome fotos o video desde su propia propiedad o desde un lugar público. Un registro de olores le ayuda al investigador.",
+      "cost": "gratis",
+      "source": "https://deq.louisiana.gov/page/complaint-procedures"
+    },
+    {
+      "step": "Ponga una queja con el Louisiana Department of Environmental Quality (LDEQ, la agencia ambiental de Luisiana). Use el formulario de quejas en línea de LDEQ, o llame a LDEQ al 225-219-3640 o al 888-763-5424. Contestan el teléfono de lunes a viernes, de 8 AM a 4:30 PM. Fuera de ese horario, deje un mensaje de voz. Dígales el lugar exacto, y el nombre de la empresa si lo sabe.",
+      "cost": "gratis",
+      "source": "https://deq.louisiana.gov/page/complaint-procedures"
+    },
+    {
+      "step": "El formulario en línea pide su nombre, teléfono y correo electrónico. Para poner una queja sin dar su nombre, llame mejor al 225-219-3640. En el formulario en línea puede pedir que le informen lo que encontró el inspector. Anote el día en que puso la queja.",
+      "cost": "gratis",
+      "source": "https://internet.deq.louisiana.gov/portal/ONLINESERVICES/FORMS/FILE-A-CITIZEN-COMPLAINT"
+    },
+    {
+      "step": "Si hay un incendio, una explosión o alguien está herido, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "LDEQ: quejas ambientales (225-219-3640)",
+      "why": "Reporte olores, humo, derrames o posibles infracciones en Luisiana. De lunes a viernes de 8 AM a 4:30 PM, o en línea a cualquier hora.",
+      "url": "https://www.deq.louisiana.gov/page/file-a-complaint-report-an-incident"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of the Louisiana English overlay (LA/toxic-release-facilities.json); see its reviewer_notes for sources. Kept word for word from the Texas Spanish card where the English overlay kept the Texas English item."
+}

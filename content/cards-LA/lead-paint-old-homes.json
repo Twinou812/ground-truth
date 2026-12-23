@@ -1,0 +1,77 @@
+{
+  "health": [
+    {
+      "statement": "Lead does harm children's learning and attention, even at low levels, and some of the harm can be permanent. No safe blood lead level in children has been found.",
+      "certainty": "strong",
+      "who_studied": "CDC's review for its 2021 blood lead reference value update, and a pooled study of 1,333 children followed from birth or infancy in seven countries, which found lower IQ scores as blood lead rose, including at levels under 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Most children with lead in their blood don't look or act sick, so a blood test is the only way to know.",
+      "certainty": "strong",
+      "who_studied": "CDC guidance for parents and doctors. The Louisiana Department of Health also says a blood lead test is the best way to know.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html",
+        "https://ldh.la.gov/lead-poisoning-prevention"
+      ]
+    },
+    {
+      "statement": "In studies, teaching families about lead or extra dust cleaning, by themselves, did not clearly lower children's blood lead. Cleaning is still recommended, but it doesn't replace fixing peeling paint and getting your child tested.",
+      "certainty": "moderate",
+      "who_studied": "A 2020 Cochrane review of 17 trials with 3,282 children under 6, mostly in low-income city neighborhoods in North America. Education or dust-control alone showed no clear drop in blood lead. The reviewers said better trials that fix several lead sources at once are needed.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your child's doctor about a blood lead test. If your child has Louisiana Medicaid, testing at 12 and 24 months is required and free, and any child 24 months to 6 years who was never tested should be tested. With other insurance, ask the clinic about cost.",
+      "cost": "free with Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Clean weekly with water: wet-mop floors and wipe windowsills and window wells with a damp cloth. Don't dry sweep. Wash children's hands and toys often, and take shoes off at the door.",
+      "cost": "free",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Keep kids away from peeling paint and from surfaces they chew, like windowsills. Cover spots with contact paper or duct tape until they're fixed.",
+      "cost": "about $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Renting or buying a pre-1978 home? You should get a lead disclosure form, the 'Protect Your Family From Lead' booklet and a lead warning in the lease. Buyers get 10 days to have the home checked.",
+      "cost": "free",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Don't sand, scrape or dry-scrape old paint yourself. For repairs, hire an EPA lead-safe certified contractor, and keep children and pregnant women away until cleanup is done.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Louisiana Healthy Homes and Childhood Lead Poisoning Prevention Program (888-293-7020)",
+      "why": "Help after a high result. For children 6 and under with a high blood lead level, the program can check the home for lead at no cost.",
+      "url": "https://cdc.gov/lead-prevention/success-stories-by-state/louisiana.html"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Questions about lead, and if you didn't get the lead disclosure form when renting or buying an older home.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "Your child's doctor or clinic",
+      "why": "Ask about a blood lead test.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Louisiana overlay written 2026-12-23. Facts used and where verified: 1) Medicaid testing at 12 and 24 months, and any child 24 to 72 months never tested: Medicaid.gov EPSDT lead screening page https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening (federal rule, applies to all state Medicaid incl. CHIP-funded Medicaid). 'Free': LDH https://ldh.la.gov/lead-poisoning-prevention says 'Children who receive service from Medicaid are eligible for free testing.' 2) 'A blood lead test is the best way to know': LDH https://ldh.la.gov/lead-poisoning-prevention and https://ldh.la.gov/lead. Health statement, certainty and CDC source unchanged; only who_studied and the second source changed (Texas DSHS page swapped for LDH page). 3) Program name and phone (888) 293-7020: CDC Louisiana page https://cdc.gov/lead-prevention/success-stories-by-state/louisiana.html. 4) No-cost home environmental assessment for children age 6 and younger with blood lead 5 ug/dL or higher: LDH https://ldh.la.gov/page/4924. The LDH provider sheet (rev. 1/22/26, https://ldh.la.gov/assets/oph/SEET/LeadProgram/recommended_actions_BLLs_for_HealthCareProviders.pdf) says referral for a no-cost assessment comes with case management at confirmed venous 3.5 ug/dL or higher. The two thresholds differ, so the card says 'a high blood lead level' without a number. Not verified / note: LDH's provider sheet and a Louisiana Medicaid manual draft (issued 'xx/xx/25', public comment) say catch-up testing is 36 to 72 months if never screened, and that all parishes are high risk. The card keeps the federal 24 to 72 month wording from Medicaid.gov. Louisiana LaCHIP rules were not checked separately, so the card says 'Louisiana Medicaid' only. Louisiana renter repair rights for peeling paint were not researched."
+}

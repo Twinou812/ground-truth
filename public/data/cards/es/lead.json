@@ -1,0 +1,120 @@
+{
+  "id": "lead",
+  "name": "Plomo",
+  "category": "water",
+  "what_it_is": "El plomo es un metal pesado. No se puede ver, oler ni saborear en el agua, así que la única manera de saber si hay es con una prueba.",
+  "where_it_comes_from": "El plomo normalmente entra al agua por las tuberías, las llaves, la soldadura y las piezas de latón de la casa o de la línea que viene de la calle, no del río ni del acuífero. Las casas construidas antes de 1986 tienen más probabilidad de tener tuberías con plomo, y los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el cerebro de los niños mientras crece, aun en niveles bajos. No se ha encontrado ningún nivel seguro de plomo en la sangre de un niño.",
+      "certainty": "strong",
+      "who_studied": "Los CDC y la EPA, con base en muchos años de investigación en niños; un estudio clave combinó datos de 1,333 niños seguidos desde el nacimiento o la infancia en 7 estudios de largo plazo en varios países, y encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, aun en niveles bajos.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+        "https://www.cdc.gov/mmwr/volumes/70/wr/mm7043a4.htm",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Durante el embarazo, el plomo puede pasar al bebé y probablemente aumenta la probabilidad de que el bebé nazca más pequeño o antes de tiempo.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre la investigación de salud acerca del plomo.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+      ]
+    },
+    {
+      "statement": "En los adultos, la exposición al plomo por mucho tiempo se relaciona con presión arterial más alta y problemas de los riñones.",
+      "certainty": "strong",
+      "who_studied": "El resumen de la EPA sobre la investigación de salud acerca del plomo en los adultos.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Los niños en casas con pozos privados probablemente reciben algo más de plomo que los niños con agua de la ciudad, y esto probablemente se debe a que el agua de pozo casi nunca se trata para que no corroa las tuberías.",
+      "certainty": "moderate",
+      "who_studied": "Registros de plomo en la sangre de 59,483 niños en Carolina del Norte, comparados según si su casa usaba un pozo privado o agua de la ciudad. Los niños con pozo tenían 25% más posibilidades (odds) de tener plomo elevado en la sangre. Es un solo estado, así que otros lugares pueden ser diferentes.",
+      "sources": [
+        "PMID:32631989"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés, los niños pequeños y las personas embarazadas. La fórmula preparada con agua de la llave es una fuente importante para los bebés. Las familias en casas viejas y las familias con pozos privados, que nadie más analiza, tienen más probabilidad de estar expuestas sin saberlo.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria. La EPA la fijó en cero porque el plomo puede dañar la salud aun en niveles bajos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "Nivel de acción de la EPA (agua pública)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Es un nivel de acción, no un nivel seguro. Si más de 1 de cada 10 muestras de casas en un sistema de agua pasan de este nivel, el sistema tiene que actuar. Baja a 10 ppb el 1 de noviembre de 2027 según la regla Lead and Copper Rule Improvements (mejoras a la regla de plomo y cobre), a menos que un caso pendiente en la corte cambie eso.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño del pozo es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Haga analizar el agua de su llave en un laboratorio acreditado por TCEQ (la agencia ambiental de Texas; vea 'a quién llamar'). La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Si tiene agua de la ciudad, también puede llamar a su compañía de agua y preguntar sobre el plomo.",
+      "cost": "unos $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (la caja debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo y no pase agua caliente por el filtro.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo sobre una prueba de plomo en la sangre. Los CDC dicen que a los niños con Medicaid se les debe hacer la prueba a la edad de 1 y de 2 años.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte si su casa tiene una línea de servicio de plomo y cómo hacer analizar su agua. El número está en su recibo del agua.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas que pueda analizar su agua para ver si tiene plomo.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Programa de Texas para prevenir el envenenamiento por plomo en niños (DSHS)",
+      "why": "Programa de Texas que lleva el registro de las pruebas de plomo en la sangre de los niños y trabaja con los programas locales de plomo.",
+      "url": "https://dshs.texas.gov/blood-lead-surveillance-group/educational-materials/texas-childhood-lead-poisoning"
+    },
+    {
+      "name": "Línea de ayuda de la EPA sobre el agua potable",
+      "why": "Preguntas sobre las reglas del agua potable y las pruebas: 800-426-4791.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "honest_limits": "El plomo casi siempre viene de las tuberías de un edificio, así que el reporte de un sistema de agua o un mapa de su zona no le puede decir lo que sale de su propia llave. Solo una prueba del agua de su llave puede. Una sola prueba también puede no detectar el plomo que aparece y desaparece.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

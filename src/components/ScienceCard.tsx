@@ -1,0 +1,143 @@
+"use client";
+import type { ScienceCard as Card } from "@/lib/types";
+import { CertaintyBadge } from "./Certainty";
+import { useLang } from "./LangProvider";
+import { SourceLink, sourceHref } from "./SourceLink";
+
+// Words inside the limits' value and unit fields, for Spanish readers.
+const ES_WORDS: Record<string, string> = {
+  "built before": "construidas antes de",
+  "chance of flooding each year": "de probabilidad de inundación cada año",
+  "full-time workers or more": "trabajadores de tiempo completo o más",
+  "gallons per year or more": "galones al año o más",
+  "megawatts or more": "megavatios o más",
+  "mg/L (as nitrogen)": "mg/L (como nitrógeno)",
+  "square feet or less": "pies cuadrados o menos",
+  "°F (35°C) air temperature": "°F (35°C) de temperatura del aire",
+  "°F or higher": "°F o más",
+  "10 million": "10 millones",
+  absent: "ausente (nada)",
+  none: "ninguno",
+};
+
+export function ScienceCardView({
+  card,
+  compact = false,
+  english = false,
+  level,
+}: {
+  card: Card;
+  compact?: boolean;
+  /** True when Spanish was asked for but only the English card exists. */
+  english?: boolean;
+  /** Heading level for the card's parts. On its own page the card name is the h1 and parts are h2. */
+  level?: 2 | 3 | 4;
+}) {
+  const { t, lang, st } = useLang();
+  const w = (x: string) => (lang === "es" ? (ES_WORDS[x] ?? x) : x);
+  const H = `h${level ?? (compact ? 3 : 2)}` as "h2" | "h3" | "h4";
+  const englishOnly = lang === "es" && english;
+  // When only the English card exists, the card text is English but our own labels stay Spanish.
+  const ui = englishOnly ? "es" : undefined;
+  return (
+    <article className="space-y-5 text-lg leading-relaxed" lang={englishOnly ? "en" : undefined}>
+      {englishOnly && (
+        <p lang="es" className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
+          {t("card_english_only")}
+        </p>
+      )}
+      {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{card.name}</h1>}
+      {card.local_for === "TX" && st === "LA" && (
+        <p lang={ui} className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
+          {t("card_texas_steps")}
+        </p>
+      )}
+      <section>
+        <H lang={ui} className="text-xl font-bold">{t("card_what")}</H>
+        <p>{card.what_it_is}</p>
+      </section>
+      <section>
+        <H lang={ui} className="text-xl font-bold">{t("card_where")}</H>
+        <p>{card.where_it_comes_from}</p>
+      </section>
+      <section>
+        <H lang={ui} className="text-xl font-bold">{t("card_health")}</H>
+        <ul className="space-y-4 mt-2">
+          {card.health.map((h, i) => (
+            <li key={i} className="rounded-xl border border-stone-200 bg-white p-4">
+              <div lang={ui}>
+                <CertaintyBadge c={h.certainty} />
+              </div>
+              <p className="mt-2">{h.statement}</p>
+              <p className="mt-1 text-stone-700">{t("card_who_studied", { who: h.who_studied })}</p>
+              <p className="mt-1 text-stone-700">
+                {t("sources")}:{" "}
+                {h.sources.map((s, j) => (
+                  <span key={j}>
+                    {j > 0 && ", "}
+                    <SourceLink s={s} />
+                  </span>
+                ))}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section>
+        <H lang={ui} className="text-xl font-bold">{t("card_risk")}</H>
+        <p>{card.most_at_risk}</p>
+      </section>
+      {card.limits.length > 0 && (
+        <section>
+          <H lang={ui} className="text-xl font-bold">{t("card_limits")}</H>
+          <ul className="mt-2 space-y-2">
+            {card.limits.map((l, i) => (
+              <li key={i}>
+                <span className="font-semibold">{l.label}:</span> {w(l.value)} {w(l.unit)}
+                {l.note ? <span className="text-stone-700">: {l.note}</span> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <section>
+        <H lang={ui} className="text-xl font-bold">{t("card_do")}</H>
+        <ol className="mt-2 space-y-3 list-decimal pl-6">
+          {card.what_you_can_do.map((s, i) => (
+            <li key={i}>
+              {s.step} <span className="text-stone-700">({t("cost", { cost: s.cost })})</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+      {card.who_to_call.length > 0 && (
+        <section>
+          <H lang={ui} className="text-xl font-bold">{t("card_call")}</H>
+          <ul className="mt-2 space-y-2">
+            {card.who_to_call.map((c, i) => {
+              const href = c.url ? sourceHref(c.url) : null;
+              return (
+                <li key={i}>
+                  {href ? (
+                    <a href={href} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                      {c.name}
+                      <span className="sr-only"> {t("new_tab")}</span>
+                    </a>
+                  ) : (
+                    <span className="font-semibold">{c.name}</span>
+                  )}
+                  : {c.why}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+      <section className="rounded-xl bg-stone-100 p-4">
+        <H lang={ui} className="text-xl font-bold">{t("card_honest")}</H>
+        <p>{card.honest_limits}</p>
+      </section>
+      <p className="text-stone-700">{t("last_checked", { date: card.last_checked })}</p>
+    </article>
+  );
+}

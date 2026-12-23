@@ -1,0 +1,113 @@
+{
+  "id": "coliform-and-e-coli",
+  "name": "Coliform bacteria and E. coli",
+  "category": "well",
+  "what_it_is": "Coliforms are a big family of bacteria. Most aren't harmful, but finding them in water means germs may be getting in. E. coli is a type of coliform that comes from human or animal poop, so finding it means the water is likely contaminated with waste.",
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked well cap, a damaged casing, or a well that wasn't sealed well. Floods and well repairs are common times for this to happen.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. Other states, including Texas, haven't been studied this way.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children, older adults, pregnant people and anyone with a weak immune system. Families on private wells, especially after floods or with older or poorly sealed wells, and communities left off city water lines.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "Any total coliform found means don't use the water until the well is disinfected and a new test is clean.",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If your well tests positive for coliform, TCEQ says not to use the water for drinking, bathing, cooking, making food or ice, washing dishes or cleaning. Boil water at a full boil for 2 minutes, or use bottled water, until a new test comes back clean.",
+      "cost": "free",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "step": "Test your well for coliform bacteria at least once a year, and after floods, well repairs, or any change in taste, color or smell. A Texas Well Owner Network screening tests bacteria, nitrate and salt for about $15.",
+      "cost": "about $15",
+      "source": "https://twri.tamu.edu/news/2025/may/private-well-water-screenings-set-for-williamson-and-milam-counties-june-12-13"
+    },
+    {
+      "step": "For a lab test, get a sterile bottle from a TCEQ-accredited lab. The lab must test the sample within 30 hours after you collect it, so check its drop-off hours first. Results usually take 2 to 3 days.",
+      "cost": "varies",
+      "source": "https://www.tceq.texas.gov/goto/gi-433"
+    },
+    {
+      "step": "If the test is positive, disinfect the well with unscented household bleach (shock chlorination) using TCEQ's free step-by-step guide, then retest. If it keeps coming back positive, a licensed water well driller can check the well, and a UV system certified for bacteria can be added.",
+      "cost": "about the cost of bleach; more for repairs",
+      "source": "https://www.tceq.texas.gov/goto/gi-432"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Texas Well Owner Network (Texas A&M AgriLife)",
+      "why": "Low-cost well screenings for bacteria; phone 979-314-2824.",
+      "url": "https://twon.tamu.edu/about/"
+    },
+    {
+      "name": "TCEQ accredited lab list",
+      "why": "Find a Texas lab for coliform and E. coli testing, or call TCEQ at 512-239-3754.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "DSHS Laboratory, Consumer Microbiology",
+      "why": "State lab in Austin that tests drinking water for coliform and E. coli; call 512-776-6464 to ask if they take private well samples.",
+      "url": "https://www.dshs.texas.gov/laboratory-services/programs-laboratories/consumer-microbiology/consumer-microbiology-specimen-collection"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Help reading results and what to do next.",
+      "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one clean test doesn't mean the well is always safe. A standard E. coli test doesn't tell you whether the dangerous kinds of E. coli are there. Area data says nothing about your own well; only testing does.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) The North Carolina studies are one state each; Texas-specific burden data were not found. 2) DSHS lab page says it accepts potable water samples 'from the public' but its form refers to public water systems; whether it accepts private well samples and the current fee were not confirmed (TWDB's older guide said DSHS tests bacteria and listed $28 in 2014). 3) The 'UV system certified for bacteria' comes from NSF's guide listing UV and microbiological systems under Bacteria/Coliform/Cyst/Virus. 4) The 'about 3 in 10' and '1 in 16' figures are 29.2% and 6.43% from Stillo & MacDonald Gibson 2017. 5) The 'don't use' list matches TCEQ GI-433. 6) Limit 'absent' row is my framing of present/absent reporting; TCEQ's guide says any total coliform present means don't use the water. || 2026-12-23 science review: Verified EPA NPDWR coliform/E. coli wording ('may be contaminated'), TCEQ GI-433 (don't-use list, boil 2 minutes, sample must be tested within 30 hours, results 2-3 days, 512-239-3754), DSHS lab page (512-776-6464; private-well acceptance still not stated), PMIDs 27203131 and 27854523. Rewrote the E. coli statement to match EPA's 'may be contaminated' wording, scoped the North Carolina burden statement to that one state (it read as a general finding), and fixed the 30-hour wording (the limit is time to testing, not to drop-off)."
+}

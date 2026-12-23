@@ -1,0 +1,139 @@
+{
+  "id": "fluoride",
+  "name": "Flúor (naturalmente alto, en pozos)",
+  "category": "well",
+  "what_it_is": "El flúor es un mineral natural que se encuentra en muchas rocas y, en algún nivel, en casi toda el agua. Una cantidad pequeña ayuda a proteger los dientes de las caries, pero demasiado flúor mientras se forman los dientes de un niño puede dejarles marcas para toda la vida.",
+  "where_it_comes_from": "En Texas, el flúor alto en los pozos casi siempre es natural, de los minerales de la roca. Es más común en el Panhandle (la región del norte de Texas) y las Altas Planicies (High Plains), y también aparece en acuíferos del centro de Texas como el Edwards y el Trinity, incluidas partes de los condados de Williamson y Bell.",
+  "health": [
+    {
+      "statement": "Demasiado flúor mientras los dientes todavía se están formando debajo de las encías sí causa fluorosis dental. Los casos leves se ven como puntitos, manchas o líneas blancas. Los casos graves causan hoyitos en el esmalte, y esas áreas se pueden manchar de color amarillo a café oscuro.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, con base en encuestas dentales nacionales de niños y adolescentes de EE. UU., y la guía de agua potable de la EPA.",
+      "sources": [
+        "https://cdc.gov/oral-health/about/about-dental-fluorosis.html",
+        "https://www.cdc.gov/nchs/products/databriefs/db53.htm",
+        "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+      ]
+    },
+    {
+      "statement": "La fluorosis dental solo ocurre mientras se forman los dientes permanentes, desde el nacimiento hasta más o menos los 8 años. Una vez formados los dientes, el flúor del agua no la causa. La mayoría de los casos en EE. UU. son leves y solo afectan la apariencia; no duelen.",
+      "certainty": "strong",
+      "who_studied": "El resumen de los CDC sobre la investigación dental.",
+      "sources": [
+        "https://cdc.gov/oral-health/about/about-dental-fluorosis.html",
+        "https://www.cdc.gov/fluoridation/faq"
+      ]
+    },
+    {
+      "statement": "Tomar agua con flúor muy alto por muchos años puede causar problemas en los huesos (fluorosis esquelética), con dolor y rigidez en los huesos. En los estudios, el riesgo subió a medida que subía el flúor, y las formas más serias se vieron sobre todo con unos 5 mg/L o más.",
+      "certainty": "moderate",
+      "who_studied": "Las normas de agua potable de la EPA, y una revisión de 2023 que combinó 23 estudios en personas. Muchos de esos estudios tenían problemas de calidad.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "PMID:37861949"
+      ]
+    },
+    {
+      "statement": "Los niños expuestos a más flúor, arriba de unos 1.5 mg/L en el agua potable, probablemente sacan un poco menos en las pruebas de IQ (coeficiente intelectual).",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 del U.S. National Toxicology Program (programa nacional de toxicología), que calificó su propia confianza como 'moderada', y una revisión de 2025 que combinó 74 estudios, la mayoría hechos en China e India con niveles de flúor más altos que los de casi toda el agua de EE. UU. Muchos de los estudios tenían problemas de calidad.",
+      "sources": [
+        "PMID:39172715",
+        "PMID:39761023"
+      ]
+    },
+    {
+      "statement": "Hay debate sobre si los niveles más bajos de flúor que se agregan al agua de muchas ciudades afectan el IQ de los niños, y todavía no se sabe. La revisión de 2025 no encontró una relación clara por debajo de 1.5 mg/L cuando miró todos los estudios, pero sí encontró una en los estudios de mejor calidad. La EPA empezó una nueva revisión del flúor en 2025.",
+      "certainty": "contested",
+      "who_studied": "La misma revisión de 2025 de 74 estudios; la respuesta de sus autores a los críticos en 2025; y los avisos de revisión de la EPA de 2025 y 2026.",
+      "sources": [
+        "PMID:39761023",
+        "PMID:41393310",
+        "https://epa.gov/sdwa/fluoride-drinking-water"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés y los niños hasta más o menos los 8 años, cuyos dientes todavía se están formando, sobre todo los bebés que toman fórmula preparada con agua de pozo con mucho flúor. Las personas que toman agua con flúor muy alto por muchos años tienen riesgo de problemas en los huesos.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL (nivel máximo de contaminante), obligatorio para los sistemas de agua pública, fijado para proteger contra enfermedades de los huesos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Nivel secundario de la EPA",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secundario (guía), fijado para proteger contra las manchas en los dientes. No es obligatorio, pero los sistemas de agua comunitarios que tienen entre 2 y 4 mg/L deben avisar a sus clientes. La EPA aconseja usar otra agua para los niños de 8 años o menos cuando pasa de este nivel.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Guía de la World Health Organization (Organización Mundial de la Salud)",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Valor guía; es el nivel que la revisión del NTP de 2024 usó como punto de referencia.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use los niveles públicos de arriba como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si tiene un niño pequeño y usa agua de pozo, haga analizar el flúor de su pozo en un laboratorio certificado. El flúor solo se puede detectar con una prueba de laboratorio.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Si su pozo pasa de 2 mg/L, dé otra agua para tomar a los niños de 8 años o menos. El agua embotellada con la etiqueta 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) tiene poco o nada de flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para los bebés que toman fórmula, la fórmula lista para tomar tiene poco flúor; o mezcle la fórmula en polvo con agua embotellada baja en flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista para el flúor. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "Dígale al dentista de su hijo el nivel de flúor de su agua, para que le aconseje sobre la pasta de dientes y otros productos con flúor.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios acreditados por TCEQ",
+      "why": "Encuentre un laboratorio en Texas que analice agua de pozo para flúor.",
+      "url": "https://www.tceq.texas.gov/goto/certified_labs"
+    },
+    {
+      "name": "Texas A&M AgriLife Soil, Water and Forage Testing Lab",
+      "why": "Analiza el agua para metales y flúor. Llame al 979-845-4816 (número de la guía de análisis de pozos de TWDB, la junta de agua de Texas).",
+      "url": "https://www.twdb.texas.gov/groundwater/data/doc/Well_Water_Testing.pdf"
+    },
+    {
+      "name": "Su distrito de conservación de agua subterránea",
+      "why": "Puede saber los niveles de flúor de los pozos cerca de usted.",
+      "url": "https://www.twdb.texas.gov/groundwater/conservation_districts/index.asp"
+    },
+    {
+      "name": "Oficina de Texas A&M AgriLife Extension en su condado",
+      "why": "Ayuda local con el cuidado del pozo y las opciones de tratamiento.",
+      "url": "https://agrilifeextension.tamu.edu/counties"
+    }
+  ],
+  "honest_limits": "Esta tarjeta trata del flúor que está naturalmente alto en el agua de pozo. Si las ciudades deben agregar flúor al agua es un debate de política aparte, y esta tarjeta no toma partido. El flúor también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, como el azúcar, la falta de acceso a un dentista y la boca seca, así que los dientes manchados o con caries no quieren decir, por sí solos, que el agua tenga la culpa.",
+  "not_advice": true,
+  "last_checked": "2026-12-23"
+}

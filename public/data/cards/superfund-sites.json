@@ -1,0 +1,74 @@
+{
+  "id": "superfund-sites",
+  "name": "Superfund sites (EPA's most serious polluted land)",
+  "category": "industry",
+  "what_it_is": "A Superfund site is land, water or a building where hazardous waste was dumped or spilled and needs long-term cleanup. The worst ones go on EPA's National Priorities List (NPL). As of October 2026 there were 1,337 sites on the list.",
+  "where_it_comes_from": "Old factories, mines, landfills, waste dumps, wood-treating plants, military bases and similar places, often from decades ago. A site lands on the list when EPA testing gives it a high enough hazard score.",
+  "health": [
+    {
+      "statement": "Being on the list does not by itself mean people nearby are being exposed. A site can be listed for a possible release, and EPA's testing and investigation steps are how exposure gets checked.",
+      "certainty": "strong",
+      "who_studied": "EPA's description of how sites are scored, listed and investigated.",
+      "sources": [
+        "https://epa.gov/superfund/about-superfund-cleanup-process",
+        "https://www.epa.gov/superfund/superfund-national-priorities-list-npl"
+      ]
+    },
+    {
+      "statement": "Living near hazardous waste sites, landfills and industrial sites may be linked to low birth weight and birth defects. The studies can't prove the sites caused this.",
+      "certainty": "low",
+      "who_studied": "A 2017 review of 41 studies in wealthy countries since 1990. Most found a small rise in low birth weight and birth defects nearby, but not in infant deaths. Many used distance from the site instead of measuring exposure.",
+      "sources": [
+        "PMID:28558782"
+      ]
+    },
+    {
+      "statement": "For birth defects near landfills, the evidence is 'limited' and comes almost only from sites with industrial or hazardous waste.",
+      "certainty": "low",
+      "who_studied": "A 2018 Italian expert review of studies published 2011-2016, which graded evidence as sufficient, limited or inadequate.",
+      "sources": [
+        "PMID:30066535"
+      ]
+    }
+  ],
+  "most_at_risk": "Pregnant women and young children living very close to a site, people who drink private well water near a site with groundwater pollution, and people who eat fish or garden produce from contaminated areas. Actual risk depends on the site and how people come in contact with it.",
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Look up the site on EPA's 'Search for Superfund Sites Where You Live' page (pick Texas, then the site). Its page shows the cleanup stage, documents and contacts.",
+      "cost": "free",
+      "source": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live"
+    },
+    {
+      "step": "Call EPA Region 6 (covers Texas) toll-free at 800-533-3508 and ask for the Superfund community involvement program. Ask: what is in the soil and water, does it reach homes or wells, and are there use limits (like no digging or no fishing)?",
+      "cost": "free",
+      "source": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "step": "Check whether health scientists at ATSDR (part of CDC) wrote a health assessment for the site. You can browse them by state.",
+      "cost": "free",
+      "source": "https://wwwn.cdc.gov/TSP/PHA/PHALanding.aspx"
+    },
+    {
+      "step": "Speak up when EPA asks for public comment on listing or on its cleanup plan. EPA must respond to comments. Local groups can apply for a Technical Assistance Grant (up to $50,000 at first) to hire their own expert.",
+      "cost": "free",
+      "source": "https://epa.gov/superfund/technical-assistance-grant-tag-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "EPA Region 6 Superfund community involvement (800-533-3508)",
+      "why": "Questions about a site in Texas, Louisiana, Arkansas, Oklahoma or New Mexico.",
+      "url": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "name": "ATSDR public health assessments",
+      "why": "Health reviews of what people near a site may be exposed to.",
+      "url": "https://wwwn.cdc.gov/TSP/PHA/PHALanding.aspx"
+    }
+  ],
+  "honest_limits": "Being near a Superfund site doesn't tell you whether pollution reaches your home, yard, air or water. That depends on the chemicals, the ground, groundwater flow and the cleanup stage. Only the site's own documents and testing can answer that. Sites not on the list, and state cleanup sites, may not show up here.",
+  "not_advice": true,
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "1) Site count (1,337 final NPL sites, 37 proposed, 466 deleted, as of Oct 1, 2026) from EPA NPL page; update regularly. 2) EPA's regional contacts page lists only a region-wide toll-free number (800-533-3508) and office (214-665-6718) for Region 6; each site page usually names its own Community Involvement Coordinator, but I didn't fetch an example site page to confirm. 3) No dedicated systematic review of U.S. Superfund-site proximity and health was found in PubMed; health statements rely on broader polluted-site reviews (one European/Italian). 4) Texas also has state Superfund sites run by TCEQ; not covered here. 5) 'limits' left empty on purpose: there's no single number for Superfund sites. || 2026-12-23 science review: Verified EPA NPL page (1,337 final, 37 proposed, 466 deleted as of Oct 1, 2026), Region 6 contacts (800-533-3508, 214-665-6718), PMIDs 28558782 and 30066535. No changes."
+}

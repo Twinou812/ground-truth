@@ -1,0 +1,48 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, abra la llave del agua fría y luego la del agua caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Haga analizar el agua del pozo para ver si tiene bacterias coliformes y nitrato, para descartar aguas negras. El Departamento de Salud de Luisiana (LDH) analiza el agua de pozo para bacterias por $40 la muestra si usted mismo la toma. El nitrato necesita una prueba aparte en un laboratorio certificado.",
+      "cost": "unos $40 por las bacterias",
+      "source": "https://ldh.la.gov/page/2416"
+    },
+    {
+      "step": "Si el sulfato está alto, use agua embotellada para preparar la fórmula del bebé.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Análisis de bacterias de LDH para pozos privados",
+      "why": "Pida un análisis de bacterias por internet o en una unidad de salud de su parroquia. Si tiene preguntas, llame al 1-888-293-7020.",
+      "url": "https://ldh.la.gov/page/2416"
+    },
+    {
+      "name": "Lista de laboratorios certificados de LDH para agua potable",
+      "why": "Laboratorios certificados para algunas pruebas de agua potable. La lista no muestra el sulfato, así que llame a un laboratorio y pregunte si analiza el sulfato y el sulfuro de hidrógeno.",
+      "url": "https://ldh.la.gov/assets/oph/Center-EH/envepi/PWI/Certified_Drinking_Water_Chemistry_Labs_10.25.25.pdf"
+    },
+    {
+      "name": "Guía de LSU AgCenter para desinfectar un pozo",
+      "why": "Paso a paso para la cloración de choque. Dice que se recomienda contratar a un contratista de pozos para hacerlo.",
+      "url": "https://www.lsuagcenter.com/topics/family_home/home/design_construction/getting%20started/recovery_assistance/emergency-procedures-for-disinfecting-a-flooded-well"
+    },
+    {
+      "name": "Contratistas de pozos con licencia (Office of Conservation de Luisiana, la oficina de conservación del estado)",
+      "why": "Para encontrar o verificar a un contratista de pozos con licencia, llame al 225-342-8244.",
+      "url": "https://ldh.la.gov/page/2416"
+    }
+  ],
+  "last_checked": "2026-12-23",
+  "reviewer_notes": "Spanish translation of cards/LA/sulfate-and-sulfur-smell.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}
