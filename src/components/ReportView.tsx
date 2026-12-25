@@ -29,11 +29,16 @@ const btn = "min-h-12 rounded-full border-2 border-stone-600 bg-white px-5 py-2 
 type SrcKind = "reported" | "worked" | "model" | "self";
 /** One quiet line under a figure: who reported it, or that we worked it out
  * from whose data, and the date of our copy. Kept short so it doesn't distract. */
-function SourceLine({ kind, who, layer, report }: { kind: SrcKind; who: string; layer: string; report: Report }) {
+function SourceLine({ kind, who, layer, report, pick }: { kind: SrcKind; who: string; layer: string; report: Report; pick?: RegExp }) {
   const { t, lang } = useLang();
   const m = report.meta?.[layer];
   const pulled = m?.sources?.map((x) => x.pulled).find((x) => typeof x === "string" && /^\d{4}-\d{2}/.test(x)) ?? m?.built ?? m?.date_built ?? null;
-  const url = m?.sources?.map((x) => x.url).find((x) => typeof x === "string" && /^https:\/\//.test(x));
+  // A layer can hold several sources (the hazards layer has CDC, FEMA and Census),
+  // so `pick` chooses this figure's own source. With no match there is no link,
+  // because a link to another agency's page would be wrong.
+  const url = m?.sources
+    ?.map((x) => x.url)
+    .find((x) => typeof x === "string" && /^https:\/\//.test(x) && (!pick || pick.test(x)));
   const words = t(`src_${kind}`, { who: t(who) });
   return (
     <p className="text-base text-stone-600">
@@ -559,7 +564,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             </ul>
             {report.waterMore > 0 && (
               <p className="text-stone-700">
-                {t(report.waterScope === "county" ? "water_more_county" : "water_more", { n: report.waterMore })}
+                {t((report.waterScope === "county" ? "water_more_county" : "water_more") + (report.waterMore === 1 ? "_1" : ""), { n: report.waterMore })}
               </p>
             )}
             <p className="text-stone-700">{t("records_miss")}</p>
@@ -567,8 +572,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           </>
         )}
         <div className="space-y-1">
-          {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} />}
-          {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} />}
+          {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
+          {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
           {Object.keys(report.pfas).length > 0 && <SourceLine kind="reported" who="who_epa_ucmr" layer="pfas" report={report} />}
           {Object.keys(report.limits).length > 0 && <SourceLine kind="reported" who="who_tceq" layer="limits" report={report} />}
           {Object.keys(report.grades).length > 0 && (
@@ -632,8 +637,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <CardDisclosure key={c} id={c} />
         ))}
         <div className="space-y-1">
-          {report.well && <SourceLine kind="worked" who={report.state === "LA" ? "who_wqp" : "who_twdb"} layer="wells" report={report} />}
-          {report.arsenicModelP !== null && <SourceLine kind="model" who="who_usgs" layer="wells" report={report} />}
+          {report.well && <SourceLine kind="worked" who={report.state === "LA" ? "who_wqp" : "who_twdb"} layer="wells" report={report} pick={report.state === "LA" ? /waterquality|wqp/i : /twdb\.texas\.gov/i} />}
+          {report.arsenicModelP !== null && <SourceLine kind="model" who="who_usgs" layer="wells" report={report} pick={/usgs|doi\.org\/10\.5066/i} />}
         </div>
       </Section>
 
@@ -699,8 +704,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         <CardDisclosure id="data-centers" />
         <div className="space-y-1">
-          {report.tri.length > 0 && <SourceLine kind="self" who="who_epa" layer="facilities" report={report} />}
-          {report.superfund.length > 0 && <SourceLine kind="reported" who="who_epa" layer="facilities" report={report} />}
+          {report.tri.length > 0 && <SourceLine kind="self" who="who_epa" layer="facilities" report={report} pick={/toxics-release-inventory/i} />}
+          {report.superfund.length > 0 && <SourceLine kind="reported" who="who_epa" layer="facilities" report={report} pick={/\/frs\/|superfund|sems/i} />}
           <p className="text-base text-stone-600">
             {t("osm_credit")}{" "}
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline">
@@ -729,7 +734,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <p>{t("home_unknown")}</p>
         )}
         <CardDisclosure id="lead-paint-old-homes" />
-        {report.hazards?.housing && <SourceLine kind="worked" who="who_census" layer="hazards" report={report} />}
+        {report.hazards?.housing && <SourceLine kind="worked" who="who_census" layer="hazards" report={report} pick={/census\.gov\/programs-surveys\/acs/i} />}
       </Section>
 
       <Section id="sec-safe" title={t("sec_safe_water")} summary={sum.safe}>
@@ -791,7 +796,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         <CardDisclosure id="extreme-heat" />
         <CardDisclosure id="flooding-and-mold" />
         <div className="space-y-1">
-          {report.hazards?.nri && <SourceLine kind="worked" who="who_nri" layer="hazards" report={report} />}
+          {report.hazards?.nri && <SourceLine kind="worked" who="who_nri" layer="hazards" report={report} pick={/national-risk-index/i} />}
           {report.floodClaims && <SourceLine kind="worked" who="who_openfema" layer="flood" report={report} />}
           {report.floodClaims && (
             <p className="text-base text-stone-600" lang="en">
@@ -815,7 +820,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <p>{t("air_none")}</p>
         )}
         <CardDisclosure id="fine-particles-pm25" />
-        {latestPm && <SourceLine kind="worked" who="who_cdc" layer="hazards" report={report} />}
+        {latestPm && <SourceLine kind="worked" who="who_cdc" layer="hazards" report={report} pick={/data\.cdc\.gov/i} />}
       </Section>
 
       {report.studies.length > 0 && (
