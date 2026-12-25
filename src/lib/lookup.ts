@@ -1,6 +1,7 @@
 // Turns a ZIP code or a map pin into the facts for a report. Runs only in the
 // visitor's browser: the ZIP and the pin never leave their device.
 import { featureContains } from "./inside";
+import { numberCounty, tribalOverseer } from "./states";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type {
   DataCenter,
@@ -45,8 +46,12 @@ export interface Report {
   outsideZipNear: string | null;
   /** For a pin: true when the service-area map loaded and the spot is in none. */
   outsideWaterAreas: boolean;
-  /** How many water systems were left off the list (4 are shown, plus any matched by community). */
+  /** How many water systems were left off the list (4 are shown, plus any matched by community and any town's own). */
   waterMore: number;
+  /** The systems left off the list, by name. */
+  waterOthers: { pwsid: string; name: string }[];
+  /** Systems of this county that nothing ties to a ZIP code, so no ZIP's list can have them. */
+  unplaced: { pwsid: string; name: string }[];
   /** Layers that didn't load, so their sections say so instead of "none". */
   missing: string[];
   /** Per listed system: what it told TCEQ about limiting water use, and its PFAS tests. */
@@ -137,11 +142,26 @@ export function countyAt(
   return hit ? hit.properties.name : null;
 }
 
-/** The systems to show: the first 4, and every one matched by community (a tribal system would otherwise fall off the
- * end, because no map gives it a share of the ZIP code). The order stays the same. */
+/** "CITY OF X", "TOWN OF X", "X, VILLAGE OF": a town's own system, which people know by name. */
+const isTown = (name: string) => /\b(city|town|village) of\b/i.test(name);
+
+/** The systems to show: the first 4, every one matched by community (no map gives it a share of the ZIP code), and every
+ * city's, town's or village's own: a town covers little land, so in a big ZIP area it would fall behind rural systems.
+ * The order stays the same. */
 function toShow(water: Report["water"]) {
   let mapped = 0;
-  return water.filter((w) => w.how === "community" || ++mapped <= 4);
+  return water.filter((w) => w.how === "community" || ++mapped <= 4 || (w.how !== "county" && isTown(w.system.name)));
+}
+
+const byName = (list: WaterSystem[]) => list.map(({ pwsid, name }) => ({ pwsid, name })).sort((a, b) => a.name.localeCompare(b.name));
+
+/** Systems that serve people, are in this county by their number, and are in no ZIP area's list. */
+function noZip(b: StateBundle, countyFips: string | null | undefined) {
+  if (!countyFips) return [];
+  const mine = b.water.filter((w) => w.population > 0 && numberCounty(w.pwsid) === String(countyFips));
+  if (!mine.length) return [];
+  const placed = new Set(b.zctaWater.flatMap((r) => r.systems.map((s) => s.pwsid)));
+  return byName(mine.filter((w) => !placed.has(w.pwsid)));
 }
 
 export function buildReport(
@@ -196,6 +216,7 @@ export function buildReport(
   // spot didn't match and names the ZIP's systems instead).
   // A map pick and a ZIP lookup in the same ZIP list the same systems: the
   // ZIP's systems, with the one whose mapped area covers the spot first.
+  const slivers: WaterSystem[] = [];
   if (zcta) {
     const row = bundle.zctaWater.find((r) => r.zcta === zcta.zcta);
     for (const s of row?.systems ?? []) {
@@ -205,9 +226,15 @@ export function buildReport(
       else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share });
     }
     water.sort((a, b) => (b.share ?? 0) - (a.share ?? 0));
-    // Drop slivers (under 1% of the ZIP) when a bigger system is there.
+    // A city's own system matched by its name goes first when no mapped system covers a tenth of the ZIP area
+    // and none on the map carries the city's name.
+    if ((water[0]?.share ?? 0) < 0.1) {
+      const own = (w: Report["water"][number]) => (w.how === "community" && !tribalOverseer(w.system.pwsid) && !water.some((o) => o.how !== "community" && o.system.name.toUpperCase().includes((w.places?.[0] ?? "").toUpperCase())) ? 0 : 1);
+      water.sort((a, b) => own(a) - own(b));
+    }
+    // Slivers (under 1% of the ZIP) aren't shown in full when a bigger system is there, except a town's own; they are named under the list.
     if (water.some((w) => (w.share ?? 0) >= 0.01)) {
-      for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && (water[i].share ?? 0) < 0.01 && !atSpot.includes(water[i].system)) water.splice(i, 1);
+      for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && (water[i].share ?? 0) < 0.01 && !atSpot.includes(water[i].system) && !isTown(water[i].system.name)) slivers.push(...water.splice(i, 1).map((w) => w.system));
     }
   }
   // The systems covering the spot go first, marked; one the ZIP list missed is added.
@@ -281,6 +308,7 @@ export function buildReport(
   if (modelD > KM_WELL_CELL) model = null;
 
   const shown = toShow(water);
+  const others = byName([...water.filter((w) => !shown.includes(w)).map((w) => w.system), ...slivers]);
 
   return {
     state: bundle.state ?? "TX",
@@ -292,7 +320,9 @@ export function buildReport(
     waterScope,
     countyName: opts.countyName ?? zcta?.county_name ?? null,
     water: shown,
-    waterMore: water.length - shown.length,
+    waterMore: others.length,
+    waterOthers: others,
+    unplaced: bundle.missing?.includes("water") ? [] : noZip(bundle, zcta?.county_fips),
     missing: bundle.missing ?? [],
     limits: Object.fromEntries(
       shown

@@ -17,6 +17,11 @@ rc = subprocess.run([sys.executable, "-I", str(HERE / "add_tribal.py"), "TX"]).r
 if rc:
     sys.exit(f"add_tribal failed for TX (exit {rc}): site-data/TX/site must not be published")
 
+print("== add_by_town", flush=True)
+rc = subprocess.run([sys.executable, "-I", str(HERE / "add_by_town.py"), "TX", "--names-only"]).returncode
+if rc:
+    sys.exit(f"add_by_town failed for TX (exit {rc}): site-data/TX/site must not be published")
+
 print("== check_violations", flush=True)
 rc = subprocess.run([sys.executable, "-I", str(HERE / "check_violations.py"), "TX"]).returncode
 if rc:

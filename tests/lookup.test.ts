@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { buildReport, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
-import { stateForZip, tribalOverseer } from "../src/lib/states";
+import { numberCounty, stateForZip, tribalOverseer } from "../src/lib/states";
 import { translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthYear, parseMonth } from "../src/lib/dates";
@@ -406,6 +406,48 @@ t("a system on tribal land is always listed for its ZIP, after the mapped ones, 
   assert.equal(tribalOverseer("TX1620001"), null);
   assert.equal(tribalOverseer("LA1009011"), null);
   assert.ok(translate("es", "overseer_epa6") !== translate("en", "overseer_epa6"));
+});
+
+t("systems the list can't show are named once, and a county's systems with no ZIP are named too", () => {
+  const sys = (pwsid: string, name: string, population = 900) => ({ pwsid, name, population, source: "ground", violations_5y: [] });
+  const mapped = [1, 2, 3, 4, 5, 6].map((k) => sys(`TX246000${k}`, `WSC ${k}`));
+  const b: StateBundle = {
+    ...bundle, state: "TX",
+    zctas: [{ zcta: "76537", lat: 30.82, lon: -97.6, county_fips: "48491", county_name: "Williamson" }] as StateBundle["zctas"],
+    water: [...mapped, sys("TX2460020", "SLIVER MHP"), sys("TX2460030", "NOWHERE MUD"), sys("TX2460031", "WHOLESALE", 0), sys("TX1010001", "OTHER COUNTY MUD")],
+    zctaWater: [{ zcta: "76537", systems: [...mapped.map((m, k) => ({ pwsid: m.pwsid, share: 0.2 - k / 50, match: "overlap" as const })), { pwsid: "TX2460020", share: 0, match: "overlap" }] }],
+  };
+  const rep = buildReport(b, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  assert.equal(rep.water.length, 4);
+  assert.deepEqual(rep.waterOthers.map((x) => x.name), ["SLIVER MHP", "WSC 5", "WSC 6"]);
+  assert.equal(rep.waterMore, 3);
+  assert.deepEqual(rep.unplaced.map((x) => x.name), ["NOWHERE MUD"]);
+  // Nothing left out: nothing said.
+  const small = buildReport({ ...b, water: mapped.slice(0, 2), zctaWater: [{ zcta: "76537", systems: b.zctaWater[0].systems.slice(0, 2) }] }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  assert.equal(small.waterOthers.length + small.unplaced.length, 0);
+  assert.equal(numberCounty("TX2460001"), "48491");
+  assert.equal(numberCounty("LA1033030"), "22033");
+  assert.equal(numberCounty("061620001"), null);
+});
+
+t("cities EPA's map leaves out are listed in their own ZIP, and lead when no mapped system covers much of it", () => {
+  const read = (st: string, f: string) => JSON.parse(readFileSync(`public/data/${st}/${f}`, "utf8")).rows;
+  const of = (st: string, zip: string) => {
+    const zctas = read(st, "zcta.json"), z = zctas.find((x: { zcta: string }) => x.zcta === zip);
+    return buildReport({ ...bundle, state: st, zctas, water: read(st, "water-systems.json"), zctaWater: read(st, "zcta-water.json"), grades: [], studies: [] } as StateBundle, { kind: "zip", zip, lat: z.lat, lon: z.lon });
+  };
+  for (const [st, id, zip, first] of [["LA", "LA1033030", "70791", true], ["LA", "LA1055193", "70518", false], ["LA", "LA1055035", "70592", false], ["TX", "TX0200832", "77583", true], ["TX", "TX0710163", "79821", null], ["TX", "TX1050187", "78620", false]] as const) {
+    const rep = of(st, zip), i = rep.water.findIndex((w) => w.system.pwsid === id);
+    assert.ok(i >= 0 && rep.water[i].how === "community" && rep.water[i].places?.length === 1, `${id} isn't in ${zip}`);
+    if (first !== null) assert.equal(i === 0, first, `${id} in ${zip}`);
+    assert.ok(!rep.unplaced.some((u) => u.pwsid === id));
+  }
+  // The other systems of the same city stay listed as systems of their own.
+  assert.ok(of("LA", "70518").water.some((w) => w.system.pwsid === "LA1055003"));
+  assert.ok(of("LA", "70592").water.some((w) => w.system.pwsid === "LA1055195"));
+  // A town's own system is never left off its ZIP because rural systems cover more land.
+  for (const [st, name, zip] of [["TX", "CITY OF LIVINGSTON", "77351"], ["TX", "CITY OF KAUFMAN", "75142"], ["TX", "CITY OF SULPHUR SPRINGS", "75482"], ["LA", "CITY OF MONROE WATER SYSTEM", "71203"], ["LA", "TOWN OF NEW LLANO WATER SYSTEM", "71446"]])
+    assert.ok(of(st, zip).water.some((w) => w.system.name === name), `${name} isn't in ${zip}`);
 });
 
 t("the four tribal systems are in the published Texas and Louisiana data, tied to their own ZIPs", () => {

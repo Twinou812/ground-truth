@@ -39,6 +39,8 @@ the Water Quality Portal, USGS, FEMA, Census and others; each file's `meta` bloc
 in `pipeline/`, and copied into `public/data/TX/` and `public/data/LA/`.
 EPA numbers a few tribal water systems without the state's letters; `pipeline/add_tribal.py` adds them (the list,
 and how each one was tied to its ZIP code, is `pipeline/tribal_systems.csv`).
+EPA's service map leaves some systems out. `pipeline/add_by_town.py` ties a city's own to its ZIP code by the city in its name;
+the rest are named in the report as systems we can't place.
 The build offers both states; set `NEXT_PUBLIC_STATES=TX` to build Texas alone.
 Louisiana's water system grades are the Louisiana Department of Health's own,
 and LDH says a low grade doesn't by itself mean the water is unsafe. The date each source was

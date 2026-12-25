@@ -39,6 +39,15 @@ export function tribalOverseer(pwsid: string): "epa6" | null {
   return /^06\d{7}$/.test(pwsid) ? "epa6" : null;
 }
 
+/** The county (FIPS code) in a Texas or Louisiana system number. Texas numbers its counties 1 to 254 in the
+ * alphabet's order; Louisiana uses the FIPS code. Null for any other number. */
+export function numberCounty(pwsid: string): string | null {
+  const tx = /^TX(\d{3})\d{4}$/.exec(pwsid);
+  if (tx) return `48${String(Number(tx[1]) * 2 - 1).padStart(3, "0")}`;
+  const la = /^LA1(\d{3})\d{3}$/.exec(pwsid);
+  return la ? `22${la[1]}` : null;
+}
+
 export function isState(s: unknown): s is StateCode {
   return s === "TX" || s === "LA";
 }

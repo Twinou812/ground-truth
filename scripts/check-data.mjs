@@ -72,6 +72,11 @@ for (const id of { TX: ["061620001", "061870043", "061870124"], LA: ["061800001"
   if (!row) problems.push(`${st}/water-systems.json: tribal system ${id} is missing`);
   if (!(read("zcta-water.json")?.rows ?? []).some((r) => r.systems.some((s) => s.pwsid === id && s.match === "community" && s.places?.length))) problems.push(`${st}/zcta-water.json: tribal system ${id} isn't tied to a ZIP code`);
 }
+// Cities whose own system EPA's service map leaves out (pipeline/add_by_town.py ties them to their ZIP code by name).
+for (const [id, zip] of { TX: [["TX0200832", "77583"], ["TX0710163", "79821"], ["TX1050187", "78620"]], LA: [["LA1033030", "70791"], ["LA1055193", "70518"], ["LA1055035", "70592"]] }[st] ?? []) {
+  const links = (read("zcta-water.json")?.rows ?? []).filter((r) => r.systems.some((s) => s.pwsid === id));
+  if (!links.length) problems.push(`${st}/zcta-water.json: ${id} isn't tied to a ZIP code (it was ${zip})`);
+}
 const zw = read("zcta-water.json")?.rows ?? [];
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);

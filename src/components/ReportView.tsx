@@ -311,6 +311,37 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     { id: "sec-moving", title: t("sec_moving"), act: false },
   ];
 
+  // The systems the list can't show: said once, by name, so nobody takes a missing name for "no record".
+  const hereCounty = report.zcta?.county_name ? t("county", { county: report.zcta.county_name }) : "";
+  const left = report.waterOthers.length + report.unplaced.length;
+  const names = (list: { pwsid: string; name: string }[]) => (
+    <ul className="list-disc pl-6">
+      {list.map((x) => (
+        <li key={x.pwsid}>{niceName(x.name)}</li>
+      ))}
+    </ul>
+  );
+  const missing = left > 0 && (
+    <details>
+      <summary className="min-h-12 cursor-pointer font-semibold">{t("water_missing", { n: left })}</summary>
+      <div className="space-y-3 pt-2">
+        {report.waterOthers.length > 0 && (
+          <>
+            <p>{t(report.waterScope === "county" ? "water_missing_countywide" : "water_missing_zip", { county: hereCounty })}</p>
+            {names(report.waterOthers)}
+          </>
+        )}
+        {report.unplaced.length > 0 && (
+          <>
+            <p>{t("water_missing_unplaced", { county: hereCounty })}</p>
+            {names(report.unplaced)}
+          </>
+        )}
+        <p>{t("water_missing_end")}</p>
+      </div>
+    </details>
+  );
+
   return (
     <div className="xl:-mx-36 xl:grid xl:grid-cols-[13rem_minmax(0,1fr)] xl:items-start xl:gap-8">
     <SectionMenu items={menu} t={t} side />
@@ -367,7 +398,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {miss("water") ? (
           didntLoad
         ) : report.water.length === 0 ? (
-          <p>{t("water_none")}</p>
+          <>
+            <p>{t("water_none")}</p>
+            {missing}
+          </>
         ) : (
           <>
             <p>
@@ -416,7 +450,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     </p>
                     {report.water[wi].atSpot && <p className="font-semibold">{t("water_at_spot")}</p>}
                     {shareLine && <p className="text-stone-700">{shareLine}</p>}
-                    {how === "community" && serves?.length ? <p className="text-stone-700">{t("water_community", { places: serves.join(", ") })}</p> : null}
+                    {how === "community" && serves?.length ? (
+                      <p className="text-stone-700">
+                        {t(tribal ? "water_community" : "water_community_town", { places: serves.join(", "), id: s.pwsid })}
+                        {!tribal && report.water.some((o) => o.system !== s && o.system.name.toUpperCase().includes(serves[0].toUpperCase())) && <> {t("water_community_same", { place: serves[0] })}</>}
+                      </p>
+                    ) : null}
                     {s.boundary_type === "modeled" && <p className="text-stone-700">{t("water_modeled")}</p>}
                     {s.phone && (
                       <p>
@@ -507,7 +546,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                               ) : howLong(v.begin, v.end === "open" ? null : v.end, t) ? (
                                 t("violation_fixed_after", { dur: howLong(v.begin, v.end === "open" ? null : v.end, t) ?? "" })
                               ) : (
-                                t("violation_fixed")
+                                t(typeof v.end === "string" && v.end !== "open" && v.end < v.begin ? "violation_fixed_odd" : "violation_fixed")
                               )}
                             </li>
                           ))}
@@ -574,11 +613,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 );
               })}
             </ul>
-            {report.waterMore > 0 && (
-              <p className="text-stone-700">
-                {t((report.waterScope === "county" ? "water_more_county" : "water_more") + (report.waterMore === 1 ? "_1" : ""), { n: report.waterMore })}
-              </p>
-            )}
+            {missing}
             <p className="text-stone-700">{t("records_miss")}</p>
             <p className="text-stone-700">{t("boil_notices_note")}</p>
           </>
@@ -586,7 +621,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         <div className="space-y-1">
           {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
           {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
-          {report.water.some((w) => w.how === "community") && <SourceLine kind="worked" who="who_tribal_match" layer="zctaWater" report={report} pick={/^$/} />}
+          {report.water.some((w) => w.how === "community" && !tribalOverseer(w.system.pwsid)) && <SourceLine kind="worked" who="who_town_match" layer="zctaWater" report={report} pick={/^$/} />}
+          {report.water.some((w) => w.how === "community" && tribalOverseer(w.system.pwsid)) && <SourceLine kind="worked" who="who_tribal_match" layer="zctaWater" report={report} pick={/^$/} />}
           {Object.keys(report.pfas).length > 0 && <SourceLine kind="reported" who="who_epa_ucmr" layer="pfas" report={report} />}
           {Object.keys(report.limits).length > 0 && <SourceLine kind="reported" who="who_tceq" layer="limits" report={report} />}
           {Object.keys(report.grades).length > 0 && (
