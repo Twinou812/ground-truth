@@ -20,6 +20,9 @@ import type {
   Town,
   WaterGrade,
   Study,
+  UraniumMine,
+  Fire,
+  ZctaLands,
 } from "./types";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature as topoFeature } from "topojson-client";
@@ -90,7 +93,7 @@ async function fetchState(state: string): Promise<StateBundle> {
     getLayer<Rows<WaterSystem>>(`${base}/water-systems.json`, "water", missing, empty),
     getLayer<Rows<ZctaWater>>(`${base}/zcta-water.json`, "water", missing, empty),
     getLayer<Rows<WellCell>>(`${base}/wells-grid.json`, "wells", missing, empty),
-    getLayer<{ meta?: Meta; tri: TriFacility[]; superfund: Superfund[]; data_centers: DataCenter[] }>(
+    getLayer<{ meta?: Meta; tri: TriFacility[]; superfund: Superfund[]; data_centers: DataCenter[]; uranium_mines?: UraniumMine[] }>(
       `${base}/facilities.json`,
       "facilities",
       missing,
@@ -105,6 +108,13 @@ async function fetchState(state: string): Promise<StateBundle> {
   const studies = await getJson<{ rows?: Study[] }>(`/data/studies.json`).catch(() => ({ rows: [] as Study[] }));
   // Only Louisiana grades its water systems; a missing grades file just means no grades shown.
   const grades = state === "LA" ? await getJson<Rows<WaterGrade>>(`${base}/water-grades.json`).catch(() => empty as Rows<WaterGrade>) : (empty as Rows<WaterGrade>);
+  // New Mexico's own layers. A missing one is named, so the report never shows a false "none".
+  const nm = state === "NM";
+  const [fires, oilGas, lands] = await Promise.all([
+    nm ? getLayer<{ meta?: Meta; fires: Fire[]; rows: { zcta: string; fires: number[] }[] }>(`${base}/fires.json`, "fires", missing, { fires: [], rows: [] }) : { fires: [] as Fire[], rows: [] as { zcta: string; fires: number[] }[], meta: undefined },
+    nm ? getLayer<Rows<{ zcta: string; wells: number }>>(`${base}/oil-gas.json`, "oilgas", missing, empty) : (empty as Rows<{ zcta: string; wells: number }>),
+    nm ? getOptional<Rows<ZctaLands>>(`${base}/lands.json`, empty) : (empty as Rows<ZctaLands>),
+  ]);
   const meta: Record<string, Meta> = {
     zcta: zcta.meta ?? {},
     water: water.meta ?? {},
@@ -115,6 +125,7 @@ async function fetchState(state: string): Promise<StateBundle> {
     limits: limits.meta ?? {},
     pfas: pfas.meta ?? {},
     flood: flood.meta ?? {},
+    ...(nm ? { fires: fires.meta ?? {}, oilGas: oilGas.meta ?? {}, lands: lands.meta ?? {} } : {}),
   };
   // Tidy the rows so one odd value can't break the page: ZIPs as text, numbers
   // that are really numbers, lists that are really lists, places with a location.
@@ -145,6 +156,7 @@ async function fetchState(state: string): Promise<StateBundle> {
     ...h,
     zcta: String(h.zcta).padStart(5, "0"),
     pm25: list<{ year: number; value: number }>(h.pm25).filter((p) => num(p?.value) !== null && num(p?.year) !== null),
+    pm25_days_over_35: list<{ year: number; days: number }>(h.pm25_days_over_35).filter((p) => num(p?.days) !== null && num(p?.year) !== null),
   }));
   return {
     state,
@@ -152,6 +164,13 @@ async function fetchState(state: string): Promise<StateBundle> {
       (s) => s?.state === state && typeof s.url === "string" && /^https:\/\//.test(s.url) && list<Study["places"][number]>(s.places).some(hasPlace) && !!s.en && !!s.es,
     ),
     grades: list<WaterGrade>(grades.rows).filter((g) => typeof g?.pwsid === "string" && typeof g?.grade === "string" && /^[A-F]$/.test(g.grade)),
+    mines: list<UraniumMine>(facilities.uranium_mines).filter(hasPlace),
+    fires: {
+      fires: list<Fire>(fires.fires).filter((f) => typeof f?.name === "string" && num(f?.year) !== null).map((f) => ({ ...f, rings: list<[number, number][]>(f.rings) })),
+      byZip: list<{ zcta: string; fires: number[] }>(fires.rows).map((r) => ({ zcta: String(r.zcta), fires: list<number>(r.fires) })),
+    },
+    oilGas: list<{ zcta: string; wells: number }>(oilGas.rows).filter((r) => num(r?.wells) !== null).map((r) => ({ ...r, zcta: String(r.zcta) })),
+    lands: list<ZctaLands>(lands.rows).map((r) => ({ zcta: String(r.zcta), lands: list<ZctaLands["lands"][number]>(r.lands).filter((l) => typeof l?.name === "string") })),
     zctas,
     water: waterRows,
     zctaWater: zw,
@@ -218,6 +237,39 @@ export function loadZctaShapes(state: string) {
   );
 }
 
+export type LandShapes = { land: FeatureCollection<Geometry, { name: string }> | null; chapter: FeatureCollection<Geometry, { cid: string; name: string }> | null };
+const landShapes = new Map<string, Promise<LandShapes | null>>();
+
+/** Tribal land and Navajo Nation chapter outlines (New Mexico). Only loaded when someone drops a pin. */
+export function loadLandShapes(state: string): Promise<LandShapes | null> {
+  if (state.toUpperCase() !== "NM") return Promise.resolve(null);
+  const path = `/data/NM/lands-shapes.json`;
+  return cacheUnlessFailed(
+    landShapes,
+    path,
+    () =>
+      getOptional<{ land?: unknown; chapter?: unknown } | null>(path, null).then((raw) =>
+        raw ? { land: asFeatures<{ name: string }>(raw.land, "land"), chapter: asFeatures<{ cid: string; name: string }>(raw.chapter, "chapter") } : null,
+      ),
+    (v) => v === null,
+  );
+}
+
+export type OilGasPoints = { lat: number[]; lon: number[] };
+const oilGasPoints = new Map<string, Promise<OilGasPoints | null>>();
+
+/** Active oil and gas well spots (New Mexico), degrees x 10,000, sorted by latitude. Only loaded when someone drops a pin. */
+export function loadOilGasPoints(state: string): Promise<OilGasPoints | null> {
+  if (state.toUpperCase() !== "NM") return Promise.resolve(null);
+  const path = `/data/NM/oil-gas-points.json`;
+  return cacheUnlessFailed(
+    oilGasPoints,
+    path,
+    () => getOptional<OilGasPoints | null>(path, null).then((p) => (p && Array.isArray(p.lat) && Array.isArray(p.lon) && p.lat.length === p.lon.length ? p : null)),
+    (v) => v === null,
+  );
+}
+
 const counties = new Map<string, Promise<FeatureCollection<Geometry, { fips: string; name: string }>>>();
 
 const towns = new Map<string, Promise<Town[]>>();
@@ -244,8 +296,8 @@ const cardSets = new Map<string, Promise<CardSet>>();
 /** Every science card in one language, in one file (made at build time by
  * scripts/bundle-cards.mjs). Spanish falls back to English card by card. */
 export function loadAllCards(lang: "en" | "es", state = "TX") {
-  // Louisiana cards are the same science with Louisiana's local steps and phone numbers.
-  const file = state === "LA" ? `all.LA.${lang}.json` : `all.${lang}.json`;
+  // Other states' cards are the same science with that state's own local steps and phone numbers.
+  const file = state === "TX" ? `all.${lang}.json` : `all.${state}.${lang}.json`;
   return cacheUnlessFailed(cardSets, file, async () => {
     const rows = await getJson<{ cards: (ScienceCard & { english?: boolean })[] }>(`/data/cards/${file}`);
     const m: CardSet = new Map();

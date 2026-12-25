@@ -7,8 +7,8 @@ It only touches systems that are in water-systems.json and in no row of zcta-wat
   which is how Texas and Louisiana are run; it reads no EPA file)
 - exactly one town of that name in towns.json, in the system's county: the one in its number (Texas and
   Louisiana number systems by county) or in EPA's record. Only a name like "CITY OF X" can do without a county
-- when only CITY_SERVED names the town, a small town (at most 2 ZIP areas centered within 5 miles), because in a city
-  the middle of town says little about where a small system is
+- when only CITY_SERVED names the town, a small town (at most 2 ZIP areas centered within 5 miles, and at most
+  20,000 people in the Census Bureau's estimates), because in a city the middle of town says little about where a small system is
 Then the system goes to the ZIP area around the middle of that town, as match=community with places=[town].
 Everything else is printed as not placed; nothing is guessed. Old rows don't change, and the build date isn't moved.
 Tribal systems are left to tribal_systems.csv and pipeline-nm/tribal_places.csv.
@@ -81,6 +81,17 @@ def inside(lon, lat, rings):
     return odd
 
 
+def big_places(st):
+    """{town name: people} for incorporated places of more than 20,000, from the Census estimates file the pipeline already uses."""
+    fips = {"NM": "35"}.get(st)
+    hits = sorted((ROOT / "data" / "raw").glob(f"**/sub-est2025_{fips}.csv")) if fips else []
+    if not hits:
+        sys.exit(f"add_by_town {st}: no Census population estimates file for this state, so a city can't be told from a small town. Nothing was written.")
+    with open(hits[-1], encoding="latin-1", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r["SUMLEV"] == "162"]
+    return {key(re.sub(r" (city|town|village)$", "", r["NAME"])): int(r["POPESTIMATE2025"]) for r in rows if int(r["POPESTIMATE2025"]) > 20000}
+
+
 def main(argv):
     dry = "--dry-run" in argv
     names_only = "--names-only" in argv
@@ -94,6 +105,7 @@ def main(argv):
     linked = {s["pwsid"] for r in zw["rows"] for s in r["systems"]}
     todo = {r["pwsid"]: r for r in ws["rows"] if r["pwsid"] not in linked}
     city, county = collections.defaultdict(set), collections.defaultdict(set)
+    big = {} if names_only else big_places(st)
     if not names_only:
         with zipfile.ZipFile(sdwa_zip()) as z:
             for r in csv.DictReader(io.TextIOWrapper(z.open("SDWA_GEOGRAPHIC_AREAS.csv"), encoding="latin-1")):
@@ -120,6 +132,8 @@ def main(argv):
         return zip_at[k]
 
     def crowded(t):
+        if key(t["name"]) in big:
+            return True
         c = math.cos(math.radians(t["lat"]))
         return sum(math.hypot((r["lon"] - t["lon"]) * 69.17 * c, (r["lat"] - t["lat"]) * 69) <= 5 for r in zc["rows"] if r.get("lat") is not None) > 2
 
@@ -138,7 +152,7 @@ def main(argv):
                 if len(hits) > 1:
                     why = f"{len(hits)} towns named {n}"
                 elif hits and how == "record" and crowded(hits[0][0]):
-                    why = f"EPA's record says only {hits[0][0]['name']}, which has several ZIP codes"
+                    why = f"EPA's record says only {hits[0][0]['name']}, which is too big or has too many ZIP codes for its middle to say where this is"
                 elif hits:
                     return (hits[0][0]["name"], hits[0][1], how), None
                 elif n and how == "record":

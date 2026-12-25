@@ -1,0 +1,54 @@
+{
+  "where_it_comes_from": "En Nuevo México, las tormentas del monzón de verano pueden causar inundaciones repentinas. Los incendios forestales lo empeoran, porque el agua corre sobre la tierra quemada casi como sobre el pavimento. En julio de 2025 cayeron unas 3.5 pulgadas de lluvia en unos 90 minutos sobre la zona quemada por el incendio South Fork, arriba de Ruidoso, y la inundación mató a tres personas. El servicio de meteorología dice que las zonas quemadas pueden mandar lodo y escombros por lo menos 2 años, y a veces hasta 5. El estado dice que el riesgo más alto de inundación puede durar más de 10 años en algunos lugares. Adentro, las goteras del techo y las fugas de las tuberías y de los enfriadores evaporativos (swamp coolers) pueden causar humedad y moho aunque no haya inundación.",
+  "what_you_can_do": [
+    {
+      "step": "¿Vive cerca o cuesta abajo de una zona quemada por un incendio forestal (burn scar)? Ahí, mucha menos lluvia de lo normal puede causar una inundación repentina. Cuando haya un aviso de inundación repentina (flash flood warning), vaya a un lugar más alto de inmediato. No camine ni maneje por agua de inundación. Dé la vuelta, no se ahogue.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/abq/northamericanmonsoon-flashfloods"
+    },
+    {
+      "step": "Si el agua de la inundación llegó a su pozo privado, no tome el agua ni se lave con ella hasta que le hagan una prueba. Use otra fuente segura, como agua embotellada. No se acerque a la bomba del pozo mientras esté inundada, por el riesgo de una descarga eléctrica. Si las partes eléctricas quedaron bajo el agua, llame a una compañía de pozos en vez de volver a prenderla usted mismo. Pida que limpien y desinfecten el pozo. Espere de 7 a 10 días para que se vaya el cloro, y luego pida una prueba de bacterias antes de tomar el agua.",
+      "cost": "varía",
+      "source": "https://nmtracking.doh.nm.gov/contentfile/pdf/environment/climate/flooding/PrivateWells_and_Flood_FirePrimer_2022.pdf"
+    },
+    {
+      "step": "Limpie el moho: pare el agua, seque por completo lo que esté mojado y talle las superficies duras con detergente y agua. No pinte ni ponga sellador encima del moho. Tire las alfombras y los paneles del techo (plafones) que tengan moho. No use un sistema de calefacción o de aire acondicionado que pueda tener moho. Si el agua de la inundación vino del drenaje (aguas negras), llame a un profesional.",
+      "cost": "unos $5-20 para limpiar, más si hay que reemplazar cosas",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "¿Renta? La ley de Nuevo México dice que su arrendador (landlord) debe hacer las reparaciones necesarias para que su casa sea segura. Dígale por escrito qué hay que arreglar, y guarde fotos y copias. Si no lo arregla dentro de 7 días después de su aviso, la ley puede permitirle pagar menos renta hasta que lo haga. Las reglas pueden ser diferentes en tierras tribales. Hable con un servicio de ayuda legal gratis antes de dejar de pagar cualquier parte de la renta.",
+      "cost": "gratis",
+      "source": "https://law.justia.com/codes/new-mexico/chapter-47/article-8/section-47-8-27-2/"
+    },
+    {
+      "step": "Piense en un seguro de inundación antes de la temporada de lluvias. Una póliza federal nueva por lo general empieza después de esperar 30 días. Después de un incendio forestal en terreno federal, puede que no haya que esperar, si la compra dentro de los 60 días después de que contengan el incendio. Pregunte a un agente de seguros, o llame al National Flood Insurance Program (programa nacional de seguro contra inundaciones) al 877-336-2627.",
+      "cost": "varía",
+      "source": "https://fema.gov/print/pdf/node/684793"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Salud de Nuevo México, preguntas de salud sobre el agua de pozo (505-827-0006)",
+      "why": "Preguntas de salud sobre el agua de un pozo privado después de una inundación o un incendio.",
+      "url": "https://nmtracking.doh.nm.gov/contentfile/pdf/environment/climate/flooding/PrivateWells_and_Flood_FirePrimer_2022.pdf"
+    },
+    {
+      "name": "National Flood Insurance Program, seguro contra inundaciones (877-336-2627)",
+      "why": "Preguntas sobre el seguro de inundación y el tiempo de espera después de un incendio forestal.",
+      "url": "https://fema.gov/print/pdf/node/684793"
+    },
+    {
+      "name": "New Mexico Legal Aid, ayuda legal gratis (1-833-545-4357)",
+      "why": "Solicite ayuda legal gratis, por ejemplo si el arrendador no hace las reparaciones. Teléfono: de lunes a jueves, de 10 AM a 1 PM. También puede hacer la solicitud en línea. Tiene un programa para nativos americanos (Native American Program).",
+      "url": "https://newmexicolegalaid.org/contact-us/"
+    },
+    {
+      "name": "FEMA Flood Map Service Center (centro de mapas de inundación)",
+      "why": "Mapa de inundaciones gratis para su dirección. Estar fuera de una zona de alto riesgo no es 'cero riesgo'.",
+      "url": "https://msc.fema.gov/portal/howto"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the New Mexico English overlay (cards-NM/flooding-and-mold.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}

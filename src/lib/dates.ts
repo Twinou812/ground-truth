@@ -33,3 +33,14 @@ export function fullDate(s: string | null | undefined, lang: "en" | "es") {
     year: "numeric",
   });
 }
+
+/** "from January 2022 to June 2026", "from April to June 2026" or "in June 2026"; "de abril a junio de 2026" in Spanish. */
+export function monthSpan(from: string, to: string, lang: "en" | "es") {
+  const a = parseMonth(from);
+  const b = parseMonth(to);
+  if (!a || !b) return "—";
+  const month = (m: number) => new Date(2000, m, 1).toLocaleDateString(lang === "es" ? "es-US" : "en-US", { month: "long" });
+  if (a[0] === b[0] && a[1] === b[1]) return `${lang === "es" ? "en" : "in"} ${monthYear(to, lang)}`;
+  const start = a[0] === b[0] ? month(a[1]) : monthYear(from, lang);
+  return lang === "es" ? `de ${start} a ${monthYear(to, lang)}` : `from ${start} to ${monthYear(to, lang)}`;
+}

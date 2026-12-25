@@ -1,0 +1,63 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Haga analizar el agua de su llave en un laboratorio certificado por el Departamento de Medio Ambiente de Nuevo México (vea 'a quién llamar'). La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Las pruebas de pozo gratis de Nuevo México no incluyen el plomo. Si tiene agua de la ciudad, también puede llamar a su compañía de agua y preguntar sobre el plomo.",
+      "cost": "unos $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo sobre una prueba de plomo en la sangre. El departamento de salud de Nuevo México dice que a los niños con Medicaid se les debe hacer la prueba a los 12 meses y otra vez a los 24 meses, o entre los 3 y los 6 años si nunca se la han hecho.",
+      "cost": "varía",
+      "source": "https://www.nmhealth.org/go/lead"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte si su casa tiene una línea de servicio de plomo y cómo hacer analizar su agua. El número está en su recibo del agua.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "name": "Lista de laboratorios certificados, Drinking Water Bureau de NMED (oficina de agua potable; 877-654-8720)",
+      "why": "Encuentre un laboratorio que analice el plomo. Busque el código Pb/Cu y luego llame para preguntar cómo analizar el agua de su llave.",
+      "url": "https://www.env.nm.gov/drinking_water/sampling-and-analysis/"
+    },
+    {
+      "name": "Programa de Nuevo México para prevenir el envenenamiento por plomo en niños (1-833-796-8773)",
+      "why": "Programa del estado que lleva el registro de las pruebas de plomo en la sangre, ayuda a las familias después de un resultado alto y puede hacer visitas a la casa.",
+      "url": "https://www.nmhealth.org/go/lead"
+    },
+    {
+      "name": "Get The Lead Out New Mexico (programa para sacar el plomo del agua; 505-405-7804)",
+      "why": "Pruebas gratis de plomo en el agua de las escuelas públicas y guarderías con licencia. Para las escuelas y guarderías en tierras tribales, la EPA da fondos directamente a las tribus.",
+      "url": "https://www.env.nm.gov/gtlo/"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "La Nación Navajo (Diné) dirige su propio programa de agua potable. Pregunte por las pruebas de plomo del sistema que sirve a su casa.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de los 19 Pueblos de Nuevo México (como Zuni y Laguna), de la Jicarilla Apache Nation y de la Mescalero Apache Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-NM/lead.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

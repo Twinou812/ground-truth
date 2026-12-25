@@ -1,17 +1,17 @@
 // Run: npx jiti tests/lookup.test.ts  (uses the made-up sample data)
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { buildReport, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
+import { buildReport, countWells, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { numberCounty, stateForZip, tribalOverseer } from "../src/lib/states";
-import { translate } from "../src/lib/i18n";
+import { stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
-import { fullDate, monthYear, parseMonth } from "../src/lib/dates";
-import { urgency } from "../src/lib/actions";
-import { isOutage, leadAbove, mostUrgentOpen, pickActions, violationOrder } from "../src/lib/actions";
+import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
+import { isOutage, leadAbove, pickActions } from "../src/lib/actions";
+import { currentViolations, isOpen, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
-import type { StateBundle } from "../src/lib/types";
+import type { StateBundle, Violation } from "../src/lib/types";
 import type { FeatureCollection, Geometry } from "geojson";
 
 const r = (f: string) => JSON.parse(readFileSync(`sample-data/TX/${f}`, "utf8"));
@@ -24,6 +24,8 @@ const bundle: StateBundle = {
 };
 
 const shapes = r("zcta-shapes.json") as FeatureCollection<Geometry, { zcta: string }>;
+
+const firstCurrent = (list: Violation[]) => currentViolations(list, null)[0];
 
 let n = 0;
 function t(name: string, fn: () => void) { fn(); n++; console.log("ok", name); }
@@ -209,12 +211,12 @@ t("every open violation counts: a germ problem wins over a newer open one of ano
     assert.equal(acts[0].params?.date?.slice(0, 4), list.find((x) => x.contaminant.startsWith("Coliform"))!.begin.slice(0, 4));
   }
   // E. coli outranks coliform, and nitrate outranks a newer arsenic one.
-  assert.equal(mostUrgentOpen([v("Coliform (TCR)", "2026-01-01"), v("E. coli", "2025-01-01")])?.contaminant, "E. coli");
-  assert.equal(mostUrgentOpen([v("Arsenic", "2026-06-01"), v("Nitrate", "2025-01-01")])?.contaminant, "Nitrate");
+  assert.equal(firstCurrent([v("Coliform (TCR)", "2026-01-01"), v("E. coli", "2025-01-01")])?.contaminant, "E. coli");
+  assert.equal(firstCurrent([v("Arsenic", "2026-06-01"), v("Nitrate", "2025-01-01")])?.contaminant, "Nitrate");
   // A fixed germ violation doesn't raise the germ alert.
-  assert.equal(mostUrgentOpen([v("E. coli", "2026-01-01", false), v("Arsenic", "2025-01-01")])?.contaminant, "Arsenic");
-  // The list shows open ones first, then newest fixed ones.
-  const ordered = violationOrder([v("TTHM", "2026-04-01", false), v("Arsenic", "2024-01-01"), v("E. coli", "2023-01-01")]).map((x) => x.contaminant);
+  assert.equal(firstCurrent([v("E. coli", "2026-01-01", false), v("Arsenic", "2025-01-01")])?.contaminant, "Arsenic");
+  // The list shows open ones first, then the ones that ended.
+  const ordered = violationLines([v("TTHM", "2026-04-01", false), v("Arsenic", "2024-01-01"), v("E. coli", "2023-01-01")], null).map((x) => x.contaminant);
   assert.deepEqual(ordered, ["E. coli", "Arsenic", "TTHM"]);
   // Both languages have the new wording, and none of it claims a boil notice was issued.
   for (const lang of ["en", "es"] as const)
@@ -464,6 +466,151 @@ t("the four tribal systems are in the published Texas and Louisiana data, tied t
   }
 });
 
+// ---- New Mexico
+const sq = (x: number, y: number, d = 0.2): Geometry => ({ type: "Polygon", coordinates: [[[x, y], [x, y + d], [x + d, y + d], [x + d, y], [x, y]]] });
+const nmSys = (pwsid: string, name: string, population: number) => ({ pwsid, name, population, source: "ground", violations_5y: [] });
+const nm: StateBundle = {
+  ...bundle,
+  state: "NM", tri: [], superfund: [], dataCenters: [], limits: [], pfas: [], flood: [], grades: [], studies: [],
+  zctas: [{ zcta: "87420", lat: 36.8, lon: -108.7, county_fips: "35045", county_name: "San Juan" }, { zcta: "87401", lat: 36.7, lon: -108.2, county_fips: "35045", county_name: "San Juan" }],
+  water: [nmSys("NM3510001", "TOWN OF FARMVILLE", 40000), nmSys("NN3500245", "NTUA SHIPROCK", 15000), nmSys("NN3500200", "NTUA SANOSTEE", 900), nmSys("063500011", "PUEBLO UTILITY", 8000)] as StateBundle["water"],
+  zctaWater: [
+    { zcta: "87420", systems: [{ pwsid: "NM3510001", share: 0.03, match: "overlap" }, { pwsid: "NN3500245", match: "community", places: ["Shiprock"], chapters: ["2430001"] }, { pwsid: "NN3500200", match: "community", places: ["Sanostee"], chapters: ["2430002"] }] },
+    { zcta: "87401", systems: [{ pwsid: "NM3510001", share: 0.6, match: "overlap" }, { pwsid: "NN3500245", match: "community", places: ["Shiprock"], chapters: ["2430001"] }] },
+  ],
+  wells: [{ id: "n1", lat: 36.8, lon: -108.7, aquifers: [], uranium: { wells: 5, samples: 6, median: 40, share_over: { uranium_30: 0.4 }, newest_year: 2015 } }],
+  hazards: [{ zcta: "87420", pm25: [{ year: 2022, value: 6 }], pm25_days_over_35: [{ year: 2022, days: 3 }], nri: { wildfire: { rating: "Relatively High", score: 80 } } }],
+  mines: [{ id: "m1", name: "Old Mine", kind: "mine", land: "Navajo Nation", last_year: 1967, lat: 36.805, lon: -108.7 }],
+  fires: { fires: [{ id: 0, name: "Big Fire", year: 2024, acres: 17000, rings: [[[-108.6, 36.7], [-108.6, 36.9], [-108.5, 36.9], [-108.5, 36.7], [-108.6, 36.7]]] }], byZip: [{ zcta: "87401", fires: [0] }] },
+  oilGas: [{ zcta: "87401", wells: 250 }],
+  lands: [{ zcta: "87420", lands: [{ name: "Navajo Nation", share: 0.95 }] }, { zcta: "87401", lands: [{ name: "Navajo Nation", share: 0.1 }] }],
+};
+const nmFc = <P,>(rows: { p: P; g: Geometry }[]) => ({ type: "FeatureCollection" as const, features: rows.map((r) => ({ type: "Feature" as const, properties: r.p, geometry: r.g })) });
+const nmPin = (lat: number, lon: number) =>
+  buildReport(nm, { kind: "pin", lat, lon }, {
+    countyName: "San Juan", boundaries: nmFc([]) as FeatureCollection<Geometry, { pwsid: string }>,
+    zctaShapes: nmFc([{ p: { zcta: "87420" }, g: sq(-108.8, 36.7) }]),
+    landShapes: { land: nmFc([{ p: { name: "Navajo Nation" }, g: sq(-108.8, 36.7) }]), chapter: nmFc([{ p: { cid: "2430002", name: "Sanostee" }, g: sq(-108.8, 36.7, 0.05) }, { p: { cid: "2430001", name: "Shiprock" }, g: sq(-108.72, 36.76, 0.1) }]) },
+    oilGasPoints: { lat: [367000, 368000, 368010, 369000], lon: [-1087000, -1087000, -1087500, -1087000] },
+  });
+
+t("New Mexico ZIPs, county wording and state names in both languages", () => {
+  assert.equal(stateForZip("87420"), "NM");
+  assert.equal(stateForZip("88445"), "NM");
+  assert.equal(stateForZip("88510"), "TX");
+  assert.equal(translate("en", "county", { county: "San Juan" }, "NM"), "San Juan County");
+  assert.match(translate("es", "act_well_test", {}, "NM"), /uranio.*877-654-8720/);
+  assert.ok(!/Texas|TCEQ|AgriLife/.test(["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "loading", "map_label", "about_private_3"].map((k) => translate("en", k, {}, "NM") + translate("es", k, {}, "NM")).join(" ")));
+  assert.equal(stateList("en", ["TX", "LA", "NM"]), "Texas, Louisiana and New Mexico");
+  assert.equal(stateList("es", ["TX", "LA", "NM"]), "Texas, Luisiana y Nuevo México");
+});
+
+t("systems on tribal land are never sent to the state's lookup, and each goes to its own overseer", () => {
+  assert.equal(tribalOverseer("NN3500245"), "nnepa");
+  assert.equal(tribalOverseer("063500011"), "epa6");
+  assert.equal(tribalOverseer("093534020"), "epa9");
+  assert.equal(tribalOverseer("NM3510001"), null);
+  assert.equal(tribalOverseer("TX0350001"), null);
+});
+
+t("on Navajo land, systems EPA's map leaves out come first, and say which community", () => {
+  const rep = buildReport(nm, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
+  assert.deepEqual(rep.water.map((w) => w.system.pwsid), ["NN3500245", "NN3500200", "NM3510001"]);
+  assert.equal(rep.waterScope, "community");
+  assert.deepEqual(rep.water[0].places, ["Shiprock"]);
+  assert.deepEqual(rep.lands, ["Navajo Nation"]);
+  // Where the ZIP is mostly not Navajo land, the mapped system stays first.
+  assert.equal(buildReport(nm, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).water[0].system.pwsid, "NM3510001");
+});
+
+t("a pin puts its own chapter's system first and names the chapter", () => {
+  const rep = nmPin(36.72, -108.78);
+  assert.equal(rep.chapter, "Sanostee");
+  assert.equal(rep.water[0].system.pwsid, "NN3500200");
+  assert.equal(nmPin(36.8, -108.7).water[0].system.pwsid, "NN3500245");
+});
+
+t("uranium in nearby wells and an old mine close by lead to actions", () => {
+  const rep = buildReport(nm, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
+  assert.equal(rep.well?.id, "n1");
+  assert.equal(rep.mines.length, 1);
+  const keys = pickActions(rep).map((a) => a.key);
+  assert.ok(keys.includes("act_well_test") && keys.includes("act_uranium_mine"), keys.join());
+  assert.equal(pickActions(rep).find((a) => a.key === "act_well_test")?.card, "uranium");
+});
+
+t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
+  const zip = buildReport(nm, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 });
+  assert.deepEqual(zip.oilGas, { wells: 250, around: "zip" });
+  assert.equal(zip.fires[0].name, "Big Fire");
+  assert.deepEqual(buildReport(nm, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, { wells: 0, around: "zip" });
+  const pin = nmPin(36.8, -108.7);
+  assert.deepEqual(pin.oilGas, { wells: 1, around: "pin" });
+  assert.equal(pin.fires.length, 0);
+  assert.equal(nmPin(36.8, -108.61).fires.length, 1); // about half a mile west of the burned area
+  assert.equal(countWells({ lat: [368000], lon: [-1087000] }, 36.8, -108.75, 1), 0);
+  // A layer that didn't load is never read as "none".
+  assert.equal(buildReport({ ...nm, missing: ["oilgas"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
+});
+
+t("a New Mexico system that nothing ties to a ZIP is named, and the nearest old mill is given", () => {
+  const b: StateBundle = { ...nm, water: [...nm.water, nmSys("NN3510002", "BOARDMAN LOOP", 48), nmSys("NM3501124", "WHOLESALE", 0)] as StateBundle["water"], mines: [...(nm.mines ?? []), { id: "x", name: "Old Mill", kind: "mill", land: null, last_year: 1980, lat: 36.9, lon: -108.7 }] };
+  const rep = buildReport(b, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
+  assert.deepEqual(rep.unplaced.map((u) => u.pwsid), ["NN3510002", "063500011"]);
+  assert.equal(rep.nearestMill?.name, "Old Mill");
+  assert.equal(buildReport({ ...b, missing: ["water"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.length, 0);
+  for (const l of ["en", "es"] as const) for (const k of ["well_uranium_where", "water_missing_unplaced", "water_community_town", "water_intro_community_town"]) assert.notEqual(translate(l, k, {}, "NM"), k);
+});
+
+t("in the published New Mexico data, every ZIP's own point lands in that ZIP on the map", () => {
+  const dir = "public/data/NM";
+  if (!existsSync(`${dir}/zcta-shapes.json`)) return console.log("   (no New Mexico data here yet, so this check was skipped)");
+  const zctas = JSON.parse(readFileSync(`${dir}/zcta.json`, "utf8")).rows;
+  const shapes = asFeatures<{ zcta: string }>(JSON.parse(readFileSync(`${dir}/zcta-shapes.json`, "utf8")), "zcta");
+  const off = zctas.filter((z: { zcta: string; lat: number; lon: number }) => !shapes!.features.some((f) => f.properties.zcta === z.zcta && featureContains(f, z.lon, z.lat))).map((z: { zcta: string }) => z.zcta);
+  assert.deepEqual(off, []);
+});
+
+t("in the published New Mexico data, every tribal water system is in a ZIP area, except the two no record places", () => {
+  const dir = "public/data/NM";
+  if (!existsSync(`${dir}/zcta-water.json`)) return console.log("   (no New Mexico data here yet, so this check was skipped)");
+  const ids = JSON.parse(readFileSync(`${dir}/water-systems.json`, "utf8")).rows.map((r: { pwsid: string }) => r.pwsid).filter((p: string) => /^(\d{9}|NN\d+)$/.test(p));
+  const linked = new Set(JSON.parse(readFileSync(`${dir}/zcta-water.json`, "utf8")).rows.flatMap((r: { systems: { pwsid: string }[] }) => r.systems.map((x) => x.pwsid)));
+  assert.ok(ids.includes("063500191"), "Taos Pueblo");
+  assert.deepEqual(ids.filter((p: string) => !linked.has(p)).sort(), ["NN3503054", "NN3510002"]);
+});
+
+t("New Mexico gets a radon action, a whole radon card in both languages, and none of it names a state where every state could share it", () => {
+  const rep = buildReport({ ...nm, wells: [], mines: [] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 });
+  assert.equal(pickActions(rep).find((a) => a.key === "act_radon")?.card, "radon");
+  assert.ok(!pickActions(buildReport({ ...bundle, state: "TX" }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 })).some((a) => a.key === "act_radon"));
+  for (const dir of ["content/cards-NM", "content/cards-NM/es"]) {
+    const c = JSON.parse(readFileSync(`${dir}/radon.json`, "utf8"));
+    assert.ok(!/New Mexico|Nuevo M|Texas|Louisiana|Navajo/.test(JSON.stringify([c.what_it_is, c.health, c.most_at_risk, c.limits, c.honest_limits])), dir);
+  }
+  for (const l of ["en", "es"] as const) for (const k of ["radon_intro", "radon_kit", "act_radon", "moving_radon", "rad_uranium", "rad_radium", "rad_alpha", "mines_soil"]) assert.notEqual(translate(l, k, {}, "NM"), k);
+  assert.doesNotMatch(translate("en", "sec_home", {}, "TX") + translate("en", "sec_home", {}, "LA"), /radon/i);
+});
+
+t("soil tests at old uranium mines show for the ZIP codes beside them, with the average or a plain word that there is none", () => {
+  const soil = JSON.parse(readFileSync("content/studies.json", "utf8")).rows.filter((r: { id: string }) => r.id.startsWith("epa-soil-"));
+  assert.equal(soil.length, 4);
+  for (const r of soil) {
+    assert.match(r.en.found + r.en.cant_tell, /averaged|no average|find an average/);
+    assert.match(r.en.cant_tell, /mine land/);
+    const p = r.places[0];
+    const at = { ...nm, zctas: [{ zcta: "87999", lat: p.lat, lon: p.lon, county_fips: "35031", county_name: "McKinley" }], studies: soil };
+    assert.ok(buildReport(at, { kind: "zip", zip: "87999", lat: p.lat, lon: p.lon }).studies.some((x) => x.id === r.id), r.id);
+  }
+});
+
+t("Texas and Louisiana reports get none of New Mexico's parts", () => {
+  const rep = buildReport({ ...bundle, state: "TX" }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  assert.equal(rep.oilGas, null);
+  assert.equal(rep.mines.length + rep.fires.length + rep.lands.length, 0);
+  assert.equal(rep.chapter, null);
+});
+
 t("dates from the data read in the reader's language, never as raw English", () => {
   assert.deepEqual(parseMonth("September 2026"), [2026, 8]);
   assert.deepEqual(parseMonth("Sept 2026"), [2026, 8]);
@@ -477,10 +624,95 @@ t("dates from the data read in the reader's language, never as raw English", () 
   assert.equal(fullDate("2026-12-23", "en"), "December 23, 2026");
 });
 
+// The shapes below are copied from EPA's file: a limit checked every quarter is one closed violation per quarter.
+const quarter = (contaminant: string, y: number, q: number, status = "Archived"): Violation => {
+  const end = `${y}-${["03-31", "06-30", "09-30", "12-31"][q - 1]}`;
+  return { contaminant, rule: `${contaminant} Rule`, begin: `${y}-${["01", "04", "07", "10"][q - 1]}-01`, end, returned_to_compliance: true, status, fixed: end };
+};
+const quarters = (contaminant: string, from: number, to: number, status?: string) =>
+  Array.from({ length: to - from + 1 }, (_, i) => quarter(contaminant, Math.floor((from + i) / 4), ((from + i) % 4) + 1, status));
+const Q = (y: number, q: number) => y * 4 + q - 1;
+
+t("a system over a limit every quarter reads as one run to the newest quarter, needs attention, and is never called fixed", () => {
+  const list = quarters("Nitrate", Q(2022, 1), Q(2026, 2));
+  const [l, ...rest] = violationLines(list, "2026-06-30", "2021-12-23");
+  assert.equal(rest.length, 0);
+  assert.deepEqual([l.kind, l.begin, l.end, l.quarters, l.fromStart, l.limit, l.count], ["now", "2022-01-01", "2026-06-30", 18, true, true, 18]);
+  assert.ok(!list.some(isOpen), "EPA doesn't call these open, and neither do we");
+  // The action asks for the newest test, and the date is the last quarter on record.
+  const sys = { ...bundle.water[0], violations_5y: list };
+  const rep = buildReport({ ...bundle, water: [sys, ...bundle.water.slice(1)] }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  assert.equal(rep.newestQuarter, "2026-06-30");
+  const act = pickActions(rep).find((a) => a.key.startsWith("act_water_over"));
+  assert.equal(act?.params?.date, "2026-06-30");
+  assert.equal(act?.params?.what, "Nitrate");
+  // A run that starts later doesn't claim to go back to the start of the records.
+  assert.equal(violationLines(quarters("Arsenic", Q(2023, 1), Q(2026, 2)), "2026-06-30", "2021-12-23")[0].fromStart, false);
+});
+
+t("a gap splits a run, an ended run doesn't need attention, and two test sites in one quarter count once", () => {
+  const ls = violationLines([...quarters("Arsenic", Q(2025, 4), Q(2026, 2)), ...quarters("Arsenic", Q(2022, 2), Q(2023, 1)), ...quarters("Arsenic", Q(2022, 2), Q(2022, 2))], "2026-06-30", "2021-12-23");
+  assert.deepEqual(ls.map((l) => [l.kind, l.begin, l.end, l.quarters, l.count]), [["now", "2025-10-01", "2026-06-30", 3, 3], ["past", "2022-04-01", "2023-03-31", 4, 5]]);
+  assert.equal(currentViolations(quarters("Uranium", Q(2025, 4), Q(2026, 1)), "2026-06-30").length, 0);
+  // EPA's "Resolved" is passed on only when it covers the whole run.
+  assert.equal(violationLines(quarters("Uranium", Q(2024, 1), Q(2024, 2), "Resolved"), "2026-06-30")[0].resolved, true);
+  assert.equal(violationLines([...quarters("Uranium", Q(2024, 1), Q(2024, 1), "Resolved"), ...quarters("Uranium", Q(2024, 2), Q(2024, 2))], "2026-06-30")[0].resolved, false);
+});
+
+t("records that aren't kept by quarter stay as they are, and the most urgent current one leads", () => {
+  const month: Violation = { contaminant: "E. coli bacteria (total coliform rule)", begin: "2026-06-01", end: "2026-06-30", returned_to_compliance: true, status: "Archived" };
+  assert.equal(violationLines([month], "2026-06-30")[0].kind, "past");   // one bad month isn't a reason to say call them today
+  const two = violationLines([{ ...month, begin: "2025-01-01", end: "2025-01-31" }, { ...month, begin: "2025-02-01", end: "2025-02-28" }], "2026-06-30");
+  assert.deepEqual(two.map((l) => [l.begin, l.end, l.quarters, l.limit]), [["2025-01-01", "2025-02-28", 0, false]]);
+  const lead = (begin: string, end: string): Violation => ({ contaminant: "Lead and copper (rule requirements)", begin, end, returned_to_compliance: true, status: "Resolved" });
+  assert.equal(violationLines([lead("2024-10-17", "2025-01-15"), lead("2024-10-17", "2025-03-02")], "2026-06-30").length, 2);
+  const open: Violation = { contaminant: "Arsenic", begin: "2025-03-01", end: "open", returned_to_compliance: false };
+  assert.deepEqual(violationLines([open, ...quarters("Nitrate", Q(2026, 1), Q(2026, 2)), lead("2024-10-17", "2025-01-15")], "2026-06-30").map((l) => l.kind), ["now", "open", "past"]);
+  assert.equal(violationLines(quarters("Carbon, total", Q(2026, 1), Q(2026, 2)), "2026-06-30")[0].limit, false);
+});
+
+t("a few early reports don't move the newest quarter, and an empty record has none", () => {
+  const many = Array.from({ length: 20 }, () => ({ violations_5y: quarters("Arsenic", Q(2026, 1), Q(2026, 2)) }));
+  assert.equal(newestQuarterEnd([...many, { violations_5y: quarters("Arsenic", Q(2026, 3), Q(2026, 3)) }]), "2026-06-30");
+  assert.equal(newestQuarterEnd([]), null);
+});
+
+t("no violation wording in either language says fixed, and dates read naturally", () => {
+  for (const lang of ["en", "es"] as const) for (const k of ["vio_over", "vio_over_every", "vio_rule", "vio_rule_every", "vio_newest", "vio_row", "vio_row_start", "vio_resolved", "vio_odd", "vio_note_now", "act_water_over", "act_water_over_if", "act_water_run", "act_water_run_if"]) {
+    const text = translate(lang, k, { when: "x", n: 4, date: "x", to: "x", what: "x", system: "x" });
+    assert.ok(text !== k && !text.includes("{"), `${lang} ${k}`);
+    assert.doesNotMatch(text, /fixed|corregid/i, k);
+  }
+  for (const k of ["violation_fixed", "violation_fixed_after", "violation_fixed_odd"]) assert.equal(translate("en", k), k);
+  assert.equal(monthSpan("2022-01-01", "2026-06-30", "en"), "from January 2022 to June 2026");
+  assert.equal(monthSpan("2026-04-01", "2026-06-30", "en"), "from April to June 2026");
+  assert.equal(monthSpan("2026-04-01", "2026-06-30", "es"), "de abril a junio de 2026");
+  assert.equal(monthSpan("2026-06-01", "2026-06-30", "en"), "in June 2026");
+});
+
+t("in every state's real data, the lines keep every violation, and every quarter up to the newest shows as current", () => {
+  for (const st of ["TX", "LA", "NM"]) {
+    const f = `public/data/${st}/water-systems.json`;
+    if (!existsSync(f)) { console.log(`   (no ${st} data here, so it was skipped)`); continue; }
+    const rows = JSON.parse(readFileSync(f, "utf8")).rows as StateBundle["water"];
+    const newest = newestQuarterEnd(rows);
+    let current = 0, people = 0, long = 0;
+    for (const s of rows) {
+      const ls = violationLines(s.violations_5y, newest);
+      assert.equal(ls.reduce((a, l) => a + l.count, 0), s.violations_5y.length, s.pwsid);
+      const reach = s.violations_5y.filter((v) => !isOpen(v) && v.end === newest && /-(01|04|07|10)-01$/.test(v.begin) && Date.parse(v.end) - Date.parse(v.begin) < 93 * 864e5);
+      for (const v of reach) assert.ok(ls.some((l) => l.kind === "now" && l.contaminant === v.contaminant), `${s.pwsid} ${v.contaminant}`);
+      if (ls.some((l) => l.kind === "now") && !s.violations_5y.some(isOpen)) { current++; people += s.population; }
+      if (ls.some((l) => l.kind === "now" && l.quarters >= 4) && !s.violations_5y.some(isOpen)) long++;
+    }
+    console.log(`   ${st}: newest quarter ends ${newest}; ${current} systems (${people.toLocaleString("en-US")} people) have a run to it and nothing open, ${long} of them for 4 or more quarters`);
+  }
+});
+
 t("EPA's E. coli code under the coliform rule counts as E. coli, the most urgent", () => {
   const name = "E. coli bacteria (total coliform rule)";
-  assert.equal(urgency({ contaminant: name, begin: "2026-01-01", end: "open", returned_to_compliance: false }), 0);
-  assert.equal(mostUrgentOpen([
+  assert.equal(urgency({ contaminant: name }), 0);
+  assert.equal(firstCurrent([
     { contaminant: "Coliform (TCR)", begin: "2026-05-01", end: "open", returned_to_compliance: false },
     { contaminant: name, begin: "2025-01-01", end: "open", returned_to_compliance: false },
   ])?.contaminant, name);

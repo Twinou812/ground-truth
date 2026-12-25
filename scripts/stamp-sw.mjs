@@ -19,7 +19,7 @@ const keep = files.filter(
     (f.startsWith("/_next/static/") && /\.(js|css)$/.test(f)) ||
     // Every state's data is kept, so which state someone looks at isn't sent anywhere either.
     (f.startsWith("/data/") && /\.(json|geojson)$/.test(f) && !f.startsWith("/data/cards/")) ||
-    /^\/data\/cards\/all\.(LA\.)?(en|es)\.json$/.test(f) ||
+    /^\/data\/cards\/all\.([A-Z]{2}\.)?(en|es)\.json$/.test(f) ||
     f === "/icon.svg" ||
     f === "/manifest.webmanifest",
 );

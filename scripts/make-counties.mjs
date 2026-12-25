@@ -1,6 +1,6 @@
 // Builds public/data/<state>/counties.json (county or parish outlines) from the
 // us-atlas package (U.S. Census Bureau cartographic boundaries, public domain).
-// Usage: node scripts/make-counties.mjs [TX|LA]
+// Usage: node scripts/make-counties.mjs [TX|LA|NM]
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { feature } from "topojson-client";
 
@@ -11,7 +11,7 @@ const all = feature(topo, topo.objects.counties);
 const round = (c) =>
   Array.isArray(c[0]) ? c.map(round) : [Math.round(c[0] * 1e4) / 1e4, Math.round(c[1] * 1e4) / 1e4];
 const st = (process.argv[2] ?? "TX").toUpperCase();
-const fips = { TX: "48", LA: "22" }[st];
+const fips = { TX: "48", LA: "22", NM: "35" }[st];
 if (!fips) throw new Error(`unknown state ${st}`);
 const tx = all.features
   .filter((f) => String(f.id).startsWith(fips))

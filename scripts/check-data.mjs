@@ -1,6 +1,6 @@
 // Release check for public/data: every file must be real JSON, none may be the
 // made-up sample data, and the main files must have the fields the site reads.
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 const problems = [];
 function walk(d) {
@@ -30,6 +30,8 @@ function check(p) {
     "pfas.json": ["pwsid", "samples"],
     "flood-claims.json": ["zcta", "claims"],
     "towns.json": ["name", "lat", "lon"],
+    "lands.json": ["zcta", "lands"],
+    "oil-gas.json": ["zcta", "wells"],
   }[name];
   if (need) {
     const rows = j?.rows;
@@ -45,6 +47,9 @@ walk("public/data");
 
 // Cross-file checks: names that must match between files, and text fields the
 // site calls text methods on.
+// Every state this build offers needs its data.
+for (const st of (process.env.NEXT_PUBLIC_STATES ?? "TX,LA,NM").toUpperCase().split(",").map((x) => x.trim()))
+  if (!existsSync(join("public/data", st, "zcta.json"))) problems.push(`public/data/${st}: no data for a state this build offers`);
 for (const st of readdirSync("public/data").filter((d) => /^[A-Z]{2}$/.test(d))) checkState(st);
 function checkState(st) {
 const read = (f) => {
@@ -81,7 +86,7 @@ const zw = read("zcta-water.json")?.rows ?? [];
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);
 for (const r of read("zcta-hazards.json")?.rows ?? []) {
-  for (const k of ["heat_wave", "riverine_flooding", "coastal_flooding", "hurricane"]) {
+  for (const k of ["heat_wave", "riverine_flooding", "coastal_flooding", "hurricane", "wildfire"]) {
     const rating = r.nri?.[k]?.rating;
     if (rating !== undefined && rating !== null && typeof rating !== "string") { problems.push(`${st}/zcta-hazards.json: ${r.zcta} ${k} rating isn't text`); break; }
   }
@@ -91,6 +96,22 @@ if (fac) {
   for (const k of ["tri", "superfund", "data_centers"]) if (!Array.isArray(fac[k])) problems.push(`${st}/facilities.json: ${k} is not a list`);
   const noPlace = ["tri", "superfund", "data_centers"].flatMap((k) => (fac[k] ?? []).filter((x) => !Number.isFinite(x?.lat) || !Number.isFinite(x?.lon)));
   if (noPlace.length) problems.push(`${st}/facilities.json: ${noPlace.length} places without a location`);
+}
+// New Mexico's own files.
+if (st === "NM") {
+  for (const f of ["fires.json", "lands-shapes.json", "oil-gas-points.json"]) if (!read(f)) problems.push(`NM/${f}: missing or not JSON`);
+  const mines = fac?.uranium_mines;
+  if (!Array.isArray(mines) || !mines.length) problems.push("NM/facilities.json: no uranium_mines");
+  else if (mines.some((m) => !Number.isFinite(m?.lat) || !Number.isFinite(m?.lon))) problems.push("NM/facilities.json: a uranium mine without a location");
+  const pts = read("oil-gas-points.json");
+  if (pts && (pts.lat?.length !== pts.lon?.length || pts.lat?.some((x, i) => i && x < pts.lat[i - 1]))) problems.push("NM/oil-gas-points.json: lat and lon don't pair up, or aren't sorted by lat");
+  const fr = read("fires.json");
+  const known = new Set((fr?.fires ?? []).map((f) => f.id));
+  if ((fr?.rows ?? []).some((r) => r.fires.some((i) => !known.has(i)))) problems.push("NM/fires.json: a ZIP lists a fire that isn't there");
+  const tribal = [...systems].filter((p) => !p.startsWith("NM")).length;
+  if (systems.size && !tribal) problems.push("NM/water-systems.json: no systems on tribal land (numbers starting 0635, NN35 or 0935)");
+  const phones = (read("water-systems.json")?.rows ?? []).filter((r) => r.phone && r.population <= 500).length;
+  if (phones) problems.push(`NM/water-systems.json: ${phones} systems of 500 people or fewer show a phone`);
 }
 for (const g of read("water-grades.json")?.rows ?? []) {
   if (typeof g?.pwsid !== "string" || !/^[A-F]$/.test(g?.grade ?? "")) { problems.push(`${st}/water-grades.json: a row without a system id or an A–F grade`); break; }

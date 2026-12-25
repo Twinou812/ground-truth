@@ -1,0 +1,110 @@
+{
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Nuevo México.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "El laboratorio estatal de Nuevo México dice que cualquier agua con bacterias coliformes no es segura para tomar. No la tome hasta que se arregle el problema y una nueva prueba salga limpia.",
+      "source": "https://nmhealth.org/about/sld/bib/emb/"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si una prueba encuentra E. coli, actúe rápido. Use agua embotellada, o hierva el agua antes de tomarla, cocinar con ella o cepillarse los dientes. El Departamento de Medio Ambiente de Nuevo México (NMED) también dice que no lave platos ni bañe a los bebés con ella hasta que se arregle el problema.",
+      "cost": "gratis",
+      "source": "https://www.env.nm.gov/drinking_water/private-wells/"
+    },
+    {
+      "step": "Hierva el agua con burbujas grandes por 1 minuto, o por 3 minutos si vive a más de unos 6,500 pies (unos 2,000 metros) de altura. Si no sabe a qué altura vive, hiérvala por 3 minutos. Hervir mata los gérmenes, pero puede dejar más concentrados el nitrato, el arsénico y el uranio.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Si acarrea agua, use un punto de agua regulado. En la Nación Navajo los ofrecen las casas de capítulo (chapter houses) o la Navajo Tribal Utility Authority (la compañía de servicios), y esa agua se analiza y tiene cloro. La de los pozos para ganado, los pozos de molino de viento y los manantiales no.",
+      "cost": "varía",
+      "source": "https://navajopublicwater.navajo-nsn.gov/Community-Corner/Water-Hauling"
+    },
+    {
+      "step": "Haga analizar su pozo para bacterias cada primavera en un laboratorio certificado, y también después de una inundación, un incendio forestal, una falla de la fosa séptica o un cambio de sabor u olor. Las pruebas de agua gratis del estado no revisan bacterias.",
+      "cost": "varía",
+      "source": "https://www.env.nm.gov/drinking_water/private-wells/"
+    },
+    {
+      "step": "Si la prueba sale positiva, hay que desinfectar el pozo y volver a analizar el agua antes de tomarla. El departamento de salud del estado dice que, para la mayoría de los pozos perforados, lo mejor es que lo haga un contratista de pozos o de bombas.",
+      "cost": "varía",
+      "source": "https://nmtracking.doh.nm.gov/environment/climate/WellsAndDisasters.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios certificados, Drinking Water Bureau de NMED (oficina de agua potable; 877-654-8720)",
+      "why": "Encuentre un laboratorio que analice bacterias. Pida la prueba de coliformes totales y E. coli. Pregunte cómo conseguir un frasco estéril y qué tan pronto debe entregarlo.",
+      "url": "https://www.env.nm.gov/drinking_water/sampling-and-analysis/"
+    },
+    {
+      "name": "Línea de ayuda del Departamento de Salud de Nuevo México (1-833-796-8773)",
+      "why": "Preguntas de salud sobre su agua o los resultados de su prueba.",
+      "url": "https://nmhealth.org/about/erd/eheb/wqp/"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "La Nación Navajo (Diné) dirige su propio programa de agua potable. Pregunte qué puntos para cargar agua cerca de usted están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de los 19 Pueblos de Nuevo México (como Zuni y Laguna), de la Jicarilla Apache Nation y de la Mescalero Apache Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-NM/coliform-and-e-coli.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

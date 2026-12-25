@@ -2,7 +2,8 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { niceName } from "./names";
 import { leadActionLevel, MIN_HOUSING_UNITS, type Report } from "./lookup";
-import type { Violation, WaterSystem } from "./types";
+import type { WaterSystem } from "./types";
+import { currentViolations, isEcoli, isGerms } from "./violations";
 
 export interface Action {
   key: string; // i18n key
@@ -39,21 +40,22 @@ export function pickActions(r: Report): Action[] {
         ? { key: "act_lead_water_if", params: { system: system.name }, card: "lead", priority: 1 }
         : { key: "act_lead_water", card: "lead", priority: 1 });
     }
-    // Every open violation counts, the most urgent to health first (not the newest).
-    const open = mostUrgentOpen(system.violations_5y);
-    if (open && isGerms(open.contaminant)) {
-      const kind = isEcoli(open.contaminant) ? "ecoli" : "coliform";
+    // Everything still open or running to the newest quarter on record counts, the most urgent to health first (not the newest).
+    const now = currentViolations(system.violations_5y, r.newestQuarter)[0];
+    if (now && now.kind === "open" && isGerms(now.contaminant)) {
+      const kind = isEcoli(now.contaminant) ? "ecoli" : "coliform";
       add({
         key: `act_germs_${kind}${many ? "_if" : ""}`,
-        params: { system: system.name, date: open.begin.slice(0, 7) },
+        params: { system: system.name, date: now.begin.slice(0, 7) },
         card: "coliform-and-e-coli",
         priority: 0,
       });
-    } else if (open) {
+    } else if (now) {
+      const run = now.kind === "now" ? (now.limit ? "_over" : "_run") : "_violation";
       add({
-        key: many ? "act_water_violation_if" : "act_water_violation",
-        params: { what: open.contaminant, system: system.name },
-        card: cardFor(open.contaminant),
+        key: `act_water${run}${many ? "_if" : ""}`,
+        params: { what: now.contaminant, system: system.name, ...(now.end ? { date: now.end } : {}) },
+        card: cardFor(now.contaminant),
         priority: 2,
       });
     }
@@ -68,6 +70,12 @@ export function pickActions(r: Report): Action[] {
   } else if (r.water.length === 0) {
     add({ key: "act_default_well", card: "coliform-and-e-coli", priority: 6 });
   }
+
+  // An old uranium mine or mill within a mile (New Mexico's list).
+  if (r.mines?.some((m) => m.miles <= 1)) add({ key: "act_uranium_mine", card: "uranium", priority: 4 });
+
+  // Radon: no place in New Mexico is clear of it, so testing the home is good advice everywhere, after anything found here.
+  if (r.state === "NM") add({ key: "act_radon", card: "radon", priority: 8 });
 
   const housing = r.hazards?.housing;
   const pre80 = housingShown(housing) ? (housing?.built_before_1980 ?? null) : null;
@@ -97,20 +105,16 @@ function pickWellCard(w: NonNullable<Report["well"]>) {
     ["arsenic", w.arsenic?.share_over?.arsenic_10 ?? 0],
     ["fluoride", w.fluoride?.share_over?.fluoride_2 ?? 0],
     ["nitrate", w.nitrate?.share_over?.nitrate_10 ?? 0],
+    ["uranium", w.uranium?.share_over?.uranium_30 ?? 0],
   ];
   scores.sort((a, b) => b[1] - a[1]);
   return scores[0][1] > 0 ? scores[0][0] : "coliform-and-e-coli";
 }
 
-/** A violation that isn't fixed yet. */
 /** TCEQ marks outages in its priority or stage text in a few ways; any of them counts. */
 export function isOutage(l?: { priority?: string | null; stage?: string | null } | null) {
   if (!l) return false;
   return /\boutage|out of water|without water|no water (available|service)|water service (interrupted|interruption)/i.test(`${l.priority ?? ""} ${l.stage ?? ""}`);
-}
-
-export function isOpen(v: Violation) {
-  return v.end === "open" || !v.returned_to_compliance;
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027). */
@@ -120,45 +124,6 @@ export function leadAbove(s: WaterSystem, today = new Date()) {
   return !!s.lead_copper?.lead_above_action;
 }
 
-function isGerms(contaminant: string) {
-  const c = contaminant.toLowerCase();
-  return c.includes("coliform") || isEcoli(c);
-}
-
-function isEcoli(contaminant: string) {
-  return /\be\.? ?coli\b/i.test(contaminant);
-}
-
-/** How urgent an open violation is to health: lower is more urgent. E. coli
- * can make people sick within days; nitrate harms babies fast; then the rest. */
-export function urgency(v: Violation) {
-  const c = `${v.contaminant} ${v.rule ?? ""}`.toLowerCase();
-  if (isEcoli(c)) return 0;
-  if (c.includes("coliform")) return 1;
-  if (c.includes("nitrate") || c.includes("nitrite")) return 2;
-  if (c.includes("lead") || c.includes("copper")) return 3;
-  if (c.includes("turbidity") || c.includes("surface water treatment") || c.includes("disinfect")) return 3;
-  if (c.includes("arsenic")) return 4;
-  return 5;
-}
-
-/** Violations in the order to show them: open ones first, most urgent first,
- * then newest; fixed ones after, newest first. */
-export function violationOrder(list: Violation[]) {
-  return list.slice().sort((a, b) => {
-    const oa = isOpen(a) ? 0 : 1;
-    const ob = isOpen(b) ? 0 : 1;
-    if (oa !== ob) return oa - ob;
-    if (oa === 0 && urgency(a) !== urgency(b)) return urgency(a) - urgency(b);
-    return (b.begin ?? "").localeCompare(a.begin ?? "");
-  });
-}
-
-/** The most urgent violation that isn't fixed yet, of all of them. */
-export function mostUrgentOpen(list: Violation[]) {
-  return violationOrder(list).find(isOpen) ?? null;
-}
-
 /** Nearby well tests or the USGS model say a well test is worth it. */
 export function wellRisky(r: Report) {
   const w = r.well;
@@ -166,6 +131,7 @@ export function wellRisky(r: Report) {
     (w?.arsenic?.share_over?.arsenic_10 ?? 0) >= 0.1 ||
     (w?.fluoride?.share_over?.fluoride_2 ?? 0) >= 0.2 ||
     (w?.nitrate?.share_over?.nitrate_10 ?? 0) >= 0.1 ||
+    (w?.uranium?.share_over?.uranium_30 ?? 0) >= 0.1 ||
     (r.arsenicModelP ?? 0) >= 0.2
   );
 }
@@ -177,6 +143,7 @@ export function cardFor(contaminant: string): string | null {
   if (c.includes("fluoride")) return "fluoride";
   if (c.includes("nitrate") || c.includes("nitrite")) return "nitrate";
   if (c.includes("coliform") || c.includes("e. coli") || c.includes("e.coli")) return "coliform-and-e-coli";
+  if (c.includes("uranium")) return "uranium"; // only New Mexico has this card; elsewhere nothing opens
   if (c.includes("sulfate")) return "sulfate-and-sulfur-smell";
   return null;
 }

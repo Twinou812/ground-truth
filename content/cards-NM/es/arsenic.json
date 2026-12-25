@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El arsénico en el agua de pozo de Nuevo México viene de forma natural de la roca, sobre todo de algunas rocas volcánicas como las de las montañas Jemez. En los registros del estado de 1973 a 2018, cerca de la mitad de los análisis de pozos privados en el condado de Doña Ana pasaron el límite federal de hoy. También lo pasaron cerca de 1 de cada 3 en los condados de Socorro y Valencia (en Valencia solo había 59 análisis) y cerca de 1 de cada 5 en el condado de Sandoval. Los niveles pueden ser muy diferentes entre pozos vecinos.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años en zonas con mucho arsénico. Esto incluye a las familias que acarrean agua para tomar de pozos para ganado o de molino de viento. En un estudio de fuentes de agua no reguladas en toda la Nación Navajo (tierras diné en Nuevo México, Arizona y Utah), cerca de 15 de cada 100 pasaron el límite de arsénico. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla hace que los metales queden más concentrados.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Lleve una muestra a una feria del agua (Water Fair) gratis del estado. Ahí el Departamento de Medio Ambiente de Nuevo México (NMED) analiza el agua de pozos privados para arsénico, flúor, nitrato y sulfato. Las ferias cambian de lugar, así que revise el calendario o llame al 505-827-2900. La prueba gratis en las oficinas locales de NMED no incluye el arsénico.",
+      "cost": "gratis",
+      "source": "https://www.env.nm.gov/gwqb/water-fairs/"
+    },
+    {
+      "step": "NMED dice que se debe analizar el arsénico de un pozo privado cada año. Si no hay una feria cerca de usted, use un laboratorio certificado y pida la prueba de arsénico por su nombre.",
+      "cost": "varía",
+      "source": "https://www.env.nm.gov/drinking_water/private-wells/"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb, use otra fuente, como agua embotellada, para tomar y cocinar hasta que pueda tratarla.",
+      "cost": "varía",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Si su nivel es más alto, pida consejo primero a un laboratorio certificado o a NMED. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Ferias del agua (Water Fairs) del Departamento de Medio Ambiente de Nuevo México (NMED; 505-827-2900)",
+      "why": "Prueba gratis de arsénico para pozos privados. Pregunte cuándo es la próxima feria cerca de usted.",
+      "url": "https://www.env.nm.gov/gwqb/water-fairs/"
+    },
+    {
+      "name": "Lista de laboratorios certificados, Drinking Water Bureau de NMED (oficina de agua potable; 877-654-8720)",
+      "why": "Encuentre un laboratorio que analice el arsénico. La lista usa códigos por grupo, así que pida la prueba por su nombre. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://www.env.nm.gov/drinking_water/sampling-and-analysis/"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "La Nación Navajo (Diné) dirige su propio programa de agua potable. Pregunte qué puntos para cargar agua cerca de usted están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de los 19 Pueblos de Nuevo México (como Zuni y Laguna), de la Jicarilla Apache Nation y de la Mescalero Apache Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-NM/arsenic.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

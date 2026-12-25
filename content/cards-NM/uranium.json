@@ -1,0 +1,140 @@
+{
+  "id": "uranium",
+  "name": "Uranium",
+  "category": "well",
+  "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water.",
+  "where_it_comes_from": "Uranium in New Mexico well water comes from natural deposits in rock. Past uranium mining also left waste in parts of the state, including the Navajo Nation. In state records from 1979 to 2018, about 1 in 3 private well tests in Rio Arriba County and about 1 in 4 in Santa Fe and Bernalillo counties were over today's federal limit. Levels can differ a lot between neighboring wells.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and the New Mexico Department of Health. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. The state health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk.",
+      "sources": [
+        "PMID:39983494",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in uranium for years, and babies fed formula mixed with that water. Families who haul drinking water from livestock wells, windmill wells or springs may also be at risk, because those are not routinely tested. In a study of unregulated water sources across the Navajo Nation, about 13 in 100 were over the uranium limit. Sources close to abandoned uranium mines had higher levels.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer and kidney harm as the reasons for its uranium rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 30 ppb as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of uranium. Boiling makes it more concentrated.",
+      "cost": "free",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "If you haul water on the Navajo Nation, use a regulated watering point. Livestock and windmill wells are for animals only. Navajo Nation policy does not allow unregulated sources to be used for people's drinking water.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/navajo-nation-uranium-cleanup/what-are-health-effects-uranium"
+    },
+    {
+      "step": "Test a private well for uranium at a certified lab. The New Mexico Environment Department says to test every 5 years. Its free water tests do not include uranium, so ask a lab for it by name.",
+      "cost": "varies",
+      "source": "https://www.env.nm.gov/drinking_water/private-wells/"
+    },
+    {
+      "step": "If your well is over 30 ppb, use bottled water or treated water for drinking, cooking, baby formula and ice.",
+      "cost": "varies",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Connecticut's health department says bathing and showering in water with uranium is usually not a health concern.",
+      "cost": "free",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    },
+    {
+      "step": "For treatment, a reverse osmosis unit at the kitchen sink can take out up to about 90 percent of uranium if it is kept up. A very high well could still be over the limit, so test again after it is installed. Look for a unit certified to reduce uranium.",
+      "cost": "varies",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "NMED Drinking Water Bureau, list of certified labs (877-654-8720)",
+      "why": "Find a lab that tests for uranium. The list uses group codes, so ask for the test by name. Ask the price and how to collect the sample.",
+      "url": "https://www.env.nm.gov/drinking_water/sampling-and-analysis/"
+    },
+    {
+      "name": "New Mexico Department of Health Helpline (1-833-796-8773)",
+      "why": "Health questions about uranium in your water, and what to ask your clinic. A urine test can measure uranium in the body.",
+      "url": "https://nmhealth.org/about/erd/eheb/wqp/"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (928-871-7755)",
+      "why": "The Navajo Nation (Diné) runs its own drinking water program. Ask which watering points near you are regulated and tested.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "EPA Region 6 tribal drinking water program (214-665-6706)",
+      "why": "EPA, not the state, oversees public water systems on the lands of New Mexico's 19 Pueblos, the Jicarilla Apache Nation and the Mescalero Apache Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Uranium can be high in one well and low in the next, so only a test of your own well tells you. The state records are tests gathered over the years, not a random sample, and they stop in 2018. Studies in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover uranium miners, or mine waste and dust. For radon gas in the air, see the radon card.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "New Mexico card written 2026-12-25. This is a FULL card, not an overlay: there is no base uranium card, and scripts/bundle-cards.mjs only loops over ids in public/data/cards, so the bundler must be changed to add it for New Mexico. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Sept to Dec 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) NMED free testing at field offices https://www.env.nm.gov/septic/free-well-water-testing-2/ : nitrate, iron and fluoride only, free, private domestic wells only, at least one quart, clean covered container, deliver soon. NMED release of 2026-08-13 (https://www.env.nm.gov/wp-content/uploads/2026/08/2026-08-13-COMMS-NMED-offers-free-well-water-testing-statewide-Final.pdf) confirms it statewide and calls it an initial screening, not a replacement for a certified lab. (b) NMED water fairs https://www.env.nm.gov/gwqb/water-fairs/ : free; arsenic, conductivity, fluoride, iron, nitrate, pH, sulfate; results mailed in 2 to 4 weeks; phone 505-827-2900. NMED's fair FAQ says fairs are open to any New Mexico resident from any county, do not take drop-offs, and are set only one or two months ahead. NMED's calendar showed no events on the stored copy of 2026-12-21, so no 2027 date is given. (c) NMED private well guidance https://www.env.nm.gov/drinking_water/private-wells/ : state does not regulate private wells; test every spring; coliform, nitrate and arsenic yearly, uranium every 5 years; bureau 505-476-8620 or 877-654-8720. CONFLICT: the Department of Health's (NMDOH) page says arsenic and uranium 'at least once'; the stricter NMED schedule is used. (d) Certified lab list, linked from https://www.env.nm.gov/drinking_water/sampling-and-analysis/ (label 'Certified Laboratories List', opens https://service.web.env.nm.gov/urls/wemUzxnK), last updated 9/30/2026. It is written for public water systems and uses group codes (HM, RAD, IO, Pb/Cu, M); it does not name arsenic, uranium or sulfate, or say which labs take home-well samples. (e) State lab (Scientific Laboratory Division) fee schedule for fiscal year 2027 https://nmhealth.org/publication/view/general/1514 : about $26.75 each for arsenic or uranium, $21.40 each for nitrate+nitrite, fluoride or sulfate, $53.50 for lead and copper. It does NOT say whether the public can submit samples. HUMAN CHECK: call 505-383-9000. (f) Navajo Nation: EPA page https://www.epa.gov/navajo-nation-uranium-cleanup/what-are-health-effects-uranium gives 928-871-7755 (listed for the program manager); the Navajo Nation EPA hauling guideline PDF gives the same number for the program. CONFLICT: navajoepa.org lists 928-871-7692 for the program. EPA's tribal page (https://www.epa.gov/tribaldrinkingwater/epas-role-safe-drinking-water-indian-country) says the Navajo Nation is the only tribe with primacy and EPA regions run the program elsewhere. (g) EPA Region 6 number 214-665-6706 is a named staff member's line (Tribal DW Program Manager) on https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators ; second manager 214-665-7154. Staff change, so recheck before launch. That page doesn't list tribes; an older EPA Region 6 contact list (2015, archived EPA site) lists the 19 pueblos, Jicarilla Apache Nation and Mescalero Apache Tribe. (h) NMDOH helpline 1-833-796-8773: https://nmhealth.org/about/erd/eheb/wqp/ . (i) HUMAN CHECK: some nmtracking.doh.nm.gov files now redirect to phdp.doh.nm.gov, which our tool could not open. The state's tracking site may be moving, so nmtracking links may change. LEFT OUT for all cards: colonias, acequias and small mutual domestic associations (no source found that supported a specific step); Indian Health Service (its pages list engineers' direct lines but no help line for home water questions; Albuquerque Area main 505-256-6800, Navajo Area sanitation construction 928-871-5882); NMDOH's share of people on private wells (its own pages say both 13% and 20%). || URANIUM: County figures are NMDOH 'New Mexico Private Wells Inventory' tables compiled from water fairs, USGS, Bureau of Geology, biomonitoring and two counties' programs; they are tests, not a random sample of wells, and end in 2018. Tables https://nmtracking.doh.nm.gov/contentfile/pdf/environment/water/uranium/U_2019_county_table_only_mcgL.pdf and the 'modeled' version on nmtrackverify agree (July 1979 to April 2018), percent over 30 mcg/L (tests): Rio Arriba 35.2% (108), Santa Fe 28.2% (1,323), Bernalillo 24.8% (105), Doña Ana 13.5% (74), Otero 8.1% (136), San Juan 0% (261). NMDOH's 2019 fact sheet urges testing in northeastern Santa Fe County and suggests it in Doña Ana, Grants-Gallup and Tucumcari-San Jon areas. HEALTH, from abstracts retrieved on PubMed today (full text read only for 38109118): 11940450 (325 well users, median 28 ug/L, max 1,920: uranium linked with small tubule changes, not with overall filtering); 16731292 (193 people, max 1,500 ug/L: no kidney damage found, but higher blood pressure); 19278676 (301 exposed, 153 controls, max 470 ug/L: no clear toxicity, some hints with urine uranium); also seen, 20007119 (54 people in an Indigenous community: hints of reduced reabsorption; authors say chemical harm is a bigger concern than radiation), which supports what_it_is. 40381930 (88,185 California teachers; kidney disease hazard ratio 1.33 at 10 to under 15 ug/L versus under 2). 40272946 (1,453 Strong Heart Family Study participants; hypertension risk ratio 1.44 highest vs lowest quarter; blood pressure changes varied by site). 39983494 (2025 systematic review: cannot confirm or rule out cancer risk). ATSDR says NTP, IARC and EPA have not classified natural uranium for cancer, while EPA's drinking water table lists 'increased risk of cancer, kidney toxicity' with a goal of zero; the 'unknown' label reflects that conflict. 'To be careful' is our reading of the zero goal. 38109118 (417 Diné mothers; highest metal mixture group 2.9 times the early birth risk, credible interval 1.1 to 6.1). 32750552 (783 women; uranium 2.67 to 2.8 times the national median). Also seen and not used: a 2026 study finding no clear link with type 2 diabetes (42486290), a Michigan study finding no rise in bladder cancer at very low levels (39102509). No dose, urine cut-off or treatment advice is given. Unregulated sources: 28553666 (12.8% over the uranium limit; higher within 6 km of abandoned mines) and EPA page (f). Babies on formula: NMDOH 2025 Hermits Peak fact sheet https://nmtracking.doh.nm.gov/contentfile/pdf/environment/water/HPCC_FactSheet_2025.pdf , which also says that water was safe for bathing at the levels found there. Bathing sentence in step 4 is from Connecticut DPH https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf ; no statewide New Mexico bathing advice was found. Treatment and 90 percent: NMDOH treatment page. NSF's public claims guide does not list uranium, so certified units may be hard to find. Urine testing: ATSDR and NMDOH fact sheet. HUMAN CHECK: a clinician or toxicologist should read the health section, and someone from the Navajo Nation should be asked to read the Diné wording. Hauling costs vary, so the watering point step says 'varies'. || FACT CHECK 2026-12-25 (second reader, same fetch tool): the Navajo Nation contact now links to the program's own page, https://navajopublicwater.navajo-nsn.gov/Contact-Us , which lists 928-871-7755. Bathing sentence moved to its own step so it has its own source. 'To be careful' removed from the cancer item because EPA does not say that; it lists increased cancer risk."
+}

@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import {
   loadAllCards,
   loadCounties,
+  loadLandShapes,
+  loadOilGasPoints,
   loadState,
   loadWaterBoundaries,
   loadZctaShapes,
@@ -10,6 +12,7 @@ import {
 import { buildReport, countyAt, zipsInCounty, type Report } from "@/lib/lookup";
 import { ONE_STATE, STATES, stateForZip, type StateCode } from "@/lib/states";
 import type { StateBundle } from "@/lib/types";
+import { stateList } from "@/lib/i18n";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReportView } from "./ReportView";
 import { TexasMap } from "./TexasMap";
@@ -129,7 +132,7 @@ export function Finder() {
       zipRef.current?.focus();
       return;
     }
-    // A Louisiana ZIP shows Louisiana, a Texas ZIP shows Texas.
+    // A Louisiana ZIP shows Louisiana, a Texas ZIP shows Texas, and so on.
     const zSt = stateForZip(z);
     if (zSt && zSt !== st && STATES.includes(zSt)) {
       setBusy("report");
@@ -193,10 +196,12 @@ export function Finder() {
     }
     setBusy("report");
     try {
-      const [counties, boundaries, zctaShapes, b] = await Promise.all([
+      const [counties, boundaries, zctaShapes, landShapes, oilGasPoints, b] = await Promise.all([
         loadCounties(st),
         loadWaterBoundaries(st),
         loadZctaShapes(st),
+        loadLandShapes(st),
+        loadOilGasPoints(st),
         freshBundle(bundle),
       ]);
       if (mine !== seq.current) return;
@@ -209,7 +214,7 @@ export function Finder() {
         buildReport(
           b,
           { kind: "pin", lat, lon },
-          { boundaries, countyName, zctaShapes },
+          { boundaries, countyName, zctaShapes, landShapes, oilGasPoints },
         ),
       );
     } catch {
@@ -336,7 +341,7 @@ export function Finder() {
           {t("zip_label")}
         </label>
         <p id="zip-hint" className="text-lg text-stone-700">
-          {t(ONE_STATE ? "zip_hint_tx" : "zip_hint")}
+          {t(ONE_STATE ? "zip_hint_tx" : "zip_hint", { states: stateList(lang, STATES) })}
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <input
@@ -365,7 +370,7 @@ export function Finder() {
         <div role="alert">
           {zipError && (
             <p id="zip-error" className="text-lg font-semibold text-red-800">
-              {t(zipError)}
+              {t(zipError, { states: stateList(lang, STATES) })}
             </p>
           )}
         </div>
@@ -392,7 +397,7 @@ export function Finder() {
         <div role="alert">
           {placeError && (
             <p className="text-lg font-semibold text-red-800">
-              {t(placeError)}
+              {t(placeError, { states: stateList(lang, STATES) })}
             </p>
           )}
         </div>

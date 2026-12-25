@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "In New Mexico, wildfire smoke and blowing dust are big sources, along with car and truck exhaust, power plants, factories, diesel engines, and burning wood or trash. Smoke from far away fires can also drift in. Dust storms are more common early in the summer monsoon, and the most extreme ones hit southern New Mexico.",
+  "honest_limits": "Air data for your area comes from monitors or models, often miles away. It is not a measurement of the air in your home or on your street. Air near a busy highway or a burning pile can be much worse than the area number. The health findings are about long-term averages across many people; they can't tell you your own risk. The 5-3-1 method is only a rough guide to smoke, not a measurement.",
+  "what_you_can_do": [
+    {
+      "step": "Check the air each day at AirNow (website or free app). On smoky days, look at its Fire and Smoke Map. On bad days, keep windows shut and do hard exercise indoors.",
+      "cost": "free",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "No monitor nearby? Use New Mexico's 5-3-1 method for smoke. Face away from the sun and see how far away you can make out landmarks. Less than 5 miles: young children, adults over 65, pregnant women, and people with heart or lung disease should cut back time outside. Less than 3 miles: they should stay inside, and everyone else should stay in as much as possible. Less than 1 mile: everyone should stay inside, unless told to evacuate.",
+      "cost": "free",
+      "source": "https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html"
+    },
+    {
+      "step": "On smoky days, turn off a swamp cooler (evaporative cooler) if you smell smoke from it or it's clearly smoky outside. Most of their filters can't catch smoke. If it gets too hot inside with the windows closed, go somewhere cooler, like a cooling center or a friend's home.",
+      "cost": "free",
+      "source": "https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html"
+    },
+    {
+      "step": "Stay inside during dust storms. If you are driving and dust hits, pull all the way off the road right away, out of the traffic lane. Turn off all your lights, put the car in park and take your foot off the brake, so other drivers don't follow your lights and hit you. Wait until it passes.",
+      "cost": "free",
+      "source": "https://www.weather.gov/abq/prepawaremonsoondownwinddust"
+    },
+    {
+      "step": "Make a box fan air cleaner: tape a 20 x 20 inch MERV 13 furnace filter to a box fan (2012 or newer, with a UL or ETL mark). A cardboard shroud helps. Change the filter when it looks dirty, because a clogged filter barely works.",
+      "cost": "about $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "Today's air quality and forecast for your area, fire and smoke map, email alerts.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "New Mexico Environment Department, air quality (505-476-4300)",
+      "why": "State air office, with links to smoke maps and air monitors. It covers New Mexico except Bernalillo County and tribal lands.",
+      "url": "https://www.env.nm.gov/air-quality/fire-smoke-links/"
+    },
+    {
+      "name": "Albuquerque and Bernalillo County Air Quality Program (505-768-1972)",
+      "why": "Air update on weekday mornings, and air rules for the city and county. To report dust or smoke, call 311.",
+      "url": "https://www.cabq.gov/airquality"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "If you have heart or lung disease, ask what to do on bad air days.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "New Mexico overlay written 2026-12-25; all pages fetched that day (some served as stored copies). There is no Louisiana overlay for this card; the base card has no Texas text, so health, limits and most_at_risk stay as they are. 1) 5-3-1 method: NM Department of Health page https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html, and still current in the state's smoke alert of Aug 10, 2026: https://nmhealth.org/news/alert/2026/8/?view=2357. The state says it is not right for places with frequent high humidity. It needs daylight to see landmarks (our own common-sense note, not on the page). 2) Swamp coolers: same page says most have filters too coarse for smoke, and to turn the unit off if it seems to pull in smoke. Too hot inside: same page says to go to a cooling center or a relative's or friend's home. 3) Dust: NWS Albuquerque says pull off the road immediately, lights off, in park, foot off the brake, stay until it passes; dust storms are more common early in the monsoon; the biggest (haboobs) hit southern New Mexico; it also flags I-40 near Gallup: https://www.weather.gov/abq/prepawaremonsoondownwinddust. The state's emergency agency (https://dhsem.nm.gov/preparedness-for-residents/severeweather) says to set the emergency brake; both say foot off the brake pedal. Staying inside during severe dust storms: NMED and NM Department of Health sheet, May 2023, https://www.env.nm.gov/air-quality/wp-content/uploads/sites/2/2023/05/DustStormsAndHealth_Eng_Span.pdf (made for Dona Ana and Luna counties, in English and Spanish). Much dust is bigger than PM2.5, so a PM2.5 number can look low in a dust storm; that sentence was left off the card for lack of a fetched source. 4) Phones: NMED air quality 505-476-4300 is on the fire-smoke links page; Albuquerque program 505-768-1972 and 311 on https://www.cabq.gov/airquality. Jurisdiction: https://www.env.nm.gov/aqb/. 5) NMED's monitor site nmaqinow.net could not be opened by the fetch tool, so it is not linked directly. A person should open it from the NMED page. 6) The base card's Corsi-Rosenthal box and HEPA steps were left off to keep five steps. They are not wrong for New Mexico and could go back in. EnviroFlash was dropped from step 1 for length; it is still in the AirNow item as 'email alerts'. FACT CHECK 2026-12-25: a second reader re-opened the sources and changed: swamp cooler and dust driving steps now match the source pages more closely; Albuquerque's air report is Monday to Friday, not daily."
+}

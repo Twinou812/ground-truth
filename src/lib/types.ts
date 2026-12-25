@@ -24,8 +24,9 @@ export interface Violation {
   rule?: string;
   begin: string; // YYYY-MM-DD
   end: string | "open";
+  /** False while EPA's status is Unaddressed or Addressed. True only means the record is closed, not that the water got better (see violations.ts). */
   returned_to_compliance: boolean;
-  /** When EPA counts it as fixed (YYYY-MM-DD), if it is. */
+  /** EPA's calculated return-to-compliance date. For a limit checked by quarter it's just the quarter's last day, so don't read it as fixed. */
   fixed?: string | null;
   /** EPA's status words: Resolved, Addressed, Unaddressed, Archived. */
   status?: string | null;
@@ -99,7 +100,7 @@ export interface FloodClaims {
 export interface ZctaWater {
   zcta: string;
   /** community: matched by the place or tribe it serves, not by a map of its pipes. */
-  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[] }[];
+  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[] }[];
 }
 
 export interface WellStat {
@@ -119,6 +120,8 @@ export interface WellCell {
   fluoride?: WellStat;
   nitrate?: WellStat;
   sulfate?: WellStat;
+  /** By weight, ug/L. New Mexico only. */
+  uranium?: WellStat;
   /** USGS model: probability a private well here is above 10 ug/L arsenic. */
   arsenic_model_p?: number | null;
 }
@@ -152,11 +155,41 @@ export interface DataCenter {
   lon: number;
 }
 
+/** An old uranium mine that produced ore, or a mill (New Mexico's list). */
+export interface UraniumMine {
+  id: string;
+  name?: string | null;
+  kind: "mine" | "mill";
+  /** The nation whose land it is on, when the state's list says so. */
+  land?: string | null;
+  last_year?: number | null;
+  lat: number;
+  lon: number;
+}
+
+/** A wildfire of 300 acres or more since 2021 (New Mexico). rings: simplified outer outlines, [lon, lat]. */
+export interface Fire {
+  id: number;
+  name: string;
+  year: number;
+  acres: number;
+  rings: [number, number][][];
+}
+
+/** Tribal land in a ZIP area, by the names the New Mexico Indian Affairs Department uses. */
+export interface ZctaLands {
+  zcta: string;
+  lands: { name: string; share: number }[];
+}
+
 export interface ZctaHazards {
   zcta: string;
   pm25?: { year: number; value: number }[];
+  /** Days in the year estimated above 35 ug/m3 (New Mexico only). */
+  pm25_days_over_35?: { year: number; days: number }[];
   nri?: {
     heat_wave?: { rating: string; score: number | null };
+    wildfire?: { rating: string; score: number | null };
     hurricane?: { rating: string; score: number | null };
     riverine_flooding?: { rating: string; score: number | null };
     coastal_flooding?: { rating: string; score: number | null };
@@ -202,12 +235,17 @@ export interface WaterGrade {
 }
 
 export interface StateBundle {
-  /** "TX" or "LA". */
+  /** "TX", "LA" or "NM". */
   state?: string;
   /** Published studies that measured something in this state. */
   studies?: Study[];
   /** Louisiana Department of Health letter grades, by water system. */
   grades?: WaterGrade[];
+  /** New Mexico's own layers. Empty for other states. */
+  mines?: UraniumMine[];
+  fires?: { fires: Fire[]; byZip: { zcta: string; fires: number[] }[] };
+  oilGas?: { zcta: string; wells: number }[];
+  lands?: ZctaLands[];
   zctas: Zcta[];
   water: WaterSystem[];
   zctaWater: ZctaWater[];
@@ -231,7 +269,7 @@ export type Certainty = "strong" | "moderate" | "low" | "unknown" | "contested";
 export interface ScienceCard {
   id: string;
   name: string;
-  /** Set on a Louisiana card whose local steps are still the Texas ones. */
+  /** The state whose local steps the card gives, when it may not be the reader's. */
   local_for?: string;
   category: "water" | "air" | "home" | "well" | "climate" | "industry";
   what_it_is: string;

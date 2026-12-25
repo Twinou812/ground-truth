@@ -1,0 +1,112 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The New Mexico Environment Department says levels high enough to need fixing have been found in homes in every county, most often in the northern mountains and other high places. In 3,721 radon tests from 2008 to 2017, the statewide average was 3.5 pCi/L (picocuries per liter, the way radon is measured), and Taos County's was 9.5. Those are only buildings where someone chose to test. In 51 homes tested on the Navajo Nation in 2014 and 2015, the average was about 1.6.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Order a free test kit from the state's radon program. It gives them out in certain seasons, first come, first served, so check the page to see if any are left. Mailing it back to the lab is prepaid.",
+      "cost": "free",
+      "source": "https://www.env.nm.gov/rcb/indoor-radon-outreach-program/"
+    },
+    {
+      "step": "If there are no free kits, buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. EPA says it costs about as much as other common home repairs. Get more than one price, ask for a certified radon contractor, and test again after.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't count on opening windows or only sealing cracks. Radon is usually back within about 12 hours after the windows close, and sealing alone hasn't been shown to work well.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "New Mexico Environment Department, Radiation Control Bureau (505-476-8600)",
+      "why": "Free test kits, and questions about your result. New Mexico doesn't certify radon contractors, so the page links to a national list.",
+      "url": "https://www.env.nm.gov/rcb/indoor-radon-outreach-program/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Navajo Nation EPA Superfund office (800-314-1846)",
+      "why": "If your home on the Navajo Nation is near an old uranium mine, or was built with rock or wood from one, ask if you can get a free check of your house and yard for radiation. Ask if they test for radon too.",
+      "url": "https://www.epa.gov/navajo-nation-uranium-cleanup/addressing-uranium-contaminated-structures"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Written 2026-12-25. WRITTEN TO SERVE EVERY STATE: what_it_is, health, most_at_risk, limits and honest_limits name no state. Only where_it_comes_from, what_you_can_do (steps 1 and 3) and who_to_call are New Mexico's, so Texas or Louisiana needs only those three fields (move this file to public/data/cards and put New Mexico's three fields in content/cards-NM). EPA's page of state contacts (https://www.epa.gov/radon/epa-map-radon-zones-and-supplemental-information) lists a Texas and a Louisiana program; neither has been checked. SOURCES, read through a fetch tool that summarizes a stored copy, so a person should open each link once: NMED page (every county, northern mountains, seasonal kits, prepaid return, 3 to 7 days, no state certification, links to the National Radon Safety Board; phone 505-476-8600). 3,721 tests, 3.5 statewide, Taos 9.5 (counties with at least 10 tests), Santa Fe 3.9: American Lung Association report from CDC tracking data 2008 to 2017, before any fix, https://www.lung.org/getmedia/483ae4ea-1ceb-478e-958f-0b2e4a00551f/Radon-Testing-Disparity-report-for-New-Mexico-2022-08-14.pdf . Navajo homes: PMID 32325838 (51 volunteer homes in New Mexico, Arizona and Utah, mean 60.5 Bq/m3; 37 Bq/m3 is 1 pCi/L, so 1.64). Deaths and per 1,000 figures: EPA health risk page; it says both 'could get' and 'will die' for the smokers' 62, we use 'could get' as in its table. PMID 15613366: 8.4% per 100 Bq/m3 measured, 16% after correcting for measurement error; about 25 times higher absolute risk in smokers. PMID 15703527: 3,662 cases, 4,966 controls, odds ratio 1.11 (1.00 to 1.28) at 100 Bq/m3. CONFLICTS: NMED's page words EPA's 2 to 4 advice as 'recommends'; EPA says 'consider', and we follow EPA. CDC says below 2 needs no action while also saying no level is known to be safe. CDC says raise the kit 3 feet, EPA's guide at least 20 inches, so the step says follow the kit. ZONES: 'found in all three zones' and 'should not be used to determine if a home should be tested' are on https://epa.gov/radon/epa-map-radon-zones-0 . The phone number for buying a kit is on EPA's hotlines page; winter, seal and mail right away are on NMED's page; the lowest level is on CDC's. A second reader checked every number on 2026-12-25. LEFT OUT: county zones (we could not read EPA's New Mexico table ourselves; two other sites say Zone 1 is Bernalillo, Colfax, Mora, Rio Arriba, San Miguel, Santa Fe and Taos, and EPA says zones are not for deciding whether to test); renters' rights (no source looked for); the Navajo Nation radon program's own number (928-871-7863 is only on an archived EPA page). HUMAN CHECK: call 505-476-8600 to ask when kits are available, and a clinician should read the health section."
+}

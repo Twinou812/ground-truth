@@ -1,0 +1,103 @@
+{
+  "where_it_comes_from": "New Mexico has a large Meta data center in Los Lunas. A much bigger one, called Project Jupiter, is being built in Santa Teresa in Doña Ana County for Oracle and OpenAI. It plans to make its own power on site from natural gas. In November 2026 the state had not yet decided on its air permit. More have been proposed, including near Hobbs and in Roswell.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. The New Mexico Environment Department told lawmakers in July 2026 that data centers need backup power, such as batteries or diesel generators. No study of neighbors of New Mexico data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.nmlegis.gov/handouts/WNR%20071326%20Item%207%20NMED%20Data%20Centers%20and%20Air%20Quality.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies at New Mexico data centers was found. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Data centers use a small share of New Mexico's water today. We don't know how much planned ones will use, or the effect on any one town's wells, because plans keep changing and much of the data is missing or private.",
+      "certainty": "unknown",
+      "who_studied": "The state's water office (Office of the State Engineer) says Meta's Los Lunas data center uses 213.4 acre-feet a year on average, about 70 million gallons, mainly for cooling. Researchers at the Houston Advanced Research Center told lawmakers in August 2026 that data centers now use about 502 million gallons a year, or 0.05% of the state's water use. Most of that is water used at power plants. Their estimates if every planned center is built were about 16 billion gallons a year in their slides and 23.6 billion in a news report. These are projections, not measurements.",
+      "sources": [
+        "https://www.nmlegis.gov/handouts/CCJ%20100526%20Item%2011%20Data%20Center%20Water%20Use.pdf",
+        "https://www.nmlegis.gov/handouts/WNR%20083126%20Item%204%20HARC%20Data%20Centers%20Water%20Use.pdf",
+        "https://sourcenm.com/2026/09/01/new-mexico-data-center-water-use-could-soar-in-coming-years-researcher-tells-state-lawmakers/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. New Mexico's Public Regulation Commission told lawmakers in July 2026 that it reviews who pays for big new users and aims to protect existing customers from cost shifts. No study of data centers and household bills in New Mexico was found.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.nmlegis.gov/handouts/WNR%20071326%20Item%207%20PRC%20Data%20Centers%20Large%20Load%20Energy%20Use.pdf"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but fewer lasting ones, and local governments can give up most of the usual property tax in return for set payments.",
+      "certainty": "contested",
+      "who_studied": "For Project Jupiter, Doña Ana County approved up to $165 billion in industrial revenue bonds, 4 to 1, in September 2025. News reports then gave about 2,500 construction jobs over ten years and about 750 permanent jobs, unverified. A state presentation showed a 95% cut in property tax, with payments of $12 million a year ($360 million over 30 years) instead. No independent study of New Mexico's data center tax deals was found.",
+      "sources": [
+        "https://www.abqjournal.com/business/doa-ana-county-approves-historic-165b-bond-for-data-center/680373",
+        "https://www.nmlegis.gov/handouts/WNR%20102925%20Item%205%20EDD%20Data%20Center%20Economic%20Incentives.pdf"
+      ]
+    }
+  ],
+  "limits": [],
+  "honest_limits": "Much about data centers in New Mexico is not public or keeps changing. A state water lawyer told lawmakers that Project Jupiter's stated water needs have changed over time. Company promises and researchers' projections about water and power are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your county commission, city council and other local boards. Agendas must be public at least 72 hours before most meetings. Anyone may attend and listen. Ask how to comment, because rules differ.",
+      "cost": "free",
+      "source": "https://law.justia.com/codes/new-mexico/chapter-10/article-15/section-10-15-1"
+    },
+    {
+      "step": "Ask your county, city or water system for records about a data center's water, land or tax deals with a written public records request. Anyone can ask, and you don't have to say why. The office must let you see public records within 15 days, though some records are exempt.",
+      "cost": "free to ask",
+      "source": "https://edd.newmexico.gov/wp-content/uploads/2024/06/NMDOJ-IPRA-Guide-Ninth-Edition.pdf"
+    },
+    {
+      "step": "Check the New Mexico Environment Department's public notices for proposed air and water permits. Each notice gives a deadline and says how to comment.",
+      "cost": "free",
+      "source": "https://www.env.nm.gov/public-notices/"
+    },
+    {
+      "step": "Check notices of water rights applications from the Office of the State Engineer, the office that decides who can use water in New Mexico. If an application would hurt your water right or the public, you may be able to object. It must be in writing, signed and filed before the deadline in the notice. Call 505-827-6120 with questions.",
+      "cost": "free",
+      "source": "https://www.ose.nm.gov/NFP/nfp.php"
+    },
+    {
+      "step": "If smoke, dust or spills bother you, keep a log (date, time, what you saw) and report it to the New Mexico Environment Department at 800-219-6157 or online. In Bernalillo County, call 311 for air problems. On tribal land, call your tribe's environment office. For noise, call your city, county or tribe.",
+      "cost": "free",
+      "source": "https://www.env.nm.gov/report-an-environmental-issue-or-incident/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "New Mexico Office of the State Engineer (505-827-6120)",
+      "why": "Decides on water rights: who may use water, how much and for what.",
+      "url": "https://www.ose.nm.gov/WR/WRindex.php"
+    },
+    {
+      "name": "New Mexico Environment Department (800-219-6157)",
+      "why": "Air permits, public notices, and reports of pollution. Bernalillo County has its own air program. On tribal land, EPA or the tribe handles air.",
+      "url": "https://www.env.nm.gov/public-notices/"
+    },
+    {
+      "name": "New Mexico Public Regulation Commission (1-888-427-5772)",
+      "why": "Reviews power company rates and plans, and takes complaints. It does not handle city-owned utilities.",
+      "url": "https://www.prc.nm.gov/consumer-relations/file-a-complaint/"
+    },
+    {
+      "name": "Your county commission and city council",
+      "why": "Bonds and tax deals for data centers are voted on here, in open meetings.",
+      "url": "https://law.justia.com/codes/new-mexico/chapter-10/article-15/section-10-15-1"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "New Mexico overlay written 2026-12-25; all pages fetched that day (some served as stored copies). Certainty labels unchanged. In health, the general statements 1, 2 and 4 are word for word; statement 3 and the tax sentence of statement 5 were rewritten for New Mexico. limits is empty: no sourced New Mexico large-load or water reporting threshold was found. 1) Sites: Meta at Los Lunas and Project Jupiter at Santa Teresa, Dona Ana County (Oracle and OpenAI), under construction. Proposals in Lea County (Google) and Roswell: Albuquerque Journal, Oct 25, 2026, https://www.abqjournal.com/business/data-center-developers-are-eyeing-new-mexico-will-they-be-welcomed/3147510. NMED's slides count 22 entries from a private website, partly double counted, so no total is on the card. 2) Project Jupiter status CHANGES FAST. Air permit for its gas-powered fuel cell microgrid (applicant Yucca Growth Infrastructure LLC) was undecided when the Journal reported on Nov 6, 2026 that the Dec 7 hearing was called off with no new date: https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572. No later report was found on Dec 25. A lawsuit over its construction water was filed in Nov 2026: https://www.abqjournal.com/business/conservation-group-sues-state-engineer-over-project-jupiter-approval/3166091. The lawsuit is left off the card to stay neutral. Recheck before launch. 3) Air: NMED slides, July 13, 2026: 'Data centers are treated no different from any other source.' 4) Water: State Engineer's general counsel, slides dated Aug 31, 2026: Meta average 213.4 acre-feet a year; 213.4 x 325,851 = 69.5 million gallons (our arithmetic). HARC slides: 502 million gallons a year now, 0.05% of state use; about 16 billion planned, 1.6%. CONFLICT: Source NM (Sept 1, 2026) reports the share as 'about one-half of 1%' and the planned total as 23.6 billion. 0.05% and 1.6% agree with each other, so the news story's share looks like a slip; the card uses the slides and shows both planned totals. 5) Bills: PRC slides, July 13, 2026. 6) Tax: state Economic Development slides, Oct 29, 2025; bond vote of Sept 19, 2025, Albuquerque Journal. 7) Open meetings: NMSA 10-15-1. The law gives a right to attend and listen, not a clear right to speak, so the card does not promise comment. 8) Records: NM Department of Justice IPRA Guide, 9th edition (14-2-1, 14-2-8). Copy fees were not checked. 9) Water rights: the State Engineer's notices page says protests must be written, signed, with name, phone and mailing address, filed in triplicate at the district office by the last date in the legal notice, and based on harm to your own water right or on public welfare or conservation where you would be substantially and specifically affected. 10) Noise: no state noise office was found. FACT CHECK 2026-12-25: a second reader re-opened the sources and changed: added who handles air on tribal land (https://www.env.nm.gov/aqb/)."
+}

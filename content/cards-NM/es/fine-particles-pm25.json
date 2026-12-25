@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "En Nuevo México, el humo de los incendios forestales y el polvo que levanta el viento son fuentes grandes, junto con el humo del escape de carros y camiones, las plantas de electricidad, las fábricas, los motores de diésel y la quema de leña o de basura. El humo de incendios lejanos también puede llegar con el viento. Las tormentas de polvo son más comunes al principio del monzón de verano, y las más fuertes pasan en el sur de Nuevo México.",
+  "honest_limits": "Los datos del aire de su zona vienen de monitores o de modelos, muchas veces a millas de distancia. No son una medición del aire de su casa o de su calle. El aire cerca de una autopista con mucho tráfico o de un montón de cosas quemándose puede estar mucho peor que el número de la zona. Los resultados de salud son sobre promedios de largo plazo en muchas personas; no le pueden decir su propio riesgo. El método 5-3-1 es solo una guía aproximada para el humo, no una medición.",
+  "what_you_can_do": [
+    {
+      "step": "Revise la calidad del aire cada día en AirNow (sitio web o app gratis). En los días con humo, vea su mapa de incendios y humo (Fire and Smoke Map). En los días malos, mantenga las ventanas cerradas y haga el ejercicio fuerte adentro.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "¿No hay un monitor cerca? Use el método 5-3-1 de Nuevo México para el humo. Póngase de espaldas al sol y fíjese hasta qué distancia alcanza a ver puntos conocidos, como cerros o edificios. Menos de 5 millas: los niños pequeños, los adultos de más de 65 años, las mujeres embarazadas y las personas con enfermedades del corazón o de los pulmones deben pasar menos tiempo afuera. Menos de 3 millas: ellos deben quedarse adentro, y los demás deben quedarse adentro lo más posible. Menos de 1 milla: todos deben quedarse adentro, a menos que les digan que evacúen.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html"
+    },
+    {
+      "step": "En los días con humo, apague el enfriador evaporativo (swamp cooler) si de él sale olor a humo o si se ve claramente que hay humo afuera. La mayoría de sus filtros no pueden atrapar el humo. Si hace demasiado calor adentro con las ventanas cerradas, vaya a un lugar más fresco, como un centro de enfriamiento o la casa de un amigo.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html"
+    },
+    {
+      "step": "Quédese adentro durante las tormentas de polvo. Si va manejando y llega el polvo, salga por completo de la carretera de inmediato, fuera del carril. Apague todas las luces, ponga el carro en 'park' (estacionar) y quite el pie del freno, para que otros conductores no sigan sus luces y le choquen. Espere hasta que pase.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/abq/prepawaremonsoondownwinddust"
+    },
+    {
+      "step": "Haga un purificador con un ventilador de caja: pegue con cinta un filtro de calefacción MERV 13 de 20 x 20 pulgadas a un ventilador de caja (de 2012 o más nuevo, con la marca UL o ETL). Una cubierta de cartón ayuda. Cambie el filtro cuando se vea sucio, porque un filtro tapado casi no funciona.",
+      "cost": "unos $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "La calidad del aire de hoy y el pronóstico para su zona, un mapa de incendios y humo, y alertas por correo electrónico.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "New Mexico Environment Department, calidad del aire (505-476-4300)",
+      "why": "Oficina del aire del estado, con enlaces a mapas de humo y monitores del aire. Cubre Nuevo México, menos el condado de Bernalillo y las tierras tribales.",
+      "url": "https://www.env.nm.gov/air-quality/fire-smoke-links/"
+    },
+    {
+      "name": "Programa de Calidad del Aire de Albuquerque y el condado de Bernalillo (505-768-1972)",
+      "why": "Informe del aire por la mañana de lunes a viernes, y reglas del aire para la ciudad y el condado. Para reportar polvo o humo, llame al 311.",
+      "url": "https://www.cabq.gov/airquality"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si tiene una enfermedad del corazón o de los pulmones, pregunte qué hacer en los días de aire malo.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the New Mexico English overlay (cards-NM/fine-particles-pm25.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}

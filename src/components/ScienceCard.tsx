@@ -13,6 +13,7 @@ const ES_WORDS: Record<string, string> = {
   "megawatts or more": "megavatios o más",
   "mg/L (as nitrogen)": "mg/L (como nitrógeno)",
   "square feet or less": "pies cuadrados o menos",
+  "pCi/L or more": "pCi/L o más",
   "°F (35°C) air temperature": "°F (35°C) de temperatura del aire",
   "°F or higher": "°F o más",
   "10 million": "10 millones",
@@ -47,9 +48,9 @@ export function ScienceCardView({
         </p>
       )}
       {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{card.name}</h1>}
-      {card.local_for === "TX" && st === "LA" && (
+      {card.local_for && card.local_for !== st && (
         <p lang={ui} className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
-          {t("card_texas_steps")}
+          {t(card.local_for === "NM" ? "card_nm_steps" : "card_texas_steps")}
         </p>
       )}
       <section>

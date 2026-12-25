@@ -1,0 +1,146 @@
+// Turns EPA's violation records into the lines a report shows.
+//
+// EPA files a limit that is checked every quarter as one violation per quarter, each ending on that quarter's last day.
+// The end date only closes that quarter. EPA's own words: "Archived" means "not Resolved", and a violation with an end date
+// can still be one "not returned to compliance" (ECHO's SDWA data dictionary; SDWIS Federal Reports data dictionary).
+// So nothing here is ever called fixed, and quarters in a row read as one run.
+import type { Violation, WaterSystem } from "./types";
+
+export interface VioLine {
+  contaminant: string;
+  rule?: string;
+  /** open: EPA has no end for it. now: whole quarters up to the newest quarter on record. past: it ended before that, or isn't kept by quarter. */
+  kind: "open" | "now" | "past";
+  begin: string;
+  /** Last day covered, YYYY-MM-DD; null while open. */
+  end: string | null;
+  /** Quarters in a row, when the record is kept by quarter; 0 when it isn't. */
+  quarters: number;
+  /** The run starts with the first quarter our records cover, so it may be older. */
+  fromStart: boolean;
+  /** A measured limit, not a treatment or paperwork rule. */
+  limit: boolean;
+  /** EPA marks every record in the line Resolved. */
+  resolved: boolean;
+  /** How many of EPA's violations the line stands for. */
+  count: number;
+}
+
+/** A violation EPA hasn't closed. */
+export function isOpen(v: Violation) {
+  return v.end === "open" || !v.returned_to_compliance;
+}
+
+/** Months since year 0 for a period that starts on the 1st and ends on a month's last day; null for any other dates. */
+function wholeMonths(v: Violation): [number, number] | null {
+  const b = /^(\d{4})-(\d{2})-01$/.exec(v.begin ?? "");
+  const e = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v.end ?? "");
+  if (!b || !e || Number(e[3]) !== new Date(Date.UTC(Number(e[1]), Number(e[2]), 0)).getUTCDate()) return null;
+  const from = Number(b[1]) * 12 + Number(b[2]) - 1;
+  const to = Number(e[1]) * 12 + Number(e[2]) - 1;
+  return to >= from ? [from, to] : null;
+}
+
+/** The quarter number (year x 4 + 0 to 3) of a violation that covers exactly one calendar quarter. */
+function quarterOf(v: Violation): number | null {
+  const m = isOpen(v) ? null : wholeMonths(v);
+  return m && m[0] % 3 === 0 && m[1] === m[0] + 2 ? m[0] / 3 : null;
+}
+
+const lastDay = (q: number) => {
+  const month = (q % 4) * 3 + 3;
+  return `${Math.floor(q / 4)}-${String(month).padStart(2, "0")}-${month === 3 || month === 12 ? 31 : 30}`;
+};
+
+/** The last day of the newest quarter a state's records cover. A quarter that only a few systems have reported yet doesn't count,
+ * or one early report would make everyone else's newest quarter look like the past. */
+export function newestQuarterEnd(systems: Pick<WaterSystem, "violations_5y">[]): string | null {
+  const n = new Map<number, number>();
+  for (const s of systems) for (const v of s.violations_5y) {
+    const q = quarterOf(v);
+    if (q !== null) n.set(q, (n.get(q) ?? 0) + 1);
+  }
+  const most = Math.max(0, ...n.values());
+  const newest = [...n].filter(([, c]) => c * 5 >= most).map(([q]) => q);
+  return newest.length ? lastDay(Math.max(...newest)) : null;
+}
+
+/** How urgent a violation is to health: lower is more urgent. E. coli
+ * can make people sick within days; nitrate harms babies fast; then the rest. */
+export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
+  const c = `${v.contaminant} ${v.rule ?? ""}`.toLowerCase();
+  if (isEcoli(c)) return 0;
+  if (c.includes("coliform")) return 1;
+  if (c.includes("nitrate") || c.includes("nitrite")) return 2;
+  if (c.includes("lead") || c.includes("copper")) return 3;
+  if (c.includes("turbidity") || c.includes("surface water treatment") || c.includes("disinfect")) return 3;
+  if (c.includes("arsenic")) return 4;
+  return 5;
+}
+
+export function isEcoli(contaminant: string) {
+  return /\be\.? ?coli\b/i.test(contaminant);
+}
+
+export function isGerms(contaminant: string) {
+  return contaminant.toLowerCase().includes("coliform") || isEcoli(contaminant);
+}
+
+/** Rules about treatment, pipes or germs, where "over the limit" would be the wrong words. */
+const NOT_A_LIMIT = /rule|treatment|coliform|e\.? ?coli|carbon|lead|copper|acrylamide|epichlorohydrin|turbidity/i;
+
+/** The lines for one system, in the order to show them: what is open or runs to the newest quarter first, the most urgent first;
+ * then what ended, newest first. `newest` is the state's newest quarter end, `start` the first day its records cover. */
+export function violationLines(list: Violation[], newest: string | null, start?: string | null): VioLine[] {
+  const lines: VioLine[] = [];
+  const groups = new Map<string, { v: Violation; from: number; to: number }[]>();
+  const one = (v: Violation, kind: "open" | "past"): VioLine => ({
+    contaminant: v.contaminant, rule: v.rule, kind, begin: v.begin, end: kind === "open" ? null : v.end, quarters: 0, fromStart: false,
+    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1,
+  });
+  for (const v of list) {
+    const m = isOpen(v) ? null : wholeMonths(v);
+    if (isOpen(v)) lines.push(one(v, "open"));
+    else if (!m) lines.push(one(v, "past"));
+    else {
+      const byQuarter = quarterOf(v) !== null;
+      const k = `${v.contaminant}|${v.rule ?? ""}|${byQuarter}`;
+      groups.set(k, [...(groups.get(k) ?? []), { v, from: m[0], to: m[1] }]);
+    }
+  }
+  // Whole months or quarters that touch become one line, so a system over a limit all year doesn't read as four things that ended.
+  for (const g of groups.values()) {
+    g.sort((a, b) => a.from - b.from);
+    let run: typeof g = [];
+    const close = () => {
+      if (!run.length) return;
+      const first = run[0].v;
+      const last = run.reduce((a, b) => (b.to > a.to ? b : a)).v;
+      const quarters = quarterOf(first) === null ? 0 : (Math.max(...run.map((r) => r.to)) - run[0].from + 1) / 3;
+      lines.push({
+        ...one(first, "past"), end: last.end, quarters, count: run.length,
+        kind: quarters > 0 && !!newest && last.end >= newest ? "now" : "past",
+        fromStart: quarters > 1 && !!start && run[0].from <= monthsOf(start) + 3,
+        resolved: run.every((r) => r.v.status === "Resolved"),
+      });
+      run = [];
+    };
+    for (const x of g) {
+      if (run.length && x.from > Math.max(...run.map((r) => r.to)) + 1) close();
+      run.push(x);
+    }
+    close();
+  }
+  const rank = { open: 0, now: 0, past: 1 };
+  return lines.sort((a, b) =>
+    rank[a.kind] - rank[b.kind] ||
+    (a.kind === "past" ? 0 : urgency(a) - urgency(b) || Number(a.kind === "now") - Number(b.kind === "now")) ||
+    (b.end ?? b.begin ?? "").localeCompare(a.end ?? a.begin ?? ""));
+}
+
+const monthsOf = (day: string) => Number(day.slice(0, 4)) * 12 + Number(day.slice(5, 7)) - 1;
+
+/** Open, or running to the newest quarter on record: what a person should ask about today, the most urgent first. */
+export function currentViolations(list: Violation[], newest: string | null) {
+  return violationLines(list, newest).filter((l) => l.kind !== "past");
+}

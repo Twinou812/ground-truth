@@ -1,0 +1,59 @@
+{
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI deja fuera los negocios pequeños, el tráfico y muchos químicos. También deja fuera la mayoría de los pozos de petróleo y gas, algo importante en las cuencas Permian y San Juan de Nuevo México. La EPA agregó las plantas que procesan gas en 2021, pero no los pozos. Así que un lugar sin instalaciones del TRI todavía puede tener contaminación.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un olor fuerte a gas o alguien está herido, aléjese y llame primero al 911. Después reporte el derrame o la emisión a la línea de emergencias de 24 horas del New Mexico Environment Department (la agencia ambiental de Nuevo México), 505-827-9329.",
+      "cost": "gratis",
+      "source": "https://www.env.nm.gov/report-an-environmental-issue-or-incident/"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Para olores, humo, polvo o derrames que no son una emergencia, anote la fecha, la hora, el lugar y lo que nota. Después haga un reporte al New Mexico Environment Department en línea (hay un formulario en inglés y otro en español) o llame al 800-219-6157.",
+      "cost": "gratis",
+      "source": "https://www.env.nm.gov/report-an-environmental-issue-or-incident/"
+    },
+    {
+      "step": "En Albuquerque o en el condado de Bernalillo, las quejas sobre el aire van al programa local. Llame al 311, o al 505-768-2000 desde fuera de la ciudad. En tierras tribales, llame al departamento ambiental de su tribu. La oficina de aire del estado no tiene autoridad ahí, pero también puede mandar un reporte a la EPA en línea, incluso sin dar su nombre.",
+      "cost": "gratis",
+      "source": "https://www.env.nm.gov/aqb/"
+    },
+    {
+      "step": "¿Vive cerca de pozos de petróleo y gas? La mayoría de los pozos no reportan al TRI, así que no espere verlos ahí. Si hay un incendio, un reventón del pozo u otro peligro, aléjese y llame primero al 911. Si hay un problema en un pozo, un tanque o un ducto, llame a la Oil Conservation Division del estado (la oficina que regula el petróleo y el gas) al 505-629-6116. Fuera de horario, llame al 505-320-0243 al norte de la Interestatal 40, o al 505-670-8745 al sur.",
+      "cost": "gratis",
+      "source": "https://www.emnrd.nm.gov/ocd/wp-content/uploads/sites/6/After-Hours-Call-Notice.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "New Mexico Environment Department (800-219-6157; emergencias 505-827-9329, las 24 horas)",
+      "why": "Reporte contaminación, derrames o posibles infracciones. Para problemas del aire, cubre Nuevo México fuera del condado de Bernalillo y de las tierras tribales.",
+      "url": "https://www.env.nm.gov/report-an-environmental-issue-or-incident/"
+    },
+    {
+      "name": "Quejas sobre el aire en Albuquerque y el condado de Bernalillo (311 o 505-768-2000)",
+      "why": "Polvo en el aire, humo o contaminación del aire que no sea una emergencia. No tiene que dar su nombre. Guarde el número de caso.",
+      "url": "https://www.cabq.gov/airquality/air-quality-complaints"
+    },
+    {
+      "name": "New Mexico Oil Conservation Division, petróleo y gas (505-629-6116)",
+      "why": "Oficina del estado que regula la actividad de petróleo y gas.",
+      "url": "https://www.emnrd.nm.gov/ocd/contact-us/"
+    },
+    {
+      "name": "Navajo Nation EPA, la agencia ambiental de la Nación Navajo (928-871-7692)",
+      "why": "Problemas de contaminación en la Nación Navajo. Otras naciones y Pueblos tienen sus propias oficinas, así que llame a la suya.",
+      "url": "https://navajoepa.org/contact-us-sgpd"
+    },
+    {
+      "name": "National Response Center, línea federal (1-800-424-8802)",
+      "why": "Línea federal para reportar una emergencia ambiental, también en tierras tribales. Llame primero al 911.",
+      "url": "https://echo.epa.gov/report-environmental-violations"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the New Mexico English overlay (cards-NM/toxic-release-facilities.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}
