@@ -1,10 +1,10 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { niceName } from "@/lib/names";
-import { cardFor, housingShown, isOutage, leadAbove, pickActions, wellRisky } from "@/lib/actions";
+import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, violationLines, type VioLine } from "@/lib/violations";
 import { pct } from "@/lib/i18n";
-import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, type Report } from "@/lib/lookup";
+import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, type NamedSystem, type Report } from "@/lib/lookup";
 import { STATE_INFO, isState, tribalOverseer } from "@/lib/states";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
@@ -61,7 +61,7 @@ function showPhone(p: string) {
   return /^\d{10}$/.test(d) ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : p;
 }
 
-/** How long a violation lasted (or has lasted), in plain words. */
+/** How long an open violation has lasted, in plain words. */
 function howLongSince(begin: string, t: (k: string, p?: Record<string, string | number>) => string) {
   const b = new Date(begin);
   const e = new Date();
@@ -81,6 +81,43 @@ function closedLine(l: VioLine, t: (k: string, p?: Record<string, string | numbe
   const base = l.quarters > 1 ? t(`vio_${what}_every`, p) : t(`vio_${what}`, p);
   if (l.kind === "now") return `${base}, ${t("vio_newest")}${row}`;
   return `${base}${row}${l.resolved ? `. ${t("vio_resolved")}` : ""}`;
+}
+
+/** What the end dates can and can't tell, for the lines shown. */
+function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | null }) {
+  const { t, lang } = useLang();
+  return (
+    <>
+      {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
+      {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
+    </>
+  );
+}
+
+/** A system's violations, one line per run of quarters. */
+function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
+  const { t, lang } = useLang();
+  const first = lines.slice(0, max);
+  return (
+    <>
+      <ul className="list-disc pl-6">
+        {first.map((l, i) => (
+          <li key={i}>
+            <span lang={lang === "es" ? "en" : undefined}>{l.contaminant}</span>
+            {l.kind === "open" ? (
+              <>
+                {" "}({monthYear(l.begin, lang)}):{" "}
+                <strong>{howLongSince(l.begin, t) ? t("violation_open_for", { dur: howLongSince(l.begin, t) ?? "" }) : t("violation_open")}</strong>
+              </>
+            ) : (
+              <>: {l.kind === "now" ? <strong>{closedLine(l, t, lang)}</strong> : closedLine(l, t, lang)}</>
+            )}
+          </li>
+        ))}
+      </ul>
+      {lines.length > max && <p>{t("violations_more", { n: lines.slice(max).reduce((n, l) => n + l.count, 0) })}</p>}
+    </>
+  );
 }
 
 // Pages New Mexico's report links to.
@@ -277,7 +314,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   };
 
   const waterAct = report.water.some(
-    (w) => leadAbove(w.system) || currentViolations(w.system.violations_5y, report.newestQuarter).length > 0 || !!w.system.history?.serious_violator || !!report.limits[w.system.pwsid],
+    (w) => needsLook(w.system, report.newestQuarter, report.limits[w.system.pwsid], report.pfas[w.system.pwsid]),
   );
   const isNM = report.state === "NM";
   // Systems nothing ties to a ZIP code: said plainly, by name, so nobody reads their absence as "no system".
@@ -343,16 +380,30 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The systems the list can't show: said once, by name, so nobody takes a missing name for "no record".
   const hereCounty = report.zcta?.county_name ? t("county", { county: report.zcta.county_name }) : "";
   const left = report.waterOthers.length + report.unplaced.length;
-  const names = (list: { pwsid: string; name: string }[]) => (
-    <ul className="list-disc pl-6">
-      {list.map((x) => (
-        <li key={x.pwsid}>{niceName(x.name)}</li>
-      ))}
-    </ul>
+  // A name alone would hide what's on record, so any violations stand under it.
+  const namedLines = (x: NamedSystem) => violationLines(x.violations_5y, report.newestQuarter, winStart);
+  const names = (list: NamedSystem[]) => (
+    <>
+      {list.some((x) => x.violations_5y.length > 0) && <p>{t(since ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>}
+      <ul className="list-disc pl-6 space-y-2">
+        {list.map((x) => (
+          <li key={x.pwsid}>
+            {niceName(x.name)}
+            {x.violations_5y.length > 0 && (
+              <div className="pb-2">
+                <ViolationList lines={namedLines(x)} max={3} />
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+      <ViolationNotes lines={list.flatMap((x) => namedLines(x).slice(0, 3))} newest={report.newestQuarter} />
+    </>
   );
+  const unplacedLook = report.unplaced.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0);
   const missing = left > 0 && (
     <details>
-      <summary className="min-h-12 cursor-pointer font-semibold">{t("water_missing", { n: left })}</summary>
+      <summary className="min-h-12 cursor-pointer font-semibold">{t(report.unplaced.length === 0 ? "water_missing" : report.waterOthers.length === 0 ? "water_missing_unsure" : "water_missing_both", { n: report.waterOthers.length, m: report.unplaced.length })}{unplacedLook && <>. <strong>{t("needs_look")}</strong></>}</summary>
       <div className="space-y-3 pt-2">
         {report.waterOthers.length > 0 && (
           <>
@@ -459,7 +510,6 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const serves = (lang === "es" ? places_es : undefined) ?? places;
                 const lc = s.lead_copper;
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
-                const firstLines = lines.slice(0, 6);
                 const cards = new Set<string>();
                 s.violations_5y.forEach((v) => {
                   const c = cardFor(v.contaminant);
@@ -468,13 +518,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 // The lead explainer is the same for every system, so show it once, under the first that has lead tests.
                 const firstLead = report.water.findIndex((w) => typeof w.system.lead_copper?.lead_90th_ppb === "number");
                 if (wi === firstLead) cards.add("lead");
-                const pf = report.pfas[s.pwsid];
-                const sysAct =
-                  leadAbove(s) ||
-                  lines.some((l) => l.kind !== "past") ||
-                  !!s.history?.serious_violator ||
-                  !!report.limits[s.pwsid] ||
-                  (!!pf && Math.max(pf.pfoa_max_ppt ?? 0, pf.pfos_max_ppt ?? 0) > 4);
+                const sysAct = needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid]);
                 const shareLine =
                   how === "overlap" && typeof share === "number" ? t("water_share", { share: share < 0.01 ? "<1%" : pct(share) }) : null;
                 const body = (
@@ -573,30 +617,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                               ? t("violations_one")
                               : t("violations_some", { n: s.violations_5y.length })}
                         </p>
-                        <ul className="list-disc pl-6">
-                          {firstLines.map((l, i) => (
-                            <li key={i}>
-                              <span lang={enName}>{l.contaminant}</span>
-                              {l.kind === "open" ? (
-                                <>
-                                  {" "}({monthYear(l.begin, lang)}):{" "}
-                                  <strong>
-                                    {howLongSince(l.begin, t)
-                                      ? t("violation_open_for", { dur: howLongSince(l.begin, t) ?? "" })
-                                      : t("violation_open")}
-                                  </strong>
-                                </>
-                              ) : (
-                                <>: {l.kind === "now" ? <strong>{closedLine(l, t, lang)}</strong> : closedLine(l, t, lang)}</>
-                              )}
-                            </li>
-                          ))}
-                        </ul>
-                        {lines.length > 6 && <p>{t("violations_more", { n: lines.slice(6).reduce((n, l) => n + l.count, 0) })}</p>}
-                        {firstLines.some((l) => l.kind === "now") && report.newestQuarter && (
-                          <p>{t("vio_note_now", { to: monthYear(report.newestQuarter, lang) })}</p>
-                        )}
-                        {firstLines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
+                        <ViolationList lines={lines} max={6} />
+                        <ViolationNotes lines={lines.slice(0, 6)} newest={report.newestQuarter} />
                         {isNM && radTerms(s.violations_5y).length > 0 && (
                           <>
                             <p className="text-stone-700">{t("rad_intro")}</p>
@@ -626,11 +648,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {report.pfas[s.pwsid] &&
                       (() => {
                         const p = report.pfas[s.pwsid];
-                        const hi = Math.max(p.pfoa_max_ppt ?? 0, p.pfos_max_ppt ?? 0);
+                        const [a, o] = [p.pfoa_max_ppt, p.pfos_max_ppt];
+                        const over =
+                          a != null && o != null ? t("pfas_over", { pfoa: a, pfos: o })
+                            : a != null ? t("pfas_over_one", { found: "PFOA", ppt: a, none: "PFOS" })
+                              : t("pfas_over_one", { found: "PFOS", ppt: o ?? 0, none: "PFOA" });
                         return (
                           <p>
-                            {hi > 4
-                              ? t("pfas_over", { pfoa: p.pfoa_max_ppt ?? "—", pfos: p.pfos_max_ppt ?? "—" })
+                            {pfasOver(p)
+                              ? over
                               : p.any_found
                                 ? t("pfas_some")
                                 : t("pfas_none")}{" "}

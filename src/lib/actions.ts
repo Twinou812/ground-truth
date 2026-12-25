@@ -2,7 +2,7 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { niceName } from "./names";
 import { leadActionLevel, MIN_HOUSING_UNITS, type Report } from "./lookup";
-import type { WaterSystem } from "./types";
+import type { PfasResult, WaterLimit, WaterSystem } from "./types";
 import { currentViolations, isEcoli, isGerms } from "./violations";
 
 export interface Action {
@@ -32,7 +32,7 @@ export function pickActions(r: Report): Action[] {
       add({ key: many ? "act_outage_if" : "act_outage", params: { system: system.name }, card: null, priority: 0 });
     }
     const pf = r.pfas?.[system.pwsid];
-    if (pf && Math.max(pf.pfoa_max_ppt ?? 0, pf.pfos_max_ppt ?? 0) > 4) {
+    if (pfasOver(pf)) {
       add({ key: many ? "act_pfas_if" : "act_pfas", params: { system: system.name }, card: null, priority: 7 });
     }
     if (leadAbove(system)) {
@@ -115,6 +115,16 @@ function pickWellCard(w: NonNullable<Report["well"]>) {
 export function isOutage(l?: { priority?: string | null; stage?: string | null } | null) {
   if (!l) return false;
   return /\boutage|out of water|without water|no water (available|service)|water service (interrupted|interruption)/i.test(`${l.priority ?? ""} ${l.stage ?? ""}`);
+}
+
+/** PFOA or PFOS above EPA's coming limit of 4 ppt. */
+export function pfasOver(p?: PfasResult | null) {
+  return !!p && Math.max(p.pfoa_max_ppt ?? 0, p.pfos_max_ppt ?? 0) > 4;
+}
+
+/** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. */
+export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null) {
+  return leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027). */

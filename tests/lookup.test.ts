@@ -7,7 +7,7 @@ import { numberCounty, stateForZip, tribalOverseer } from "../src/lib/states";
 import { stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
-import { isOutage, leadAbove, pickActions } from "../src/lib/actions";
+import { isOutage, leadAbove, needsLook, pickActions } from "../src/lib/actions";
 import { currentViolations, isOpen, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
@@ -26,6 +26,15 @@ const bundle: StateBundle = {
 const shapes = r("zcta-shapes.json") as FeatureCollection<Geometry, { zcta: string }>;
 
 const firstCurrent = (list: Violation[]) => currentViolations(list, null)[0];
+
+// The shapes below are copied from EPA's file: a limit checked every quarter is one closed violation per quarter.
+const quarter = (contaminant: string, y: number, q: number, status = "Archived"): Violation => {
+  const end = `${y}-${["03-31", "06-30", "09-30", "12-31"][q - 1]}`;
+  return { contaminant, rule: `${contaminant} Rule`, begin: `${y}-${["01", "04", "07", "10"][q - 1]}-01`, end, returned_to_compliance: true, status, fixed: end };
+};
+const quarters = (contaminant: string, from: number, to: number, status?: string) =>
+  Array.from({ length: to - from + 1 }, (_, i) => quarter(contaminant, Math.floor((from + i) / 4), ((from + i) % 4) + 1, status));
+const Q = (y: number, q: number) => y * 4 + q - 1;
 
 let n = 0;
 function t(name: string, fn: () => void) { fn(); n++; console.log("ok", name); }
@@ -227,10 +236,16 @@ t("every open violation counts: a germ problem wins over a newer open one of ano
     }
 });
 
-t("slivers under 1% of a ZIP are dropped when a bigger system serves it", () => {
-  const b2 = { ...bundle, zctaWater: bundle.zctaWater.map((r) => (r.zcta === "76537" ? { ...r, systems: [...r.systems, { pwsid: "TX0000002", share: 0.004, match: "overlap" as const }] } : r)) };
-  const rep = buildReport(b2, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+t("slivers under 1% of a ZIP are dropped when a bigger system serves it, unless they have something to look at", () => {
+  const clean = bundle.water.map((w) => (w.pwsid === "TX0000002" ? { ...w, violations_5y: [], lead_copper: undefined, history: undefined } : w));
+  const sliver = bundle.zctaWater.map((r) => (r.zcta === "76537" ? { ...r, systems: [...r.systems, { pwsid: "TX0000002", share: 0.004, match: "overlap" as const }] } : r));
+  const at = { kind: "zip" as const, zip: "76537", lat: 30.82, lon: -97.6 };
+  const rep = buildReport({ ...bundle, water: clean, limits: [], pfas: [], zctaWater: sliver }, at);
   assert.deepEqual(rep.water.map((w) => w.system.pwsid), ["TX0000001"]);
+  assert.deepEqual(rep.waterOthers.map((w) => w.pwsid), ["TX0000002"]);
+  // The same sliver, over a limit up to the newest quarter on record, is shown in full.
+  const over = clean.map((w) => (w.pwsid === "TX0000002" ? { ...w, violations_5y: quarters("Uranium", Q(2022, 1), Q(2026, 2)) } : w));
+  assert.deepEqual(buildReport({ ...bundle, water: over, limits: [], pfas: [], zctaWater: sliver }, at).water.map((w) => w.system.pwsid), ["TX0000001", "TX0000002"]);
 });
 
 t("a layer that didn't load is reported as missing, not as 'nothing found'", () => {
@@ -557,6 +572,11 @@ t("a New Mexico system that nothing ties to a ZIP is named, and the nearest old 
   const b: StateBundle = { ...nm, water: [...nm.water, nmSys("NN3510002", "BOARDMAN LOOP", 48), nmSys("NM3501124", "WHOLESALE", 0)] as StateBundle["water"], mines: [...(nm.mines ?? []), { id: "x", name: "Old Mill", kind: "mill", land: null, last_year: 1980, lat: 36.9, lon: -108.7 }] };
   const rep = buildReport(b, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
   assert.deepEqual(rep.unplaced.map((u) => u.pwsid), ["NN3510002", "063500011"]);
+  // With a county in EPA's record, it's named in that county only; without one, a Navajo system is named only near Navajo land.
+  const placed = (c: string) => buildReport({ ...b, water: b.water.map((w) => (w.pwsid === "NN3510002" ? { ...w, counties_served: [c] } : w)) }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.map((u) => u.pwsid);
+  assert.ok(placed(rep.zcta!.county_name).includes("NN3510002"));
+  assert.ok(!placed("Doña Ana").includes("NN3510002"));
+  assert.ok(!buildReport({ ...b, lands: [] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.some((u) => u.pwsid === "NN3510002"));
   assert.equal(rep.nearestMill?.name, "Old Mill");
   assert.equal(buildReport({ ...b, missing: ["water"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.length, 0);
   for (const l of ["en", "es"] as const) for (const k of ["well_uranium_where", "water_missing_unplaced", "water_community_town", "water_intro_community_town"]) assert.notEqual(translate(l, k, {}, "NM"), k);
@@ -623,15 +643,6 @@ t("dates from the data read in the reader's language, never as raw English", () 
   assert.ok(fullDate("2026-12-23", "es").toLowerCase().includes("diciembre"));
   assert.equal(fullDate("2026-12-23", "en"), "December 23, 2026");
 });
-
-// The shapes below are copied from EPA's file: a limit checked every quarter is one closed violation per quarter.
-const quarter = (contaminant: string, y: number, q: number, status = "Archived"): Violation => {
-  const end = `${y}-${["03-31", "06-30", "09-30", "12-31"][q - 1]}`;
-  return { contaminant, rule: `${contaminant} Rule`, begin: `${y}-${["01", "04", "07", "10"][q - 1]}-01`, end, returned_to_compliance: true, status, fixed: end };
-};
-const quarters = (contaminant: string, from: number, to: number, status?: string) =>
-  Array.from({ length: to - from + 1 }, (_, i) => quarter(contaminant, Math.floor((from + i) / 4), ((from + i) % 4) + 1, status));
-const Q = (y: number, q: number) => y * 4 + q - 1;
 
 t("a system over a limit every quarter reads as one run to the newest quarter, needs attention, and is never called fixed", () => {
   const list = quarters("Nitrate", Q(2022, 1), Q(2026, 2));
@@ -707,6 +718,38 @@ t("in every state's real data, the lines keep every violation, and every quarter
     }
     console.log(`   ${st}: newest quarter ends ${newest}; ${current} systems (${people.toLocaleString("en-US")} people) have a run to it and nothing open, ${long} of them for 4 or more quarters`);
   }
+});
+
+t("in every state's real data, no system with something to look at is left as a bare name, and every study reaches a ZIP code", () => {
+  const studies = JSON.parse(readFileSync("content/studies.json", "utf8")).rows as NonNullable<StateBundle["studies"]>;
+  for (const st of ["TX", "LA", "NM"]) {
+    const dir = `public/data/${st}`;
+    if (!existsSync(`${dir}/water-systems.json`)) { console.log(`   (no ${st} data here, so it was skipped)`); continue; }
+    const rows = (f: string) => (existsSync(`${dir}/${f}`) ? JSON.parse(readFileSync(`${dir}/${f}`, "utf8")).rows : []);
+    const b: StateBundle = { ...bundle, state: st, zctas: rows("zcta.json"), water: rows("water-systems.json"), zctaWater: rows("zcta-water.json"), limits: rows("water-limits.json"), pfas: rows("pfas.json"), lands: rows("lands.json"),
+      wells: [], tri: [], superfund: [], dataCenters: [], hazards: [], flood: [], studies: studies.filter((x) => (x.state ?? "TX") === st) };
+    const newest = newestQuarterEnd(b.water);
+    const byId = new Map(b.water.map((w) => [w.pwsid, w]));
+    const seen = new Set<string>(), named = new Set<string>(), reached = new Set<string>();
+    let most = 0;
+    for (const z of b.zctas) {
+      const rep = buildReport(b, { kind: "zip", zip: z.zcta, lat: z.lat, lon: z.lon });
+      rep.water.forEach((w) => seen.add(w.system.pwsid));
+      most = Math.max(most, rep.water.length);
+      for (const o of rep.waterOthers) { named.add(o.pwsid); assert.ok(!needsLook(byId.get(o.pwsid)!, newest), `${z.zcta} only names ${o.pwsid}`); }
+      rep.unplaced.forEach((u) => { named.add(u.pwsid); });
+      rep.studies.forEach((x) => reached.add(x.id));
+    }
+    const lost = b.water.filter((w) => w.population > 0 && !seen.has(w.pwsid) && !named.has(w.pwsid)).map((w) => w.pwsid);
+    const flagged = b.water.filter((w) => !seen.has(w.pwsid) && named.has(w.pwsid) && needsLook(w, newest));
+    console.log(`   ${st}: at most ${most} systems in one report; ${flagged.length} with something to look at are in no ZIP code, so they're named by county with their record (${flagged.reduce((a, w) => a + w.population, 0).toLocaleString("en-US")} people)`);
+    assert.deepEqual(lost, [], `${st}: systems no report names`);
+    assert.deepEqual(b.studies!.filter((x) => !reached.has(x.id)).map((x) => x.id), [], `${st}: studies no ZIP code shows`);
+  }
+});
+
+t("a PFAS line never shows a dash for the chemical that wasn't found", () => {
+  for (const l of ["en", "es"] as const) assert.doesNotMatch(translate(l, "pfas_over_one", { found: "PFOS", ppt: 4.6, none: "PFOA" }), /[{—]/);
 });
 
 t("EPA's E. coli code under the coliform rule counts as E. coli, the most urgent", () => {

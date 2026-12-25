@@ -92,6 +92,26 @@ def big_places(st):
     return {key(re.sub(r" (city|town|village)$", "", r["NAME"])): int(r["POPESTIMATE2025"]) for r in rows if int(r["POPESTIMATE2025"]) > 20000}
 
 
+def put_counties(site, text, ws, left, county, zc):
+    """A system nothing places keeps the county EPA's record gives it, so a report names it in that county and not in the whole state."""
+    if dump(ws) != text:
+        sys.exit("add_by_town: water-systems.json isn't written the way the pipeline writes it. The counties were not written.")
+    shown = {key(r["county_name"]): r["county_name"] for r in zc["rows"]}
+    todo = {x[0] for x in left}
+    for r in ws["rows"]:
+        r.pop("counties_served", None)
+        cs = sorted(shown[k] for k in county.get(r["pwsid"], ()) if k in shown)
+        if r["pwsid"] in todo and cs:
+            r["counties_served"] = cs
+    note = " counties_served: only for a system in no ZIP area's list, the county EPA's record gives."
+    if note not in ws["meta"]["notes"]:
+        ws["meta"]["notes"] += note
+    (site / "water-systems.json").write_text(dump(ws), encoding="utf-8")
+    for r in ws["rows"]:
+        if r["pwsid"] in todo:
+            print("  county", r["pwsid"], "|", r["name"], "|", ", ".join(r.get("counties_served", [])) or "none in EPA's record")
+
+
 def main(argv):
     dry = "--dry-run" in argv
     names_only = "--names-only" in argv
@@ -176,6 +196,8 @@ def main(argv):
         print("  placed", " | ".join(map(str, x)))
     for x in left:
         print("  not placed", " | ".join(map(str, x)))
+    if not names_only and not dry:
+        put_counties(site, text["water-systems.json"], ws, left, county, zc)
     if dry or not placed:
         return
     if NOTE not in zw["meta"]["notes"]:
