@@ -1,11 +1,12 @@
 """Permanent check: recount from EPA's raw SDWA files and compare with the published water-systems.json.
 
-usage: python pipeline/check_violations.py <TX|LA> [site dir]     (default site dir: site-data/<state>/site)
+usage: python pipeline/check_violations.py <TX|LA|NM> [site dir]     (default site dir: site-data/<state>/site)
 Exit code 0 = everything matches; 1 = any difference (build_all.py stops). Prints the first 20 differences.
 
 What it recounts, straight from SDWA_latest_downloads.zip (newest copy in data/raw/MANIFEST.csv), with the export's rules
 but written separately (csv module, no pandas, no pipeline code):
 - scope: active (A) community (CWS) systems with the state's PWSID prefix; the published system list must be the same.
+  Systems on tribal land have numbers without the state's letters (TRIBAL below) and are counted too.
 - health-based violations (IS_HEALTH_BASED_IND = Y) whose NON_COMPL_PER_BEGIN_DATE is on or after the build date
   minus 5 years. One violation = one (PWSID, VIOLATION_ID) pair: the raw file repeats a violation once per enforcement
   action, and EPA reuses VIOLATION_IDs between systems. Compared: the state total, and per system the number of
@@ -42,9 +43,14 @@ def sdwa_zip():
     return ROOT / sorted(rows, key=lambda r: r["date_pulled"])[-1]["file_path"]
 
 
+# Tribal systems have numbers without the state's letters. Texas and Louisiana have few, so each is written out here,
+# apart from the pipeline's own list (tribal_systems.csv), so that one can catch a mistake in the other.
+TRIBAL = {"TX": ("061620001", "061870043", "061870124"), "LA": ("061800001",), "NM": ("0635", "NN35", "0935")}
+
+
 def rows(z, member, st):
     for r in csv.DictReader(io.TextIOWrapper(z.open(member), encoding="latin-1")):
-        if r["PWSID"].startswith(st):
+        if r["PWSID"].startswith((st, *TRIBAL.get(st, ()))):
             yield r
 
 

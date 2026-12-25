@@ -37,6 +37,8 @@ The output is a static site in `out/`, ready for any plain web host.
 Real data files are built from free public records (EPA, TCEQ, TWDB, the Louisiana Department of Health,
 the Water Quality Portal, USGS, FEMA, Census and others; each file's `meta` block lists them) by the scripts
 in `pipeline/`, and copied into `public/data/TX/` and `public/data/LA/`.
+EPA numbers a few tribal water systems without the state's letters; `pipeline/add_tribal.py` adds them (the list,
+and how each one was tied to its ZIP code, is `pipeline/tribal_systems.csv`).
 The build offers both states; set `NEXT_PUBLIC_STATES=TX` to build Texas alone.
 Louisiana's water system grades are the Louisiana Department of Health's own,
 and LDH says a low grade doesn't by itself mean the water is unsafe. The date each source was

@@ -33,6 +33,12 @@ export function stateForZip(zip: string): StateCode | null {
   return null;
 }
 
+/** Who oversees a system on tribal land. EPA numbers these without the state's letters: a number that starts 06 is
+ * overseen by EPA Region 6. Null for every system the state oversees. */
+export function tribalOverseer(pwsid: string): "epa6" | null {
+  return /^06\d{7}$/.test(pwsid) ? "epa6" : null;
+}
+
 export function isState(s: unknown): s is StateCode {
   return s === "TX" || s === "LA";
 }

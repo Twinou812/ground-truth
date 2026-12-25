@@ -66,6 +66,12 @@ const systems = new Set((read("water-systems.json")?.rows ?? []).map((r) => r.pw
 for (const r of read("water-systems.json")?.rows ?? []) {
   for (const v of r.violations_5y ?? []) if (typeof v.contaminant !== "string") { problems.push(`${st}/water-systems.json: ${r.pwsid} has a violation with no contaminant name`); break; }
 }
+// Systems on tribal land that EPA numbers without the state's letters (pipeline/tribal_systems.csv). A data refresh must not lose them.
+for (const id of { TX: ["061620001", "061870043", "061870124"], LA: ["061800001"] }[st] ?? []) {
+  const row = (read("water-systems.json")?.rows ?? []).find((r) => r.pwsid === id);
+  if (!row) problems.push(`${st}/water-systems.json: tribal system ${id} is missing`);
+  if (!(read("zcta-water.json")?.rows ?? []).some((r) => r.systems.some((s) => s.pwsid === id && s.match === "community" && s.places?.length))) problems.push(`${st}/zcta-water.json: tribal system ${id} isn't tied to a ZIP code`);
+}
 const zw = read("zcta-water.json")?.rows ?? [];
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);

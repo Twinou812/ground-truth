@@ -4,7 +4,7 @@ import { niceName } from "@/lib/names";
 import { cardFor, housingShown, isOpen, isOutage, leadAbove, pickActions, violationOrder, wellRisky } from "@/lib/actions";
 import { pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_DATA_CENTERS, MILES_NEARBY, type Report } from "@/lib/lookup";
-import { STATE_INFO, isState } from "@/lib/states";
+import { STATE_INFO, isState, tribalOverseer } from "@/lib/states";
 import { fullDate, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
@@ -382,7 +382,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     : t("water_intro_zip")}
             </p>
             <ul className="space-y-5">
-              {report.water.map(({ system: s, how, share }, wi) => {
+              {report.water.map(({ system: s, how, share, places, places_es }, wi) => {
+                const tribal = tribalOverseer(s.pwsid);
+                const serves = (lang === "es" ? places_es : undefined) ?? places;
                 const lc = s.lead_copper;
                 const cards = new Set<string>();
                 s.violations_5y.forEach((v) => {
@@ -404,7 +406,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const body = (
                   <>
                     <p className="text-stone-700">
-                      {t("water_people", { n: n(s.population) })}
+                      {t(tribal ? "water_people_tribal" : "water_people", { n: n(s.population) })}
                       {" · "}
                       {s.source === "ground"
                         ? t("water_source_ground")
@@ -414,6 +416,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     </p>
                     {report.water[wi].atSpot && <p className="font-semibold">{t("water_at_spot")}</p>}
                     {shareLine && <p className="text-stone-700">{shareLine}</p>}
+                    {how === "community" && serves?.length ? <p className="text-stone-700">{t("water_community", { places: serves.join(", ") })}</p> : null}
                     {s.boundary_type === "modeled" && <p className="text-stone-700">{t("water_modeled")}</p>}
                     {s.phone && (
                       <p>
@@ -442,6 +445,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         {t("water_tests_after", { id: s.pwsid })}
                       </p>
                     )}
+                    {tribal && (
+                      <p>
+                        {t(`overseer_${tribal}`)}{" "}
+                        <a href="https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                          {t("overseer_link")}
+                          {newTab}
+                        </a>
+                      </p>
+                    )}
                     {report.limits[s.pwsid] && (
                       <p>
                         <strong>
@@ -467,7 +479,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       </p>
                     )}
                     {typeof s.history?.formal_actions_5y === "number" && s.history.formal_actions_5y > 0 && (
-                      <p>{s.history.formal_actions_5y === 1 ? t("hist_formal_one") : t("hist_formal", { n: s.history.formal_actions_5y })}</p>
+                      <p>{t(`${s.history.formal_actions_5y === 1 ? "hist_formal_one" : "hist_formal"}${tribal ? "_tribal" : ""}`, { n: s.history.formal_actions_5y })}</p>
                     )}
                     {s.violations_5y.length === 0 ? (
                       <p>{since ? t("violations_none_since", { since }) : t("violations_none")}</p>
@@ -574,6 +586,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         <div className="space-y-1">
           {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
           {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
+          {report.water.some((w) => w.how === "community") && <SourceLine kind="worked" who="who_tribal_match" layer="zctaWater" report={report} pick={/^$/} />}
           {Object.keys(report.pfas).length > 0 && <SourceLine kind="reported" who="who_epa_ucmr" layer="pfas" report={report} />}
           {Object.keys(report.limits).length > 0 && <SourceLine kind="reported" who="who_tceq" layer="limits" report={report} />}
           {Object.keys(report.grades).length > 0 && (

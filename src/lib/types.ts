@@ -98,7 +98,8 @@ export interface FloodClaims {
 
 export interface ZctaWater {
   zcta: string;
-  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" }[];
+  /** community: matched by the place or tribe it serves, not by a map of its pipes. */
+  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[] }[];
 }
 
 export interface WellStat {

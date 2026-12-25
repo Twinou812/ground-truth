@@ -45,7 +45,7 @@ export interface Report {
   outsideZipNear: string | null;
   /** For a pin: true when the service-area map loaded and the spot is in none. */
   outsideWaterAreas: boolean;
-  /** How many water systems were left off the list (more than 4). */
+  /** How many water systems were left off the list (4 are shown, plus any matched by community). */
   waterMore: number;
   /** Layers that didn't load, so their sections say so instead of "none". */
   missing: string[];
@@ -63,7 +63,7 @@ export interface Report {
   /** Where each data layer came from (sources, dates), for the source lines. */
   meta: Record<string, import("./types").Meta>;
   countyName: string | null;
-  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county"; share?: number; atSpot?: boolean }[];
+  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county" | "community"; share?: number; atSpot?: boolean; places?: string[]; places_es?: string[] }[];
   /** What the water list covers: the spot itself, the ZIP, the ZIP when the
    * spot is outside every mapped service area, or the county when the ZIP
    * has none on record. Null when the list is empty. */
@@ -137,6 +137,13 @@ export function countyAt(
   return hit ? hit.properties.name : null;
 }
 
+/** The systems to show: the first 4, and every one matched by community (a tribal system would otherwise fall off the
+ * end, because no map gives it a share of the ZIP code). The order stays the same. */
+function toShow(water: Report["water"]) {
+  let mapped = 0;
+  return water.filter((w) => w.how === "community" || ++mapped <= 4);
+}
+
 export function buildReport(
   bundle: StateBundle,
   place: Place,
@@ -193,7 +200,9 @@ export function buildReport(
     const row = bundle.zctaWater.find((r) => r.zcta === zcta.zcta);
     for (const s of row?.systems ?? []) {
       const sys = byId.get(s.pwsid);
-      if (sys) water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share });
+      if (!sys) continue;
+      if (s.match === "community") water.push({ system: sys, how: "community", places: s.places, places_es: s.places_es });
+      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share });
     }
     water.sort((a, b) => (b.share ?? 0) - (a.share ?? 0));
     // Drop slivers (under 1% of the ZIP) when a bigger system is there.
@@ -223,9 +232,10 @@ export function buildReport(
     for (const r of bundle.zctaWater) {
       if (!inCounty.has(r.zcta)) continue;
       for (const s of r.systems) {
-        const share = s.match === "zip_listed" ? 1 : s.share ?? 0;
+        const share = s.match === "zip_listed" || s.match === "community" ? 1 : s.share ?? 0;
         best.set(s.pwsid, Math.max(best.get(s.pwsid) ?? 0, share));
-        covers.set(s.pwsid, (covers.get(s.pwsid) ?? 0) + share);
+        // Matched by community, so nothing is known of how much land it covers: it never leads the county list.
+        covers.set(s.pwsid, (covers.get(s.pwsid) ?? 0) + (s.match === "community" ? 0 : share));
       }
     }
     for (const [pwsid, share] of best) {
@@ -270,6 +280,8 @@ export function buildReport(
   if (wellD > KM_WELL_CELL) well = null;
   if (modelD > KM_WELL_CELL) model = null;
 
+  const shown = toShow(water);
+
   return {
     state: bundle.state ?? "TX",
     place,
@@ -279,12 +291,11 @@ export function buildReport(
     outsideWaterAreas,
     waterScope,
     countyName: opts.countyName ?? zcta?.county_name ?? null,
-    water: water.slice(0, 4),
-    waterMore: Math.max(0, water.length - 4),
+    water: shown,
+    waterMore: water.length - shown.length,
     missing: bundle.missing ?? [],
     limits: Object.fromEntries(
-      water
-        .slice(0, 4)
+      shown
         .map((w) => {
           // The newest report for that system.
           const l = (bundle.limits ?? []).filter((x) => x.pwsid === w.system.pwsid).sort((a, b) => b.reported.localeCompare(a.reported))[0];
@@ -293,14 +304,12 @@ export function buildReport(
         .filter(([, l]) => !!l),
     ) as Record<string, import("./types").WaterLimit>,
     pfas: Object.fromEntries(
-      water
-        .slice(0, 4)
+      shown
         .map((w) => [w.system.pwsid, (bundle.pfas ?? []).find((x) => x.pwsid === w.system.pwsid)] as const)
         .filter(([, p]) => !!p),
     ) as Record<string, import("./types").PfasResult>,
     grades: Object.fromEntries(
-      water
-        .slice(0, 4)
+      shown
         .map((w) => {
           // The newest grade for that system.
           const g = (bundle.grades ?? []).filter((x) => x.pwsid === w.system.pwsid).sort((a, b) => b.year - a.year)[0];

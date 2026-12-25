@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { buildReport, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
-import { stateForZip } from "../src/lib/states";
+import { stateForZip, tribalOverseer } from "../src/lib/states";
 import { translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthYear, parseMonth } from "../src/lib/dates";
@@ -378,6 +378,48 @@ t("read aloud finds Spanish voices under any tag and reads in sentence-sized pie
   assert.equal(p[0], "One short sentence.");
   assert.equal(p[p.length - 1], "Last one!");
   assert.equal(p.join(" ").replace(/\s+/g, " "), long.replace(/\s+/g, " "));
+});
+
+t("a system on tribal land is always listed for its ZIP, after the mapped ones, and goes to EPA, not the state", () => {
+  const sys = (pwsid: string, name: string) => ({ pwsid, name, population: 900, source: "ground", violations_5y: [] });
+  const mapped = [1, 2, 3, 4, 5, 6].map((k) => sys(`TX187000${k}`, `WSC ${k}`));
+  const b: StateBundle = {
+    ...bundle, state: "TX", water: [...mapped, sys("061870043", "Tribe #1"), sys("061870124", "Tribe #2")],
+    zctaWater: [{ zcta: "76537", systems: [...mapped.map((m, k) => ({ pwsid: m.pwsid, share: 0.2 - k / 50, match: "overlap" as const })), { pwsid: "061870043", match: "community", places: ["the Tribe, east side"], places_es: ["la tribu, lado este"] }, { pwsid: "061870124", match: "community", places: ["the Tribe, west side"] }] }],
+  };
+  for (const place of [{ kind: "zip" as const, zip: "76537", lat: 30.82, lon: -97.6 }, { kind: "pin" as const, lat: 30.82, lon: -97.6 }]) {
+    const rep = buildReport(b, place, { boundaries: { type: "FeatureCollection", features: [] }, countyName: "Williamson" });
+    assert.deepEqual(rep.water.map((w) => w.system.pwsid), ["TX1870001", "TX1870002", "TX1870003", "TX1870004", "061870043", "061870124"]);
+    assert.equal(rep.waterMore, 2);
+    assert.deepEqual(rep.water[4].places, ["the Tribe, east side"]);
+    assert.equal(rep.water[4].share, undefined);
+  }
+  // Without one, the list is as before: 4 shown, the rest counted.
+  const plain = buildReport({ ...b, zctaWater: [{ zcta: "76537", systems: b.zctaWater[0].systems.slice(0, 6) }] }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  assert.equal(plain.water.length, 4);
+  assert.equal(plain.waterMore, 2);
+  // A ZIP with no system of its own shows the county's: the tribal one is there, but never first.
+  const near = buildReport({ ...b, zctas: [...b.zctas, { zcta: "76999", lat: 30.9, lon: -97.7, county_name: "Williamson" }] as StateBundle["zctas"] }, { kind: "zip", zip: "76999", lat: 30.9, lon: -97.7 }, { countyName: "Williamson" });
+  assert.equal(near.waterScope, "county");
+  assert.equal(near.water[0].system.pwsid, "TX1870001");
+  assert.equal(tribalOverseer("061620001"), "epa6");
+  assert.equal(tribalOverseer("TX1620001"), null);
+  assert.equal(tribalOverseer("LA1009011"), null);
+  assert.ok(translate("es", "overseer_epa6") !== translate("en", "overseer_epa6"));
+});
+
+t("the four tribal systems are in the published Texas and Louisiana data, tied to their own ZIPs", () => {
+  const read = (st: string, f: string) => JSON.parse(readFileSync(`public/data/${st}/${f}`, "utf8")).rows;
+  for (const [st, id, zip] of [["TX", "061620001", "78852"], ["TX", "061870043", "77351"], ["TX", "061870124", "77351"], ["LA", "061800001", "71351"]]) {
+    const row = read(st, "water-systems.json").find((x: { pwsid: string }) => x.pwsid === id);
+    assert.ok(row, `${id} is missing from ${st}`);
+    assert.ok(row.population > 500 && row.boundary_type === undefined, id);
+    const zctas = read(st, "zcta.json"), z = zctas.find((x: { zcta: string }) => x.zcta === zip);
+    const live: StateBundle = { ...bundle, state: st, zctas, water: read(st, "water-systems.json"), zctaWater: read(st, "zcta-water.json"), grades: st === "LA" ? read(st, "water-grades.json") : [], studies: [] };
+    const rep = buildReport(live, { kind: "zip", zip, lat: z.lat, lon: z.lon });
+    assert.ok(rep.water.some((w) => w.system.pwsid === id && w.how === "community" && w.places?.length && w.places_es?.length), `${id} isn't in the report for ${zip}`);
+    assert.equal(rep.grades[id], undefined);
+  }
 });
 
 t("dates from the data read in the reader's language, never as raw English", () => {
