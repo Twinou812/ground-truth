@@ -837,7 +837,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 <h3 className="text-xl font-bold">{words.title}</h3>
                 {words.distance_note && <p className="font-semibold">{words.distance_note}</p>}
                 <p className="text-stone-700">
-                  {t("study_who", { who: s.who, kind: t(`study_kind_${s.who_kind.replace(/ /g, "_")}`), when: words.when })}
+                  {words.who
+                    ? t("study_who_full", { who: words.who, when: words.when })
+                    : t("study_who", { who: s.who, kind: t(`study_kind_${s.who_kind.replace(/ /g, "_")}`), when: words.when })}
                 </p>
                 <p>
                   <strong>{t("study_found")}</strong> {words.found}

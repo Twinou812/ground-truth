@@ -183,8 +183,11 @@ export interface Study {
    * saying how far from the measuring spot the town is. */
   also_zips?: string[];
   /** when: the dates measured, in plain words, e.g. "February 2023". */
-  en: { title: string; when: string; found: string; cant_tell: string; distance_note?: string };
-  es: { title: string; when: string; found: string; cant_tell: string; distance_note?: string };
+  /** who: optional full "measured by" text in this language, with the kind
+   * written after the right name. Use it when there is a partner, so the
+   * kind label isn't stuck onto the partner's name. */
+  en: { title: string; when: string; found: string; cant_tell: string; distance_note?: string; who?: string };
+  es: { title: string; when: string; found: string; cant_tell: string; distance_note?: string; who?: string };
   url: string;
   checked: string;
 }

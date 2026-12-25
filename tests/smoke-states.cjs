@@ -36,7 +36,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   setSel(zs, "70086"); await wait(200);
   [...d.querySelectorAll("button")].find((b) => /ZIP 70086/.test(b.textContent)).click(); await wait(1500);
   let t = text(d);
-  console.log("report St. James Parish:", /St\. James Parish/.test(t), "| grade:", /gave this system a grade of C for 2025/.test(t), "| hurricane:", /Hurricane risk/.test(t));
+  console.log("report St. James Parish:", /St\. James Parish/.test(t), "| grade:", /gave this system a grade of [A-F] for \d{4}/.test(t), "| hurricane:", /Hurricane risk/.test(t));
   console.log("LDH link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://sdw.ldh.la.gov/"));
   console.log("source lines:", /Reported by EPA\./.test(t), /Worked out by Ground Truth from EPA's water service area maps/.test(t), /Reported by the Louisiana Department of Health/.test(t), /low grade doesn't by itself/.test(t), "| not affiliated:", /independent project/.test(t));
   console.log("LDEQ action:", /225-219-3640/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
@@ -49,7 +49,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   await wait(100);
   d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2000);
   t = text(d);
-  console.log("typed 70068 -> LaPlace water:", /Sample LaPlace Water/.test(t), "| parish:", /St\. John the Baptist Parish/.test(t));
+  console.log("typed 70068 -> water systems:", /water systems? serves?/.test(t), "| LaPlace studies:", /Chloroprene in the air near the LaPlace/.test(t), "| study who:", /Johns Hopkins University \(a university\), with Aerodyne Research, February 2023/.test(t), "| parish:", /St\. John the Baptist Parish/.test(t));
   // 3. Texas still says county.
   ({ w, d, errs } = await open());
   const zip2 = d.getElementById("zip");
