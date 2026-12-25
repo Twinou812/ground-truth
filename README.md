@@ -42,7 +42,7 @@ The file shapes are in `src/lib/types.ts`. Every file carries a `meta` block
 with its sources and the date they were pulled.
 
 Science cards live in `public/data/cards/`. Every health claim has a source and
-a certainty label. A person reviews each card before it's published.
+a certainty label. The cards were written with AI from the sources they link to, and a person hasn't checked them all yet.
 
 The Spanish was translated with AI and checked by separate automated passes
 (plain Latin American Spanish, facts matching the English, and translation
