@@ -29,7 +29,7 @@ const btn = "min-h-12 rounded-full border-2 border-stone-600 bg-white px-5 py-2 
 type SrcKind = "reported" | "worked" | "model" | "self";
 /** One quiet line under a figure: who reported it, or that we worked it out
  * from whose data, and the date of our copy. Kept short so it doesn't distract. */
-function SourceLine({ kind, who, layer, report, pick }: { kind: SrcKind; who: string; layer: string; report: Report; pick?: RegExp }) {
+function SourceLine({ kind, who, layer, report, pick, fallback }: { kind: SrcKind; who: string; layer: string; report: Report; pick?: RegExp; fallback?: string }) {
   const { t, lang } = useLang();
   const m = report.meta?.[layer];
   const pulled = m?.sources?.map((x) => x.pulled).find((x) => typeof x === "string" && /^\d{4}-\d{2}/.test(x)) ?? m?.built ?? m?.date_built ?? null;
@@ -38,7 +38,7 @@ function SourceLine({ kind, who, layer, report, pick }: { kind: SrcKind; who: st
   // because a link to another agency's page would be wrong.
   const url = m?.sources
     ?.map((x) => x.url)
-    .find((x) => typeof x === "string" && /^https:\/\//.test(x) && (!pick || pick.test(x)));
+    .find((x) => typeof x === "string" && /^https:\/\//.test(x) && (!pick || pick.test(x))) ?? fallback;
   const words = t(`src_${kind}`, { who: t(who) });
   return (
     <p className="text-base text-stone-600">
@@ -578,7 +578,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           {Object.keys(report.limits).length > 0 && <SourceLine kind="reported" who="who_tceq" layer="limits" report={report} />}
           {Object.keys(report.grades).length > 0 && (
             <>
-              <SourceLine kind="reported" who="who_ldh" layer="grades" report={report} />
+              <SourceLine kind="reported" who="who_ldh" layer="grades" report={report} fallback="https://ldh.la.gov/watergrade" />
               <p className="text-base text-stone-600">{t("water_grade_note")}</p>
             </>
           )}

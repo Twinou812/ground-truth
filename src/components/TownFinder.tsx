@@ -134,7 +134,7 @@ export const TownFinder = forwardRef<
                 if (pick) onFocus(pick);
               }}
             >
-              <option value="">{t("town_pick_town", { n: list.length })}</option>
+              <option value="">{t(list.length === 1 ? "town_pick_town_1" : "town_pick_town", { n: list.length })}</option>
               {list.map((x) => (
                 <option key={`${x.name}|${x.lat}|${x.lon}`} value={`${x.name}|${x.lat}|${x.lon}`}>
                   {x.name}
@@ -166,7 +166,7 @@ export const TownFinder = forwardRef<
             {t("town_zips", { county: countyLabel })}
           </label>
           <select id="gt-county-zip" className={select} value={zipPick} onChange={(e) => setZipPick(e.target.value)}>
-            <option value="">{t("town_pick_zip", { n: zips.length })}</option>
+            <option value="">{t(zips.length === 1 ? "town_pick_zip_1" : "town_pick_zip", { n: zips.length })}</option>
             {zips.map((z) => (
               <option key={z} value={z}>
                 {z}

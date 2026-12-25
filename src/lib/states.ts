@@ -22,7 +22,7 @@ export const STATE_INFO: Record<
   }
 > = {
   TX: { rotate: 100, parallels: [27.5, 35], waterViewer: "https://www.tceq.texas.gov/goto/dwv", zip3: [[750, 799], [885, 885]] },
-  LA: { rotate: 92, parallels: [29.5, 32.5], waterViewer: "https://ldh.la.gov/drinkingwaterwatch", zip3: [[700, 714]] },
+  LA: { rotate: 92, parallels: [29.5, 32.5], waterViewer: "https://sdw.ldh.la.gov/", zip3: [[700, 714]] },
 };
 
 /** The state a 5-digit ZIP belongs to, from its first 3 digits. */

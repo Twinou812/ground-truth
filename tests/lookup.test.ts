@@ -129,6 +129,8 @@ t("water system names read in ordinary case, keeping district letters", () => {
   assert.equal(niceName("CITY OF DEL RIO"), "City of Del Rio");
   assert.equal(niceName("TOWN OF LOS YBANEZ"), "Town of Los Ybanez");
   assert.equal(niceName("COLONIA DE LA PAZ WSC"), "Colonia de la Paz WSC");
+  assert.equal(niceName("ST JAMES WATER DISTRICT 1"), "St. James Water District 1");
+  assert.equal(niceName("TOWN OF ST GABRIEL"), "Town of St. Gabriel");
 });
 
 t("outage, PFAS and flood claims reach the report and the actions", () => {

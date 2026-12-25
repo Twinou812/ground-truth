@@ -16,12 +16,14 @@ export function niceName(raw: string): string {
   let prev = "";
   return raw
     .split(/(\s+|-|\/)/)
-    .map((w, i) => {
+    .map((w, i, arr) => {
       if (/^\s+$|^-$|^\/$/.test(w) || w === "") return w;
       const bare = w.replace(/[^A-Z0-9]/g, "");
       const before = prev;
       prev = bare;
       if (KEEP.has(bare)) return w;
+      // "ST JAMES" → "St. James" (Saint), unless ST is the last word.
+      if (bare === "ST" && w === "ST" && arr.slice(i + 1).some((x) => /[A-Z]/.test(x))) return "St.";
       if (/^\d/.test(w)) return w;
       const startsPlace = SPANISH_START.has(bare) && ENGLISH_SMALL.has(before);
       if (i > 0 && SMALL.has(bare) && !startsPlace) return w.toLowerCase();
