@@ -39,7 +39,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   console.log("report St. James Parish:", /St\. James Parish/.test(t), "| grade:", /gave this system a C for 2025/.test(t), "| hurricane:", /Hurricane risk/.test(t));
   console.log("LDH link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://ldh.la.gov/drinkingwaterwatch"));
   console.log("source lines:", /Reported by EPA\./.test(t), /Worked out by Ground Truth from EPA's water service area maps/.test(t), /Reported by the Louisiana Department of Health/.test(t), /low grade doesn't by itself/.test(t), "| not affiliated:", /independent project/.test(t));
-  console.log("LDEQ action:", /1-866-896-5337/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
+  console.log("LDEQ action:", /225-219-3640/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
   console.log("errors:", errs.slice(0, 5).join("\n") || "none");
   // 2. A Louisiana ZIP typed while Texas is showing.
   ({ w, d, errs } = await open());

@@ -1,7 +1,7 @@
 // The states Ground Truth covers. Each has its own data folder (public/data/XX).
 export type StateCode = "TX" | "LA";
-/** The states this build offers. Texas only unless the build sets NEXT_PUBLIC_STATES=TX,LA (Louisiana is in testing). */
-export const STATES: StateCode[] = (process.env.NEXT_PUBLIC_STATES ?? "TX")
+/** The states this build offers: Texas and Louisiana. A build can set NEXT_PUBLIC_STATES=TX to offer Texas alone. */
+export const STATES: StateCode[] = (process.env.NEXT_PUBLIC_STATES ?? "TX,LA")
   .split(",")
   .map((x) => x.trim().toUpperCase())
   .filter((x): x is StateCode => x === "TX" || x === "LA");

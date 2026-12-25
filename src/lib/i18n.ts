@@ -285,7 +285,7 @@ const en: Dict = {
   certainty_unknown: "Not known yet",
   certainty_contested: "Experts disagree",
   card_english_only: "This card is only in English for now.",
-  card_texas_steps: "The science on this card applies anywhere, but its steps, labs and phone numbers are for Texas. Louisiana's are still being checked.",
+  card_texas_steps: "The science on this card applies anywhere, but its steps, labs and phone numbers are for Texas. Louisiana steps for this card aren't ready yet.",
   card_what: "What it is",
   card_where: "Where it comes from",
   card_health: "What the science says",
@@ -622,7 +622,7 @@ const es: Dict = {
   certainty_unknown: "Aún no se sabe",
   certainty_contested: "Los expertos no están de acuerdo",
   card_english_only: "Por ahora, esta tarjeta solo está en inglés.",
-  card_texas_steps: "La ciencia de esta tarjeta vale en cualquier lugar, pero sus pasos, laboratorios y teléfonos son de Texas. Los de Luisiana todavía se están revisando.",
+  card_texas_steps: "La ciencia de esta tarjeta vale en cualquier lugar, pero sus pasos, laboratorios y teléfonos son de Texas. Los pasos para Luisiana de esta tarjeta todavía no están listos.",
   card_what: "Qué es",
   card_where: "De dónde viene",
   card_health: "Lo que dice la ciencia",
@@ -700,7 +700,7 @@ const enLA: Dict = {
   about_private_3: "No ads, no tracking, no cookies, no account. The only things saved are your language and light or dark choice, and they stay on your phone. Your phone also keeps a copy of the site and the Louisiana data so it works with a weak signal.",
   act_well_test: "If you're on a well, get it tested. Ask for arsenic, fluoride, nitrate and bacteria. The Louisiana Department of Health's private well program can tell you how: 1-888-293-7020.",
   act_lead_paint: "If a child under 6 lives in an older home, ask their doctor or clinic about a blood lead test. Medicaid requires it at 12 and 24 months, and up to age 6 if never tested.",
-  act_tri: "Look up the nearby factory's record on EPA's ECHO website, and report smells, smoke or flaring to the Louisiana Department of Environmental Quality at 1-866-896-5337 (1-866-896-LDEQ) or with its online citizen complaint form.",
+  act_tri: "Look up the nearby factory's record on EPA's ECHO website, and report smells, smoke or flaring to the Louisiana Department of Environmental Quality at 225-219-3640 or 888-763-5424 (weekdays 8 AM to 4:30 PM), or with its online citizen complaint form.",
 };
 const esLA: Dict = {
   water_tests_link: "abra Drinking Water Watch (el buscador del agua potable) del Departamento de Salud de Luisiana",
@@ -721,7 +721,7 @@ const esLA: Dict = {
   about_private_3: "Sin anuncios, sin rastreo, sin cookies, sin cuenta. Lo único que se guarda es el idioma y si eligió modo claro u oscuro, y se queda en su teléfono. Su teléfono también guarda una copia del sitio y de los datos de Luisiana para que funcione con poca señal.",
   act_well_test: "Si usa un pozo, mande analizar el agua. Pida que busquen arsénico, flúor, nitrato y bacterias. El programa de pozos privados del Departamento de Salud de Luisiana le explica cómo: 1-888-293-7020.",
   act_lead_paint: "Si un niño menor de 6 años vive en una casa vieja, pregunte al médico o a la clínica del niño por una prueba de plomo en la sangre. Medicaid la exige a los 12 y 24 meses, y hasta los 6 años si nunca se la hicieron.",
-  act_tri: "Busque el historial de la fábrica cercana en el sitio web ECHO de la EPA, y reporte olores, humo o quema de gases (flaring) al Departamento de Calidad Ambiental de Luisiana al 1-866-896-5337 (1-866-896-LDEQ) o con su formulario de quejas en línea.",
+  act_tri: "Busque el historial de la fábrica cercana en el sitio web ECHO de la EPA, y reporte olores, humo o quema de gases (flaring) al Departamento de Calidad Ambiental de Luisiana al 225-219-3640 o al 888-763-5424 (de lunes a viernes, de 8 AM a 4:30 PM), o con su formulario de quejas en línea.",
 };
 
 const dicts: Record<Lang, Dict> = { en, es };

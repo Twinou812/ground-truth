@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas first.
+no account. Texas and Louisiana now, New Mexico next.
 
 Live at https://ground-truth.onthehousesoftware.com
 
@@ -10,7 +10,7 @@ Claude proposed it. A person steered it.
 
 ## How it keeps people private
 
-- The browser downloads the whole state's data at once (`public/data/TX/`) and
+- The browser downloads the whole state's data at once (`public/data/TX/` or `public/data/LA/`) and
   looks up the ZIP or map pin on the phone. The server never learns the place.
 - No third-party scripts, fonts, map tiles or analytics. A Content Security
   Policy allows only this site (`src/app/layout.tsx`).
@@ -34,9 +34,12 @@ The output is a static site in `out/`, ready for any plain web host.
 
 ## Data
 
-Real data files are built from free public records (EPA, TCEQ, TWDB, USGS,
-FEMA, Census and others; each file's `meta` block lists them) by the scripts
-in `pipeline/`, and copied into `public/data/TX/`. The date each source was
+Real data files are built from free public records (EPA, TCEQ, TWDB, the Louisiana Department of Health,
+the Water Quality Portal, USGS, FEMA, Census and others; each file's `meta` block lists them) by the scripts
+in `pipeline/`, and copied into `public/data/TX/` and `public/data/LA/`.
+The build offers both states; set `NEXT_PUBLIC_STATES=TX` to build Texas alone.
+Louisiana's water system grades are the Louisiana Department of Health's own,
+and LDH says a low grade doesn't by itself mean the water is unsafe. The date each source was
 pulled is shown on the About page.
 The file shapes are in `src/lib/types.ts`. Every file carries a `meta` block
 with its sources and the date they were pulled.

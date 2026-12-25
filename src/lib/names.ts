@@ -6,17 +6,25 @@ const KEEP = new Set([
   "USA", "US", "TX", "ISD", "HOA", "POA", "WS", "WSA", "SSUD", "RUD", "MHP", "MHC", "RVP", "WTP",
 ]);
 const SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR", "DE", "DEL", "LA", "LAS", "LOS", "EL", "Y"]);
+// Spanish words that start many place names ("La Joya", "Del Rio", "El Paso", "Los Fresnos").
+// Right after an English small word ("City OF La Joya") they begin the place name, so they keep their capital.
+const ENGLISH_SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR"]);
+const SPANISH_START = new Set(["DE", "DEL", "LA", "LAS", "LOS", "EL"]);
 
 export function niceName(raw: string): string {
   if (!raw || /[a-z]/.test(raw)) return raw; // already mixed case
+  let prev = "";
   return raw
     .split(/(\s+|-|\/)/)
     .map((w, i) => {
       if (/^\s+$|^-$|^\/$/.test(w) || w === "") return w;
       const bare = w.replace(/[^A-Z0-9]/g, "");
+      const before = prev;
+      prev = bare;
       if (KEEP.has(bare)) return w;
       if (/^\d/.test(w)) return w;
-      if (i > 0 && SMALL.has(bare)) return w.toLowerCase();
+      const startsPlace = SPANISH_START.has(bare) && ENGLISH_SMALL.has(before);
+      if (i > 0 && SMALL.has(bare) && !startsPlace) return w.toLowerCase();
       if (!/[AEIOUY]/.test(bare) && bare.length <= 4) return w; // letters with no vowels are an abbreviation
       // O'DONNELL → O'Donnell
       return (w.charAt(0) + w.slice(1).toLowerCase()).replace(/^(\w')(\w)/, (_, a, b) => a + b.toUpperCase());

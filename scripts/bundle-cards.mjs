@@ -28,7 +28,7 @@ console.log(`cards bundled: ${en.length} English, ${es.filter((c) => !c.english)
 // say its local steps are for Texas.
 // Louisiana files live outside public/ so a Texas-only build doesn't ship them.
 const laDir = new URL("../content/cards-LA/", import.meta.url);
-const states = (process.env.NEXT_PUBLIC_STATES ?? "TX").toUpperCase().split(",").map((x) => x.trim());
+const states = (process.env.NEXT_PUBLIC_STATES ?? "TX,LA").toUpperCase().split(",").map((x) => x.trim());
 const texan = (c) => /Texas|TCEQ|TWDB|AgriLife|ERCOT/.test(JSON.stringify(c));
 let laCount = 0;
 for (const [lang, base] of states.includes("LA") ? [["en", en], ["es", es]] : []) {

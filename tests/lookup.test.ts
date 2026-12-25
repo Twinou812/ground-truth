@@ -125,6 +125,10 @@ t("water system names read in ordinary case, keeping district letters", () => {
   assert.equal(niceName("JARRELL SCHWERTNER WSC"), "Jarrell Schwertner WSC");
   assert.equal(niceName("HARRIS COUNTY MUD 106"), "Harris County MUD 106");
   assert.equal(niceName("CITY OF O'DONNELL"), "City of O'Donnell");
+  assert.equal(niceName("CITY OF LA JOYA"), "City of La Joya");
+  assert.equal(niceName("CITY OF DEL RIO"), "City of Del Rio");
+  assert.equal(niceName("TOWN OF LOS YBANEZ"), "Town of Los Ybanez");
+  assert.equal(niceName("COLONIA DE LA PAZ WSC"), "Colonia de la Paz WSC");
 });
 
 t("outage, PFAS and flood claims reach the report and the actions", () => {
