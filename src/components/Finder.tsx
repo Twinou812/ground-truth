@@ -6,16 +6,20 @@ import {
   loadLandShapes,
   loadOilGasPoints,
   loadState,
+  loadUsStates,
   loadWaterBoundaries,
   loadZctaShapes,
 } from "@/lib/data";
+import { featureContains } from "@/lib/inside";
 import { buildReport, countyAt, zipsInCounty, type Report } from "@/lib/lookup";
-import { ONE_STATE, STATES, stateForZip, type StateCode } from "@/lib/states";
+import { refreshSaved, savedStates } from "@/lib/saved";
+import { ONE_STATE, STATES, stateForZip, stateFromFips, stateName, type StateCode } from "@/lib/states";
 import type { StateBundle } from "@/lib/types";
-import { stateList } from "@/lib/i18n";
+import { joinList, stateList } from "@/lib/i18n";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReportView } from "./ReportView";
-import { TexasMap } from "./TexasMap";
+import { SavedStates } from "./SaveState";
+import { StateMap } from "./StateMap";
 import { TownFinder, type TownPick } from "./TownFinder";
 
 /** Accepts "76537", "76537-1234", "76537 1234" or stray spaces, and returns the 5-digit ZIP. */
@@ -26,6 +30,15 @@ function cleanZip(text: string): string | null {
 }
 
 type Busy = "data" | "location" | "report" | null;
+/** A message, kept as a words key and state codes, so it follows a language switch. */
+type Msg = { key: string; state?: StateCode; saved?: StateCode[] };
+
+/** Why a state's data didn't come: no signal (then say what is saved here), or something else. */
+async function whyNot(e: unknown, state: StateCode): Promise<Msg> {
+  if (!(e instanceof TypeError)) return { key: "load_failed" };
+  const saved = (await savedStates().catch(() => [])).map((s) => s.state).filter((s) => s !== state);
+  return { key: "no_signal", state, saved };
+}
 
 export function Finder() {
   const { t, lang, st, setSt } = useLang();
@@ -37,12 +50,11 @@ export function Finder() {
   const townHeading = useRef<HTMLHeadingElement>(null);
   const [pin, setPin] = useState<{ lat: number; lon: number } | null>(null);
   const [bundle, setBundle] = useState<StateBundle | null>(null);
-  const [busy, setBusy] = useState<Busy>("data");
-  const [loadError, setLoadError] = useState(false);
+  const [busy, setBusy] = useState<Busy>(st ? "data" : null);
+  const [loadError, setLoadError] = useState<Msg | null>(null);
   // An error about what was typed (shown under the ZIP box) or about the map / location.
-  // Kept as words keys, so the message follows a language switch.
-  const [zipError, setZipError] = useState<string | null>(null);
-  const [placeError, setPlaceError] = useState<string | null>(null);
+  const [zipError, setZipError] = useState<Msg | null>(null);
+  const [placeError, setPlaceError] = useState<Msg | null>(null);
   // Each lookup gets a number; a slow one that finishes after a newer one is dropped.
   const seq = useRef(0);
   const [report, setReport] = useState<Report | null>(null);
@@ -51,50 +63,75 @@ export function Finder() {
 
   useDocTitle(report ? "" : t("doc_title_home"));
 
-  // Download the whole state's data up front, so nothing about the place a
-  // person looks up is ever sent to the server.
-  function fetchData() {
-    const want = st;
+  const say = (m: Msg) =>
+    [
+      t(m.key, { states: stateList(lang, STATES), ...(m.state ? { state: stateName(m.state, lang), place: stateName(m.state, lang) } : {}) }),
+      m.saved?.length ? t("no_signal_has", { states: joinList(lang, m.saved.map((s) => stateName(s, lang))) }) : "",
+    ].join(" ");
+
+  // Once a state is picked, all of its data is downloaded, so nothing about the
+  // place a person looks up in it is ever sent to the server.
+  const stNow = useRef(st);
+  function fetchData(want: StateCode) {
     loadState(want)
       .then((b) => {
         if (want !== stNow.current) return; // the person switched states meanwhile
         setBundle(b);
-        setBusy(null);
+        setBusy((x) => (x === "data" ? null : x));
+        // Someone who saved this state gets the newest copy whenever they look at it with a signal.
+        refreshSaved(want).catch(() => {});
       })
-      .catch(() => {
+      .catch(async (e) => {
+        const m = await whyNot(e, want);
         if (want !== stNow.current) return;
-        setLoadError(true);
-        setBusy(null);
+        setLoadError(m);
+        setBusy((x) => (x === "data" ? null : x));
       });
   }
-  const stNow = useRef(st);
-  // A new state: forget the old state's data and choices, and load the new one.
-  const [lastSt, setLastSt] = useState(st);
-  if (st !== lastSt) {
-    setLastSt(st);
-    setBundle(null);
-    setBusy("data");
-    setLoadError(false);
-    setCounty("");
-    setTapped(false);
-    setPin(null);
-    setTownFocus(null);
-    setPlaceError(null);
+  /** Show this state. A new one forgets the old one's data and choices, then the effect below loads it. `ready` is its data
+   * when a lookup already has it, so an earlier "didn't load" doesn't stay on the page. */
+  function show(state: StateCode, ready?: StateBundle) {
+    if (state !== st) {
+      setSt(state);
+      setBundle(null);
+      setBusy((x) => (x === "report" || x === "location" ? x : "data"));
+      setCounty("");
+      setTapped(false);
+      setPin(null);
+      setTownFocus(null);
+      setPlaceError(null);
+      setLoadError(null);
+    }
+    if (ready) {
+      setBundle(ready);
+      setLoadError(null);
+    }
+  }
+  // The list moves with the arrow keys on some computers, so wait a moment before downloading what it passes over.
+  const [picked, setPicked] = useState<StateCode | null>(null);
+  const pickTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  function pickSoon(state: StateCode) {
+    setPicked(state);
+    if (pickTimer.current) clearTimeout(pickTimer.current);
+    pickTimer.current = setTimeout(() => {
+      setPicked(null);
+      show(state);
+    }, 500);
   }
   function loadData() {
-    setLoadError(false);
+    if (!st) return;
+    setLoadError(null);
     setBusy("data");
-    fetchData();
+    fetchData(st);
   }
   useEffect(() => {
     stNow.current = st;
-    fetchData();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    if (st) fetchData(st);
   }, [st]);
   // Every science card in the reader's language is fetched up front, so which
   // cards a report opens says nothing to the server about the place.
   useEffect(() => {
-    loadAllCards(lang, st).catch(() => {});
+    if (st) loadAllCards(lang, st).catch(() => {});
   }, [lang, st]);
 
   // After "Look up another place", go back to the top and put the cursor in the ZIP box.
@@ -106,16 +143,14 @@ export function Finder() {
     }
   }, [report]);
 
-  /** When part of the data didn't load last time, try those parts again, so
-   * "look up the place again" really does. Keeps what loaded if it fails again. */
-  async function freshBundle(b: StateBundle) {
-    if (!b.missing.length) return b;
+  /** The newest data for a state. When part of it didn't load last time this tries those parts again, so "look up the
+   * place again" really does, and keeps what loaded if it fails again. */
+  async function dataFor(state: StateCode): Promise<StateBundle> {
     try {
-      const again = await loadState(b.state ?? st);
-      setBundle(again);
-      return again;
-    } catch {
-      return b;
+      return await loadState(state);
+    } catch (e) {
+      if (bundle && bundle.state === state) return bundle;
+      throw e;
     }
   }
 
@@ -124,90 +159,69 @@ export function Finder() {
     setZipError(null);
     setPlaceError(null);
     const z = cleanZip(zip);
-    const mine = ++seq.current;
+    seq.current++;
     // A newer lookup replaces any map or location lookup still running.
     setBusy((b) => (b === "data" ? b : null));
     if (!z) {
-      setZipError("zip_invalid");
+      setZipError({ key: "zip_invalid" });
       zipRef.current?.focus();
       return;
     }
-    // A Louisiana ZIP shows Louisiana, a Texas ZIP shows Texas, and so on.
-    const zSt = stateForZip(z);
-    if (zSt && zSt !== st && STATES.includes(zSt)) {
-      setBusy("report");
-      try {
-        const other = await loadState(zSt);
-        if (mine !== seq.current) return;
-        setSt(zSt);
-        if (!other.zctas.some((x) => x.zcta === z)) {
-          setZipError(ONE_STATE ? "zip_not_found_tx" : "zip_not_found");
-          return;
-        }
-        const zc = other.zctas.find((x) => x.zcta === z)!;
-        setReport(
-          buildReport(other, { kind: "zip", zip: z, lat: zc.lat, lon: zc.lon }),
-        );
-      } catch {
-        if (mine === seq.current) setZipError("load_failed");
-      } finally {
-        if (mine === seq.current) setBusy(null);
-      }
-      return;
-    }
-    if (!bundle) {
-      setZipError(loadError ? "load_failed" : "loading");
-      return;
-    }
-    const zc = bundle.zctas.find((x) => x.zcta === z);
-    if (!zc) {
-      setZipError(ONE_STATE ? "zip_not_found_tx" : "zip_not_found");
+    // The ZIP says which state to show, whichever one is on the page now.
+    const zSt = stateForZip(z) ?? st;
+    if (!zSt || !STATES.includes(zSt)) {
+      setZipError(zSt ? { key: "zip_not_covered", state: zSt } : { key: "zip_not_found" });
       zipRef.current?.focus();
       return;
     }
-    await reportForZip(z, mine);
+    await reportForZip(z, zSt, setZipError);
   }
 
-  async function reportForZip(z: string, mine = ++seq.current) {
-    if (!bundle) return;
-    const zc = bundle.zctas.find((x) => x.zcta === z);
-    if (!zc) {
-      setPlaceError(ONE_STATE ? "zip_not_found_tx" : "zip_not_found");
-      return;
-    }
-    if (bundle.missing.length) setBusy("report");
-    const b = await freshBundle(bundle);
-    if (mine !== seq.current) return;
-    setBusy(null);
-    setReport(
-      buildReport(b, { kind: "zip", zip: z, lat: zc.lat, lon: zc.lon }),
-    );
-  }
-
-  async function showPin(lat: number, lon: number, mine = ++seq.current) {
-    if (mine !== seq.current) return;
-    setPin({ lat, lon });
-    setZipError(null);
-    setPlaceError(null);
-    if (!bundle) {
-      setBusy((b) => (b === "data" ? b : null));
-      setPlaceError(loadError ? "load_failed" : "loading");
-      return;
-    }
+  async function reportForZip(z: string, state: StateCode, fail: (m: Msg) => void) {
+    const mine = ++seq.current;
     setBusy("report");
     try {
-      const [counties, boundaries, zctaShapes, landShapes, oilGasPoints, b] = await Promise.all([
-        loadCounties(st),
-        loadWaterBoundaries(st),
-        loadZctaShapes(st),
-        loadLandShapes(st),
-        loadOilGasPoints(st),
-        freshBundle(bundle),
+      const b = await dataFor(state);
+      if (mine !== seq.current) return;
+      show(state, b);
+      const zc = b.zctas.find((x) => x.zcta === z);
+      if (!zc) {
+        fail({ key: "zip_not_found" });
+        return;
+      }
+      setReport(buildReport(b, { kind: "zip", zip: z, lat: zc.lat, lon: zc.lon }));
+    } catch (e) {
+      const m = await whyNot(e, state);
+      if (mine === seq.current) fail(m);
+    } finally {
+      if (mine === seq.current) setBusy(null);
+    }
+  }
+
+  async function showPin(lat: number, lon: number, state: StateCode, mine = ++seq.current) {
+    if (mine !== seq.current) return;
+    setZipError(null);
+    setPlaceError(null);
+    setBusy("report");
+    try {
+      let b = await dataFor(state);
+      const [counties, boundaries, zctaShapes, landShapes, oilGasPoints] = await Promise.all([
+        loadCounties(state),
+        loadWaterBoundaries(state),
+        loadZctaShapes(state),
+        loadLandShapes(b),
+        loadOilGasPoints(b),
       ]);
       if (mine !== seq.current) return;
+      show(state, b);
+      setPin({ lat, lon });
+      // An outline or a list of wells that didn't come is said to be missing, never read as "none here".
+      const has = (layer: string) => !!b.local?.layers.includes(layer);
+      const gone = [...(has("land_shapes") && !landShapes ? ["lands"] : []), ...(has("oilgas_points") && !oilGasPoints ? ["oilgas"] : [])];
+      if (gone.length) b = { ...b, missing: [...new Set([...b.missing, ...gone])] };
       const countyName = countyAt(counties, lat, lon);
       if (!countyName) {
-        setPlaceError(ONE_STATE ? "outside_texas_tx" : "outside_texas");
+        setPlaceError({ key: "outside_state", state });
         return;
       }
       setReport(
@@ -217,8 +231,9 @@ export function Finder() {
           { boundaries, countyName, zctaShapes, landShapes, oilGasPoints },
         ),
       );
-    } catch {
-      if (mine === seq.current) setPlaceError("load_failed");
+    } catch (e) {
+      const m = await whyNot(e, state);
+      if (mine === seq.current) setPlaceError(m);
     } finally {
       if (mine === seq.current) setBusy(null);
     }
@@ -226,6 +241,7 @@ export function Finder() {
 
   /** A tap on the map picks the county; the person then picks a town or ZIP in it. */
   async function mapPick(lat: number, lon: number) {
+    if (!st) return;
     seq.current++;
     setPin({ lat, lon });
     setZipError(null);
@@ -234,7 +250,7 @@ export function Finder() {
     try {
       const name = countyAt(await loadCounties(st), lat, lon);
       if (!name) {
-        setPlaceError(ONE_STATE ? "outside_texas_tx" : "outside_texas");
+        setPlaceError({ key: "outside_state", state: st });
         return;
       }
       setCounty(name);
@@ -246,15 +262,35 @@ export function Finder() {
       });
     } catch {
       // Without the county outlines, show the report for the spot as before.
-      showPin(lat, lon);
+      showPin(lat, lon, st);
     }
+  }
+
+  /** Where the phone is: first which state, worked out here from an outline of the whole country, then the report. */
+  async function showHere(lat: number, lon: number, mine: number) {
+    const all = await loadUsStates().catch(() => null);
+    if (mine !== seq.current) return;
+    const hit = all?.features.find((f) => featureContains(f, lon, lat));
+    const state = hit ? stateFromFips(String(hit.id)) : null;
+    if (state && !STATES.includes(state)) {
+      setBusy(null);
+      setPlaceError({ key: "not_covered", state });
+      return;
+    }
+    const use = state ?? st;
+    if (!use) {
+      setBusy(null);
+      setPlaceError({ key: all ? "spot_no_state" : "load_failed" });
+      return;
+    }
+    await showPin(lat, lon, use, mine);
   }
 
   function findMe() {
     setZipError(null);
     setPlaceError(null);
     if (!("geolocation" in navigator)) {
-      setPlaceError("location_denied");
+      setPlaceError({ key: "location_denied" });
       return;
     }
     const mine = ++seq.current;
@@ -262,12 +298,12 @@ export function Finder() {
     navigator.geolocation.getCurrentPosition(
       (p) => {
         if (mine === seq.current)
-          showPin(p.coords.latitude, p.coords.longitude, mine);
+          showHere(p.coords.latitude, p.coords.longitude, mine);
       },
       () => {
         if (mine !== seq.current) return;
         setBusy(null);
-        setPlaceError("location_denied");
+        setPlaceError({ key: "location_denied" });
       },
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 },
     );
@@ -319,7 +355,7 @@ export function Finder() {
         {loadError && (
           <div className="space-y-2">
             <p className="text-lg font-semibold text-red-800">
-              {t("load_failed")}
+              {say(loadError)}
             </p>
             <button
               type="button"
@@ -332,6 +368,8 @@ export function Finder() {
         )}
       </div>
 
+      <SavedStates before />
+
       <form
         onSubmit={showZip}
         noValidate
@@ -341,7 +379,7 @@ export function Finder() {
           {t("zip_label")}
         </label>
         <p id="zip-hint" className="text-lg text-stone-700">
-          {t(ONE_STATE ? "zip_hint_tx" : "zip_hint", { states: stateList(lang, STATES) })}
+          {t("zip_hint", { states: stateList(lang, STATES) })}
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <input
@@ -370,7 +408,7 @@ export function Finder() {
         <div role="alert">
           {zipError && (
             <p id="zip-error" className="text-lg font-semibold text-red-800">
-              {t(zipError, { states: stateList(lang, STATES) })}
+              {say(zipError)}
             </p>
           )}
         </div>
@@ -382,7 +420,7 @@ export function Finder() {
         <button
           type="button"
           onClick={findMe}
-          disabled={!bundle || busy !== null}
+          disabled={busy === "location" || busy === "report"}
           className="w-full min-h-14 rounded-xl border-2 border-emerald-800 bg-white px-6 py-3 text-xl font-semibold text-emerald-900 disabled:opacity-60"
         >
           {t("use_location")}
@@ -397,7 +435,7 @@ export function Finder() {
         <div role="alert">
           {placeError && (
             <p className="text-lg font-semibold text-red-800">
-              {t(placeError, { states: stateList(lang, STATES) })}
+              {say(placeError)}
             </p>
           )}
         </div>
@@ -406,55 +444,82 @@ export function Finder() {
             <legend className="px-1 text-xl font-bold">
               {t("state_label")}
             </legend>
-            <div className="flex flex-wrap gap-3">
-              {STATES.map((code: StateCode) => (
-                <label
-                  key={code}
-                  className={`flex min-h-14 flex-1 cursor-pointer items-center justify-center gap-3 rounded-xl border-2 px-5 py-3 text-xl font-semibold ${
-                    st === code
-                      ? "border-emerald-800 bg-emerald-50 text-emerald-900"
-                      : "border-stone-500"
-                  }`}
-                >
-                  <input
-                    type="radio"
-                    name="gt-state"
-                    value={code}
-                    checked={st === code}
-                    onChange={() => setSt(code)}
-                    className="h-6 w-6 accent-emerald-800"
-                  />
-                  {t(`state_${code}`)}
-                </label>
-              ))}
-            </div>
+            {STATES.length <= 5 ? (
+              <div className="flex flex-wrap gap-3">
+                {STATES.map((code: StateCode) => (
+                  <label
+                    key={code}
+                    className={`flex min-h-14 flex-1 cursor-pointer items-center justify-center gap-3 rounded-xl border-2 px-5 py-3 text-xl font-semibold ${
+                      st === code
+                        ? "border-emerald-800 bg-emerald-50 text-emerald-900"
+                        : "border-stone-500"
+                    }`}
+                  >
+                    <input
+                      type="radio"
+                      name="gt-state"
+                      value={code}
+                      checked={st === code}
+                      onChange={() => show(code)}
+                      className="h-6 w-6 accent-emerald-800"
+                    />
+                    {stateName(code, lang)}
+                  </label>
+                ))}
+              </div>
+            ) : (
+              <select
+                id="gt-state"
+                aria-label={t("state_label")}
+                value={picked ?? st ?? ""}
+                onChange={(e) => e.target.value && pickSoon(e.target.value)}
+                className="w-full min-h-14 rounded-xl border-2 border-stone-600 bg-white px-4 py-3 text-xl"
+              >
+                {!st && <option value="">{t("state_pick")}</option>}
+                {[...STATES]
+                  .map((code) => ({ code, name: stateName(code, lang) }))
+                  .sort((a, b) => a.name.replace(/^(the|el|las) /, "").localeCompare(b.name.replace(/^(the|el|las) /, ""), lang))
+                  .map(({ code, name }) => (
+                    <option key={code} value={code}>
+                      {name.charAt(0).toUpperCase() + name.slice(1)}
+                    </option>
+                  ))}
+              </select>
+            )}
+            {!st && <p className="mt-3 text-lg text-stone-700">{t("state_first")}</p>}
           </fieldset>
         )}
-        <TownFinder
-          key={st}
-          ref={townHeading}
-          county={county}
-          onCounty={(c) => {
-            setCounty(c);
-            setTapped(false);
-          }}
-          zipsFor={(c) => (bundle ? zipsInCounty(bundle, c) : [])}
-          tapped={tapped}
-          onZip={(z) => reportForZip(z)}
-          onSpot={() => pin && showPin(pin.lat, pin.lon)}
-          onFocus={(tw) => {
-            setTownFocus(tw);
-            document
-              .getElementById("gt-map")
-              ?.scrollIntoView({ block: "nearest" });
-          }}
-          onReport={(tw) => showPin(tw.lat, tw.lon)}
-          disabled={!bundle || busy !== null}
-        />
-        <div id="gt-map">
-          <TexasMap pin={pin} onPick={mapPick} focus={townFocus} />
-        </div>
+        {st && (
+          <>
+            <TownFinder
+              key={st}
+              st={st}
+              ref={townHeading}
+              county={county}
+              onCounty={(c) => {
+                setCounty(c);
+                setTapped(false);
+              }}
+              zipsFor={(c) => (bundle ? zipsInCounty(bundle, c) : [])}
+              tapped={tapped}
+              onZip={(z) => reportForZip(z, st, setPlaceError)}
+              onSpot={() => pin && showPin(pin.lat, pin.lon, st)}
+              onFocus={(tw) => {
+                setTownFocus(tw);
+                document
+                  .getElementById("gt-map")
+                  ?.scrollIntoView({ block: "nearest" });
+              }}
+              onReport={(tw) => showPin(tw.lat, tw.lon, st)}
+              disabled={!bundle || busy !== null}
+            />
+            <div id="gt-map">
+              <StateMap key={st} st={st} pin={pin} onPick={mapPick} focus={townFocus} />
+            </div>
+          </>
+        )}
       </div>
+      <SavedStates />
     </div>
   );
 }

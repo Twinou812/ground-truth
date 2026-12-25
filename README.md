@@ -10,20 +10,23 @@ Claude proposed it. A person steered it.
 
 ## How it keeps people private
 
-- The browser downloads the whole state's data at once (`public/data/TX/` or `public/data/LA/`) and
-  looks up the ZIP or map pin on the phone. The server never learns the place.
+- The browser downloads the whole state's data at once (`public/data/TX/` for Texas) and
+  looks up the ZIP or map pin on the phone. The server can see which state's files are asked for,
+  never the ZIP code or the spot.
 - No third-party scripts, fonts, map tiles or analytics. A Content Security
   Policy allows only this site (`src/app/layout.tsx`).
-- Only the language and light/dark choices are saved, in the phone's own storage.
+- The language and light/dark choices are saved in the phone's own storage, and so are the site's own pages
+  (`public/sw.js`), so it opens with a weak signal. A state's data is saved only when the person presses
+  the button to save it (`src/lib/saved.ts`), and they can remove it.
 
 ## Run it
 
 ```
 npm install
-npm run counties # draws Texas county outlines from the Census atlas package
+npm run counties TX # draws county outlines from the Census atlas package, any state or territory
 npm run sample   # made-up test data, shows a "Sample data" banner
 npm run dev
-npm test         # lookup and action tests on the sample data
+npm test         # lookup, wording, real-data and offline tests
 npm run release  # refuses to build if any sample data is still in public/data
 ```
 
@@ -41,12 +44,19 @@ EPA numbers tribal water systems without the state's letters. For Texas and Loui
 and how each one was tied to its ZIP code, is `pipeline/tribal_systems.csv`); for New Mexico see `pipeline-nm/README.md`.
 EPA's service map leaves some systems out. `pipeline/add_by_town.py` ties a city's own to its ZIP code by the city in its name
 (in New Mexico also by the town in EPA's record); the rest are named in the report as systems we can't place.
-The build offers every state; set `NEXT_PUBLIC_STATES=TX` to build Texas alone.
+The build offers every state that is turned on; set `NEXT_PUBLIC_STATES=TX` to build Texas alone.
 Louisiana's water system grades are the Louisiana Department of Health's own,
 and LDH says a low grade doesn't by itself mean the water is unsafe. The date each source was
 pulled is shown on the About page.
 The file shapes are in `src/lib/types.ts`. Every file carries a `meta` block
 with its sources and the date they were pulled.
+
+## Add a state
+
+No code changes: `content/states/README.md` says which files a state needs. The release check refuses a state whose
+cards would send people to another state's offices.
+
+## Science cards
 
 Science cards live in `public/data/cards/`. Every health claim has a source and
 a certainty label. The cards were written with AI from the sources they link to, and a person hasn't checked them all yet.

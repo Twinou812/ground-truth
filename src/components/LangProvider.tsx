@@ -1,13 +1,13 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useState, useSyncExternalStore } from "react";
-import { translate, type Lang } from "@/lib/i18n";
-import type { StateCode } from "@/lib/states";
+import { onWords, translate, wordsVersion, type Lang } from "@/lib/i18n";
+import { ONE_STATE, STATES, type StateCode } from "@/lib/states";
 
 type Ctx = {
   lang: Lang;
   setLang: (l: Lang) => void;
-  /** The US state being looked at. Not saved anywhere: it starts as Texas each visit. */
-  st: StateCode;
+  /** The US state being looked at; null until one is picked or a place in it is looked up. Not saved anywhere. */
+  st: StateCode | null;
   setSt: (s: StateCode) => void;
   t: (k: string, p?: Record<string, string | number>) => string;
 };
@@ -42,8 +42,11 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
     memory = l;
     listeners.forEach((f) => f());
   }, []);
-  const [st, setSt] = useState<StateCode>("TX");
-  const t = useCallback((k: string, p?: Record<string, string | number>) => translate(lang, k, p, st), [lang, st]);
+  const [st, setSt] = useState<StateCode | null>(ONE_STATE ? STATES[0] : null);
+  // A state's own wording arrives with its data; draw again when it does.
+  const words = useSyncExternalStore(onWords, wordsVersion, () => 0);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const t = useCallback((k: string, p?: Record<string, string | number>) => translate(lang, k, p, st), [lang, st, words]);
   return <LangContext.Provider value={{ lang, setLang, st, setSt, t }}>{children}</LangContext.Provider>;
 }
 

@@ -1,0 +1,108 @@
+// Turns each state's own files into what the app reads, so adding a state needs no code:
+//   content/states/XX/state.json    on or off, the map, its water lookup and links, notes (see content/states/README.md)
+//   content/states/XX/words.json    wording only this state has, English and Spanish
+//   content/states/XX/studies.json  its studies (Texas, Louisiana and New Mexico are in content/studies.json)
+//   content/cards-XX/               its science cards
+//   public/data/XX/                 its data
+// Writes src/lib/states.gen.json (built into the app), public/data/local/XX.json (fetched with that state's data)
+// and public/data/us-states.json (state outlines, to tell which state a phone is in). None of them is in git.
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { feature } from "topojson-client";
+const root = new URL("../", import.meta.url);
+const at = (p) => new URL(p, root);
+const read = (p) => JSON.parse(readFileSync(at(p), "utf8"));
+const maybe = (p, or) => (existsSync(at(p)) ? read(p) : or);
+
+const us = read("content/us.json");
+const dirs = readdirSync(at("content/states/")).filter((d) => /^[A-Z]{2}$/.test(d)).sort();
+for (const d of dirs) if (!us[d]) throw new Error(`content/states/${d}: no such state in content/us.json`);
+const info = Object.fromEntries(dirs.map((d) => [d, read(`content/states/${d}/state.json`)]));
+// NEXT_PUBLIC_STATES=TX,LA builds only those. Without it, every state that is turned on.
+const asked = process.env.NEXT_PUBLIC_STATES?.toUpperCase().split(",").map((x) => x.trim()).filter(Boolean);
+for (const a of asked ?? []) if (!info[a]) throw new Error(`NEXT_PUBLIC_STATES asks for ${a}, which has no content/states/${a}/state.json`);
+const offered = (asked ?? dirs.filter((d) => info[d].on)).sort((a, b) => us[a].en.replace(/^the /, "").localeCompare(us[b].en.replace(/^the /, "")));
+if (!offered.length) throw new Error("no state is turned on");
+
+// Which state a ZIP code is in. One file for the whole country when there is one, else each state's own ranges.
+const all = maybe("content/zip-state.json", null);
+const zip3 = {};
+if (all) Object.assign(zip3, all.zip3);
+for (const d of dirs) for (const [a, b] of info[d].zip3 ?? []) for (let p = a; p <= b; p++) zip3[String(p).padStart(3, "0")] ??= d;
+// Single ZIP codes that sit in a state its first three digits don't say.
+const except = { ...all?.except };
+for (const d of dirs) for (const z of info[d].zips ?? []) except[z] = d;
+
+// State outlines from the Census Bureau (us-atlas): they center each map, and tell which state a phone is in.
+const topo = read("node_modules/us-atlas/states-10m.json");
+delete topo.objects.nation;
+const outlines = new Map(feature(topo, topo.objects.states).features.map((f) => [String(f.id), f]));
+/** Where to center a state's map, when its file doesn't say. */
+function mapFor(d) {
+  const points = JSON.stringify(outlines.get(us[d].fips).geometry.coordinates).match(/-?[\d.]+,-?[\d.]+/g).map((x) => x.split(",").map(Number));
+  // Alaska's islands cross the 180th meridian, so count the far side as further west.
+  const lon = points.map((p) => (p[0] > 0 && d === "AK" ? p[0] - 360 : p[0]));
+  const lat = points.map((p) => p[1]);
+  const [w, e, s, n] = [Math.min(...lon), Math.max(...lon), Math.min(...lat), Math.max(...lat)];
+  const r = (x) => Math.round(x * 100) / 100;
+  return { rotate: r(-(w + e) / 2), parallels: [r(s + (n - s) / 6), r(n - (n - s) / 6)] };
+}
+
+const states = Object.fromEntries(
+  offered.map((d) => {
+    const s = { ...info[d], map: info[d].map ?? mapFor(d) };
+    if (!(Number.isFinite(s.map?.rotate) && s.map.parallels?.length === 2)) throw new Error(`content/states/${d}/state.json: map needs rotate and two parallels`);
+    if (s.water_lookup && !/^https?:\/\//.test(s.water_lookup)) throw new Error(`content/states/${d}/state.json: water_lookup isn't a web address`);
+    return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null }];
+  }),
+);
+writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except }));
+
+// Each state's own wording, links, notes, studies and list of extra layers, in one small file.
+const WORDS = /^\s*(\w+): "(.*)",$/gm;
+const lines = [...readFileSync(at("src/lib/i18n.ts"), "utf8").matchAll(WORDS)];
+const known = new Set(lines.map((m) => m[1]));
+/** The blanks each line has, like {county}. */
+const fills = new Map();
+for (const m of lines) fills.set(m[1], new Set([...(fills.get(m[1]) ?? []), ...[...m[2].matchAll(/\{(\w+)\}/g)].map((x) => x[1])]));
+// The app fills in the system's number here too, though the shared line doesn't use it.
+fills.get("water_community_town").add("id");
+/** Words a state can add that no other state has. */
+const ONLY = new Set(["air_radiation", "well_hauled", "pfas_state", "pfas_state_link", "who_ldh", "water_grade", "water_grade_score", "water_grade_note"]);
+const LAYERS = { fires: "fires.json", oilgas: "oil-gas.json", lands: "lands.json", grades: "water-grades.json", sites: "local-sites.json", facts: "local-facts.json", oilgas_points: "oil-gas-points.json", land_shapes: "lands-shapes.json" };
+const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving"];
+const both = (o, where) => {
+  for (const l of ["en", "es"]) if (!o?.[l]) throw new Error(`${where}: needs both en and es`);
+};
+rmSync(at("public/data/local/"), { recursive: true, force: true });
+mkdirSync(at("public/data/local/"), { recursive: true });
+const shared = maybe("content/studies.json", { rows: [] }).rows;
+const baseCards = new Set(readdirSync(at("public/data/cards/")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
+for (const d of offered) {
+  const s = info[d];
+  const words = maybe(`content/states/${d}/words.json`, { en: {}, es: {} });
+  const where = `content/states/${d}`;
+  for (const k of new Set([...Object.keys(words.en), ...Object.keys(words.es)])) {
+    if (!words.en[k] || !words.es[k]) throw new Error(`${where}/words.json: ${k} needs both languages`);
+    for (const l of ["en", "es"]) for (const [, x] of words[l][k].matchAll(/\{(\w+)\}/g)) if (x !== "state" && known.has(k) && !fills.get(k).has(x)) throw new Error(`${where}/words.json: ${k} (${l}) has {${x}}, which the app doesn't fill in there`);
+    if (!known.has(k) && !ONLY.has(k)) throw new Error(`${where}/words.json: the app has no line called ${k}`);
+  }
+  for (const [k, u] of Object.entries(s.links ?? {})) if (!/^https:\/\//.test(u)) throw new Error(`${where}/state.json: link ${k} must start with https://`);
+  for (const [i, n] of (s.notes ?? []).entries()) {
+    both(n, `${where}/state.json note ${i + 1}`);
+    if (!SECTIONS.includes(n.section)) throw new Error(`${where}/state.json note ${i + 1}: section must be one of ${SECTIONS.join(", ")}`);
+    if (n.url && !/^https:\/\//.test(n.url)) throw new Error(`${where}/state.json note ${i + 1}: link must start with https://`);
+  }
+  const studies = [...shared.filter((r) => r.state === d), ...maybe(`content/states/${d}/studies.json`, { rows: [] }).rows.map((r) => ({ ...r, state: d }))];
+  const cardDir = `content/cards-${d}/`;
+  const own = existsSync(at(cardDir)) ? readdirSync(at(cardDir)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)) : [];
+  // Cards the app has no fixed place for go at the end of the section their category belongs to.
+  const placed = new Set(["radon", "uranium", "disinfection-byproducts"]);
+  const extra = own.filter((id) => !baseCards.has(id) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
+  const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
+  writeFileSync(
+    at(`public/data/local/${d}.json`),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies }),
+  );
+}
+writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));
+console.log(`states: ${offered.join(", ")}${dirs.length > offered.length ? ` (not on: ${dirs.filter((d) => !offered.includes(d)).join(", ")})` : ""}`);

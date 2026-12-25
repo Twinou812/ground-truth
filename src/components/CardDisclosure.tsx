@@ -13,7 +13,7 @@ export function CardDisclosure({ id, level = 3 }: { id: string; level?: 3 | 4 })
   const [loaded, setLoaded] = useState<{ card: ScienceCard | null; english: boolean } | null>(null);
   useEffect(() => {
     let live = true;
-    loadCard(id, lang, st).then((r) => live && setLoaded(r));
+    if (st) loadCard(id, lang, st).then((r) => live && setLoaded(r));
     return () => {
       live = false;
     };

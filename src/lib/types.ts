@@ -120,7 +120,7 @@ export interface WellCell {
   fluoride?: WellStat;
   nitrate?: WellStat;
   sulfate?: WellStat;
-  /** By weight, ug/L. New Mexico only. */
+  /** By weight, ug/L. */
   uranium?: WellStat;
   /** USGS model: probability a private well here is above 10 ug/L arsenic. */
   arsenic_model_p?: number | null;
@@ -176,16 +176,19 @@ export interface Fire {
   rings: [number, number][][];
 }
 
-/** Tribal land in a ZIP area, by the names the New Mexico Indian Affairs Department uses. */
+/** Tribal land in a ZIP area, by each nation's own name where we have it. */
 export interface ZctaLands {
   zcta: string;
-  lands: { name: string; share: number }[];
+  lands: { name: string; share: number; kind?: LandKind }[];
 }
+
+/** What a Census outline of tribal land is. A statistical area is for counting people, not a reservation boundary. */
+export type LandKind = "land" | "trust land" | "statistical area" | "native village area" | "home land";
 
 export interface ZctaHazards {
   zcta: string;
   pm25?: { year: number; value: number }[];
-  /** Days in the year estimated above 35 ug/m3 (New Mexico only). */
+  /** Days in the year estimated above 35 ug/m3 . */
   pm25_days_over_35?: { year: number; days: number }[];
   nri?: {
     heat_wave?: { rating: string; score: number | null };
@@ -209,8 +212,8 @@ export interface Study {
   state: string;
   /** Who measured, e.g. "Johns Hopkins University". */
   who: string;
-  /** university, state agency, federal agency or nonprofit. */
-  who_kind: "university" | "state agency" | "federal agency" | "nonprofit";
+  /** Who that is, in a word or two. */
+  who_kind: "university" | "state agency" | "federal agency" | "nonprofit" | "tribal nation" | "company";
   /** Where samples were taken, with how far from each the study can speak for. */
   places: { name: string; lat: number; lon: number; radius_miles: number }[];
   /** ZIP codes a little farther away where it is also shown, with distance_note
@@ -234,14 +237,78 @@ export interface WaterGrade {
   score?: number | null;
 }
 
+/** Wording one state has for itself, by the same names as the lines in i18n.ts. */
+export type StateWords = { en: Record<string, string>; es: Record<string, string> };
+
+/** Something the state's report should say in one section: in some counties or ZIP codes, or everywhere when neither is given. */
+export interface StateNote {
+  section: "water" | "well" | "nearby" | "home" | "safe" | "climate" | "air" | "moving";
+  /** County names, as in the data. */
+  counties?: string[];
+  zips?: string[];
+  en: string;
+  es: string;
+  /** A page to read more, with its own words when they help. */
+  url?: string;
+  link?: { en: string; es: string };
+}
+
+/** What a state has of its own, from content/states/XX (made by scripts/states.mjs). */
+export interface StateLocal {
+  state: string;
+  words: StateWords;
+  /** boil, radon, pfas: the state's own pages. */
+  links: Record<string, string>;
+  notes: StateNote[];
+  /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
+  community_intro: boolean;
+  /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts. */
+  layers: string[];
+  /** Science cards with this state's own steps. */
+  cards: string[];
+  /** Cards no fixed part of the report opens; each goes at the end of its category's section. */
+  extra_cards: { id: string; category: ScienceCard["category"] }[];
+  studies: Study[];
+}
+
+/** Places on a state's own map that aren't in any national list, like Oklahoma's mine waste piles (local-sites.json). */
+export interface LocalSiteGroup {
+  key: string;
+  section: StateNote["section"];
+  /** Listed when this close to the place. */
+  miles: number;
+  /** A science card that explains them. */
+  card?: string;
+  /** title can use {mi}; item can use {name} and {miles}. */
+  en: { title: string; item: string; note: string; source: string };
+  es: { title: string; item: string; note: string; source: string };
+  url?: string;
+  /** r: how far the place reaches from its middle point, in miles. */
+  sites: { name?: string | null; lat: number; lon: number; r?: number }[];
+}
+
+/** A number the state's own records give for each ZIP code area (local-facts.json). */
+export interface LocalFact {
+  key: string;
+  section: StateNote["section"];
+  /** Lines for no, one and more, with {n}. A ZIP code with no row says nothing. */
+  en: { zero?: string; one: string; many: string; note?: string; source: string };
+  es: { zero?: string; one: string; many: string; note?: string; source: string };
+  url?: string;
+  zips: Record<string, number>;
+}
+
 export interface StateBundle {
-  /** "TX", "LA" or "NM". */
+  /** "TX", "LA" and so on. */
   state?: string;
+  local?: StateLocal;
+  sites?: LocalSiteGroup[];
+  facts?: LocalFact[];
   /** Published studies that measured something in this state. */
   studies?: Study[];
   /** Louisiana Department of Health letter grades, by water system. */
   grades?: WaterGrade[];
-  /** New Mexico's own layers. Empty for other states. */
+  /** Only some states have these. Undefined where the state has no such file, so nothing says "none". */
   mines?: UraniumMine[];
   fires?: { fires: Fire[]; byZip: { zcta: string; fires: number[] }[] };
   oilGas?: { zcta: string; wells: number }[];
@@ -287,7 +354,7 @@ export interface ScienceCard {
 /** A city, town or community from the Census Bureau's place list (its middle point). */
 export interface Town {
   name: string;
-  /** "city", "town", "village" or "community" (Census CDP). */
+  /** "city", "town", "village", "community" (Census CDP), "borough", "township" or "urban area". */
   kind: string;
   lat: number;
   lon: number;

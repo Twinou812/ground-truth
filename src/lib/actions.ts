@@ -71,11 +71,11 @@ export function pickActions(r: Report): Action[] {
     add({ key: "act_default_well", card: "coliform-and-e-coli", priority: 6 });
   }
 
-  // An old uranium mine or mill within a mile (New Mexico's list).
+  // An old uranium mine or mill within a mile.
   if (r.mines?.some((m) => m.miles <= 1)) add({ key: "act_uranium_mine", card: "uranium", priority: 4 });
 
-  // Radon: no place in New Mexico is clear of it, so testing the home is good advice everywhere, after anything found here.
-  if (r.state === "NM") add({ key: "act_radon", card: "radon", priority: 8 });
+  // Radon: only a test tells, so testing the home is good advice in every state that has a radon card, after anything found here.
+  if (r.local?.cards.includes("radon")) add({ key: "act_radon", card: "radon", priority: 8 });
 
   const housing = r.hazards?.housing;
   const pre80 = housingShown(housing) ? (housing?.built_before_1980 ?? null) : null;
@@ -153,7 +153,9 @@ export function cardFor(contaminant: string): string | null {
   if (c.includes("fluoride")) return "fluoride";
   if (c.includes("nitrate") || c.includes("nitrite")) return "nitrate";
   if (c.includes("coliform") || c.includes("e. coli") || c.includes("e.coli")) return "coliform-and-e-coli";
-  if (c.includes("uranium")) return "uranium"; // only New Mexico has this card; elsewhere nothing opens
+  // The next two open only in states that have the card.
+  if (c.includes("uranium")) return "uranium";
+  if (c.includes("trihalomethane") || c.includes("tthm") || c.includes("haloacetic") || c.includes("haa5")) return "disinfection-byproducts";
   if (c.includes("sulfate")) return "sulfate-and-sulfur-smell";
   return null;
 }

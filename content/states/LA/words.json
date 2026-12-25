@@ -1,0 +1,42 @@
+{
+  "en": {
+    "water_tests_link": "open the Louisiana Department of Health's Drinking Water Viewer",
+    "water_none": "We couldn't match a public water system to this spot, its ZIP or its parish in the records we have. That doesn't mean there isn't one: your water bill names your system. If you don't get one, you're likely on a private well (see below).",
+    "boil_notices_note": "The Louisiana Department of Health lists boil water advisories in its Drinking Water Viewer, under each water system's violations. Ask your water system how they send notices, and sign up for texts or calls if they offer them.",
+    "town_intro": "Don't know the ZIP code? Pick the parish, then the town. The map will move there so you can tap your spot.",
+    "town_county": "Parish",
+    "town_pick_county": "Choose a parish",
+    "town_none": "No towns on the Census list for this parish. Use the map instead.",
+    "county": "{county} Parish",
+    "act_well_test": "If you're on a well, get it tested. Ask for arsenic, fluoride, nitrate and bacteria. The Louisiana Department of Health's private well program can tell you how: 1-888-293-7020.",
+    "act_tri": "Look up the nearby factory's record on EPA's ECHO website, and report smells, smoke or flaring to the Louisiana Department of Environmental Quality at 225-219-3640 or 888-763-5424 (weekdays 8 AM to 4:30 PM), or with its online citizen complaint form.",
+    "water_community_town": "EPA's service map leaves this system ({id}) out. We matched it to this ZIP code by the city in its name, not by a map of its pipes, so it may not reach your home.",
+    "water_missing_unplaced": "{county}: no map we use shows where these systems serve, so they can be missing from your ZIP code's list.",
+    "overseer_epa": "This system is on tribal land, so EPA oversees it, not the state. To ask about its tests or report a problem, call the system or EPA's Region 6 tribal drinking water program.",
+    "overseer_link": "EPA's tribal drinking water contacts",
+    "who_ldh": "the Louisiana Department of Health",
+    "water_grade": "The Louisiana Department of Health gave this system a grade of {grade} for {year}.",
+    "water_grade_score": "The Louisiana Department of Health gave this system a grade of {grade} for {year} ({score} out of 100).",
+    "water_grade_note": "The Louisiana Department of Health says a low grade doesn't by itself mean the water is unsafe."
+  },
+  "es": {
+    "water_tests_link": "abra el Drinking Water Viewer (el buscador del agua potable) del Departamento de Salud de Luisiana",
+    "water_none": "No pudimos relacionar un sistema público de agua con este punto, su código postal ni su parroquia en los registros que tenemos. Eso no quiere decir que no haya uno: su recibo de agua dice cuál es su sistema. Si usted no recibe un recibo de agua, es probable que use un pozo privado (vea abajo).",
+    "boil_notices_note": "El Departamento de Salud de Luisiana pone los avisos de hervir el agua en su Drinking Water Viewer (buscador del agua potable), en las infracciones de cada sistema de agua. Pregunte a su sistema de agua cómo manda los avisos, y regístrese para recibir textos o llamadas si los ofrecen.",
+    "town_intro": "¿No sabe el código postal? Escoja la parroquia y luego el pueblo. El mapa se moverá allí para que toque su lugar.",
+    "town_county": "Parroquia",
+    "town_pick_county": "Escoja una parroquia",
+    "town_none": "No hay pueblos en la lista del Censo para esta parroquia. Use el mapa.",
+    "county": "Parroquia de {county}",
+    "act_well_test": "Si usa un pozo, mande analizar el agua. Pida que busquen arsénico, flúor, nitrato y bacterias. El programa de pozos privados del Departamento de Salud de Luisiana le explica cómo: 1-888-293-7020.",
+    "act_tri": "Busque el historial de la fábrica cercana en el sitio web ECHO de la EPA, y reporte olores, humo o quema de gases (flaring) al Departamento de Calidad Ambiental de Luisiana al 225-219-3640 o al 888-763-5424 (de lunes a viernes, de 8 AM a 4:30 PM), o con su formulario de quejas en línea.",
+    "water_community_town": "El mapa de servicio de la EPA no incluye este sistema ({id}). Lo relacionamos con este código postal por la ciudad en su nombre, no por un mapa de sus tuberías, así que puede que no llegue a su casa.",
+    "water_missing_unplaced": "{county}: ningún mapa de los que usamos muestra dónde dan servicio estos sistemas, así que pueden faltar en la lista de su código postal.",
+    "overseer_epa": "Este sistema está en tierra tribal, así que lo supervisa la EPA, no el estado. Para preguntar por sus pruebas o reportar un problema, llame al sistema o al programa de agua potable tribal de la Región 6 de la EPA.",
+    "overseer_link": "Contactos de la EPA para el agua potable tribal",
+    "who_ldh": "el Departamento de Salud de Luisiana",
+    "water_grade": "El Departamento de Salud de Luisiana le dio a este sistema una calificación de {grade} en {year}.",
+    "water_grade_score": "El Departamento de Salud de Luisiana le dio a este sistema una calificación de {grade} en {year} ({score} de 100).",
+    "water_grade_note": "El Departamento de Salud de Luisiana dice que una calificación baja no quiere decir, por sí sola, que el agua no sea segura."
+  }
+}

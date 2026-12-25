@@ -7,6 +7,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { forwardRef, useEffect, useMemo, useState } from "react";
 import { loadCounties, loadTowns } from "@/lib/data";
 import { featureContains } from "@/lib/inside";
+import type { StateCode } from "@/lib/states";
 import type { Town } from "@/lib/types";
 import { useLang } from "./LangProvider";
 
@@ -18,6 +19,7 @@ const select = "w-full min-h-14 rounded-xl border-2 border-stone-600 bg-white px
 export const TownFinder = forwardRef<
   HTMLHeadingElement,
   {
+    st: StateCode;
     /** The county chosen here or by a tap on the map. */
     county: string;
     onCounty: (county: string) => void;
@@ -35,8 +37,8 @@ export const TownFinder = forwardRef<
     onSpot: () => void;
     disabled?: boolean;
   }
->(function TownFinder({ county, onCounty, zipsFor, tapped, onFocus, onReport, onZip, onSpot, disabled }, headingRef) {
-  const { t, lang, st } = useLang();
+>(function TownFinder({ st, county, onCounty, zipsFor, tapped, onFocus, onReport, onZip, onSpot, disabled }, headingRef) {
+  const { t, lang } = useLang();
   const [counties, setCounties] = useState<Counties | null>(null);
   const [towns, setTowns] = useState<Town[]>([]);
   const [failed, setFailed] = useState(false);
@@ -90,7 +92,8 @@ export const TownFinder = forwardRef<
   const zips = county ? zipsFor(county) : [];
   const countyLabel = county ? t("county", { county }) : "";
   const town = list.find((x) => `${x.name}|${x.lat}|${x.lon}` === townKey) ?? null;
-  const kind = (k: string) => (k === "community" ? t("town_kind_community") : "");
+  // Only the kinds that aren't plainly a city, town or village get a word after the name.
+  const kind = (k: string) => (["community", "borough", "township", "urban area"].includes(k) ? t(`town_kind_${k.replace(/ /g, "_")}`) : "");
 
   return (
     <div id="gt-towns" className="scroll-mt-4 space-y-3 rounded-2xl border-2 border-stone-300 bg-white p-5">

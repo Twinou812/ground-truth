@@ -1,13 +1,12 @@
 "use client";
 import { useEffect } from "react";
 
-/** Registers the offline copy. Production only, so development stays simple. */
+/** Keeps the site's own pages on the device, so they open with a weak signal. A state's data is saved only when a person
+ * chooses to (SaveState). Production only, so development stays simple. */
 export function Offline() {
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
     navigator.serviceWorker.register("/sw.js").catch(() => {});
-    // Ask the phone not to clear the saved copy when space runs low.
-    navigator.storage?.persist?.().catch(() => {});
   }, []);
   return null;
 }

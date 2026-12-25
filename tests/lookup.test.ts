@@ -3,15 +3,15 @@ import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { buildReport, countWells, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
-import { numberCounty, stateForZip, tribalOverseer } from "../src/lib/states";
-import { stateList, translate } from "../src/lib/i18n";
+import { numberCounty, STATES, stateForZip, stateFromFips, stateName, tribalOverseer } from "../src/lib/states";
+import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
 import { isOutage, leadAbove, needsLook, pickActions } from "../src/lib/actions";
 import { currentViolations, isOpen, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
-import type { StateBundle, Violation } from "../src/lib/types";
+import type { StateBundle, StateLocal, Violation } from "../src/lib/types";
 import type { FeatureCollection, Geometry } from "geojson";
 
 const r = (f: string) => JSON.parse(readFileSync(`sample-data/TX/${f}`, "utf8"));
@@ -22,6 +22,10 @@ const bundle: StateBundle = {
   hazards: r("zcta-hazards.json").rows, limits: r("water-limits.json").rows, pfas: r("pfas.json").rows, flood: r("flood-claims.json").rows,
   meta: {}, missing: [], sample: true,
 };
+
+// Each state's own wording, links and notes, as scripts/states.mjs made them (npm test runs it first).
+const locals = Object.fromEntries(STATES.map((st) => [st, JSON.parse(readFileSync(`public/data/local/${st}.json`, "utf8")) as StateLocal]));
+for (const st of STATES) addWords(st, locals[st].words);
 
 const shapes = r("zcta-shapes.json") as FeatureCollection<Geometry, { zcta: string }>;
 
@@ -142,6 +146,13 @@ t("water system names read in ordinary case, keeping district letters", () => {
   assert.equal(niceName("COLONIA DE LA PAZ WSC"), "Colonia de la Paz WSC");
   assert.equal(niceName("ST JAMES WATER DISTRICT 1"), "St. James Water District 1");
   assert.equal(niceName("TOWN OF ST GABRIEL"), "Town of St. Gabriel");
+  // EPA files some back to front.
+  assert.equal(niceName("WILDERNESS THE"), "The Wilderness");
+  assert.equal(niceName("HILLS OF OLIVER CREEK THE"), "The Hills of Oliver Creek");
+  assert.equal(niceName("HURLEY, TOWN OF"), "Town of Hurley");
+  assert.equal(niceName("ROY (VILLAGE OF)"), "Village of Roy");
+  assert.equal(niceName("LAS VEGAS (CITY OF)"), "City of Las Vegas");
+  assert.equal(niceName("MAGDALENA VILLAGE OF"), "Village of Magdalena");
 });
 
 t("outage, PFAS and flood claims reach the report and the actions", () => {
@@ -336,7 +347,6 @@ t("a ZIP picks its state, and Louisiana says parish", () => {
   assert.equal(stateForZip("71101"), "LA");
   assert.equal(stateForZip("76537"), "TX");
   assert.equal(stateForZip("88510"), "TX");
-  assert.equal(stateForZip("10001"), null);
   assert.equal(translate("en", "county", { county: "St. James" }, "LA"), "St. James Parish");
   assert.equal(translate("es", "county", { county: "St. James" }, "LA"), "Parroquia de St. James");
   assert.equal(translate("en", "county", { county: "Bell" }, "TX"), "Bell County");
@@ -401,7 +411,7 @@ t("a system on tribal land is always listed for its ZIP, after the mapped ones, 
   const sys = (pwsid: string, name: string) => ({ pwsid, name, population: 900, source: "ground", violations_5y: [] });
   const mapped = [1, 2, 3, 4, 5, 6].map((k) => sys(`TX187000${k}`, `WSC ${k}`));
   const b: StateBundle = {
-    ...bundle, state: "TX", water: [...mapped, sys("061870043", "Tribe #1"), sys("061870124", "Tribe #2")],
+    ...bundle, state: "TX", local: locals.TX, water: [...mapped, sys("061870043", "Tribe #1"), sys("061870124", "Tribe #2")],
     zctaWater: [{ zcta: "76537", systems: [...mapped.map((m, k) => ({ pwsid: m.pwsid, share: 0.2 - k / 50, match: "overlap" as const })), { pwsid: "061870043", match: "community", places: ["the Tribe, east side"], places_es: ["la tribu, lado este"] }, { pwsid: "061870124", match: "community", places: ["the Tribe, west side"] }] }],
   };
   for (const place of [{ kind: "zip" as const, zip: "76537", lat: 30.82, lon: -97.6 }, { kind: "pin" as const, lat: 30.82, lon: -97.6 }]) {
@@ -419,10 +429,10 @@ t("a system on tribal land is always listed for its ZIP, after the mapped ones, 
   const near = buildReport({ ...b, zctas: [...b.zctas, { zcta: "76999", lat: 30.9, lon: -97.7, county_name: "Williamson" }] as StateBundle["zctas"] }, { kind: "zip", zip: "76999", lat: 30.9, lon: -97.7 }, { countyName: "Williamson" });
   assert.equal(near.waterScope, "county");
   assert.equal(near.water[0].system.pwsid, "TX1870001");
-  assert.equal(tribalOverseer("061620001"), "epa6");
+  assert.deepEqual(tribalOverseer("061620001"), { by: "epa", region: 6 });
   assert.equal(tribalOverseer("TX1620001"), null);
   assert.equal(tribalOverseer("LA1009011"), null);
-  assert.ok(translate("es", "overseer_epa6") !== translate("en", "overseer_epa6"));
+  for (const st of [...STATES, null]) assert.match(translate("en", "overseer_epa", { region: 6 }, st), /EPA's Region 6/);
 });
 
 t("systems the list can't show are named once, and a county's systems with no ZIP are named too", () => {
@@ -451,7 +461,7 @@ t("cities EPA's map leaves out are listed in their own ZIP, and lead when no map
   const read = (st: string, f: string) => JSON.parse(readFileSync(`public/data/${st}/${f}`, "utf8")).rows;
   const of = (st: string, zip: string) => {
     const zctas = read(st, "zcta.json"), z = zctas.find((x: { zcta: string }) => x.zcta === zip);
-    return buildReport({ ...bundle, state: st, zctas, water: read(st, "water-systems.json"), zctaWater: read(st, "zcta-water.json"), grades: [], studies: [] } as StateBundle, { kind: "zip", zip, lat: z.lat, lon: z.lon });
+    return buildReport({ ...bundle, state: st, local: locals[st], zctas, water: read(st, "water-systems.json"), zctaWater: read(st, "zcta-water.json"), grades: [], studies: [] } as StateBundle, { kind: "zip", zip, lat: z.lat, lon: z.lon });
   };
   for (const [st, id, zip, first] of [["LA", "LA1033030", "70791", true], ["LA", "LA1055193", "70518", false], ["LA", "LA1055035", "70592", false], ["TX", "TX0200832", "77583", true], ["TX", "TX0710163", "79821", null], ["TX", "TX1050187", "78620", false]] as const) {
     const rep = of(st, zip), i = rep.water.findIndex((w) => w.system.pwsid === id);
@@ -486,7 +496,7 @@ const sq = (x: number, y: number, d = 0.2): Geometry => ({ type: "Polygon", coor
 const nmSys = (pwsid: string, name: string, population: number) => ({ pwsid, name, population, source: "ground", violations_5y: [] });
 const nm: StateBundle = {
   ...bundle,
-  state: "NM", tri: [], superfund: [], dataCenters: [], limits: [], pfas: [], flood: [], grades: [], studies: [],
+  state: "NM", local: locals.NM, tri: [], superfund: [], dataCenters: [], limits: [], pfas: [], flood: [], grades: [], studies: [],
   zctas: [{ zcta: "87420", lat: 36.8, lon: -108.7, county_fips: "35045", county_name: "San Juan" }, { zcta: "87401", lat: 36.7, lon: -108.2, county_fips: "35045", county_name: "San Juan" }],
   water: [nmSys("NM3510001", "TOWN OF FARMVILLE", 40000), nmSys("NN3500245", "NTUA SHIPROCK", 15000), nmSys("NN3500200", "NTUA SANOSTEE", 900), nmSys("063500011", "PUEBLO UTILITY", 8000)] as StateBundle["water"],
   zctaWater: [
@@ -517,13 +527,15 @@ t("New Mexico ZIPs, county wording and state names in both languages", () => {
   assert.match(translate("es", "act_well_test", {}, "NM"), /uranio.*877-654-8720/);
   assert.ok(!/Texas|TCEQ|AgriLife/.test(["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "loading", "map_label", "about_private_3"].map((k) => translate("en", k, {}, "NM") + translate("es", k, {}, "NM")).join(" ")));
   assert.equal(stateList("en", ["TX", "LA", "NM"]), "Texas, Louisiana and New Mexico");
+  assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ", "AR"]), "7 states and territories");
   assert.equal(stateList("es", ["TX", "LA", "NM"]), "Texas, Luisiana y Nuevo México");
 });
 
 t("systems on tribal land are never sent to the state's lookup, and each goes to its own overseer", () => {
-  assert.equal(tribalOverseer("NN3500245"), "nnepa");
-  assert.equal(tribalOverseer("063500011"), "epa6");
-  assert.equal(tribalOverseer("093534020"), "epa9");
+  assert.deepEqual(tribalOverseer("NN3500245"), { by: "nnepa" });
+  assert.deepEqual(tribalOverseer("063500011"), { by: "epa", region: 6 });
+  assert.deepEqual(tribalOverseer("093534020"), { by: "epa", region: 9 });
+  assert.deepEqual(tribalOverseer("102000001"), { by: "epa", region: 10 });
   assert.equal(tribalOverseer("NM3510001"), null);
   assert.equal(tribalOverseer("TX0350001"), null);
 });
@@ -533,7 +545,7 @@ t("on Navajo land, systems EPA's map leaves out come first, and say which commun
   assert.deepEqual(rep.water.map((w) => w.system.pwsid), ["NN3500245", "NN3500200", "NM3510001"]);
   assert.equal(rep.waterScope, "community");
   assert.deepEqual(rep.water[0].places, ["Shiprock"]);
-  assert.deepEqual(rep.lands, ["Navajo Nation"]);
+  assert.deepEqual(rep.lands, [{ name: "Navajo Nation", kind: "land" }]);
   // Where the ZIP is mostly not Navajo land, the mapped system stays first.
   assert.equal(buildReport(nm, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).water[0].system.pwsid, "NM3510001");
 });
@@ -571,7 +583,9 @@ t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
 t("a New Mexico system that nothing ties to a ZIP is named, and the nearest old mill is given", () => {
   const b: StateBundle = { ...nm, water: [...nm.water, nmSys("NN3510002", "BOARDMAN LOOP", 48), nmSys("NM3501124", "WHOLESALE", 0)] as StateBundle["water"], mines: [...(nm.mines ?? []), { id: "x", name: "Old Mill", kind: "mill", land: null, last_year: 1980, lat: 36.9, lon: -108.7 }] };
   const rep = buildReport(b, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
-  assert.deepEqual(rep.unplaced.map((u) => u.pwsid), ["NN3510002", "063500011"]);
+  assert.deepEqual(rep.unplaced.map((u) => u.pwsid), ["NN3510002"]);
+  // No record ties this one to any county, so every report in the state names it.
+  assert.deepEqual(rep.nowhere.map((u) => u.pwsid), ["063500011"]);
   // With a county in EPA's record, it's named in that county only; without one, a Navajo system is named only near Navajo land.
   const placed = (c: string) => buildReport({ ...b, water: b.water.map((w) => (w.pwsid === "NN3510002" ? { ...w, counties_served: [c] } : w)) }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.map((u) => u.pwsid);
   assert.ok(placed(rep.zcta!.county_name).includes("NN3510002"));
@@ -603,7 +617,7 @@ t("in the published New Mexico data, every tribal water system is in a ZIP area,
 t("New Mexico gets a radon action, a whole radon card in both languages, and none of it names a state where every state could share it", () => {
   const rep = buildReport({ ...nm, wells: [], mines: [] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 });
   assert.equal(pickActions(rep).find((a) => a.key === "act_radon")?.card, "radon");
-  assert.ok(!pickActions(buildReport({ ...bundle, state: "TX" }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 })).some((a) => a.key === "act_radon"));
+  assert.ok(!pickActions(buildReport({ ...bundle, state: "TX", local: locals.TX }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 })).some((a) => a.key === "act_radon"));
   for (const dir of ["content/cards-NM", "content/cards-NM/es"]) {
     const c = JSON.parse(readFileSync(`${dir}/radon.json`, "utf8"));
     assert.ok(!/New Mexico|Nuevo M|Texas|Louisiana|Navajo/.test(JSON.stringify([c.what_it_is, c.health, c.most_at_risk, c.limits, c.honest_limits])), dir);
@@ -625,7 +639,7 @@ t("soil tests at old uranium mines show for the ZIP codes beside them, with the 
 });
 
 t("Texas and Louisiana reports get none of New Mexico's parts", () => {
-  const rep = buildReport({ ...bundle, state: "TX" }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
+  const rep = buildReport({ ...bundle, state: "TX", local: locals.TX }, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 });
   assert.equal(rep.oilGas, null);
   assert.equal(rep.mines.length + rep.fires.length + rep.lands.length, 0);
   assert.equal(rep.chapter, null);
@@ -702,7 +716,7 @@ t("no violation wording in either language says fixed, and dates read naturally"
 });
 
 t("in every state's real data, the lines keep every violation, and every quarter up to the newest shows as current", () => {
-  for (const st of ["TX", "LA", "NM"]) {
+  for (const st of STATES) {
     const f = `public/data/${st}/water-systems.json`;
     if (!existsSync(f)) { console.log(`   (no ${st} data here, so it was skipped)`); continue; }
     const rows = JSON.parse(readFileSync(f, "utf8")).rows as StateBundle["water"];
@@ -721,28 +735,28 @@ t("in every state's real data, the lines keep every violation, and every quarter
 });
 
 t("in every state's real data, no system with something to look at is left as a bare name, and every study reaches a ZIP code", () => {
-  const studies = JSON.parse(readFileSync("content/studies.json", "utf8")).rows as NonNullable<StateBundle["studies"]>;
-  for (const st of ["TX", "LA", "NM"]) {
+  for (const st of STATES) {
     const dir = `public/data/${st}`;
     if (!existsSync(`${dir}/water-systems.json`)) { console.log(`   (no ${st} data here, so it was skipped)`); continue; }
     const rows = (f: string) => (existsSync(`${dir}/${f}`) ? JSON.parse(readFileSync(`${dir}/${f}`, "utf8")).rows : []);
     const b: StateBundle = { ...bundle, state: st, zctas: rows("zcta.json"), water: rows("water-systems.json"), zctaWater: rows("zcta-water.json"), limits: rows("water-limits.json"), pfas: rows("pfas.json"), lands: rows("lands.json"),
-      wells: [], tri: [], superfund: [], dataCenters: [], hazards: [], flood: [], studies: studies.filter((x) => (x.state ?? "TX") === st) };
+      wells: [], tri: [], superfund: [], dataCenters: [], hazards: [], flood: [], local: locals[st], studies: locals[st].studies };
     const newest = newestQuarterEnd(b.water);
     const byId = new Map(b.water.map((w) => [w.pwsid, w]));
     const seen = new Set<string>(), named = new Set<string>(), reached = new Set<string>();
-    let most = 0;
+    let most = 0, nowhere = 0;
     for (const z of b.zctas) {
       const rep = buildReport(b, { kind: "zip", zip: z.zcta, lat: z.lat, lon: z.lon });
       rep.water.forEach((w) => seen.add(w.system.pwsid));
       most = Math.max(most, rep.water.length);
       for (const o of rep.waterOthers) { named.add(o.pwsid); assert.ok(!needsLook(byId.get(o.pwsid)!, newest), `${z.zcta} only names ${o.pwsid}`); }
-      rep.unplaced.forEach((u) => { named.add(u.pwsid); });
+      [...rep.unplaced, ...rep.nowhere].forEach((u) => { named.add(u.pwsid); });
+      nowhere = rep.nowhere.length;
       rep.studies.forEach((x) => reached.add(x.id));
     }
     const lost = b.water.filter((w) => w.population > 0 && !seen.has(w.pwsid) && !named.has(w.pwsid)).map((w) => w.pwsid);
     const flagged = b.water.filter((w) => !seen.has(w.pwsid) && named.has(w.pwsid) && needsLook(w, newest));
-    console.log(`   ${st}: at most ${most} systems in one report; ${flagged.length} with something to look at are in no ZIP code, so they're named by county with their record (${flagged.reduce((a, w) => a + w.population, 0).toLocaleString("en-US")} people)`);
+    console.log(`   ${st}: at most ${most} systems in one report; ${flagged.length} with something to look at are in no ZIP code, so they're named by county with their record (${flagged.reduce((a, w) => a + w.population, 0).toLocaleString("en-US")} people); ${nowhere} named on every report`);
     assert.deepEqual(lost, [], `${st}: systems no report names`);
     assert.deepEqual(b.studies!.filter((x) => !reached.has(x.id)).map((x) => x.id), [], `${st}: studies no ZIP code shows`);
   }
@@ -764,12 +778,59 @@ t("EPA's E. coli code under the coliform rule counts as E. coli, the most urgent
   assert.ok(pickActions(rep)[0].key.startsWith("act_germs_ecoli"));
 });
 
+t("lines that would read the same are one line that says how many times, and no violation leaves the count", () => {
+  const same = (rule: string, year = 2024): Violation => ({ contaminant: "Groundwater rule (treatment/source problems)", rule, begin: `${year}-05-03`, end: `${year}-06-20`, returned_to_compliance: true, status: "Archived" });
+  const ls = violationLines([same("a"), same("b"), same("a"), same("a", 2023)], "2026-06-30");
+  assert.deepEqual(ls.map((l) => [l.begin, l.count, l.same]), [["2024-05-03", 3, 3], ["2023-05-03", 1, 1]]);
+  // One that EPA marks resolved reads differently, so it stays apart.
+  assert.equal(violationLines([same("a"), { ...same("b"), status: "Resolved" }], "2026-06-30").length, 2);
+});
+
+t("a state's notes, map places and own numbers show only where they belong", () => {
+  const zip = { kind: "zip" as const, zip: "76537", lat: 30.82, lon: -97.6 };
+  const w = { title: "Within {mi} miles", item: "{name}, {miles} miles", note: "n", source: "s" };
+  const f = { zero: "none", one: "one", many: "{n}", source: "s" };
+  const b: StateBundle = {
+    ...bundle, state: "TX",
+    local: { ...locals.TX, notes: [{ section: "water", en: "all", es: "todos" }, { section: "water", counties: ["Williamson"], en: "here", es: "aquí" }, { section: "nearby", zips: ["76537"], en: "zip", es: "zip" }, { section: "nearby", counties: ["Ottawa"], en: "no", es: "no" }] },
+    sites: [{ key: "piles", section: "nearby", miles: 3, en: w, es: w, sites: [{ name: "near", lat: 30.83, lon: -97.6 }, { name: "wide", lat: 30.88, lon: -97.6, r: 2 }, { name: "far", lat: 31.5, lon: -97.6 }] }],
+    facts: [{ key: "a", section: "nearby", en: f, es: f, zips: { "76537": 0 } }, { key: "b", section: "nearby", en: f, es: f, zips: { "78626": 4 } }],
+  };
+  const rep = buildReport(b, zip);
+  assert.deepEqual(rep.notes.map((x) => x.en), ["all", "here", "zip"]);
+  assert.deepEqual(rep.sites[0].near.map((x) => x.name), ["near", "wide"]);
+  assert.deepEqual(rep.facts.map((x) => [x.key, x.n]), [["a", 0]]);
+});
+
+t("a statistical area keeps its kind, so it is never called a reservation", () => {
+  const b: StateBundle = { ...bundle, state: "TX", lands: [{ zcta: "76537", lands: [{ name: "Some Nation", share: 0.9, kind: "statistical area" }] }] };
+  assert.deepEqual(buildReport(b, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 }).lands, [{ name: "Some Nation", kind: "statistical area" }]);
+  assert.match(translate("en", "land_zip_stat", { names: "x" }), /isn't a reservation boundary/);
+  assert.match(translate("es", "land_zip_stat", { names: "x" }), /No es el límite de una reservación/);
+});
+
+t("every state and territory has a name and a Census number, and the wording about where a file comes from names no state", () => {
+  const us = JSON.parse(readFileSync("content/us.json", "utf8"));
+  assert.equal(Object.keys(us).length, 56);
+  for (const s of Object.keys(us)) {
+    assert.equal(stateFromFips(us[s].fips), s);
+    assert.ok(stateName(s, "en") && stateName(s, "es"));
+  }
+  assert.equal(translate("en", "save_done", {}, "DC").slice(0, 24), "The District of Columbia");
+  assert.match(translate("es", "loading", {}, "DC"), /datos del Distrito/);
+  assert.equal(joinList("en", ["factories", "oil and gas", "data centers"]), "factories, oil and gas, and data centers");
+  // The shared wording names no state's agency: those are in content/states/XX.
+  const shared = readFileSync("src/lib/i18n.ts", "utf8").split("const dicts")[0].replace(/^\/\/.*$/gm, "").replace(/^  (who_community|water_intro_community|overseer_nnepa|land_pin_chapter|land_\w+_home):.*$/gm, "");
+  assert.doesNotMatch(shared, /Texas|TCEQ|Louisiana|Luisiana|New Mexico|Nuevo México|LDEQ|AgriLife/);
+});
+
 async function asyncTests() {
   // A layer that fails is retried on the next load, and odd rows are tidied.
   const real = globalThis.fetch;
   let failWater = true;
   globalThis.fetch = (async (u: string) => {
     const f = String(u).split("/").pop()!;
+    if (f === "ZZ.json") return new Response(JSON.stringify({ state: "ZZ", words: { en: {}, es: {} }, links: {}, notes: [], layers: [], cards: [], studies: [] }));
     if (f === "water-systems.json" && failWater) return new Response("", { status: 503 });
     if (f === "water-systems.json") return new Response(JSON.stringify({ rows: [{ pwsid: "TXZ", population: "12", violations_5y: [{ contaminant: 7, begin: "2025-01-01", end: "open", returned_to_compliance: false }, { begin: 5 }] }] }));
     if (f === "zcta.json") return new Response(JSON.stringify({ rows: [{ zcta: 1234, lat: 30, lon: -97 }, { zcta: "x" }] }));

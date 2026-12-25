@@ -2,7 +2,18 @@
 // made-up sample data, and the main files must have the fields the site reads.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
+const { offered, names, zip3, except } = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8"));
 const problems = [];
+/** What every state's report is made of. */
+const CORE = ["zcta.json", "zcta-shapes.json", "counties.json", "towns.json", "water-systems.json", "zcta-water.json", "water-boundaries.json", "wells-grid.json", "facilities.json", "zcta-hazards.json", "water-limits.json", "pfas.json", "flood-claims.json"];
+const notes = [];
+const TERRITORIES = ["AS", "GU", "MP", "PR", "VI"];
+/** Files a place can honestly have nothing in: a small territory with no tested wells or no flood claims, or any state whose
+ * file says why in meta.none. The water-limits list can be empty in a wet year. */
+const mayBeEmpty = (p, name, j) =>
+  name === "water-limits.json" ||
+  (["wells-grid.json", "flood-claims.json", "pfas.json", "lands.json", "oil-gas.json"].includes(name) &&
+    (TERRITORIES.some((t) => p.split(/[\\/]/).includes(t)) || (typeof j?.meta?.none === "string" && j.meta.none.length > 0)));
 function walk(d) {
   for (const f of readdirSync(d)) {
     const p = join(d, f);
@@ -35,8 +46,7 @@ function check(p) {
   }[name];
   if (need) {
     const rows = j?.rows;
-    // The water-limits list can honestly be empty in a wet year.
-    if (!Array.isArray(rows) || (rows.length === 0 && name !== "water-limits.json")) problems.push(`${p}: no rows`);
+    if (!Array.isArray(rows) || (rows.length === 0 && !mayBeEmpty(p, name, j))) problems.push(`${p}: no rows`);
     else {
       const bad = rows.filter((r) => need.some((k) => r?.[k] === undefined || r?.[k] === null)).length;
       if (bad) problems.push(`${p}: ${bad} rows missing one of ${need.join(", ")}`);
@@ -47,11 +57,30 @@ walk("public/data");
 
 // Cross-file checks: names that must match between files, and text fields the
 // site calls text methods on.
-// Every state this build offers needs its data.
-for (const st of (process.env.NEXT_PUBLIC_STATES ?? "TX,LA,NM").toUpperCase().split(",").map((x) => x.trim()))
+// Every state this build offers needs its data, and only those are looked at below.
+for (const st of offered) {
   if (!existsSync(join("public/data", st, "zcta.json"))) problems.push(`public/data/${st}: no data for a state this build offers`);
-for (const st of readdirSync("public/data").filter((d) => /^[A-Z]{2}$/.test(d))) checkState(st);
+  else {
+    for (const f of CORE) if (!existsSync(join("public/data", st, f)) && !(f === "water-boundaries.json" && (TERRITORIES.includes(st) || existsSync(join("public/data", st, "water-boundaries.geojson"))))) problems.push(`public/data/${st}/${f}: missing`);
+    checkState(st);
+  }
+  checkWords(st);
+}
+/** A state is ready when its cards give its own steps. A shared card that names Texas would send people to the wrong office. */
+function checkWords(st) {
+  if (st === "TX") return;
+  const { cards } = JSON.parse(readFileSync(`public/data/cards/all.${st}.en.json`, "utf8"));
+  const es = JSON.parse(readFileSync(`public/data/cards/all.${st}.es.json`, "utf8")).cards;
+  const texan = cards.filter((c) => c.local_for === "TX").map((c) => c.id);
+  if (texan.length) problems.push(`content/cards-${st}: no ${names[st].en} steps yet for ${texan.join(", ")}`);
+  const english = es.filter((c) => c.english).map((c) => c.id);
+  if (english.length) problems.push(`content/cards-${st}/es: no Spanish for ${english.join(", ")}`);
+  const w = JSON.parse(readFileSync(`content/states/${st}/words.json`, "utf8")).en;
+  const general = ["water_tests_link", "boil_notices_note", "act_well_test", "act_lead_paint", "act_tri", "moving_flood"].filter((k) => !w[k]);
+  if (general.length) notes.push(`${st} uses the general wording for ${general.join(", ")}`);
+}
 function checkState(st) {
+const must = JSON.parse(readFileSync(`content/states/${st}/state.json`, "utf8")).must_have ?? {};
 const read = (f) => {
   try {
     return JSON.parse(readFileSync(join("public/data", st, f), "utf8"));
@@ -61,6 +90,18 @@ const read = (f) => {
 };
 const zcta = read("zcta.json");
 const zips = new Set((zcta?.rows ?? []).map((r) => String(r.zcta)));
+// A ZIP code on the line can be in two states' files. Then it opens the one it's mapped to.
+const inFile = (s, z) => existsSync(join("public/data", s, "zcta.json")) && JSON.parse(readFileSync(join("public/data", s, "zcta.json"), "utf8")).rows.some((r) => String(r.zcta) === z);
+const elsewhere = [...zips].filter((z) => {
+  const s = except[z] ?? zip3[z.slice(0, 3)];
+  return s !== st && !(s && inFile(s, z));
+});
+if (elsewhere.length) problems.push(`${st}: typing ${elsewhere.length} of its ZIP codes would open another state or none (${elsewhere.slice(0, 8).join(", ")}): fix zip3 or add them to zips in content/states/${st}/state.json`);
+// Two counties with one name (Baltimore the city and Baltimore the county) would share each other's systems.
+const plain = (c) => String(c ?? "").toLowerCase().replace(/\s+county$/, "").trim();
+const fipsOf = new Map();
+for (const r of zcta?.rows ?? []) fipsOf.set(plain(r.county_name), new Set([...(fipsOf.get(plain(r.county_name)) ?? []), r.county_fips]));
+for (const [c, f] of fipsOf) if (f.size > 1) problems.push(`${st}/zcta.json: ${f.size} counties are called "${c}" (${[...f].join(", ")}): give each its full name`);
 const shapes = read("zcta-shapes.json");
 if (shapes && zips.size) {
   const geoms = shapes.type === "Topology" ? (shapes.objects?.zcta?.geometries ?? []) : (shapes.features ?? []);
@@ -71,14 +112,14 @@ const systems = new Set((read("water-systems.json")?.rows ?? []).map((r) => r.pw
 for (const r of read("water-systems.json")?.rows ?? []) {
   for (const v of r.violations_5y ?? []) if (typeof v.contaminant !== "string") { problems.push(`${st}/water-systems.json: ${r.pwsid} has a violation with no contaminant name`); break; }
 }
-// Systems on tribal land that EPA numbers without the state's letters (pipeline/tribal_systems.csv). A data refresh must not lose them.
-for (const id of { TX: ["061620001", "061870043", "061870124"], LA: ["061800001"] }[st] ?? []) {
+// Systems on tribal land that EPA numbers without the state's letters (must_have in the state's file). A data refresh must not lose them.
+for (const id of must.tribal ?? []) {
   const row = (read("water-systems.json")?.rows ?? []).find((r) => r.pwsid === id);
   if (!row) problems.push(`${st}/water-systems.json: tribal system ${id} is missing`);
   if (!(read("zcta-water.json")?.rows ?? []).some((r) => r.systems.some((s) => s.pwsid === id && s.match === "community" && s.places?.length))) problems.push(`${st}/zcta-water.json: tribal system ${id} isn't tied to a ZIP code`);
 }
-// Cities whose own system EPA's service map leaves out (pipeline/add_by_town.py ties them to their ZIP code by name).
-for (const [id, zip] of { TX: [["TX0200832", "77583"], ["TX0710163", "79821"], ["TX1050187", "78620"]], LA: [["LA1033030", "70791"], ["LA1055193", "70518"], ["LA1055035", "70592"]] }[st] ?? []) {
+// Cities whose own system EPA's service map leaves out, tied to their ZIP code by name.
+for (const [id, zip] of must.towns ?? []) {
   const links = (read("zcta-water.json")?.rows ?? []).filter((r) => r.systems.some((s) => s.pwsid === id));
   if (!links.length) problems.push(`${st}/zcta-water.json: ${id} isn't tied to a ZIP code (it was ${zip})`);
 }
@@ -97,21 +138,42 @@ if (fac) {
   const noPlace = ["tri", "superfund", "data_centers"].flatMap((k) => (fac[k] ?? []).filter((x) => !Number.isFinite(x?.lat) || !Number.isFinite(x?.lon)));
   if (noPlace.length) problems.push(`${st}/facilities.json: ${noPlace.length} places without a location`);
 }
-// New Mexico's own files.
-if (st === "NM") {
-  for (const f of ["fires.json", "lands-shapes.json", "oil-gas-points.json"]) if (!read(f)) problems.push(`NM/${f}: missing or not JSON`);
-  const mines = fac?.uranium_mines;
-  if (!Array.isArray(mines) || !mines.length) problems.push("NM/facilities.json: no uranium_mines");
-  else if (mines.some((m) => !Number.isFinite(m?.lat) || !Number.isFinite(m?.lon))) problems.push("NM/facilities.json: a uranium mine without a location");
-  const pts = read("oil-gas-points.json");
-  if (pts && (pts.lat?.length !== pts.lon?.length || pts.lat?.some((x, i) => i && x < pts.lat[i - 1]))) problems.push("NM/oil-gas-points.json: lat and lon don't pair up, or aren't sorted by lat");
-  const fr = read("fires.json");
-  const known = new Set((fr?.fires ?? []).map((f) => f.id));
-  if ((fr?.rows ?? []).some((r) => r.fires.some((i) => !known.has(i)))) problems.push("NM/fires.json: a ZIP lists a fire that isn't there");
-  const tribal = [...systems].filter((p) => !p.startsWith("NM")).length;
-  if (systems.size && !tribal) problems.push("NM/water-systems.json: no systems on tribal land (numbers starting 0635, NN35 or 0935)");
-  const phones = (read("water-systems.json")?.rows ?? []).filter((r) => r.phone && r.population <= 500).length;
-  if (phones) problems.push(`NM/water-systems.json: ${phones} systems of 500 people or fewer show a phone`);
+// Files only some states have. A refresh must not lose one the state counts on.
+for (const f of must.files ?? []) if (!read(f)) problems.push(`${st}/${f}: missing or not JSON`);
+if (must.mines && !fac?.uranium_mines?.length) problems.push(`${st}/facilities.json: no uranium_mines`);
+if ((fac?.uranium_mines ?? []).some((m) => !Number.isFinite(m?.lat) || !Number.isFinite(m?.lon))) problems.push(`${st}/facilities.json: a uranium mine without a location`);
+const pts = read("oil-gas-points.json");
+if (pts && (pts.lat?.length !== pts.lon?.length || pts.lat?.some((x, i) => i && x < pts.lat[i - 1]))) problems.push(`${st}/oil-gas-points.json: lat and lon don't pair up, or aren't sorted by lat`);
+const fr = read("fires.json");
+const known = new Set((fr?.fires ?? []).map((f) => f.id));
+if ((fr?.rows ?? []).some((r) => r.fires.some((i) => !known.has(i)))) problems.push(`${st}/fires.json: a ZIP lists a fire that isn't there`);
+const kinds = new Set((read("lands.json")?.rows ?? []).flatMap((r) => r.lands.map((l) => l.kind ?? "land")));
+for (const k of kinds) if (!["land", "trust land", "statistical area", "native village area", "home land"].includes(k)) problems.push(`${st}/lands.json: the app has no wording for the kind "${k}"`);
+// The phone of a system this small is often its owner's. Texas's and Louisiana's files still hold them, and the app leaves them out.
+const phones = ["TX", "LA"].includes(st) ? 0 : (read("water-systems.json")?.rows ?? []).filter((r) => r.phone && r.population <= 500).length;
+if (phones) problems.push(`${st}/water-systems.json: ${phones} systems of 500 people or fewer show a phone`);
+// Every system that serves people is in a ZIP code's list, or has a county to be named under, or is named on every report.
+const placed = new Set(zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)));
+const lost = (read("water-systems.json")?.rows ?? []).filter((r) => r.population > 0 && !placed.has(r.pwsid) && r.counties_served?.length && !r.counties_served.some((c) => fipsOf.has(plain(c))));
+if (lost.length) problems.push(`${st}/water-systems.json: ${lost.length} systems are in no ZIP code and their county has none by that name, so no report names them (${lost.slice(0, 5).map((r) => `${r.pwsid} ${r.counties_served[0]}`).join(", ")})`);
+const nowhere = (read("water-systems.json")?.rows ?? []).filter((r) => r.population > 0 && !placed.has(r.pwsid) && !r.counties_served?.length && !["TX", "LA"].includes(st) && !r.pwsid.startsWith("NN"));
+if (nowhere.length) notes.push(`${st}: ${nowhere.length} systems have no ZIP code and no county, so every report in the state names them (${nowhere.slice(0, 5).map((r) => r.pwsid).join(", ")})`);
+if (nowhere.length > 25) problems.push(`${st}/water-systems.json: ${nowhere.length} systems with no ZIP code and no county is too many to name on every report`);
+// The state's own places and numbers.
+const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving"];
+for (const g of read("local-sites.json")?.groups ?? []) {
+  if (!g.key || !SECTIONS.includes(g.section) || !(g.miles > 0)) problems.push(`${st}/local-sites.json: ${g.key ?? "a group"} needs a key, a section and miles`);
+  for (const l of ["en", "es"]) for (const k of ["title", "item", "note", "source"]) if (!g[l]?.[k]) problems.push(`${st}/local-sites.json: ${g.key} has no ${l} ${k}`);
+  if (!g.sites?.length || g.sites.some((x) => !Number.isFinite(x?.lat) || !Number.isFinite(x?.lon))) problems.push(`${st}/local-sites.json: ${g.key} has no places, or one without a location`);
+}
+for (const f of read("local-facts.json")?.facts ?? []) {
+  if (!f.key || !SECTIONS.includes(f.section)) problems.push(`${st}/local-facts.json: ${f.key ?? "a fact"} needs a key and a section`);
+  for (const l of ["en", "es"]) for (const k of ["one", "many", "source"]) if (!f[l]?.[k]) problems.push(`${st}/local-facts.json: ${f.key} has no ${l} ${k}`);
+  if (!Object.keys(f.zips ?? {}).length || Object.keys(f.zips).some((z) => !zips.has(z))) problems.push(`${st}/local-facts.json: ${f.key} has no ZIP codes, or one that isn't in zcta.json`);
+}
+if (read("water-grades.json")) {
+  const w = JSON.parse(readFileSync(`content/states/${st}/words.json`, "utf8")).en;
+  for (const k of ["who_ldh", "water_grade", "water_grade_score", "water_grade_note"]) if (!w[k]) problems.push(`content/states/${st}/words.json: water-grades.json needs the line ${k}`);
 }
 for (const g of read("water-grades.json")?.rows ?? []) {
   if (typeof g?.pwsid !== "string" || !/^[A-F]$/.test(g?.grade ?? "")) { problems.push(`${st}/water-grades.json: a row without a system id or an A–F grade`); break; }
@@ -121,4 +183,5 @@ if (problems.length) {
   console.error("Not shipping:\n" + problems.join("\n"));
   process.exit(1);
 }
-console.log("public/data looks ready to ship.");
+for (const n of notes) console.log(`note: ${n}`);
+console.log(`public/data looks ready to ship: ${offered.join(", ")}`);

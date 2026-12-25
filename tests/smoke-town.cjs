@@ -1,3 +1,4 @@
+// Optional page check: a state, a county, a town, then its report. Run like tests/smoke.cjs.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 (async () => {
@@ -16,6 +17,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   });
   const w = dom.window, d = w.document;
   await wait(3500);
+  d.querySelector('input[name="gt-state"][value="TX"]')?.click(); await wait(2000);
   const c = d.getElementById("gt-county");
   console.log("county select:", !!c, c && c.options.length);
   const setSel = (el, v) => { Object.getOwnPropertyDescriptor(w.HTMLSelectElement.prototype, "value").set.call(el, v); el.dispatchEvent(new w.Event("change", { bubbles: true })); };

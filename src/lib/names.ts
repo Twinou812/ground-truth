@@ -12,8 +12,17 @@ const SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR", "DE", "DEL",
 const ENGLISH_SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR"]);
 const SPANISH_START = new Set(["DE", "DEL", "LA", "LAS", "LOS", "EL"]);
 
-export function niceName(raw: string): string {
-  if (!raw || /[a-z]/.test(raw)) return raw; // already mixed case
+/** EPA files some names back to front: "WILDERNESS THE", "ROY (VILLAGE OF)", "HURLEY, TOWN OF". Put them the way people say them. */
+function rightWayRound(raw: string) {
+  const the = /^(.+?),? \(?THE\)?$/.exec(raw);
+  if (the) return `THE ${the[1]}`;
+  const of = /^(.+?),? \(?((?:CITY|TOWN|VILLAGE|TOWNSHIP|BOROUGH) OF)\)?$/.exec(raw);
+  return of ? `${of[2]} ${of[1]}` : raw;
+}
+
+export function niceName(name: string): string {
+  if (!name || /[a-z]/.test(name)) return name; // already mixed case
+  const raw = rightWayRound(name.trim());
   let prev = "";
   return raw
     .split(/(\s+|-|\/)/)

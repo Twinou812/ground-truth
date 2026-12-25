@@ -1,4 +1,5 @@
 "use client";
+import { stateName } from "@/lib/states";
 import type { ScienceCard as Card } from "@/lib/types";
 import { CertaintyBadge } from "./Certainty";
 import { useLang } from "./LangProvider";
@@ -50,7 +51,7 @@ export function ScienceCardView({
       {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{card.name}</h1>}
       {card.local_for && card.local_for !== st && (
         <p lang={ui} className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
-          {t(card.local_for === "NM" ? "card_nm_steps" : "card_texas_steps")}
+          {t("card_other_steps", { from: stateName(card.local_for, lang) })}
         </p>
       )}
       <section>

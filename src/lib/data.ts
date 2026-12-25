@@ -1,7 +1,9 @@
 // Loads one state's data files from this same website. The browser downloads the
 // whole state at once, and every science card for the reader's language, so the
-// files it asks for are the same whatever place is looked up. The web host sees
-// the visitor's internet address, as for any website, but not the place.
+// files it asks for are the same whatever place in that state is looked up. The web
+// host sees the visitor's internet address and which state, but not the place.
+// Nothing here is kept on the device: saved.ts does that, only when someone asks.
+import { addWords } from "./i18n";
 import type {
   DataCenter,
   Meta,
@@ -23,6 +25,9 @@ import type {
   UraniumMine,
   Fire,
   ZctaLands,
+  StateLocal,
+  LocalSiteGroup,
+  LocalFact,
 } from "./types";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature as topoFeature } from "topojson-client";
@@ -88,6 +93,12 @@ async function fetchState(state: string): Promise<StateBundle> {
   const base = `/data/${state}`;
   const empty = { rows: [] };
   const missing: string[] = [];
+  const localWait = getLayer<StateLocal | null>(`/data/local/${state}.json`, "local", missing, null).then((l) => {
+    if (!l) return null;
+    const ok: StateLocal = { ...l, state, links: l.links ?? {}, notes: list(l.notes), layers: list(l.layers), cards: list(l.cards), extra_cards: list(l.extra_cards), studies: list(l.studies) };
+    if (l.words?.en && l.words.es) addWords(state, l.words);
+    return ok;
+  });
   const [zcta, water, zctaWater, wells, facilities, hazards, limits, pfas, flood] = await Promise.all([
     getJson<Rows<Zcta>>(`${base}/zcta.json`),
     getLayer<Rows<WaterSystem>>(`${base}/water-systems.json`, "water", missing, empty),
@@ -104,16 +115,18 @@ async function fetchState(state: string): Promise<StateBundle> {
     getLayer<Rows<PfasResult>>(`${base}/pfas.json`, "pfas", missing, empty),
     getLayer<Rows<FloodClaims>>(`${base}/flood-claims.json`, "flood", missing, empty),
   ]);
-  // Studies for every state are in one small file; keep this state's.
-  const studies = await getJson<{ rows?: Study[] }>(`/data/studies.json`).catch(() => ({ rows: [] as Study[] }));
-  // Only Louisiana grades its water systems; a missing grades file just means no grades shown.
-  const grades = state === "LA" ? await getJson<Rows<WaterGrade>>(`${base}/water-grades.json`).catch(() => empty as Rows<WaterGrade>) : (empty as Rows<WaterGrade>);
-  // New Mexico's own layers. A missing one is named, so the report never shows a false "none".
-  const nm = state === "NM";
-  const [fires, oilGas, lands] = await Promise.all([
-    nm ? getLayer<{ meta?: Meta; fires: Fire[]; rows: { zcta: string; fires: number[] }[] }>(`${base}/fires.json`, "fires", missing, { fires: [], rows: [] }) : { fires: [] as Fire[], rows: [] as { zcta: string; fires: number[] }[], meta: undefined },
-    nm ? getLayer<Rows<{ zcta: string; wells: number }>>(`${base}/oil-gas.json`, "oilgas", missing, empty) : (empty as Rows<{ zcta: string; wells: number }>),
-    nm ? getOptional<Rows<ZctaLands>>(`${base}/lands.json`, empty) : (empty as Rows<ZctaLands>),
+  // What this state has of its own: wording, links, notes, studies, and which of the files below exist. Without it the
+  // report still works, in the wording every state shares, and says a part didn't load.
+  const local = await localWait;
+  const has = (layer: string) => !!local?.layers.includes(layer);
+  const layer = <T,>(name: string, file: string, fallback: T) => (has(name) ? getLayer<T>(`${base}/${file}`, name, missing, fallback) : Promise.resolve(undefined));
+  const [grades, fires, oilGas, lands, sites, facts] = await Promise.all([
+    layer<Rows<WaterGrade>>("grades", "water-grades.json", empty),
+    layer<{ meta?: Meta; fires: Fire[]; rows: { zcta: string; fires: number[] }[] }>("fires", "fires.json", { fires: [], rows: [] }),
+    layer<Rows<{ zcta: string; wells: number }>>("oilgas", "oil-gas.json", empty),
+    layer<Rows<ZctaLands>>("lands", "lands.json", empty),
+    layer<{ meta?: Meta; groups?: LocalSiteGroup[] }>("sites", "local-sites.json", {}),
+    layer<{ meta?: Meta; facts?: LocalFact[] }>("facts", "local-facts.json", {}),
   ]);
   const meta: Record<string, Meta> = {
     zcta: zcta.meta ?? {},
@@ -125,7 +138,12 @@ async function fetchState(state: string): Promise<StateBundle> {
     limits: limits.meta ?? {},
     pfas: pfas.meta ?? {},
     flood: flood.meta ?? {},
-    ...(nm ? { fires: fires.meta ?? {}, oilGas: oilGas.meta ?? {}, lands: lands.meta ?? {} } : {}),
+    ...(grades?.meta ? { grades: grades.meta } : {}),
+    ...(fires ? { fires: fires.meta ?? {} } : {}),
+    ...(oilGas ? { oilGas: oilGas.meta ?? {} } : {}),
+    ...(lands ? { lands: lands.meta ?? {} } : {}),
+    ...(sites ? { sites: sites.meta ?? {} } : {}),
+    ...(facts ? { facts: facts.meta ?? {} } : {}),
   };
   // Tidy the rows so one odd value can't break the page: ZIPs as text, numbers
   // that are really numbers, lists that are really lists, places with a location.
@@ -160,17 +178,20 @@ async function fetchState(state: string): Promise<StateBundle> {
   }));
   return {
     state,
-    studies: list<Study>(studies.rows).filter(
+    local: local ?? undefined,
+    studies: list<Study>(local?.studies).filter(
       (s) => s?.state === state && typeof s.url === "string" && /^https:\/\//.test(s.url) && list<Study["places"][number]>(s.places).some(hasPlace) && !!s.en && !!s.es,
     ),
-    grades: list<WaterGrade>(grades.rows).filter((g) => typeof g?.pwsid === "string" && typeof g?.grade === "string" && /^[A-F]$/.test(g.grade)),
+    grades: list<WaterGrade>(grades?.rows).filter((g) => typeof g?.pwsid === "string" && typeof g?.grade === "string" && /^[A-F]$/.test(g.grade)),
     mines: list<UraniumMine>(facilities.uranium_mines).filter(hasPlace),
-    fires: {
+    fires: fires && {
       fires: list<Fire>(fires.fires).filter((f) => typeof f?.name === "string" && num(f?.year) !== null).map((f) => ({ ...f, rings: list<[number, number][]>(f.rings) })),
       byZip: list<{ zcta: string; fires: number[] }>(fires.rows).map((r) => ({ zcta: String(r.zcta), fires: list<number>(r.fires) })),
     },
-    oilGas: list<{ zcta: string; wells: number }>(oilGas.rows).filter((r) => num(r?.wells) !== null).map((r) => ({ ...r, zcta: String(r.zcta) })),
-    lands: list<ZctaLands>(lands.rows).map((r) => ({ zcta: String(r.zcta), lands: list<ZctaLands["lands"][number]>(r.lands).filter((l) => typeof l?.name === "string") })),
+    oilGas: oilGas && list<{ zcta: string; wells: number }>(oilGas.rows).filter((r) => num(r?.wells) !== null).map((r) => ({ ...r, zcta: String(r.zcta) })),
+    lands: lands && list<ZctaLands>(lands.rows).map((r) => ({ zcta: String(r.zcta), lands: list<ZctaLands["lands"][number]>(r.lands).filter((l) => typeof l?.name === "string") })),
+    sites: list<LocalSiteGroup>(sites?.groups).map((g) => ({ ...g, sites: list<LocalSiteGroup["sites"][number]>(g.sites).filter(hasPlace) })),
+    facts: list<LocalFact>(facts?.facts).filter((f) => !!f?.zips && !!f.en && !!f.es),
     zctas,
     water: waterRows,
     zctaWater: zw,
@@ -240,10 +261,11 @@ export function loadZctaShapes(state: string) {
 export type LandShapes = { land: FeatureCollection<Geometry, { name: string }> | null; chapter: FeatureCollection<Geometry, { cid: string; name: string }> | null };
 const landShapes = new Map<string, Promise<LandShapes | null>>();
 
-/** Tribal land and Navajo Nation chapter outlines (New Mexico). Only loaded when someone drops a pin. */
-export function loadLandShapes(state: string): Promise<LandShapes | null> {
-  if (state.toUpperCase() !== "NM") return Promise.resolve(null);
-  const path = `/data/NM/lands-shapes.json`;
+/** Tribal land outlines, and Navajo Nation chapters where there are any. Only loaded when someone drops a pin, and only for a
+ * state that has the file. */
+export function loadLandShapes(b: StateBundle): Promise<LandShapes | null> {
+  if (!b.local?.layers.includes("land_shapes")) return Promise.resolve(null);
+  const path = `/data/${b.local.state}/lands-shapes.json`;
   return cacheUnlessFailed(
     landShapes,
     path,
@@ -258,10 +280,10 @@ export function loadLandShapes(state: string): Promise<LandShapes | null> {
 export type OilGasPoints = { lat: number[]; lon: number[] };
 const oilGasPoints = new Map<string, Promise<OilGasPoints | null>>();
 
-/** Active oil and gas well spots (New Mexico), degrees x 10,000, sorted by latitude. Only loaded when someone drops a pin. */
-export function loadOilGasPoints(state: string): Promise<OilGasPoints | null> {
-  if (state.toUpperCase() !== "NM") return Promise.resolve(null);
-  const path = `/data/NM/oil-gas-points.json`;
+/** Active oil and gas well spots, degrees x 10,000, sorted by latitude. Only loaded when someone drops a pin. */
+export function loadOilGasPoints(b: StateBundle): Promise<OilGasPoints | null> {
+  if (!b.local?.layers.includes("oilgas_points")) return Promise.resolve(null);
+  const path = `/data/${b.local.state}/oil-gas-points.json`;
   return cacheUnlessFailed(
     oilGasPoints,
     path,
@@ -293,11 +315,10 @@ export function loadCounties(state: string) {
 type CardSet = Map<string, { card: ScienceCard; english: boolean }>;
 const cardSets = new Map<string, Promise<CardSet>>();
 
-/** Every science card in one language, in one file (made at build time by
- * scripts/bundle-cards.mjs). Spanish falls back to English card by card. */
-export function loadAllCards(lang: "en" | "es", state = "TX") {
-  // Other states' cards are the same science with that state's own local steps and phone numbers.
-  const file = state === "TX" ? `all.${lang}.json` : `all.${state}.${lang}.json`;
+/** Every science card in one language, in one file (made at build time by scripts/bundle-cards.mjs): the same science in
+ * every state, with this state's own steps and phone numbers. Spanish falls back to English card by card. */
+export function loadAllCards(lang: "en" | "es", state: string) {
+  const file = `all.${state}.${lang}.json`;
   return cacheUnlessFailed(cardSets, file, async () => {
     const rows = await getJson<{ cards: (ScienceCard & { english?: boolean })[] }>(`/data/cards/${file}`);
     const m: CardSet = new Map();
@@ -307,8 +328,18 @@ export function loadAllCards(lang: "en" | "es", state = "TX") {
 }
 
 /** Loads a science card in the reader's language, falling back to English. */
-export async function loadCard(id: string, lang: "en" | "es" = "en", state = "TX") {
+export async function loadCard(id: string, lang: "en" | "es", state: string) {
   const set = await loadAllCards(lang, state).catch(() => null);
   const hit = set?.get(id);
   return hit ? { card: hit.card as ScienceCard | null, english: hit.english } : { card: null as ScienceCard | null, english: false };
+}
+
+type StateOutlines = FeatureCollection<Geometry, { name: string }>;
+let usStates: Promise<StateOutlines | null> | null = null;
+
+/** Every state's and territory's outline, only for "Use where I am" before a state is picked. */
+export function loadUsStates() {
+  usStates ??= getJson<unknown>("/data/us-states.json").then((raw) => asFeatures<{ name: string }>(raw, "states"));
+  usStates.catch(() => (usStates = null));
+  return usStates;
 }

@@ -24,6 +24,8 @@ export interface VioLine {
   resolved: boolean;
   /** How many of EPA's violations the line stands for. */
   count: number;
+  /** How many lines would read exactly like this one, such as one rule broken in two ways in the same months. They are one line. */
+  same: number;
 }
 
 /** A violation EPA hasn't closed. */
@@ -96,7 +98,7 @@ export function violationLines(list: Violation[], newest: string | null, start?:
   const groups = new Map<string, { v: Violation; from: number; to: number }[]>();
   const one = (v: Violation, kind: "open" | "past"): VioLine => ({
     contaminant: v.contaminant, rule: v.rule, kind, begin: v.begin, end: kind === "open" ? null : v.end, quarters: 0, fromStart: false,
-    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1,
+    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1,
   });
   for (const v of list) {
     const m = isOpen(v) ? null : wholeMonths(v);
@@ -132,10 +134,28 @@ export function violationLines(list: Violation[], newest: string | null, start?:
     close();
   }
   const rank = { open: 0, now: 0, past: 1 };
-  return lines.sort((a, b) =>
+  return foldSame(lines).sort((a, b) =>
     rank[a.kind] - rank[b.kind] ||
     (a.kind === "past" ? 0 : urgency(a) - urgency(b) || Number(a.kind === "now") - Number(b.kind === "now")) ||
     (b.end ?? b.begin ?? "").localeCompare(a.end ?? a.begin ?? ""));
+}
+
+/** Lines that would read the same become one that says how many times EPA's file has it. The count of violations stays whole. */
+function foldSame(lines: VioLine[]) {
+  const out = new Map<string, VioLine>();
+  for (const l of lines) {
+    // What the reader sees: the name, the months, the run and whether it's marked resolved. Not the rule or the exact day.
+    const odd = l.end !== null && l.end < l.begin;
+    const k = [l.contaminant, l.kind, l.begin.slice(0, 7), odd ? "odd" : (l.end ?? "").slice(0, 7), l.quarters, l.fromStart, l.limit, l.kind === "past" && l.resolved].join("|");
+    const seen = out.get(k);
+    if (!seen) out.set(k, { ...l });
+    else {
+      seen.count += l.count;
+      seen.same += l.same;
+      if (l.begin < seen.begin) seen.begin = l.begin;
+    }
+  }
+  return [...out.values()];
 }
 
 const monthsOf = (day: string) => Number(day.slice(0, 4)) * 12 + Number(day.slice(5, 7)) - 1;

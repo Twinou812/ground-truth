@@ -1,5 +1,5 @@
 "use client";
-// A simple map of Texas drawn on the phone from a small outline file. No map
+// A simple map of one state drawn on the phone from a small outline file. No map
 // company is involved, so tapping the map tells no one where you looked.
 // It also works from a keyboard: arrow keys move the map under a crosshair,
 // + and − zoom, and Enter picks the spot under the crosshair.
@@ -7,7 +7,7 @@ import { geoConicConformal, geoContains, geoPath } from "d3-geo";
 import type { FeatureCollection, Geometry } from "geojson";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { loadCounties, loadTowns } from "@/lib/data";
-import { STATE_INFO } from "@/lib/states";
+import { stateInfo, type StateCode } from "@/lib/states";
 import type { Town } from "@/lib/types";
 import { useLang } from "./LangProvider";
 
@@ -17,17 +17,19 @@ const STEP = 40; // how far one arrow key press moves the map, in map units
 
 type Counties = FeatureCollection<Geometry, { fips: string; name: string }>;
 
-export function TexasMap({
+export function StateMap({
+  st,
   pin,
   onPick,
   focus,
 }: {
+  st: StateCode;
   pin: { lat: number; lon: number } | null;
   onPick: (lat: number, lon: number) => void;
   /** A town to show: the map moves there and marks it. */
   focus?: { lat: number; lon: number; name: string } | null;
 }) {
-  const { t, st } = useLang();
+  const { t } = useLang();
   const [counties, setCounties] = useState<Counties | null>(null);
   const [view, setView] = useState({ k: 1, x: 0, y: 0 });
   // A new state starts zoomed out.
@@ -48,7 +50,8 @@ export function TexasMap({
   }, [st]);
 
   const projection = useMemo(() => {
-    const p = geoConicConformal().parallels(STATE_INFO[st].parallels).rotate([STATE_INFO[st].rotate, 0]);
+    const p = geoConicConformal().parallels(stateInfo(st).parallels).rotate([stateInfo(st).rotate, 0]);
+    // Fitted in the drawing's own plane, so Alaska's islands on the far side of the 180th meridian don't widen it.
     if (counties) p.fitExtent([[12, 12], [W - 12, H - 12]], counties);
     return p;
   }, [counties, st]);

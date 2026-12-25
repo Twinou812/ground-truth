@@ -1,24 +1,37 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { STATES } from "./states";
 import type { ScienceCard } from "./types";
 
-const dir = path.join(process.cwd(), "public", "data", "cards");
-/** Cards only one state has (New Mexico's uranium and radon cards), with that state's own steps. */
-const only = STATES.includes("NM") ? { state: "NM", dir: path.join(process.cwd(), "content", "cards-NM"), ids: ["uranium", "radon"] } : null;
+const root = process.cwd();
+const dir = path.join(root, "public", "data", "cards");
+const cardFiles = (d: string) => (existsSync(d) ? readdirSync(d).filter((f) => f.endsWith(".json") && f !== "index.json" && !f.startsWith("all.")) : []);
+const read = (f: string) => JSON.parse(readFileSync(f, "utf8")) as ScienceCard;
 
-/** Reviewer notes are for us, not for the public pages. */
-function strip(c: ScienceCard): ScienceCard {
+/** Cards the shared set doesn't have, like radon: from the first state that has one, with that state's own steps. */
+function extras() {
+  const out = new Map<string, { state: string; dir: string }>();
+  const base = new Set(cardFiles(dir).map((f) => f.slice(0, -5)));
+  for (const state of STATES) {
+    const d = path.join(root, "content", `cards-${state}`);
+    for (const f of cardFiles(d)) if (!base.has(f.slice(0, -5)) && !out.has(f.slice(0, -5))) out.set(f.slice(0, -5), { state, dir: d });
+  }
+  return out;
+}
+
+/** Reviewer notes are for us, not for the public pages. The shared cards were written for Texas first, so one with a Texas
+ * agency in it says so, unless the reader is looking at a state (then CardPage gets that state's own card). */
+function ready(c: ScienceCard, from?: string): ScienceCard {
   const copy = { ...c };
   delete copy.reviewer_notes;
-  return copy;
+  const local_for = from ?? (/Texas|TCEQ|TWDB|AgriLife|ERCOT/.test(JSON.stringify(copy)) ? "TX" : undefined);
+  return local_for ? { ...copy, local_for } : copy;
 }
 
 export function allCards(): ScienceCard[] {
-  return readdirSync(dir)
-    .filter((f) => f.endsWith(".json") && f !== "index.json" && !f.startsWith("all."))
-    .map((f) => strip(JSON.parse(readFileSync(path.join(dir, f), "utf8")) as ScienceCard))
-    .concat((only?.ids ?? []).map((id) => ({ ...strip(JSON.parse(readFileSync(path.join(only!.dir, `${id}.json`), "utf8")) as ScienceCard), local_for: only!.state })))
+  return cardFiles(dir)
+    .map((f) => ready(read(path.join(dir, f))))
+    .concat([...extras()].map(([id, x]) => ready(read(path.join(x.dir, `${id}.json`)), x.state)))
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
@@ -29,8 +42,8 @@ export function getCard(id: string): ScienceCard | null {
 /** The Spanish card, or null when it hasn't been translated yet. */
 export function getCardEs(id: string): ScienceCard | null {
   try {
-    if (only?.ids.includes(id)) return { ...strip(JSON.parse(readFileSync(path.join(only.dir, "es", `${id}.json`), "utf8")) as ScienceCard), local_for: only.state };
-    return strip(JSON.parse(readFileSync(path.join(dir, "es", `${id}.json`), "utf8")) as ScienceCard);
+    const x = extras().get(id);
+    return ready(read(path.join(x?.dir ?? dir, "es", `${id}.json`)), x?.state);
   } catch {
     return null;
   }

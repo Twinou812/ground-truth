@@ -1,0 +1,26 @@
+{
+  "on": true,
+  "map": {
+    "rotate": 100,
+    "parallels": [27.5, 35]
+  },
+  "zip3": [
+    [750, 799],
+    [885, 885]
+  ],
+  "zips": ["73960"],
+  "water_lookup": "https://www.tceq.texas.gov/goto/dwv",
+  "community_intro": false,
+  "must_have": {
+    "tribal": [
+      "061620001",
+      "061870043",
+      "061870124"
+    ],
+    "towns": [
+      ["TX0200832", "77583"],
+      ["TX0710163", "79821"],
+      ["TX1050187", "78620"]
+    ]
+  }
+}

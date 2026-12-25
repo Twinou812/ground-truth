@@ -1,8 +1,10 @@
-// After a build: give the offline copy a new name (so old copies are cleared)
-// and list every built file, so the site works offline after the first visit.
-import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+// After a build: give the saved pages a new name (so old copies are cleared) and list the site's own files, so it opens
+// with a weak signal after the first visit. States' data isn't in that list. Each state gets a list of its own instead
+// (data/local/XX.files.json), which the page uses only when a person chooses to save that state.
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { createHash } from "node:crypto";
+import { gzipSync } from "node:zlib";
 
 const out = "out";
 const files = [];
@@ -14,17 +16,31 @@ function walk(d) {
   }
 }
 walk(out);
-const keep = files.filter(
-  (f) =>
-    (f.startsWith("/_next/static/") && /\.(js|css)$/.test(f)) ||
-    // Every state's data is kept, so which state someone looks at isn't sent anywhere either.
-    (f.startsWith("/data/") && /\.(json|geojson)$/.test(f) && !f.startsWith("/data/cards/")) ||
-    /^\/data\/cards\/all\.([A-Z]{2}\.)?(en|es)\.json$/.test(f) ||
-    f === "/icon.svg" ||
-    f === "/manifest.webmanifest",
-);
+const print = (b) => createHash("sha256").update(b).digest("hex").slice(0, 12);
+
+const { offered } = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8"));
+for (const st of offered) {
+  const mine = files
+    .filter((f) => (f.startsWith(`/data/${st}/`) && /\.(json|geojson)$/.test(f)) || f === `/data/local/${st}.json` || new RegExp(`^/data/cards/all\\.${st}\\.(en|es)\\.json$`).test(f))
+    // The site reads the plain water map only when the smaller one isn't there.
+    .filter((f) => !(f.endsWith(".geojson") && existsSync(join(out, f.replace(/\.geojson$/, ".json")))))
+    .sort();
+  let sent = 0;
+  const rows = mine.map((f) => {
+    const b = readFileSync(join(out, f));
+    sent += gzipSync(b, { level: 6 }).length;
+    return { f, h: print(b), b: b.length };
+  });
+  const version = print(rows.map((r) => r.f + r.h).join("\n"));
+  const bytes = rows.reduce((n, r) => n + r.b, 0);
+  writeFileSync(join(out, "data", "local", `${st}.files.json`), JSON.stringify({ state: st, version, bytes, sent, files: rows }));
+  console.log(`${st}: ${rows.length} files, ${(sent / 1e6).toFixed(1)} MB to save, ${(bytes / 1e6).toFixed(1)} MB on the device`);
+}
+
+const keep = files.filter((f) => (f.startsWith("/_next/static/") && /\.(js|css)$/.test(f)) || f === "/data/us-states.json" || f === "/icon.svg" || f === "/manifest.webmanifest");
 const hash = createHash("sha256");
 for (const f of keep.sort()) hash.update(f).update(readFileSync(join(out, f)));
+hash.update(readFileSync(join(out, "sw.js")));
 const build = hash.digest("hex").slice(0, 12);
 const sw = readFileSync(join(out, "sw.js"), "utf8")
   .replace('const BUILD = "dev";', `const BUILD = ${JSON.stringify(build)};`)

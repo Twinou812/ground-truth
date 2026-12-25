@@ -1,0 +1,27 @@
+{
+  "on": true,
+  "map": {
+    "rotate": 106,
+    "parallels": [32.5, 36]
+  },
+  "zip3": [
+    [870, 884]
+  ],
+  "zips": ["79837", "86515"],
+  "water_lookup": "https://dww.water.env.nm.gov/",
+  "links": {
+    "boil": "https://www.env.nm.gov/drinking_water/boil-water-advisories/",
+    "radon": "https://www.env.nm.gov/rcb/indoor-radon-outreach-program/",
+    "pfas": "https://www.env.nm.gov/pfas/state-pfas-study/"
+  },
+  "must_have": {
+    "files": [
+      "fires.json",
+      "lands.json",
+      "lands-shapes.json",
+      "oil-gas.json",
+      "oil-gas-points.json"
+    ],
+    "mines": true
+  }
+}

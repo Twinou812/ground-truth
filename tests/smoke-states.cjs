@@ -25,7 +25,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   let { w, d, errs } = await open();
   const setSel = (el, v) => { Object.getOwnPropertyDescriptor(w.HTMLSelectElement.prototype, "value").set.call(el, v); el.dispatchEvent(new w.Event("change", { bubbles: true })); };
   const la = d.querySelector('input[name="gt-state"][value="LA"]');
-  console.log("state radios:", d.querySelectorAll('input[name="gt-state"]').length);
+  console.log("state radios:", d.querySelectorAll('input[name="gt-state"]').length, "| none picked:", !d.querySelector('input[name="gt-state"]:checked'), "| no map or towns yet:", !d.getElementById("gt-map") && !d.getElementById("gt-county"));
   la.click(); await wait(1500);
   console.log("map label:", d.querySelector("svg[aria-label], [aria-label^='Map of']")?.getAttribute("aria-label"));
   const c = d.getElementById("gt-county");
@@ -41,7 +41,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   console.log("source lines:", /Reported by EPA\./.test(t), /Worked out by Ground Truth from EPA's water service area maps/.test(t), /Reported by the Louisiana Department of Health/.test(t), /low grade doesn't by itself/.test(t), "| not affiliated:", /independent project/.test(t));
   console.log("LDEQ action:", /225-219-3640/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
   console.log("errors:", errs.slice(0, 5).join("\n") || "none");
-  // 2. A Louisiana ZIP typed while Texas is showing.
+  // 2. A Louisiana ZIP typed before any state is picked.
   ({ w, d, errs } = await open());
   const zip = d.getElementById("zip");
   Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(zip, "70068");
@@ -60,7 +60,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   t = text(d);
   console.log("typed 76537 -> Williamson County:", /Williamson County/.test(t), "| TCEQ viewer link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://www.tceq.texas.gov/goto/dwv"));
   console.log("errors:", errs.slice(0, 5).join("\n") || "none");
-  // 4. A New Mexico ZIP on the Navajo Nation, typed while Texas is showing.
+  // 4. A New Mexico ZIP on the Navajo Nation, typed before any state is picked.
   for (const [z, lang] of [["87420", "en"], ["87420", "es"], ["88220", "en"], ["88345", "en"]]) {
     ({ w, d, errs } = await open());
     if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
@@ -73,7 +73,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     const es = lang === "es";
     console.log(`typed ${z} (${lang}) -> Navajo land:`, (es ? /incluye tierras de: [^.]*Navajo Nation/ : /includes land of: [^.]*Navajo Nation/).test(t), "| by community:", (es ? /por el nombre de la comunidad/ : /match those by community name/).test(t),
       "| overseer:", /928-871-7755/.test(t), "| oil and gas:", (es ? /pozos? (activos? )?de petr/ : /oil (and|or) gas wells?/).test(t), "| fire:", (es ? /Incendios forestales de 300/ : /Wildfires of 300 acres/).test(t),
-      "| wildfire rating:", (es ? /Riesgo de incendios forestales en esta zona/ : /Wildfire risk for this area/).test(t), "| uranium card:", (es ? /uranio/i : /What the science says about uranium|Uranium/).test(t), "| no Texas or Louisiana left over:", !/TCEQ|Texas|Louisiana|Luisiana|LDEQ/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t));
+      "| wildfire rating:", (es ? /Riesgo de incendios forestales en esta zona/ : /Wildfire risk for this area/).test(t), "| uranium card:", (es ? /uranio/i : /What the science says about uranium|Uranium/).test(t), "| no Texas or Louisiana left over:", !/TCEQ|Texas|Louisiana|Luisiana|LDEQ/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t.replace(/\(globalThis\[[\s\S]*$/, "")));
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }

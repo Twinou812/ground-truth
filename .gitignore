@@ -40,9 +40,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# made at build time by scripts/bundle-cards.mjs
+# made at build time by scripts/states.mjs and scripts/bundle-cards.mjs
 /public/data/cards/all.*.json
 /public/data/studies.json
+/public/data/local/
+/public/data/us-states.json
+/src/lib/states.gen.json
 
 # pipeline working folders (downloads and outputs live in the project folder, never in git)
 /data/

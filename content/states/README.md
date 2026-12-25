@@ -1,0 +1,38 @@
+# Adding a state
+
+A state is files, not code. `scripts/states.mjs` turns them into what the app reads, before every build and test, and stops
+with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm run release`) refuses a state that isn't ready.
+
+| File | What it holds |
+|---|---|
+| `content/states/XX/state.json` | On or off, and the settings below |
+| `content/states/XX/words.json` | `{ "en": {...}, "es": {...} }`: lines only this state says differently. The names are the ones in `src/lib/i18n.ts` |
+| `content/states/XX/studies.json` | `{ "rows": [...] }`: studies done there (Texas, Louisiana and New Mexico are in `content/studies.json`) |
+| `content/cards-XX/`, `content/cards-XX/es/` | Science cards. For a card in `public/data/cards`, only the fields that differ. For any other id, a whole card |
+| `public/data/XX/` | The data, from `pipeline-us/` |
+
+## state.json
+- `on`: true to offer the state. Everything can be in place, and tested with `NEXT_PUBLIC_STATES=XX npm run release`, before this is true.
+- `map`: `rotate` (degrees west) and two `parallels` to draw it with. Leave it out and the state's own outline decides.
+- `zip3`: the first three digits of its ZIP codes, as ranges. Not needed once `content/zip-state.json` is here.
+- `zips`: single ZIP codes in this state that its ranges miss.
+- `water_lookup`: the state's page for any water system's test results.
+- `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
+- `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
+  they are only for some places, `counties` or `zips`. `url` adds a link, `link` its words.
+- `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.
+
+## words.json: write at least these for a new state
+`water_tests_link`, `boil_notices_note`, `act_well_test`, `act_lead_paint`, `act_tri`, `moving_flood`, and with a radon card
+`radon_intro` and `act_radon`. With oil and gas wells or old mines, `who_oilgas` and `who_uranium`. `{state}` in any line is the
+state's name. Where counties aren't called counties, the data's county names
+should say what they are ("Fairbanks North Star Borough", "Baltimore city"), and the app then adds nothing.
+
+## Data only some states have
+The app looks for these in `public/data/XX/` and says nothing about them when they aren't there:
+`fires.json`, `lands.json`, `lands-shapes.json`, `oil-gas.json`, `oil-gas-points.json`, `water-grades.json`, and two that any
+state can use for its own map or records (shapes in `src/lib/types.ts`):
+- `local-sites.json`: places on a state's map, listed when they're close, like mine waste piles.
+- `local-facts.json`: a number for each ZIP code from the state's records, like old wells left open.
+
+A file that is honestly empty says why in `meta.none`, or the release check stops.
