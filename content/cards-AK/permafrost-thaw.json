@@ -1,0 +1,105 @@
+{
+  "id": "permafrost-thaw",
+  "name": "Thawing ground (permafrost)",
+  "category": "home",
+  "what_it_is": "Permafrost is ground that stays frozen through the summer. It is solid only while it is frozen. When it thaws, the ice in it melts, and the ground can sink, tilt or turn to mud.",
+  "where_it_comes_from": "Permafrost lies under about 85% of Alaska. Warmer weather thaws it. So do heat from a house, warm water from a leak, puddles, deep snow, and scraping off moss and tundra. A 2019 University of Alaska report rated 34 of 187 villages at high risk from thawing ground. In Point Lay (Kali) on the North Slope, about 60% of the area where people live now sits on ground broken up by melting ice. In 1949 it was about 5%.",
+  "health": [
+    {
+      "statement": "Thawing ground does damage homes, and water and sewer lines. Floors tilt, walls crack, and pipes break or sag.",
+      "certainty": "strong",
+      "who_studied": "University of Alaska Fairbanks scientists who drilled 62 holes and measured the ground in Point Lay from 2022 to 2024, where people report broken water and sewer lines. Building guides from the university and a national energy lab describe the same damage.",
+      "sources": [
+        "https://www.uaf.edu/news/research-highlights-rapid-permafrost-thaw-at-point-lay-alaska.php",
+        "https://www.uaf.edu/ces/publications/database/housing/permafrost-building-problem.php",
+        "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+      ]
+    },
+    {
+      "statement": "A home cracked by sinking ground may let in rain and snow and become damp. Damp, moldy homes are linked with more coughing, wheezing, chest infections and asthma flare-ups.",
+      "certainty": "low",
+      "who_studied": "The World Health Organization's 2009 review found strong evidence on damp homes in general. The link to thawing ground comes from a 2025 Harvard policy paper that reports cracked, moldy homes in Nunapitchuk. We found no study that measured it.",
+      "sources": [
+        "https://www.cdc.gov/mold/pdfs/summary-of-2009-WHO-Guidelines-for-Indoor-Air-Quality-Dampness-and-Mould_508.pdf",
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    },
+    {
+      "statement": "When thaw breaks water lines and families must haul water, infections may go up.",
+      "certainty": "low",
+      "who_studied": "This is worked out from a study of four western Alaska villages, where infections fell after piped water came. We found no study of what happens when pipes are lost. See the hauled water card.",
+      "sources": [
+        "PMID:26837837",
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    },
+    {
+      "statement": "We don't know how many people in Alaska have become sick because of thawing ground.",
+      "certainty": "unknown",
+      "who_studied": "We looked and found no count. The Harvard paper calls it an overlooked health problem.",
+      "sources": [
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    }
+  ],
+  "most_at_risk": "Families in homes on wet, icy, fine soil, like silt and peat. Homes that sit right on the ground, or have snow and water piling up beside them. Villages where water and sewer lines are buried. Elders, babies and people with asthma are most at risk if a home gets cold, damp or moldy.",
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Walk around your home each spring and fall and look for change: new cracks in walls, doors or windows that stick, floors or steps that slope, and puddles when it hasn't rained. Take photos and write the date. That record helps when you ask for help.",
+      "cost": "free",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Help cold air reach the ground in winter. Keep snow from piling up against the house, and clear snow, junk and stored things from under a raised house so the wind can blow through.",
+      "cost": "free",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Leave the moss and tundra around the house alone. It works like a blanket that keeps the ground frozen. Use board walkways, and don't drive over it.",
+      "cost": "varies",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Keep water away from the house. Use gutters and a spout that carries roof water well away, fill low spots with gravel, and fix even small leaks in water and drain pipes fast. Warm water thaws ground quickly.",
+      "cost": "varies",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "If your house sits on posts or piles, it may be possible to level it again with screw jacks or shims. This is heavy, risky work, so get someone who has done it. Before you build or move a house, ask about testing the soil first.",
+      "cost": "varies",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "University of Alaska Fairbanks Cooperative Extension Service (1-877-520-5211)",
+      "why": "Free guides and advice on homes on frozen ground.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    },
+    {
+      "name": "Alaska Housing Finance Corporation (1-800-478-2432)",
+      "why": "Free weatherization for homes that meet the income limits. Ask who serves your area, and if there is help for foundation repairs.",
+      "url": "https://www.ahfc.us/efficiency/energy-programs/weatherization"
+    },
+    {
+      "name": "Alaska Division of Community and Regional Affairs (907-269-4588)",
+      "why": "For tribal and city leaders: works with ANTHC to help villages plan for thaw, floods and erosion.",
+      "url": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/CommunityRiskAssessmentandResiliencePlanningPartnership"
+    },
+    {
+      "name": "Alaska Native Tribal Health Consortium, ANTHC (907-729-1900)",
+      "why": "Its Center for Environmentally Threatened Communities helps villages facing thaw. Also ask here about broken water or sewer lines.",
+      "url": "https://anthc.org/contact-us/"
+    },
+    {
+      "name": "Your village water operator or utility",
+      "why": "Tell them right away about a wet spot, a sagging pipe or low pressure.",
+      "url": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    }
+  ],
+  "honest_limits": "A map or a village rating can't tell you what is under your own house. Two homes side by side can sit on very different ground, and only drilling can show it. The steps here can slow thaw around a house. They can't stop it, and they can't fix a house that is already failing. The village ratings are from 2019.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. NEW WHOLE CARD: no base card with this id. SOURCES: about 85 percent of Alaska: GAO-26-107178 (https://files.gao.gov/reports/GAO-26-107178/index.html). 34 of 187 villages at high risk: UAF Institute of Northern Engineering report INE 2019.10, done with the Denali Commission, https://core.ac.uk/download/199458445.pdf (read on a library copy, not the Commission's site). The state separately says 144 of 187 were at high or moderate risk from flooding, erosion and thaw together. Point Lay (Kali): https://www.uaf.edu/news/research-highlights-rapid-permafrost-thaw-at-point-lay-alaska.php , released September 16, 2025. Household steps: a 2023 guide by the national energy lab, posted by the state as a 2024 file; it also covers screw jacks, shims and snow fences. The Canadian government gives much the same advice. HEALTH: PubMed was searched once ('permafrost thaw infrastructure Alaska homes health') and nothing came back. The second statement joins two sources: a policy note from Harvard's Belfer Center (2025), which reports cracked homes and mold in Nunapitchuk, and the WHO's damp homes review; no study linked thaw itself to illness. The third leans on the hauled water studies. 'Get someone who has done it' and 'help for foundation repairs' are our wording; AHFC was not asked if it pays for foundations. 907-269-4588 is a section manager's line, the only number on that page. The Cold Climate Housing Research Center (cchrc.org) has good guides but no phone was found. A sinking fuel tank or line is a real worry and no source was read, so it is not on the card. HUMAN CHECK: someone at UAF Extension or CCHRC, and a person living with this, should read the steps. CALL-CHECK: 1-877-520-5211, 1-800-478-2432, 907-269-4588, 907-729-1900."
+}

@@ -26,7 +26,7 @@ def zctas():
         raise SystemExit(f"{ST}: the Census ZIP area file has none in this state, so there is nothing to build on")
     ov = gpd.overlay(zc, cty[["GEOID", "NAME", "STATEFP", "geometry"]], how="intersection", keep_geom_type=True)
     ov["a"] = ov.area
-    # A ZIP area where most people live across the line from most of its land goes to the people's state (zip_state.py). The live states' own builds go by land.
+    # A ZIP area at a state line can go to the state its mail goes to, though most of its land is in the other (zip_state.py). The live states' own builds go by land.
     mv = SPLIT / "zip-moves.json"
     moved_to = {q: v for q, v in json.loads(mv.read_text()).items() if q in set(ov.zcta)} if mv.exists() else {}
     home = [q not in moved_to or BY_FIPS.get(f) == moved_to[q]["to"] for q, f in zip(ov.zcta, ov.STATEFP)]
@@ -75,7 +75,7 @@ def zctas():
              [source_entry(gz_row, "Census 2026 Gazetteer, ZCTA national file"), source_entry(zc_row, "Census 2020 cartographic boundary ZCTAs (500k)"),
               source_entry(co_row, "Census 2024 cartographic boundary counties (500k)")],
              ["A ZCTA is the Census Bureau's area approximation of a USPS ZIP code; some ZIPs (PO boxes, single buildings) have no ZCTA.",
-              f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county." + (f" Where most of a ZCTA's people live across the state line from most of its land, it goes to their state: {', '.join(sorted(q for q in moved_to if q in keep)) or 'none here'}." if moved_to else ""),
+              f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county." + (f" Not by land but by where their mail goes and their people live (pipeline-us/zip_state.py): {', '.join(sorted(q for q in moved_to if q in keep)) or 'none here'}." if moved_to else ""),
               *(["Connecticut's eight counties are used, not the planning regions that replaced them in Census files in 2022."] if ST == "CT" else []),
               f"lat/lon is the Census internal point (INTPTLAT/INTPTLONG), not a centroid of homes; where that point is missing or falls outside the outline ({', '.join(moved) or 'none'}), a point inside it is used.",
               f"{len(dropped)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(dropped)}"], count=len(rows))

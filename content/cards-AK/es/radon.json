@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radón (un gas dentro de las casas)",
+  "category": "home",
+  "what_it_is": "El radón es un gas radiactivo que se forma en la tierra y se puede acumular dentro de las casas. No se ve, no huele y no tiene sabor. La única manera de saber el nivel en su casa es hacer una prueba.",
+  "where_it_comes_from": "El radón se forma cuando el uranio natural de la tierra y la roca se descompone. Entra por grietas y huecos donde la casa toca el suelo. Los cerros alrededor de Fairbanks son conocidos por tenerlo. Hasta abril de 2022 el estado tenía resultados de más de 2,500 lugares de Alaska. Los geólogos del estado dicen que todavía no saben qué parte de las casas de Alaska tiene mucho radón, y que los niveles pueden ser muy distintos de un edificio a otro. En todo el país, es más o menos 1 de cada 15 casas.",
+  "health": [
+    {
+      "statement": "Respirar radón por muchos años sí aumenta el riesgo de cáncer de pulmón. En EE. UU. es la segunda causa principal de cáncer de pulmón, después de fumar.",
+      "certainty": "strong",
+      "who_studied": "La EPA, que calcula unas 21,000 muertes por cáncer de pulmón al año (podrían ser de 8,000 a 45,000), un número que también usan los CDC. Trece estudios europeos de 7,148 personas con cáncer de pulmón y 14,208 sin él encontraron que el riesgo subía de forma constante cuando subía el radón en la casa. Siete estudios de Norteamérica apuntaron a lo mismo.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "El radón es mucho más peligroso para las personas que fuman. Con 4 pCi/L toda la vida, la EPA calcula que unas 62 de cada 1,000 personas que fuman podrían tener cáncer de pulmón, y unas 7 de cada 1,000 que nunca fumaron.",
+      "certainty": "strong",
+      "who_studied": "Los cálculos de riesgo de la EPA, que salen de un modelo, no de contar casos. Los estudios europeos también encontraron un riesgo mucho más alto en las personas que fuman.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "No se sabe si los niños tienen más riesgo de cáncer que los adultos con el mismo nivel de radón. Puede que reciban una dosis más grande porque respiran más rápido.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay suficientes datos para saberlo.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que fuman o fumaban, y las que pasan mucho tiempo en un edificio con mucho radón, sobre todo en el piso más bajo o en un sótano.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para arreglar una casa",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "Es un consejo, no una línea segura. La EPA dice que no se conoce ningún nivel seguro, y que se piense en arreglar una casa que tenga entre 2 y 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Promedio dentro de las casas de EE. UU.",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "El aire de afuera tiene en promedio 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida una prueba gratis al estado. En la temporada 2026-27, cualquier persona de Alaska la puede pedir en el sitio web del estado, y las mandan por correo hasta el 31 de marzo de 2027. También sirve para las aldeas. Si ya no hay gratis, llame al 1-800-478-8324 y pregunte cómo comprar una.",
+      "cost": "gratis",
+      "source": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "step": "Ponga la prueba en el piso más bajo donde vive su familia y siga las instrucciones. Al terminar, séllela y mándela en el siguiente correo. Una muestra que llega tarde puede no servir, así que pregunte al estado qué tan pronto debe llegar.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Si una prueba corta da 4 o más, haga otra. El programa de radón de Alaska le puede dar una prueba de largo plazo. Llame al 907-269-6401. Si el promedio de dos pruebas cortas es de 4 o más, o una prueba larga da 4 o más, mande arreglar el problema.",
+      "cost": "varía",
+      "source": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "step": "Para arreglarlo, un contratista por lo general instala un tubo y un ventilador que sacan el radón de debajo de la casa y lo mandan afuera. La EPA dice que cuesta más o menos lo mismo que otras reparaciones comunes de la casa. Pida más de un precio, busque un contratista certificado en radón y haga otra prueba después. Si ningún contratista llega a su pueblo, pida consejos al Cooperative Extension Service (servicio de extensión) al 1-877-520-5211.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "No fume adentro. Para recibir ayuda gratis para dejar de fumar, llame al 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska Radon Program, del servicio geológico del estado (907-269-6401)",
+      "why": "Pruebas gratis y preguntas sobre su resultado. Oficina principal: 907-451-5000.",
+      "url": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "name": "Alaska Radon Hotline (línea del radón de Alaska; 1-800-478-8324)",
+      "why": "Hable con alguien que conoce las casas de Alaska.",
+      "url": "https://dggs.alaska.gov/webpubs/dggs/ic/text/ic082_v2.pdf"
+    },
+    {
+      "name": "National Radon Helpline (línea nacional de ayuda sobre el radón; 1-800-557-2366)",
+      "why": "Hable con una persona sobre el radón. Si necesita ayuda para arreglar una casa, llame al 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Cooperative Extension Service de la University of Alaska Fairbanks (servicio de extensión; 1-877-520-5211)",
+      "why": "Guías gratis y consejos sobre el agua de pozo y el cuidado de la casa en Alaska.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    }
+  ],
+  "honest_limits": "Su código postal no puede decirle el nivel en su casa, y tampoco la prueba de un vecino. La EPA tiene un mapa del radón por condado, pero dice que no se use para decidir si hacer la prueba, porque se han encontrado casas con mucho radón en todas las zonas. El radón sube y baja con la temporada y el clima, así que una sola prueba corta puede no mostrar el promedio del año. Los números de personas que podrían tener cáncer son cálculos, no una predicción para usted.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/radon.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

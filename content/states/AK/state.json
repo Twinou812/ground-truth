@@ -1,0 +1,81 @@
+{
+  "on": true,
+  "map": {
+    "rotate": 154,
+    "parallels": [
+      55,
+      65
+    ]
+  },
+  "zip3": [
+    [
+      995,
+      999
+    ]
+  ],
+  "water_lookup": "https://dec.alaska.gov/DWW/",
+  "links": {
+    "boil": "https://www.arcgis.com/home/item.html?id=d663c04ec7014657ba45e31d180e5902",
+    "radon": "https://dggs.alaska.gov/hazards/radon.html",
+    "pfas": "https://dec.alaska.gov/spar/csp/pfas/sample-results/"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "zips": [
+        "99614"
+      ],
+      "en": "Kipnuk was badly damaged by the October 2025 storm (what was left of Typhoon Halong). The records in this report can describe the water system as it was before. Ask the village water operator or the Native Village of Kipnuk what is safe to drink now.",
+      "es": "La tormenta de octubre de 2025 (lo que quedaba del tifón Halong) dañó mucho a Kipnuk. Los registros de este informe pueden describir el sistema de agua como era antes. Pregunte al operador del agua del pueblo o a la Native Village of Kipnuk qué agua se puede tomar ahora."
+    },
+    {
+      "section": "water",
+      "zips": [
+        "99622"
+      ],
+      "en": "Kwigillingok was badly damaged by the October 2025 storm (what was left of Typhoon Halong), and many people had to leave. The records in this report can describe the water system as it was before. Ask the village water operator or the Native Village of Kwigillingok what is safe to drink now.",
+      "es": "La tormenta de octubre de 2025 (lo que quedaba del tifón Halong) dañó mucho a Kwigillingok, y mucha gente tuvo que irse. Los registros de este informe pueden describir el sistema de agua como era antes. Pregunte al operador del agua del pueblo o a la Native Village of Kwigillingok qué agua se puede tomar ahora."
+    },
+    {
+      "section": "nearby",
+      "en": "For a fuel or chemical spill, call the state: Anchorage 907-269-3063, Fairbanks 907-451-2121, Juneau 907-465-5340, or 1-800-478-9300 after hours. If there is fire or danger, call 911 first, or your village public safety officer.",
+      "es": "Si hay un derrame de combustible o de químicos, llame al estado: Anchorage 907-269-3063, Fairbanks 907-451-2121, Juneau 907-465-5340, o 1-800-478-9300 fuera de horario. Si hay fuego o peligro, llame primero al 911 o al oficial de seguridad pública de su pueblo.",
+      "url": "https://dec.alaska.gov/contact/"
+    },
+    {
+      "section": "climate",
+      "en": "FEMA's ratings are about how much money a disaster would cost. A small village can get a low rating while the ground under it is washing away or thawing. No rating doesn't mean no danger.",
+      "es": "Las calificaciones de FEMA miden cuánto dinero costaría un desastre. Un pueblo pequeño puede tener una calificación baja mientras el suelo se erosiona o se deshiela. Que no haya calificación no quiere decir que no haya peligro."
+    },
+    {
+      "section": "air",
+      "en": "The national estimate this app uses for the other states has no numbers for Alaska, so we can only show what an air monitor close by measured. Most villages have none. No number doesn't mean the air is clean.",
+      "es": "El cálculo nacional que esta app usa para los otros estados deja fuera a Alaska, así que solo podemos mostrar lo que midió un monitor de aire cercano. La mayoría de los pueblos no tiene ninguno. Que no haya número no quiere decir que el aire esté limpio.",
+      "url": "https://dec.alaska.gov/Applications/Air/airtoolsweb/Advisories",
+      "link": {
+        "en": "See the state's air advisories",
+        "es": "Ver los avisos de aire del estado"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Fairbanks North Star Borough"
+      ],
+      "en": "EPA lists part of the Fairbanks and North Pole area as not meeting the federal daily limit for fine particles, mostly from winter smoke. In November 2026 it proposed to split the area in two, because Fairbanks has improved more than North Pole. That wasn't final when we checked on December 25, 2026.",
+      "es": "La EPA tiene parte de la zona de Fairbanks y North Pole en su lista de lugares que no cumplen el límite federal diario de partículas finas, sobre todo por el humo del invierno. En noviembre de 2026 propuso dividir la zona en dos, porque Fairbanks ha mejorado más que North Pole. Eso no era definitivo cuando lo revisamos el 25 de diciembre de 2026.",
+      "url": "https://epa.gov/ak/fairbanks-air-quality-plan"
+    }
+  ],
+  "must_have": {
+    "tribal": [
+      "100211202"
+    ],
+    "files": [
+      "fires.json",
+      "lands.json",
+      "lands-shapes.json",
+      "local-facts.json"
+    ]
+  }
+}

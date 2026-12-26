@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Los dos vienen de la roca de forma natural y son comunes en el agua subterránea. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. Una hoja del estado para dueños de pozos de Alaska dice que el olor normalmente es una molestia, no un problema de salud. No encontramos un conteo de cuántos pozos de Alaska lo tienen, ni de cuántos tienen mucho sulfato.",
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y los visitantes o nuevos residentes que no están acostumbrados al agua con mucho sulfato. El gas de sulfuro de hidrógeno se puede acumular en espacios cerrados como los fosos y las casetas de pozo, así que solo personas capacitadas deben entrar en ellos.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, abra la llave del agua fría y luego la del agua caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Haga analizar el pozo para bacterias coliformes y nitrato, para descartar aguas negras. El estado dice que de todos modos haga las dos pruebas cada año. Para laboratorios en pueblos centrales como Bethel, Nome y Dillingham, vea la lista del estado. Llame antes de mandar una muestra.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    },
+    {
+      "step": "Si el agua huele a combustible y no a huevo podrido, deje de tomarla. Hervirla no quita el combustible. Use otra agua y llame a la línea de derrames del estado al 1-800-478-9300.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/commish/disaster-recovery/flood-preparation-and-response/"
+    },
+    {
+      "step": "Si el sulfato está alto, use agua embotellada para preparar la fórmula del bebé. Dos laboratorios de Alaska están certificados para sulfato: SGS en Anchorage (907-562-2343) y Admiralty Environmental en Juneau (907-463-4415). Pregunte si puede mandar la muestra por correo.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska DEC Drinking Water Program (programa de agua potable del estado; 907-269-7656, o 1-866-956-7656 fuera de Anchorage)",
+      "why": "Pregunte por el agua con mal olor, las pruebas de pozos y cómo desinfectar un pozo.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    },
+    {
+      "name": "Línea de derrames de Alaska DEC (1-800-478-9300, fuera del horario de oficina)",
+      "why": "Reporte un derrame de combustible, aceite o químicos. En horario de oficina llame a Anchorage 907-269-3063, Fairbanks 907-451-2121 o Juneau 907-465-5340.",
+      "url": "https://dec.alaska.gov/contact/"
+    },
+    {
+      "name": "Cooperative Extension Service de la University of Alaska Fairbanks (servicio de extensión; 1-877-520-5211)",
+      "why": "Guías gratis y consejos sobre el agua de pozo y el cuidado de la casa en Alaska.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    },
+    {
+      "name": "La organización tribal de salud de su región",
+      "why": "Pida su programa de salud ambiental. Muchas tienen personal que ayuda en las aldeas con preguntas sobre el agua, el aire y el moho de la casa. Esta página tiene la lista de organizaciones.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "Para la gente de Metlakatla. La EPA, no el estado, hace cumplir las reglas del agua potable en los sistemas públicos de la reserva de la Metlakatla Indian Community.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/sulfate-and-sulfur-smell.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

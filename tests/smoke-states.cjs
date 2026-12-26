@@ -94,5 +94,23 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }
+  // 6. Alaska: Bethel, where water is hauled, Fairbanks's air, and Nome.
+  for (const [z, lang] of [["99559", "en"], ["99559", "es"], ["99705", "en"], ["99762", "en"]]) {
+    ({ w, d, errs } = await open());
+    if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
+    const box = d.getElementById("zip");
+    Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, z);
+    box.dispatchEvent(new w.Event("input", { bubbles: true }));
+    await wait(100);
+    d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+    t = text(d).replace(/\(globalThis\[[\s\S]*$/, "");
+    const es = lang === "es", ak = z.startsWith("99");
+    console.log(`typed ${z} (${lang}) -> county line:`, (t.match(/[A-Z][\w ]+ (Borough|Census Area|County|Municipality)|[Cc]ondado de [A-Z]\w+/) ?? ["NONE"])[0],
+      "| state notice:", (es ? /la lista del estado mostraba|el estado tenía/ : /state's list showed|the state listed/).test(t), "| tribal land named:", /Navajo Nation|Hopi|Native village|ANVSA|Bethel/.test(t), "| old mines:", (es ? /minas? de uranio/ : /uranium mines?/).test(t),
+      ak ? "| no air number:" : "| air number:", ak ? (es ? /No tenemos un dato anual del aire/ : /We don't have a yearly air number/).test(t) : /µg|microgram/.test(t),
+      "| state phone:", (ak ? /907-\d{3}-\d{4}/ : /602-\d{3}-\d{4}/).test(t), "| no other state left over:", !/TCEQ|NMED|LDEQ|Texas|Louisiana|Luisiana|Oklahoma/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t));
+    console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+    if (process.env.SHOW === z + lang) console.log(t);
+  }
   process.exit(0);
 })();

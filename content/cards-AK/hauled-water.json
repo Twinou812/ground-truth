@@ -1,0 +1,113 @@
+{
+  "id": "hauled-water",
+  "name": "Hauled water (homes with no water pipes)",
+  "category": "water",
+  "what_it_is": "Some Alaska homes have no water pipes. Families carry water home in jugs and barrels, and many use a honey bucket (a bucket that serves as a toilet). Many villages have a washeteria, a building with treated water, showers, toilets and laundry machines.",
+  "where_it_comes_from": "In 2020, about 3,300 homes in more than 30 rural Alaska communities had no piped water, most of them in western Alaska and along the Yukon River. Pipes are hard to build in frozen ground, and can cost $400,000 or more for each home. Families fill up at a washeteria or watering point, or use rivers, rain, snow and ice. In two villages studied in 2018 and 2019, families carried home about 3 to 5 gallons a day for each person. A washeteria can also close for repairs or when its pipes freeze.",
+  "health": [
+    {
+      "statement": "When homes in rural Alaska get piped water, people likely have fewer lung, skin and stomach infections.",
+      "certainty": "moderate",
+      "who_studied": "A study of 1,032 people in four western Alaska villages, 3 years before and 3 years after pipes came. Water use rose from about 1.5 to 25.7 gallons a day per person. Clinic visits fell 16% for breathing infections, 20% for skin infections and 38% for stomach infections. There was no comparison village, and one village where only some homes got pipes had no clear change.",
+      "sources": [
+        "PMID:26837837",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+      ]
+    },
+    {
+      "statement": "Living where few homes have piped water may raise the risk of a hospital stay for pneumonia, flu or skin infections. Having enough water to wash with seems to matter, not only clean water to drink.",
+      "certainty": "low",
+      "who_studied": "A study of hospital records of rural Alaska Native people, 2000 to 2004. Regions where fewer homes had water had about 2.5 times the hospital stays for pneumonia and flu, and about 1.9 times for skin infections. Stays for diarrhea did not differ. It compared places, not people, so it can't prove the cause. Crowded homes or low income could play a part.",
+      "sources": [
+        "PMID:18382002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636427"
+      ]
+    },
+    {
+      "statement": "Water stored at home likely picks up germs, even if it was clean at the start.",
+      "certainty": "moderate",
+      "who_studied": "Tests of stored water in 43 homes without pipes in two Alaska Native villages, 2018 to 2019. About 30 in 100 samples had coliform bacteria, a warning sign, and 2 in 100 had E. coli. Some of that water came from rivers, rain or ice, so not all the germs got in at home.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469"
+      ]
+    },
+    {
+      "statement": "A home handwashing station with its own water tank may help people wash with fresh water more often. We don't know yet how much illness it prevents.",
+      "certainty": "low",
+      "who_studied": "Interviews with 147 households in 14 Alaska Native communities that got a unit called Mini-PASS. Of 139 that said how they wash, 65% mostly used the station, and homes that had it longer were more likely to use it. They also seemed to haul a little more water, but that could be chance.",
+      "sources": [
+        "PMID:41134308"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies and young children, elders, people with weak immune systems, and large families sharing a small water supply. It is also harder for people who can't lift or carry much, who have no snow machine or four-wheeler, or whose washeteria is closed or costs too much.",
+  "limits": [
+    {
+      "label": "Water use where health benefits show",
+      "value": "8-14",
+      "unit": "gallons a day per person",
+      "note": "From a training guide for Alaska water operators. It counts washing as well as drinking. It is a goal, not a law.",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "label": "Used in study villages before pipes",
+      "value": "1.5",
+      "unit": "gallons a day per person",
+      "note": "After pipes came, it was 25.7.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Fill up at the washeteria or the village's treated watering point when you can. Don't let the hose touch the ground or the inside of your jug, and don't drink from the hose.",
+      "cost": "varies",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "step": "Keep drinking water in a jug with a small opening and a tight lid or a tap. Pour it. Don't dip cups or ladles in, because that is a main way germs get into it. Never use a container that held fuel, bleach or bug spray.",
+      "cost": "varies",
+      "source": "https://cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html"
+    },
+    {
+      "step": "Clean the jug often. Wash it with dish soap and rinse. Then mix 1 teaspoon of plain, unscented bleach in 1 quart of water, put it in, close it and shake so it touches every side. Wait 30 seconds, pour it out, and let the jug air dry before you fill it.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "Using river, lake, rain, snow or ice water? Let it settle or strain it, then boil it hard for 2 minutes. If you can't boil it, use plain, unscented bleach: 8 drops per gallon if the label says 4 to 6 percent. If it says 8.25 percent, EPA says 6 drops. Stir and wait 30 minutes. Use twice as much if it is cloudy or very cold. Nothing here takes out fuel.",
+      "cost": "free",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-disinfection-drinking-water/"
+    },
+    {
+      "step": "Wash hands under running water, like from a jug with a tap, instead of a basin everyone shares. Empty honey buckets only at the village's own dump site for them, never in the yard, a pond or a river. Wear waterproof gloves for that job and wash your hands with soap right after.",
+      "cost": "free",
+      "source": "https://dec.alaska.gov/eh/solid-waste/how-do-i-dispose-of/honeybucket-waste/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska Native Tribal Health Consortium, ANTHC (907-729-1900)",
+      "why": "Works with villages on water and sewer. Ask about Mini-PASS, a home handwashing station and vented toilet for homes with no pipes.",
+      "url": "https://anthc.org/contact-us/"
+    },
+    {
+      "name": "Your regional tribal health organization",
+      "why": "Ask for its environmental health program. Many have staff who can help with home water, air and mold questions in villages. This page lists each organization.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Alaska DEC Village Safe Water Program (907-465-5124)",
+      "why": "The state program that helps villages build water and sewer systems. Your tribe or city can ask where your village stands.",
+      "url": "https://dec.alaska.gov/contact/"
+    },
+    {
+      "name": "Alaska DEC Drinking Water Program (907-269-7656, or 1-866-956-7656 outside Anchorage)",
+      "why": "Ask if your watering point is tested, and about any notice to boil the water.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    }
+  ],
+  "honest_limits": "The counts of homes are from 2020 or earlier, so your village may have changed since. The studies looked at a small number of villages. They can't tell you if your own water is safe today. Only a test can. Hauling water is hard work that families have done well for a long time, and having no pipes is not a family's fault.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. NEW WHOLE CARD: there is no base card with this id, so the bundler must treat Alaska's extra cards as it does New Mexico's. SOURCES: about 3,300 homes in over 30 rural communities, washeteria services, $7 a load in one community, freeze-ups and closures, average use at home: ANTHC and University of Colorado brief, August 2020, https://anthc.org/wp-content/uploads/2021/04/Washeteria-Technical-Brief.pdf . 32 unserved communities (list last updated July 2017; served means more than 55 percent of homes): https://dec.alaska.gov/water/water-sewer-challenge/rural-communities . An older ANTHC slide deck says 4,500 homes; EPA is reported to say the number fell about 70 percent in two decades. NO COUNT NEWER THAN 2020 WAS FOUND. $400,000 or more a home: https://alaskapublic.org/news/health/rural-health/2026-01-14/simple-handwashing-stations-improved-health-indicators-in-parts-of-rural-alaska . HEALTH, abstracts read on PubMed: 26837837 (DOI 10.2166/wh.2015.110; respiratory down 16% [11 to 21], skin 20% [10 to 30], stomach 38% [13 to 55]; no comparison villages; the partly served community had no significant change). CONFLICT: ANTHC's own slides give those three percents in a different order; the paper is used. 18382002 (DOI 10.2105/AJPH.2007.115618; pneumonia and flu 2.5 times, skin 1.9; diarrhea did not differ; ecological). 41134308 (DOI 10.1080/22423982.2025.2569761; Mini-PASS; the abstract says 63%, n=93, but the results and Table 2 say 91 of 139, 65%, which is used here; the rise in water use was p = 0.056). Stored water: https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469 (43 homes, two villages, October 2018 to September 2019; total coliforms in 30% of samples, E. coli in 2%). 8 to 14 gallons: ANTHC operator manual, undated. BLEACH CONFLICT: DEC says 8 drops a gallon (4 to 6 percent bleach); ANTHC's manual says 1 to 2 drops for clear water, 2 to 4 if cloudy. We use DEC's. For 8.25 percent bleach we use EPA's 6 drops (https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water); DEC's table says 4 drops for 7 to 10 percent. CONTAINER STEP: dipping as the main source of germs is from ANTHC's manual (https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf); small opening and no fuel containers from CDC. SANITIZING: DEC's 1 teaspoon per quart. HONEY BUCKETS: DEC page for where to empty; gloves and handwashing are from CDC's page for sanitation workers (https://www.cdc.gov/global-water-sanitation-hygiene/about/workers_handlingwaste.html), which DEC links to. 'Running water from a jug with a tap' is our wording, based on the Mini-PASS study's finding on shared basins. Whether ANTHC still gives out Mini-PASS units was not confirmed. HUMAN CHECK: someone from ANTHC, YKHC, Norton Sound or Maniilaq, and people who haul water, should read this card before launch, for tone as well as facts. CALL-CHECK: 907-729-1900 (the contact page also shows 907-563-2662), 907-465-5124, 907-269-7656, 1-866-956-7656."
+}

@@ -141,6 +141,8 @@ t("water system names read in ordinary case, keeping district letters", () => {
   assert.equal(niceName("HARRIS COUNTY MUD 106"), "Harris County MUD 106");
   assert.equal(niceName("CITY OF O'DONNELL"), "City of O'Donnell");
   assert.equal(niceName("CITY OF LA JOYA"), "City of La Joya");
+  assert.equal(niceName("MAYER DWID"), "Mayer DWID");
+  assert.equal(niceName("EPCOR - TUBAC"), "EPCOR - Tubac");
   assert.equal(niceName("CITY OF DEL RIO"), "City of Del Rio");
   assert.equal(niceName("TOWN OF LOS YBANEZ"), "Town of Los Ybanez");
   assert.equal(niceName("COLONIA DE LA PAZ WSC"), "Colonia de la Paz WSC");
@@ -533,6 +535,17 @@ t("New Mexico ZIPs, county wording and state names in both languages", () => {
   assert.equal(stateList("en", ["TX", "LA", "NM"]), "Texas, Louisiana and New Mexico");
   assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ", "AR"]), "7 states and territories");
   assert.equal(stateList("es", ["TX", "LA", "NM"]), "Texas, Luisiana y Nuevo México");
+});
+
+t("states built from their own files: ZIP codes, boroughs, and steps that name no other state's office", () => {
+  assert.equal(stateForZip("99559"), "AK");
+  assert.equal(translate("en", "county", { county: "Fairbanks North Star Borough" }, "AK"), "Fairbanks North Star Borough");
+  assert.equal(translate("en", "county", { county: "Bethel Census Area" }, "AK"), "Bethel Census Area");
+  for (const [st, phone] of [["AK", /907-269-7656/]] as const) for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_well_test", {}, st), phone);
+    const all = ["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "air_none", "radon_intro", "act_radon", "well_hauled"].map((k) => translate(l, k, {}, st)).join(" ");
+    assert.ok(!/Texas|TCEQ|AgriLife|Louisiana|New Mexico|Oklahoma/.test(all), all);
+  }
 });
 
 t("systems on tribal land are never sent to the state's lookup, and each goes to its own overseer", () => {

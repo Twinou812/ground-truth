@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas, Louisiana, New Mexico and Oklahoma.
+no account. Texas, Louisiana, New Mexico, Oklahoma and Alaska.
 
 Live at https://ground-truth.onthehousesoftware.com
 
@@ -40,7 +40,7 @@ The output is a static site in `out/`, ready for any plain web host.
 Real data files are built from free public records (EPA, TCEQ, TWDB, the Louisiana Department of Health,
 the Water Quality Portal, USGS, FEMA, Census and others; each file's `meta` block lists them) by the scripts
 in `pipeline/`, `pipeline-la/` and `pipeline-nm/`, and from Oklahoma on by `pipeline-us/` (one build for any state) with a small
-folder for what only that state has (`pipeline-ok/`). They're copied into `public/data/XX/`.
+folder for what only that state has (`pipeline-ok/`, and `pipeline-akaz/` for Alaska and Arizona). They're copied into `public/data/XX/`.
 EPA numbers tribal water systems without the state's letters. For Texas and Louisiana `pipeline/add_tribal.py` adds them (the list,
 and how each one was tied to its ZIP code, is `pipeline/tribal_systems.csv`); for New Mexico see `pipeline-nm/README.md`.
 EPA's service map leaves some systems out. `pipeline/add_by_town.py` ties a city's own to its ZIP code by the city in its name

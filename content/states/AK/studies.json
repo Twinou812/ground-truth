@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "built": "2026-12-25",
+    "notes": "Published studies, in our own words. Each was read twice against its source.",
+    "sources": [
+      {
+        "name": "PFAS in the blood of people in Moose Creek, near Eielson Air Force Base (U.S. Agency for Toxic Substances and Disease Registry)",
+        "url": "https://atsdr.cdc.gov/pfas/docs/Fairbanks-Report-508.pdf"
+      },
+      {
+        "name": "PFAS in private wells near Fairbanks International Airport (Alaska Department of Transportation and Public Facilities)",
+        "url": "https://dot.alaska.gov/airportwater/fairbanks"
+      },
+      {
+        "name": "PFAS in private wells in Gustavus (Alaska Department of Transportation and Public Facilities)",
+        "url": "https://dot.alaska.gov/airportwater/docs/Gustavus/Gustavus%20Summary%20Report.R1%20for%20Public.pdf"
+      },
+      {
+        "name": "PFAS in water wells near Dillingham Airport (Alaska Department of Transportation and Public Facilities)",
+        "url": "https://dot.alaska.gov/airportwater/docs/Dillingham/2020.12%20Dillingham%20February%202019-2020%20Water%20Supply%20Well%20Report%20for%20Public.pdf"
+      },
+      {
+        "name": "Sulfolane in private wells in North Pole (Alaska Department of Health and Social Services)",
+        "url": "https://dec.alaska.gov/media/6442/dhss-health-consult-1-19-12.pdf"
+      },
+      {
+        "name": "Arsenic in well water on Ester Dome, west of Fairbanks (U.S. Geological Survey)",
+        "url": "https://pubs.usgs.gov/publication/ofr03244"
+      },
+      {
+        "name": "Winter air inside and outside a house in Fairbanks (Georgia Tech, University of Alaska Fairbanks and partners)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10928657"
+      },
+      {
+        "name": "Road dust in the air in Kotzebue, before and after paving (Alaska Department of Environmental Conservation)",
+        "url": "https://dec.alaska.gov/media/7563/kotzebue-road-dust-report-final-8-11.pdf"
+      },
+      {
+        "name": "Road dust in the air in Bethel (Alaska Department of Environmental Conservation)",
+        "url": "https://dec.alaska.gov/media/kienttkr/2025_bethel_road_dust_study_report_final_april2026.pdf"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "atsdr-pfas-blood-moose-creek-2020",
+      "state": "AK",
+      "who": "U.S. Agency for Toxic Substances and Disease Registry",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Moose Creek, near Eielson Air Force Base",
+          "lat": 64.7163,
+          "lon": -147.1666,
+          "radius_miles": 2
+        }
+      ],
+      "en": {
+        "title": "PFAS in the blood of people in Moose Creek, near Eielson Air Force Base",
+        "when": "August to September 2020, reported in May 2022",
+        "found": "The federal health agency ATSDR tested the blood of 88 people (79 adults and 9 children) from 48 homes in Moose Creek. With age taken into account, their average level of PFHxS, one kind of PFAS, was 7.7 times the national average. PFOS was 3.1 times the national average. Other kinds were not higher than average, or were found too rarely to compare. Tap water was tested in 13 homes. The tap water they drank met the state and federal levels used at that time.",
+        "cant_tell": "Only 15% of the homes invited took part, and the people tested were older than the area as a whole. PFAS stays in the body for years, so blood shows past contact more than what is in the water now. The study was not built to look at illness, and PFAS in blood doesn't mean a person will get sick. The water levels used in 2020 were looser than the limits EPA set in April 2024 for PFOA and PFOS.",
+        "distance_note": "This is about the community of Moose Creek, not all of this ZIP code.",
+        "who": "the Agency for Toxic Substances and Disease Registry (ATSDR, a federal health agency)"
+      },
+      "es": {
+        "title": "PFAS en la sangre de personas de Moose Creek, cerca de la Base Aérea Eielson",
+        "when": "de agosto a septiembre de 2020, publicado en mayo de 2022",
+        "found": "La agencia federal de salud ATSDR analizó la sangre de 88 personas (79 adultos y 9 niños) de 48 casas de Moose Creek. Tomando en cuenta la edad, su nivel promedio de PFHxS, un tipo de PFAS, fue 7.7 veces el promedio nacional. El de PFOS fue 3.1 veces el promedio nacional. Otros tipos no fueron más altos que el promedio, o se encontraron muy pocas veces como para comparar. Se analizó el agua de la llave en 13 casas. El agua de la llave que tomaban cumplía con los niveles estatales y federales que se usaban entonces.",
+        "cant_tell": "Solo participó el 15% de las casas invitadas, y las personas analizadas eran mayores que la población de la zona en general. Los PFAS permanecen en el cuerpo durante años, así que la sangre muestra más el contacto pasado que lo que hay hoy en el agua. El estudio no se diseñó para buscar enfermedades, y tener PFAS en la sangre no significa que una persona se vaya a enfermar. Los niveles para el agua que se usaban en 2020 eran menos estrictos que los límites que la EPA fijó en abril de 2024 para el PFOA y el PFOS.",
+        "distance_note": "Esto trata de la comunidad de Moose Creek, no de todo este código postal.",
+        "who": "la Agencia para Sustancias Tóxicas y el Registro de Enfermedades (ATSDR, una agencia federal de salud)"
+      },
+      "url": "https://atsdr.cdc.gov/pfas/docs/Fairbanks-Report-508.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99705"
+      ]
+    },
+    {
+      "id": "dotpf-pfas-wells-fairbanks-airport-2017-2026",
+      "state": "AK",
+      "who": "Alaska Department of Transportation and Public Facilities",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Around Fairbanks International Airport",
+          "lat": 64.813,
+          "lon": -147.8732,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "PFAS in private wells near Fairbanks International Airport",
+        "when": "November 2017 to January 2026",
+        "found": "The state agency that runs the airport has tested 194 private wells nearby. As of January 2026, 106 of them had been over the state's action level for PFAS, which is 70 parts per trillion (ppt). In a report on tests through December 2018, most of the wells over the level were in the Dale Road area. The highest total for five kinds of PFAS was 1,640 ppt, in August 2018, in a well that was not in use. The agency says 99 properties have been connected to the water utility.",
+        "cant_tell": "Not all of these wells are used for drinking. The state's action level is looser than the limit EPA set in April 2024 for PFOA and PFOS, 4 ppt each, so a well under the state level could still be over that one. PFAS in groundwater can move. These results can't tell you what is in your own well. Only a test of your well can.",
+        "distance_note": "This is about wells near the airport, not every home in this ZIP code.",
+        "who": "the Alaska Department of Transportation and Public Facilities (a state agency)"
+      },
+      "es": {
+        "title": "PFAS en pozos privados cerca del Aeropuerto Internacional de Fairbanks",
+        "when": "noviembre de 2017 a enero de 2026",
+        "found": "La agencia estatal que administra el aeropuerto ha analizado 194 pozos privados cercanos. Hasta enero de 2026, 106 de ellos habían superado el nivel de acción del estado para los PFAS, que es de 70 partes por billón (ppt, por sus siglas en inglés). En un informe sobre pruebas hasta diciembre de 2018, la mayoría de los pozos por encima del nivel estaba en la zona de Dale Road. El total más alto de cinco tipos de PFAS fue de 1,640 ppt, en agosto de 2018, en un pozo que no se usaba. La agencia dice que 99 propiedades ya están conectadas a la compañía de agua.",
+        "cant_tell": "No todos estos pozos se usan para beber. El nivel de acción del estado es menos estricto que el límite que la EPA fijó en abril de 2024 para el PFOA y el PFOS, de 4 ppt cada uno, así que un pozo por debajo del nivel del estado todavía podría superar ese límite. Los PFAS en el agua subterránea pueden moverse. Estos resultados no pueden decirle qué hay en su propio pozo. Solo una prueba de su pozo puede hacerlo.",
+        "distance_note": "Esto trata de los pozos cerca del aeropuerto, no de cada casa de este código postal.",
+        "who": "el Departamento de Transporte e Instalaciones Públicas de Alaska (una agencia del estado)"
+      },
+      "url": "https://dot.alaska.gov/airportwater/fairbanks",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99709"
+      ]
+    },
+    {
+      "id": "dotpf-pfas-wells-gustavus-2018",
+      "state": "AK",
+      "who": "Alaska Department of Transportation and Public Facilities",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Gustavus, around the airport and Wilson Road",
+          "lat": 58.4253,
+          "lon": -135.7074,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "PFAS in private wells in Gustavus",
+        "when": "August to December 2018, reported in April 2019",
+        "found": "The state tested 101 different private wells in Gustavus. It counted 18 wells tied to firefighting foam used at the airport as over the state's action level at that time, 70 parts per trillion (ppt) for five kinds of PFAS added together. Most were near the airport terminal or on and near Wilson Road. The highest of these had 6,729 ppt. One more well had about 47,000 ppt. The report ties that one to a separate release by the city fire department.",
+        "cant_tell": "These are results from 2018. The state has tested more since then, and its web page now lists 23 water wells over its action levels. PFAS in groundwater can move. A neighbor's result can't stand in for yours. Only a test of your own well can tell you what is in it.",
+        "distance_note": "Most wells over the level were near the airport and Wilson Road, not across all of Gustavus.",
+        "who": "the Alaska Department of Transportation and Public Facilities (a state agency)"
+      },
+      "es": {
+        "title": "PFAS en pozos privados de Gustavus",
+        "when": "agosto a diciembre de 2018, publicado en abril de 2019",
+        "found": "El estado analizó 101 pozos privados distintos en Gustavus. Contó 18 pozos, relacionados con la espuma contra incendios usada en el aeropuerto, por encima del nivel de acción del estado en ese momento: 70 partes por billón (ppt, por sus siglas en inglés) para la suma de cinco tipos de PFAS. La mayoría estaba cerca de la terminal del aeropuerto o en Wilson Road y sus alrededores. El más alto de estos tenía 6,729 ppt. Otro pozo tenía unas 47,000 ppt. El informe relaciona ese pozo con un derrame aparte del departamento de bomberos de la ciudad.",
+        "cant_tell": "Son resultados de 2018. El estado ha hecho más pruebas desde entonces, y su página web ahora menciona 23 pozos de agua por encima de sus niveles de acción. Los PFAS en el agua subterránea pueden moverse. El resultado de un vecino no puede sustituir al suyo. Solo una prueba de su propio pozo puede decirle qué tiene.",
+        "distance_note": "La mayoría de los pozos por encima del nivel estaba cerca del aeropuerto y de Wilson Road, no en todo Gustavus.",
+        "who": "el Departamento de Transporte e Instalaciones Públicas de Alaska (una agencia del estado)"
+      },
+      "url": "https://dot.alaska.gov/airportwater/docs/Gustavus/Gustavus%20Summary%20Report.R1%20for%20Public.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99826"
+      ]
+    },
+    {
+      "id": "dotpf-pfas-wells-dillingham-2019-2020",
+      "state": "AK",
+      "who": "Alaska Department of Transportation and Public Facilities",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Dillingham, around the airport",
+          "lat": 59.0435,
+          "lon": -158.5105,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "PFAS in water wells near Dillingham Airport",
+        "when": "February 2019 to February 2020",
+        "found": "The state tested 97 water supply wells near the airport. Seven were over the action level in use when they were tested, 70 parts per trillion (ppt). Those seven wells served 11 buildings. The highest result for PFOS and PFOA added together was 89 ppt. The highest total for five kinds of PFAS was 253 ppt. Both were in February 2019. The state gave bottled water while it worked on longer-term answers.",
+        "cant_tell": "The way the state added up PFAS changed in April 2019, so early and later results were not judged the same way. A well under 70 ppt could still be over the limit EPA set in April 2024 for PFOA and PFOS, 4 ppt each. PFAS in groundwater can move. Only a test of your own well can tell you what is in it.",
+        "distance_note": "This is about wells near the airport, not every home in this ZIP code.",
+        "who": "the Alaska Department of Transportation and Public Facilities (a state agency)"
+      },
+      "es": {
+        "title": "PFAS en pozos de agua cerca del Aeropuerto de Dillingham",
+        "when": "febrero de 2019 a febrero de 2020",
+        "found": "El estado analizó 97 pozos de agua cerca del aeropuerto. Siete superaban el nivel de acción que se usaba cuando se analizaron, de 70 partes por billón (ppt, por sus siglas en inglés). Esos siete pozos daban agua a 11 edificios. El resultado más alto para la suma de PFOS y PFOA fue de 89 ppt. El total más alto de cinco tipos de PFAS fue de 253 ppt. Los dos fueron en febrero de 2019. El estado dio agua embotellada mientras buscaba soluciones a más largo plazo.",
+        "cant_tell": "La forma en que el estado sumaba los PFAS cambió en abril de 2019, así que los primeros resultados y los posteriores no se evaluaron igual. Un pozo con menos de 70 ppt todavía podría superar el límite que la EPA fijó en abril de 2024 para el PFOA y el PFOS, de 4 ppt cada uno. Los PFAS en el agua subterránea pueden moverse. Solo una prueba de su propio pozo puede decirle qué tiene.",
+        "distance_note": "Esto trata de los pozos cerca del aeropuerto, no de cada casa de este código postal.",
+        "who": "el Departamento de Transporte e Instalaciones Públicas de Alaska (una agencia del estado)"
+      },
+      "url": "https://dot.alaska.gov/airportwater/docs/Dillingham/2020.12%20Dillingham%20February%202019-2020%20Water%20Supply%20Well%20Report%20for%20Public.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99576"
+      ]
+    },
+    {
+      "id": "dhss-sulfolane-wells-north-pole-2012",
+      "state": "AK",
+      "who": "Alaska Department of Health and Social Services",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "North Pole, north and northwest of the former refinery",
+          "lat": 64.7527,
+          "lon": -147.3627,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Sulfolane in private wells in North Pole",
+        "when": "October 2009 to about the end of 2011, reported in January 2012",
+        "found": "Sulfolane, an industrial chemical, was found in groundwater near homes just north of the refinery in October 2009. Of 528 private wells tested, 247 had it. The highest had 443 parts per billion (ppb). In 159 wells it was over 20 ppb, the lowest federal action level, set to protect infants. The state health department said people who drank the water were not likely to have health effects from it, but that no one had studied long-term contact with low levels. The city's water system was expanded in 2018 to 2020, and 652 of 730 eligible properties connected to it.",
+        "cant_tell": "The refinery's owner supplied the well counts. No one knows how much sulfolane was in the wells before 2009. State monitoring through 2024 did not find it spreading past the area with city water, but the state says it is still moving slowly north. This can't tell you what is in a well today. The state has advised since 2018 against using untreated well water from the affected area, and PFAS has been found there too.",
+        "distance_note": "This is about the area north and northwest of the former refinery, not all of this ZIP code.",
+        "who": "the Alaska Department of Health and Social Services (a state agency), using well tests reported by the refinery's owner"
+      },
+      "es": {
+        "title": "Sulfolano en pozos privados de North Pole",
+        "when": "de octubre de 2009 a cerca del final de 2011, publicado en enero de 2012",
+        "found": "El sulfolano, una sustancia química industrial, se encontró en octubre de 2009 en el agua subterránea cerca de casas, justo al norte de la refinería. De 528 pozos privados analizados, 247 lo tenían. El más alto tenía 443 partes por mil millones (ppb, por sus siglas en inglés). En 159 pozos superaba 20 ppb, el nivel de acción federal más bajo, fijado para proteger a los bebés. El departamento de salud del estado dijo que no era probable que las personas que tomaron el agua tuvieran efectos en la salud, pero que nadie había estudiado el contacto a largo plazo con niveles bajos. El sistema de agua de la ciudad se amplió entre 2018 y 2020, y se conectaron 652 de las 730 propiedades que podían hacerlo.",
+        "cant_tell": "El dueño de la refinería dio las cifras de los pozos. Nadie sabe cuánto sulfolano había en los pozos antes de 2009. El monitoreo del estado hasta 2024 no encontró que se extendiera más allá de la zona que tiene agua de la ciudad, pero el estado dice que todavía se mueve poco a poco hacia el norte. Esto no puede decirle qué hay hoy en un pozo. Desde 2018 el estado aconseja no usar agua de pozo sin tratar en la zona afectada, donde también se han encontrado PFAS.",
+        "distance_note": "Esto trata de la zona al norte y noroeste de la antigua refinería, no de todo este código postal.",
+        "who": "el Departamento de Salud y Servicios Sociales de Alaska (una agencia del estado), con pruebas de pozos informadas por el dueño de la refinería"
+      },
+      "url": "https://dec.alaska.gov/media/6442/dhss-health-consult-1-19-12.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99705"
+      ]
+    },
+    {
+      "id": "usgs-arsenic-ester-dome-2000-2001",
+      "state": "AK",
+      "who": "U.S. Geological Survey",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Ester Dome and Ester, west of Fairbanks",
+          "lat": 64.8791,
+          "lon": -148.0412,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Arsenic in well water on Ester Dome, west of Fairbanks",
+        "when": "November 2000 to September 2001",
+        "found": "The U.S. Geological Survey sampled water at 33 places on Ester Dome: 17 home wells, 13 monitoring wells and 3 streams or other surface waters. Arsenic ran from less than 3 to 1,160 parts per billion (ppb). The federal drinking water limit is 10 ppb. Scientists say the arsenic comes from the natural rock in this gold-bearing area.",
+        "cant_tell": "The summary we read doesn't say how many home wells were over the limit. Arsenic here changes a lot from one well to the next. These tests are from 2000 and 2001. Your neighbor's result can't stand in for yours. Only a test of your own well can.",
+        "distance_note": "This is about Ester Dome, not every home in this ZIP code.",
+        "who": "the U.S. Geological Survey (USGS, a federal agency)"
+      },
+      "es": {
+        "title": "Arsénico en agua de pozo en Ester Dome, al oeste de Fairbanks",
+        "when": "noviembre de 2000 a septiembre de 2001",
+        "found": "El Servicio Geológico de EE. UU. tomó muestras de agua en 33 lugares de Ester Dome: 17 pozos de casas, 13 pozos de monitoreo y 3 arroyos u otras aguas superficiales. El arsénico fue de menos de 3 a 1,160 partes por mil millones (ppb, por sus siglas en inglés). El límite federal para agua potable es 10 ppb. Los científicos dicen que el arsénico viene de la roca natural de esta zona con oro.",
+        "cant_tell": "El resumen que leímos no dice cuántos pozos de casas superaban el límite. Aquí el arsénico cambia mucho de un pozo a otro. Estas pruebas son de 2000 y 2001. El resultado de su vecino no puede sustituir al suyo. Solo una prueba de su propio pozo puede hacerlo.",
+        "distance_note": "Esto trata de Ester Dome, no de cada casa de este código postal.",
+        "who": "el Servicio Geológico de EE. UU. (USGS, una agencia federal)"
+      },
+      "url": "https://pubs.usgs.gov/publication/ofr03244",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99725",
+        "99709"
+      ]
+    },
+    {
+      "id": "alpaca-house-air-fairbanks-2022",
+      "state": "AK",
+      "who": "Georgia Tech, University of Alaska Fairbanks and partners",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Shannon Park neighborhood, Fairbanks",
+          "lat": 64.85,
+          "lon": -147.676,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Winter air inside and outside a house in Fairbanks",
+        "when": "January 17 to February 25, 2022",
+        "found": "Researchers measured fine particles (PM2.5) in an ordinary one-story house that no one was living in. With nothing going on inside, the indoor level averaged 2.45 micrograms per cubic meter (µg/m³) over a day. For sulfate, a marker of outdoor pollution, the level inside was about 18% of the level outside. On days they ran a pellet stove, the indoor average was 4.14, and on cooking days it was 8.50. The highest day, 20.18, was when water dripped into a pan of hot cooking oil.",
+        "cant_tell": "This was one house, a little tighter than the usual Fairbanks house and heated with oil, over about six weeks. Its new pellet stove leaked smoke, so it gave off more than that stove normally would. The tests were short and few. Your home may let in more or less outdoor smoke. An air monitor in your own home can tell you more.",
+        "distance_note": "This is about one house in the Shannon Park neighborhood, not every home in this ZIP code.",
+        "who": "Georgia Tech, the University of Alaska Fairbanks and other universities, as part of the ALPACA study"
+      },
+      "es": {
+        "title": "El aire de invierno dentro y fuera de una casa en Fairbanks",
+        "when": "del 17 de enero al 25 de febrero de 2022",
+        "found": "Investigadores midieron partículas finas (PM2.5) en una casa común de un piso donde no vivía nadie. Sin ninguna actividad adentro, el nivel interior promedió 2.45 microgramos por metro cúbico (µg/m³) en un día. En el caso del sulfato, una señal de la contaminación de afuera, el nivel adentro fue más o menos el 18% del nivel afuera. Los días que usaron una estufa de pellets, el promedio interior fue de 4.14, y los días que cocinaron fue de 8.50. El día más alto, con 20.18, fue cuando cayó agua en una sartén con aceite caliente.",
+        "cant_tell": "Fue una sola casa, un poco mejor sellada que la casa típica de Fairbanks y con calefacción de petróleo, durante unas seis semanas. Su estufa de pellets nueva tenía una fuga de humo, así que soltó más de lo que esa estufa soltaría normalmente. Las pruebas fueron cortas y pocas. A su casa puede entrar más o menos humo de afuera. Un monitor de aire en su propia casa puede decirle más.",
+        "distance_note": "Esto trata de una casa en el vecindario Shannon Park, no de cada casa de este código postal.",
+        "who": "Georgia Tech, la Universidad de Alaska Fairbanks y otras universidades, como parte del estudio ALPACA"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10928657",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99701"
+      ]
+    },
+    {
+      "id": "dec-road-dust-kotzebue-2002-2008",
+      "state": "AK",
+      "who": "Alaska Department of Environmental Conservation",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Kotzebue",
+          "lat": 66.8983,
+          "lon": -162.5959,
+          "radius_miles": 2
+        }
+      ],
+      "en": {
+        "title": "Road dust in the air in Kotzebue, before and after paving",
+        "when": "summers of 2002 to 2008, reported in August 2011",
+        "found": "The state measured dust small enough to breathe in (PM10). Before Second Avenue was paved in July 2005, it counted 31 days over the federal daily limit of 150 micrograms per cubic meter (µg/m³). In the summers of 2006 and 2007, after paving, there were none on that street. Dust there dropped by 64% to 71%. In 2008 the state checked a street of homes that was not paved, Turf Street. It found six days over the limit, and the highest was 398.",
+        "cant_tell": "These are summer readings from 2002 to 2008, next to a few busy or dusty streets. The report gives more than one count of the days over the limit before paving, and we used the most detailed one. The summers after paving were also wetter, which keeps dust down. The 2008 monitor ran only one day in three, so the real number of dusty days there could have been two to three times higher. It can't tell you how dusty your street is now.",
+        "who": "the Alaska Department of Environmental Conservation (a state agency), with the state transportation department"
+      },
+      "es": {
+        "title": "Polvo de los caminos en el aire de Kotzebue, antes y después de pavimentar",
+        "when": "veranos de 2002 a 2008, publicado en agosto de 2011",
+        "found": "El estado midió polvo lo bastante pequeño para respirarlo (PM10). Antes de que se pavimentara la Segunda Avenida (Second Avenue) en julio de 2005, contó 31 días por encima del límite federal diario de 150 microgramos por metro cúbico (µg/m³). En los veranos de 2006 y 2007, ya pavimentada, no hubo ninguno en esa calle. El polvo allí bajó entre 64% y 71%. En 2008 el estado revisó una calle de casas sin pavimentar, Turf Street. Encontró seis días por encima del límite, y el más alto fue de 398.",
+        "cant_tell": "Son mediciones de verano, de 2002 a 2008, junto a unas pocas calles con mucho tráfico o polvo. El informe da más de un conteo de los días por encima del límite antes de pavimentar, y usamos el más detallado. Los veranos después de pavimentar también fueron más lluviosos, y eso reduce el polvo. El monitor de 2008 funcionó solo uno de cada tres días, así que el número real de días con mucho polvo allí pudo ser de dos a tres veces mayor. No puede decirle cuánto polvo hay hoy en su calle.",
+        "who": "el Departamento de Conservación Ambiental de Alaska (una agencia del estado), con el departamento de transporte del estado"
+      },
+      "url": "https://dec.alaska.gov/media/7563/kotzebue-road-dust-report-final-8-11.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99752"
+      ]
+    },
+    {
+      "id": "dec-road-dust-bethel-2025",
+      "state": "AK",
+      "who": "Alaska Department of Environmental Conservation",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Bethel, along Ptarmigan Street",
+          "lat": 60.7922,
+          "lon": -161.7558,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Road dust in the air in Bethel",
+        "when": "late May to early August 2025, reported in April 2026",
+        "found": "The state ran dust monitors on both sides of Ptarmigan Street all summer. No day went over the federal limits. For dust small enough to breathe in (PM10), the highest day was 106.5 micrograms per cubic meter (µg/m³), on July 5, 2025. The daily limit is 150. For the finest particles (PM2.5), the highest day was 13.5, and the limit is 35. The city had put a dust control product on the road just before the study began, and the report says it helped.",
+        "cant_tell": "This is one summer on one street, and the street had just been treated, so untreated roads may be dustier. The monitors were not the kind EPA uses to check the limits. Dust was higher after dry, windy weather. It can't tell you about your own street, or about dust in other years.",
+        "who": "the Alaska Department of Environmental Conservation (a state agency)"
+      },
+      "es": {
+        "title": "Polvo de los caminos en el aire de Bethel",
+        "when": "de finales de mayo a principios de agosto de 2025, publicado en abril de 2026",
+        "found": "El estado tuvo monitores de polvo a los dos lados de Ptarmigan Street todo el verano. Ningún día superó los límites federales. Para el polvo lo bastante pequeño para respirarlo (PM10), el día más alto fue de 106.5 microgramos por metro cúbico (µg/m³), el 5 de julio de 2025. El límite diario es de 150. Para las partículas más finas (PM2.5), el día más alto fue de 13.5, y el límite es de 35. La ciudad había puesto un producto contra el polvo en el camino justo antes de empezar el estudio, y el informe dice que ayudó.",
+        "cant_tell": "Es un solo verano en una sola calle, y la calle acababa de recibir tratamiento, así que los caminos sin tratar pueden tener más polvo. Los monitores no eran del tipo que usa la EPA para verificar los límites. Hubo más polvo después de días secos y con viento. No puede decirle cómo está su propia calle, ni cuánto polvo hubo en otros años.",
+        "who": "el Departamento de Conservación Ambiental de Alaska (una agencia del estado)"
+      },
+      "url": "https://dec.alaska.gov/media/kienttkr/2025_bethel_road_dust_study_report_final_april2026.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "99559"
+      ]
+    }
+  ]
+}

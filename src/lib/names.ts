@@ -4,7 +4,7 @@
 const KEEP = new Set([
   "WSC", "SUD", "MUD", "WCID", "FWSD", "PUD", "UD", "WSD", "MWD", "RV", "LLC", "LP", "LLP", "II", "III", "IV",
   "USA", "US", "TX", "ISD", "HOA", "POA", "WS", "WSA", "SSUD", "RUD", "MHP", "MHC", "RVP", "WTP",
-  "MDWCA", "MDWC", "MDWUA", "MDW", "MSWA", "MSW", "SWA", "WUA", "NTUA", "BIA", "NAPI", "AFB", "NMSU", "RWA",
+  "MDWCA", "MDWC", "MDWUA", "MDW", "MSWA", "MSW", "SWA", "WUA", "NTUA", "BIA", "NAPI", "AFB", "NMSU", "RWA", "DWID", "WID", "EPCOR",
 ]);
 const SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR", "DE", "DEL", "LA", "LAS", "LOS", "EL", "Y"]);
 // Spanish words that start many place names ("La Joya", "Del Rio", "El Paso", "Los Fresnos").

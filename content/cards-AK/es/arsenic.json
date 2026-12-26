@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "El arsénico en los pozos de Alaska viene de forma natural de la roca. Los geólogos del estado dicen que se han encontrado niveles por encima del límite legal en el Interior, en las penínsulas de Seward y Kenai, en el valle de Mat-Su y en Anchorage. Cerca de Fairbanks, eso incluye Ester Dome, Murphy Dome, Steele Creek y Goldstream. El U.S. Geological Survey (servicio geológico de EE. UU.) revisó 220 pozos alrededor de Cook Inlet, con muestras de 1969 a 1999. Unos 3 de cada 10 estaban en el límite de hoy o por encima, y en la península de Kenai eran unos 4 de cada 10. Esas pruebas son viejas y los pozos no se eligieron al azar.",
+  "most_at_risk": "Las personas que toman por muchos años agua de pozo privado sin tratar en zonas con mucho arsénico. Ninguna regla del estado obliga a analizar un pozo privado, así que muchos dueños quizá no sepan su nivel. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Al hervirla, queda más concentrado.",
+      "cost": "gratis",
+      "source": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    },
+    {
+      "step": "Haga analizar el arsénico de su pozo cada año. Los niveles pueden cambiar con las temporadas o después de un terremoto, y pueden ser muy distintos en la casa de al lado.",
+      "cost": "varía",
+      "source": "https://dggs.alaska.gov/hazards/arsenic.html"
+    },
+    {
+      "step": "Si vive donde no llegan las carreteras, puede hacer la prueba por correo. Solo un laboratorio de Alaska está en la lista certificada del estado para arsénico: SGS en Anchorage (907-562-2343). La lista también tiene laboratorios de otros estados. Llame primero. Pregunte si su certificado está al día, el precio, si aceptan pozos de casas y si le pueden mandar por correo un frasco y un paquete para devolverlo.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/lab/chem-lab-cert-status/"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb, use otra agua para tomar y cocinar hasta que pueda tratarla, como agua embotellada o agua de un sistema público que se analiza.",
+      "cost": "varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "Para tratar el agua en una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. La lista de NSF cubre una forma del arsénico (llamada pentavalente) en niveles de hasta 50 ppb. Si el suyo es más alto, pregunte primero al laboratorio. Analice el agua tratada después de instalarlo y de vez en cuando.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska DEC Drinking Water Program (programa de agua potable del estado; 907-269-7656, o 1-866-956-7656 fuera de Anchorage)",
+      "why": "Pregunte qué laboratorio puede hacer esta prueba y qué quiere decir su resultado. Si su agua viene del sistema de una aldea o ciudad, pida los resultados de sus pruebas.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    },
+    {
+      "name": "Programa de Salud Ambiental de la Division of Public Health de Alaska (907-269-8000)",
+      "why": "Preguntas de salud sobre el arsénico en su agua o sobre un resultado.",
+      "url": "https://health.alaska.gov/en/education/alaska-lead-surveillance/"
+    },
+    {
+      "name": "La organización tribal de salud de su región",
+      "why": "Pida su programa de salud ambiental. Muchas tienen personal que ayuda en las aldeas con preguntas sobre el agua, el aire y el moho de la casa. Esta página tiene la lista de organizaciones.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Cooperative Extension Service de la University of Alaska Fairbanks (servicio de extensión; 1-877-520-5211)",
+      "why": "Guías gratis y consejos sobre el agua de pozo y el cuidado de la casa en Alaska.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "Para la gente de Metlakatla. La EPA, no el estado, hace cumplir las reglas del agua potable en los sistemas públicos de la reserva de la Metlakatla Indian Community.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/arsenic.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

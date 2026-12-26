@@ -5,13 +5,15 @@ One build for all 56, made from the New Mexico scripts. It reads the national fi
 ```
 .venv/bin/python -I pipeline-us/pull.py national          # country-wide files, once
 .venv/bin/python -I pipeline-us/split.py                  # EPA's files, one part per state; decides which state each tribal system is in
-.venv/bin/python -I pipeline-us/zip_state.py              # ZIP areas at a state line: which state most of their people live in
+.venv/bin/python -I pipeline-us/zip_parts.py              # people of each ZIP area on each side of a state line, once
+.venv/bin/python -I pipeline-us/zip_state.py              # ZIP areas at a state line: which state they go to (test_zip_state.py tests it)
 .venv/bin/python -I pipeline-us/pull.py states OK AK AZ   # what those states need
 .venv/bin/python -I pipeline-us/build.py OK AK AZ         # site-data/XX/site/
 .venv/bin/python -I pipeline-us/check.py OK AK AZ         # everything counted again from EPA's own file
 .venv/bin/python -I pipeline-us/summary.py                # us-results/: summary, what each state can't show, sizes, lists to work through
 .venv/bin/python -I pipeline-us/cant_show.py              # one page of it to read
 .venv/bin/python -I pipeline-us/neighbors.py              # systems of a neighbor state that serve homes across the line
+.venv/bin/python -I pipeline-us/line_zips.py NM release/public/data/NM --out 86515 --in 87328   # change a live state's files when a ZIP code moves (see places/zip_go.csv)
 .venv/bin/python -I pipeline-us/test_rules.py             # how often the rules for systems without a map are right, on systems that have one
 ```
 

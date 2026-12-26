@@ -1,0 +1,112 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde fosas sépticas, lagunas de aguas negras, desechos de animales, agua de inundaciones o agua de la superficie que entra por una tapa de pozo floja o rota. En Alaska esto pasa a menudo con el deshielo de primavera, las inundaciones por atascos de hielo y las marejadas. El agua de las aldeas y ciudades también puede tener problemas. El estado pide un aviso de hervir el agua cuando se confirma E. coli, cuando baja la presión en las tuberías o después de una inundación. Los gérmenes también pueden entrar al agua que se acarrea o se guarda en casa.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Alaska.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés, los niños pequeños, los adultos mayores, las personas embarazadas y cualquiera con el sistema inmunitario débil. Las familias con pozos privados, sobre todo después de una inundación, y las que acarrean agua o viven con un aviso largo de hervir el agua.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Alaska DEC (la agencia ambiental del estado) dice que un pozo con bacterias coliformes no se debe usar para tomar hasta que se desinfecte y se vuelva a analizar.",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si hay un aviso de hervir el agua, o si una prueba encuentra gérmenes, hierva el agua con burbujas grandes por al menos 2 minutos antes de tomarla, cocinar con ella o cepillarse los dientes. Deje que se enfríe y guárdela en recipientes limpios y tapados.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/eh/dw/consumer/"
+    },
+    {
+      "step": "¿No puede hervirla? Use cloro de casa sin perfume y lea en la etiqueta qué tan fuerte es. Por cada galón de agua clara, mezcle 8 gotas si es del 4 al 6 por ciento. Si es del 8.25 por ciento, la EPA dice que use 6 gotas. Espere 30 minutos. Use el doble si el agua está turbia o muy fría. Ni el cloro ni hervir hacen segura el agua que tiene combustible.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-disinfection-drinking-water/"
+    },
+    {
+      "step": "Haga analizar su pozo para bacterias coliformes al menos una vez al año. Hágalo otra vez después de una inundación, si se rompe la tapa del pozo, si falla la fosa séptica o si cambian el sabor, el olor o el aspecto del agua.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    },
+    {
+      "step": "Busque un laboratorio cerca. La lista del estado tiene laboratorios en muchos pueblos centrales, como Bethel (907-543-6421), Nome (907-443-3294), Dillingham (907-842-3396) y Kodiak (907-486-8076), y en ciudades con carretera. Llame primero. Las muestras tienen que ser frescas, así que pregunte cuántas horas tiene antes de mandar una por avión.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/lab/micro-lab-cert-status/"
+    },
+    {
+      "step": "Si la prueba de su pozo sale positiva, no tome esa agua hasta que lo desinfecte y una nueva prueba salga limpia. El estado tiene una guía gratis, paso a paso, que usa cloro de casa.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska DEC Drinking Water Program (programa de agua potable del estado; 907-269-7656, o 1-866-956-7656 fuera de Anchorage)",
+      "why": "Pregunte por un aviso de hervir el agua, las pruebas de pozos y cómo desinfectar un pozo. En una emergencia fuera del horario de oficina, llame al 907-451-2138.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    },
+    {
+      "name": "Programa de Salud Ambiental de la Division of Public Health de Alaska (907-269-8000)",
+      "why": "Preguntas de salud, por ejemplo si se enferma después de tomar el agua.",
+      "url": "https://health.alaska.gov/en/education/alaska-lead-surveillance/"
+    },
+    {
+      "name": "La organización tribal de salud de su región",
+      "why": "Pida su programa de salud ambiental. Muchas tienen personal que ayuda en las aldeas con preguntas sobre el agua, el aire y el moho de la casa. Esta página tiene la lista de organizaciones.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "Para la gente de Metlakatla. La EPA, no el estado, hace cumplir las reglas del agua potable en los sistemas públicos de la reserva de la Metlakatla Indian Community.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/coliform-and-e-coli.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

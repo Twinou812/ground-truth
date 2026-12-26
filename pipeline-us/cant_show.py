@@ -54,7 +54,7 @@ bl = d / "border-links.json"
 line = []
 if bl.exists():
     n = len(json.loads(bl.read_text(encoding="utf-8"))["zctas"])
-    line = [f"- A ZIP code area that crosses a state line goes to one state, as a rule the one where most of its people live. In {n:,} of them a water system from the other state serves some homes too."]
+    line = [f"- A ZIP code area that crosses a state line goes to one state, as a rule the one its mail goes to, unless most of its people live in the other. In {n:,} of them a water system from the other state serves some homes too."]
 o = ["# What each state can't show", "",
      f"From the shared data for {len(rows)} states and territories. Each gap below is in the public records themselves. The numbers come from the build and change with it.", "",
      "## Missing everywhere until a state's own work is added",

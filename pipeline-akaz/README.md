@@ -1,0 +1,5 @@
+# Alaska's and Arizona's own records
+`ak.py` and `az.py` add what only these two states have: open boil water notices, state cleanup lists, PFAS tests, erosion and thaw ratings, groundwater areas, fish advice, air monitors, and counts typed from two Arizona health reports. Run `fetch`, `build` and `check` after the shared build has made `site-data/AK/site` or `site-data/AZ/site`. The files land in `site-data/AK/local` and `site-data/AZ/local`, and go beside the shared ones in `public/data`.
+No names of people, addresses, phone numbers, or well locations are ever asked for. Homes on Alaska's PFAS list are dropped before anything is saved.
+`places` adds the systems the shared build couldn't place to its tables in `pipeline-us/places`. Run it after `fetch`, then run the shared build again for that state, then `build`. The state's well points are kept only in `data/raw`, only for those systems, and are never written out.
+`app` puts the shared build's files and these into the app's data folder: `ak.py app release/public/data`. It puts Arizona's uranium mines into `facilities.json`, where the app looks for them, and takes `neighbors.json` when there is one.

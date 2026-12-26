@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "En invierno, el aire frío y quieto puede quedarse como una tapa sobre lugares como Fairbanks y North Pole, que tienen cerros por tres lados. El humo de la leña, el carbón y el aceite de calefacción, y el del escape de los carros, queda atrapado cerca del suelo por días. Mientras más frío, peor puede ser. A finales de 2026, Fairbanks cumplía el límite nacional en un promedio de tres años, pero North Pole todavía no. En verano, el humo de los incendios puede cubrir gran parte del estado. En las aldeas se suman el polvo de los caminos y la quema de basura.",
+  "most_at_risk": "Las personas con enfermedades del corazón o de los pulmones (como asma o EPOC), las personas con diabetes, los mayores, los niños y las personas con menos ingresos. En Alaska, eso incluye a las familias en casas que se calientan con una estufa de leña vieja o que echa humo, y a las personas que trabajan o pescan afuera en temporada de incendios.",
+  "what_you_can_do": [
+    {
+      "step": "Revise el aire en AirNow (sitio web o app gratis). En Alaska también puede inscribirse en el sitio web del estado para recibir alertas gratis del aire por mensaje o correo electrónico. En los días malos, mantenga las ventanas cerradas y haga el ejercicio fuerte adentro.",
+      "cost": "gratis",
+      "source": "https://akfireinfo.com/smoke-management/"
+    },
+    {
+      "step": "¿No hay un monitor cerca? Use la vista. Póngase de espaldas al sol y busque puntos conocidos a distancias que sepa. Si solo alcanza a ver de 3 a 5 millas, los niños, los mayores y las personas con enfermedades del corazón o de los pulmones deben hacer menos actividad afuera. Si ve a menos de 3 millas, el aire es malo para todos. Si ve a menos de 1 milla, más o menos, el aire es peligroso.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/air/smoke-faq/"
+    },
+    {
+      "step": "Cuando haya mucho humo, cierre un cuarto pequeño y quédese ahí. No prenda velas, no fume y no use estufa de gas o de leña si lo puede evitar. Cuando el aire se limpie, abra y ventile la casa, aunque sea por poco tiempo.",
+      "cost": "gratis",
+      "source": "https://akfireinfo.com/smoke-management/"
+    },
+    {
+      "step": "Haga un purificador con un ventilador de caja: pegue con cinta un filtro de calefacción MERV 13 de 20 x 20 pulgadas a un ventilador de caja (de 2012 o más nuevo, con la marca UL). Una cubierta de cartón ayuda. Si el ventilador es más viejo, no lo deje prendido mientras duerme. En una aldea, pida el ventilador y filtros extra antes de la temporada de incendios, porque un filtro sucio casi no funciona.",
+      "cost": "varía",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    },
+    {
+      "step": "¿Calienta con leña? Queme solo leña seca. En la zona de Fairbanks y North Pole, durante una alerta de Etapa 1 o Etapa 2 (Stage 1, Stage 2) debe dejar de alimentar la estufa, y el humo tiene que parar en 3 horas. Si la leña es su única buena calefacción, pida al estado un permiso llamado NOASH (sin otra fuente adecuada de calefacción). La regla se puede levantar si se va la luz.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/air/anpms/communities/fbks-pm2-5-curtail-alert"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "División de calidad del aire de Alaska DEC (907-465-5100, o gratis al 866-241-2805)",
+      "why": "Alertas del aire, preguntas sobre el humo y quejas por humo o polvo.",
+      "url": "https://dec.alaska.gov/contact/"
+    },
+    {
+      "name": "Alertas de estufas de leña de Fairbanks y North Pole (907-451-2132)",
+      "why": "Es el número del estado para llamar por las alertas. La página web tiene la alerta de hoy, las reglas para su estufa y los formularios de permiso.",
+      "url": "https://dec.alaska.gov/air/anpms/communities/fbks-pm2-5-curtail-alert"
+    },
+    {
+      "name": "AirNow (EPA)",
+      "why": "La calidad del aire de hoy y el pronóstico donde hay monitores.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "Alaska Native Tribal Health Consortium, ANTHC (consorcio tribal de salud de Alaska; 907-729-1900)",
+      "why": "Su programa de calidad del aire tribal ayuda a las aldeas con el humo, el polvo, las estufas de leña y las casas sanas. También puede escribir a ceh@anthc.org.",
+      "url": "https://anthc.org/contact-us/"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si tiene una enfermedad del corazón o de los pulmones, pregunte qué hacer en los días de aire malo.",
+      "url": "https://dec.alaska.gov/air/smoke-faq/"
+    }
+  ],
+  "honest_limits": "La mayor parte de Alaska no tiene un monitor del aire cerca, así que el número de una zona puede venir de un modelo o de un monitor a muchas millas. No es una medición del aire de su casa o de su calle. El aire cerca de una chimenea con humo o de un montón de cosas quemándose puede estar mucho peor que el número de la zona. Calcular por la distancia que se alcanza a ver es solo una guía aproximada. Los resultados de salud son sobre promedios de largo plazo en muchas personas; no le pueden decir su propio riesgo.",
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/fine-particles-pm25.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "hauled-water",
+  "name": "Agua acarreada (casas sin tuberías de agua)",
+  "category": "water",
+  "what_it_is": "Algunas casas de Alaska no tienen tuberías de agua. Las familias llevan el agua a casa en garrafones y barriles, y muchas usan un honey bucket (una cubeta que sirve de baño). Muchas aldeas tienen una washeteria, un edificio con agua tratada, regaderas, baños y lavadoras.",
+  "where_it_comes_from": "En 2020, unas 3,300 casas en más de 30 comunidades rurales de Alaska no tenían agua por tubería, la mayoría en el oeste de Alaska y a lo largo del río Yukon. Es difícil poner tuberías en suelo congelado, y puede costar $400,000 o más por casa. Las familias llenan en una washeteria o un punto de agua, o usan ríos, lluvia, nieve y hielo. En dos aldeas estudiadas en 2018 y 2019, las familias llevaban a casa de 3 a 5 galones al día por persona, más o menos. Una washeteria también puede cerrar por reparaciones o cuando se congelan sus tuberías.",
+  "health": [
+    {
+      "statement": "Cuando las casas del Alaska rural reciben agua por tubería, la gente probablemente tiene menos infecciones de los pulmones, la piel y el estómago.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 1,032 personas en cuatro aldeas del oeste de Alaska, 3 años antes y 3 años después de que llegaron las tuberías. El uso de agua subió de más o menos 1.5 a 25.7 galones al día por persona. Las visitas a la clínica bajaron 16% por infecciones respiratorias, 20% por infecciones de la piel y 38% por infecciones del estómago. No hubo una aldea de comparación, y una aldea donde solo algunas casas recibieron tuberías no tuvo un cambio claro.",
+      "sources": [
+        "PMID:26837837",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+      ]
+    },
+    {
+      "statement": "Vivir donde pocas casas tienen agua por tubería puede aumentar el riesgo de terminar en el hospital por neumonía, gripe o infecciones de la piel. Parece que importa tener suficiente agua para lavarse, no solo agua limpia para tomar.",
+      "certainty": "low",
+      "who_studied": "Un estudio de registros de hospital de personas nativas del Alaska rural, de 2000 a 2004. Las regiones donde menos casas tenían agua tuvieron unas 2.5 veces más hospitalizaciones por neumonía y gripe, y unas 1.9 veces más por infecciones de la piel. Las hospitalizaciones por diarrea no fueron distintas. Comparó lugares, no personas, así que no puede comprobar la causa. Las casas con mucha gente o los bajos ingresos podrían influir.",
+      "sources": [
+        "PMID:18382002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636427"
+      ]
+    },
+    {
+      "statement": "El agua guardada en casa probablemente agarra gérmenes, aunque estuviera limpia al principio.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de agua guardada en 43 casas sin tuberías en dos aldeas nativas de Alaska, de 2018 a 2019. Unas 30 de cada 100 muestras tenían bacterias coliformes, una señal de advertencia, y 2 de cada 100 tenían E. coli. Parte de esa agua venía de ríos, lluvia o hielo, así que no todos los gérmenes entraron en casa.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469"
+      ]
+    },
+    {
+      "statement": "Una estación para lavarse las manos en casa, con su propio tanque de agua, puede ayudar a la gente a lavarse con agua limpia más seguido. Todavía no sabemos cuántas enfermedades evita.",
+      "certainty": "low",
+      "who_studied": "Entrevistas con 147 hogares en 14 comunidades nativas de Alaska que recibieron una unidad llamada Mini-PASS. De los 139 que dijeron cómo se lavan, el 65% usaba sobre todo la estación, y las casas que la tenían por más tiempo tenían más probabilidad de usarla. También parecían acarrear un poco más de agua, pero eso puede ser casualidad.",
+      "sources": [
+        "PMID:41134308"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés y niños pequeños, los mayores, las personas con el sistema inmunitario débil y las familias grandes que comparten poca agua. También es más difícil para quienes no pueden levantar o cargar mucho, no tienen moto de nieve o cuatrimoto, o tienen una washeteria cerrada o demasiado cara.",
+  "limits": [
+    {
+      "label": "Uso de agua donde se ven beneficios para la salud",
+      "value": "8-14",
+      "unit": "gallons a day per person",
+      "note": "De una guía de capacitación para operadores de agua de Alaska. Cuenta lavarse además de tomar. Es una meta, no una ley.",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "label": "Lo que usaban las aldeas del estudio antes de las tuberías",
+      "value": "1.5",
+      "unit": "gallons a day per person",
+      "note": "Después de que llegaron las tuberías, fue de 25.7.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando pueda, llene en la washeteria o en el punto de agua tratada de la aldea. No deje que la manguera toque el suelo ni el interior de su garrafón, y no tome de la manguera.",
+      "cost": "varía",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "step": "Guarde el agua para tomar en un garrafón de boca pequeña con tapa que cierre bien o con llave. Sírvala vaciándola. No meta tazas ni cucharones, porque es una de las formas principales en que entran los gérmenes. Nunca use un recipiente que haya tenido combustible, cloro o insecticida.",
+      "cost": "varía",
+      "source": "https://cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html"
+    },
+    {
+      "step": "Limpie el garrafón seguido. Lávelo con jabón de platos y enjuáguelo. Luego mezcle 1 cucharadita de cloro sin perfume en 1 cuarto de galón de agua, échelo, cierre y agite para que toque todos los lados. Espere 30 segundos, vacíelo y deje que el garrafón se seque al aire antes de llenarlo.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "¿Usa agua de río, lago, lluvia, nieve o hielo? Déjela asentar o cuélela, y luego hiérvala con burbujas grandes por 2 minutos. Si no puede hervirla, use cloro sin perfume: 8 gotas por galón si la etiqueta dice del 4 al 6 por ciento. Si dice 8.25 por ciento, la EPA dice que use 6 gotas. Mezcle y espere 30 minutos. Use el doble si está turbia o muy fría. Nada de esto quita el combustible.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-disinfection-drinking-water/"
+    },
+    {
+      "step": "Lávese las manos con agua que corra, por ejemplo de un garrafón con llave, en vez de una palangana que todos comparten. Vacíe los honey buckets (cubetas que sirven de baño) solo en el lugar que la aldea tiene para eso, nunca en el patio, una laguna o un río. Use guantes impermeables para ese trabajo y lávese las manos con jabón enseguida.",
+      "cost": "gratis",
+      "source": "https://dec.alaska.gov/eh/solid-waste/how-do-i-dispose-of/honeybucket-waste/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska Native Tribal Health Consortium, ANTHC (consorcio tribal de salud de Alaska; 907-729-1900)",
+      "why": "Trabaja con las aldeas en agua y drenaje. Pregunte por Mini-PASS, una estación para lavarse las manos y un baño con ventilación para casas sin tuberías.",
+      "url": "https://anthc.org/contact-us/"
+    },
+    {
+      "name": "La organización tribal de salud de su región",
+      "why": "Pida su programa de salud ambiental. Muchas tienen personal que ayuda en las aldeas con preguntas sobre el agua, el aire y el moho de la casa. Esta página tiene la lista de organizaciones.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Village Safe Water Program de Alaska DEC (programa de agua segura para aldeas; 907-465-5124)",
+      "why": "El programa del estado que ayuda a las aldeas a construir sistemas de agua y drenaje. Su tribu o ciudad puede preguntar cómo va su aldea.",
+      "url": "https://dec.alaska.gov/contact/"
+    },
+    {
+      "name": "Alaska DEC Drinking Water Program (programa de agua potable del estado; 907-269-7656, o 1-866-956-7656 fuera de Anchorage)",
+      "why": "Pregunte si se analiza el agua de su punto de agua, y si hay algún aviso de hervirla.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    }
+  ],
+  "honest_limits": "Los conteos de casas son de 2020 o antes, así que su aldea puede haber cambiado. Los estudios vieron pocas aldeas. No le pueden decir si su propia agua es segura hoy. Solo una prueba puede. Acarrear agua es un trabajo duro que las familias han hecho bien por mucho tiempo, y no tener tuberías no es culpa de la familia.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/hauled-water.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

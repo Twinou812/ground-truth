@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El fluoruro alto en el agua de pozo casi siempre es natural y viene de minerales de la roca. Buscamos un mapa o un conteo del estado sobre fluoruro alto en pozos de Alaska y no lo encontramos. Eso no quiere decir que no haya. Quiere decir que la única manera de saber es analizar su propio pozo. La página del estado sobre el agua subterránea nombra el hierro, el manganeso y el arsénico, no el fluoruro, como los problemas naturales más comunes en Alaska.",
+  "most_at_risk": "Los bebés y los niños hasta más o menos los 8 años, cuyos dientes todavía se están formando, sobre todo los bebés que toman fórmula preparada con agua de pozo con mucho flúor. Las personas que toman agua con flúor muy alto por muchos años tienen riesgo de problemas en los huesos.",
+  "what_you_can_do": [
+    {
+      "step": "Si tiene un niño pequeño y su agua es de pozo, haga analizar el fluoruro. Solo una prueba de laboratorio lo puede encontrar.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Tres laboratorios de Alaska están en la lista certificada del estado para fluoruro: SGS en Anchorage (907-562-2343), Alaska Water Laboratories en Wasilla (907-373-6130) y Admiralty Environmental en Juneau (907-463-4415). Si vive donde no llegan las carreteras, llame y pregunte si puede mandar la muestra por correo, y el precio.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/lab/chem-lab-cert-status/"
+    },
+    {
+      "step": "Si su pozo pasa de 2 mg/L, dé otra agua para tomar a los niños de 8 años o menos. El agua embotellada con la etiqueta 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) tiene poco o nada de flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para los bebés que toman fórmula, la fórmula lista para tomar tiene poco flúor; o mezcle la fórmula en polvo con agua embotellada baja en flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista para el flúor. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska DEC Drinking Water Program (programa de agua potable del estado; 907-269-7656, o 1-866-956-7656 fuera de Anchorage)",
+      "why": "Pregunte qué laboratorio puede hacer esta prueba y qué quiere decir su resultado. Si su agua viene del sistema de una aldea o ciudad, pida los resultados de sus pruebas.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    },
+    {
+      "name": "Programa de Salud Ambiental de la Division of Public Health de Alaska (907-269-8000)",
+      "why": "Preguntas de salud sobre el fluoruro en su agua.",
+      "url": "https://health.alaska.gov/en/education/alaska-lead-surveillance/"
+    },
+    {
+      "name": "La organización tribal de salud de su región",
+      "why": "Pida su programa de salud ambiental. Muchas tienen personal que ayuda en las aldeas con preguntas sobre el agua, el aire y el moho de la casa. Esta página tiene la lista de organizaciones.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "Para la gente de Metlakatla. La EPA, no el estado, hace cumplir las reglas del agua potable en los sistemas públicos de la reserva de la Metlakatla Indian Community.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/fluoride.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}

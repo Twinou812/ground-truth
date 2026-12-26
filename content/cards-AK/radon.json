@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps where a house touches the ground. The hills around Fairbanks are known for it. By April 2022 the state had results from more than 2,500 places in Alaska. State geologists say they still don't know what share of Alaska homes have high radon, and that levels can differ a lot from one building to the next. Nationwide, it is about 1 home in 15.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Order a free test kit from the state. For the 2026-27 season, any Alaskan can ask on the state's website, and kits are mailed out through March 31, 2027. That works for villages too. If the free ones are gone, call 1-800-478-8324 and ask how to buy one.",
+      "cost": "free",
+      "source": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. When the time is up, seal it and mail it on the next mail run. A late sample may not count, so ask the state how soon it must arrive.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test again. Alaska's radon program can give you a long-term kit. Call 907-269-6401. If the two short tests average 4 or more, or a long test is 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. EPA says it costs about as much as other common home repairs. Get more than one price, ask for a certified radon contractor, and test again after. If no contractor comes to your town, ask the Cooperative Extension Service at 1-877-520-5211 for advice.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska Radon Program, state geological survey (907-269-6401)",
+      "why": "Free test kits, and questions about your result. Main office: 907-451-5000.",
+      "url": "https://dggs.alaska.gov/hazards/radon.html"
+    },
+    {
+      "name": "Alaska Radon Hotline (1-800-478-8324)",
+      "why": "Talk to someone who knows Alaska homes.",
+      "url": "https://dggs.alaska.gov/webpubs/dggs/ic/text/ic082_v2.pdf"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "University of Alaska Fairbanks Cooperative Extension Service (1-877-520-5211)",
+      "why": "Free guides and advice on well water and home care in Alaska.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. Whole card: only where_it_comes_from, what_you_can_do and who_to_call are Alaska's; the rest is New Mexico's radon card word for word, so see that card's notes for its health and limits sources. SOURCES: free kits, online form, mid-November to March 31, 2027, long-term kits after a result of 4 or more, 907-269-6401 (this is the radon program manager's line, the only program number the state gives), 907-451-5000: https://dggs.alaska.gov/hazards/radon.html . Hotline 1-800-478-8324: DGGS IC 82 v.2 and a UAF release of January 2023; call it, because it may ring at UAF Extension. 'We do not know the statistics for Alaska' is DGGS's own sentence. Fairbanks hills and more than 2,500 test locations as of April 19, 2022: https://dggs.alaska.gov/webpubs/dggs/po/oversized/po2022_006_sh001.pdf . NOT FOUND: a percent of Alaska homes over 4. KITS IN THE MAIL: 'a late sample may not count' is common kit advice and was not on the pages read; ask the program, since village mail can be slow. The kit date will be stale after March 2027. The two national hotline numbers are on EPA's hotline page. Tightly sealed homes and permafrost as radon factors: no source read, so left out. CALL-CHECK: 907-269-6401, 907-451-5000, 1-800-478-8324, 1-800-557-2366, 1-800-644-6999, 1-877-520-5211, 1-800-784-8669."
+}

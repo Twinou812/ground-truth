@@ -1,0 +1,78 @@
+{
+  "where_it_comes_from": "Homes built before 1978 may have lead paint, often under newer layers. The state says most Alaska homes are newer than that and don't have it. If yours is older, dust builds up on windowsills, floors, porches and stairs, and sanding or scraping old paint during repairs spreads it. Boat paint can have lead too, so scrape and sand boats away from the house.",
+  "health": [
+    {
+      "statement": "Lead does harm children's learning and attention, even at low levels, and some of the harm can be permanent. No safe blood lead level in children has been found.",
+      "certainty": "strong",
+      "who_studied": "CDC's review for its 2021 blood lead reference value update, and a pooled study of 1,333 children followed from birth or infancy in seven countries, which found lower IQ scores as blood lead rose, including at levels under 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Most children with lead in their blood don't look or act sick, so a blood test is the best way to know.",
+      "certainty": "strong",
+      "who_studied": "CDC guidance for parents and doctors. CDC says a blood lead test is the best way to tell.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "In studies, teaching families about lead or extra dust cleaning, by themselves, did not clearly lower children's blood lead. Cleaning is still recommended, but it doesn't replace fixing peeling paint and getting your child tested.",
+      "certainty": "moderate",
+      "who_studied": "A 2020 Cochrane review of 17 trials with 3,282 children under 6, mostly in low-income city neighborhoods in North America. Education or dust-control alone showed no clear drop in blood lead. The reviewers said better trials that fix several lead sources at once are needed.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Children under 6, especially crawling babies and toddlers who put hands and toys in their mouths, and pregnant women (lead can pass to the baby). Families in older rental housing with peeling paint face the most risk.",
+  "what_you_can_do": [
+    {
+      "step": "Clean weekly with water: wet-mop floors and wipe windowsills and window wells with a damp cloth. Don't dry sweep. Wash children's hands and toys often, and take shoes off at the door.",
+      "cost": "free",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Ask your clinic about a blood lead test for your child. It takes a finger stick. In Alaska, children on Medicaid must be tested at 12 and 24 months. The state gives test kits to its Public Health Centers, so off the road system ask your village clinic or nearest center. Ask about any cost.",
+      "cost": "varies",
+      "source": "https://health.alaska.gov/en/education/get-lead-out/"
+    },
+    {
+      "step": "Renting or buying a pre-1978 home? You should get a lead disclosure form, the 'Protect Your Family From Lead' booklet and a lead warning in the lease. Buyers get 10 days to have the home checked.",
+      "cost": "free",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Keep kids away from peeling paint and from surfaces they chew, like windowsills. Cover spots with contact paper or duct tape until they're fixed.",
+      "cost": "about $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Don't sand, scrape or dry-scrape old paint yourself. For repairs in a home built before 1978, hire a contractor certified as lead-safe by EPA, and keep children away from the dust. If no one near you is certified, call 1-800-424-LEAD and ask how to do small jobs safely.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska Lead Surveillance Program (907-269-8000)",
+      "why": "Questions about lead and blood tests. If a child's test is 3.5 µg/dL or more, staff call the family to help find where the lead came from.",
+      "url": "https://health.alaska.gov/en/education/get-lead-out/"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Questions about lead, and if you didn't get the lead disclosure form when renting or buying an older home.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "Your village clinic or doctor",
+      "why": "Ask about a blood lead test.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. SOURCES: 'most Alaska homes are newer and lack lead paint or pipes', other lead sources, Medicaid tests at 12 and 24 months and follow-up at 3.5 µg/dL: https://health.alaska.gov/en/education/get-lead-out/ . Kits to Public Health Centers: https://health.alaska.gov/en/education/alaska-lead-surveillance/ . The state page gives no catch-up age for older Medicaid children and no cost. HEALTH: only the second statement's source text changed (Texas removed), as in New Mexico. Contractor step: EPA's page supports hiring a lead-safe contractor and keeping children from lead; it does not mention pregnant women, so that part of the base wording was changed. The HUD page gives 1-800-424-LEAD for people who did not get the disclosure form. Whether that line helps with small home jobs should be asked. Marine paint is on the state's list of lead sources; 'scrape and sand boats away from the house' is our wording. Old military housing was not looked up. CALL-CHECK: 907-269-8000, 1-800-424-LEAD (1-800-424-5323)."
+}

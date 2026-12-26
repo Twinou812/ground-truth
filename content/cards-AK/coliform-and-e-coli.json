@@ -1,0 +1,112 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, sewage lagoons, animal waste, flood water, or surface water leaking in through a loose or cracked well cap. Spring breakup, ice jam floods and storm surges are common times for this in Alaska. Village and city water can have trouble too. The state calls for a boil water notice when E. coli is confirmed, when pressure drops in the pipes, or after a flood. Germs can also get into water that is hauled or stored at home.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Alaska.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children, older adults, pregnant people and anyone with a weak immune system. Families on private wells, especially after a flood, and families who haul water or live under a long boil water notice.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "Alaska DEC says a well with coliform bacteria should not be used for drinking until it is disinfected and tested again.",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Under a boil water notice, or if a test finds germs, boil water hard for at least 2 minutes before you drink it, cook with it or brush your teeth. Let it cool and keep it in clean, covered containers.",
+      "cost": "free",
+      "source": "https://dec.alaska.gov/eh/dw/consumer/"
+    },
+    {
+      "step": "Can't boil? Use plain, unscented household bleach and read its label for the strength. For each gallon of clear water, stir in 8 drops if it is 4 to 6 percent. If it is 8.25 percent, EPA says 6 drops. Wait 30 minutes. Use twice as much if the water is cloudy or very cold. Neither bleach nor boiling makes water with fuel in it safe.",
+      "cost": "free",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-disinfection-drinking-water/"
+    },
+    {
+      "step": "Test your well for coliform bacteria at least once a year. Test again after a flood, a broken well cap, a septic problem, or a change in taste, smell or look.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    },
+    {
+      "step": "Find a lab near you. The state's list has labs in many hub towns, such as Bethel (907-543-6421), Nome (907-443-3294), Dillingham (907-842-3396) and Kodiak (907-486-8076), and in cities on the road system. Call first. Samples have to be fresh, so ask how many hours you have before you put one on a plane.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/lab/micro-lab-cert-status/"
+    },
+    {
+      "step": "If your well tests positive, don't drink from it until it has been disinfected and a new test is clean. The state has a free step-by-step guide that uses household bleach.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/dw/dwp/private-wells/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alaska DEC Drinking Water Program (907-269-7656, or 1-866-956-7656 outside Anchorage)",
+      "why": "Ask about a boil water notice, well tests and how to disinfect a well. For an emergency after hours, call 907-451-2138.",
+      "url": "https://dec.alaska.gov/eh/dw/contact/"
+    },
+    {
+      "name": "Alaska Division of Public Health, Environmental Public Health Program (907-269-8000)",
+      "why": "Health questions, like being sick after drinking the water.",
+      "url": "https://health.alaska.gov/en/education/alaska-lead-surveillance/"
+    },
+    {
+      "name": "Your regional tribal health organization",
+      "why": "Ask for its environmental health program. Many have staff who can help with home water, air and mold questions in villages. This page lists each organization.",
+      "url": "https://www.ihs.gov/alaska/tribalhealthorganizations/"
+    },
+    {
+      "name": "EPA Region 10 tribal drinking water program (206-553-6253)",
+      "why": "For people in Metlakatla. EPA, not the state, enforces drinking water rules for public water systems on the Metlakatla Indian Community's reservation.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. SOURCES: open boil water and do not drink notices are on a state map linked from https://dec.alaska.gov/eh/dw/consumer/ . CONFLICT: DEC's consumer and disinfection pages say boil 2 minutes; its emergency supply page says 1 minute (3 above 6,500 feet); an old Extension sheet says 3 to 5. We use 2. Fuel sentence: https://dec.alaska.gov/eh/dw/resources/emergency-water-supply . Bleach dose: 8 drops for 4 to 6 percent bleach is DEC's; 6 drops for 8.25 percent is EPA's (https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water). CONFLICT: DEC's table says 4 drops for 7 to 10 percent; we follow EPA. LABS: none of the four labs named is marked as refusing public samples; the Kotzebue lab (Maniilaq) is. 'Samples have to be fresh' and 'ask how many hours' is our wording: the DEC lab page gives no hours. 90 percent of rural residents on groundwater: https://dec.alaska.gov/eh/dw/resources/groundwater-in-alaska . The after-hours number 907-451-2138 is on https://dec.alaska.gov/eh/dw/ and is also the program manager's own line. HEALTH: only the third statement changed (Texas removed). LIMITS: only the middle row changed. CALL-CHECK ALSO: 907-543-6421, 907-443-3294, 907-842-3396, 907-486-8076, 907-451-2138, 907-269-8000. WELLS: DEC says it does not sample, test or regulate private wells; only the Municipality of Anchorage and the City of North Pole set private well standards. DEC tells owners to test at least yearly for nitrate and coliform, and for arsenic in some areas. LAB LIST CONFLICT: DEC's chemistry lab list (revised 11/12/2026) still shows SGS Anchorage's certificate expiring 7/30/2026, while the other Alaska labs show 6/30/2027. Call DEC lab certification (907-375-8210) or SGS (907-562-2343) before launch. The list doesn't say whether a lab takes home-well samples, takes mailed samples or what it charges; none of the labs was called. No free or low-cost state well test program was found for Alaska. METLAKATLA: a 2025 EPA order says EPA has primary enforcement responsibility for public water systems on the reservation (https://www.epa.gov/system/files/documents/2025-07/sdwa-aoc-metlakatla-2025.pdf). PHONES TO CALL-CHECK: 907-269-7656, 1-866-956-7656, 206-553-6253, 907-269-8000, 1-877-520-5211 (from an older Extension guide) and any lab number on this card. The IHS list has no phone numbers. "
+}

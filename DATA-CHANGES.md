@@ -100,3 +100,7 @@ Changes made to the published data files after they were built by the pipeline.
 - 10 ZIP code areas in Texas, Louisiana, New Mexico and Oklahoma also have a water system from a neighbor state. The report names it now, with its state (neighbors.json, made by pipeline-us/neighbors.py from EPA's service map).
 - Oklahoma: 6 more systems are tied to a ZIP code. 58 (16,225 people) are still told by county.
 - Private well tests: each line of the report now gives its own number of wells. Before, one number stood over all of them. No data changed.
+
+## 2026-12-26 (JOB44): Alaska added
+- Built by pipeline-us/ and pipeline-akaz/, not by hand. 408 community water systems, 3 of them told by county because nothing ties them to a ZIP code.
+- 44 systems with an open boil water or do-not-drink notice on the state's list on December 26, 2026.

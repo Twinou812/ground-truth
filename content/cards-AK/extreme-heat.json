@@ -1,0 +1,90 @@
+{
+  "where_it_comes_from": "Alaska summers bring long hours of sun, and hot spells do happen. The National Weather Service began giving heat advisories in Alaska in June 2025. The level depends on the place: a high of 85°F in some zones near Fairbanks, 75°F in others, and 80°F in the zones Juneau covers. That is lower than in hotter states, because people here aren't used to heat. Heat can also come with wildfire smoke, which makes it hard to open a window.",
+  "health": [
+    {
+      "statement": "Heat stroke is a medical emergency. Signs are a body temperature of 103°F or higher, hot red skin, a fast strong pulse, confusion, or passing out.",
+      "certainty": "strong",
+      "who_studied": "CDC public health guidance on heat-related illness.",
+      "sources": [
+        "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+      ]
+    },
+    {
+      "statement": "During heat waves, people who are bedbound, can't care for themselves, rarely leave home, or have mental illness, heart disease or lung disease are much more likely to die. Working air conditioning at home, time in cool places, and regular contact with others are linked to much lower risk.",
+      "certainty": "moderate",
+      "who_studied": "A 2007 review that pooled 6 case-control studies of 1,065 heat-wave deaths. Air conditioning at home was linked to about 77% lower odds of death. These are observational studies, not trials.",
+      "sources": [
+        "PMID:17698676"
+      ]
+    },
+    {
+      "statement": "Experts disagree about electric fans in very hot weather. One modeling study says fans don't make heat stress worse for healthy older adults up to about 100°F (38°C), or about 98°F (37°C) for older adults on some medicines. A 2024 review says fans don't cool the body enough above 95°F (35°C), especially for people 65 and older, who sweat less. To be safe, older adults should not rely on a fan alone when it's over 95°F.",
+      "certainty": "contested",
+      "who_studied": "A 2021 computer model of heat stress for young adults, older adults and older adults on certain medicines, using 13 years of weather from 108 cities; and a 2024 expert review of the lab studies behind newer fan advice.",
+      "sources": [
+        "PMID:34119011",
+        "PMID:38580427"
+      ]
+    },
+    {
+      "statement": "In Alaska, warm days that would seem mild elsewhere likely raise the risk of heat illness and heart trouble. Several warm days in a row likely add to it.",
+      "certainty": "moderate",
+      "who_studied": "A University of Alaska Anchorage study of emergency room visits in Anchorage, Fairbanks and the Mat-Su Valley, summers 2015 to 2019. Heat illness visits rose once it felt like 70°F or more. Heart attack visits rose about 7% for each extra day in a row that warm. It didn't cover villages.",
+      "sources": [
+        "PMID:37224069"
+      ]
+    }
+  ],
+  "most_at_risk": "Adults 65 and older, babies and young children, pregnant people, people with long-term health conditions (such as heart, lung or mental health conditions), people who work or exercise outdoors, people living alone, and anyone in a home that holds heat and has no way to cool it.",
+  "what_you_can_do": [
+    {
+      "step": "Know the danger signs. Call 911 for heat stroke: 103°F+ temperature, hot red skin, confusion or passing out. Move the person somewhere cool, cool them with wet cloths or a cool bath, and give them nothing to drink. For heat exhaustion (heavy sweating, cool clammy skin, cramps, dizziness), move somewhere cool and sip water; get medical help if vomiting, getting worse, or lasting over an hour. If there is no ambulance where you live, call your village clinic or health aide right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Check on older neighbors and relatives at least once a day during heat waves. Staying in contact is linked to lower risk of dying.",
+      "cost": "free",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "Take heat seriously sooner than people do farther south. In a study of Alaska emergency rooms, heat illness visits rose on days that felt like 70°F or more. Slow down outdoor work, drink water, and rest in the shade.",
+      "cost": "free",
+      "source": "PMID:37224069"
+    },
+    {
+      "step": "Shade the windows that face the sun. If the air is clear, open windows when it is cooler outside than inside. If there is wildfire smoke, keep windows shut and use a fan to move the air. If it gets too hot inside, go somewhere cooler with cleaner air.",
+      "cost": "free",
+      "source": "https://dec.alaska.gov/air/smoke-faq/"
+    },
+    {
+      "step": "Ask where to cool off. Call 2-1-1 or 1-800-478-2221 on weekdays, or ask your tribe, city or borough if a school, library or community hall is open.",
+      "cost": "free",
+      "source": "https://www.seniorvoicealaska.com/story/2025/07/01/news/alaska-211-what-it-is-and-how-it-can-help-you/3981.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911, or your village clinic",
+      "why": "Signs of heat stroke: confusion, passing out, very high body temperature.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "Alaska 211 (dial 2-1-1 or 1-800-478-2221)",
+      "why": "Local help and places to go. A person answers on weekdays. The list is online all the time.",
+      "url": "https://www.seniorvoicealaska.com/story/2025/07/01/news/alaska-211-what-it-is-and-how-it-can-help-you/3981.html"
+    },
+    {
+      "name": "National Weather Service heat advisories in Alaska",
+      "why": "Explains the temperature that brings a heat advisory in your part of the state.",
+      "url": "https://www.weather.gov/media/notification/pdf_2025/scn25-39_heat_advisory_public_notice_AR.pdf"
+    },
+    {
+      "name": "Alaska Division of Public Health, Environmental Public Health Program (907-269-8000)",
+      "why": "Questions about heat, smoke and your health.",
+      "url": "https://health.alaska.gov/en/education/alaska-lead-surveillance/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Alaska card written 2026-12-25. Fields not in this file use the base card. All pages were read on 2026-12-25 through a fetch tool that summarizes a stored copy, so a person should open each link once. Steps carried over from the base card keep the base card's source. SOURCES: heat advisories began on or about June 2, 2025 for the Fairbanks and Juneau forecast offices: NWS notice (in who to call). It lists no Anchorage office zones, so a person should ask NWS whether Anchorage and Southcentral now have them. First advisory in June 2025 and earlier use of special weather statements: https://www.uaf.edu/news/alaska-climate-report-june-jumped-from-cool-to-hot.php . HEALTH: three base statements are unchanged; the fourth is Alaska's. PMID 37224069 (DOI 10.1289/EHP11363; a correction was published, PMID 37347670, not read): odds ratio 13.84 (4.05 to 47.29) for heat illness above a heat index of 70°F; heart attack odds up 7% for each extra day above 70°F. The wide range means few cases. 'Slow down, drink water, rest in the shade' and 'open windows when it is cooler outside' are common sense wording, not on the cited pages. HeatRisk was removed from who to call because we did not confirm it covers Alaska. COOL PLACES: no list of cooling centers in Alaska was found. SHUTOFFS: no Alaska hot-weather shutoff rule was looked up. CALL-CHECK: 2-1-1 and 1-800-478-2221 (also on a FEMA page; alaska211.org did not open), 907-269-8000."
+}

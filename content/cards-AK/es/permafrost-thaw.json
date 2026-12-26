@@ -1,0 +1,105 @@
+{
+  "id": "permafrost-thaw",
+  "name": "Suelo que se descongela (permafrost)",
+  "category": "home",
+  "what_it_is": "El permafrost es suelo que sigue congelado durante el verano. Solo es firme mientras está congelado. Cuando se descongela, el hielo que tiene se derrite, y el suelo se puede hundir, inclinar o volver lodo.",
+  "where_it_comes_from": "El permafrost está debajo de más o menos el 85% de Alaska. El clima más cálido lo descongela. También lo hacen el calor de una casa, el agua tibia de una fuga, los charcos, la nieve profunda y quitar el musgo y la tundra. Un informe de 2019 de la Universidad de Alaska calificó a 34 de 187 aldeas con riesgo alto por el suelo que se descongela. En Point Lay (Kali), en el North Slope, más o menos el 60% de la zona donde vive la gente está ahora sobre suelo roto por el hielo que se derrite. En 1949 era cerca del 5%.",
+  "health": [
+    {
+      "statement": "El suelo que se descongela sí daña las casas y las tuberías de agua y drenaje. Los pisos se inclinan, las paredes se agrietan y las tuberías se rompen o se hunden.",
+      "certainty": "strong",
+      "who_studied": "Científicos de la University of Alaska Fairbanks que perforaron 62 hoyos y midieron el suelo en Point Lay de 2022 a 2024, donde la gente reporta tuberías rotas de agua y drenaje. Guías de construcción de la universidad y de un laboratorio nacional de energía describen el mismo daño.",
+      "sources": [
+        "https://www.uaf.edu/news/research-highlights-rapid-permafrost-thaw-at-point-lay-alaska.php",
+        "https://www.uaf.edu/ces/publications/database/housing/permafrost-building-problem.php",
+        "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+      ]
+    },
+    {
+      "statement": "Una casa agrietada por el suelo que se hunde puede dejar entrar lluvia y nieve y ponerse húmeda. Las casas húmedas y con moho se relacionan con más tos, silbidos en el pecho, infecciones respiratorias y ataques de asma.",
+      "certainty": "low",
+      "who_studied": "La revisión de 2009 de la Organización Mundial de la Salud encontró evidencia fuerte sobre las casas húmedas en general. La relación con el suelo que se descongela viene de un documento de Harvard de 2025 que habla de casas agrietadas y con moho en Nunapitchuk. No encontramos ningún estudio que lo haya medido.",
+      "sources": [
+        "https://www.cdc.gov/mold/pdfs/summary-of-2009-WHO-Guidelines-for-Indoor-Air-Quality-Dampness-and-Mould_508.pdf",
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    },
+    {
+      "statement": "Cuando el deshielo del suelo rompe las tuberías de agua y las familias tienen que acarrearla, pueden aumentar las infecciones.",
+      "certainty": "low",
+      "who_studied": "Esto se deduce de un estudio de cuatro aldeas del oeste de Alaska, donde las infecciones bajaron después de que llegó el agua por tubería. No encontramos estudios de lo que pasa cuando se pierden las tuberías. Vea la tarjeta sobre agua acarreada.",
+      "sources": [
+        "PMID:26837837",
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    },
+    {
+      "statement": "No sabemos cuántas personas en Alaska se han enfermado por el suelo que se descongela.",
+      "certainty": "unknown",
+      "who_studied": "Buscamos y no encontramos ningún conteo. El documento de Harvard lo llama un problema de salud ignorado.",
+      "sources": [
+        "https://www.belfercenter.org/research-analysis/permafrost-thaw-alaska-overlooked-climate-health-crisis"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias en casas sobre suelo fino, húmedo y con hielo, como limo y turba. Las casas pegadas al suelo, o donde se juntan nieve y agua a un lado. Las aldeas con tuberías de agua y drenaje enterradas. Los mayores, los bebés y las personas con asma corren más riesgo si la casa se pone fría, húmeda o con moho.",
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Camine alrededor de su casa cada primavera y otoño y busque cambios: grietas nuevas en las paredes, puertas o ventanas que se atoran, pisos o escalones inclinados, y charcos cuando no ha llovido. Tome fotos y anote la fecha. Ese registro ayuda cuando pida apoyo.",
+      "cost": "gratis",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Ayude a que el aire frío llegue al suelo en invierno. No deje que la nieve se amontone contra la casa, y saque la nieve, la chatarra y las cosas guardadas de debajo de una casa elevada para que pase el viento.",
+      "cost": "gratis",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "No toque el musgo ni la tundra alrededor de la casa. Funcionan como una cobija que mantiene el suelo congelado. Use caminos de tablas y no maneje por encima.",
+      "cost": "varía",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Mantenga el agua lejos de la casa. Use canaletas y un tubo que lleve lejos el agua del techo, rellene con grava los lugares bajos, y arregle rápido hasta las fugas pequeñas de agua o drenaje. El agua tibia descongela el suelo muy pronto.",
+      "cost": "varía",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    },
+    {
+      "step": "Si su casa está sobre postes o pilotes, quizá se pueda volver a nivelar con gatos de tornillo o cuñas. Es un trabajo pesado y peligroso, así que busque a alguien que ya lo haya hecho. Antes de construir o mover una casa, pregunte por una prueba del suelo.",
+      "cost": "varía",
+      "source": "https://www.commerce.alaska.gov/web/Portals/4/pub/NFIP/NREL-Permafrost-Guidebook-2024.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Cooperative Extension Service de la University of Alaska Fairbanks (servicio de extensión; 1-877-520-5211)",
+      "why": "Guías gratis y consejos para casas sobre suelo congelado.",
+      "url": "https://www.uaf.edu/ces/publications/database/insects-pests/contaminants.php"
+    },
+    {
+      "name": "Alaska Housing Finance Corporation (agencia de vivienda del estado; 1-800-478-2432)",
+      "why": "Mejoras gratis para proteger del frío las casas que cumplen los límites de ingresos. Pregunte quién atiende su zona y si hay ayuda para reparar cimientos.",
+      "url": "https://www.ahfc.us/efficiency/energy-programs/weatherization"
+    },
+    {
+      "name": "Alaska Division of Community and Regional Affairs (oficina del estado para comunidades; 907-269-4588)",
+      "why": "Para líderes de tribus y ciudades: trabaja con ANTHC para ayudar a las aldeas a planear ante el deshielo del suelo, las inundaciones y la erosión.",
+      "url": "https://www.commerce.alaska.gov/web/dcra/PlanningLandManagement/CommunityRiskAssessmentandResiliencePlanningPartnership"
+    },
+    {
+      "name": "Alaska Native Tribal Health Consortium, ANTHC (consorcio tribal de salud de Alaska; 907-729-1900)",
+      "why": "Su Center for Environmentally Threatened Communities (centro para comunidades amenazadas) ayuda a las aldeas que enfrentan el deshielo del suelo. También pregunte aquí por tuberías rotas de agua o drenaje.",
+      "url": "https://anthc.org/contact-us/"
+    },
+    {
+      "name": "El operador de agua de su aldea o su compañía de agua",
+      "why": "Avíseles de inmediato si ve un lugar mojado, una tubería que se hunde o poca presión.",
+      "url": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    }
+  ],
+  "honest_limits": "Un mapa o la calificación de una aldea no le puede decir qué hay debajo de su casa. Dos casas vecinas pueden estar sobre suelos muy distintos, y solo perforar lo puede mostrar. Estos pasos pueden hacer más lento el deshielo del suelo alrededor de una casa. No lo pueden detener, ni arreglar una casa que ya está fallando. Las calificaciones de las aldeas son de 2019.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AK/permafrost-thaw.json. See that file's reviewer_notes for every source, every phone number and what could not be verified. Names of agencies stay in English so people can find them. Whether these offices answer in Spanish was not checked. Have a native Spanish speaker review before launch."
+}
