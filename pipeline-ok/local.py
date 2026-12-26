@@ -172,7 +172,7 @@ def save(name, obj):
 
 
 def build():
-    import geopandas as gpd
+    import geopandas as gpd, shapely
     built, pulled = dt.date.today().isoformat(), day().name
     occ = {"name": "Oklahoma Corporation Commission well list (RBDMS)", "url": WELLS_PAGE, "pulled": pulled}
     ws, q = wells()
@@ -185,11 +185,21 @@ def build():
     shapes = zcta_outlines()
     pts = gpd.GeoDataFrame({"api": [w[0] for w in ws], "s": [w[3] for w in ws]}, geometry=gpd.points_from_xy([w[2] for w in ws], [w[1] for w in ws]), crs=4326)
     j = gpd.sjoin(pts, shapes, predicate="within").drop_duplicates("api")
-    n, orphans = j.groupby("zcta").size().to_dict(), j[j.s.isin(list(ORPHAN))].groupby("zcta").size().to_dict()
     zs = zips()
-    known = [z["zcta"] for z in zs if z["county_name"] != "Osage"]
+    # A ZIP code area that is mostly in Osage County can reach past the county line, like Bartlesville's 74003. The Commission does
+    # have wells there, so they are counted. One the list puts in another county but more than a mile inside Osage has a wrong place
+    # or a wrong county, and isn't counted for such a ZIP code area. (The app's county line is simplified, so it gets that mile.)
+    line = {z["zcta"] for z in zs if z["county_name"] == "Osage"}
+    osage = next(shapely.geometry.shape(f["geometry"]) for f in json.loads((SITE / "counties.json").read_text())["features"] if f["properties"]["name"] == "Osage")
+    deep = gpd.GeoSeries([osage], crs=4326).to_crs(5070).iloc[0].buffer(-1609.344)
+    wrong = j.zcta.isin(line) & j.geometry.to_crs(5070).within(deep)
+    print(f"{int(wrong.sum()):,} wells the list puts in another county are more than a mile inside Osage County: not counted for its ZIP code areas")
+    j = j[~wrong]
+    n, orphans = j.groupby("zcta").size().to_dict(), j[j.s.isin(list(ORPHAN))].groupby("zcta").size().to_dict()
+    known = [z["zcta"] for z in zs]
+    print("ZIP code areas mostly in Osage County, with wells past its line:", ", ".join(f"{z} {n[z]:,} ({orphans.get(z, 0):,} orphans)" for z in sorted(line) if n.get(z)) or "none")
     note = ("Wells the Commission's list shows as not plugged (" + ", ".join(f"{k}: {v}" for k, v in {**NOT_PLUGGED, **ORPHAN}.items()) + "). Not plugged doesn't mean producing. "
-            "The Commission has no oil and gas jurisdiction in Osage County, so nothing is counted there. "
+            "The Commission has no oil and gas jurisdiction in Osage County, so nothing is counted there. A ZIP code area that reaches past its line has a count for the other side. "
             f"Left out: {sum(q['status'][s] for s in NOT_EXPLAINED):,} rows with no status, and {q['noplace']:,} wells not plugged that have no usable location.")
     meta = lambda src, notes, **k: {"sources": src, "built": built, "notes": notes, **k}
     save("oil-gas.json", {"meta": meta([occ], note, unknown_counties=["Osage"]), "rows": [{"zcta": z, "wells": int(n.get(z, 0))} for z in known if n.get(z, 0)]})
@@ -235,14 +245,19 @@ def build():
     m = g.to_crs(5070)
     c, r = m.geometry.representative_point().to_crs(4326), (m.area / math.pi) ** 0.5 / 1609.344
     print(f"mine waste areas: {len(g)}, {m.area.sum() / 4046.856:,.0f} acres in all")
-    sites = [{"name": f"({n.strip()})" if (n or "").strip() else "", "lat": round(p.y, 4), "lon": round(p.x, 4), "r": round(x, 2)} for n, p, x in zip(g["Name"], c, r)]
+    # The ZIP code areas each one reaches into, so a ZIP code's report lists them however far they are from its middle.
+    hit = gpd.sjoin(g.assign(at=range(len(g)), geometry=g.geometry.make_valid())[["at", "geometry"]], shapes, predicate="intersects").groupby("at")["zcta"].agg(lambda v: sorted(set(v))).to_dict()
+    print("mine waste areas by ZIP code area:", dict(sorted(collections.Counter(z for v in hit.values() for z in v).items())))
+    sites = [{"name": f"({n.strip()})" if (n or "").strip() else "", "lat": round(p.y, 4), "lon": round(p.x, 4), "r": round(x, 2), "zips": hit.get(i, [])} for i, (n, p, x) in enumerate(zip(g["Name"], c, r))]
     deq = {"name": "Oklahoma DEQ map of Tar Creek mine waste areas, 2012", "url": WASTE_URL, "pulled": pulled}
     save("local-sites.json", {"meta": meta([deq], "139 areas drawn by DEQ from 2012 aerial pictures. Cleanup has taken many away since. Not a test of any yard."), "groups": [{
         "key": "tar_creek_waste", "section": "nearby", "miles": 2, "card": "superfund-sites", "url": "https://oklahoma.gov/deq/divisions/land-protection/cleanup-redevelopment/superfund/tar-creek-superfund-site.html",
-        "en": {"title": "Old lead and zinc mine waste (chat) that the state mapped in 2012, within {mi} miles:", "item": "{miles} miles away {name}",
+        "en": {"title": "Old lead and zinc mine waste (chat) that the state mapped in 2012, within {mi} miles:",
+               "title_zip": "Old lead and zinc mine waste (chat) that the state mapped in 2012, in this ZIP code area or within {mi} miles of its middle:", "item": "{miles} miles away {name}",
                "note": "Stay off these piles and don't use chat in your yard. Cleanup has taken many of them away since 2012. This is a map of where the waste was, not a test of your yard.",
                "source": "Mapped by the Oklahoma Department of Environmental Quality."},
-        "es": {"title": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, a {mi} millas o menos:", "item": "a {miles} millas {name}",
+        "es": {"title": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, a {mi} millas o menos:",
+               "title_zip": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, en la zona de este código postal o a {mi} millas o menos de su centro:", "item": "a {miles} millas {name}",
                "note": "No se acerque a estas pilas ni use chat en su patio. La limpieza ha quitado muchas desde 2012. Esto es un mapa de dónde estaban los desechos, no un análisis de su patio.",
                "source": "Mapa del Departamento de Calidad Ambiental de Oklahoma (DEQ)."},
         "sites": sites}]})
@@ -315,8 +330,8 @@ def check():
     orph, quake = facts["orphan_wells"], facts["quakes"]
     rows = zips()
     osage = {r["zcta"] for r in rows if r["county_name"] == "Osage"}
-    if osage & (set(og) | set(orph)) or not osage:
-        bad.append(f"Osage County: {len(osage)} ZIP code areas, and a count for {sorted(osage & (set(og) | set(orph)))}")
+    if not osage or load("oil-gas.json")["meta"].get("unknown_counties") != ["Osage"]:
+        bad.append(f"Osage County: {len(osage)} ZIP code areas, or the file doesn't say that nobody counts there")
     z = zcta_outlines().set_index("zcta").geometry
 
     def inside(ring, y, x):
@@ -325,18 +340,34 @@ def check():
             if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
                 hit = not hit
         return hit
-    tested = sorted(og, key=og.get)[:: max(1, len(og) // 12)]
+    county = next(f["geometry"] for f in load("counties.json")["features"] if f["properties"]["name"] == "Osage")
+    county = [q[0] for q in ([county["coordinates"]] if county["type"] == "Polygon" else county["coordinates"])]
+
+    def deep(y, x):
+        """More than a mile inside Osage County's outline."""
+        if not any(inside(r, y, x) for r in county):
+            return False
+        k, best = math.cos(math.radians(y)), 9e9
+        for r in county:
+            for (x1, y1), (x2, y2) in zip(r, r[1:]):
+                ax, ay, bx, by = (x1 - x) * k, y1 - y, (x2 - x) * k, y2 - y
+                dx, dy = bx - ax, by - ay
+                f = max(0, min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy))) if dx or dy else 0
+                best = min(best, math.hypot(ax + f * dx, ay + f * dy))
+        return math.radians(best) * EARTH > 1
+    # A sample across the state, and every ZIP code area that is mostly in Osage County.
+    tested = sorted(set(og) - osage, key=og.get)[:: max(1, len(og) // 12)] + sorted(osage)
     for code in tested:
         g = z[code]
         x0, y0, x1, y1 = g.bounds
         rings = [[list(q.exterior.coords)] + [list(h.coords) for h in q.interiors] for q in getattr(g, "geoms", [g]) if q.geom_type == "Polygon"]
         n = o = 0
         for k, y, x in here:
-            if x0 <= x <= x1 and y0 <= y <= y1 and any(sum(inside(r, y, x) for r in q) % 2 for q in rings):
+            if x0 <= x <= x1 and y0 <= y <= y1 and any(sum(inside(r, y, x) for r in q) % 2 for q in rings) and not (code in osage and deep(y, x)):
                 n += 1
                 o += k in orphan
-        if abs(n - og[code]) > 1 or abs(o - orph.get(code, 0)) > 1:
-            bad.append(f"{code}: the files say {og[code]} wells and {orph.get(code, 0)} orphans, counted {n} and {o}")
+        if abs(n - og.get(code, 0)) > 1 or abs(o - orph.get(code, 0)) > 1:
+            bad.append(f"{code}: the files say {og.get(code, 0)} wells and {orph.get(code, 0)} orphans, counted {n} and {o}")
     # Asked in degrees, not kilometers: USGS turns kilometers into degrees at 111.12 to a degree (tried on one earthquake on Dec 25, 2026),
     # so its circle of 25 miles is 25.02 miles, and near many earthquakes that takes in a few more. Compared one by one, not only counted.
     here_ids = {}
@@ -358,9 +389,9 @@ def check():
             bad.append(f"{r['zcta']}: {quake[r['zcta']]} earthquakes in the file, {len(ours)} counted again, {len(theirs)} at USGS, and {len(real)} that nothing explains")
     s = load("local-sites.json")["groups"][0]["sites"]
     out = [x for x in s if not (36.7 < x["lat"] < 37.01 and -95.1 < x["lon"] < -94.6)]
-    if len(s) != 139 or out or any(set(x) != {"name", "lat", "lon", "r"} for x in s):
+    if len(s) != 139 or out or any(set(x) != {"name", "lat", "lon", "r", "zips"} for x in s):
         bad.append(f"mine waste: {len(s)} areas (139 on Dec 25, 2026), {len(out)} outside the Tar Creek area, or a field that shouldn't be there")
-    print(f"{nrows:,} rows read, {len(here):,} wells not plugged with a place, {len(tested)} ZIP code areas counted by hand: {', '.join(f'{c} {og[c]}' for c in tested)}")
+    print(f"{nrows:,} rows read, {len(here):,} wells not plugged with a place, {len(tested)} ZIP code areas counted by hand: {', '.join(f'{c} {og.get(c, 0)}' for c in tested)}")
     print("\n".join(["FAIL"] + bad) if bad else "PASS")
     sys.exit(1 if bad else 0)
 

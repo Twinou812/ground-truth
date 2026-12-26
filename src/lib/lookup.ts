@@ -125,6 +125,20 @@ export interface Report {
 /** A system the report only names, with its violations so they can be read there too. */
 export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y">;
 
+/** The Census Bureau has areas two or more nations share, named for all of them ("Miami Tribe of Oklahoma and Peoria Tribe
+ * of Indians of Oklahoma"). Beside each nation's own area, that says every name twice. Here every nation is named once: an
+ * area goes, the longest name first, when all of its nations are named by the areas that stay. */
+export function withoutRepeats<T extends { name: string }>(lands: T[]): T[] {
+  const nations = (l: T) => l.name.split(/, | and /);
+  let stay = lands;
+  for (const l of [...lands].sort((a, b) => b.name.length - a.name.length)) {
+    const rest = stay.filter((o) => o !== l);
+    const named = new Set(rest.flatMap(nations));
+    if (nations(l).every((x) => named.has(x))) stay = rest;
+  }
+  return stay;
+}
+
 export function milesBetween(aLat: number, aLon: number, bLat: number, bLon: number) {
   const R = 3958.8;
   const toRad = (d: number) => (d * Math.PI) / 180;
@@ -433,7 +447,11 @@ export function buildReport(
     .map(({ id, name, year, acres }) => ({ id, name, year, acres }))
     .sort((a, b) => b.year - a.year || b.acres - a.acres);
   const oilGas: Report["oilGas"] =
-    !bundle.oilGas || bundle.missing.includes("oilgas") || bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name))
+    !bundle.oilGas ||
+    bundle.missing.includes("oilgas") ||
+    // Most of the place is in a county the state has no records for. A ZIP code area that reaches past the county line
+    // still gets the count for its other side, when the file has one.
+    (bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name)) && !(place.kind === "zip" && bundle.oilGas.some((r) => r.zcta === zcta?.zcta && r.wells > 0)))
       ? null
       : place.kind === "pin"
         ? opts.oilGasPoints
@@ -452,9 +470,10 @@ export function buildReport(
   );
   const sites = (bundle.sites ?? []).flatMap(({ sites: all, ...g }) => {
     const near = all
-      .map((x) => ({ name: x.name, miles: Math.max(0, milesBetween(place.lat, place.lon, x.lat, x.lon) - (x.r ?? 0)) }))
-      .filter((x) => x.miles <= g.miles)
-      .sort((a, b) => a.miles - b.miles);
+      .map((x) => ({ name: x.name, miles: Math.max(0, milesBetween(place.lat, place.lon, x.lat, x.lon) - (x.r ?? 0)), inZip: place.kind === "zip" && !!x.zips?.includes(zip) }))
+      .filter((x) => x.inZip || x.miles <= g.miles)
+      .sort((a, b) => a.miles - b.miles)
+      .map(({ name, miles }) => ({ name, miles }));
     return near.length ? [{ ...g, near: near.slice(0, 6), more: Math.max(0, near.length - 6) }] : [];
   });
   const facts = (bundle.facts ?? []).flatMap(({ zips, ...f }) => (zip && typeof zips[zip] === "number" ? [{ ...f, n: zips[zip] }] : []));
@@ -470,7 +489,7 @@ export function buildReport(
     minesMore: Math.max(0, mines.length - 8),
     oilGas,
     fires,
-    lands: place.kind === "pin" && opts.landShapes ? (pinLand ? [{ name: pinLand, kind: kindOf(pinLand) }] : []) : zipLands.filter((l) => l.share >= 0.02).map((l) => ({ name: l.name, kind: l.kind ?? "land" })),
+    lands: place.kind === "pin" && opts.landShapes ? (pinLand ? [{ name: pinLand, kind: kindOf(pinLand) }] : []) : withoutRepeats(zipLands.filter((l) => l.share >= 0.02).map((l) => ({ name: l.name, kind: l.kind ?? "land" }))),
     landsOf: place.kind === "pin" && opts.landShapes ? "pin" : "zip",
     chapter: pinChapter?.name ?? null,
     place,

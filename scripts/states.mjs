@@ -91,6 +91,10 @@ for (const d of offered) {
     both(n, `${where}/state.json note ${i + 1}`);
     if (!SECTIONS.includes(n.section)) throw new Error(`${where}/state.json note ${i + 1}: section must be one of ${SECTIONS.join(", ")}`);
     if (n.url && !/^https:\/\//.test(n.url)) throw new Error(`${where}/state.json note ${i + 1}: link must start with https://`);
+    if (n.action) {
+      both(n.action, `${where}/state.json note ${i + 1} action`);
+      if (typeof n.action.priority !== "number") throw new Error(`${where}/state.json note ${i + 1}: its action needs a priority`);
+    }
   }
   const studies = [...shared.filter((r) => r.state === d), ...maybe(`content/states/${d}/studies.json`, { rows: [] }).rows.map((r) => ({ ...r, state: d }))];
   const cardDir = `content/cards-${d}/`;

@@ -253,6 +253,8 @@ export interface StateNote {
   /** A page to read more, with its own words when they help. */
   url?: string;
   link?: { en: string; es: string };
+  /** Something to do about it, for the three things at the top of the report. A lower priority goes first (see actions.ts). */
+  action?: { en: string; es: string; priority: number };
 }
 
 /** What a state has of its own, from content/states/XX (made by scripts/states.mjs). */
@@ -281,12 +283,13 @@ export interface LocalSiteGroup {
   miles: number;
   /** A science card that explains them. */
   card?: string;
-  /** title can use {mi}; item can use {name} and {miles}. */
-  en: { title: string; item: string; note: string; source: string };
-  es: { title: string; item: string; note: string; source: string };
+  /** title can use {mi}; item can use {name} and {miles}. title_zip is for a ZIP code, where the ones inside its area are listed too. */
+  en: { title: string; title_zip?: string; item: string; note: string; source: string };
+  es: { title: string; title_zip?: string; item: string; note: string; source: string };
   url?: string;
   /** r: how far the place reaches from its middle point, in miles. */
-  sites: { name?: string | null; lat: number; lon: number; r?: number }[];
+  /** zips: the ZIP code areas it reaches into. */
+  sites: { name?: string | null; lat: number; lon: number; r?: number; zips?: string[] }[];
 }
 
 /** A number the state's own records give for each ZIP code area (local-facts.json). */

@@ -408,7 +408,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           const w = g[lang];
           return (
             <div key={g.key} className="space-y-2">
-              <p className="font-semibold">{w.title.replace("{mi}", n(g.miles))}</p>
+              <p className="font-semibold">{((report.place.kind === "zip" && w.title_zip) || w.title).replace("{mi}", n(g.miles))}</p>
               <ul className="list-disc space-y-2 pl-6">
                 {g.near.map((x, i) => (
                   <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}</li>
@@ -644,7 +644,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <ol className="list-decimal pl-6 space-y-3 text-lg leading-relaxed">
               {actions.map((a) => (
                 <li key={a.key}>
-                  {t(a.key, a.params?.date ? { ...a.params, date: monthYear(a.params.date, lang) } : a.params)}
+                  {a.text ? a.text[lang] : t(a.key, a.params?.date ? { ...a.params, date: monthYear(a.params.date, lang) } : a.params)}
                 </li>
               ))}
             </ol>
@@ -883,8 +883,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     <details data-section>
                       <summary className="min-h-12 cursor-pointer">
                         <h3 className="inline text-xl font-bold">{niceName(s.name)}</h3>
-                        {shareLine && <span className="block text-stone-700">{shareLine} {t("sys_nothing_flagged")}</span>}
-                        {!shareLine && <span className="block text-stone-700">{t("sys_nothing_flagged")}</span>}
+                        <span className="block text-stone-700">
+                          {shareLine && `${shareLine} `}
+                          {/* "Nothing flagged" alone would hide a long record that has ended. */}
+                          {s.violations_5y.length > 0 && since
+                            ? t(s.violations_5y.length === 1 ? "sys_nothing_open_one" : "sys_nothing_open", { n: n(s.violations_5y.length), since })
+                            : t("sys_nothing_flagged")}
+                        </span>
                       </summary>
                       <div className="space-y-3 pt-2">{body}</div>
                     </details>

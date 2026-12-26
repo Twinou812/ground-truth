@@ -88,3 +88,7 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-25 (JOB39): Oklahoma added
 - Built by pipeline-us/ and pipeline-ok/, not by hand. 901 community water systems, 11 of them on tribal land with numbers that don't start with OK (pipeline-us/tribal_state.csv).
 - 152,592 wells the Oklahoma Corporation Commission lists as not plugged, 22,839 of them orphans. 1,822 more have no usable location and aren't counted. None in Osage County, where the Commission keeps no records; the report says so.
+
+## 2026-12-25 (JOB70): Oklahoma's Osage County line and mine waste
+- 7 ZIP code areas that are mostly in Osage County reach past its line. They now have the Commission's count for the wells on the other side (1,538 wells, 657 of them orphans). Wells inside Osage County are still not counted by anyone, and the report says so.
+- Mine waste areas now carry the ZIP code areas they reach into, so a ZIP code's report lists them however far they are from its middle.

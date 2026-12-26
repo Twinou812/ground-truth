@@ -1,7 +1,7 @@
 // Run: npx jiti tests/lookup.test.ts  (uses the made-up sample data)
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { buildReport, countWells, leadActionLevel, milesBetween, zipsInCounty } from "../src/lib/lookup";
+import { buildReport, countWells, leadActionLevel, milesBetween, withoutRepeats, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { numberCounty, STATES, stateForZip, stateFromFips, stateName, tribalOverseer } from "../src/lib/states";
 import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
@@ -582,6 +582,8 @@ t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
   assert.equal(countWells({ lat: [368000], lon: [-1087000] }, 36.8, -108.75, 1), 0);
   // A layer that didn't load is never read as "none".
   assert.equal(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
+  // A ZIP code area mostly in a county with no records, that reaches past its line, still gets the count for the other side.
+  assert.deepEqual(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).oilGas, { wells: 250, around: "zip" });
   // A pin goes by the county it's in, not by the ZIP code area's.
   const pts = { lat: [368000], lon: [-1087000] };
   const pinIn = (countyName: string) => buildReport({ ...nm, oilGasUnknown: ["Osage"] }, { kind: "pin", lat: 36.8, lon: -108.7 }, { countyName, oilGasPoints: pts }).oilGas;
@@ -646,6 +648,19 @@ t("soil tests at old uranium mines show for the ZIP codes beside them, with the 
     const at = { ...nm, zctas: [{ zcta: "87999", lat: p.lat, lon: p.lon, county_fips: "35031", county_name: "McKinley" }], studies: soil };
     assert.ok(buildReport(at, { kind: "zip", zip: "87999", lat: p.lat, lon: p.lon }).studies.some((x) => x.id === r.id), r.id);
   }
+});
+
+t("an area nations share isn't named twice, and no nation is dropped", () => {
+  const names = (...x: string[]) => withoutRepeats(x.map((name) => ({ name }))).map((l) => l.name);
+  const [miami, peoria] = ["Miami Tribe of Oklahoma", "Peoria Tribe of Indians of Oklahoma"];
+  assert.deepEqual(names("Cherokee Nation", miami, peoria, `${miami} and ${peoria}`, "Eastern Shawnee Tribe of Oklahoma"), ["Cherokee Nation", miami, peoria, "Eastern Shawnee Tribe of Oklahoma"]);
+  // Only one of the two has an area of its own here: the shared one says both.
+  assert.deepEqual(names("Kaw Nation", "Kaw Nation and Ponca Tribe of Oklahoma"), ["Kaw Nation and Ponca Tribe of Oklahoma"]);
+  // A shared area beside another shared area and a nation's own.
+  const kca = "Kiowa Tribe, Comanche Nation, Apache Tribe of Oklahoma and Fort Sill Apache Tribe";
+  assert.deepEqual(names(kca, "Caddo Nation", `${kca.replace(" and ", ", ")} and Caddo Nation`), [kca, "Caddo Nation"]);
+  // Names that only look alike stay, and so does one with "and" in it.
+  assert.deepEqual(names("Shawnee Tribe", "Eastern Shawnee Tribe of Oklahoma", "Sac and Fox Nation", "Muscogee (Creek) Nation"), ["Shawnee Tribe", "Eastern Shawnee Tribe of Oklahoma", "Sac and Fox Nation", "Muscogee (Creek) Nation"]);
 });
 
 t("Texas and Louisiana reports get none of New Mexico's parts", () => {
@@ -836,6 +851,16 @@ t("a state's notes, map places and own numbers show only where they belong", () 
   assert.deepEqual(rep.notes.map((x) => x.en), ["all", "here", "zip", "else"]);
   assert.deepEqual(rep.sites[0].near.map((x) => x.name), ["near", "wide"]);
   assert.deepEqual(rep.facts.map((x) => [x.key, x.n]), [["a", 0]]);
+  // One inside the ZIP code area is listed however far it is from the middle, and a pin goes by distance alone.
+  const far = [{ name: "in it", lat: 31.0, lon: -97.6, zips: ["76537"] }, { name: "next door", lat: 31.0, lon: -97.5, zips: ["78626"] }];
+  const g = { ...b, sites: [{ ...b.sites![0], sites: far }] };
+  assert.deepEqual(buildReport(g, zip).sites[0].near.map((x) => x.name), ["in it"]);
+  assert.equal(buildReport(g, { kind: "pin", lat: 30.82, lon: -97.6 }).sites.length, 0);
+  // A note can add something to do, in the state's own words.
+  const act = { en: "Get the free test.", es: "Pida la prueba gratis.", priority: 0 };
+  const at = (counties: string[]) => pickActions(buildReport({ ...b, local: { ...b.local!, notes: [{ section: "nearby", counties, en: "x", es: "x", action: act }] } }, zip));
+  assert.deepEqual(at(["Williamson"])[0].text, act);
+  assert.ok(!at(["Ottawa"]).some((x) => x.text));
 });
 
 t("a statistical area keeps its kind, so it is never called a reservation", () => {

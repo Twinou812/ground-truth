@@ -7,6 +7,7 @@ import { currentViolations, isEcoli, isGerms, isPipeList } from "./violations";
 
 export interface Action {
   key: string; // i18n key
+  text?: { en: string; es: string }; // a state's own words, in place of the i18n line
   params?: Record<string, string>;
   card: string | null; // science card id, if we have one
   priority: number; // lower = more urgent
@@ -79,6 +80,9 @@ export function pickActions(r: Report): Action[] {
 
   // Radon: only a test tells, so testing the home is good advice in every state that has a radon card, after anything found here.
   if (r.local?.cards.includes("radon")) add({ key: "act_radon", card: "radon", priority: 8 });
+
+  // What the state's own files say to do here, like Oklahoma's free yard tests for lead in Ottawa County.
+  r.notes?.forEach((x, i) => x.action && add({ key: `note_${i}`, text: x.action, card: null, priority: x.action.priority }));
 
   const housing = r.hazards?.housing;
   const pre80 = housingShown(housing) ? (housing?.built_before_1980 ?? null) : null;
