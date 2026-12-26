@@ -14,6 +14,7 @@ import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
 import { SaveState } from "./SaveState";
+import { BASES } from "@/lib/bases";
 
 const NRI_ES: Record<string, string> = {
   "very high": "muy alto",
@@ -1086,12 +1087,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <Nearest>
               {report.tri.map((f) => (
                 <li key={f.id}>
-                  {f.total_onsite_lbs > 0
+                  {f.total_onsite_lbs > 0 && BASES.has(f.id)
+                    ? t("nearby_base_item", { name: f.name, lbs: n(Math.round(f.total_onsite_lbs)), year: f.year })
+                    : f.total_onsite_lbs > 0
                     ? t("nearby_tri_item", { name: f.name, miles: f.miles.toFixed(1), lbs: n(Math.round(f.total_onsite_lbs)), year: f.year })
                     : t("nearby_tri_item_zero", { name: f.name, miles: f.miles.toFixed(1), year: f.year })}
                   {f.top_chemicals.length > 0 && (
                     <span className="text-stone-700" lang={enName}> ({f.top_chemicals.slice(0, 3).map((c) => c.name).join(", ")})</span>
                   )}
+                  {f.total_onsite_lbs > 0 && BASES.has(f.id) && t("nearby_base_spot", { miles: f.miles.toFixed(1) })}
                 </li>
               ))}
             </Nearest>

@@ -5,6 +5,7 @@ import { feature } from "topojson-client";
 import { buildReport, MILES_NEARBY } from "../src/lib/lookup";
 import { featureContains } from "../src/lib/inside";
 import { STATES } from "../src/lib/states";
+import { BASES } from "../src/lib/bases";
 import type { StateBundle, StateLocal, Zcta } from "../src/lib/types";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 
@@ -43,6 +44,10 @@ for (const st of STATES) {
     const pin = buildReport(bundle, { kind: "pin", lat: z.lat, lon: z.lon });
     assert.ok([...pin.tri, ...pin.superfund, ...pin.mines].every((y) => y.miles <= MILES_NEARBY));
   }
+  // A base or range gets its own words, without "miles away" for the releases. One that isn't in the list yet is only named here, for a person to judge.
+  const said = bundle.tri.filter((x) => x.total_onsite_lbs > 0 && BASES.has(x.id)).length;
+  const unlisted = bundle.tri.filter((x) => x.total_onsite_lbs > 0 && !BASES.has(x.id) && /\b(ARMY|AIR FORCE|USAF|AFB|NAVY|NAVAL|MARINE CORPS|NATIONAL GUARD|PROVING GROUND)\b/.test(x.name)).map((x) => `${x.id} ${x.name}`);
+  console.log(`${st}: ${said} bases and ranges${unlisted.length ? `. LOOK, not in src/lib/bases.ts: ${unlisted.join("; ")}` : ""}`);
   checked++;
   console.log(`ok ${st}: all ${found} sites inside a ZIP code area are in its report, ${far} of them more than ${MILES_NEARBY} miles from its middle`);
 }
