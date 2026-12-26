@@ -245,6 +245,8 @@ export interface StateNote {
   section: "water" | "well" | "nearby" | "home" | "safe" | "climate" | "air" | "moving";
   /** County names, as in the data. */
   counties?: string[];
+  /** Everywhere but these counties. */
+  not_counties?: string[];
   zips?: string[];
   en: string;
   es: string;
@@ -312,6 +314,8 @@ export interface StateBundle {
   mines?: UraniumMine[];
   fires?: { fires: Fire[]; byZip: { zcta: string; fires: number[] }[] };
   oilGas?: { zcta: string; wells: number }[];
+  /** Counties the state's well list leaves out, so nothing there reads as "no wells". */
+  oilGasUnknown?: string[];
   lands?: ZctaLands[];
   zctas: Zcta[];
   water: WaterSystem[];

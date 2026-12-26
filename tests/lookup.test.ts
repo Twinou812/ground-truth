@@ -347,6 +347,10 @@ t("a ZIP picks its state, and Louisiana says parish", () => {
   assert.equal(stateForZip("71101"), "LA");
   assert.equal(stateForZip("76537"), "TX");
   assert.equal(stateForZip("88510"), "TX");
+  // A ZIP code of a state that is not on yet still says which one it is in.
+  assert.equal(stateForZip("10001"), "NY");
+  assert.equal(stateForZip("00901"), "PR");
+  assert.equal(stateForZip("73960"), "TX");
   assert.equal(translate("en", "county", { county: "St. James" }, "LA"), "St. James Parish");
   assert.equal(translate("es", "county", { county: "St. James" }, "LA"), "Parroquia de St. James");
   assert.equal(translate("en", "county", { county: "Bell" }, "TX"), "Bell County");
@@ -577,6 +581,12 @@ t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
   assert.equal(nmPin(36.8, -108.61).fires.length, 1); // about half a mile west of the burned area
   assert.equal(countWells({ lat: [368000], lon: [-1087000] }, 36.8, -108.75, 1), 0);
   // A layer that didn't load is never read as "none".
+  assert.equal(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
+  // A pin goes by the county it's in, not by the ZIP code area's.
+  const pts = { lat: [368000], lon: [-1087000] };
+  const pinIn = (countyName: string) => buildReport({ ...nm, oilGasUnknown: ["Osage"] }, { kind: "pin", lat: 36.8, lon: -108.7 }, { countyName, oilGasPoints: pts }).oilGas;
+  assert.equal(pinIn("Osage"), null);
+  assert.equal(pinIn("San Juan")?.wells, 1);
   assert.equal(buildReport({ ...nm, missing: ["oilgas"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
 });
 
@@ -818,12 +828,12 @@ t("a state's notes, map places and own numbers show only where they belong", () 
   const f = { zero: "none", one: "one", many: "{n}", source: "s" };
   const b: StateBundle = {
     ...bundle, state: "TX",
-    local: { ...locals.TX, notes: [{ section: "water", en: "all", es: "todos" }, { section: "water", counties: ["Williamson"], en: "here", es: "aquí" }, { section: "nearby", zips: ["76537"], en: "zip", es: "zip" }, { section: "nearby", counties: ["Ottawa"], en: "no", es: "no" }] },
+    local: { ...locals.TX, notes: [{ section: "water", en: "all", es: "todos" }, { section: "water", counties: ["Williamson"], en: "here", es: "aquí" }, { section: "nearby", zips: ["76537"], en: "zip", es: "zip" }, { section: "nearby", counties: ["Ottawa"], en: "no", es: "no" }, { section: "nearby", not_counties: ["Williamson"], en: "no", es: "no" }, { section: "nearby", not_counties: ["Osage"], en: "else", es: "resto" }] },
     sites: [{ key: "piles", section: "nearby", miles: 3, en: w, es: w, sites: [{ name: "near", lat: 30.83, lon: -97.6 }, { name: "wide", lat: 30.88, lon: -97.6, r: 2 }, { name: "far", lat: 31.5, lon: -97.6 }] }],
     facts: [{ key: "a", section: "nearby", en: f, es: f, zips: { "76537": 0 } }, { key: "b", section: "nearby", en: f, es: f, zips: { "78626": 4 } }],
   };
   const rep = buildReport(b, zip);
-  assert.deepEqual(rep.notes.map((x) => x.en), ["all", "here", "zip"]);
+  assert.deepEqual(rep.notes.map((x) => x.en), ["all", "here", "zip", "else"]);
   assert.deepEqual(rep.sites[0].near.map((x) => x.name), ["near", "wide"]);
   assert.deepEqual(rep.facts.map((x) => [x.key, x.n]), [["a", 0]]);
 });

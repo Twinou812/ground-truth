@@ -1,0 +1,120 @@
+{
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Oklahoma.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si se encuentran coliformes, no tome el agua ni cocine con ella sin hervirla primero, hasta que se arregle el pozo y una nueva prueba salga limpia.",
+      "source": "https://portal.ct.gov/dph/environmental-health/private-well-water-program/total-coliform-bacteria-in-private-drinking-water-wells"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si una prueba encuentra coliformes o E. coli, actúe rápido. Use agua embotellada, o hierva el agua primero, para tomar, cocinar y cepillarse los dientes, hasta que se arregle el problema.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/dph/environmental-health/private-well-water-program/total-coliform-bacteria-in-private-drinking-water-wells"
+    },
+    {
+      "step": "Para hervirla, deje que el agua hierva con burbujas grandes por 1 minuto y luego deje que se enfríe. Si su pozo también tiene alto el nitrato, el arsénico o el uranio, mejor use agua embotellada. Hervir mata los gérmenes, pero puede dejar esas sustancias más concentradas.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "El Departamento de Calidad Ambiental de Oklahoma (DEQ) dice que se deben analizar las bacterias de un pozo privado cada año, y también después de una reparación o de un cambio repentino de sabor, olor o color.",
+      "cost": "varía",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/HomeWaterTesting_04-2022.pdf"
+    },
+    {
+      "step": "La lista de precios del laboratorio de DEQ tiene una prueba anual para pozos por $75 (bacterias, nitrato, pH y sales) o una prueba de bacterias por $33, hasta junio de 2027. Pueden agregar un cargo, así que pregunte el precio completo.",
+      "cost": "unos $33-$75",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/SELSD-SD-008-R4%20Lab%20Services%20Fee%20Schedule%20FY27.pdf"
+    },
+    {
+      "step": "Use el frasco que le da el laboratorio, y haga llegar la muestra al laboratorio de DEQ en Oklahoma City en menos de 28 horas después de tomarla. No la envíe por correo un viernes ni en fin de semana.",
+      "cost": "gratis",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/deqmainresources/Instruction_Private_TC_8999-GUI30-R02-102324.pdf"
+    },
+    {
+      "step": "Si la prueba sale positiva, desinfecte el pozo con la guía gratis de DEQ, y no tome de esa agua mientras haya cloro en el pozo. Vuelva a analizarla más o menos una semana después.",
+      "cost": "varía",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/deqmainresources/DisinfectionIndividualWaterWells_05-2019.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Laboratorio Ambiental del Estado, Departamento de Calidad Ambiental de Oklahoma (DEQ; 405-702-1000)",
+      "why": "Pruebas de bacterias para pozos privados. Pida la prueba de coliformes totales y E. coli, un frasco y el precio completo.",
+      "url": "https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html"
+    },
+    {
+      "name": "Oklahoma Well Owner Network (red de dueños de pozos; 405-744-7093)",
+      "why": "Días para analizar agua de pozo en distintas partes del estado. Pregunte cuándo es el próximo cerca de usted.",
+      "url": "https://water.okstate.edu/our-work/oklahoma-well-owner-network.html"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Ayuda local y preguntas sobre gérmenes en el agua. Algunos condados no tienen oficina, así que use la más cercana.",
+      "url": "https://oklahoma.gov/health/locations/county-health-departments/"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas de agua pública en tierras tribales. Llame si una tribu maneja su sistema de agua.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (consejo ambiental de las tribus; 800-259-5376)",
+      "why": "Los ciudadanos de una tribu pueden encontrar un contacto de su propia tribu en la lista de tribus miembros.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-OK/coliform-and-e-coli.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

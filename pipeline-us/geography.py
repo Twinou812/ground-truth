@@ -1,0 +1,154 @@
+"""Step A: the state's ZIP code areas (zcta.json), towns (towns.json) and county outlines (counties.json).
+
+Also writes data/work/US/<state>/zcta_st.gpkg (outlines in the state's projection) for later steps.
+"""
+import re, subprocess
+import geopandas as gpd, pandas as pd, shapely
+from common import *
+from states import BY_FIPS
+
+KIND = {"25": "city", "43": "town", "47": "village", "57": "community", "21": "borough", "62": "urban area", "55": "community"}
+TAIL = re.compile(r" (city and borough|city|town|village|CDP|borough|municipality|zona urbana|comunidad|unified government|metropolitan government|metro government|consolidated government|urban county|corporation)( \(balance\))?$")
+LIKE_CITY = {"city", "city and borough", "municipality"}
+
+
+def zctas():
+    gz_p, gz_row = raw("2026_Gaz_zcta_national")
+    zc_p, zc_row = raw("cb_2020_us_zcta520_500k")
+    cty, co_row = counties()
+    st = state_shape(cty)
+    z = gpd.read_file(f"zip://{zc_p}")
+    box = gpd.GeoSeries([st], crs=ALBERS).to_crs(z.crs).total_bounds if ST != "AK" else (-180, 51, 180, 72)
+    z = near_state(z, box).to_crs(ALBERS)
+    # candidate ZIP areas touching the state, then overlay with ALL counties so a border one goes to the state with most of it
+    zc = z[z.intersects(st)][["GEOID20", "geometry"]].rename(columns={"GEOID20": "zcta"})
+    if zc.empty:
+        raise SystemExit(f"{ST}: the Census ZIP area file has none in this state, so there is nothing to build on")
+    ov = gpd.overlay(zc, cty[["GEOID", "NAME", "STATEFP", "geometry"]], how="intersection", keep_geom_type=True)
+    ov["a"] = ov.area
+    best = ov.sort_values("a").groupby("zcta").tail(1).set_index("zcta")
+    keep = best[best.STATEFP == ST_FIPS].index
+    dropped = sorted(set(zc.zcta) - set(keep))
+    # ZIP areas that touch the state but belong to a neighbor, for the water systems that reach across the line (water.py)
+    nb = zc[zc.zcta.isin(dropped)].copy()
+    nb["state"] = [BY_FIPS.get(best.STATEFP.get(q), "") for q in nb.zcta]
+    if (WORK / "zcta_next.gpkg").exists():
+        (WORK / "zcta_next.gpkg").unlink()
+    if len(nb):
+        nb.to_file(WORK / "zcta_next.gpkg")
+    zc = zc[zc.zcta.isin(keep)].copy()
+    zc.to_file(WORK / "zcta_st.gpkg")
+
+    gz = zread(gz_p, gz_p.name.replace(".zip", ".txt"), sep="|", dtype={"GEOID": str})
+    gz.columns = gz.columns.str.strip()
+    gz = gz.set_index("GEOID")
+    ins = one_side(zc.to_crs(WGS84)).set_index("zcta").geometry
+    moved, rows = [], []
+    for q in sorted(zc.zcta):
+        g = gz.loc[q] if q in gz.index else None
+        b = best.loc[q]
+        rows.append({"zcta": q, "lat": r(g.INTPTLAT, 5) if g is not None else None, "lon": r(g.INTPTLONG, 5) if g is not None else None,
+                     "county_fips": b.GEOID, "county": b.NAME, "land_sq_mi": r(g.ALAND_SQMI, 2) if g is not None else None})
+        pt = shapely.Point(rows[-1]["lon"], rows[-1]["lat"]) if g is not None else None
+        if pt is None or not ins[q].contains(pt):
+            i = ins[q].representative_point()
+            moved.append(q)
+            rows[-1].update(lat=r(i.y, 5), lon=r(i.x, 5))
+    print(f"  {len(rows)} ZIP areas; {len(moved)} whose Census point is missing or outside the outline, so a point inside is used: {moved[:20]}")
+    m = meta(f"{ST_NAME} ZIP code areas (ZCTAs)",
+             [source_entry(gz_row, "Census 2026 Gazetteer, ZCTA national file"), source_entry(zc_row, "Census 2020 cartographic boundary ZCTAs (500k)"),
+              source_entry(co_row, "Census 2024 cartographic boundary counties (500k)")],
+             ["A ZCTA is the Census Bureau's area approximation of a USPS ZIP code; some ZIPs (PO boxes, single buildings) have no ZCTA.",
+              f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county.",
+              *(["Connecticut's eight counties are used, not the planning regions that replaced them in Census files in 2022."] if ST == "CT" else []),
+              f"lat/lon is the Census internal point (INTPTLAT/INTPTLONG), not a centroid of homes; where that point is missing or falls outside the outline ({', '.join(moved) or 'none'}), a point inside it is used.",
+              f"{len(dropped)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(dropped)}"], count=len(rows))
+    write_json("zcta.json", {"meta": m, "zctas": rows})
+
+
+def split_name(name):
+    """'Hartford city' -> ('Hartford', 'city'). Only the Census Bureau's own lower-case ending comes off, so 'Carson City' stays whole."""
+    m = TAIL.search(name)
+    return (name[:m.start()], m.group(1)) if m else (name, "")
+
+
+def towns():
+    """Every Census place, and where most people live in towns or townships that aren't places, those too."""
+    rows, srcs = [], []
+    p, row = raw("2026_Gaz_place_national.zip")
+    g = zread(p, [n for n in zipfile.ZipFile(p).namelist() if n.endswith(".txt")][0], sep="|", dtype=str)
+    g.columns = g.columns.str.strip()
+    g = g[g.USPS == ST]
+    for x in g.itertuples():
+        n, tail = split_name(x.NAME.strip())
+        rows.append({"name": n, "kind": KIND.get(x.LSAD, "city"), "lat": round(float(x.INTPTLAT), 4), "lon": round(float(x.INTPTLONG), 4), "id": x.GEOID})
+    if len(g):
+        srcs.append((row, f"U.S. Census Bureau Gazetteer Files (places, {ST_NAME})"))
+    else:                                            # the Gazetteer leaves out the island territories
+        p, row = raw("cb_2024_us_place_500k")
+        pl = gpd.read_file(f"zip://{p}")
+        pl = pl[pl.STATEFP == ST_FIPS]
+        for x, q in zip(pl.itertuples(), pl.geometry.representative_point()):
+            rows.append({"name": split_name(x.NAMELSAD.strip())[0], "kind": KIND.get(x.LSAD, "community"), "lat": round(q.y, 4), "lon": round(q.x, 4), "id": x.GEOID})
+        srcs.append((row, f"U.S. Census Bureau cartographic boundary file (places, {ST_NAME}); points are inside each outline"))
+    n0 = len(rows)
+    if ST in TOWNSHIPS:
+        p, row = raw("2026_Gaz_cousubs_national.zip")
+        g = zread(p, [n for n in zipfile.ZipFile(p).namelist() if n.endswith(".txt")][0], sep="|", dtype=str)
+        g.columns = g.columns.str.strip()
+        g = g[g.USPS == ST]
+        near = {}
+        for t in rows:
+            near.setdefault(t["name"].lower(), []).append(t)
+        for x in g.itertuples():
+            full = x.NAME.strip()
+            m = re.search(r" (town|township|charter township|plantation|gore|grant|location|purchase)$", full)
+            if not m:                                # cities and boroughs are places already; undefined areas are water
+                continue
+            n, la, lo = full[:m.start()], float(x.INTPTLAT), float(x.INTPTLONG)
+            if any(abs(t["lat"] - la) < 0.09 and abs(t["lon"] - lo) < 0.12 for t in near.get(n.lower(), ())):
+                continue                             # the town's own village or center, within about 6 miles, is already listed under this name
+            rows.append({"name": n, "kind": "town" if m.group(1) == "town" else "township" if "township" in m.group(1) else "community", "lat": round(la, 4), "lon": round(lo, 4), "id": x.GEOID})
+        srcs.append((row, f"U.S. Census Bureau Gazetteer Files (county subdivisions, {ST_NAME})"))
+    rows.sort(key=lambda t: t["name"])
+    (WORK / "town_ids.json").write_text(json.dumps([[t["id"], t["name"]] for t in rows]))
+    out = {"meta": {"built": BUILT, "sources": [{"name": n, "url": s["page_url"], "pulled": s["date_pulled"]} for s, n in srcs]},
+           "rows": [{k: v for k, v in t.items() if k != "id"} for t in rows]}
+    (SITE / "towns.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"  {n0} places and {len(rows) - n0} towns or townships that aren't places")
+
+
+def county_file():
+    """Outlines for the map. The site's own package (us-atlas) where its counties match today's; else the Census file, simplified the same way."""
+    out = SITE / "counties.json"
+    subprocess.run(["node", str(HERE / "atlas_counties.mjs"), ST_FIPS, str(out)], check=True, env={**os.environ, "GT_ROOT": str(ROOT)})
+    have = {f["id"] for f in json.loads(out.read_text())["features"]}
+    c, row = counties()
+    c = c[c.STATEFP == ST_FIPS]
+    if have == set(c.GEOID):
+        o, name = json.loads(out.read_text(encoding="utf-8")), dict(zip(c.GEOID, c.NAME))
+        for f in o["features"]:                       # the same names as in zcta.json
+            f["properties"]["name"] = name[f["id"]]
+        out.write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"  {len(have)} county outlines from us-atlas")
+        return
+    print(f"  us-atlas has {len(have)} counties here and the Census file {len(c)} (only there: {sorted(set(c.GEOID) - have)}, only in us-atlas: {sorted(have - set(c.GEOID))}): the Census file is used")
+    c = c.copy()
+    c["geometry"] = c.simplify(300, preserve_topology=True).make_valid()
+    c = one_side(c.to_crs(WGS84))
+    polys = lambda g: shapely.MultiPolygon([q for q in (g.geoms if hasattr(g, "geoms") else [g]) if q.geom_type == "Polygon"] + [s for q in (g.geoms if hasattr(g, "geoms") else []) if q.geom_type == "MultiPolygon" for s in q.geoms])
+    rnd = lambda x: [rnd(y) for y in x] if isinstance(x[0], (list, tuple)) else [round(x[0], 4), round(x[1], 4)]
+    feats = []
+    for x in c.itertuples():
+        g = shapely.orient_polygons(polys(x.geometry), exterior_cw=True)
+        feats.append({"type": "Feature", "id": x.GEOID, "properties": {"fips": x.GEOID, "name": x.NAME}, "geometry": {"type": "MultiPolygon", "coordinates": rnd(shapely.geometry.mapping(g)["coordinates"])}})
+    out.write_text(json.dumps({"type": "FeatureCollection", "meta": {"sources": [{"name": "U.S. Census Bureau cartographic boundary file, 2024 counties (1:500,000), simplified", "url": row["page_url"], "pulled": row["date_pulled"]}],
+                                                                      "note": "Simplified outlines for the map only. Not for legal boundary use."}, "features": feats}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def main():
+    zctas(); towns(); county_file()
+
+
+if __name__ == "__main__":
+    main()

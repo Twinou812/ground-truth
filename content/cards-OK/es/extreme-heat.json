@@ -1,0 +1,64 @@
+{
+  "where_it_comes_from": "El clima caliente y las olas de calor, que empeoran en lugares con mucho pavimento y pocos árboles, en casas sin aire acondicionado que funcione, y en cuartos del piso de arriba o casas móviles que atrapan el calor. El oeste de Oklahoma tiene en promedio de 30 a 40 días al año de 100°F o más. El Panhandle y el este de Oklahoma tienen en promedio unos 15.",
+  "what_you_can_do": [
+    {
+      "step": "Conozca las señales de peligro. Llame al 911 si hay un golpe de calor: temperatura de 103°F o más, piel caliente y roja, confusión o desmayo. Lleve a la persona a un lugar fresco, enfríela con trapos mojados o un baño fresco, y no le dé nada de tomar. Si hay agotamiento por calor (mucho sudor, piel fresca y húmeda, calambres, mareo), vaya a un lugar fresco y tome agua a sorbos; busque atención médica si hay vómito, si empeora o si dura más de una hora.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Pregunte cómo están sus vecinos y familiares mayores al menos una vez al día durante las olas de calor. Mantenerse en contacto se relaciona con un menor riesgo de morir.",
+      "cost": "gratis",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "Busque un lugar fresco para pasar las horas de más calor, como una biblioteca, un centro comunitario u otro edificio público con aire acondicionado. Para preguntar por centros de enfriamiento cerca de usted, llame al 211.",
+      "cost": "gratis",
+      "source": "https://oklahoma.gov/oem/news/newsroom/toolkit-2026-extreme-heat.html"
+    },
+    {
+      "step": "¿Recibió un aviso de corte? Las compañías de luz que están bajo la Corporation Commission (la comisión reguladora del estado) no pueden cortar la luz que se usa para enfriar la casa en un día en que el pronóstico dice que el índice de calor llegará a 101°F, o cuando llega a ese nivel. Entre ellas están OG&E, PSO y algunas otras. Las compañías de luz de las ciudades y muchas cooperativas eléctricas pueden tener sus propias reglas, así que pregunte en la suya. Antes de la fecha del corte, pida un plan de pagos. Si alguien en su casa necesita un aparato médico para vivir, dígalo y pida el formulario médico. Usted todavía debe la factura.",
+      "cost": "gratis",
+      "source": "https://www.law.cornell.edu/regulations/oklahoma/OAC-165-35-21-10"
+    },
+    {
+      "step": "Pida ayuda para pagar el costo de enfriar su casa. Las solicitudes de verano del programa LIHEAP de Oklahoma están planeadas para abrir el 13 de julio de 2027 en OKDHSLive.org. Haga su solicitud pronto, porque se cierra cuando se acaba el dinero. Si una crisis de energía pone una vida en peligro, llame al 405-522-5050 en cualquier época del año. Los ciudadanos de naciones tribales pueden hacer la solicitud con el estado o con su nación, pero no con las dos para la misma ayuda en el mismo año.",
+      "cost": "gratis",
+      "source": "https://oklahoma.gov/okdhs/services/liheap/utilityservicesliheapmain.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Señales de golpe de calor: confusión, desmayo, temperatura del cuerpo muy alta.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "211",
+      "why": "Centros de enfriamiento y otra ayuda local.",
+      "url": "https://oklahoma.gov/oem/news/newsroom/toolkit-2026-extreme-heat.html"
+    },
+    {
+      "name": "Oklahoma Human Services: ayuda con la energía LIHEAP (405-522-5050)",
+      "why": "Ayuda para pagar la calefacción o el enfriamiento de su casa, para hogares de bajos ingresos. Muchas naciones tribales tienen su propio programa, así que pregunte también en la suya.",
+      "url": "https://oklahoma.gov/okdhs/services/liheap/utilityservicesliheapmain.html"
+    },
+    {
+      "name": "Oklahoma Corporation Commission, servicio al consumidor (405-521-2331 o 800-522-8154)",
+      "why": "Quejas sobre una compañía de luz o de gas, como un corte en un día de mucho calor. Primero hable con la compañía.",
+      "url": "https://oklahoma.gov/occ/about/contact-us.html"
+    },
+    {
+      "name": "Oklahoma Mesonet: mapa del índice de calor",
+      "why": "Muestra qué tan caliente se siente en este momento en todo Oklahoma. Se actualiza cada 5 minutos.",
+      "url": "https://www.mesonet.org/weather/human-comfort/wind-chill-heat-index"
+    },
+    {
+      "name": "Servicio Nacional de Meteorología: HeatRisk (riesgo por calor)",
+      "why": "Pronóstico de 7 días de qué tan peligroso es el calor donde usted vive.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/overview.html"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the Oklahoma English overlay (cards-OK/extreme-heat.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "built": "2026-12-25",
+    "notes": "Oklahoma entries for content/studies.json. Each describes one published measurement at named places. Findings are in our own words. Two entries use who_kind values the app does not have yet (tribal nation, company); en.who and es.who carry the full wording, so the label is not printed.",
+    "sources": [
+      {
+        "name": "Lead in children's blood around the Tar Creek mining area (Agency for Toxic Substances and Disease Registry)",
+        "url": "https://stacks.cdc.gov/view/cdc/75410/cdc_75410_DS1.pdf"
+      },
+      {
+        "name": "Lead in the air around the chat piles at Picher (University of Tulsa)",
+        "url": "https://doi.org/10.1029/2020GH000273"
+      },
+      {
+        "name": "Lead in fish from the Spring River, Neosho River and mill ponds (Oklahoma Department of Environmental Quality)",
+        "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/2007TarCreekStudy.pdf"
+      },
+      {
+        "name": "Benzene in the air: West Tulsa compared with Cherokee Heights (Cherokee Nation)",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-01/documents/cherokeenationfinalreport.pdf"
+      },
+      {
+        "name": "Uranium in home wells in southern Pottawatomie County (U.S. Geological Survey)",
+        "url": "https://pubs.usgs.gov/publication/sir20145178"
+      },
+      {
+        "name": "Arsenic in the deep groundwater under Norman (U.S. Geological Survey)",
+        "url": "https://pubs.usgs.gov/fs/2005/3111/report.pdf"
+      },
+      {
+        "name": "Arsenic, cadmium and lead in yards near the old Blackwell zinc smelter (Agency for Toxic Substances and Disease Registry)",
+        "url": "https://www.atsdr.cdc.gov/HAC/pha/BlackwellZinc/Blackwell_Zinc_PHA-508.pdf"
+      },
+      {
+        "name": "Uranium, arsenic and nitrate in groundwater at the old uranium plant near Gore (Sequoyah Fuels Corporation)",
+        "url": "https://www.nrc.gov/docs/ML2408/ML24085A141.pdf"
+      },
+      {
+        "name": "PFAS in groundwater under the Will Rogers Air National Guard Base (Air National Guard)",
+        "url": "https://www.137sow.ang.af.mil/Portals/33/documents/RRSE/137SOW_RRSE_Jan2022.pdf"
+      },
+      {
+        "name": "A cleaning solvent in private wells in east Midwest City (Oklahoma Department of Environmental Quality)",
+        "url": "https://response.epa.gov/EagleInd2025"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "ok-lead-blood-tar-creek-1995-2003",
+      "state": "OK",
+      "who": "Agency for Toxic Substances and Disease Registry",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Picher and Cardin, Ottawa County",
+          "lat": 36.9846,
+          "lon": -94.8249,
+          "radius_miles": 3
+        },
+        {
+          "name": "Quapaw, Ottawa County",
+          "lat": 36.9524,
+          "lon": -94.7837,
+          "radius_miles": 2
+        },
+        {
+          "name": "Commerce, Ottawa County",
+          "lat": 36.9349,
+          "lon": -94.8615,
+          "radius_miles": 2
+        }
+      ],
+      "en": {
+        "title": "Lead in children's blood around the Tar Creek mining area",
+        "when": "1995 to 2003",
+        "found": "A federal report to Congress gathered blood tests of children aged 1 to 5 who lived in the old lead and zinc mining area. It counted a test as high at 10 micrograms per deciliter (µg/dL) or more. In 1996, 31.2% of the children tested in the whole area were high (67 of 215). In Picher and Cardin it was 44.6% (41 of 92). By 2003 it was 2.8% in the whole area (7 of 250). The report gives 2.2% as the share for U.S. children in 1999 and 2000. After years of yard cleanup, EPA said in October 2014 that by 2013 the share over 10 was 0% in the Tar Creek area and in the county.",
+        "cant_tell": "These tests are old. They don't show what children's levels are today. Families chose to be tested, so the group may not stand for every child. Different programs did the testing in 1996 and in 2003. Most were finger-stick tests, which can read too high. The report couldn't separate lead from mine waste and lead from old paint. Oklahoma's health department now follows up at 3.5, which is much lower than 10. Only a blood test can tell you about your child.",
+        "who": "the Agency for Toxic Substances and Disease Registry (a federal agency), using tests by the Oklahoma State Department of Health and the Ottawa County health program",
+        "distance_note": "This is about towns in the old mining area. Picher closed as a town in 2009."
+      },
+      "es": {
+        "title": "Plomo en la sangre de los niños en la zona minera de Tar Creek",
+        "when": "1995 a 2003",
+        "found": "Un informe federal para el Congreso reunió análisis de sangre de niños de 1 a 5 años que vivían en la antigua zona minera de plomo y zinc. Contó como alto un resultado de 10 microgramos por decilitro (µg/dL) o más. En 1996, el 31.2% de los niños analizados en toda la zona tenía un nivel alto (67 de 215). En Picher y Cardin fue el 44.6% (41 de 92). En 2003 fue el 2.8% en toda la zona (7 de 250). El informe da 2.2% como la proporción de los niños de Estados Unidos en 1999 y 2000. Después de años de limpieza de patios, la EPA dijo en octubre de 2014 que para 2013 la proporción de más de 10 era de 0% en la zona de Tar Creek y en el condado.",
+        "cant_tell": "Estos análisis son antiguos. No muestran los niveles de los niños de hoy. Las familias decidieron hacer la prueba, así que el grupo puede no representar a todos los niños. Programas distintos hicieron las pruebas en 1996 y en 2003. La mayoría fueron pruebas de pinchazo en el dedo, que pueden dar un número demasiado alto. El informe no pudo separar el plomo de los desechos de la mina del plomo de la pintura vieja. El departamento de salud de Oklahoma ahora da seguimiento desde 3.5, un nivel mucho más bajo que 10. Solo un análisis de sangre puede decirle el nivel de su hijo o hija.",
+        "who": "la Agencia para Sustancias Tóxicas y el Registro de Enfermedades (una agencia federal), con pruebas del Departamento de Salud del Estado de Oklahoma y del programa de salud del condado de Ottawa",
+        "distance_note": "Esto trata de los pueblos de la antigua zona minera. Picher dejó de existir como pueblo en 2009."
+      },
+      "url": "https://stacks.cdc.gov/view/cdc/75410/cdc_75410_DS1.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74360",
+        "74363",
+        "74339"
+      ]
+    },
+    {
+      "id": "ok-lead-air-picher-2010-2016",
+      "state": "OK",
+      "who": "University of Tulsa",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Picher, among the chat piles, Ottawa County",
+          "lat": 36.9857,
+          "lon": -94.8393,
+          "radius_miles": 3
+        },
+        {
+          "name": "Picher, second monitor, Ottawa County",
+          "lat": 36.9846,
+          "lon": -94.8249,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Lead in the air around the chat piles at Picher",
+        "when": "September 2010 to December 2016",
+        "found": "Researchers used two air monitors in Picher, a town surrounded by piles of mine waste called chat. The air held 2 to 5 times more lead than the air at a monitor in north Tulsa, even though the town had already closed. Lead in the air went up and down with the seasons. In the peak times the average often went above 0.15 micrograms per cubic meter (µg/m³), which is the number in the national air standard for lead. The amount of fine dust was about the same as in Tulsa or lower.",
+        "cant_tell": "The monitors stood close to the piles, so this doesn't tell you what the air is like in other towns. It ends in 2016, and cleanup has gone on since then. The researchers didn't measure how far the wind carries the dust. The national standard is judged on a three-month average, so one high month isn't the same as failing it.",
+        "who": "the University of Tulsa (a university), using samples from the national air monitoring network",
+        "distance_note": "This is about the air right next to the chat piles, not every home in this ZIP code."
+      },
+      "es": {
+        "title": "Plomo en el aire junto a las pilas de desechos mineros de Picher",
+        "when": "septiembre de 2010 a diciembre de 2016",
+        "found": "Los investigadores usaron dos monitores de aire en Picher, un pueblo rodeado de pilas de desechos de mina llamados “chat”. El aire tenía de 2 a 5 veces más plomo que el aire de un monitor en el norte de Tulsa, aunque el pueblo ya había cerrado. El plomo en el aire subía y bajaba con las estaciones. En las épocas más altas el promedio pasó muchas veces de 0.15 microgramos por metro cúbico (µg/m³), que es el número de la norma nacional de aire para el plomo. La cantidad de polvo fino era parecida a la de Tulsa o menor.",
+        "cant_tell": "Los monitores estaban cerca de las pilas, así que esto no dice cómo es el aire en otros pueblos. Termina en 2016, y la limpieza ha seguido desde entonces. Los investigadores no midieron hasta dónde lleva el viento el polvo. La norma nacional se juzga con un promedio de tres meses, así que un mes alto no es lo mismo que no cumplirla.",
+        "who": "la Universidad de Tulsa (una universidad), con muestras de la red nacional de monitoreo del aire",
+        "distance_note": "Esto trata del aire justo al lado de las pilas de desechos, no de cada casa de este código postal."
+      },
+      "url": "https://doi.org/10.1029/2020GH000273",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74360"
+      ]
+    },
+    {
+      "id": "ok-lead-fish-tar-creek-2007",
+      "state": "OK",
+      "who": "Oklahoma Department of Environmental Quality",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Mill ponds beside the chat piles near Picher",
+          "lat": 36.9811,
+          "lon": -94.8556,
+          "radius_miles": 3
+        },
+        {
+          "name": "Spring River at Blue Hole, near Quapaw",
+          "lat": 36.9581,
+          "lon": -94.7186,
+          "radius_miles": 2
+        },
+        {
+          "name": "Spring River at Moccasin Bend, near Quapaw",
+          "lat": 36.9364,
+          "lon": -94.7444,
+          "radius_miles": 2
+        },
+        {
+          "name": "Neosho River at Riverview Park, Miami",
+          "lat": 36.8625,
+          "lon": -94.8786,
+          "radius_miles": 2
+        },
+        {
+          "name": "Spring River at Twin Bridges State Park",
+          "lat": 36.8,
+          "lon": -94.7531,
+          "radius_miles": 2
+        }
+      ],
+      "en": {
+        "title": "Lead in fish from the Spring River, Neosho River and mill ponds",
+        "when": "a follow-up study finished in December 2007",
+        "found": "The state tested 195 fish samples of 15 kinds for lead, cadmium and zinc. Lead was the only metal high enough to call for eating limits. Lead was highest in fish that still had the bones and skin. The highest was 1.60 milligrams per kilogram (mg/kg), in a carp from the Spring River at Twin Bridges. In the mill ponds the highest was 1.25. Skinless fillets usually had less, often too little to measure. The highest skinless fillet was a carp from the Spring River, at 0.74.",
+        "cant_tell": "The fish were caught about 20 years ago. The level goes up or down with the kind of fish, the spot and how it is cleaned. It doesn't tell you what is in a fish you catch today. For how many meals are safe, use the state's current fish guide, not these numbers.",
+        "who": "the Oklahoma Department of Environmental Quality (a state agency), with some fish from the Peoria Tribe and the state wildlife department",
+        "distance_note": "This is about fish in these rivers and ponds, not the tap water in this ZIP code."
+      },
+      "es": {
+        "title": "Plomo en peces de los ríos Spring y Neosho y de los estanques de las minas",
+        "when": "un estudio de seguimiento terminado en diciembre de 2007",
+        "found": "El estado analizó 195 muestras de pescado de 15 especies para buscar plomo, cadmio y zinc. El plomo fue el único metal con niveles que piden limitar cuánto se come. El plomo fue más alto en el pescado que todavía tenía huesos y piel. Lo más alto fue 1.60 miligramos por kilogramo (mg/kg), en una carpa del río Spring en Twin Bridges. En los estanques de las minas lo más alto fue 1.25. Los filetes sin piel por lo general tenían menos, muchas veces tan poco que no se pudo medir. El filete sin piel más alto fue de una carpa del río Spring, con 0.74.",
+        "cant_tell": "Los peces se pescaron hace unos 20 años. El nivel sube o baja según la especie, el lugar y la forma de limpiar el pescado. No dice qué hay en un pez que usted pesque hoy. Para saber cuántas comidas son seguras, use la guía de pescado actual del estado, no estos números.",
+        "who": "el Departamento de Calidad Ambiental de Oklahoma (una agencia del estado), con algunos peces de la Tribu Peoria y del departamento de vida silvestre del estado",
+        "distance_note": "Esto trata de los peces de estos ríos y estanques, no del agua de la llave de este código postal."
+      },
+      "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/2007TarCreekStudy.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74360",
+        "74363",
+        "74354"
+      ]
+    },
+    {
+      "id": "ok-air-west-tulsa-cherokee-nation-2006-2008",
+      "state": "OK",
+      "who": "Cherokee Nation",
+      "who_kind": "tribal nation",
+      "places": [
+        {
+          "name": "West Tulsa, near the refineries",
+          "lat": 36.1269,
+          "lon": -95.9989,
+          "radius_miles": 2
+        },
+        {
+          "name": "Downtown Tulsa",
+          "lat": 36.1417,
+          "lon": -95.9838,
+          "radius_miles": 1
+        },
+        {
+          "name": "Oklahoma State University campus, Tulsa",
+          "lat": 36.1644,
+          "lon": -95.9852,
+          "radius_miles": 2
+        },
+        {
+          "name": "Cherokee Heights, Mayes County",
+          "lat": 36.2284,
+          "lon": -95.25,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Benzene in the air: West Tulsa compared with Cherokee Heights",
+        "when": "September 2006 to March 2008",
+        "found": "The Cherokee Nation measured the air at Cherokee Heights in Mayes County and compared it with three state monitors in Tulsa. Benzene is a chemical in gasoline and in refinery and car fumes. The average in West Tulsa was 1.99 micrograms per cubic meter (µg/m³), the highest of the four. That monitor was about a quarter mile north of a refinery, with a rail yard nearby. Downtown Tulsa had 1.22, the Oklahoma State University campus in Tulsa had 0.97, and Cherokee Heights had 0.53. EPA's reference level for harm other than cancer is 30.",
+        "cant_tell": "This was almost 20 years ago, and refinery rules have changed since then. The report gives exact dates only for Cherokee Heights. Benzene can cause cancer, and the report made only a rough estimate of that risk. It doesn't show which source the benzene came from, or what the air is like today.",
+        "who": "the Cherokee Nation (a tribal nation), using state monitors for the Tulsa numbers",
+        "distance_note": "The West Tulsa monitor was close to the refineries and the highway. Air a few miles away can be different."
+      },
+      "es": {
+        "title": "Benceno en el aire: el oeste de Tulsa comparado con Cherokee Heights",
+        "when": "septiembre de 2006 a marzo de 2008",
+        "found": "La Nación Cherokee midió el aire en Cherokee Heights, en el condado de Mayes, y lo comparó con tres monitores del estado en Tulsa. El benceno es una sustancia que está en la gasolina y en los gases de refinerías y autos. El promedio en el oeste de Tulsa fue de 1.99 microgramos por metro cúbico (µg/m³), el más alto de los cuatro. Ese monitor estaba a un cuarto de milla al norte de una refinería, con un patio de trenes cerca. El centro de Tulsa tuvo 1.22, el campus de Oklahoma State University en Tulsa tuvo 0.97 y Cherokee Heights tuvo 0.53. El nivel de referencia de la EPA para daños que no son cáncer es 30.",
+        "cant_tell": "Esto fue hace casi 20 años, y las reglas para las refinerías han cambiado desde entonces. El informe da fechas exactas solo para Cherokee Heights. El benceno puede causar cáncer, y el informe hizo solo un cálculo aproximado de ese riesgo. No muestra de qué fuente vino el benceno ni cómo es el aire hoy.",
+        "who": "la Nación Cherokee (una nación tribal), con monitores del estado para los números de Tulsa",
+        "distance_note": "El monitor del oeste de Tulsa estaba cerca de las refinerías y de la autopista. El aire a unas millas de distancia puede ser distinto."
+      },
+      "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-01/documents/cherokeenationfinalreport.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74107",
+        "74119",
+        "74106",
+        "74361"
+      ]
+    },
+    {
+      "id": "ok-uranium-wells-citizen-potawatomi-2012-2013",
+      "state": "OK",
+      "who": "U.S. Geological Survey",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Around Wanette, southern Pottawatomie County",
+          "lat": 35.01,
+          "lon": -97.03,
+          "radius_miles": 5
+        }
+      ],
+      "en": {
+        "title": "Uranium in home wells in southern Pottawatomie County",
+        "when": "June 2012 to May 2013",
+        "found": "The Citizen Potawatomi Nation and the U.S. Geological Survey tested 30 wells in and near the Nation's area. Most were home wells. Uranium went from 0.03 to 79.5 parts per billion (ppb), and the middle value was 1.9. Two wells were over the 30 ppb limit for public water, at 79.5 and 31.1. Both were in the far south of the county, north of Wanette. Two other wells in the same area had 2.66 and 9.43. Uranium was highest in wells in certain layers of rock. No other metal in the 30 wells was over a public water health limit.",
+        "cant_tell": "Each well was tested once, more than ten years ago. Wells a mile or two apart gave very different numbers, so a neighbor's result doesn't tell you yours. The public limit doesn't apply to a home well. Only a test of your well can tell you, and you have to ask for uranium by name.",
+        "who": "the U.S. Geological Survey (a federal agency), with the Citizen Potawatomi Nation",
+        "distance_note": "This is about wells in the area, not city water. The exact well spots are left out on purpose."
+      },
+      "es": {
+        "title": "Uranio en pozos de casas en el sur del condado de Pottawatomie",
+        "when": "junio de 2012 a mayo de 2013",
+        "found": "La Nación Citizen Potawatomi y el Servicio Geológico de Estados Unidos analizaron 30 pozos dentro y cerca de la zona de la Nación. La mayoría eran pozos de casas. El uranio fue de 0.03 a 79.5 partes por mil millones (ppb, por sus siglas en inglés), y el valor del medio fue 1.9. Dos pozos pasaron del límite de 30 ppb para el agua pública, con 79.5 y 31.1. Los dos estaban en el extremo sur del condado, al norte de Wanette. Otros dos pozos de la misma zona tenían 2.66 y 9.43. El uranio fue más alto en pozos de ciertas capas de roca. Ningún otro metal pasó de un límite de salud del agua pública en los 30 pozos.",
+        "cant_tell": "Cada pozo se analizó una sola vez, hace más de diez años. Pozos a una o dos millas de distancia dieron números muy distintos, así que el resultado de un vecino no le dice el suyo. El límite público no se aplica a un pozo de casa. Solo una prueba de su pozo puede decírselo, y hay que pedir el uranio por su nombre.",
+        "who": "el Servicio Geológico de Estados Unidos (una agencia federal), con la Nación Citizen Potawatomi",
+        "distance_note": "Esto trata de pozos de la zona, no del agua de la ciudad. Los puntos exactos de los pozos se omiten a propósito."
+      },
+      "url": "https://pubs.usgs.gov/publication/sir20145178",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74878"
+      ]
+    },
+    {
+      "id": "ok-arsenic-norman-wells-2004",
+      "state": "OK",
+      "who": "U.S. Geological Survey",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Norman city well field, Cleveland County",
+          "lat": 35.25,
+          "lon": -97.43,
+          "radius_miles": 4
+        }
+      ],
+      "en": {
+        "title": "Arsenic in the deep groundwater under Norman",
+        "when": "samples from 1977 to 2004",
+        "found": "The U.S. Geological Survey studied arsenic in the Garber-Wellington aquifer, the water in the rock under Norman. Arsenic is in the rock there naturally. The highest level measured in the deep part was 232 parts per billion (ppb). The limit for public water has been 10 ppb since 2006. The report said about half of the city's 24 wells made water that would not meet the new limit. Shallow wells, less than 300 feet deep, were rarely over it. Wells gave about 20% of the city's water then.",
+        "cant_tell": "These are old samples of water straight from the ground, not today's tap water. The city now says it treats one well for arsenic and meets the limit. For city water, look at the city's yearly water report. For a home well, only a test can tell you, above all if the well is deep.",
+        "who": "the U.S. Geological Survey (a federal agency), with EPA, Oklahoma State University and the City of Norman",
+        "distance_note": "This is about groundwater under the Norman area, not the tap water in this ZIP code."
+      },
+      "es": {
+        "title": "Arsénico en el agua subterránea profunda de Norman",
+        "when": "muestras de 1977 a 2004",
+        "found": "El Servicio Geológico de Estados Unidos estudió el arsénico en el acuífero Garber-Wellington, el agua que está en la roca debajo de Norman. Allí el arsénico está en la roca de forma natural. El nivel más alto medido en la parte profunda fue de 232 partes por mil millones (ppb, por sus siglas en inglés). El límite para el agua pública es de 10 ppb desde 2006. El informe dijo que cerca de la mitad de los 24 pozos de la ciudad daba agua que no cumpliría el nuevo límite. Los pozos poco profundos, de menos de 300 pies, rara vez lo pasaban. Los pozos daban entonces cerca del 20% del agua de la ciudad.",
+        "cant_tell": "Son muestras antiguas de agua directa del suelo, no del agua de la llave de hoy. La ciudad dice ahora que trata un pozo por arsénico y que cumple el límite. Para el agua de la ciudad, vea su informe anual del agua. Para un pozo de casa, solo una prueba puede decírselo, sobre todo si el pozo es profundo.",
+        "who": "el Servicio Geológico de Estados Unidos (una agencia federal), con la EPA, Oklahoma State University y la Ciudad de Norman",
+        "distance_note": "Esto trata del agua subterránea de la zona de Norman, no del agua de la llave de este código postal."
+      },
+      "url": "https://pubs.usgs.gov/fs/2005/3111/report.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "73069",
+        "73071"
+      ]
+    },
+    {
+      "id": "ok-soil-blackwell-smelter-2007-2017",
+      "state": "OK",
+      "who": "Agency for Toxic Substances and Disease Registry",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Blackwell, Kay County",
+          "lat": 36.8013,
+          "lon": -97.3009,
+          "radius_miles": 2
+        }
+      ],
+      "en": {
+        "title": "Arsenic, cadmium and lead in yards near the old Blackwell zinc smelter",
+        "when": "July 2007 to March 2017",
+        "found": "A federal health agency looked at soil tests from more than 2,000 properties in Blackwell. In 294 of them, arsenic was over the state's cleanup level of 37 parts per million (ppm). By March 2017, 278 of those (95%) had been cleaned up. Cadmium was over the state's level of 75 ppm at 47 properties, and 98% of those had been cleaned up. Lead was also found. The state's cleanup level for lead is 540 ppm, and the highest group of soil tests ran from 3,001 to 33,500.",
+        "cant_tell": "Not every owner let their yard be tested, so some yards are unknown. The totals are for the whole town, not for your yard. The report is the version put out for public comment in 2018, and we didn't find a final one. Garden vegetables were not tested.",
+        "who": "the Agency for Toxic Substances and Disease Registry (a federal agency), using soil samples taken for the cleanup",
+        "distance_note": "The smelter was about half a mile west of downtown Blackwell."
+      },
+      "es": {
+        "title": "Arsénico, cadmio y plomo en patios cerca de la antigua fundición de zinc de Blackwell",
+        "when": "julio de 2007 a marzo de 2017",
+        "found": "Una agencia federal de salud revisó pruebas de suelo de más de 2,000 propiedades en Blackwell. En 294 de ellas, el arsénico pasaba del nivel de limpieza del estado, 37 partes por millón (ppm). Para marzo de 2017 se habían limpiado 278 de esas propiedades (95%). El cadmio pasaba del nivel del estado, 75 ppm, en 47 propiedades, y se había limpiado el 98% de ellas. También se encontró plomo. El nivel de limpieza del estado para el plomo es de 540 ppm, y el grupo más alto de pruebas de suelo fue de 3,001 a 33,500.",
+        "cant_tell": "No todos los dueños permitieron analizar su patio, así que de algunos no se sabe. Los totales son de todo el pueblo, no de su patio. El informe es la versión que salió para comentarios del público en 2018, y no encontramos una versión final. No se analizaron las verduras de los huertos.",
+        "who": "la Agencia para Sustancias Tóxicas y el Registro de Enfermedades (una agencia federal), con muestras de suelo tomadas para la limpieza",
+        "distance_note": "La fundición estaba a media milla al oeste del centro de Blackwell."
+      },
+      "url": "https://www.atsdr.cdc.gov/HAC/pha/BlackwellZinc/Blackwell_Zinc_PHA-508.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74631"
+      ]
+    },
+    {
+      "id": "ok-uranium-groundwater-gore-2017",
+      "state": "OK",
+      "who": "Sequoyah Fuels Corporation",
+      "who_kind": "company",
+      "places": [
+        {
+          "name": "Former Sequoyah Fuels uranium plant, southeast of Gore",
+          "lat": 35.51,
+          "lon": -95.08,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Uranium, arsenic and nitrate in groundwater at the old uranium plant near Gore",
+        "when": "March to December 2017",
+        "found": "The plant's owner has to test the groundwater under the site each year and send the results to the U.S. Nuclear Regulatory Commission. In 2017 the highest uranium was 294 parts per billion (ppb), and the limit is 30. The highest arsenic was 2,480 ppb, and the limit is 10. The highest nitrate was 4,350 parts per million (ppm), and the limit is 10. In September 2017 the river water beside the site was also tested, at two spots on the Illinois River and two on the Arkansas River. The report says all four were at background levels, with uranium at 1 ppb or less.",
+        "cant_tell": "The high numbers come from test wells on the plant site, not from anyone's tap. The report doesn't say who uses groundwater nearby. The company did its own sampling, and an outside lab ran the tests. The river was tested on one day. This is one year, and cleanup has gone on since then.",
+        "who": "the company that owned the plant, in a report it must file with the U.S. Nuclear Regulatory Commission",
+        "distance_note": "This is about the old plant site, about 2.5 miles southeast of Gore, not homes in this ZIP code."
+      },
+      "es": {
+        "title": "Uranio, arsénico y nitrato en el agua subterránea de la antigua planta de uranio cerca de Gore",
+        "when": "marzo a diciembre de 2017",
+        "found": "El dueño de la planta tiene que analizar cada año el agua subterránea del sitio y enviar los resultados a la Comisión Reguladora Nuclear de Estados Unidos. En 2017 el uranio más alto fue de 294 partes por mil millones (ppb, por sus siglas en inglés), y el límite es 30. El arsénico más alto fue de 2,480 ppb, y el límite es 10. El nitrato más alto fue de 4,350 partes por millón (ppm), y el límite es 10. En septiembre de 2017 también se analizó el agua de los ríos junto al sitio, en dos puntos del río Illinois y dos del río Arkansas. El informe dice que los cuatro estaban en niveles normales del lugar, con uranio de 1 ppb o menos.",
+        "cant_tell": "Los números altos vienen de pozos de prueba en el terreno de la planta, no de la llave de nadie. El informe no dice quién usa agua subterránea cerca. La propia empresa tomó las muestras, y un laboratorio externo las analizó. Los ríos se analizaron un solo día. Es un solo año, y la limpieza ha seguido desde entonces.",
+        "who": "la empresa dueña de la planta, en un informe que debe entregar a la Comisión Reguladora Nuclear de Estados Unidos",
+        "distance_note": "Esto trata del terreno de la antigua planta, a unas 2.5 millas al sureste de Gore, no de las casas de este código postal."
+      },
+      "url": "https://www.nrc.gov/docs/ML2408/ML24085A141.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "74435"
+      ]
+    },
+    {
+      "id": "ok-pfas-will-rogers-air-guard-2022",
+      "state": "OK",
+      "who": "Air National Guard",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Will Rogers Air National Guard Base, at the Oklahoma City airport",
+          "lat": 35.3931,
+          "lon": -97.6008,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "PFAS in groundwater under the Will Rogers Air National Guard Base",
+        "when": "results published in January 2022",
+        "found": "The Air National Guard listed the highest PFAS levels found in test wells at nine spots on the base. PFAS were in firefighting foam. The highest PFOS was 10,000 parts per trillion (ppt), at a former fire station. The highest PFOA was 3,300 ppt, at the same spot. The level the Guard used to compare them was 40 ppt for each. EPA's newer limit for public water is 4 ppt for each. At the northwest corner of the base, PFOS was 3,300 ppt. The base drinks Oklahoma City water, not water from under the base.",
+        "cant_tell": "These are test wells, not drinking water wells. The fact sheet doesn't give the day the water was sampled. It names a public supply well a half mile to a mile north-northeast, the way the groundwater generally flows, but it gives no PFAS result for that well. It doesn't tell you what is in your tap or in your own well.",
+        "who": "the Air National Guard (a federal agency)",
+        "distance_note": "This is about the groundwater under the base, not the tap water in this ZIP code."
+      },
+      "es": {
+        "title": "PFAS en el agua subterránea de la Base Will Rogers de la Guardia Nacional Aérea",
+        "when": "resultados publicados en enero de 2022",
+        "found": "La Guardia Nacional Aérea publicó los niveles más altos de PFAS que encontró en pozos de prueba en nueve puntos de la base. Los PFAS estaban en la espuma para apagar incendios. El PFOS más alto fue de 10,000 partes por billón (ppt, por sus siglas en inglés), en una antigua estación de bomberos. El PFOA más alto fue de 3,300 ppt, en el mismo punto. El nivel que la Guardia usó para comparar fue de 40 ppt para cada uno. El límite más nuevo de la EPA para el agua pública es de 4 ppt para cada uno. En la esquina noroeste de la base, el PFOS fue de 3,300 ppt. La base toma agua de la ciudad de Oklahoma City, no el agua que está debajo de la base.",
+        "cant_tell": "Son pozos de prueba, no pozos de agua potable. La hoja informativa no da el día en que se tomó el agua. Nombra un pozo público a entre media milla y una milla al nornoreste, hacia donde corre en general el agua subterránea, pero no da ningún resultado de PFAS de ese pozo. No le dice qué hay en su llave ni en su propio pozo.",
+        "who": "la Guardia Nacional Aérea (una agencia federal)",
+        "distance_note": "Esto trata del agua subterránea debajo de la base, no del agua de la llave de este código postal."
+      },
+      "url": "https://www.137sow.ang.af.mil/Portals/33/documents/RRSE/137SOW_RRSE_Jan2022.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "73159",
+        "73169"
+      ]
+    },
+    {
+      "id": "ok-tce-wells-midwest-city-2025",
+      "state": "OK",
+      "who": "Oklahoma Department of Environmental Quality",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Around the Eagle Industries cleanup site, Midwest City",
+          "lat": 35.4359,
+          "lon": -97.3372,
+          "radius_miles": 1
+        }
+      ],
+      "en": {
+        "title": "A cleaning solvent in private wells in east Midwest City",
+        "when": "2025",
+        "found": "The state tested private wells near the Eagle Industries cleanup site for TCE, a solvent used to clean metal parts. One drinking water well had 5.2 parts per billion (ppb). The limit for public water is 5. A second round of tests on that well was also over the limit. EPA says it put filters on the wells of several homes in this area before that. In 2022 it put a filter on one more home, and it says that filter took the TCE out of the water.",
+        "cant_tell": "EPA's page doesn't say how many wells were tested or how many were clean. A state fact sheet from 2018 said the affected wells known then were within 0.2 miles south of the site, and that city water was not affected. Only a test of your well can tell you.",
+        "who": "the Oklahoma Department of Environmental Quality (a state agency), with EPA",
+        "distance_note": "This is about private wells close to the site, not city water in this ZIP code."
+      },
+      "es": {
+        "title": "Un solvente de limpieza en pozos privados del este de Midwest City",
+        "when": "2025",
+        "found": "El estado analizó pozos privados cerca del sitio de limpieza Eagle Industries para buscar TCE, un solvente que se usa para limpiar piezas de metal. Un pozo de agua potable tenía 5.2 partes por mil millones (ppb, por sus siglas en inglés). El límite para el agua pública es 5. Una segunda ronda de pruebas de ese pozo también pasó del límite. La EPA dice que antes ya había puesto filtros en los pozos de varias casas de la zona. En 2022 puso un filtro en una casa más, y dice que ese filtro sacó el TCE del agua.",
+        "cant_tell": "La página de la EPA no dice cuántos pozos se analizaron ni cuántos estaban limpios. Una hoja informativa del estado de 2018 decía que los pozos afectados que se conocían entonces estaban a menos de 0.2 millas al sur del sitio, y que el agua de la ciudad no estaba afectada. Solo una prueba de su pozo puede decírselo.",
+        "who": "el Departamento de Calidad Ambiental de Oklahoma (una agencia del estado), con la EPA",
+        "distance_note": "Esto trata de pozos privados cerca del sitio, no del agua de la ciudad de este código postal."
+      },
+      "url": "https://response.epa.gov/EagleInd2025",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "73130"
+      ]
+    }
+  ]
+}

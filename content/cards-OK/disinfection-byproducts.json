@@ -1,0 +1,136 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Disinfection byproducts in tap water (TTHM and HAA5)",
+  "category": "water",
+  "what_it_is": "Water systems add chlorine or similar disinfectants to kill germs. These can react with natural bits of organic matter, like decayed plants, and make new chemicals called disinfection byproducts. The law limits two groups of them in public water: total trihalomethanes (TTHM) and five haloacetic acids (HAA5).",
+  "where_it_comes_from": "Water from lakes and rivers often makes more byproducts than well water, because it has more natural organic matter. Warm water makes them form faster, and TTHM goes up the longer water sits in the pipes. Small systems and rural water districts that buy treated water from another system have less control over it. In 2025, 151 of Oklahoma's 1,288 public water systems, about 1 in 8, went over a limit for these byproducts or for the disinfectant itself at least once.",
+  "health": [
+    {
+      "statement": "Disinfecting water does prevent serious illness from germs. The goal is to keep byproducts low, not to stop disinfecting.",
+      "certainty": "strong",
+      "who_studied": "EPA and the New Jersey Department of Health, based on about a century of treating public water.",
+      "sources": [
+        "https://www.epa.gov/dwreginfo/stage-1-and-stage-2-disinfectants-and-disinfection-byproducts-rules",
+        "https://www.nj.gov/health/ceohs/documents/eohap/DBPs_8Nov2018_FINAL.pdf"
+      ]
+    },
+    {
+      "statement": "Drinking water high in TTHM for many years may raise the risk of bladder and colorectal cancer. This isn't settled.",
+      "certainty": "low",
+      "who_studied": "A 2025 review that combined 29 reports from studies of adults found somewhat more of both cancers in people with the most TTHM, even below the U.S. limit, and called the evidence limited. A second 2025 review of 16 bladder cancer studies found a link overall, but said the studies that followed people over time were not enough to show that TTHM was the cause.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "High levels may also be linked with cancer of the uterus. Only two studies have looked, and they can't prove the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 10,501 older women in Iowa and a study of 53,100 women in California. Both found somewhat more of this cancer in women whose water had the most TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "EPA says drinking water over the TTHM limit for many years may cause problems with the liver, kidneys or nervous system. Massachusetts' health advice says these effects were seen in animals given high amounts.",
+      "certainty": "low",
+      "who_studied": "EPA's drinking water standards and a Massachusetts state fact sheet. Studies in people are mixed.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "https://www.mass.gov/doc/factsheet-haloacetic-acids-and-total-trihalomethane-in-drinking-water-information-for-consumers/download"
+      ]
+    },
+    {
+      "statement": "We don't know whether these byproducts slow a baby's growth before birth. Studies don't agree.",
+      "certainty": "unknown",
+      "who_studied": "A 2022 review of 24 studies with about 1.1 million pregnant women linked higher TTHM with low birth weight, but its authors said to read that with caution. A study of 2,158 newborns in Spain found no link.",
+      "sources": [
+        "PMID:34990723",
+        "PMID:21810554"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limits for many years. Pregnant women may be more sensitive. Babies and children drink more water for their size than adults do.",
+  "limits": [
+    {
+      "label": "EPA legal limit for TTHM (public water)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "MCL (0.080 mg/L). For most systems it is a yearly average at each testing spot, so one high test isn't always a violation.",
+      "source": "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf"
+    },
+    {
+      "label": "EPA legal limit for HAA5 (public water)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "MCL (0.060 mg/L). It is counted the same way, as a yearly average at each testing spot.",
+      "source": "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable, for three of the chemicals in these groups (bromodichloromethane, bromoform and dichloroacetic acid). Some others have goals above zero. There is no goal for each group as a whole.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If you get a notice, read it all. EPA's sample notice for these byproducts says it is not an emergency and you don't need to switch water, but to ask your doctor if you have health concerns. Follow your own notice if it says something different.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2014-04/documents/pn_tthm_haa5_mcl.pdf"
+    },
+    {
+      "step": "Look up your numbers. Ask your water system for its yearly water quality report (the Consumer Confidence Report). The Oklahoma Department of Environmental Quality (DEQ) also posts test results for each system online.",
+      "cost": "free",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "step": "Open a window or run the bathroom fan, and take shorter, cooler showers. Hot water lets TTHM out into the air.",
+      "cost": "free",
+      "source": "https://www.nj.gov/health/ceohs/documents/eohap/DBPs_8Nov2018_FINAL.pdf"
+    },
+    {
+      "step": "Don't count on boiling. In one lab study, boiling lowered TTHM, but some haloacetic acids went up in chlorinated water. If you get a boil notice for germs, always follow it.",
+      "cost": "free",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/15743631/"
+    },
+    {
+      "step": "To lower TTHM at the tap, look for a filter certified for it. NSF lists pitchers, faucet filters, under-sink filters and reverse osmosis systems. Change the cartridge on time.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "For HAA5, Massachusetts says it knows of no certified filter. Bottled water for drinking, baby formula and foods that soak up water, like rice, is one way to take in less of both.",
+      "cost": "varies",
+      "source": "https://www.mass.gov/doc/factsheet-haloacetic-acids-and-total-trihalomethane-in-drinking-water-information-for-consumers/download"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system",
+      "why": "Ask for the latest TTHM and HAA5 results, what they are doing to lower them, and by when. The number is on your water bill.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "name": "Oklahoma DEQ public water compliance (405-702-8100)",
+      "why": "Ask about a water quality notice you got. DEQ calls this person the District Compliance Coordinator.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "name": "EPA Region 6 tribal drinking water program (214-665-6706)",
+      "why": "EPA, not the state, oversees some public water systems on tribal lands. Call if a tribe runs your water system.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (800-259-5376)",
+      "why": "Tribal citizens can find a contact for their own tribe on its list of member tribes.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "honest_limits": "Water systems test at a few spots and average the results over a year, so the numbers can't tell you what is in your own tap today. Levels change with the season and with how far you live from the treatment plant. Most health studies had to estimate what people drank years ago, and they looked at TTHM more than HAA5.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Oklahoma card written 2026-12-25. This is a whole card. Only where_it_comes_from, what_you_can_do and who_to_call name Oklahoma, so other states can share the rest. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Sept to Dec 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) DEQ lab: 405-702-1000 is on https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html ; DEQ fact sheets add 866-412-3057. The general information page says the lab offers private well testing for citizens. Kits: https://okdeq.my.site.com/s/sels-lab-kit-request (not opened). (b) DEQ lab prices, fiscal year 2027 (July 1, 2026 to June 30, 2027), https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/SELSD-SD-008-R4%20Lab%20Services%20Fee%20Schedule%20FY27.pdf : Private Well Annual $75 (total coliform and E. coli, nitrate/nitrite, pH, conductivity); Garber Wellington list $64 (arsenic, chromium, selenium, uranium); Screening for Drinking Water $115 (11 metals with arsenic, lead, uranium, copper); single tests: arsenic, uranium or lead $33 each, coliform and E. coli $33, nitrate $38, sulfate $26, fluoride $98, trihalomethanes $199, haloacetic acids $196. HUMAN CHECK: the sheet says a 'prep test fee' is added per sample but its table did not come through, so totals may be higher. Card payments add 2.25% plus $2. Ask the lab for the full price, and recheck in July 2027. (c) OSU lab price list effective July 1, 2025, https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list : household water $18 (minerals, nitrate, chloride, sulfate, pH and more), nitrate alone $4. No bacteria, arsenic, lead or fluoride listed. OSU says its results are not certified and are for screening (https://extension.okstate.edu/fact-sheets/well-water-basics.html). (d) Oklahoma Well Owner Network, https://water.okstate.edu/our-work/oklahoma-well-owner-network.html : events test nitrate, dissolved solids, pH and E. coli; $15 a sample at the Nov and Dec 2026 events; the page text also calls it free, and some 2025 and 2026 events were free. No 2027 dates were listed. Phone 405-744-7093. (e) Private wells: DEQ's Home Water Testing sheet (4/2022) says neither the state nor EPA regulates them, and to test yearly for coliform, nitrate/nitrite, conductivity and pH. (f) Tribal water: DEQ's 2025 compliance report says EPA administers the public water program on all Indian lands except the Navajo Nation. No page found lists which Oklahoma systems EPA oversees, so the card says 'some' systems on tribal lands. HUMAN CHECK with EPA Region 6 before launch. 214-665-6706 is a named staff member's line (Tribal DW Program Manager); second manager 214-665-7154. ITEC's page (https://itec.cherokee.gov/member-tribes) lists its member tribes with a contact each; toll-free 800-259-5376. It does not say if the numbers are environmental offices, and not every Oklahoma tribe is a member. PHONES TO CALL ONCE: 405-702-1000, 405-744-7093, 214-665-6706, 800-259-5376, 405-702-8100. || DISINFECTION BYPRODUCTS: limits: EPA table https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations (TTHM 0.080, HAA5 0.060 mg/L; footnote goals: bromodichloromethane, bromoform and dichloroacetic acid zero; dibromochloromethane 60, chloroform 70, trichloroacetic acid 20, monochloroacetic acid 70 ppb). Averaging: EPA training slides, May 2024, https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf (yearly average of four quarters at each spot; systems that test once a year or less must have each sample under the limit, which is why the card says 'for most systems'). The same slides support warm water, time in pipes for TTHM, and that systems buying water have 'little control over water quality received'. Lakes versus wells: Washington State Department of Health https://doh.wa.gov/community-and-environment/drinking-water/disinfection/disinfection-byproducts (which also says there is 'no conclusive evidence' linking these byproducts with cancer or other effects; that page is not dated against the 2025 reviews). 'Like decayed plants' is our plain gloss for natural organic matter. OKLAHOMA COUNT: DEQ 2025 compliance summary https://oklahoma.gov/content/dam/ok/en/deq/documents/water-division/CY2025%20Annual%20Compliance%20Report%20Executive%20Summary%20for%20EPA.pdf : 776 violations at 151 systems, 1,288 systems in all (11.7 percent). DEQ's label is 'DBP MCL & MRDL', so it can include limits on the disinfectant itself; the card says so. It does not split TTHM from HAA5 or say how many are rural districts, small or lake-fed, so the card does not claim that. The app can count those from EPA's data. Also 267 systems missed some byproduct monitoring. HEALTH, abstracts read on PubMed today: 39837568 (Helte 2025; bladder relative risk 1.33, 1.04 to 1.71; colorectal 1.15; bladder risk clear above 41 ug/L; 'limited-suggestive'); 40043398 (Xie 2025; 13 case-control and 3 cohort studies; link in men, not in women); 35622390 (Iowa; TTHM 93 ug/L or more, hazard ratio 2.19 for endometrial cancer); 42485040 (California 2026; hazard ratio 1.18 for uterine cancer); 34990723 (An 2022; also odd finding of fewer early births); 21810554 (Spain). Also seen: 22317810 (Quebec, small babies more common over the limits), 26340797 (Bradford, mixed by group), 28252454 (no link with kidney cancer in Iowa). 'Only two studies': the 2026 paper calls Iowa 'the only prior study'. EPA's cancer wording for both groups is 'increased risk of cancer'. Pregnant women 'may be more susceptible' and children drink more for their size: Massachusetts fact sheet. Filters: NSF guide lists TTHM products; it does not mention HAA5. The Massachusetts sheet says no known filter is certified for HAA5; HUMAN CHECK that this is still true. It also says water left overnight in a pitcher loses TTHM, not HAA5 (left out to keep the card short). Boiling: 15743631 (Krasner 2005; lab test), read through the PubMed tool; the linked page itself was not opened. CDC adds breathing and skin contact as routes (https://www.cdc.gov/biomonitoring/THM-DBP_FactSheet.html). Results lookup: http://sdwis.deq.state.ok.us/DWW/ is named on DEQ's sheet, not opened here. DEQ's lab would charge $199 for TTHM and $196 for HAA5, so a home test is not suggested. HUMAN CHECK: a clinician or epidemiologist should read the health section."
+}

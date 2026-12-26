@@ -84,3 +84,7 @@ Changes made to the published data files after they were built by the pipeline.
 - New Mexico's wells: test results that state and tribal agencies sent without a USGS code were left out when their unit was written with capitals ("mg/L"),
   and uncoded nitrate was left out altogether, because the script read a column by the wrong name. 329 more results are counted, and 25 of the 10 km
   squares change (pipeline-nm/wells.py). Texas and Louisiana's wells don't change.
+
+## 2026-12-25 (JOB39): Oklahoma added
+- Built by pipeline-us/ and pipeline-ok/, not by hand. 901 community water systems, 11 of them on tribal land with numbers that don't start with OK (pipeline-us/tribal_state.csv).
+- 152,592 wells the Oklahoma Corporation Commission lists as not plugged, 22,839 of them orphans. 1,822 more have no usable location and aren't counted. None in Osage County, where the Commission keeps no records; the report says so.

@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas, Louisiana and New Mexico.
+no account. Texas, Louisiana, New Mexico and Oklahoma.
 
 Live at https://ground-truth.onthehousesoftware.com
 
@@ -31,7 +31,7 @@ npm run release  # refuses to build if any sample data is still in public/data
 ```
 
 Optional page check (needs jsdom, not installed by default, and the built
-site served on port 8765): `JSDOM_PATH=/path/to/jsdom node tests/smoke-town.cjs`.
+site served on port 8765): `JSDOM_PATH=/path/to/jsdom node tests/smoke-town.cjs`. `tests/print-report.cjs` writes reports out as text.
 
 The output is a static site in `out/`, ready for any plain web host.
 
@@ -39,7 +39,8 @@ The output is a static site in `out/`, ready for any plain web host.
 
 Real data files are built from free public records (EPA, TCEQ, TWDB, the Louisiana Department of Health,
 the Water Quality Portal, USGS, FEMA, Census and others; each file's `meta` block lists them) by the scripts
-in `pipeline/`, and copied into `public/data/TX/`, `public/data/LA/` and `public/data/NM/`.
+in `pipeline/`, `pipeline-la/` and `pipeline-nm/`, and from Oklahoma on by `pipeline-us/` (one build for any state) with a small
+folder for what only that state has (`pipeline-ok/`). They're copied into `public/data/XX/`.
 EPA numbers tribal water systems without the state's letters. For Texas and Louisiana `pipeline/add_tribal.py` adds them (the list,
 and how each one was tied to its ZIP code, is `pipeline/tribal_systems.csv`); for New Mexico see `pipeline-nm/README.md`.
 EPA's service map leaves some systems out. `pipeline/add_by_town.py` ties a city's own to its ZIP code by the city in its name

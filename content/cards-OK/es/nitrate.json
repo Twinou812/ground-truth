@@ -1,0 +1,64 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo por los fertilizantes de los cultivos, los sistemas sépticos y los desechos de animales. Los pozos poco profundos, y los pozos cerca de campos de cultivo, corrales de engorda o fosas sépticas, tienen más probabilidad de tenerlo. En el oeste de Oklahoma, los registros federales hasta 1994 muestran que cerca de 3 de cada 10 pozos analizados pasaron el límite en el acuífero Rush Springs, y cerca de 2 de cada 10 en acuíferos poco profundos de arena y grava a lo largo de los ríos. En un estudio de 2003 en el noroeste de Oklahoma (el acuífero Cimarron terrace), 17 de 45 muestras lo pasaron.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el nitrato. Hervirla hace que el nitrato quede más concentrado.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Haga una prueba de bajo costo en el laboratorio de Oklahoma State University (OSU). La prueba de nitrato cuesta $4, y la prueba de agua para el hogar, que incluye el nitrato, cuesta $18 (precios de julio de 2025). Es una primera revisión. Un laboratorio certificado puede confirmar un resultado alto.",
+      "cost": "$4-$18",
+      "source": "https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list"
+    },
+    {
+      "step": "El Departamento de Calidad Ambiental de Oklahoma (DEQ) dice que se debe analizar el nitrato de un pozo privado cada año, y antes de llevar un bebé a casa.",
+      "cost": "varía",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/HomeWaterTesting_04-2022.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 mg/L, use agua embotellada para la fórmula del bebé. El departamento de salud de Minnesota dice que siga haciéndolo para los bebés menores de 6 meses aun después de instalar un tratamiento, por si el sistema falla.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Mantenga la contaminación lejos del pozo. La guía de Oklahoma para dueños de pozos dice que una fuente como una fosa séptica debe estar a 100 pies (30 metros) si está cuesta arriba, a 75 pies (23 metros) si está al mismo nivel y a 50 pies (15 metros) si está cuesta abajo. Mantenga también bien lejos los fertilizantes y los corrales de animales.",
+      "cost": "varía",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Maintain%20Private%20Water%20Well.pdf"
+    },
+    {
+      "step": "Para tratar el agua, la ósmosis inversa es el tipo que NSF tiene en su lista como certificado para nitrato. Vuelva a analizar el agua después de instalarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de OSU Extension de su condado",
+      "why": "Pruebas de agua de bajo costo por medio de Oklahoma State University (OSU). Hay una oficina en cada condado.",
+      "url": "https://extension.okstate.edu/county/"
+    },
+    {
+      "name": "Oklahoma Well Owner Network (red de dueños de pozos; 405-744-7093)",
+      "why": "Días para analizar agua de pozo en distintas partes del estado. Pregunte cuándo es el próximo cerca de usted.",
+      "url": "https://water.okstate.edu/our-work/oklahoma-well-owner-network.html"
+    },
+    {
+      "name": "Laboratorio Ambiental del Estado, Departamento de Calidad Ambiental de Oklahoma (DEQ; 405-702-1000)",
+      "why": "Pruebas certificadas de nitrato. La prueba anual para pozos del laboratorio incluye nitrato y bacterias. Pregunte el precio completo.",
+      "url": "https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas de agua pública en tierras tribales. Llame si una tribu maneja su sistema de agua.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (consejo ambiental de las tribus; 800-259-5376)",
+      "why": "Los ciudadanos de una tribu pueden encontrar un contacto de su propia tribu en la lista de tribus miembros.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-OK/nitrate.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

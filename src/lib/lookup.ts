@@ -433,7 +433,7 @@ export function buildReport(
     .map(({ id, name, year, acres }) => ({ id, name, year, acres }))
     .sort((a, b) => b.year - a.year || b.acres - a.acres);
   const oilGas: Report["oilGas"] =
-    !bundle.oilGas || bundle.missing.includes("oilgas")
+    !bundle.oilGas || bundle.missing.includes("oilgas") || bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name))
       ? null
       : place.kind === "pin"
         ? opts.oilGasPoints
@@ -446,7 +446,9 @@ export function buildReport(
   const zip = zcta?.zcta ?? "";
   const here = countyKey(opts.countyName ?? zcta?.county_name);
   const notes = (bundle.local?.notes ?? []).filter(
-    (n) => (!n.zips?.length && !n.counties?.length) || !!n.zips?.includes(zip) || !!n.counties?.some((c) => countyKey(c) === here),
+    (n) =>
+      !n.not_counties?.some((c) => countyKey(c) === here) &&
+      ((!n.zips?.length && !n.counties?.length) || !!n.zips?.includes(zip) || !!n.counties?.some((c) => countyKey(c) === here)),
   );
   const sites = (bundle.sites ?? []).flatMap(({ sites: all, ...g }) => {
     const near = all

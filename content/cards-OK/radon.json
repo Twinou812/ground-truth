@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. Most radon tests in Oklahoma come back below the level where EPA says to fix a home, but not all. The American Lung Association says about 9.5% of Oklahoma test results, close to 1 in 10, were at that level or higher. Those are only buildings where someone chose to test.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask for a free test kit from Oklahoma's environmental agency (DEQ). It offered free kits in January of 2024, 2025 and 2026. Call 405-702-5100 to ask if there are any now.",
+      "cost": "free",
+      "source": "https://oklahoma.gov/deq/divisions/executive-offices/office-of-communication-and-education/news-releases/2026/january/radon-test-kits.html"
+    },
+    {
+      "step": "If there are no free kits, buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. EPA says it costs about as much as other common home repairs. Get more than one price, ask for a certified radon contractor, and test again after.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't count on opening windows or only sealing cracks. Radon is usually back within about 12 hours after the windows close, and sealing alone hasn't been shown to work well.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oklahoma DEQ, Radiation Management (405-702-5100)",
+      "why": "Questions about radon and free test kits. DEQ's radon page links to two national lists of certified radon contractors.",
+      "url": "https://oklahoma.gov/deq/divisions/land-protection/radiation/radon.html"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Oklahoma version written 2026-12-25. Everything except where_it_comes_from, step 1 of what_you_can_do and the first who_to_call item is copied word for word from cards-NM/radon.json; that file's reviewer_notes list the sources and open questions for the health text. OKLAHOMA SOURCES, read through a fetch tool that summarizes a page (some stored copies): 9.5% of results at or above EPA's action level: American Lung Association, https://www.lung.org/research/state-of-lung-cancer/states/oklahoma (no year given for that number). FREE KITS: DEQ news releases of Jan 17, 2024, Jan 7, 2025 and Jan 5, 2026; each sends people to https://states.aelabs.com/#/ok to order. None gives an end date, and the order page needs JavaScript, so we could not see if kits are open now. January 2027 is National Radon Action Month: look for a new release and link it. PHONE 405-702-5100: listed as DEQ's radon office on EPA's page of state contacts (https://www.epa.gov/radon/epa-map-radon-zones-and-supplemental-information, contact Keisha Cornelius, 405-702-5162) and on DEQ's radiation page; DEQ's own radon page shows only the main line, 405-702-0100. CALL TO CONFIRM it answers radon and kit questions. An older flyer names 405-702-5161. LEFT OUT: that Canadian County had the highest average from 2008 to 2017 and that EPA's 1993 map marks only a few counties on the east and west edges as higher (KGOU, Jan 12, 2026, https://www.kgou.org/health/2026-01-12/oklahomans-can-get-free-home-radon-test-kits-this-month): news report only; the Lung Association report itself was not found, and EPA says not to use its map to decide whether to test. Step 2's 1-800-767-7236 was re-read on EPA's page. Whether Oklahoma licenses radon contractors was not found on a state page; DEQ only links to the national lists."
+}

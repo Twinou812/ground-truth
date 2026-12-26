@@ -1,0 +1,136 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Subproductos de la desinfección en el agua de la llave (TTHM y HAA5)",
+  "category": "water",
+  "what_it_is": "Los sistemas de agua agregan cloro o desinfectantes parecidos para matar gérmenes. Estos pueden reaccionar con restos naturales de materia orgánica, como plantas descompuestas, y formar nuevas sustancias químicas llamadas subproductos de la desinfección. La ley limita dos grupos de ellas en el agua pública: los trihalometanos totales (TTHM) y cinco ácidos haloacéticos (HAA5).",
+  "where_it_comes_from": "El agua de lagos y ríos muchas veces forma más subproductos que el agua de pozo, porque tiene más materia orgánica natural. Con el agua tibia se forman más rápido, y los TTHM suben mientras más tiempo pasa el agua en las tuberías. Los sistemas pequeños y los distritos rurales de agua que compran agua ya tratada a otro sistema tienen menos control sobre ella. En 2025, 151 de los 1,288 sistemas de agua pública de Oklahoma, cerca de 1 de cada 8, pasaron al menos una vez un límite para estos subproductos o para el desinfectante mismo.",
+  "health": [
+    {
+      "statement": "Desinfectar el agua sí previene enfermedades graves causadas por gérmenes. La meta es mantener bajos los subproductos, no dejar de desinfectar.",
+      "certainty": "strong",
+      "who_studied": "La EPA y el Departamento de Salud de Nueva Jersey, con base en cerca de un siglo de tratar el agua pública.",
+      "sources": [
+        "https://www.epa.gov/dwreginfo/stage-1-and-stage-2-disinfectants-and-disinfection-byproducts-rules",
+        "https://www.nj.gov/health/ceohs/documents/eohap/DBPs_8Nov2018_FINAL.pdf"
+      ]
+    },
+    {
+      "statement": "Tomar por muchos años agua con muchos TTHM puede subir el riesgo de cáncer de vejiga y de cáncer colorrectal. Esto no está resuelto.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2025 que combinó 29 informes de estudios de adultos encontró un poco más de los dos tipos de cáncer en las personas con más TTHM, aun por debajo del límite de EE. UU., y dijo que la evidencia es limitada. Una segunda revisión de 2025, de 16 estudios de cáncer de vejiga, encontró una relación en general, pero dijo que los estudios que siguieron a las personas a lo largo del tiempo no bastaban para mostrar que los TTHM fueran la causa.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "Los niveles altos también pueden estar relacionados con el cáncer de útero. Solo dos estudios lo han mirado, y no pueden probar la causa.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 10,501 mujeres mayores en Iowa y un estudio de 53,100 mujeres en California. Los dos encontraron un poco más de este cáncer en las mujeres cuya agua tenía más TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "La EPA dice que tomar por muchos años agua que pasa el límite de TTHM puede causar problemas del hígado, los riñones o el sistema nervioso. La guía de salud de Massachusetts dice que estos efectos se vieron en animales que recibieron cantidades altas.",
+      "certainty": "low",
+      "who_studied": "Las normas de agua potable de la EPA y una hoja informativa del estado de Massachusetts. Los estudios en personas no coinciden.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "https://www.mass.gov/doc/factsheet-haloacetic-acids-and-total-trihalomethane-in-drinking-water-information-for-consumers/download"
+      ]
+    },
+    {
+      "statement": "No se sabe si estos subproductos hacen que un bebé crezca menos antes de nacer. Los estudios no están de acuerdo.",
+      "certainty": "unknown",
+      "who_studied": "Una revisión de 2022 de 24 estudios con cerca de 1.1 millones de mujeres embarazadas relacionó más TTHM con bajo peso al nacer, pero sus autores dijeron que hay que leerlo con cautela. Un estudio de 2,158 recién nacidos en España no encontró relación.",
+      "sources": [
+        "PMID:34990723",
+        "PMID:21810554"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por muchos años agua que pasa los límites. Las mujeres embarazadas pueden ser más sensibles. Los bebés y los niños toman más agua para su tamaño que los adultos.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA para TTHM (agua pública)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante; 0.080 mg/L). Para la mayoría de los sistemas es un promedio de un año en cada punto de prueba, así que un solo resultado alto no siempre es una infracción.",
+      "source": "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf"
+    },
+    {
+      "label": "Límite legal de la EPA para HAA5 (agua pública)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "MCL (0.060 mg/L). Se cuenta igual, como un promedio de un año en cada punto de prueba.",
+      "source": "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf"
+    },
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria, para tres de las sustancias de estos grupos (bromodiclorometano, bromoformo y ácido dicloroacético). Algunas otras tienen metas mayores que cero. No hay una meta para cada grupo completo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si recibe un aviso, léalo completo. El aviso de ejemplo de la EPA para estos subproductos dice que no es una emergencia y que no necesita cambiar de agua, pero que pregunte a su médico si tiene dudas de salud. Siga su propio aviso si dice algo diferente.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/sites/default/files/2014-04/documents/pn_tthm_haa5_mcl.pdf"
+    },
+    {
+      "step": "Busque sus números. Pida a su sistema de agua su informe anual de calidad del agua (Consumer Confidence Report). El Departamento de Calidad Ambiental de Oklahoma (DEQ) también publica en internet los resultados de cada sistema.",
+      "cost": "gratis",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "step": "Abra una ventana o prenda el extractor del baño, y dese duchas más cortas y menos calientes. El agua caliente suelta TTHM en el aire.",
+      "cost": "gratis",
+      "source": "https://www.nj.gov/health/ceohs/documents/eohap/DBPs_8Nov2018_FINAL.pdf"
+    },
+    {
+      "step": "No cuente con hervir el agua. En un estudio de laboratorio, hervirla bajó los TTHM, pero algunos ácidos haloacéticos subieron en agua con cloro. Si recibe un aviso de hervir el agua por gérmenes, sígalo siempre.",
+      "cost": "gratis",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/15743631/"
+    },
+    {
+      "step": "Para bajar los TTHM en la llave, busque un filtro certificado para eso. NSF tiene en su lista jarras, filtros para la llave, filtros debajo del fregadero y sistemas de ósmosis inversa. Cambie el cartucho a tiempo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "Para los HAA5, Massachusetts dice que no conoce ningún filtro certificado. Usar agua embotellada para tomar, para la fórmula del bebé y para comidas que absorben agua, como el arroz, es una manera de consumir menos de los dos.",
+      "cost": "varía",
+      "source": "https://www.mass.gov/doc/factsheet-haloacetic-acids-and-total-trihalomethane-in-drinking-water-information-for-consumers/download"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua",
+      "why": "Pregunte por los resultados más recientes de TTHM y HAA5, qué están haciendo para bajarlos y para cuándo. El número está en su recibo del agua.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "name": "Cumplimiento de agua pública de DEQ (405-702-8100)",
+      "why": "Pregunte sobre un aviso de calidad del agua que recibió. DEQ llama a esta persona District Compliance Coordinator.",
+      "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Public%20Water%20FAQ%203-2024.pdf"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas de agua pública en tierras tribales. Llame si una tribu maneja su sistema de agua.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (consejo ambiental de las tribus; 800-259-5376)",
+      "why": "Los ciudadanos de una tribu pueden encontrar un contacto de su propia tribu en la lista de tribus miembros.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "honest_limits": "Los sistemas de agua hacen pruebas en unos pocos puntos y promedian los resultados de un año, así que los números no le pueden decir qué hay hoy en su propia llave. Los niveles cambian con la temporada y con qué tan lejos vive de la planta de tratamiento. La mayoría de los estudios de salud tuvo que calcular lo que la gente tomó años atrás, y miraron más los TTHM que los HAA5.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-OK/disinfection-byproducts.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

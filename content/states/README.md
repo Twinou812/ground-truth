@@ -14,12 +14,12 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 ## state.json
 - `on`: true to offer the state. Everything can be in place, and tested with `NEXT_PUBLIC_STATES=XX npm run release`, before this is true.
 - `map`: `rotate` (degrees west) and two `parallels` to draw it with. Leave it out and the state's own outline decides.
-- `zip3`: the first three digits of its ZIP codes, as ranges. Not needed once `content/zip-state.json` is here.
+- `zip3`: the first three digits of its ZIP codes, as ranges. `content/zip-state.json` holds every state's, and wins; `zips` below wins over both.
 - `zips`: single ZIP codes in this state that its ranges miss.
 - `water_lookup`: the state's page for any water system's test results.
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
 - `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
-  they are only for some places, `counties` or `zips`. `url` adds a link, `link` its words.
+  they are only for some places, `counties` or `zips`, or `not_counties` for everywhere else. `url` adds a link, `link` its words.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.
 
 ## words.json: write at least these for a new state
@@ -34,5 +34,8 @@ The app looks for these in `public/data/XX/` and says nothing about them when th
 state can use for its own map or records (shapes in `src/lib/types.ts`):
 - `local-sites.json`: places on a state's map, listed when they're close, like mine waste piles.
 - `local-facts.json`: a number for each ZIP code from the state's records, like old wells left open.
+
+`oil-gas.json` can name counties the state keeps no records for in `meta.unknown_counties`; the report then says nothing there
+instead of "none".
 
 A file that is honestly empty says why in `meta.none`, or the release check stops.

@@ -411,7 +411,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
               <p className="font-semibold">{w.title.replace("{mi}", n(g.miles))}</p>
               <ul className="list-disc space-y-2 pl-6">
                 {g.near.map((x, i) => (
-                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles.toFixed(1)).trim()}</li>
+                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}</li>
                 ))}
               </ul>
               {g.more > 0 && <p className="text-stone-700">{t("mines_more", { n: g.more })}</p>}

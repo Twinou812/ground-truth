@@ -1,0 +1,140 @@
+{
+  "id": "uranium",
+  "name": "Uranium",
+  "category": "well",
+  "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water.",
+  "where_it_comes_from": "Uranium in Oklahoma well water comes naturally from rock. It is best known in central Oklahoma, in the Garber-Wellington aquifer. In 2011, the U.S. Geological Survey (USGS) tested 20 private wells in Lincoln and Pottawatomie counties, and 5 were over the federal limit. In 2008, 4 of 7 larger supply wells it tested in this aquifer were over, but those wells were picked because of past high arsenic. The state says high levels aren't limited to one part of the aquifer. Only a test can tell you about your well.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and the New Mexico Department of Health. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. New Mexico's health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk.",
+      "sources": [
+        "PMID:39983494",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in uranium for years, and babies fed formula mixed with that water. Families who use private wells, livestock wells or springs may also be at risk, because those are not routinely tested. In a study of unregulated water sources across the Navajo Nation, about 13 in 100 were over the uranium limit. Sources close to abandoned uranium mines had higher levels.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer and kidney harm as the reasons for its uranium rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 30 ppb as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of uranium. Boiling makes it more concentrated.",
+      "cost": "free",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Test your well. The state lab, run by the Oklahoma Department of Environmental Quality (DEQ), has a 'Garber Wellington' test for uranium, arsenic, chromium and selenium. The listed price is $64 through June 2027, and a prep fee may be added. Call 405-702-1000 for the full price and a sample kit.",
+      "cost": "about $64",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/SELSD-SD-008-R4%20Lab%20Services%20Fee%20Schedule%20FY27.pdf"
+    },
+    {
+      "step": "If your well is over 30 ppb, use bottled water or treated water for drinking, cooking, baby formula and ice.",
+      "cost": "varies",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Connecticut's health department says bathing and showering in water with uranium is usually not a health concern.",
+      "cost": "free",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    },
+    {
+      "step": "If you can connect to a public water system, DEQ says that is the best option for a well over the limit.",
+      "cost": "varies",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Garber%20Wellington%20Aquifer.pdf"
+    },
+    {
+      "step": "For treatment, a reverse osmosis unit at the kitchen sink can take out up to about 90 percent of uranium if it is kept up. A very high well could still be over the limit, so test again after it is installed. Look for a unit certified to reduce uranium.",
+      "cost": "varies",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oklahoma DEQ State Environmental Laboratory (405-702-1000)",
+      "why": "Tests private wells for uranium for a fee. Ask for the Garber Wellington test, the full price and a sample kit.",
+      "url": "https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html"
+    },
+    {
+      "name": "Your county health department",
+      "why": "Local health questions, and what to ask your clinic. A few counties have no office, so use the closest one.",
+      "url": "https://oklahoma.gov/health/locations/county-health-departments/"
+    },
+    {
+      "name": "EPA Region 6 tribal drinking water program (214-665-6706)",
+      "why": "EPA, not the state, oversees some public water systems on tribal lands. Call if a tribe runs your water system.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (800-259-5376)",
+      "why": "Tribal citizens can find a contact for their own tribe on its list of member tribes.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "honest_limits": "Uranium can be high in one well and low in the next, so only a test of your own well tells you. Studies in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover uranium workers, mine waste and dust, or radon gas in the air.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Oklahoma card written 2026-12-25. This is a whole card. Only where_it_comes_from, what_you_can_do and who_to_call name Oklahoma, so other states can share the rest. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Sept to Dec 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) DEQ lab: 405-702-1000 is on https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html ; DEQ fact sheets add 866-412-3057. The general information page says the lab offers private well testing for citizens. Kits: https://okdeq.my.site.com/s/sels-lab-kit-request (not opened). (b) DEQ lab prices, fiscal year 2027 (July 1, 2026 to June 30, 2027), https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/SELSD-SD-008-R4%20Lab%20Services%20Fee%20Schedule%20FY27.pdf : Private Well Annual $75 (total coliform and E. coli, nitrate/nitrite, pH, conductivity); Garber Wellington list $64 (arsenic, chromium, selenium, uranium); Screening for Drinking Water $115 (11 metals with arsenic, lead, uranium, copper); single tests: arsenic, uranium or lead $33 each, coliform and E. coli $33, nitrate $38, sulfate $26, fluoride $98, trihalomethanes $199, haloacetic acids $196. HUMAN CHECK: the sheet says a 'prep test fee' is added per sample but its table did not come through, so totals may be higher. Card payments add 2.25% plus $2. Ask the lab for the full price, and recheck in July 2027. (c) OSU lab price list effective July 1, 2025, https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list : household water $18 (minerals, nitrate, chloride, sulfate, pH and more), nitrate alone $4. No bacteria, arsenic, lead or fluoride listed. OSU says its results are not certified and are for screening (https://extension.okstate.edu/fact-sheets/well-water-basics.html). (d) Oklahoma Well Owner Network, https://water.okstate.edu/our-work/oklahoma-well-owner-network.html : events test nitrate, dissolved solids, pH and E. coli; $15 a sample at the Nov and Dec 2026 events; the page text also calls it free, and some 2025 and 2026 events were free. No 2027 dates were listed. Phone 405-744-7093. (e) Private wells: DEQ's Home Water Testing sheet (4/2022) says neither the state nor EPA regulates them, and to test yearly for coliform, nitrate/nitrite, conductivity and pH. (f) Tribal water: DEQ's 2025 compliance report says EPA administers the public water program on all Indian lands except the Navajo Nation. No page found lists which Oklahoma systems EPA oversees, so the card says 'some' systems on tribal lands. HUMAN CHECK with EPA Region 6 before launch. 214-665-6706 is a named staff member's line (Tribal DW Program Manager); second manager 214-665-7154. ITEC's page (https://itec.cherokee.gov/member-tribes) lists its member tribes with a contact each; toll-free 800-259-5376. It does not say if the numbers are environmental offices, and not every Oklahoma tribe is a member. PHONES TO CALL ONCE: 405-702-1000, 405-744-7093, 214-665-6706, 800-259-5376. || URANIUM: private wells: https://pubs.usgs.gov/publication/sir20125253 (5 of 20 over 30 ug/L; 8 over the gross alpha limit; wells in the Kickapoo Tribe of Oklahoma's jurisdictional area, so not a picture of the whole aquifer). Supply wells: https://pubs.usgs.gov/sir/2010/5047/pdf/SIR10-5047.pdf (GW-1, 2, 5 and 6 at 30.2 to 99 ug/L; one of the 7 had been out of use for 2.5 years). DEQ sheet https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Garber%20Wellington%20Aquifer.pdf : high levels 'not confined to one area', best option is public water, reverse osmosis and ion exchange can remove it. That sheet says cancer is not usually associated with natural uranium, while EPA lists increased cancer risk; the 'unknown' label reflects that. In 2025 DEQ counted 6 public systems over a radionuclide limit; uranium was not split out. HEALTH: copied from cards-NM/uranium.json, whose notes explain each study; the PubMed abstracts and the ATSDR, NMDOH and EPA pages were reopened today and match. Only 'the state health department' became 'New Mexico's health department'. The NBCS count of 417 mothers is from that card's full-text reading, not the abstract. TESTING: no Oklahoma schedule for uranium was found; Connecticut says at least once, then every 5 years if found. NSF's public claims guide does not list uranium, so certified units may be hard to find. Formula: NMDOH treatment page. LEFT OUT: Gore (Sequoyah Fuels) and Cushing uranium sites, because this card is about natural uranium in wells; they belong with the Superfund and industry cards if a sourced line is wanted. HUMAN CHECK: a clinician or toxicologist should read the health section."
+}

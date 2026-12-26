@@ -1,0 +1,118 @@
+{
+  "where_it_comes_from": "Google runs a large data center in Pryor, in Mayes County. Google is also developing a site in Stillwater. Near Owasso, a site called Project Clydesdale is being built for Google, and Meta began building one in east Tulsa in April 2026. More are planned, including in Claremore, Muskogee County and Pittsburg County. Many smaller ones run in Oklahoma City and Tulsa. In August 2026 the Cherokee Nation barred very large data centers on land it owns or holds in trust.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. The Oklahoma Department of Environmental Quality (DEQ) says a backup generator may need an air permit, depending on its type, its size and how much pollution it could give off. No study of neighbors of Oklahoma data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://oklahoma.gov/deq/deq-information-on-data-centers.html"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: DEQ says it has no authority over noise, and no public count of noise studies at Oklahoma data centers was found. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452",
+        "https://oklahoma.gov/deq/deq-information-on-data-centers.html"
+      ]
+    },
+    {
+      "statement": "Some data centers use a lot of water and some use very little. We don't know how much all of Oklahoma's data centers use, or the effect on any one town's supply, because most buy it from a supplier, like a city or water district, and the state doesn't track that.",
+      "certainty": "unknown",
+      "who_studied": "The Frontier, an Oklahoma news group, got water records showing that Google's Pryor data center used more than 1.1 billion gallons from July 2024 through June 2025. That is about 0.2% of the water the state says all of Oklahoma used in 2020. About 253 million gallons went back to the Neosho River as wastewater. Guesses for planned sites are far apart. A Payne County commissioner said Google's site in Stillwater could use nearly 3 billion gallons a year once it is all built. A water district official said a Google site in Muskogee County may need about 20,000 gallons a day. These are estimates, not measurements.",
+      "sources": [
+        "https://www.readfrontier.org/stories/as-data-centers-boom-in-oklahoma-so-does-water-demand/",
+        "https://investigatemidwest.org/2026/07/14/oklahoma-data-centers-water-use-loophole/",
+        "https://www.oklahoma.gov/content/dam/ok/en/owrb/documents/water-planning/ocwp/water-demand-forecast-ocwp-2025.pdf"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. A 2026 Oklahoma law, House Bill 2992, makes power companies set separate terms for new users of 75 megawatts or more. It was written to keep other customers from paying for them. In November 2026 the state approved special rates for PSO's biggest users. A hearing on OG&E's plan was set for January 12, 2027. No study of data centers and household bills in Oklahoma was found.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html",
+        "https://gcn.com/oklahoma-regulators-approve-pso-rate-hike/23300",
+        "https://ktul.com/news/local/oge-hearing-delayed-as-regulators-weigh-who-pays-to-power-data-centers-10-24-2026"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Some deals promise a few dozen lasting jobs. Local governments can give up property tax for up to 25 years in return for set payments.",
+      "certainty": "contested",
+      "who_studied": "The Frontier, an Oklahoma news group, read the tax deals in late 2026. For Project Clydesdale, Tulsa County gave a full property tax break for 25 years. The company is to pay at least $1.5 million a year, plus $500,000 for roads, and create at least 50 lasting jobs. The Frontier found five deals tied to Google with no estimate of how much tax money was given up. No independent study of Oklahoma's data center tax deals was found.",
+      "sources": [
+        "https://www.readfrontier.org/stories/how-an-oklahoma-tax-break-just-for-data-centers-leaves-taxpayers-in-the-dark/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Oklahoma 'large load' size under House Bill 2992 (2026)",
+      "value": "75",
+      "unit": "megawatts or more",
+      "note": "Covers new data centers, crypto mines and AI sites added after July 1, 2026. If one buys land outside a city or an industrial park, it must tell the Corporation Commission, the county commissioners and next-door landowners by certified mail within 60 days.",
+      "source": "https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html"
+    }
+  ],
+  "honest_limits": "Much about data centers in Oklahoma is not public or keeps changing. We found no official state list of them. Some land deals use other company names, so neighbors may not know who is behind a project. Company promises and local officials' guesses about water, power and jobs are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your county commissioners, city council and planning board. Agendas must be posted at least 24 hours before a regular meeting, not counting weekends and holidays. Ask how to comment, because rules differ.",
+      "cost": "free",
+      "source": "https://www.oklahoma.gov/content/dam/ok/en/okdrs/documents/information/commission/Oklahoma%20Open%20Meeting%20Act.pdf"
+    },
+    {
+      "step": "Read the notices that big data center builders send the Oklahoma Corporation Commission after they buy land. The Commission posts them on its website, with the county.",
+      "cost": "free",
+      "source": "https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html"
+    },
+    {
+      "step": "Ask your county, city or water system for records about a data center's water, land or tax deals. Use the Oklahoma Open Records Act and put it in writing. Plain copies can cost up to 25 cents a page. The law sets no fixed number of days, only 'prompt' access.",
+      "cost": "free to ask",
+      "source": "https://www.oklahoma.gov/content/dam/ok/en/oag/open-records/oma-and-ora-resources/Open%20Records%20One%20Pager.pdf"
+    },
+    {
+      "step": "Look up DEQ permits still being decided, by company name or county, on DEQ's permit site. A data center may need permits for air, wastewater or building work. Small ones on city water and sewer may need none.",
+      "cost": "free",
+      "source": "https://oklahoma.gov/deq/deq-information-on-data-centers.html"
+    },
+    {
+      "step": "Landowners within a quarter mile of a planned big water well usually get a letter about it, and a notice runs in a local newspaper. If someone protests, the Oklahoma Water Resources Board holds a hearing. Call 405-530-8800 to ask how to protest and by when.",
+      "cost": "free to ask",
+      "source": "https://oklahoma.gov/owrb/water-permitting/apply-for-a-water-permit.html"
+    },
+    {
+      "step": "If smoke, dust or spills bother you, keep a log (date, time, what you saw) and call DEQ at 800-522-0206, day or night. DEQ doesn't handle noise or light, so call your city or county about those. On tribal land, call your tribe's environment office too.",
+      "cost": "free",
+      "source": "https://oklahoma.gov/deq/divisions/ecls/contact/complaints-form1.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oklahoma Corporation Commission (405-521-2331 or 800-522-8154)",
+      "why": "Power company rates, complaints, and notices from very large power users.",
+      "url": "https://oklahoma.gov/occ/about/contact-us.html"
+    },
+    {
+      "name": "Oklahoma Department of Environmental Quality, DEQ (405-702-0100; to report pollution, 800-522-0206)",
+      "why": "Permits for air, wastewater and building work. DEQ does not choose where data centers go.",
+      "url": "https://oklahoma.gov/deq/deq-information-on-data-centers.html"
+    },
+    {
+      "name": "Oklahoma Water Resources Board (405-530-8800)",
+      "why": "Permits to take water from wells, rivers and lakes.",
+      "url": "https://oklahoma.gov/owrb/water-permitting/apply-for-a-water-permit.html"
+    },
+    {
+      "name": "Your county commissioners and city council",
+      "why": "Zoning and tax deals for data centers are decided here, in public meetings.",
+      "url": "https://www.oklahoma.gov/content/dam/ok/en/okdrs/documents/information/commission/Oklahoma%20Open%20Meeting%20Act.pdf"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Oklahoma overlay written 2026-12-25; pages were read that day through a fetch tool that summarizes a page (some were stored copies), so a person should open each link once. Certainty labels unchanged. In health, statements 1, 2 and 4 are word for word from the live cards; 3 and 5 were rewritten for Oklahoma. 1) Sites: NewsOn6 list, Dec 13, 2026, https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list (Google Mayes County operating; Clydesdale in unincorporated Tulsa County near Owasso; Mustang in Claremore approved; Google in Muskogee County and Stillwater 'early development'; IREN in Pittsburg County planned). CONFLICT: it calls Meta's Project Anthem 'proposed', but Meta broke ground April 21, 2026: https://okcommerce.gov/meta-breaks-ground-on-data-center-in-tulsa/. For Stillwater, a blog from Aug 2026 says building is under way: https://nathanhammer.substack.com/p/oklahoma-data-centers-whats-operating. Check before launch. Project Clydesdale's developer is Beale Infrastructure; Google is the user. 2) Cherokee Nation ban, Aug 5, 2026, tribally owned and trust land only: https://www.kgou.org/indigenous-news/2026-08-10/cherokee-nation-bans-hyperscale-data-centers-on-tribally-owned-trust-lands. The same story says the Seminole Nation banned them in March. City pauses (Oklahoma City, Tulsa, Edmond, Norman and others) change fast and are left off the card. 3) Water: Frontier story of Feb 23, 2026. State total: 1,963,706 acre-feet in 2020 (OWRB forecast); x 325,851 = about 640 billion gallons, so 1.1 billion is about 0.17% (our arithmetic). Investigate Midwest gives about 275 million gallons sent back to the river; The Frontier's records say 253 million. 'The state doesn't track it' rests on Investigate Midwest: purchased water needs no state permit and is 'largely untracked'. DEQ says it doesn't regulate how much water a data center buys. A 2026 law, SB 259 (effective Nov 1, 2026), limits data center use of groundwater for open evaporative cooling: https://okenergytoday.com/2026/08/lawmakers-mark-signing-of-landmark-data-center-protections/. Not on the card for length. 4) Bills: HB 2992, signed May 11, 2026. The 75 megawatts and the 60-day letter are from the Corporation Commission's own page. CONFLICT: a Senate press release from April describes notice BEFORE buying and to owners within five miles; the Commission's page, about the final law, says after buying and to abutting owners. PSO: vote Nov 5, 2026. OG&E: hearing moved to Jan 12, 2027. RECHECK after that date. The Columbia review was not re-read; it is the live card's source. 5) Tax: the Frontier story shows no date (its picture file is from November 2026). A bill to repeal the tax break may come in 2027. 6) Agendas: Open Meeting Act text, 24 hours for regular meetings, 48 hours' notice for special ones. It gives no right to speak, so the card does not promise one. 7) Records: Attorney General one-page sheet, 25 cents a page, $1 if certified; more for commercial requests. 8) Water permits: OWRB page describes newspaper notice in the county and certified letters to landowners within a quarter mile, 'in most cases', for groundwater; surface water differs. 9) PHONES to call and confirm: 405-521-2331 and 800-522-8154 (Commission), 405-702-0100 and 800-522-0206 (DEQ), 405-530-8800 (OWRB). 'Call your tribe' and 'call your city about noise' are common-sense cautions with no source of their own."
+}

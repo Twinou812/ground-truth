@@ -77,5 +77,22 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }
+  // 5. Oklahoma: Tar Creek's county, a county the state's well list leaves out, and a place with neither.
+  for (const [z, lang] of [["74354", "en"], ["74354", "es"], ["74056", "en"], ["73069", "en"]]) {
+    ({ w, d, errs } = await open());
+    if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
+    const box = d.getElementById("zip");
+    Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, z);
+    box.dispatchEvent(new w.Event("input", { bubbles: true }));
+    await wait(100);
+    d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+    t = text(d);
+    const es = lang === "es";
+    console.log(`typed ${z} (${lang}) -> tribal land named:`, /Quapaw Nation|Osage Nation|Chickasaw Nation/.test(t), "| Tar Creek note:", /Tar Creek/.test(t), "| mine waste list:", (es ? /Desechos de minas viejas/ : /Old lead and zinc mine waste/).test(t),
+      "| wells not plugged:", (es ? /sin sellar/ : /not plugged|aren't plugged|unplugged/).test(t), "| Osage note:", (es ? /no lleva registros de los pozos/ : /keeps no records of oil and gas wells in Osage County/).test(t), "| earthquakes:", (es ? /terremotos? de magnitud 3/ : /earthquakes? of magnitude 3/).test(t),
+      "| DEQ number:", /800-522-0206/.test(t), "| no other state left over:", !/TCEQ|NMED|LDEQ|Texas|Louisiana|Luisiana|New Mexico/.test(t.replace(/\(globalThis\[[\s\S]*$/, "")), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t.replace(/\(globalThis\[[\s\S]*$/, "")));
+    console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+    if (process.env.SHOW === z + lang) console.log(t);
+  }
   process.exit(0);
 })();

@@ -1,0 +1,54 @@
+{
+  "where_it_comes_from": "El flúor alto en los pozos de Oklahoma viene de forma natural de los minerales de la roca. La zona más conocida está en el suroeste, cerca de Lawton. Un estudio de 1986 en el condado de Comanche reportó de 1.6 a 17 mg/L en un acuífero profundo (el Arbuckle), y flúor alto en algunos otros pozos entre Indiahoma y Lawton. En el acuífero High Plains (Altas Planicies), que incluye el Panhandle (la franja noroeste del estado), cerca de 1 de cada 4 muestras de un informe federal de 1987 pasaron de 2 mg/L. Los niveles pueden ser muy diferentes entre pozos.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para bajar el flúor. Hervirla no lo quita y puede dejarlo más concentrado.",
+      "cost": "gratis",
+      "source": "https://www.quebec.ca/en/agriculture-environment-and-natural-resources/drinking-water/contaminants-in-drinking-water-wells/contaminants-water-well/fluoride"
+    },
+    {
+      "step": "Si un niño pequeño toma agua de su pozo, haga analizar el flúor. La prueba de agua de bajo costo de Oklahoma State University (OSU) no menciona el flúor. El laboratorio del estado, a cargo del Departamento de Calidad Ambiental de Oklahoma (DEQ), la tiene en su lista a $98, y pueden agregar un cargo. Pregunte el precio completo antes de enviar una muestra.",
+      "cost": "unos $98",
+      "source": "https://oklahoma.gov/content/dam/ok/en/deq/documents/lab/SELSD-SD-008-R4%20Lab%20Services%20Fee%20Schedule%20FY27.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 2 mg/L, dé otra agua para tomar a los niños de 8 años o menos. El agua embotellada con la etiqueta 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) normalmente tiene poco o nada de flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para los bebés que toman fórmula, la fórmula lista para tomar tiene poco flúor; o mezcle la fórmula en polvo con agua embotellada baja en flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista para el flúor. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Laboratorio Ambiental del Estado, Departamento de Calidad Ambiental de Oklahoma (DEQ; 405-702-1000)",
+      "why": "Analiza el flúor en pozos privados por un costo. También puede preguntar cómo encontrar otros laboratorios aprobados por el estado y comparar precios.",
+      "url": "https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html"
+    },
+    {
+      "name": "La oficina de OSU Extension de su condado",
+      "why": "Pruebas de agua de bajo costo por medio de Oklahoma State University (OSU). Hay una oficina en cada condado.",
+      "url": "https://extension.okstate.edu/county/"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas de agua pública en tierras tribales. Llame si una tribu maneja su sistema de agua.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (consejo ambiental de las tribus; 800-259-5376)",
+      "why": "Los ciudadanos de una tribu pueden encontrar un contacto de su propia tribu en la lista de tribus miembros.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-OK/fluoride.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}

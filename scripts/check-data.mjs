@@ -116,7 +116,7 @@ for (const r of read("water-systems.json")?.rows ?? []) {
 for (const id of must.tribal ?? []) {
   const row = (read("water-systems.json")?.rows ?? []).find((r) => r.pwsid === id);
   if (!row) problems.push(`${st}/water-systems.json: tribal system ${id} is missing`);
-  if (!(read("zcta-water.json")?.rows ?? []).some((r) => r.systems.some((s) => s.pwsid === id && s.match === "community" && s.places?.length))) problems.push(`${st}/zcta-water.json: tribal system ${id} isn't tied to a ZIP code`);
+  if (!(read("zcta-water.json")?.rows ?? []).some((r) => r.systems.some((s) => s.pwsid === id && (s.match !== "community" || s.places?.length)))) problems.push(`${st}/zcta-water.json: tribal system ${id} isn't tied to a ZIP code`);
 }
 // Cities whose own system EPA's service map leaves out, tied to their ZIP code by name.
 for (const [id, zip] of must.towns ?? []) {

@@ -1,0 +1,79 @@
+{
+  "on": true,
+  "map": {
+    "rotate": 98.7,
+    "parallels": [34.2, 36.4]
+  },
+  "zip3": [
+    [730, 731],
+    [734, 741],
+    [743, 749]
+  ],
+  "water_lookup": "http://sdwis.deq.state.ok.us/DWW/",
+  "links": {
+    "boil": "https://oklahoma.gov/deq/divisions/executive-offices/office-of-communication-and-education/news-releases.html"
+  },
+  "notes": [
+    {
+      "section": "nearby",
+      "counties": [
+        "Osage"
+      ],
+      "en": "The state keeps no records of oil and gas wells in Osage County, so this report has no count for it. The federal Osage Agency manages the oil and gas there for the Osage Nation. To report a spill or a leaking well there, call it at 918-203-9375. If no one answers, call the National Response Center at 1-800-424-8802. For a well outside Osage County, call the Oklahoma Corporation Commission at 405-521-2331. If there is fire or danger, call 911 first.",
+      "es": "El estado no lleva registros de los pozos de petróleo y gas en el condado de Osage, así que este informe no tiene un número para ese condado. La oficina federal Osage Agency administra ahí el petróleo y el gas para la Nación Osage. Para reportar ahí un derrame o un pozo con fugas, llame al 918-203-9375. Si nadie contesta, llame al National Response Center al 1-800-424-8802. Por un pozo fuera del condado de Osage, llame a la Oklahoma Corporation Commission al 405-521-2331. Si hay fuego o peligro, llame primero al 911.",
+      "url": "https://www.bia.gov/regional-offices/eastern-oklahoma/osage-agency"
+    },
+    {
+      "section": "nearby",
+      "not_counties": [
+        "Osage"
+      ],
+      "en": "For a spill, or an old oil or gas well that leaks, call the Oklahoma Corporation Commission at 405-521-2331, or 405-521-4170 after hours. In Osage County, call the Osage Agency at 918-203-9375. If there is fire or danger, call 911 first.",
+      "es": "Si hay un derrame, o un pozo viejo de petróleo o gas con fugas, llame a la Oklahoma Corporation Commission al 405-521-2331, o al 405-521-4170 fuera de horario. En el condado de Osage, llame a la Osage Agency al 918-203-9375. Si hay fuego o peligro, llame primero al 911.",
+      "url": "https://oklahoma.gov/occ/about/contact-us.html"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Ottawa"
+      ],
+      "en": "This county has the Tar Creek cleanup site, where lead and zinc were mined. If you live in Ottawa County, the state will test your yard for lead for free, and clean it up at no cost if it finds too much. Call 800-522-0206. If you find an open mine hole or sinking ground, stay away from it.",
+      "es": "En este condado está el sitio de limpieza Tar Creek, donde había minas de plomo y zinc. Si vive en el condado de Ottawa, el estado analiza gratis la tierra de su patio para buscar plomo, y la limpia sin costo si encuentra demasiado. Llame al 800-522-0206. Si encuentra la entrada de una mina o tierra que se hunde, no se acerque.",
+      "url": "https://oklahoma.gov/deq/divisions/land-protection/cleanup-redevelopment/superfund/tar-creek-superfund-site.html"
+    },
+    {
+      "section": "air",
+      "en": "Smoke from grass and prairie burning is most common in spring. The yearly number above can hide those days. To see smoke near you right now, use the federal Fire and Smoke Map.",
+      "es": "El humo de las quemas de pasto es más común en la primavera. El número anual de arriba puede esconder esos días. Para ver el humo cerca de usted en este momento, use el mapa federal de incendios y humo.",
+      "url": "https://fire.airnow.gov/",
+      "link": {
+        "en": "Open the Fire and Smoke Map",
+        "es": "Abrir el mapa (Fire and Smoke Map)"
+      }
+    }
+  ],
+  "must_have": {
+    "tribal": [
+      "061000101",
+      "061020808",
+      "062002156",
+      "062004108",
+      "062004183",
+      "062004336",
+      "062005883",
+      "062005885",
+      "063003614",
+      "063006122",
+      "064026001"
+    ],
+    "files": [
+      "fires.json",
+      "lands.json",
+      "lands-shapes.json",
+      "oil-gas.json",
+      "oil-gas-points.json",
+      "local-sites.json",
+      "local-facts.json"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. En el suroeste de Oklahoma, el acuífero Blaine pasa por yeso, una roca blanda que pone sulfato en el agua. Está debajo de partes de los condados de Beckham, Greer, Harmon y Jackson. El Servicio Geológico de EE. UU. dice que su agua tiene de 1,000 a 2,000 mg/L de sulfato, mucho más que la guía de sabor de la EPA de 250. Partes del acuífero Rush Springs, en el oeste de Oklahoma, también lo tienen alto.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, huela el agua de la llave fría y luego la de la caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Revise su sulfato a bajo costo. La prueba de agua para el hogar del laboratorio de Oklahoma State University (OSU) incluye sulfato y nitrato por $18 (precio de julio de 2025).",
+      "cost": "$18",
+      "source": "https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list"
+    },
+    {
+      "step": "Un pozo que huele mal también se debe analizar para bacterias coliformes y nitrato, para descartar aguas negras. La prueba de OSU no revisa bacterias, así que pida esa al laboratorio del estado.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Si el sulfato pasa de 500 mg/L, no use el agua para la fórmula del bebé. Use agua embotellada.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/sulfate.html"
+    },
+    {
+      "step": "Para bajar el sulfato, funcionan la ósmosis inversa o la destilación. Los filtros de carbón y los ablandadores de agua no lo quitan. Si solo hierve el agua, el sulfato se queda en la olla.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/sulfate.html"
+    },
+    {
+      "step": "Para un olor a huevo podrido que viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de OSU Extension de su condado",
+      "why": "Pruebas de agua de bajo costo por medio de Oklahoma State University (OSU). Hay una oficina en cada condado.",
+      "url": "https://extension.okstate.edu/county/"
+    },
+    {
+      "name": "Laboratorio Ambiental del Estado, Departamento de Calidad Ambiental de Oklahoma (DEQ; 405-702-1000)",
+      "why": "Pruebas de bacterias y sulfato para pozos privados. Pregunte si analizan el sulfuro de hidrógeno y cómo tomar esa muestra.",
+      "url": "https://oklahoma.gov/deq/divisions/state-environmental-laboratory-services/sample-collection-assistance.html"
+    },
+    {
+      "name": "Oklahoma Well Owner Network (red de dueños de pozos; 405-744-7093)",
+      "why": "Días para analizar agua de pozo en distintas partes del estado. Pregunte cuándo es el próximo cerca de usted.",
+      "url": "https://water.okstate.edu/our-work/oklahoma-well-owner-network.html"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 6 de la EPA (214-665-6706)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas de agua pública en tierras tribales. Llame si una tribu maneja su sistema de agua.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    },
+    {
+      "name": "Inter-Tribal Environmental Council (consejo ambiental de las tribus; 800-259-5376)",
+      "why": "Los ciudadanos de una tribu pueden encontrar un contacto de su propia tribu en la lista de tribus miembros.",
+      "url": "https://itec.cherokee.gov/member-tribes"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-OK/sulfate-and-sulfur-smell.json. See that file's reviewer_notes for every source and what could not be verified. Have a native Spanish speaker review before launch."
+}
