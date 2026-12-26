@@ -184,6 +184,10 @@ function within<T extends { lat: number; lon: number; id?: string | null }>(rows
 
 const countyKey = (name: string | null | undefined) => (name ?? "").toLowerCase().replace(/\s+county$/, "").trim();
 
+/** With no system matched, the county's own are listed, but only those this near: from the place to the middle of the closest ZIP code area the
+ * system is in. Some counties are bigger than whole states, and nobody drinks from a system 100 miles away. A state can set less (county_miles). */
+export const COUNTY_MILES = 40;
+
 /** The ZIP codes whose main county is this one, in number order. */
 export function zipsInCounty(bundle: Pick<StateBundle, "zctas">, county: string): string[] {
   const key = countyKey(county);
@@ -393,7 +397,8 @@ export function buildReport(
   let countyList = false;
   if (water.length === 0 && county) {
     const key = county.toLowerCase().replace(/\s+county$/, "");
-    const inCounty = new Set(bundle.zctas.filter((z) => (z.county_name ?? "").toLowerCase().replace(/\s+county$/, "") === key).map((z) => z.zcta));
+    const inCounty = new Map(bundle.zctas.filter((z) => (z.county_name ?? "").toLowerCase().replace(/\s+county$/, "") === key).map((z) => [z.zcta, milesBetween(place.lat, place.lon, z.lat, z.lon)]));
+    const reach = bundle.local?.county_miles ?? COUNTY_MILES;
     // A big system next door can overlap the edge of one ZIP here, so keep a
     // system only if the records say it serves this county, or (when they
     // don't list counties) if it covers a real part of one of its ZIPs.
@@ -401,18 +406,20 @@ export function buildReport(
     const best = new Map<string, number>();
     // How much of the county each system covers: its shares added up over the county's ZIPs.
     const covers = new Map<string, number>();
+    const miles = new Map<string, number>();
     for (const r of bundle.zctaWater) {
       if (!inCounty.has(r.zcta)) continue;
       for (const s of r.systems) {
         const share = s.match === "zip_listed" || s.match === "community" ? 1 : s.share ?? 0;
         best.set(s.pwsid, Math.max(best.get(s.pwsid) ?? 0, share));
+        miles.set(s.pwsid, Math.min(miles.get(s.pwsid) ?? Infinity, inCounty.get(r.zcta)!));
         // Matched by community, so nothing is known of how much land it covers: it never leads the county list.
         covers.set(s.pwsid, (covers.get(s.pwsid) ?? 0) + (s.match === "community" ? 0 : share));
       }
     }
     for (const [pwsid, share] of best) {
       const sys = byId.get(pwsid);
-      if (!sys) continue;
+      if (!sys || miles.get(pwsid)! > reach) continue;
       const listed = sys.counties ?? sys.counties_served;
       const serves = Array.isArray(listed) && listed.length ? listed.some((c) => norm(c) === key) : share >= 0.1;
       if (serves) water.push({ system: sys, how: "county" });

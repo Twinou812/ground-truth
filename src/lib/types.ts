@@ -273,6 +273,8 @@ export interface StateLocal {
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
   community_intro: boolean;
+  /** How near a county's system must be to be listed for a place that no system is matched to, where the usual number of miles is too far. */
+  county_miles?: number;
   /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts, neighbors. */
   layers: string[];
   /** Science cards with this state's own steps. */

@@ -5,10 +5,10 @@ import assert from "node:assert/strict";
 import { needsLook } from "../src/lib/actions";
 import { systemNotices, yearlyAir } from "../src/lib/headlines";
 import { translate } from "../src/lib/i18n";
-import { buildReport } from "../src/lib/lookup";
+import { buildReport, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { STATES } from "../src/lib/states";
-import type { LocalFact, StateBundle, WaterSystem, Zcta, ZctaHazards, ZctaWater } from "../src/lib/types";
+import type { LocalFact, StateBundle, StateLocal, WaterSystem, Zcta, ZctaHazards, ZctaWater } from "../src/lib/types";
 
 let n = 0;
 function t(name: string, fn: () => void) { fn(); n++; console.log("ok", name); }
@@ -62,7 +62,45 @@ t("Anchorage's system has no letters in front that only shorten its name", () =>
   assert.equal(niceName("MOA MUNICIPALITY OF ANCHORAGE"), "Municipality of Anchorage");
 });
 
-// Every state's real files.
+// Chignik Bay's boil notice stood in the reports of villages hundreds of miles away, because a place with no system of its own lists its county's.
+t("a place with no water system lists its county's only when they are near", () => {
+  const zctas = [["99564", 56.3, -158.4], ["99549", 56.9, -158.6], ["99653", 60.2, -154.3]].map(([zcta, lat, lon]) => ({ zcta, lat, lon, county_name: "Lake and Peninsula Borough" })) as unknown as Zcta[];
+  const b = (miles?: number) => bundle({ zctas, water: [sys("AK2260228")], zctaWater: [{ zcta: "99564", systems: [{ pwsid: "AK2260228", share: 0.4, match: "boundary" }] }] as unknown as ZctaWater[],
+    facts: [fact("boil_AK2260228", "water", { "99564": 1 })], ...(miles ? { local: { county_miles: miles } as unknown as StateLocal } : {}) });
+  const ids = (r: ReturnType<typeof at>) => [...r.water.map((w) => w.system.pwsid), ...r.waterOthers.map((o) => o.pwsid)];
+  assert.deepEqual(ids(at(b(20), "99564")), ["AK2260228"]);
+  for (const zip of ["99549", "99653"]) { assert.deepEqual(ids(at(b(20), zip)), []); assert.equal(at(b(20), zip).waterScope, null); }
+  assert.deepEqual(ids(at(b(), "99653")), [], "too far in any state");
+  assert.deepEqual(ids(at(b(50), "99549")), ["AK2260228"], "near enough where the state allows it");
+});
+
+// Every state's real files: how far the systems on a county list are.
+for (const st of STATES) {
+  const dir = `public/data/${st}/`;
+  if (!existsSync(`${dir}water-systems.json`)) continue;
+  const rows = (f: string) => (existsSync(dir + f) ? JSON.parse(readFileSync(dir + f, "utf8")).rows : []);
+  const local = JSON.parse(readFileSync(`public/data/local/${st}.json`, "utf8")) as StateLocal;
+  const b = bundle({ state: st, local, zctas: rows("zcta.json") as Zcta[], water: rows("water-systems.json") as WaterSystem[], zctaWater: rows("zcta-water.json") as ZctaWater[] });
+  const middle = new Map(b.zctas.map((z) => [z.zcta, z]));
+  const areas = new Map<string, Zcta[]>();
+  for (const r of b.zctaWater) for (const s of r.systems) if (middle.has(r.zcta)) areas.set(s.pwsid, [...(areas.get(s.pwsid) ?? []), middle.get(r.zcta)!]);
+  const reach = local.county_miles ?? COUNTY_MILES;
+  let lists = 0, none = 0, most = 0;
+  for (const z of b.zctas) {
+    const r = at(b, z.zcta);
+    if (!r.water.length) none++;
+    if (r.waterScope !== "county") continue;
+    lists++;
+    for (const id of [...r.water.map((w) => w.system.pwsid), ...r.waterOthers.map((o) => o.pwsid)]) {
+      const far = Math.min(...(areas.get(id) ?? []).map((a) => milesBetween(z.lat, z.lon, a.lat, a.lon)));
+      assert.ok(far <= reach, `${z.zcta} lists ${id}, whose closest ZIP code area is ${Math.round(far)} miles away`);
+      most = Math.max(most, far);
+    }
+  }
+  console.log(`ok ${st}: ${lists} ZIP codes list their county's systems, none over ${reach} miles away (the farthest ${Math.round(most)}); ${none} have none to list`);
+}
+
+// Every state's real files: what the state's own list has open.
 for (const st of STATES) {
   const dir = `public/data/${st}/`;
   if (!existsSync(`${dir}local-facts.json`) || !existsSync(`${dir}water-systems.json`)) continue;

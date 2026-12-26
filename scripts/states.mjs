@@ -138,6 +138,7 @@ for (const d of offered) {
       if (typeof n.action.priority !== "number") throw new Error(`${where}/state.json note ${i + 1}: its action needs a priority`);
     }
   }
+  if (s.county_miles !== undefined && !(s.county_miles > 0)) throw new Error(`${where}/state.json: county_miles is a number of miles`);
   for (const w of s.well_ask ?? []) if (!w.counties?.length || !w.for?.length || w.for.some((x) => !known.has(`ask_${x}`))) throw new Error(`${where}/state.json: well_ask needs counties and what to ask for`);
   if (s.well_ask && !["en", "es"].every((l) => words[l].act_well_test?.includes("{also}"))) throw new Error(`${where}: well_ask shows only where words.json's act_well_test has {also}`);
   const studies = [...shared.filter((r) => r.state === d), ...maybe(`content/states/${d}/studies.json`, { rows: [] }).rows.map((r) => ({ ...r, state: d }))];
@@ -149,7 +150,7 @@ for (const d of offered) {
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));
