@@ -778,7 +778,7 @@ const es: Dict = {
   zip_not_found: "No tenemos ese código postal. Por ahora, Ground Truth solo cubre {states}. Revise los números, o escoja su estado abajo.",
   zip_no_area: "No tenemos un informe para ese código postal. Puede ser uno para apartados postales, que no tienen una zona propia. Revise los números, escriba el código postal de su calle o use el mapa de abajo.",
   box_none: "El {zip} es un código postal de {town} sin zona propia. La mayoría de esos son para apartados postales. Escriba el código postal de su calle o use el mapa de abajo.",
-  box_pick: "El {zip} es un código postal de {town} sin zona propia. La mayoría de esos son para apartados postales. Escriba el código postal de su calle o elija uno de {town}:",
+  box_pick: "El {zip} es un código postal de {town} sin zona propia. La mayoría de esos son para apartados postales. Escriba el código postal de su calle o elija uno de los de {town}:",
   box_report: "El {zip} es un código postal de {town} sin zona propia. La mayoría de esos son para apartados postales. Este informe es del {to}, la zona donde está {town}. Si vive fuera del pueblo, regrese y toque el mapa en su propio punto.",
   box_report_far: "El {zip} es un código postal de {town}, pero la zona del Censo con ese número está en otro lugar. Este informe es del {to}, la zona donde está {town}. Si vive fuera del pueblo, regrese y toque el mapa en su propio punto.",
   load_failed: "Los datos no se cargaron. Revise su conexión e intente otra vez.",

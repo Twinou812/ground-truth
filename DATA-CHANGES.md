@@ -128,3 +128,7 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB82): ZIP codes for post office boxes
 - 1,752 ZIP codes with no area on the Census map, or with a nearly empty one far from their town, now open their town's area or name the town (366 in the states that are live). Made by pipeline-us/box_zips.py from the towns in EPA's addresses.
 - No state's data changed. A ZIP code whose own area has people in it opens as before.
+
+## 2026-12-26 (JOB85): fewer ZIP codes offered for post office boxes
+- A town's own ZIP codes are offered only when the list is whole. Big cities offer none now. 74040 and 85391 are out: no list of ZIP codes has them.
+- No state's data changed.

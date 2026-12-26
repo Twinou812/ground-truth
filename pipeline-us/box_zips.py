@@ -15,6 +15,9 @@ away. A wrong town is worse than none, so here every ZIP code has to pass all of
 - A ZIP code that has a Census area keeps its own report, unless hardly anyone lives there (FEW, by the 2020 Census), the town has at least TIMES as many people,
   is no more than NEAR miles away, and lies in one ZIP area.
 - It isn't in places/box_skip.csv (zip,why): those a person read and found wrong.
+A town in several areas gets buttons for them only when the list is whole: every area with SHARE or more of the town's land, and every area that lies mostly in
+the town, however small, because the middle of a big city is made of small ones. Areas where hardly anyone lives (an airport) don't count. More than LIST of
+them, or less than COVER of the town's land in them, and the app shows none: Phoenix would have offered only two in its far north.
 Read from EPA's files: town, state, ZIP code, county served, a factory's point. No names, streets, phones or mail addresses.
 """
 import collections, csv, io, json, re, sys, zipfile
@@ -29,6 +32,8 @@ BIG = 50_000
 FEW, TIMES = 100, 10
 SHARE = .05          # a ZIP area is one of the town's own with this much of the town's land
 LIST = 8             # more than this and the app doesn't list them
+COVER = .8           # nor when they hold less than this much of the town's land
+SPELL = {("LA", "Laplace"): "LaPlace"}      # the town's own spelling, where the Census has another
 SKIP = Path(__file__).resolve().parent / "places" / "box_skip.csv"
 
 
@@ -36,7 +41,7 @@ def judge(q, state, cities, zip3, places, area):
     """One ZIP code. cities: Counter of town keys in its addresses. zip3: {first three digits: state}. area: None, or its people in 2020.
     places: every place in the state with the town's name: {name, people, near3 (miles to an area with the same three digits, None when the state has none),
     speaks (how many of the addresses with a county or point are near), heard (how many have one), away (miles from this ZIP code's own area, None without one),
-    zips [[share of the town's land, ZIP area], ...] from the largest}. Returns (the app's row or None, why)."""
+    zips [[share of the town's land, ZIP area, how much of that area is in the town, its people], ...] from the largest}. Returns (the app's row or None, why)."""
     n = sum(cities.values())
     top, k = cities.most_common(1)[0]
     if zip3.get(q[:3]) != state:
@@ -58,7 +63,7 @@ def judge(q, state, cities, zip3, places, area):
     p = ok[0]
     if p["people"] < BIG and not loud(p):
         return None, "its addresses belong to places far from the town" if p["heard"] else "nothing shows where its addresses are"
-    own = [z for s, z in p["zips"] if s >= SHARE and z != q]
+    own, land = own_areas(p["zips"], q)
     whole = p["zips"][0][1] if p["zips"] and p["zips"][0][0] >= WHOLE else None
     if area is not None:
         if p["away"] <= FAR:
@@ -68,7 +73,13 @@ def judge(q, state, cities, zip3, places, area):
         return None, "it has an area where people live, or its town is far or in several"
     if whole:
         return {"town": p["name"], "to": whole}, "no area, one town area"
-    return {"town": p["name"], **({"zips": sorted(own)} if 0 < len(own) <= LIST else {})}, "no area, several town areas"
+    return {"town": p["name"], **({"zips": own} if 0 < len(own) <= LIST and land >= COVER else {})}, "no area, several town areas"
+
+
+def own_areas(zips, q=None):
+    """The areas that are the town's own, and how much of its land they hold."""
+    own = {z: s for s, z, inside, n in zips if (s >= SHARE or inside >= HALF) and n > FEW and z != q}
+    return sorted(own), sum(own.values())
 
 
 def read(raw, county_key):
@@ -128,7 +139,7 @@ def main(out=None):
     c0 = gpd.read_file(f"zip://{raw('cb_2024_us_county_500k')[0]}")[["STATEFP", "NAMELSAD", "geometry"]]
     live = {d.name for d in (ROOT / "release/public/data").iterdir() if (d / "zcta.json").exists()}
     skip = {r["zip"] for r in csv.DictReader(open(SKIP, encoding="utf-8", newline=""))} if SKIP.exists() else set()
-    app, table, tally = {}, [], collections.defaultdict(collections.Counter)
+    app, table, tally, towns = {}, [], collections.defaultdict(collections.Counter), {}
     for st, info in INFO.items():
         mine = {q: g for (s, q), g in got.items() if s == st}
         p = p0[p0.STATEFP == info["fips"]].to_crs(info["crs"]).reset_index(drop=True)
@@ -154,7 +165,11 @@ def main(out=None):
         def zips_of(i):
             if i not in land:
                 g = p.geometry[i]
-                land[i] = sorted(((round(g.intersection(z.geometry.values[k]).area / g.area, 3), z.zcta.values[k]) for k in tree.query(g, predicate="intersects")), reverse=True)
+                rows = []
+                for k in tree.query(g, predicate="intersects"):
+                    a, both = z.geometry.values[k], g.intersection(z.geometry.values[k]).area
+                    rows.append((round(both / g.area, 3), z.zcta.values[k], round(both / a.area, 3), people.get(z.zcta.values[k], 10**9)))     # not in the count: never called empty
+                land[i] = sorted(rows, reverse=True)
             return land[i]
         for q, g in sorted(mine.items()):
             t = g["towns"].most_common(1)[0][0]
@@ -173,6 +188,10 @@ def main(out=None):
                 row, why = None, "read and found wrong"
             tally[st][why] += 1
             if row:
+                if "to" not in row:
+                    own, there = own_areas(max((x for x in places if x["name"] == row["town"]), key=lambda x: x["speaks"])["zips"], q)
+                    towns.setdefault((st, row["town"]), [len(own), there, row.get("zips", []), []])[3].append(q)
+                row["town"] = SPELL.get((st, row["town"]), row["town"])
                 app.setdefault(st, {})[q] = row
             if why != "fits" and (row or q not in area or why.startswith("it has an area")):
                 b = max(places, key=lambda x: x["speaks"], default={})
@@ -196,6 +215,10 @@ def main(out=None):
         print(f"  {a} {len(rows)}")
         for r in rows:
             print(show(r))
+    print("  Live states, towns with several areas. Buttons only when the list is whole:")
+    for (st, t), (n, there, zips, qs) in sorted(towns.items()):
+        if st in live:
+            print(f"    {st} | {t} | {n} areas of its own, {there:.0%} of its land | {' '.join(zips) or 'NO BUTTONS'} | typed: {' '.join(qs)}")
     if out:
         text = ",\n".join(f'{json.dumps(st)}: {{\n' + ",\n".join(f"{json.dumps(q)}: {json.dumps(x, ensure_ascii=False)}" for q, x in sorted(app[st].items())) + "\n}" for st in sorted(app))
         note = "ZIP codes with no area on the Census map, or one far from their town, by state: the town, and the ZIP area it is in (to) or the few it is in (zips). Made by pipeline-us/box_zips.py from the addresses in EPA's files, not by hand."
