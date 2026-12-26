@@ -98,7 +98,7 @@ export function ScienceCardView({
           <ul className="mt-2 space-y-2">
             {card.limits.map((l, i) => (
               <li key={i}>
-                <span className="font-semibold">{l.label}:</span> {w(l.value)} {w(l.unit)}
+                <span className="font-semibold">{l.label}:</span> {lang === "es" && l.value === "none" && l.label.startsWith("Meta") ? "ninguna" : w(l.value)} {w(l.unit)}
                 {l.note ? <span className="text-stone-700">: {l.note}</span> : null}
               </li>
             ))}

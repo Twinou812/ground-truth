@@ -199,7 +199,7 @@ function OlderLine({ list, since }: { list: OlderViolation[]; since: string }) {
 const LAND_WORDS: Record<string, string> = { "statistical area": "_stat", "native village area": "_village", "home land": "_home" };
 /** Who to ask about a system on tribal land. */
 const OVERSEER_URL = {
-  nnepa: "https://navajopublicwater.navajo-nsn.gov/Contact-Us",
+  nnepa: "https://navajoepa.org/public-water-systems-supervision-program",
   epa: "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators",
 };
 /** False where FEMA says a hazard doesn't apply here or couldn't be rated. */

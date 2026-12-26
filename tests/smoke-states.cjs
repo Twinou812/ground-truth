@@ -96,7 +96,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     t = text(d);
     const es = lang === "es";
     console.log(`typed ${z} (${lang}) -> Navajo land:`, (es ? /incluye tierras de: [^.]*Navajo Nation/ : /includes land of: [^.]*Navajo Nation/).test(t), "| by community:", (es ? /por el nombre de la comunidad/ : /match those by community name/).test(t),
-      "| overseer:", /928-871-7755/.test(t), "| oil and gas:", (es ? /pozos? (activos? )?de petr/ : /oil (and|or) gas wells?/).test(t), "| fire:", (es ? /Incendios forestales de 300/ : /Wildfires of 300 acres/).test(t),
+      "| overseer:", /928-871-7692/.test(t), "| oil and gas:", (es ? /pozos? (activos? )?de petr/ : /oil (and|or) gas wells?/).test(t), "| fire:", (es ? /Incendios forestales de 300/ : /Wildfires of 300 acres/).test(t),
       "| wildfire rating:", (es ? /Riesgo de incendios forestales en esta zona/ : /Wildfire risk for this area/).test(t), "| uranium card:", (es ? /uranio/i : /What the science says about uranium|Uranium/).test(t), "| no Texas or Louisiana left over:", !/TCEQ|Texas|Louisiana|Luisiana|LDEQ/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t.replace(/\(globalThis\[[\s\S]*$/, "")));
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
