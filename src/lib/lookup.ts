@@ -102,6 +102,8 @@ export interface Report {
   arsenicModelP: number | null;
   /** Nearest first. For a ZIP code: in its area, or within 3 miles of its middle. For a pin: within 3 miles of it. */
   tri: (TriFacility & { miles: number })[];
+  /** True when a list has a site that is neither in this ZIP code area nor near its middle, but near its edge on land with no ZIP code area. */
+  nearOutside: boolean;
   superfund: (Superfund & { miles: number })[];
   dataCenters: (DataCenter & { miles: number })[];
   hazards: ZctaHazards | null;
@@ -466,7 +468,9 @@ export function buildReport(
   const shown = toShow(water, look);
   const others = byName([...water.filter((w) => !shown.includes(w)).map((w) => w.system), ...slivers]);
   // A ZIP code's distances start at its middle, so what stands inside a big one, far from there, comes from its own list.
-  const inZip = new Set(place.kind === "zip" && zcta ? (bundle.local?.in_zip?.[zcta.zcta] ?? []) : []);
+  // What stands on land that is in no ZIP code area comes with the areas near it, or no ZIP code would show it.
+  const nearZip = new Set(place.kind === "zip" && zcta ? (bundle.local?.near_zip?.[zcta.zcta] ?? []) : []);
+  const inZip = new Set(place.kind === "zip" && zcta ? [...(bundle.local?.in_zip?.[zcta.zcta] ?? []), ...nearZip] : []);
   const mines = within(bundle.mines ?? [], place.lat, place.lon, MILES_NEARBY, inZip)
     // Mills first: each is one large site, and a long list of mines would push it out of view.
     .sort((a, b) => Number(b.kind === "mill") - Number(a.kind === "mill") || a.miles - b.miles);
@@ -584,6 +588,7 @@ export function buildReport(
         (!!zcta && Array.isArray(s.also_zips) && s.also_zips.includes(zcta.zcta)),
     ),
     superfund: within(bundle.superfund, place.lat, place.lon, MILES_NEARBY, inZip),
+    nearOutside: [...bundle.tri, ...bundle.superfund, ...(bundle.mines ?? [])].some((x) => !!x.id && nearZip.has(x.id) && milesBetween(place.lat, place.lon, x.lat, x.lon) > MILES_NEARBY),
     dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS),
     hazards: zcta ? (bundle.hazards.find((h) => h.zcta === zcta.zcta) ?? null) : null,
   };

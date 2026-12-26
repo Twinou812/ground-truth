@@ -92,15 +92,29 @@ const milesApart = (a, b, c, d) => {
   const h = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2;
   return 3958.8 * 2 * Math.asin(Math.sqrt(h));
 };
+/** Miles from a spot to the nearest edge of a shape, on a flat map. */
+const milesToEdge = (rings, x, y) => {
+  const kx = 69.172 * Math.cos((y * Math.PI) / 180), ky = 69;
+  let best = Infinity;
+  for (const r of rings) for (let i = 1; i < r.length; i++) {
+    const ax = (r[i - 1][0] - x) * kx, ay = (r[i - 1][1] - y) * ky, dx = (r[i][0] - x) * kx - ax, dy = (r[i][1] - y) * ky - ay;
+    const len = dx * dx + dy * dy, u = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0;
+    best = Math.min(best, Math.hypot(ax + u * dx, ay + u * dy));
+  }
+  return best;
+};
+const EDGE = 3, FARTHEST = 15; // miles from a ZIP code area's edge
 /**
- * Factories, cleanup sites and old uranium mines that stand inside a ZIP code area but far from its middle. A report counts
- * from the middle, so without this list a big ZIP code would read "0" with a site inside it. { zcta: [ids] }, only from 2 miles on.
+ * Factories, cleanup sites and old uranium mines that a ZIP code's report has to list beside those within 3 miles of its middle.
+ * in: they stand inside the area but far from its middle, so a big ZIP code would read "0" with a site inside it (only from 2 miles on).
+ * near: they stand on land that is in no ZIP code area, like Borger's refinery in Texas, so no ZIP code would show them. They go to every
+ * area whose edge is within 3 miles, or else to the nearest one within 15. Both are { zcta: [ids] }.
  */
 function farInZip(d) {
   const sites = maybe(`public/data/${d}/facilities.json`, null);
   const shapes = maybe(`public/data/${d}/zcta-shapes.json`, null);
   const zips = maybe(`public/data/${d}/zcta.json`, null)?.rows;
-  if (!sites || !shapes || !zips) return {};
+  if (!sites || !shapes || !zips) return { in: {}, near: {} };
   const middle = new Map(zips.map((z) => [String(z.zcta), z]));
   const fc = shapes.type === "Topology" ? Object.values(shapes.objects).flatMap((o) => feature(shapes, o).features ?? []) : (shapes.features ?? []);
   const areas = fc.filter((f) => f.geometry && middle.has(String(f.properties?.zcta))).map((f) => {
@@ -109,13 +123,16 @@ function farInZip(d) {
     const [w, e, s, n] = [xs, ys].flatMap((v) => [v.reduce((a, b) => Math.min(a, b)), v.reduce((a, b) => Math.max(a, b))]);
     return { zip: String(f.properties.zcta), rings, w, e, s, n };
   });
-  const out = {};
+  const out = {}, near = {};
   for (const x of [...(sites.tri ?? []), ...(sites.superfund ?? []), ...(sites.uranium_mines ?? [])]) {
     if (!x.id || !Number.isFinite(x.lat) || !Number.isFinite(x.lon)) continue;
     const area = areas.find((a) => x.lon >= a.w && x.lon <= a.e && x.lat >= a.s && x.lat <= a.n && holds(a.rings, x.lon, x.lat));
     if (area && milesApart(middle.get(area.zip).lat, middle.get(area.zip).lon, x.lat, x.lon) > 2) (out[area.zip] ??= []).push(x.id);
+    if (area) continue;
+    const edges = areas.map((a) => ({ zip: a.zip, miles: milesToEdge(a.rings, x.lon, x.lat) })).sort((a, b) => a.miles - b.miles);
+    for (const e of edges.filter((q, i) => q.miles <= EDGE || (i === 0 && q.miles <= FARTHEST))) (near[e.zip] ??= []).push(x.id);
   }
-  return out;
+  return { in: out, near };
 }
 /** ZIP codes with no area of their own, or one far from their town (content/box-zips.json). Only those whose numbers open this
  * state, and only toward areas its data has, so a ZIP code that moved to another state's files can't leave a dead end. */
@@ -161,9 +178,10 @@ for (const d of offered) {
   const placed = new Set(["radon", "uranium", "disinfection-byproducts"]);
   const extra = own.filter((id) => !baseCards.has(id) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
+  const far = farInZip(d);
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d), box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

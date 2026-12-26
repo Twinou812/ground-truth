@@ -484,6 +484,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // ZIP lookups measure from the middle of the ZIP area; say so.
   const fromWhere = report.place.kind === "zip" ? t("from_zip_middle") : "";
   const where = t(report.place.kind === "zip" ? "nearby_where_zip" : "nearby_where_pin", { mi: MILES_NEARBY });
+  const listed = report.nearOutside ? t("nearby_where_near") : where;
   const level = leadActionLevel();
   // "Osage County", and in the middle of a Spanish sentence "condado de Osage".
   const inText = (county: string) => (lang === "es" ? t("county", { county }).replace(/^Condado/, "condado") : t("county", { county }));
@@ -1077,13 +1078,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
 
       <Section id="sec-nearby" title={secNearby} tone="plain" summary={sum.nearby}>
         {fromWhere && <p className="text-stone-700">{fromWhere}</p>}
+        {report.nearOutside && <p className="text-stone-700">{t("nearby_outside")}</p>}
         {miss("facilities") && didntLoad}
         {!miss("facilities") && report.tri.length === 0 && report.superfund.length === 0 ? (
           <p>{t("nearby_none", { where })}</p>
         ) : null}
         {report.tri.length > 0 && (
           <>
-            <p className="font-semibold">{t("nearby_tri", { where })}</p>
+            <p className="font-semibold">{t("nearby_tri", { where: listed })}</p>
             <Nearest>
               {report.tri.map((f) => (
                 <li key={f.id}>
@@ -1105,7 +1107,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {report.superfund.length > 0 && (
           <>
-            <p className="font-semibold">{t("nearby_superfund", { where })}</p>
+            <p className="font-semibold">{t("nearby_superfund", { where: listed })}</p>
             <Nearest>
               {report.superfund.map((s) => (
                 <li key={s.id}>
@@ -1126,7 +1128,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {report.mines.length > 0 && (
           <>
-            <p className="font-semibold">{t("mines_intro", { where })}</p>
+            <p className="font-semibold">{t("mines_intro", { where: listed })}</p>
             <Nearest>
               {report.mines.map((m) => (
                 <li key={`${m.kind}-${m.id}-${m.lat}`}>

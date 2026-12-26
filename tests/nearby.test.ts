@@ -38,6 +38,10 @@ for (const st of STATES) {
     }
   }
   assert.deepEqual(lost, [], `${st}: sites inside a ZIP code area that its report leaves out`);
+  // A site on land that is in no ZIP code area is in the reports of the areas near it, so no factory is in none.
+  const every = new Set(zctas.flatMap((y) => { const r = buildReport(bundle, { kind: "zip", zip: y.zcta, lat: y.lat, lon: y.lon }); return [...r.tri, ...r.superfund, ...r.mines].map((q) => q.id); }));
+  const none = [...bundle.tri, ...bundle.superfund, ...(bundle.mines ?? [])].filter((x) => x.id && !every.has(x.id));
+  console.log(`${st}: ${new Set(Object.values(local.near_zip ?? {}).flat()).size} sites on land in no ZIP code area are in ${Object.keys(local.near_zip ?? {}).length} reports${none.length ? `. LOOK, in no report, over 15 miles from any area: ${none.map((x) => `${x.id} ${"name" in x ? x.name : ""}`).join("; ")}` : ""}`);
   // A pin looks around itself only.
   const z = zctas.find((y) => local.in_zip?.[y.zcta]?.length);
   if (z) {

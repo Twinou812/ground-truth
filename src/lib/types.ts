@@ -284,6 +284,8 @@ export interface StateLocal {
   studies: Study[];
   /** Factories, cleanup sites and old uranium mines inside a ZIP code area but far from its middle, by their ids. */
   in_zip?: Record<string, string[]>;
+  /** Sites on land that is in no ZIP code area, by each area that is near them. */
+  near_zip?: Record<string, string[]>;
   /** ZIP codes with no area of their own, or with one far from their town (box.ts). to: the one area the town is in; zips: its areas, when there are a few. */
   box_zips?: Record<string, { town: string; to?: string; zips?: string[] }>;
 }
