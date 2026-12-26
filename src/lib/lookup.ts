@@ -77,6 +77,8 @@ export interface Report {
   nearestMill: { name: string; miles: number } | null;
   /** Layers that didn't load, so their sections say so instead of "none". */
   missing: string[];
+  /** Set when this was drawn from the copy saved on the device. */
+  saved: { built: string | null } | null;
   /** Per listed system: what it told the state about limiting water use, and its PFAS tests. */
   limits: Record<string, import("./types").WaterLimit>;
   /** Studies that sampled within their stated distance of this place. */
@@ -548,6 +550,7 @@ export function buildReport(
     ...(bundle.missing?.includes("water") ? { unplaced: [], nowhere: [] } : noZip(bundle, zcta)),
     newestQuarter,
     missing: bundle.missing ?? [],
+    saved: bundle.saved ?? null,
     limits: Object.fromEntries(
       shown
         .map((w) => {

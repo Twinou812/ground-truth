@@ -3,12 +3,13 @@
 // Names not listed here stay in English and are marked as English for a screen reader. tests/contaminants.test.ts lists any in a state's files.
 
 const BYPRODUCT = "subproducto de la desinfección";
-/** The English name in lower case, and the Spanish one as it reads in the middle of a sentence. */
+/** The English name in lower case, and the Spanish one as it reads in the middle of a sentence. A name that is a rule starts
+ * with "norma": the rule was broken, which isn't the same as something found in the water. */
 const ES: Record<string, string> = {
   // Names our own pipeline gives, for EPA's short codes and rules.
   "total trihalomethanes (disinfection byproduct)": `trihalometanos totales (${BYPRODUCT})`,
   "haloacetic acids (disinfection byproduct)": `ácidos haloacéticos (${BYPRODUCT})`,
-  "lead and copper (rule requirements)": "plomo y cobre (requisitos de la norma)",
+  "lead and copper (rule requirements)": "norma del plomo y el cobre (requisitos)",
   "gross alpha radioactivity": "radiactividad alfa total",
   "radium-226 and -228 (radioactive)": "radio-226 y radio-228 (radiactivos)",
   uranium: "uranio",
@@ -16,12 +17,12 @@ const ES: Record<string, string> = {
   "coliform bacteria": "bacterias coliformes",
   "e. coli bacteria (total coliform rule)": "bacteria E. coli (norma de coliformes totales)",
   "e. coli bacteria": "bacteria E. coli",
-  "surface water treatment (long term 2 rule)": "tratamiento del agua superficial (norma Long Term 2)",
-  "surface water treatment (interim enhanced rule)": "tratamiento del agua superficial (norma provisional mejorada)",
-  "surface water treatment": "tratamiento del agua superficial",
-  "groundwater rule (treatment/source problems)": "agua subterránea (norma sobre problemas de tratamiento o de la fuente)",
-  "disinfection byproducts rule (treatment)": "subproductos de la desinfección (norma de tratamiento)",
-  "operator license rule (about staffing, not a water test)": "licencia del operador (norma sobre el personal, no una prueba del agua)",
+  "surface water treatment (long term 2 rule)": "norma de tratamiento del agua superficial (Long Term 2)",
+  "surface water treatment (interim enhanced rule)": "norma de tratamiento del agua superficial (provisional mejorada)",
+  "surface water treatment": "norma de tratamiento del agua superficial",
+  "groundwater rule (treatment/source problems)": "norma de aguas subterráneas (problemas de tratamiento o de la fuente)",
+  "disinfection byproducts rule (treatment)": "norma de subproductos de la desinfección (tratamiento)",
+  "operator license rule (about staffing, not a water test)": "norma de la licencia del operador (sobre el personal, no una prueba del agua)",
   "chlorine (disinfectant)": "cloro (desinfectante)",
   nitrate: "nitrato",
   nitrite: "nitrito",
@@ -53,4 +54,19 @@ export function contaminantName(name: string, lang: "en" | "es", start = false):
   if (lang !== "es" || !hasSpanish(name)) return name;
   const es = ES[name.trim().toLowerCase()];
   return start ? es.charAt(0).toUpperCase() + es.slice(1) : es;
+}
+
+const isRule = (name: string) => hasSpanish(name) && ES[name.trim().toLowerCase()].startsWith("norma ");
+
+/** The name after "the violation for" or "la infracción": a rule is broken ("de la norma de..."), a substance is over its
+ * limit ("por arsénico"). */
+export function violationFor(name: string, lang: "en" | "es"): string {
+  if (lang !== "es") return name;
+  return isRule(name) ? `de la ${contaminantName(name, lang)}` : `por ${contaminantName(name, lang)}`;
+}
+
+/** The name that starts a line. Before "not fixed yet", Spanish says that a rule was broken, so it doesn't read as the rule
+ * being what isn't fixed. */
+export function violationStart(name: string, lang: "en" | "es", open: boolean): string {
+  return lang === "es" && open && isRule(name) ? `Infracción ${violationFor(name, lang)}` : contaminantName(name, lang, true);
 }

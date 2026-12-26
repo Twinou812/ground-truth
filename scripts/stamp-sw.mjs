@@ -1,6 +1,8 @@
 // After a build: give the saved pages a new name (so old copies are cleared) and list the site's own files, so it opens
 // with a weak signal after the first visit. States' data isn't in that list. Each state gets a list of its own instead
 // (data/local/XX.files.json), which the page uses only when a person chooses to save that state.
+// Last, every page gets this build's version, and version.json has it too, so a page that has been open since before an
+// update can say so (src/lib/version.ts).
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { createHash } from "node:crypto";
@@ -18,6 +20,7 @@ function walk(d) {
 walk(out);
 const print = (b) => createHash("sha256").update(b).digest("hex").slice(0, 12);
 
+const versions = [];
 const { offered } = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8"));
 for (const st of offered) {
   const mine = files
@@ -32,6 +35,7 @@ for (const st of offered) {
     return { f, h: print(b), b: b.length };
   });
   const version = print(rows.map((r) => r.f + r.h).join("\n"));
+  versions.push(st + version);
   const bytes = rows.reduce((n, r) => n + r.b, 0);
   writeFileSync(join(out, "data", "local", `${st}.files.json`), JSON.stringify({ state: st, version, bytes, sent, files: rows }));
   console.log(`${st}: ${rows.length} files, ${(sent / 1e6).toFixed(1)} MB to save, ${(bytes / 1e6).toFixed(1)} MB on the device`);
@@ -47,3 +51,12 @@ const sw = readFileSync(join(out, "sw.js"), "utf8")
   .replace("const PRECACHE = [];", `const PRECACHE = ${JSON.stringify([...new Set(keep)])};`);
 writeFileSync(join(out, "sw.js"), sw);
 console.log(`service worker stamped ${build} with ${keep.length} files`);
+
+// The pages' own version: code, states' data and the pages' text. The mark is in the page and in the data Next.js sends with it.
+const MARK = "gt-version-dev";
+const pages = files.filter((f) => /\.(html|txt)$/.test(f)).map((f) => [f, readFileSync(join(out, f), "utf8")]).filter(([, x]) => x.includes(MARK));
+if (!pages.some(([f]) => f === "/index.html")) throw new Error(`${MARK} isn't in index.html`);
+const site = print([build, ...versions, ...pages.map(([f, x]) => f + print(x))].join("\n"));
+for (const [f, x] of pages) writeFileSync(join(out, f), x.replaceAll(MARK, `gt-version-${site}`));
+writeFileSync(join(out, "version.json"), JSON.stringify({ version: `gt-version-${site}` }));
+console.log(`version ${site} in ${pages.length} pages`);

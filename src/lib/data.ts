@@ -35,12 +35,25 @@ import type { GeometryCollection, Topology } from "topojson-specification";
 
 type Rows<T> = { meta?: Meta; rows: T[] };
 
+/** Files that came from the copy a person saved (sw.js marks them), and the day each was put together. */
+const savedFiles = new Map<string, string | null>();
+
 async function getJson<T>(path: string): Promise<T> {
   // Ask the server whether the file changed (a tiny reply when it hasn't), so
   // people never keep seeing old data after an update.
+  savedFiles.delete(path);
   const res = await fetch(path, { cache: "no-cache" });
   if (!res.ok) throw new Error(`Could not load ${path} (${res.status})`);
-  return (await res.json()) as T;
+  const body = (await res.json()) as T;
+  const built = (body as { meta?: Meta } | null)?.meta?.built;
+  if (res.headers?.get("X-Saved-Copy")) savedFiles.set(path, typeof built === "string" ? built : null);
+  return body;
+}
+
+/** Whether any of this state's data came from the saved copy, and the newest day that data was put together. */
+function savedCopy(state: string): { built: string | null } | null {
+  const days = [...savedFiles].filter(([p]) => p.startsWith(`/data/${state}/`)).map(([, d]) => d);
+  return days.length ? { built: days.filter((d): d is string => !!d && /^\d{4}-\d{2}-\d{2}/.test(d)).sort().pop() ?? null } : null;
 }
 
 /** Fetch a file, or return a fallback when it is missing (so one missing layer
@@ -85,8 +98,10 @@ const hasPlace = (r: { lat?: unknown; lon?: unknown }) => num(r?.lat) !== null &
 
 const bundles = new Map<string, Promise<StateBundle>>();
 
+/** Kept while the page is open, but not when part of it didn't load or came from the saved copy: then the next lookup asks for
+ * the newest again. */
 export function loadState(state: string): Promise<StateBundle> {
-  return cacheUnlessFailed(bundles, state.toUpperCase(), () => fetchState(state.toUpperCase()), (b) => b.missing.length > 0);
+  return cacheUnlessFailed(bundles, state.toUpperCase(), () => fetchState(state.toUpperCase()), (b) => b.missing.length > 0 || !!b.saved);
 }
 
 async function fetchState(state: string): Promise<StateBundle> {
@@ -214,6 +229,7 @@ async function fetchState(state: string): Promise<StateBundle> {
       .map((r) => ({ ...r, zcta: String(r.zcta).padStart(5, "0") })),
     meta,
     missing: [...new Set(missing)],
+    saved: savedCopy(state),
     sample: Object.values(meta).some((m) => m.sample),
   };
 }

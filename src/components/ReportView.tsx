@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
-import { contaminantName, hasSpanish } from "@/lib/contaminants";
+import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
@@ -114,7 +114,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
       <ul className="list-disc pl-6">
         {first.map((l, i) => (
           <li key={i}>
-            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" && !hasSpanish(l.contaminant) ? "en" : undefined}>{contaminantName(l.contaminant, lang, true)}</span>}
+            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" && !hasSpanish(l.contaminant) ? "en" : undefined}>{violationStart(l.contaminant, lang, l.kind === "open")}</span>}
             {l.kind === "open" ? (
               <>
                 {" "}({monthYear(l.begin, lang)}):{" "}
@@ -505,7 +505,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     // A late pipe list never stands in front of a lead test over the limit.
     if (v && !(isPipeList(v.contaminant) && leadAbove(s))) {
       const open = howLongSince(v.begin, t);
-      return `${isPipeList(v.contaminant) ? t("pipe_list") : contaminantName(v.contaminant, lang, true)}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
+      return `${isPipeList(v.contaminant) ? t("pipe_list") : violationStart(v.contaminant, lang, v.kind === "open")}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
     if (leadAbove(s)) return `${t("lead_result", { date: monthYear(s.lead_copper?.period_end, lang), ppb: s.lead_copper?.lead_90th_ppb ?? "—" })}`;
     if (s.history?.serious_violator) return t("hist_serious");
@@ -661,6 +661,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
               : t(`land_${report.landsOf}${kind}`, { names: report.lands.filter((l) => (LAND_WORDS[l.kind] ?? "") === kind).map((l) => l.name).join(", ") })}
           </p>
         ))}
+        {report.saved && (
+          <p id="gt-saved-copy" className="rounded-xl border-2 border-stone-600 bg-white p-4 text-lg">
+            {t("saved_copy", { state: stateName(report.state, lang) })} {report.saved.built ? `${t("saved_copy_day", { date: fullDate(report.saved.built, lang) })} ` : ""}
+            {t("saved_copy_since")}
+          </p>
+        )}
         <div className="flex flex-wrap gap-3 pt-2 print:hidden" data-no-read>
           <button type="button" onClick={onReset} className={btn}>
             <span aria-hidden="true">← </span>
@@ -686,7 +692,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? a.text[lang]
                     : t(a.key, {
                         ...a.params,
-                        ...(a.params?.what ? { what: contaminantName(a.params.what, lang) } : {}),
+                        ...(a.params?.what ? { what: /_(violation|run)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
                       })}

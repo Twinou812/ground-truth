@@ -3,6 +3,7 @@ import "./globals.css";
 import { LangProvider } from "@/components/LangProvider";
 import { Footer, Header } from "@/components/SiteChrome";
 import { Offline } from "@/components/Offline";
+import { NewVersion } from "@/components/NewVersion";
 
 // Only this site may be contacted. No outside scripts, fonts, maps or trackers.
 const CSP = [
@@ -37,6 +38,7 @@ export const viewport: Viewport = {
 // with the button wins; otherwise the phone's own setting.
 const THEME_SCRIPT = `try{var t=localStorage.getItem("gt-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`;
 
+// data-version: scripts/stamp-sw.mjs puts the build's version there.
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
@@ -44,8 +46,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {process.env.NODE_ENV === "production" && <meta httpEquiv="Content-Security-Policy" content={CSP} />}
       </head>
-      <body className="min-h-screen flex flex-col">
+      <body data-version="gt-version-dev" className="min-h-screen flex flex-col">
         <LangProvider>
+          <NewVersion />
           <Header />
           <main id="main" tabIndex={-1} className="mx-auto w-full max-w-3xl flex-1 px-4 py-6">{children}</main>
           <Footer />

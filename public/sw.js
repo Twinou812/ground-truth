@@ -28,6 +28,8 @@ self.addEventListener("install", (e) => {
 });
 
 const json = (body) => new Response(body, { headers: { "Content-Type": "application/json" } });
+/** A file from the copy a person saved, marked so the report can say it is one. */
+const fromSaved = async (res) => new Response(await res.clone().blob(), { headers: { "Content-Type": "application/json", "X-Saved-Copy": "1" } });
 /** A fetch that gives up, so nothing waits forever on a stalled signal. */
 function fetchSoon(url, ms) {
   let timer;
@@ -115,12 +117,12 @@ async function stateFile(req, path, st) {
   if (!saved) return fetch(req);
   // A saved copy is worth more than a long wait on a weak signal.
   let timer;
-  const wait = new Promise((ok) => (timer = setTimeout(() => ok(saved), PATIENCE)));
+  const wait = new Promise((ok) => (timer = setTimeout(() => ok(fromSaved(saved)), PATIENCE)));
   try {
     // The whole file has to arrive, not only its first bytes: a weak signal often breaks off in the middle.
-    return await Promise.race([fetch(req).then(async (r) => (r.ok ? json(await r.blob()) : saved)), wait]);
+    return await Promise.race([fetch(req).then(async (r) => (r.ok ? json(await r.blob()) : fromSaved(saved))), wait]);
   } catch {
-    return saved;
+    return fromSaved(saved);
   } finally {
     clearTimeout(timer);
   }

@@ -4,6 +4,8 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
 import assert from "node:assert/strict";
+import { loadState } from "../src/lib/data";
+import { isOld, siteVersion } from "../src/lib/version";
 
 const SITE = "https://site.test";
 const print = (b: string) => createHash("sha256").update(b).digest("hex").slice(0, 12);
@@ -234,6 +236,50 @@ async function main() {
     sw = worker("three"); await sw.install();
     assert.equal((await savedStates()).length, 2);
     assert.ok(!(await store.keys()).includes("gt-two"));
+  });
+
+  await t("a report drawn from the saved copy knows it and the copy's day, and the newest is asked for again next time", async () => {
+    const state = (day: string) => {
+      const zips = JSON.stringify({ meta: { built: day }, rows: [{ zcta: "76537", lat: 30.8, lon: -97.6 }] });
+      build({ TX: { "/data/TX/zcta.json": zips, "/data/TX/water-systems.json": JSON.stringify({ meta: { built: "2026-01-02" }, rows: [] }), "/data/local/TX.json": "{}" } });
+      const none = JSON.stringify({ rows: [] });
+      for (const f of ["zcta-water", "wells-grid", "facilities", "zcta-hazards", "water-limits", "pfas", "flood-claims"]) files[`/data/TX/${f}.json`] = none;
+      const all = Object.keys(files).filter((f) => /\/data\/(TX\/|local\/TX\.json|cards)/.test(f)).map((f) => ({ f, h: print(files[f]), b: files[f].length }));
+      files["/data/local/TX.files.json"] = JSON.stringify({ state: "TX", version: print(JSON.stringify(all)), bytes: 9, sent: 9, files: all });
+    };
+    state("2026-11-01");
+    sw = worker("one"); await sw.install(); await saveState("TX");
+    state("2026-12-01");
+    // No signal: the whole report is the saved copy.
+    signal = false;
+    const gone = await loadState("TX");
+    assert.deepEqual([gone.saved, gone.missing, gone.meta.zcta.built], [{ built: "2026-11-01" }, [], "2026-11-01"]);
+    // A weak one: the same, and it says so again.
+    signal = true; slow = true;
+    assert.deepEqual((await loadState("TX")).saved, { built: "2026-11-01" });
+    // The signal is back in the same open page: the newest, and nothing to say.
+    slow = false;
+    const now = await loadState("TX");
+    assert.deepEqual([now.saved, now.meta.zcta.built], [null, "2026-12-01"]);
+    // That one is kept while the page is open.
+    signal = false;
+    assert.equal(await loadState("TX"), now);
+  });
+
+  await t("a page says it is old once for each new version, and never on an odd answer or with no signal", async () => {
+    const old = "gt-version-aaaaaaaaaaaa", now = "gt-version-bbbbbbbbbbbb";
+    assert.ok(isOld(old, now, null));
+    assert.ok(!isOld(now, now, null) && !isOld(old, now, now), "it doesn't ask twice for one version");
+    assert.ok(isOld(old, "gt-version-cccccccccccc", now), "but it does for the next one");
+    for (const bad of [null, undefined, "", "gt-version-dev", 7, "<b>"]) assert.ok(!isOld(old, bad, null) && !isOld(typeof bad === "string" ? bad : undefined, now, null));
+    build({});
+    sw = worker("one"); await sw.install();
+    files["/version.json"] = JSON.stringify({ version: now });
+    assert.equal(await siteVersion(), now);
+    // Never kept, so an old answer can't come back.
+    assert.deepEqual(holds("version.json"), []);
+    signal = false;
+    assert.equal(await siteVersion(), null);
   });
 }
 main().then(() => console.log(`${n} offline tests passed`), (e) => { console.error(e); process.exit(1); });
