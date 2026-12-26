@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
+import { contaminantName, hasSpanish } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
@@ -111,7 +112,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
       <ul className="list-disc pl-6">
         {first.map((l, i) => (
           <li key={i}>
-            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" ? "en" : undefined}>{l.contaminant}</span>}
+            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" && !hasSpanish(l.contaminant) ? "en" : undefined}>{contaminantName(l.contaminant, lang, true)}</span>}
             {l.kind === "open" ? (
               <>
                 {" "}({monthYear(l.begin, lang)}):{" "}
@@ -501,7 +502,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     // A late pipe list never stands in front of a lead test over the limit.
     if (v && !(isPipeList(v.contaminant) && leadAbove(s))) {
       const open = howLongSince(v.begin, t);
-      return `${isPipeList(v.contaminant) ? t("pipe_list") : v.contaminant}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
+      return `${isPipeList(v.contaminant) ? t("pipe_list") : contaminantName(v.contaminant, lang, true)}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
     if (leadAbove(s)) return `${t("lead_result", { date: monthYear(s.lead_copper?.period_end, lang), ppb: s.lead_copper?.lead_90th_ppb ?? "—" })}`;
     if (s.history?.serious_violator) return t("hist_serious");
@@ -677,6 +678,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? a.text[lang]
                     : t(a.key, {
                         ...a.params,
+                        ...(a.params?.what ? { what: contaminantName(a.params.what, lang) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
                       })}
