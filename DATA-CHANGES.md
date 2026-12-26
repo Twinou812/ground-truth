@@ -64,3 +64,14 @@ Changes made to the published data files after they were built by the pipeline.
 - TX1260090 (159 people) is listed by EPA under what reads as a private person's name. It is shown as
   "Small private water system (TX1260090)", from pipeline/name_overrides.csv, so a refresh keeps it. Business names
   are unchanged.
+
+## 2026-12-25 (JOB62): systems drawn in the wrong place, and New Mexico's state and tribal well tests
+
+- EPA's service map draws 13 systems in Texas and Louisiana in another county, or in another state: 3 in Louisiana and 10 in Texas (pipeline/wrong_maps.csv,
+  each checked against EPA's own record of the county it serves). Their outlines, map labels and 14 ties to ZIP areas are taken out (pipeline/fix_maps.py).
+  The one that mattered most: Turkey Creek Water System (Franklin Parish, 3,429 people, 14 open violations) showed for ZIP 70585, the village of Turkey Creek
+  in Evangeline Parish, and nobody in Franklin Parish saw it. It is now named, with its violations, in Franklin Parish. City of Zachary keeps its
+  tie to 70791; only its outline, drawn on the Georgia and Alabama line, is gone.
+- New Mexico's wells: test results that state and tribal agencies sent without a USGS code were left out when their unit was written with capitals ("mg/L"),
+  and uncoded nitrate was left out altogether, because the script read a column by the wrong name. 329 more results are counted, and 25 of the 10 km
+  squares change (pipeline-nm/wells.py). Texas and Louisiana's wells don't change.

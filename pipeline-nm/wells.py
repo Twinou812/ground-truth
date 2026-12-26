@@ -34,12 +34,15 @@ def cell_center(cid):
     return (i + 0.5) * CELL, (j + 0.5) * CELL
 
 
-# Water Quality Portal rows without a USGS parameter code (state agency results): (characteristic, unit) -> code above
-NOCODE = {("Arsenic", "ug/l"): "01002", ("Arsenic", "ppb"): "01002", ("Arsenic", "mg/l"): "X_AS_MG",
-          ("Nitrate + Nitrite", "ppm"): "00630", ("Nitrate + Nitrite", "mg/l"): "00630", ("Sulfate", "ppm"): "00945",
-          ("Sulfate", "mg/l"): "00945", ("Fluoride", "mg/l"): "00951", ("Fluoride", "ppm"): "00951"}
+# Water Quality Portal rows without a USGS parameter code (state agency results): (characteristic, unit in lower case) -> code above
+NOCODE = {("Arsenic", "ug/l"): "01002", ("Arsenic", "ppb"): "01002", ("Arsenic", "mg/l"): "X_AS_MG", ("Arsenic", "ppm"): "X_AS_MG",
+          ("Nitrate + Nitrite", "ppm"): "00630", ("Nitrate + Nitrite", "mg/l"): "00630", ("Nitrate + Nitrite", "mg/l as n"): "00630",
+          ("Inorganic nitrogen (nitrate and nitrite)", "mg/l"): "00630", ("Inorganic nitrogen (nitrate and nitrite)", "ppm"): "00630", ("Inorganic nitrogen (nitrate and nitrite)", "mg/l as n"): "00630",
+          ("Sulfate", "ppm"): "00945", ("Sulfate", "mg/l"): "00945", ("Sulfate", "ug/l"): "91005", ("Fluoride", "mg/l"): "00951", ("Fluoride", "ppm"): "00951", ("Fluoride", "ug/l"): "X_F_UG"}
 CODES.update({"91003": ("nitrate", 0.001, 7),   # nitrate as N, ug/L
               "91005": ("sulfate", 0.001, 3),   # sulfate, ug/L
+              "X_NN_NO3": ("nitrate", NO3_TO_N, 8),   # nitrate + nitrite the Portal says is counted as NO3
+              "X_F_UG": ("fluoride", 0.001, 2),
               "X_AS_MG": ("arsenic", 1000, 2),   # arsenic reported in mg/L
               "X_U_UG": ("uranium", 1, 0), "X_U_MG": ("uranium", 1000, 1)})   # uranium by weight; results in pCi/L measure radioactivity and are left out
 ND = {"Not Detected", "*Non-detect"}
@@ -79,10 +82,10 @@ def main():
     isu = wq.CharacteristicName.eq("Uranium")
     media = wq.ActivityMediaName.fillna("Water").str.startswith("Water")   # not sediment or rock
     qa["non_water_rows_dropped"] = int((~media).sum())
-    wq["ParameterCode"] = wq.USGSPCode.fillna(pd.Series([NOCODE.get((c, u)) for c, u in zip(wq.CharacteristicName, unit)], index=wq.index))
+    wq["ParameterCode"] = wq.USGSPCode.fillna(pd.Series([NOCODE.get((c, u)) for c, u in zip(wq.CharacteristicName, low)], index=wq.index))
     qa["uranium_units"] = low[isu].value_counts(dropna=False).to_dict()
     # nitrate with no USGS code: the Portal's speciation column says whether it is counted as N or as NO3; without it, left out
-    spec = wq.get("MethodSpecificationName", pd.Series(index=wq.index, dtype=str)).fillna("").str.lower().str.strip()
+    spec = wq.get("MethodSpeciationName", pd.Series(index=wq.index, dtype=str)).fillna("").str.lower().str.strip()
     isn = wq.CharacteristicName.eq("Nitrate") & wq.USGSPCode.isna()
     asn = (spec.isin(["as n"]) & low.isin(["mg/l", "ppm"])) | low.eq("mg/l as n")
     asno3 = (spec.isin(["as no3"]) & low.isin(["mg/l", "ppm"])) | low.eq("mg/l as no3")
@@ -159,7 +162,7 @@ def main():
               "median_latest = median of each well's most recent result; non-detects ('<' or 'not detected') are left out of the median and counted below every yardstick.",
               "share_over_X = share of wells whose latest result is above X.",
               f"Nitrate reported 'as NO3' converted to 'as N' by x{NO3_TO_N:.4f}; nitrite+nitrate (as N) used when nitrate alone is missing.",
-              "Results reported in ug/L (nitrate pcode 91003, sulfate 91005) or arsenic in mg/L are converted to the units below. State results with no USGS parameter code are mapped by name and unit; their nitrate+nitrite (ppm) is taken as N.",
+              "Results reported in ug/L (nitrate pcode 91003, sulfate 91005) or arsenic in mg/L are converted to the units below. State results with no USGS parameter code are mapped by name and unit; their nitrate+nitrite (ppm) is taken as N unless the Portal says it is counted as NO3.",
               "Uranium is by weight (ug/L); results given as radioactivity (pCi/L) are left out.",
               "Yardsticks: " + "; ".join(f"{k}: {v}" for k, v in YARD_NOTE.items()) + ". EPA limits apply to public systems; private wells are unregulated.",
               "Many samples are decades old; check newest_year."],

@@ -17,6 +17,11 @@ rc = subprocess.run([sys.executable, "-I", str(HERE.parent / "pipeline" / "add_t
 if rc:
     sys.exit(f"add_tribal failed for LA (exit {rc}): site-data/LA/site must not be published")
 
+print("== fix_maps", flush=True)
+rc = subprocess.run([sys.executable, "-I", str(HERE.parent / "pipeline" / "fix_maps.py"), "LA"]).returncode
+if rc:
+    sys.exit(f"fix_maps failed for LA (exit {rc}): site-data/LA/site must not be published")
+
 print("== add_by_town", flush=True)
 rc = subprocess.run([sys.executable, "-I", str(HERE.parent / "pipeline" / "add_by_town.py"), "LA", "--names-only"]).returncode
 if rc:
