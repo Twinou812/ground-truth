@@ -3,6 +3,7 @@
 import { featureContains } from "./inside";
 import { newestQuarterEnd } from "./violations";
 import { needsLook } from "./actions";
+import { systemNotices, type SystemNotice } from "./headlines";
 import { numberCounty, tribalOverseer } from "./states";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { LandShapes, OilGasPoints } from "./data";
@@ -118,6 +119,8 @@ export interface Report {
   /** Places on the state's own maps that are close by. */
   sites: (Omit<LocalSiteGroup, "sites"> & { near: { name?: string | null; miles: number; /** How many of that name are at that distance. */ n: number }[]; more: number })[];
   /** Numbers from the state's own records for this ZIP code area. */
+  /** What the state's own list has open on a water system (a boil water notice, a limit it is over), by its number. */
+  notices: Record<string, SystemNotice>;
   facts: (Omit<LocalFact, "zips" | "part"> & { n: number; partOnly?: boolean })[];
   /** The Navajo Nation chapter the pin is in. */
   chapter: string | null;
@@ -316,7 +319,8 @@ export function buildReport(
   const newestQuarter = newestQuarterEnd(bundle.water);
   const limitOf = new Set((bundle.limits ?? []).map((l) => l.pwsid));
   const pfasOf = new Map((bundle.pfas ?? []).map((p) => [p.pwsid, p]));
-  const look = (s: WaterSystem) => limitOf.has(s.pwsid) || needsLook(s, newestQuarter, null, pfasOf.get(s.pwsid));
+  const notices = systemNotices(bundle.facts ?? []);
+  const look = (s: WaterSystem) => limitOf.has(s.pwsid) || needsLook(s, newestQuarter, null, pfasOf.get(s.pwsid), notices[s.pwsid]);
 
   const water: Report["water"] = [];
   const pinWithAreas = place.kind === "pin" && !!opts.boundaries;
@@ -508,6 +512,7 @@ export function buildReport(
     local: bundle.local ?? null,
     notes,
     sites,
+    notices,
     facts,
     mines,
     hasMines: (bundle.mines ?? []).length > 0,

@@ -132,8 +132,8 @@ export function pfasOver(p?: PfasResult | null) {
 }
 
 /** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. */
-export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null) {
-  return leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
+export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null, notice?: unknown) {
+  return !!notice || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027). */

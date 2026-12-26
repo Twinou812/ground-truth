@@ -14,6 +14,8 @@ const SPANISH_START = new Set(["DE", "DEL", "LA", "LAS", "LOS", "EL"]);
 
 /** EPA files some names back to front: "WILDERNESS THE", "ROY (VILLAGE OF)", "HURLEY, TOWN OF". Put them the way people say them. */
 function rightWayRound(raw: string) {
+  // "MOA" only shortens the words after it.
+  if (raw === "MOA MUNICIPALITY OF ANCHORAGE") return "MUNICIPALITY OF ANCHORAGE";
   const the = /^(.+?),? \(?THE\)?$/.exec(raw);
   if (the) return `THE ${the[1]}`;
   const of = /^(.+?),? \(?((?:CITY|TOWN|VILLAGE|TOWNSHIP|BOROUGH) OF)\)?$/.exec(raw);

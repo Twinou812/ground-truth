@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
+import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct } from "@/lib/i18n";
@@ -490,11 +491,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     return lang === "es" ? (NRI_ES[r.toLowerCase()] ?? r) : r;
   };
 
-  const flaggedSystem = (s: WaterSystem) => needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid]);
+  const flaggedSystem = (s: WaterSystem) => needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid], report.notices[s.pwsid]);
   /** The most urgent reason a system has its mark, in one sentence, for its folded line. */
   const whyFlagged = (s: WaterSystem, lines: VioLine[]) => {
     const limit = report.limits[s.pwsid];
     if (limit && isOutage(limit)) return t("limit_outage", { date: monthYear(limit.reported, lang) });
+    if (report.notices[s.pwsid]) return report.notices[s.pwsid][lang];
     const v = lines.find((l) => l.kind !== "past");
     // A late pipe list never stands in front of a lead test over the limit.
     if (v && !(isPipeList(v.contaminant) && leadAbove(s))) {
@@ -514,7 +516,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // Systems nothing ties to a ZIP code: said plainly, by name, so nobody reads their absence as "no system".
   const latestDays = report.hazards?.pm25_days_over_35?.slice().sort((a, b) => b.year - a.year)[0];
   const wellAct = wellRisky(report);
-  const latestPm = report.hazards?.pm25?.slice().sort((a, b) => b.year - a.year)[0];
+  const air = yearlyAir(report);
 
   // Fold every section open for printing, then put them back.
   useEffect(() => {
@@ -566,7 +568,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     climate: nri0
       ? t(fire ? "sum_climate_fire" : "sum_climate", { heat: nri(nri0.heat_wave?.rating), flood: nri(nri0.riverine_flooding?.rating), fire: nri(nri0.wildfire?.rating) })
       : t("sum_none"),
-    air: latestPm ? t("sum_air", { v: latestPm.value.toFixed(1) }) : t("sum_none"),
+    air: air ? t(air.from === "monitor" ? "sum_air_monitor" : "sum_air", { v: air.v.toFixed(1) }) : t("sum_none"),
     moving: t("sum_moving"),
   };
   const menu: NavItem[] = [
@@ -576,7 +578,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     { id: "sec-home", title: secHome, act: false },
     { id: "sec-safe", title: t("sec_safe_water"), act: false },
     { id: "sec-climate", title: secClimate, act: false },
-    { id: "sec-air", title: t("sec_air"), act: !!latestPm && latestPm.value > 9 },
+    { id: "sec-air", title: t("sec_air"), act: !!air?.over },
     ...(report.studies.length ? [{ id: "sec-studies", title: t("sec_studies"), act: false }] : []),
     { id: "sec-moving", title: t("sec_moving"), act: false },
   ];
@@ -589,7 +591,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const names = (list: NamedSystem[]) => <NamesList list={list} lines={namedLines} since={since} newest={report.newestQuarter} />;
   // The two lists nothing on a map ties to this ZIP code.
   const unsure = [...report.unplaced, ...report.nowhere];
-  const unplacedLook = unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0);
+  const unsureNotices = unsure.filter((x) => report.notices[x.pwsid]);
+  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0);
   const missing = left > 0 && (
     <details>
       <summary className="min-h-12 cursor-pointer font-semibold">{t(unsure.length === 0 ? "water_missing" : report.waterOthers.length === 0 ? "water_missing_unsure" : "water_missing_both", { n: report.waterOthers.length, m: unsure.length })}{unplacedLook && <>. <strong>{t("needs_look")}</strong></>}</summary>
@@ -600,6 +603,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             {names(report.waterOthers)}
           </>
         )}
+        {unsureNotices.map((x) => (
+          <p key={x.pwsid}>
+            <strong>{report.notices[x.pwsid][lang]}</strong>
+          </p>
+        ))}
         {report.unplaced.length > 0 && (
           <>
             <p>{t("water_missing_unplaced", { county: hereCounty })}</p>
@@ -741,6 +749,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const leadFirst = leadAbove(s) && lines.some((l) => isPipeList(l.contaminant));
                 const body = (
                   <>
+                    {/* First, because a person may be about to drink it. What to do and the source stand with the state's own lines below. */}
+                    {report.notices[s.pwsid] && (
+                      <p>
+                        <strong>{report.notices[s.pwsid][lang]}</strong>
+                      </p>
+                    )}
                     <p className="text-stone-700">
                       {t(tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
                       {" · "}
@@ -1279,15 +1293,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         </div>
       </Section>
 
-      <Section id="sec-air" title={t("sec_air")} tone={latestPm && latestPm.value > 9 ? "act" : "plain"} flag={t("needs_look")} summary={sum.air}>
+      <Section id="sec-air" title={t("sec_air")} tone={air?.over ? "act" : "plain"} flag={t("needs_look")} summary={sum.air}>
         {miss("hazards") ? (
           didntLoad
         ) : noZipData ? (
           <p>{t("no_zip_data")}</p>
-        ) : latestPm ? (
+        ) : air ? (
           <p>
-            {t("air_pm", { year: latestPm.year, v: latestPm.value.toFixed(1) })}{" "}
-            {latestPm.value > 9 ? <strong>{t("air_pm_above")}</strong> : t("air_pm_below")}
+            {air.from === "monitor" ? t("air_pm_monitor", { v: air.v.toFixed(1) }) : t("air_pm", { year: air.year ?? "", v: air.v.toFixed(1) })}{" "}
+            {air.over ? <strong>{t("air_pm_above")}</strong> : t("air_pm_below")}
           </p>
         ) : (
           <p>{t("air_none")}</p>
@@ -1301,7 +1315,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {hasWords(report.state, "air_radiation") && <p className="text-stone-700">{t("air_radiation")}</p>}
         <CardDisclosure id="fine-particles-pm25" />
         <StateParts report={report} section="air" />
-        {latestPm && <SourceLine kind="worked" who="who_cdc" layer="hazards" report={report} pick={/data\.cdc\.gov/i} />}
+        {air?.from === "area" && <SourceLine kind="worked" who="who_cdc" layer="hazards" report={report} pick={/data\.cdc\.gov/i} />}
       </Section>
 
       {report.studies.length > 0 && (
