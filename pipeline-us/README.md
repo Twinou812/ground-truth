@@ -24,6 +24,7 @@ One build for all 56, made from the New Mexico scripts. It reads the national fi
 | `places/XX.csv` | Water systems EPA's map leaves out, tied to a place by a person: `pwsid,kind,census_id,name,zips,serves_en,serves_es,basis`. kind is `chapter` (Census subdivision number), `land` (name as in lands.json), `town`, `zip`, or `none` with the reason. Start from `us-results/unplaced-XX.csv`. A row here wins over EPA's own record. |
 | `places/map_wrong-XX.csv` | `pwsid,reason`: systems EPA's map draws in the wrong place, as the operator or the state shows. The outline isn't used; give the place in `places/XX.csv`. |
 | `places/map_right-XX.csv` | `pwsid,name,reason`: maps that are right though EPA's record gives another county. |
+| `places/facility_points.csv` | `id,name,lat,lon,basis`: factories and mines that EPA's release file has at an office. basis names the paper that shows the site; with no lat and lon the site is left out. `facility_check.py` lists the ones to look at. |
 | `places/names-XX.csv` | `census_name,shown`: a tribe's or nation's own name for its land. |
 | `places/name_overrides.csv` | `pwsid,name,reason`: tiny systems filed under a private person's name. Start from `us-results/names-to-check-XX.csv`. |
 | `tribal_state.csv` | Which state a system on tribal land is in, when EPA's clues disagree or say nothing: `pwsid,state,reason`. Run split.py again after a change. |

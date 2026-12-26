@@ -6,6 +6,27 @@ import pandas as pd, geopandas as gpd
 from common import *
 
 LB_PER_G = 1 / 453.59237
+OFF = 3       # miles: a point of EPA's this far from the site a person found for it is replaced
+
+
+def miles(a, b, c, d):
+    h = math.sin(math.radians(c - a) / 2) ** 2 + math.cos(math.radians(a)) * math.cos(math.radians(c)) * math.sin(math.radians(d - b) / 2) ** 2
+    return 2 * 3958.8 * math.asin(math.sqrt(h))
+
+
+def right_place(tri, table):
+    """EPA's release file can have a mine at its company's office: Kensington's stood in Juneau, 45 miles from the mine. table: rows of places/facility_points.csv,
+    each with the paper that shows the site. A row with no lat and lon: EPA's point is wrong and nothing shows the right one, so the site is left out and named,
+    not guessed. Changes tri in place; returns what moved and what was left out. A site that isn't in the table stays where EPA has it."""
+    at, moved = {x["id"]: x for x in table}, []
+    out = [(t["id"], at[t["id"]]["name"]) for t in tri if t["id"] in at and not at[t["id"]]["lat"]]
+    tri[:] = [t for t in tri if t["id"] not in {i for i, _ in out}]
+    for t in tri:
+        x = at.get(t["id"])
+        if x and (d := miles(t["lat"], t["lon"], float(x["lat"]), float(x["lon"]))) > OFF:
+            t["lat"], t["lon"] = float(x["lat"]), float(x["lon"])
+            moved.append((t["id"], x["name"], round(d, 1)))
+    return moved, out
 
 
 def main():
@@ -33,6 +54,13 @@ def main():
                     "top_chemicals": [{"chemical": c, "lb": r(x.lb, 1), "carcinogen": bool(x.carc)} for c, x in chem.head(5).iterrows()],
                     "any_carcinogen_released": bool(chem[chem.lb > 0].carc.any())})
     qa["tri"], qa["tri_without_location"] = len(tri), lost
+    with open(HERE / "places" / "facility_points.csv", encoding="utf-8", newline="") as f:
+        moved, no_site = right_place(tri, list(csv.DictReader(f)))
+    qa["tri_moved_to_their_site"], qa["tri_left_out_site_unknown"] = moved, no_site
+    for x in no_site:
+        print(f"  left out, EPA's point is wrong and nothing shows the right one: {x[0]}, {x[1]}")
+    for x in moved:
+        print(f"  moved from EPA's point to its site: {x[0]}, {x[1]}, {x[2]} miles")
 
     npl, sn = gpd.read_file(npl_p), gpd.read_file(sn_p)
     by_epa = npl.drop_duplicates("Site_EPA_ID").set_index("Site_EPA_ID")
@@ -81,6 +109,8 @@ def main():
               "carcinogen = EPA TRI carcinogen flag (OSHA carcinogen list). any_carcinogen_released counts only chemicals with release > 0.",
               "Superfund: sites from FRS SEMS NPL interests, and any on EPA's NPL status layer that the first file leaves out; npl_status from the status layer (NPL Site, Deleted NPL Site = cleanup complete and removed, Proposed). page_url = EPA site progress profile, else the FRS facility page.",
               "TRI does not include oil and gas wells or most oil and gas sites, farms, or places too small to report.",
+              *([f"EPA's file has {len(moved)} of them at an office or another place. They stand where a state permit, a state cleanup record or a Corps of Engineers notice has the site: {', '.join(sorted(x[1] for x in moved))}."] if moved else []),
+              *([f"Left out, because EPA's file has them in the wrong place and no public paper we found shows the right one: {', '.join(sorted(x[1] for x in no_site))}."] if no_site else []),
               *([f"{len(lost)} TRI facilities and {len(qa['superfund_without_location'])} Superfund sites have no location in EPA's files and are left out."] if lost or qa["superfund_without_location"] else []),
               "Data centers: OpenStreetMap features tagged telecom=data_center or building=data_center. Coverage is incomplete and volunteer-mapped; location is the feature centroid.",
               "Data center data (c) OpenStreetMap contributors, available under the Open Database License (ODbL 1.0): https://www.openstreetmap.org/copyright"],

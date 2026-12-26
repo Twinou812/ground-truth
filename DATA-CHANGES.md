@@ -108,3 +108,6 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB49): Alaska's ZIP codes stand where their people live
 - 4 ZIP codes have another county and 93 another point (pipeline-us/by_people.py). 99503, midtown Anchorage, and 99701, downtown Fairbanks, also hold empty land far away: hazards, fires and water shares there go by the part where people live.
 - Three small water systems are tied to where they are and not to their office: Port Protection, the Chitina housing and Victory Bible Camp.
+
+## 2026-12-26 (JOB57): Alaska's mines stand where they are
+- EPA's release file has 4 of Alaska's sites at an office or another wrong place. They now stand where a public permit, cleanup record or notice shows them (pipeline-us/places/facility_points.csv): Greens Creek mine, Kensington gold mine, Pogo mine, Usibelli coal mine. Kensington had been 1.9 miles from the middle of Juneau's ZIP code 99801 and is about 45 miles from Juneau.
