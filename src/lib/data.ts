@@ -4,6 +4,7 @@
 // host sees the visitor's internet address and which state, but not the place.
 // Nothing here is kept on the device: saved.ts does that, only when someone asks.
 import { addWords } from "./i18n";
+import { tooSmall } from "./states";
 import type {
   DataCenter,
   Meta,
@@ -174,8 +175,8 @@ async function fetchState(state: string): Promise<StateBundle> {
     population: num(w.population) ?? 0,
     // Only digits and a leading + survive, so a phone can only ever dial.
     // Very small systems (500 people or fewer) often list an owner's own phone,
-    // so theirs isn't shown: the water bill or the state has it.
-    phone: (num(w.population) ?? 0) <= 500 ? null : typeof w.phone === "string" && /^\+?[0-9]{10,15}$/.test(w.phone.replace(/[^0-9+]/g, "")) ? w.phone.replace(/[^0-9+]/g, "") : null,
+    // so theirs isn't shown: the report says so, and gives the state's drinking water office.
+    phone: tooSmall(num(w.population) ?? 0) ? null : typeof w.phone === "string" && /^\+?[0-9]{10,15}$/.test(w.phone.replace(/[^0-9+]/g, "")) ? w.phone.replace(/[^0-9+]/g, "") : null,
     name: typeof w.name === "string" && w.name ? w.name : String(w.pwsid),
     // The contaminant's name is read as text everywhere (lowercased, matched), so make sure it is.
     violations_5y: list<WaterSystem["violations_5y"][number]>(w.violations_5y)

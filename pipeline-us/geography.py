@@ -99,6 +99,8 @@ def zctas():
         print(f"  {len(said)} ZIP areas whose people aren't where most of their land is:")
         by_people.tell(said)
     lst = lambda f: ", ".join(sorted(x["zcta"] for x in said if f(x))) or "none"
+    gone = [q for q in dropped if q in moved_to]
+    by_land = [q for q in dropped if q not in moved_to]
     m = meta(f"{ST_NAME} ZIP code areas (ZCTAs)",
              [source_entry(gz_row, "Census 2026 Gazetteer, ZCTA national file"), source_entry(zc_row, "Census 2020 cartographic boundary ZCTAs (500k)"),
               source_entry(co_row, "Census 2024 cartographic boundary counties (500k)")],
@@ -108,7 +110,8 @@ def zctas():
                  f"Most of the land of {lst(lambda x: 'far_land' in x)} is {by_people.FAR} miles or more from most of the people. It is in the outline, but hazards, fires and the share a water system covers go by the rest."] if said else []),
               *(["Connecticut's eight counties are used, not the planning regions that replaced them in Census files in 2022."] if ST == "CT" else []),
               f"lat/lon is the Census internal point (INTPTLAT/INTPTLONG), not a centroid of homes; where that point is missing or falls outside the outline ({', '.join(moved) or 'none'}), a point inside it is used.",
-              f"{len(dropped)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(dropped)}"], count=len(rows))
+              f"{len(by_land)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(by_land) or 'none'}"
+              + (f". By their people and mail, not their land (pipeline-us/zip_state.py): {', '.join(gone)} excluded." if gone else "")], count=len(rows))
     write_json("zcta.json", {"meta": m, "zctas": rows})
 
 

@@ -1,15 +1,17 @@
 """Takes a ZIP area out of a live state's files, or puts one in, when zip_state.py gives it to the other side of the state line.
 
 usage: .venv/bin/python -I pipeline-us/line_zips.py NM release/public/data/NM --out 86515 --in 87328 [--write]
+       --note: the ZIP codes were moved before; only put the note in zcta.json right
 (after the ZIP codes are in places/zip_go.csv, and zip_state.py, build.py for both states and neighbors.py have run)
 
 A live state's files hold corrections made after they were built, so they are changed in place and only where the ZIP area is:
 - out: its rows and its outline go. A system whose only ZIP area it was takes the rebuilt state's word: other ZIP areas, or its county.
 - in: its rows and its outline come from us-compare/<state>/site, with only the fields the live rows have.
 - neighbors.json: a ZIP area takes its systems from across the line with it. When the state has none left, the file goes.
+- the note in zcta.json, which lists the ZIP areas left out, says which came or went by their people and mail.
 Then every other row, outline and system is compared with how it was. Without --write nothing is written; a problem stops it before anything is.
 """
-import argparse, copy, json, os
+import argparse, copy, json, os, re
 from pathlib import Path
 import shapely
 from shapely.geometry import MultiPolygon, Point, Polygon
@@ -112,12 +114,54 @@ def put_in(topo, src, q):
     gs.append(new)
 
 
+LEFT_OUT = re.compile(r"(\d+) ZCTAs touch (.+?) but lie mostly in another state and are excluded: ?(none|\d{5}(?:, \d{5})*)?")
+MOVED = re.compile(r"\.? By their people and mail, not their land \(pipeline-us/zip_state\.py\): (?:(\d{5}(?:, \d{5})*) included)?(?:; )?(?:(\d{5}(?:, \d{5})*) excluded)?\.")
+
+
+def tell(note, into, out):
+    """zcta.json's note once these ZIP areas came in or went out: none is said to lie mostly in another state when that isn't why, or when it's here."""
+    zips = lambda s: set(re.findall(r"\d{5}", s or ""))
+    was = MOVED.search(note)
+    came, went = (zips(was[1]), zips(was[2])) if was else (set(), set())
+    note = MOVED.sub("", note)
+    came, went = (came | set(into)) - set(out), (went | set(out)) - set(into)
+    m = LEFT_OUT.search(note)
+    assert m and len(LEFT_OUT.findall(note)) == 1, "the note has no list of the ZIP areas left out"
+    land = sorted(zips(m[3]) - came - went)
+    parts = ([f"{', '.join(sorted(came))} included"] if came else []) + ([f"{', '.join(sorted(went))} excluded"] if went else [])
+    said = f"{len(land)} ZCTAs touch {m[2]} but lie mostly in another state and are excluded: {', '.join(land) or 'none'}"
+    if parts:
+        said += f". By their people and mail, not their land (pipeline-us/zip_state.py): {'; '.join(parts)}."
+    return note[:m.start()] + said + note[m.end():]
+
+
+def only_note(a):
+    """The ZIP areas moved before this script knew the note."""
+    p = a.folder / "zcta.json"
+    text = p.read_text(encoding="utf-8")
+    d = json.loads(text)
+    assert dump(d) == text, "zcta.json isn't written the way the pipeline writes it"
+    here = {r["zcta"] for r in d["rows"]}
+    assert here >= set(a.into) and not here & set(a.out), "these ZIP areas haven't moved in this file"
+    old = d["meta"]["notes"]
+    d["meta"]["notes"] = tell(old, a.into, a.out)
+    assert not here & set(re.findall(r"\d{5}", LEFT_OUT.search(d["meta"]["notes"])[3] or "")), "the note still leaves out a ZIP area that is in the file"
+    i = LEFT_OUT.search(d["meta"]["notes"]).start()
+    print(f"{a.state}, before: {old[i:]}\n{a.state}, now:    {d['meta']['notes'][i:]}")
+    if a.write:
+        p.write_text(dump(d), encoding="utf-8")
+    print("Written" if a.write and old != d["meta"]["notes"] else "Nothing to change" if old == d["meta"]["notes"] else "Nothing written (no --write)")
+
+
 def main():
     a = argparse.ArgumentParser(usage=__doc__)
     a.add_argument("state"); a.add_argument("folder", type=Path)
     a.add_argument("--out", nargs="*", default=[]); a.add_argument("--in", nargs="*", default=[], dest="into")
     a.add_argument("--write", action="store_true")
+    a.add_argument("--note", action="store_true")
     a = a.parse_args()
+    if a.note:
+        return only_note(a)
     src = ROOT / "us-compare" / a.state / "site"
     load = lambda p: json.loads(p.read_text(encoding="utf-8"))
     names = [n for n in ROWS + ("zcta-shapes.json", "water-systems.json", "neighbors.json") if (a.folder / n).exists()]
@@ -152,6 +196,7 @@ def main():
                 if gone:
                     print(f"{n}: {q} without {', '.join(gone)}: no live row has that")
         now[n]["rows"] = sorted(rows, key=lambda r: r["zcta"]) if order else rows
+    now["zcta.json"]["meta"]["notes"] = tell(now["zcta.json"]["meta"]["notes"], a.into, a.out)
     fire = new.get("fires.json")
     for q in a.into:                    # fires go by number, and the numbers differ from build to build
         r = has("fires.json", q, new) if fire and "fires.json" in now else None
@@ -238,7 +283,8 @@ def main():
             d = {q for q in x.keys() | y.keys() if x.get(q) != y.get(q)} - moved - (extra if n == "zcta-water.json" else set())
             assert not d, f"{n}: {sorted(d)[:5]} changed too"
             assert not set(a.out) & y.keys() and len(y) == len(now[n]["rows"]), n
-            assert dump({k: v for k, v in old[n].items() if k != "rows"}) == dump({k: v for k, v in now[n].items() if k != "rows"}), n
+            rest = lambda d_: dump({**{k: v for k, v in d_[n].items() if k != "rows"}, **({"meta": {k: v for k, v in d_[n]["meta"].items() if k != "notes"}} if n == "zcta.json" else {})})
+            assert rest(old) == rest(now), n
             print(f"{n}: {len(x):,} rows before, {len(y):,} now; {', '.join(sorted(q + (' in' if q in y else ' out') for q in moved if (q in x) != (q in y))) or 'no change'}")
     x, y = ({g["properties"]["zcta"]: outline(d["zcta-shapes.json"], g) for g in d["zcta-shapes.json"]["objects"]["zcta"]["geometries"]} for d in (old, now))
     assert all(x[q] == y[q] for q in x.keys() - moved) and y.keys() == {r["zcta"] for r in now["zcta.json"]["rows"]}, "an outline changed, or is missing"

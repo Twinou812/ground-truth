@@ -144,3 +144,7 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB93b): FEMA's ratings from where people live
 - Heat, floods, hurricanes and wildfire: a ZIP code area now has the middle rating of its people, not the rating of most of its land (pipeline-us/risk_by_people.py). It changed in 1,413 ZIP areas (TX 709, LA 186, NM 103, OK 178, AK 20, AZ 217). With fewer than 50 people it stays by land.
 - Floods and wildfire: the share of people under each rating is kept where some live under a higher one, and the report says so (1,696 ZIP areas for river flooding).
+
+## 2026-12-26 (JOB94): who to call, and ZIP codes that changed states
+- A water system with no phone number in its report now has the state's drinking water office (water_office in content/states/XX/state.json). 3,956 systems in 6 states show no number of their own, 3,836 of them because they serve 500 people or fewer.
+- The notes in zcta.json of New Mexico, Texas and Arizona now say which ZIP codes came or went by their people and mail: 87328, 86515 and 79837.

@@ -10,6 +10,8 @@ type Info = {
   parallels: [number, number];
   /** The state's own lookup for every public water system's test results. */
   waterLookup: string | null;
+  /** The state's drinking water office, for a system whose own number isn't here. phone, and free (toll-free): ten digits. */
+  waterOffice: { phone: string; free?: string; en: string; es: string } | null;
 };
 const info = gen.states as unknown as Record<string, Info>;
 const names = gen.names as Record<string, { fips: string; en: string; es: string }>;
@@ -21,7 +23,7 @@ export const STATES: StateCode[] = gen.offered;
 export const ONE_STATE = STATES.length === 1;
 
 export function stateInfo(state: string): Info {
-  return info[state] ?? { rotate: 98, parallels: [29.5, 45.5], waterLookup: null };
+  return info[state] ?? { rotate: 98, parallels: [29.5, 45.5], waterLookup: null, waterOffice: null };
 }
 
 /** "Texas"; "Luisiana" in Spanish. Knows every state and territory, not only the ones covered. */
@@ -57,3 +59,8 @@ export function tribalOverseer(pwsid: string): { by: "nnepa" } | { by: "epa"; re
   const r = /^(\d{2})\d{7}$/.exec(pwsid);
   return r && Number(r[1]) >= 1 && Number(r[1]) <= 10 ? { by: "epa", region: Number(r[1]) } : null;
 }
+
+/** Very small systems often list an owner's own phone, so the app shows none. */
+export const tooSmall = (people: number) => people <= 500;
+/** The line in place of a phone number. */
+export const noPhone = (people: number) => (tooSmall(people) ? "water_no_phone_small" : "water_no_phone");

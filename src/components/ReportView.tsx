@@ -7,7 +7,7 @@ import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickAc
 import { currentViolations, isPipeList, olderOpen, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
-import { stateInfo, stateName, tribalOverseer } from "@/lib/states";
+import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import { higherPart } from "@/lib/ratings";
 import type { OlderViolation, PartRating, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
@@ -817,6 +817,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <ul className="space-y-5">
               {report.water.map(({ system: s, how, share, places, places_es }, wi) => {
                 const tribal = tribalOverseer(s.pwsid);
+                const office = stateInfo(s.state ?? report.state).waterOffice;
                 const serves = (lang === "es" ? places_es : undefined) ?? places;
                 const lc = s.lead_copper;
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
@@ -897,6 +898,31 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         <a href={`tel:${s.phone}`} className="font-semibold underline">
                           {showPhone(s.phone)}
                         </a>
+                      </p>
+                    )}
+                    {!s.phone && (
+                      <p>
+                        {t(noPhone(s.population))}
+                        {/* A system on tribal land doesn't answer to the state: who to contact comes further down. */}
+                        {!tribal && office && (
+                          <>
+                            {" "}
+                            {t("water_office", { office: office[lang] })}{" "}
+                            <a href={`tel:${office.phone}`} className="font-semibold underline">
+                              {showPhone(office.phone)}
+                            </a>
+                            {office.free && (
+                              <>
+                                {" "}
+                                {t("water_office_free")}{" "}
+                                <a href={`tel:${office.free}`} className="font-semibold underline">
+                                  {showPhone(office.free)}
+                                </a>
+                              </>
+                            )}
+                            .
+                          </>
+                        )}
                       </p>
                     )}
                     {report.grades[s.pwsid] && (

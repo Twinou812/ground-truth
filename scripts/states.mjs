@@ -52,7 +52,10 @@ const states = Object.fromEntries(
     const s = { ...info[d], map: info[d].map ?? mapFor(d) };
     if (!(Number.isFinite(s.map?.rotate) && s.map.parallels?.length === 2)) throw new Error(`content/states/${d}/state.json: map needs rotate and two parallels`);
     if (s.water_lookup && !/^https?:\/\//.test(s.water_lookup)) throw new Error(`content/states/${d}/state.json: water_lookup isn't a web address`);
-    return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null }];
+    const o = s.water_office;
+    if (!o) console.log(`content/states/${d}/state.json: no water_office, so a water system with no phone number has no state office to call in its place`);
+    else if (!/^\d{10}$/.test(o.phone ?? "") || (o.free && !/^\d{10}$/.test(o.free)) || !o.en || !o.es) throw new Error(`content/states/${d}/state.json: water_office needs phone (ten digits), en and es`);
+    return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null, waterOffice: o ?? null }];
   }),
 );
 writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except }));

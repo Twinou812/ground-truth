@@ -17,6 +17,8 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `zip3`: the first three digits of its ZIP codes, as ranges. `content/zip-state.json` holds every state's, and wins; `zips` below wins over both.
 - `zips`: single ZIP codes in this state that its ranges miss.
 - `water_lookup`: the state's page for any water system's test results.
+- `water_office`: the state's drinking water office, for a system with no phone number of its own in the report: `phone` and, if there is one,
+  `free` (toll-free), ten digits each and read on the office's own page, never a person's line. `en` and `es` follow "call" and "llame": "the ...", "al ..." or "a la ...".
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
 - `well_ask`: counties where a well test should also look for `arsenic`, `uranium` or `fluoride`, for a state whose usual test leaves them out. Its `act_well_test` line then has `{also}` where that sentence goes. What nearby tests point to is added by itself.
 - `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
