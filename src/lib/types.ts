@@ -241,6 +241,9 @@ export interface WaterGrade {
 export type StateWords = { en: Record<string, string>; es: Record<string, string> };
 
 /** Something the state's report should say in one section: in some counties or ZIP codes, or everywhere when neither is given. */
+/** Things in well water that the report can tell a person to ask the lab for by name (ask_... in i18n.ts). */
+export type WellAsk = "arsenic" | "uranium" | "fluoride";
+
 export interface StateNote {
   section: "water" | "well" | "nearby" | "home" | "safe" | "climate" | "air" | "moving";
   /** County names, as in the data. */
@@ -264,6 +267,8 @@ export interface StateLocal {
   /** boil, radon, pfas: the state's own pages. */
   links: Record<string, string>;
   notes: StateNote[];
+  /** What a well test should also look for, by county, where the state's usual test leaves it out (act_well_also). */
+  well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
   community_intro: boolean;
   /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts. */
@@ -292,15 +297,20 @@ export interface LocalSiteGroup {
   sites: { name?: string | null; lat: number; lon: number; r?: number; zips?: string[] }[];
 }
 
+/** part_one and part_many say which part of the ZIP code area the number is for. */
+interface LocalFactWords { zero?: string; one: string; many: string; part_one?: string; part_many?: string; note?: string; source: string }
+
 /** A number the state's own records give for each ZIP code area (local-facts.json). */
 export interface LocalFact {
   key: string;
   section: StateNote["section"];
   /** Lines for no, one and more, with {n}. A ZIP code with no row says nothing. */
-  en: { zero?: string; one: string; many: string; note?: string; source: string };
-  es: { zero?: string; one: string; many: string; note?: string; source: string };
+  en: LocalFactWords;
+  es: LocalFactWords;
   url?: string;
   zips: Record<string, number>;
+  /** ZIP codes whose number is only for a part of the area, like the part outside a county nobody has records for. */
+  part?: string[];
 }
 
 export interface StateBundle {

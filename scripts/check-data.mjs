@@ -170,6 +170,7 @@ for (const f of read("local-facts.json")?.facts ?? []) {
   if (!f.key || !SECTIONS.includes(f.section)) problems.push(`${st}/local-facts.json: ${f.key ?? "a fact"} needs a key and a section`);
   for (const l of ["en", "es"]) for (const k of ["one", "many", "source"]) if (!f[l]?.[k]) problems.push(`${st}/local-facts.json: ${f.key} has no ${l} ${k}`);
   if (!Object.keys(f.zips ?? {}).length || Object.keys(f.zips).some((z) => !zips.has(z))) problems.push(`${st}/local-facts.json: ${f.key} has no ZIP codes, or one that isn't in zcta.json`);
+  if (f.part?.length && (!f.en?.part_many || !f.es?.part_many || !f.en?.part_one || !f.es?.part_one || f.part.some((z) => !(z in f.zips)))) problems.push(`${st}/local-facts.json: ${f.key} counts only a part of some ZIP codes, and has no line that says so, or names one without a number`);
 }
 if (read("water-grades.json")) {
   const w = JSON.parse(readFileSync(`content/states/${st}/words.json`, "utf8")).en;

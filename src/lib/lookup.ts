@@ -105,7 +105,7 @@ export interface Report {
   /** The state has a list of old uranium mines, so the report can speak of them even where none is near. */
   hasMines: boolean;
   /** Active oil and gas wells: in the ZIP area, or within a mile of a pin. Null when not known. */
-  oilGas: { wells: number; around: "zip" | "pin" } | null;
+  oilGas: { wells: number; around: "zip" | "pin"; /** Only the part of the ZIP area outside this county, which has no records. */ outside?: string } | null;
   /** Fires of 300 acres or more since 2021 that burned in the ZIP area, or at or within a mile of the pin. */
   fires: Omit<Fire, "rings">[];
   /** Tribal land the pin is on, or that is in the ZIP area, and what kind of area the Census Bureau calls it. */
@@ -115,9 +115,9 @@ export interface Report {
   /** What the state's own report says about this place, by section. */
   notes: StateNote[];
   /** Places on the state's own maps that are close by. */
-  sites: (Omit<LocalSiteGroup, "sites"> & { near: { name?: string | null; miles: number }[]; more: number })[];
+  sites: (Omit<LocalSiteGroup, "sites"> & { near: { name?: string | null; miles: number; /** How many of that name are at that distance. */ n: number }[]; more: number })[];
   /** Numbers from the state's own records for this ZIP code area. */
-  facts: (Omit<LocalFact, "zips"> & { n: number })[];
+  facts: (Omit<LocalFact, "zips" | "part"> & { n: number; partOnly?: boolean })[];
   /** The Navajo Nation chapter the pin is in. */
   chapter: string | null;
 }
@@ -446,18 +446,19 @@ export function buildReport(
     .filter((f) => (place.kind === "pin" ? nearFire(f, place.lat, place.lon, MILES_CLOSE) : zipFires.has(f.id)))
     .map(({ id, name, year, acres }) => ({ id, name, year, acres }))
     .sort((a, b) => b.year - a.year || b.acres - a.acres);
+  const noRecords = !!bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name));
   const oilGas: Report["oilGas"] =
     !bundle.oilGas ||
     bundle.missing.includes("oilgas") ||
     // Most of the place is in a county the state has no records for. A ZIP code area that reaches past the county line
     // still gets the count for its other side, when the file has one.
-    (bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name)) && !(place.kind === "zip" && bundle.oilGas.some((r) => r.zcta === zcta?.zcta && r.wells > 0)))
+    (noRecords && !(place.kind === "zip" && bundle.oilGas.some((r) => r.zcta === zcta?.zcta && r.wells > 0)))
       ? null
       : place.kind === "pin"
         ? opts.oilGasPoints
           ? { wells: countWells(opts.oilGasPoints, place.lat, place.lon, MILES_CLOSE), around: "pin" }
           : null
-        : { wells: bundle.oilGas?.find((r) => r.zcta === zcta?.zcta)?.wells ?? 0, around: "zip" };
+        : { wells: bundle.oilGas?.find((r) => r.zcta === zcta?.zcta)?.wells ?? 0, around: "zip", ...(noRecords ? { outside: zcta?.county_name ?? "" } : {}) };
 
   // The state's own notes, places and numbers for this spot.
   const kindOf = (name: string): LandKind => bundle.lands?.flatMap((l) => l.lands).find((l) => l.name === name)?.kind ?? "land";
@@ -474,9 +475,17 @@ export function buildReport(
       .filter((x) => x.inZip || x.miles <= g.miles)
       .sort((a, b) => a.miles - b.miles)
       .map(({ name, miles }) => ({ name, miles }));
-    return near.length ? [{ ...g, near: near.slice(0, 6), more: Math.max(0, near.length - 6) }] : [];
+    // Two with one name at one distance would read as a line printed twice, so they're one line that says how many.
+    const lines: { name?: string | null; miles: number; n: number }[] = [];
+    for (const x of near) {
+      const same = lines.find((l) => (l.name ?? "") === (x.name ?? "") && l.miles.toFixed(1) === x.miles.toFixed(1));
+      if (same) same.n++;
+      else lines.push({ ...x, n: 1 });
+    }
+    const first = lines.slice(0, 6);
+    return near.length ? [{ ...g, near: first, more: near.length - first.reduce((a, l) => a + l.n, 0) }] : [];
   });
-  const facts = (bundle.facts ?? []).flatMap(({ zips, ...f }) => (zip && typeof zips[zip] === "number" ? [{ ...f, n: zips[zip] }] : []));
+  const facts = (bundle.facts ?? []).flatMap(({ zips, part, ...f }) => (zip && typeof zips[zip] === "number" ? [{ ...f, n: zips[zip], ...(part?.includes(zip) ? { partOnly: true } : {}) }] : []));
 
   return {
     state: bundle.state ?? "",

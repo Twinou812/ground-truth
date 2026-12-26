@@ -92,3 +92,6 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-25 (JOB70): Oklahoma's Osage County line and mine waste
 - 7 ZIP code areas that are mostly in Osage County reach past its line. They now have the Commission's count for the wells on the other side (1,538 wells, 657 of them orphans). Wells inside Osage County are still not counted by anyone, and the report says so.
 - Mine waste areas now carry the ZIP code areas they reach into, so a ZIP code's report lists them however far they are from its middle.
+
+## 2026-12-25 (JOB72): what a well count covers
+- In 7 ZIP code areas that are mostly in Osage County, the well counts cover only the part outside the county. The report now says that first. No number changed.

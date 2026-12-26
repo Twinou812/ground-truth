@@ -18,6 +18,7 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `zips`: single ZIP codes in this state that its ranges miss.
 - `water_lookup`: the state's page for any water system's test results.
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
+- `well_ask`: counties where a well test should also look for `arsenic`, `uranium` or `fluoride`, for a state whose usual test leaves them out. Its `act_well_test` line then has `{also}` where that sentence goes. What nearby tests point to is added by itself.
 - `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
   they are only for some places, `counties` or `zips`, or `not_counties` for everywhere else. `url` adds a link, `link` its words.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.

@@ -217,15 +217,20 @@ def build():
     usgs = {"name": "USGS earthquake catalog (ANSS ComCat)", "url": "https://earthquake.usgs.gov/earthquakes/search/", "pulled": pulled}
     facts = [
         {"key": "orphan_wells", "section": "nearby", "url": WELLS_PAGE,
-         "en": {"one": "The state lists 1 orphan well in this ZIP code area: an old oil or gas well that nobody is left to plug, so it waits for the state to do it.",
+         "en": {"part_one": "This count is only for the part of this ZIP code area outside Osage County: the state lists 1 orphan well there, an old oil or gas well that nobody is left to plug, so it waits for the state to do it.",
+                "part_many": "This count is only for the part of this ZIP code area outside Osage County: the state lists {n} orphan wells there, old oil and gas wells that nobody is left to plug, so they wait for the state to do it.",
+                "one": "The state lists 1 orphan well in this ZIP code area: an old oil or gas well that nobody is left to plug, so it waits for the state to do it.",
                 "many": "The state lists {n} orphan wells in this ZIP code area: old oil and gas wells that nobody is left to plug, so they wait for the state to do it.",
                 "note": "Stay off old well sites. The state says there are more of these wells than its list has.",
                 "source": "Worked out by Ground Truth from the Oklahoma Corporation Commission's well list."},
-         "es": {"one": "El estado tiene en su lista 1 pozo huérfano en la zona de este código postal: un pozo viejo de petróleo o gas que ya no tiene quien lo selle, así que espera a que lo haga el estado.",
+         "es": {"part_one": "Este número es solo para la parte de la zona de este código postal que está fuera del condado de Osage: ahí el estado tiene en su lista 1 pozo huérfano, un pozo viejo de petróleo o gas que ya no tiene quien lo selle, así que espera a que lo haga el estado.",
+                "part_many": "Este número es solo para la parte de la zona de este código postal que está fuera del condado de Osage: ahí el estado tiene en su lista {n} pozos huérfanos, pozos viejos de petróleo y gas que ya no tienen quien los selle, así que esperan a que lo haga el estado.",
+                "one": "El estado tiene en su lista 1 pozo huérfano en la zona de este código postal: un pozo viejo de petróleo o gas que ya no tiene quien lo selle, así que espera a que lo haga el estado.",
                 "many": "El estado tiene en su lista {n} pozos huérfanos en la zona de este código postal: pozos viejos de petróleo y gas que ya no tienen quien los selle, así que esperan a que lo haga el estado.",
                 "note": "No se acerque a los sitios de pozos viejos. El estado dice que hay más de estos pozos que los que tiene en su lista.",
                 "source": "Calculado por Ground Truth con la lista de pozos de la Oklahoma Corporation Commission."},
-         "zips": {z: int(v) for z, v in sorted(orphans.items()) if z in set(known)}},
+         "zips": {z: int(v) for z, v in sorted(orphans.items()) if z in set(known)},
+         "part": sorted(line & set(orphans))},
         {"key": "quakes", "section": "nearby", "url": "https://earthquake.usgs.gov/earthquakes/search/",
          "en": {"zero": "No earthquake of magnitude 3 or more has been centered within 25 miles of the middle of this ZIP code area since 2009.",
                 "one": "1 earthquake of magnitude 3 or more has been centered within 25 miles of the middle of this ZIP code area since 2009.",
@@ -248,16 +253,16 @@ def build():
     # The ZIP code areas each one reaches into, so a ZIP code's report lists them however far they are from its middle.
     hit = gpd.sjoin(g.assign(at=range(len(g)), geometry=g.geometry.make_valid())[["at", "geometry"]], shapes, predicate="intersects").groupby("at")["zcta"].agg(lambda v: sorted(set(v))).to_dict()
     print("mine waste areas by ZIP code area:", dict(sorted(collections.Counter(z for v in hit.values() for z in v).items())))
-    sites = [{"name": f"({n.strip()})" if (n or "").strip() else "", "lat": round(p.y, 4), "lon": round(p.x, 4), "r": round(x, 2), "zips": hit.get(i, [])} for i, (n, p, x) in enumerate(zip(g["Name"], c, r))]
+    sites = [{"name": f", {n.strip()}" if (n or "").strip() else "", "lat": round(p.y, 4), "lon": round(p.x, 4), "r": round(x, 2), "zips": hit.get(i, [])} for i, (n, p, x) in enumerate(zip(g["Name"], c, r))]
     deq = {"name": "Oklahoma DEQ map of Tar Creek mine waste areas, 2012", "url": WASTE_URL, "pulled": pulled}
     save("local-sites.json", {"meta": meta([deq], "139 areas drawn by DEQ from 2012 aerial pictures. Cleanup has taken many away since. Not a test of any yard."), "groups": [{
         "key": "tar_creek_waste", "section": "nearby", "miles": 2, "card": "superfund-sites", "url": "https://oklahoma.gov/deq/divisions/land-protection/cleanup-redevelopment/superfund/tar-creek-superfund-site.html",
         "en": {"title": "Old lead and zinc mine waste (chat) that the state mapped in 2012, within {mi} miles:",
-               "title_zip": "Old lead and zinc mine waste (chat) that the state mapped in 2012, in this ZIP code area or within {mi} miles of its middle:", "item": "{miles} miles away {name}",
+               "title_zip": "Old lead and zinc mine waste (chat) that the state mapped in 2012, in this ZIP code area or within {mi} miles of its middle:", "item": "{miles} miles away{name}",
                "note": "Stay off these piles and don't use chat in your yard. Cleanup has taken many of them away since 2012. This is a map of where the waste was, not a test of your yard.",
                "source": "Mapped by the Oklahoma Department of Environmental Quality."},
         "es": {"title": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, a {mi} millas o menos:",
-               "title_zip": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, en la zona de este código postal o a {mi} millas o menos de su centro:", "item": "a {miles} millas {name}",
+               "title_zip": "Desechos de minas viejas de plomo y zinc (chat) que el estado marcó en un mapa en 2012, en la zona de este código postal o a {mi} millas o menos de su centro:", "item": "a {miles} millas{name}",
                "note": "No se acerque a estas pilas ni use chat en su patio. La limpieza ha quitado muchas desde 2012. Esto es un mapa de dónde estaban los desechos, no un análisis de su patio.",
                "source": "Mapa del Departamento de Calidad Ambiental de Oklahoma (DEQ)."},
         "sites": sites}]})
@@ -328,8 +333,11 @@ def check():
         bad.append(f"points: {len(p['lat'])} in the file, {len(here)} counted again, or they aren't the same places")
     og, facts = {r["zcta"]: r["wells"] for r in load("oil-gas.json")["rows"]}, {x["key"]: x["zips"] for x in load("local-facts.json")["facts"]}
     orph, quake = facts["orphan_wells"], facts["quakes"]
+    part = next(x["part"] for x in load("local-facts.json")["facts"] if x["key"] == "orphan_wells")
     rows = zips()
     osage = {r["zcta"] for r in rows if r["county_name"] == "Osage"}
+    if part != sorted(osage & set(orph)):
+        bad.append(f"orphan wells: the file says that {part} count only a part of the ZIP code area, and it should be {sorted(osage & set(orph))}")
     if not osage or load("oil-gas.json")["meta"].get("unknown_counties") != ["Osage"]:
         bad.append(f"Osage County: {len(osage)} ZIP code areas, or the file doesn't say that nobody counts there")
     z = zcta_outlines().set_index("zcta").geometry

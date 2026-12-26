@@ -7,7 +7,7 @@ import { numberCounty, STATES, stateForZip, stateFromFips, stateName, tribalOver
 import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
-import { isOutage, leadAbove, needsLook, pickActions } from "../src/lib/actions";
+import { isOutage, leadAbove, needsLook, pickActions, wellAsks } from "../src/lib/actions";
 import { currentViolations, isOpen, isPipeList, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
@@ -583,7 +583,7 @@ t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
   // A layer that didn't load is never read as "none".
   assert.equal(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
   // A ZIP code area mostly in a county with no records, that reaches past its line, still gets the count for the other side.
-  assert.deepEqual(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).oilGas, { wells: 250, around: "zip" });
+  assert.deepEqual(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).oilGas, { wells: 250, around: "zip", outside: "San Juan" });
   // A pin goes by the county it's in, not by the ZIP code area's.
   const pts = { lat: [368000], lon: [-1087000] };
   const pinIn = (countyName: string) => buildReport({ ...nm, oilGasUnknown: ["Osage"] }, { kind: "pin", lat: 36.8, lon: -108.7 }, { countyName, oilGasPoints: pts }).oilGas;
@@ -856,11 +856,29 @@ t("a state's notes, map places and own numbers show only where they belong", () 
   const g = { ...b, sites: [{ ...b.sites![0], sites: far }] };
   assert.deepEqual(buildReport(g, zip).sites[0].near.map((x) => x.name), ["in it"]);
   assert.equal(buildReport(g, { kind: "pin", lat: 30.82, lon: -97.6 }).sites.length, 0);
+  // Two with one name at one distance are one line that says how many.
+  const twins = [{ name: "Mill", lat: 30.83, lon: -97.6 }, { name: "Mill", lat: 30.81, lon: -97.6 }, { name: "Mill", lat: 30.84, lon: -97.6 }, { name: "Other", lat: 30.83, lon: -97.6 }];
+  assert.deepEqual(buildReport({ ...b, sites: [{ ...b.sites![0], sites: twins }] }, zip).sites[0].near.map((x) => [x.name, x.n]), [["Mill", 2], ["Other", 1], ["Mill", 1]]);
+  const many = Array.from({ length: 9 }, (_, i) => ({ name: i < 3 ? "" : `n${i}`, lat: 30.83, lon: -97.6 }));
+  const g9 = buildReport({ ...b, sites: [{ ...b.sites![0], sites: many }] }, zip).sites[0];
+  assert.deepEqual([g9.near.length, g9.near[0].n, g9.more], [6, 3, 1]);
+  // A number that covers only a part of the ZIP code area says so.
+  const half = buildReport({ ...b, facts: [{ key: "a", section: "nearby", en: f, es: f, zips: { "76537": 5 }, part: ["76537"] }] }, zip).facts[0];
+  assert.deepEqual([half.n, half.partOnly], [5, true]);
   // A note can add something to do, in the state's own words.
   const act = { en: "Get the free test.", es: "Pida la prueba gratis.", priority: 0 };
   const at = (counties: string[]) => pickActions(buildReport({ ...b, local: { ...b.local!, notes: [{ section: "nearby", counties, en: "x", es: "x", action: act }] } }, zip));
   assert.deepEqual(at(["Williamson"])[0].text, act);
   assert.ok(!at(["Ottawa"]).some((x) => x.text));
+});
+
+t("a well test names what to look for only where nearby tests, the model or the state's file point to it", () => {
+  const r = (x: object) => ({ local: { well_ask: [{ counties: ["Cleveland"], for: ["arsenic", "uranium"] }] }, countyName: "Ottawa", well: null, arsenicModelP: null, ...x }) as unknown as Parameters<typeof wellAsks>[0];
+  assert.deepEqual(wellAsks(r({})), []);
+  assert.deepEqual(wellAsks(r({ countyName: "Cleveland County" })), ["arsenic", "uranium"]);
+  assert.deepEqual(wellAsks(r({ arsenicModelP: 0.3 })), ["arsenic"]);
+  assert.deepEqual(wellAsks(r({ countyName: "Cleveland", well: { fluoride: { share_over: { fluoride_2: 0.5 } } } })), ["arsenic", "uranium", "fluoride"]);
+  assert.deepEqual(wellAsks(r({ well: { nitrate: { share_over: { nitrate_10: 0.5 } } } })), []);
 });
 
 t("a statistical area keeps its kind, so it is never called a reservation", () => {

@@ -2,12 +2,13 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { niceName } from "./names";
 import { leadActionLevel, MIN_HOUSING_UNITS, type Report } from "./lookup";
-import type { PfasResult, WaterLimit, WaterSystem } from "./types";
+import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
 import { currentViolations, isEcoli, isGerms, isPipeList } from "./violations";
 
 export interface Action {
   key: string; // i18n key
   text?: { en: string; es: string }; // a state's own words, in place of the i18n line
+  ask?: WellAsk[]; // what a well test here should also look for, for the {also} of a state's own line
   params?: Record<string, string>;
   card: string | null; // science card id, if we have one
   priority: number; // lower = more urgent
@@ -68,9 +69,9 @@ export function pickActions(r: Report): Action[] {
   const w = r.well;
   const risky = wellRisky(r);
   if (w) {
-    add({ key: risky ? "act_well_test" : "act_default_well", card: pickWellCard(w), priority: risky ? 3 : 8 });
+    add({ key: risky ? "act_well_test" : "act_default_well", card: pickWellCard(w), priority: risky ? 3 : 8, ...(risky ? { ask: wellAsks(r) } : {}) });
   } else if (risky) {
-    add({ key: "act_well_test", card: "arsenic", priority: 3 });
+    add({ key: "act_well_test", card: "arsenic", priority: 3, ask: wellAsks(r) });
   } else if (r.water.length === 0) {
     add({ key: "act_default_well", card: "coliform-and-e-coli", priority: 6 });
   }
@@ -139,6 +140,19 @@ export function leadAbove(s: WaterSystem, today = new Date()) {
   const ppb = s.lead_copper?.lead_90th_ppb;
   if (typeof ppb === "number" && Number.isFinite(ppb)) return ppb > leadActionLevel(today);
   return !!s.lead_copper?.lead_above_action;
+}
+
+/** What to ask a lab for by name here: what nearby tests or the USGS model point to, and what the state's file says about the county. */
+export function wellAsks(r: Report): WellAsk[] {
+  const w = r.well;
+  const plain = (c?: string | null) => (c ?? "").toLowerCase().replace(/\s+county$/, "").trim();
+  const local = (r.local?.well_ask ?? []).filter((x) => x.counties.some((c) => plain(c) === plain(r.countyName))).flatMap((x) => x.for);
+  const found: Record<WellAsk, boolean> = {
+    arsenic: (w?.arsenic?.share_over?.arsenic_10 ?? 0) >= 0.1 || (r.arsenicModelP ?? 0) >= 0.2,
+    uranium: (w?.uranium?.share_over?.uranium_30 ?? 0) >= 0.1,
+    fluoride: (w?.fluoride?.share_over?.fluoride_2 ?? 0) >= 0.2,
+  };
+  return (Object.keys(found) as WellAsk[]).filter((k) => found[k] || local.includes(k));
 }
 
 /** Nearby well tests or the USGS model say a well test is worth it. */

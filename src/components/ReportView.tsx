@@ -392,7 +392,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
         .filter((f) => f.section === section)
         .map((f) => {
           const w = f[lang];
-          const line = f.n === 0 ? w.zero : f.n === 1 ? w.one : w.many;
+          const line = f.n === 0 ? w.zero : f.n === 1 ? ((f.partOnly && w.part_one) || w.one) : ((f.partOnly && w.part_many) || w.many);
           return line ? (
             <div key={f.key} className="space-y-1">
               <p>
@@ -411,7 +411,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
               <p className="font-semibold">{((report.place.kind === "zip" && w.title_zip) || w.title).replace("{mi}", n(g.miles))}</p>
               <ul className="list-disc space-y-2 pl-6">
                 {g.near.map((x, i) => (
-                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}</li>
+                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}{x.n > 1 && t("sites_same", { n: x.n })}</li>
                 ))}
               </ul>
               {g.more > 0 && <p className="text-stone-700">{t("mines_more", { n: g.more })}</p>}
@@ -463,6 +463,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // ZIP lookups measure from the middle of the ZIP area; say so.
   const fromWhere = report.place.kind === "zip" ? t("from_zip_middle") : "";
   const level = leadActionLevel();
+  // "Osage County", and in the middle of a Spanish sentence "condado de Osage".
+  const outsideOf = (county: string) => (lang === "es" ? t("county", { county }).replace(/^Condado/, "condado") : t("county", { county }));
   const noZipData = report.place.kind === "pin" && !report.zcta;
   const nri = (r?: string) => {
     if (!r) return "—";
@@ -644,7 +646,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <ol className="list-decimal pl-6 space-y-3 text-lg leading-relaxed">
               {actions.map((a) => (
                 <li key={a.key}>
-                  {a.text ? a.text[lang] : t(a.key, a.params?.date ? { ...a.params, date: monthYear(a.params.date, lang) } : a.params)}
+                  {a.text
+                    ? a.text[lang]
+                    : t(a.key, {
+                        ...a.params,
+                        ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
+                        also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
+                      })}
                 </li>
               ))}
             </ol>
@@ -1090,7 +1098,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {miss("oilgas") && didntLoad}
         {report.oilGas && (
           <p>
-            {t(`oilgas_${report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE })}{" "}
+            {t(`oilgas_${report.oilGas.outside ? "part" : report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE, county: outsideOf(report.oilGas.outside ?? "") })}{" "}
             <span className="text-stone-700">{t("oilgas_note")}</span>
           </p>
         )}
