@@ -63,6 +63,8 @@ export interface WaterSystem {
     /** Formal enforcement actions (orders, penalties) in the last 5 years. */
     formal_actions_5y?: number | null;
   } | null;
+  /** Only on a system from across a state line (neighbors.json): the state it is in. */
+  state?: string;
 }
 
 /** A water system that told TCEQ it is limiting water use or had an outage. */
@@ -271,7 +273,7 @@ export interface StateLocal {
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
   community_intro: boolean;
-  /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts. */
+  /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts, neighbors. */
   layers: string[];
   /** Science cards with this state's own steps. */
   cards: string[];
@@ -330,6 +332,8 @@ export interface StateBundle {
   /** Counties the state's well list leaves out, so nothing there reads as "no wells". */
   oilGasUnknown?: string[];
   lands?: ZctaLands[];
+  /** Systems of a neighbor state that serve part of a ZIP code area here, and which ones each area has. */
+  neighbors?: { water: WaterSystem[]; zctaWater: ZctaWater[] };
   zctas: Zcta[];
   water: WaterSystem[];
   zctaWater: ZctaWater[];

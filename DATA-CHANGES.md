@@ -95,3 +95,8 @@ Changes made to the published data files after they were built by the pipeline.
 
 ## 2026-12-25 (JOB72): what a well count covers
 - In 7 ZIP code areas that are mostly in Osage County, the well counts cover only the part outside the county. The report now says that first. No number changed.
+
+## 2026-12-25 (JOB73): systems from across a state line
+- 10 ZIP code areas in Texas, Louisiana, New Mexico and Oklahoma also have a water system from a neighbor state. The report names it now, with its state (neighbors.json, made by pipeline-us/neighbors.py from EPA's service map).
+- Oklahoma: 6 more systems are tied to a ZIP code. 58 (16,225 people) are still told by county.
+- Private well tests: each line of the report now gives its own number of wells. Before, one number stood over all of them. No data changed.

@@ -172,6 +172,19 @@ for (const f of read("local-facts.json")?.facts ?? []) {
   if (!Object.keys(f.zips ?? {}).length || Object.keys(f.zips).some((z) => !zips.has(z))) problems.push(`${st}/local-facts.json: ${f.key} has no ZIP codes, or one that isn't in zcta.json`);
   if (f.part?.length && (!f.en?.part_many || !f.es?.part_many || !f.en?.part_one || !f.es?.part_one || f.part.some((z) => !(z in f.zips)))) problems.push(`${st}/local-facts.json: ${f.key} counts only a part of some ZIP codes, and has no line that says so, or names one without a number`);
 }
+// Systems from across a state line: each says which state it's in, and each ZIP code's list finds them.
+const nb = read("neighbors.json");
+if (nb) {
+  const theirs = new Map((nb.systems ?? []).map((r) => [r.pwsid, r]));
+  if (!theirs.size || !nb.zctas?.length) problems.push(`${st}/neighbors.json: no systems or no ZIP codes`);
+  const home = [...theirs.values()].filter((r) => !/^[A-Z]{2}$/.test(r.state ?? "") || r.state === st);
+  if (home.length) problems.push(`${st}/neighbors.json: ${home.length} systems don't name another state (${home.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
+  const lostRows = (nb.zctas ?? []).filter((r) => !zips.has(r.zcta) || !r.systems?.length || r.systems.some((s) => !theirs.has(s.pwsid)));
+  if (lostRows.length) problems.push(`${st}/neighbors.json: ${lostRows.length} ZIP codes aren't in zcta.json, or list a system the file doesn't have (${lostRows.slice(0, 3).map((r) => r.zcta).join(", ")})`);
+  const own = [...theirs.values()].filter((r) => r.phone && r.population <= 500).length;
+  if (own) problems.push(`${st}/neighbors.json: ${own} systems of 500 people or fewer show a phone`);
+  if ([...theirs.values()].some((r) => (r.violations_5y ?? []).some((v) => typeof v.contaminant !== "string"))) problems.push(`${st}/neighbors.json: a violation with no contaminant name`);
+}
 if (read("water-grades.json")) {
   const w = JSON.parse(readFileSync(`content/states/${st}/words.json`, "utf8")).en;
   for (const k of ["who_ldh", "water_grade", "water_grade_score", "water_grade_note"]) if (!w[k]) problems.push(`content/states/${st}/words.json: water-grades.json needs the line ${k}`);

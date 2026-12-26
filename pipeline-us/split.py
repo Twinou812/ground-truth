@@ -186,6 +186,24 @@ def main():
     if lost:
         print(f"  PFAS tests of {len(lost)} systems no state could be found for: {sorted(lost)[:20]}")
 
+    # The ZIP codes each system in EPA's PFAS testing said it serves ("U.S. Postal Service ZIP Code(s) for all areas served by a PWS").
+    o = Out("ucmr_zips.csv", ["PWSID", "ZIP"])
+    with zipfile.ZipFile(ROOT / "pipeline-v4/raw/ucmr5/ucmr5-occurrence-data.zip") as uz:
+        member = next((m for m in uz.namelist() if "zipcode" in m.lower().replace("_", "")), None)
+        if member:
+            f = io.TextIOWrapper(uz.open(member), encoding="latin-1")
+            h = [c.strip().upper().replace("_", "") for c in f.readline().rstrip("\r\n").split("\t")]
+            ip, iz, seen = h.index("PWSID"), h.index("ZIPCODE"), set()
+            for line in f:
+                c = [x.strip().strip('"') for x in line.rstrip("\r\n").split("\t")]
+                q, zz = c[ip], c[iz][:5].zfill(5)
+                if is_active(q) and where(q) and zz.isdigit() and zz != "00000" and (q, zz) not in seen:
+                    seen.add((q, zz))
+                    o.put(where(q), [q, zz])
+        else:
+            print("  CHECK: EPA's PFAS testing file has no list of ZIP codes")
+    o.close()
+
     n = collections.Counter(where(q) or "none" for q in active)
     old = {}
     ref = HERE / "expected_counts.csv"

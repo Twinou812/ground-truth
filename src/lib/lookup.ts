@@ -19,6 +19,7 @@ import type {
   UraniumMine,
   WaterSystem,
   WellCell,
+  WellStat,
   Zcta,
   ZctaHazards,
 } from "./types";
@@ -123,7 +124,7 @@ export interface Report {
 }
 
 /** A system the report only names, with its violations so they can be read there too. */
-export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y">;
+export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "state">;
 
 /** The Census Bureau has areas two or more nations share, named for all of them ("Miami Tribe of Oklahoma and Peoria Tribe
  * of Indians of Oklahoma"). Beside each nation's own area, that says every name twice. Here every nation is named once: an
@@ -213,7 +214,7 @@ function toShow(water: Report["water"], look: (s: WaterSystem) => boolean) {
   return water.filter((w) => fits(w) || look(w.system));
 }
 
-const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y }) => ({ pwsid, name, violations_5y })).sort((a, b) => a.name.localeCompare(b.name));
+const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, state }) => ({ pwsid, name, violations_5y, ...(state ? { state } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
 
 /** Systems that serve people and are in no ZIP area's list, where they could be: this county's, by their number (Texas and
  * Louisiana) or by the county in EPA's record, or on Navajo Nation land when EPA gives none. `nowhere` has the ones no record
@@ -338,6 +339,13 @@ export function buildReport(
   // A map pick and a ZIP lookup in the same ZIP list the same systems: the
   // ZIP's systems, with the one whose mapped area covers the spot first.
   const slivers: WaterSystem[] = [];
+  // Systems from across the state line that serve part of this ZIP area.
+  const across: Report["water"] = (bundle.neighbors?.zctaWater.find((r) => r.zcta === zcta?.zcta)?.systems ?? []).flatMap((s) => {
+    const system = bundle.neighbors?.water.find((w) => w.pwsid === s.pwsid);
+    return system ? [{ system, how: "overlap" as const, share: s.share }] : [];
+  });
+  // One that covers less than a tenth doesn't stand in for a ZIP's own list: with nothing else there, the county's systems are shown too.
+  const edge = across.every((w) => (w.share ?? 0) < 0.1);
   if (zcta) {
     const row = bundle.zctaWater.find((r) => r.zcta === zcta.zcta);
     for (const s of row?.systems ?? []) {
@@ -346,6 +354,7 @@ export function buildReport(
       if (s.match === "community") water.push({ system: sys, how: "community", places: s.places, places_es: s.places_es });
       else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share });
     }
+    if (water.length || !edge) water.push(...across);
     water.sort((a, b) => (b.share ?? 0) - (a.share ?? 0));
     // Systems EPA's map leaves out are matched by community. Where most of the ZIP area is Navajo Nation land,
     // or the pin is on it, they go first: the ones for the pin's own chapter, then the ones serving most people.
@@ -411,9 +420,11 @@ export function buildReport(
     );
     countyList = water.length > 0;
   }
+  if (edge && across.length && !water.some((w) => w.system.state) && !slivers.some((s) => s.state)) water.unshift(...across);
   // Only when the spot is truly in no service area: a spot inside an area whose
   // system we have no record for isn't "likely on a well".
-  const outsideWaterAreas = pinWithAreas && !inAnyArea;
+  // The map holds this state's service areas only, so near a neighbor's system it can't say that the spot is in none.
+  const outsideWaterAreas = pinWithAreas && !inAnyArea && !across.length;
   const waterScope: Report["waterScope"] =
     water.length === 0 ? null : countyList ? "county" : water[0].atSpot ? "spot" : bundle.local?.community_intro !== false && water.some((w) => w.how === "community") ? "community" : outsideWaterAreas ? "zip_near" : "zip";
 
@@ -558,4 +569,14 @@ export function buildReport(
     dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS).slice(0, 6),
     hazards: zcta ? (bundle.hazards.find((h) => h.zcta === zcta.zcta) ?? null) : null,
   };
+}
+
+/**
+ * How many of the wells tested for something were over a level. The files hold the share, rounded to a hundredth, so the count
+ * is exact below 100 wells. From there on it's the share, but for 0, which means none below 200 wells (null: the file doesn't say).
+ */
+export function wellsOver(x: WellStat, level: string): number | { share: number | null } {
+  const share = x.share_over?.[level];
+  if (typeof share !== "number") return { share: null };
+  return x.wells < 100 || (share === 0 && x.wells < 200) ? Math.round(share * x.wells) : { share };
 }

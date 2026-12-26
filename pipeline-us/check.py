@@ -6,7 +6,7 @@ Written apart from the build: csv module only, no pandas, one pass over EPA's ra
 For each state: the list of active community systems; every system's health-based violations of the last five years and how many are still open;
 every lead 90th percentile; every system's formal actions. For the country: every active community system is in exactly one state.
 """
-import collections, csv, datetime as dt, io, json, os, sys, zipfile
+import collections, csv, datetime as dt, io, json, os, re, sys, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -126,7 +126,10 @@ def main(argv):
             bad.append(f"systems in no ZIP area and not in unplaced.csv: {sorted((got.keys() - links) ^ left)[:10]}")
         fails += bool(bad)
         t = sum(p[:2] not in INFO for p in got)
-        print(f"{st} {'FAIL' if bad else 'PASS'}: {len(got):,} systems ({t} tribal), {sum(scope[st].values()):,} people, {sum(n[p] for p in got):,} violations, {sum(opn[p] for p in got):,} open, {sum(p in lead for p in got):,} lead results, {len(left)} in no ZIP area")
+        # A report can only name these for the whole state. In Texas and Louisiana the system's number holds its county, and the app goes by that.
+        numbered = {"TX": r"TX\d{7}$", "LA": r"LA1\d{6}$"}.get(st, r"(?!)")
+        bare = sorted(p for p in left if got[p]["population"] and not got[p].get("counties_served") and not re.match(numbered, p))
+        print(f"{st} {'FAIL' if bad else 'PASS'}: {len(got):,} systems ({t} tribal), {sum(scope[st].values()):,} people, {sum(n[p] for p in got):,} violations, {sum(opn[p] for p in got):,} open, {sum(p in lead for p in got):,} lead results, {len(left)} in no ZIP area ({sum(got[p]['population'] for p in left):,} people; {len(bare)} of them with no county to name them in: {', '.join(bare[:12]) or 'none'})")
         for x in bad[:20]:
             print("    " + x)
     print("EVERY STATE PASSES" if not fails else f"{fails} STATES FAIL")

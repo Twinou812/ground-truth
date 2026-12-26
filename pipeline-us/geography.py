@@ -26,8 +26,22 @@ def zctas():
         raise SystemExit(f"{ST}: the Census ZIP area file has none in this state, so there is nothing to build on")
     ov = gpd.overlay(zc, cty[["GEOID", "NAME", "STATEFP", "geometry"]], how="intersection", keep_geom_type=True)
     ov["a"] = ov.area
-    best = ov.sort_values("a").groupby("zcta").tail(1).set_index("zcta")
+    # A ZIP area where most people live across the line from most of its land goes to the people's state (zip_state.py). The live states' own builds go by land.
+    mv = SPLIT / "zip-moves.json"
+    moved_to = {q: v for q, v in json.loads(mv.read_text()).items() if q in set(ov.zcta)} if mv.exists() else {}
+    home = [q not in moved_to or BY_FIPS.get(f) == moved_to[q]["to"] for q, f in zip(ov.zcta, ov.STATEFP)]
+    best = ov[home].sort_values("a").groupby("zcta").tail(1).set_index("zcta")
     keep = best[best.STATEFP == ST_FIPS].index
+    # Every county with the ZIP areas that cover some of it, for by_town.py. one: the ZIP area that is as good as the whole county (some of Puerto Rico's
+    # municipios, small Virginia cities). A system that serves such a county is in that ZIP area.
+    cz, size = {}, zc.set_index("zcta").area
+    whole = cty[cty.STATEFP == ST_FIPS].set_index("GEOID")
+    for g_, d in ov[ov.STATEFP == ST_FIPS].groupby("GEOID"):
+        by = d.groupby("zcta").a.sum().sort_values(ascending=False)
+        zs = [q for q in by.index if q in keep and (by[q] >= .02 * size[q] or by[q] >= .02 * by.sum())]
+        full = by.iloc[0] >= .97 * by.sum() and by.sum() >= .5 * whole.geometry[g_].area
+        cz[g_] = {"name": whole.NAME[g_], "zips": zs, "one": zs[0] if zs and full and zs[0] == by.index[0] else None}
+    (WORK / "county_zips.json").write_text(json.dumps(cz))
     dropped = sorted(set(zc.zcta) - set(keep))
     # ZIP areas that touch the state but belong to a neighbor, for the water systems that reach across the line (water.py)
     nb = zc[zc.zcta.isin(dropped)].copy()
@@ -50,7 +64,9 @@ def zctas():
         rows.append({"zcta": q, "lat": r(g.INTPTLAT, 5) if g is not None else None, "lon": r(g.INTPTLONG, 5) if g is not None else None,
                      "county_fips": b.GEOID, "county": b.NAME, "land_sq_mi": r(g.ALAND_SQMI, 2) if g is not None else None})
         pt = shapely.Point(rows[-1]["lon"], rows[-1]["lat"]) if g is not None else None
-        if pt is None or not ins[q].contains(pt):
+        if q in moved_to:                        # the Census point is on the empty side
+            rows[-1].update(lat=moved_to[q]["lat"], lon=moved_to[q]["lon"])
+        elif pt is None or not ins[q].contains(pt):
             i = ins[q].representative_point()
             moved.append(q)
             rows[-1].update(lat=r(i.y, 5), lon=r(i.x, 5))
@@ -59,7 +75,7 @@ def zctas():
              [source_entry(gz_row, "Census 2026 Gazetteer, ZCTA national file"), source_entry(zc_row, "Census 2020 cartographic boundary ZCTAs (500k)"),
               source_entry(co_row, "Census 2024 cartographic boundary counties (500k)")],
              ["A ZCTA is the Census Bureau's area approximation of a USPS ZIP code; some ZIPs (PO boxes, single buildings) have no ZCTA.",
-              f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county.",
+              f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county." + (f" Where most of a ZCTA's people live across the state line from most of its land, it goes to their state: {', '.join(sorted(q for q in moved_to if q in keep)) or 'none here'}." if moved_to else ""),
               *(["Connecticut's eight counties are used, not the planning regions that replaced them in Census files in 2022."] if ST == "CT" else []),
               f"lat/lon is the Census internal point (INTPTLAT/INTPTLONG), not a centroid of homes; where that point is missing or falls outside the outline ({', '.join(moved) or 'none'}), a point inside it is used.",
               f"{len(dropped)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(dropped)}"], count=len(rows))
@@ -112,10 +128,32 @@ def towns():
         srcs.append((row, f"U.S. Census Bureau Gazetteer Files (county subdivisions, {ST_NAME})"))
     rows.sort(key=lambda t: t["name"])
     (WORK / "town_ids.json").write_text(json.dumps([[t["id"], t["name"]] for t in rows]))
+    # Towns whose own outline is as good as all in one ZIP area: a system that serves one of them is there, however big the town is (by_town.py)
+    pl = gpd.read_file(f"zip://{raw('cb_2024_us_place_500k')[0]}")
+    pl = pl[pl.STATEFP == ST_FIPS][["GEOID", "geometry"]].to_crs(ALBERS)
+    pl["geometry"] = pl.make_valid()
+    pl["parea"] = pl.area
+    hit = gpd.overlay(pl, gpd.read_file(WORK / "zcta_st.gpkg"), how="intersection", keep_geom_type=True) if len(pl) else pl
+    one = {}
+    if len(hit):
+        hit["share"] = hit.area / hit.parea
+        top = hit.sort_values("share").groupby("GEOID").tail(1)
+        one = {x.GEOID: x.zcta for x in top.itertuples() if x.share >= 0.9}
+    (WORK / "town_one_zip.json").write_text(json.dumps(one))
     out = {"meta": {"built": BUILT, "sources": [{"name": n, "url": s["page_url"], "pulled": s["date_pulled"]} for s, n in srcs]},
            "rows": [{k: v for k, v in t.items() if k != "id"} for t in rows]}
     (SITE / "towns.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"  {n0} places and {len(rows) - n0} towns or townships that aren't places")
+    print(f"  {n0} places and {len(rows) - n0} towns or townships that aren't places; {len(one)} places are all in one ZIP area")
+
+
+def barrios():
+    """Puerto Rico's barrios: the parts of a municipio that its smaller water systems are named after. Only for placing systems; the site doesn't list them."""
+    p, _ = raw("2026_Gaz_cousubs_national.zip")
+    g = zread(p, [n for n in zipfile.ZipFile(p).namelist() if n.endswith(".txt")][0], sep="|", dtype=str)
+    g.columns = g.columns.str.strip()
+    rows = [{"name": m.group(1), "county": x.GEOID[:5], "lat": float(x.INTPTLAT), "lon": float(x.INTPTLONG)} for x in g[g.USPS == ST].itertuples() if (m := re.match(r"(.+) barrio$", x.NAME.strip()))]
+    (WORK / "barrios.json").write_text(json.dumps(rows))
+    print(f"  {len(rows)} barrios" + ("" if rows else ". CHECK: the Census file has none"))
 
 
 def county_file():
@@ -148,6 +186,8 @@ def county_file():
 
 def main():
     zctas(); towns(); county_file()
+    if ST == "PR":
+        barrios()
 
 
 if __name__ == "__main__":

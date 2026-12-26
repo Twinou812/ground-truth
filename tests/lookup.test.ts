@@ -1,7 +1,7 @@
 // Run: npx jiti tests/lookup.test.ts  (uses the made-up sample data)
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { buildReport, countWells, leadActionLevel, milesBetween, withoutRepeats, zipsInCounty } from "../src/lib/lookup";
+import { buildReport, countWells, leadActionLevel, milesBetween, wellsOver, withoutRepeats, zipsInCounty } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { numberCounty, STATES, stateForZip, stateFromFips, stateName, tribalOverseer } from "../src/lib/states";
 import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
@@ -570,6 +570,20 @@ t("uranium in nearby wells and an old mine close by lead to actions", () => {
   assert.equal(pickActions(rep).find((a) => a.key === "act_well_test")?.card, "uranium");
 });
 
+t("each well test line has its own number of wells", () => {
+  const w = (wells: number, share?: number) => ({ wells, samples: wells, median: null, newest_year: 2003, share_over: (share === undefined ? {} : { a: share }) as Record<string, number> });
+  assert.equal(wellsOver(w(9, 0.11), "a"), 1);
+  assert.equal(wellsOver(w(9, 0), "a"), 0);
+  // Exact for every count below 100, though the files round the share.
+  for (let n = 1; n < 100; n++) for (let k = 0; k <= n; k++) assert.equal(wellsOver(w(n, Math.round((k / n) * 100) / 100), "a"), k, `${k} of ${n}`);
+  assert.deepEqual(wellsOver(w(120, 0.12), "a"), { share: 0.12 });
+  assert.equal(wellsOver(w(125, 0), "a"), 0);
+  assert.deepEqual(wellsOver(w(250, 0), "a"), { share: 0 });
+  // A level the file doesn't have is never told as "none".
+  assert.deepEqual(wellsOver(w(9), "a"), { share: null });
+  for (const l of ["en", "es"] as const) for (const k of ["arsenic", "uranium", "fluoride", "nitrate", "sulfate"]) assert.match(translate(l, `well_${k}`, { wells: 9, n: 1, n2: 2 }), /9 (nearby wells|pozos cercanos): 1 /);
+});
+
 t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
   const zip = buildReport(nm, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 });
   assert.deepEqual(zip.oilGas, { wells: 250, around: "zip" });
@@ -879,6 +893,45 @@ t("a well test names what to look for only where nearby tests, the model or the 
   assert.deepEqual(wellAsks(r({ arsenicModelP: 0.3 })), ["arsenic"]);
   assert.deepEqual(wellAsks(r({ countyName: "Cleveland", well: { fluoride: { share_over: { fluoride_2: 0.5 } } } })), ["arsenic", "uranium", "fluoride"]);
   assert.deepEqual(wellAsks(r({ well: { nitrate: { share_over: { nitrate_10: 0.5 } } } })), []);
+});
+
+t("a system from across the state line is named with its state, and a touch at the edge doesn't replace the county's own", () => {
+  const zip = { kind: "zip" as const, zip: "76537", lat: 30.82, lon: -97.6 };
+  const them = (share: number): StateBundle["neighbors"] => ({
+    water: [{ pwsid: "WY5600020", name: "EVANSTON, CITY OF", population: 11727, source: "surface", state: "WY", violations_5y: [{ contaminant: "Total trihalomethanes", begin: "2024-01-01", end: "open", returned_to_compliance: false }] }],
+    zctaWater: [{ zcta: "76537", systems: [{ pwsid: "WY5600020", share, match: "overlap" }] }],
+  });
+  const has = (r: ReturnType<typeof buildReport>) => r.water.find((w) => w.system.pwsid === "WY5600020");
+  const own = buildReport(bundle, zip).water.map((w) => w.system.pwsid);
+  // Beside the ZIP's own systems, which all stay.
+  const beside = buildReport({ ...bundle, state: "TX", neighbors: them(0.2) }, zip);
+  assert.equal(has(beside)?.system.state, "WY");
+  assert.ok(own.every((p) => beside.water.some((w) => w.system.pwsid === p)));
+  assert.equal(beside.unplaced.some((x) => x.pwsid === "WY5600020"), false);
+  // On the edge of the ZIP and clean, it's named with its state; with something open it's shown in full.
+  const clean = them(0.002)!;
+  clean.water[0].violations_5y = [];
+  assert.deepEqual(buildReport({ ...bundle, neighbors: clean }, zip).waterOthers.filter((x) => x.state).map((x) => [x.pwsid, x.state]), []);
+  clean.water[0].name = "EVANSTON RWD";
+  assert.deepEqual(buildReport({ ...bundle, neighbors: clean }, zip).waterOthers.filter((x) => x.state).map((x) => [x.pwsid, x.state]), [["WY5600020", "WY"]]);
+  assert.ok(has(buildReport({ ...bundle, neighbors: them(0.002) }, zip)));
+  // A ZIP with no system of its own: the neighbor's is the list, but when it only touches the edge the county's stay too.
+  const bare = bundle.zctaWater.filter((r) => r.zcta !== "76537");
+  assert.deepEqual(buildReport({ ...bundle, zctaWater: bare, neighbors: them(0.3) }, zip).water.map((w) => w.system.pwsid), ["WY5600020"]);
+  const county = buildReport({ ...bundle, zctaWater: bare }, zip);
+  const edge = buildReport({ ...bundle, zctaWater: bare, neighbors: them(0.08) }, zip);
+  assert.ok(has(edge));
+  assert.equal(edge.water[0].system.pwsid, "WY5600020");
+  assert.equal(edge.water.length, county.water.length + 1);
+  // The advice doesn't take it for the person's own system.
+  const alone = buildReport({ ...bundle, state: "TX", zctaWater: bare, neighbors: them(0.3) }, zip);
+  assert.ok(pickActions(alone).some((a) => a.key.startsWith("act_water") && a.key.endsWith("_if")));
+  // A pin there isn't called outside every service area: the map has this state's areas only.
+  const none = { type: "FeatureCollection" as const, features: [] };
+  const pin = { kind: "pin" as const, lat: 30.82, lon: -97.6 };
+  assert.equal(buildReport(bundle, pin, { boundaries: none }).outsideWaterAreas, true);
+  assert.equal(buildReport({ ...bundle, neighbors: them(0.08) }, pin, { boundaries: none }).outsideWaterAreas, false);
+  for (const lang of ["en", "es"] as const) assert.doesNotMatch(translate(lang, "water_across", { other: "Wyoming" }, "UT"), /[{}]/);
 });
 
 t("a statistical area keeps its kind, so it is never called a reservation", () => {

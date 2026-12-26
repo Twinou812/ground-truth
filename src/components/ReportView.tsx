@@ -4,8 +4,8 @@ import { niceName } from "@/lib/names";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct } from "@/lib/i18n";
-import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, type NamedSystem, type Report } from "@/lib/lookup";
-import { stateInfo, tribalOverseer } from "@/lib/states";
+import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
+import { stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import type { WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
@@ -286,8 +286,9 @@ function SectionMenu({
 /** The names of systems a report doesn't show in full. The ones with violations come first, with what's on record; a long
  * list of the rest folds, with a box to find the name on a water bill. */
 function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines: (x: NamedSystem) => VioLine[]; since: string | null; newest: string | null }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [find, setFind] = useState("");
+  const named = (x: NamedSystem) => `${niceName(x.name)}${x.state ? ` (${stateName(x.state, lang)})` : ""}`;
   const withV = list.filter((x) => x.violations_5y.length > 0);
   const clean = list.filter((x) => x.violations_5y.length === 0);
   const long = list.length > LONG_LIST;
@@ -298,7 +299,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
   const bare = (
     <ul className="list-disc space-y-2 pl-6">
       {rest.map((x) => (
-        <li key={x.pwsid}>{niceName(x.name)}</li>
+        <li key={x.pwsid}>{named(x)}</li>
       ))}
     </ul>
   );
@@ -324,7 +325,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
           <ul className="list-disc space-y-2 pl-6">
             {flagged.map((x) => (
               <li key={x.pwsid}>
-                {niceName(x.name)}
+                {named(x)}
                 <div className="pb-2">
                   <ViolationList lines={lines(x)} max={3} />
                 </div>
@@ -684,7 +685,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   : report.waterScope === "zip_near"
                   ? t("water_intro_near", { zip: report.zcta?.zcta ?? "" })
                   : report.waterScope === "county"
-                    ? t("water_intro_county", { county: report.countyName ?? "" })
+                    ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : "water_intro_county", { county: report.countyName ?? "" })
                     : t("water_intro_zip")}
             </p>
             <ul className="space-y-5">
@@ -737,6 +738,22 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <p className="text-stone-700">
                         {serves?.length ? t(tribal && places_es?.length ? "water_community" : "water_community_town", { places: serves.join(", "), id: s.pwsid }) : t("water_community_land")}
                         {!tribal && !!serves?.length && report.water.some((o) => o.system !== s && o.system.name.toUpperCase().includes(serves[0].toUpperCase())) && <> {t("water_community_same", { place: serves[0] })}</>}
+                      </p>
+                    )}
+                    {s.state && (
+                      <p>
+                        {t("water_across", { other: stateName(s.state, lang) })}
+                        {!tribal && !stateInfo(s.state).waterLookup && <> {t("water_yearly")}</>}
+                      </p>
+                    )}
+                    {s.state && !tribal && stateInfo(s.state).waterLookup && (
+                      <p>
+                        {t("water_tests_before")}{" "}
+                        <a href={stateInfo(s.state).waterLookup!} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                          {t("water_tests_link_other", { other: stateName(s.state, lang) })}
+                          {newTab}
+                        </a>{" "}
+                        {t("water_tests_after", { id: s.pwsid })}
                       </p>
                     )}
                     {s.boundary_type === "modeled" && <p className="text-stone-700">{t("water_modeled")}</p>}
@@ -930,7 +947,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             )}
           </>
         )}
-        {(miss("grades") || miss("lands")) && didntLoad}
+        {(miss("grades") || miss("lands") || miss("neighbors")) && didntLoad}
         <StateParts report={report} section="water" />
         <div className="space-y-1">
           {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
@@ -967,53 +984,43 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <>
             {(() => {
               const w = report.well!;
-              const wells = Math.max(w.arsenic?.wells ?? 0, w.fluoride?.wells ?? 0, w.nitrate?.wells ?? 0, w.sulfate?.wells ?? 0, w.uranium?.wells ?? 0);
-              const year = Math.max(
-                w.arsenic?.newest_year ?? 0,
-                w.fluoride?.newest_year ?? 0,
-                w.nitrate?.newest_year ?? 0,
-                w.sulfate?.newest_year ?? 0,
-                w.uranium?.newest_year ?? 0,
-              );
+              const tests = [w.arsenic, w.uranium, w.fluoride, w.nitrate, w.sulfate].filter((x) => !!x);
+              const year = Math.max(0, ...tests.map((x) => x.newest_year ?? 0));
+              // Each test has its own number of wells, and sometimes a much older newest sample. Both are said on its line.
+              const line = (key: string, x: (typeof tests)[number] | null | undefined, over: string, over2?: string) => {
+                if (!x) return null;
+                const n = (k: string) => {
+                  const c = wellsOver(x, k);
+                  return c === 0 ? t("well_none_over") : typeof c === "number" ? c : pct(c.share);
+                };
+                return (
+                  <li>
+                    {t(key, { wells: x.wells, n: n(over), ...(over2 ? { n2: n(over2) } : {}) })}
+                    {x.newest_year && x.newest_year < year - 5 ? ` ${t("well_own_year", { year: x.newest_year })}` : ""}
+                    {key === "well_uranium" && (x.share_over?.uranium_30 ?? 0) > 0 && (
+                      <>
+                        {" "}
+                        {t("well_uranium_where")}
+                        {report.nearestMill && <> {t("well_uranium_mill", { name: report.nearestMill.name, miles: Math.max(1, Math.round(report.nearestMill.miles)) })}</>}
+                      </>
+                    )}
+                  </li>
+                );
+              };
               return (
                 <>
-                  <p className="text-stone-700">{t("well_wells", { n: wells, year: year || "—" })}</p>
-                  {year > 0 && new Date().getFullYear() - year > 15 && <p className="text-stone-700">{t("well_old", { year })}</p>}
+                  <p className="text-stone-700">{t("well_wells", { n: Math.max(0, ...tests.map((x) => x.wells)), year: year || "—" })}</p>
+                  {year > 0 && new Date().getFullYear() - year > 15 && <p className="text-stone-700">{t("well_old")}</p>}
+                  <ul className="list-disc pl-6 space-y-2">
+                    {line("well_arsenic", w.arsenic, "arsenic_10")}
+                    {line("well_uranium", w.uranium, "uranium_30")}
+                    {line("well_fluoride", w.fluoride, "fluoride_2", "fluoride_4")}
+                    {line("well_nitrate", w.nitrate, "nitrate_10")}
+                    {line("well_sulfate", w.sulfate, "sulfate_250", "sulfate_500")}
+                  </ul>
                 </>
               );
             })()}
-            <ul className="list-disc pl-6 space-y-2">
-              {report.well.arsenic && <li>{t("well_arsenic", { share: pct(report.well.arsenic.share_over?.arsenic_10) })}</li>}
-              {report.well.uranium && (
-                <li>
-                  {t("well_uranium", { n: Math.round((report.well.uranium.share_over?.uranium_30 ?? 0) * report.well.uranium.wells), wells: report.well.uranium.wells })}
-                  {(report.well.uranium.share_over?.uranium_30 ?? 0) > 0 && (
-                    <>
-                      {" "}
-                      {t("well_uranium_where")}
-                      {report.nearestMill && <> {t("well_uranium_mill", { name: report.nearestMill.name, miles: Math.max(1, Math.round(report.nearestMill.miles)) })}</>}
-                    </>
-                  )}
-                </li>
-              )}
-              {report.well.fluoride && (
-                <li>
-                  {t("well_fluoride", {
-                    share2: pct(report.well.fluoride.share_over?.fluoride_2),
-                    share4: pct(report.well.fluoride.share_over?.fluoride_4),
-                  })}
-                </li>
-              )}
-              {report.well.nitrate && <li>{t("well_nitrate", { share: pct(report.well.nitrate.share_over?.nitrate_10) })}</li>}
-              {report.well.sulfate && (
-                <li>
-                  {t("well_sulfate", {
-                    share: pct(report.well.sulfate.share_over?.sulfate_250),
-                    share500: pct(report.well.sulfate.share_over?.sulfate_500),
-                  })}
-                </li>
-              )}
-            </ul>
             {report.well.aquifers.length > 0 && <p className="text-stone-700">{t("well_aquifer", { aquifers: report.well.aquifers.join(", ") })}</p>}
           </>
         )}

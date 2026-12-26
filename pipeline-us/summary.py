@@ -21,7 +21,7 @@ def main(argv):
     done = [s for s in ORDER + LIVE if (out(s) / "site" / "zcta-water.json").exists() and (ROOT / "data/work/US" / s / "build.log").exists() and "BUILT " + s in (ROOT / "data/work/US" / s / "build.log").read_text()]
     sts = argv or done
     RES.mkdir(exist_ok=True)
-    S, H, sizes = [], [], []
+    S, H, sizes, far, how = [], [], [], [], collections.defaultdict(lambda: [0, 0])
     for st in [s for s in sts if s in done]:
         d, w = out(st) / "site", ROOT / "data/work/US" / st
         load = lambda n: json.loads((d / n).read_text(encoding="utf-8"))
@@ -35,6 +35,11 @@ def main(argv):
             nm = list(csv.DictReader(f))
         for n in ("unplaced", "names-to-check"):
             shutil.copy(out(st) / f"{n}.csv", RES / f"{n}-{st}.csv")
+        name_of = {r["pwsid"]: r["name"] for r in rows}
+        far += [{"state": st, "name": name_of.get(x["pwsid"], ""), **x} for x in work("far_maps.json") or []]
+        for x in work("placed_by_town.json") or []:
+            how[x[5]][0] += 1
+            how[x[5]][1] += x[2]
         raw = gz = 0
         for p in sorted(d.glob("*.json")):
             b = p.read_bytes()
@@ -60,7 +65,9 @@ def main(argv):
 - Names to check: {len(nm)}. Size: {raw / 1e6:.1f} MB, {gz / 1e6:.2f} MB sent""")
         h = []
         if un:
-            h.append(f"{len(un)} of {len(rows):,} water systems ({sum(int(u['people']) for u in un):,} people) can't be tied to a ZIP code from EPA's records" + (f", {len(tu)} of them on tribal land" if tu else "") + ". They are named, not hidden.")
+            h.append(f"{len(un)} of {len(rows):,} water systems ({sum(int(u['people']) for u in un):,} people) can't be tied to a ZIP code from EPA's records" + (f", {len(tu)} of them on tribal land" if tu else "") + ". They are named in their county, not hidden.")
+        if len(nomap) == len(rows):
+            h.append("EPA's service map has no water system here.")
         if nz - len(zwz):
             h.append(f"{nz - len(zwz):,} of {nz:,} ZIP code areas have no community water system on EPA's map. Most homes there likely use wells or haul water, or their system is one of those not on the map.")
         if st not in LOWER48:
@@ -92,6 +99,11 @@ def main(argv):
         H.append(f"## {st} {INFO[st]['name']}\n" + "\n".join("- " + x for x in h))
     (RES / "SUMMARY.md").write_text("\n\n".join(S) + "\n", encoding="utf-8")
     (RES / "CANT-SHOW.md").write_text("# What each state can't show, from the shared build\nWritten by pipeline-us/summary.py from the built files.\n\n" + "\n\n".join(H) + "\n", encoding="utf-8")
+    far.sort(key=lambda x: (x["used"], -x["people"]))
+    with open(RES / "far-maps.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["state", "pwsid", "name", "people", "km", "county", "drawn_by", "zips_it_gave_epa", "used"])
+        w.writeheader()
+        w.writerows(far)
     with open(RES / "sizes.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["state", "file", "bytes", "gzip_bytes"])
@@ -131,6 +143,11 @@ def main(argv):
     print(f"\nSizes, {len({s[0] for s in sizes})} states: {sum(s[2] for s in sizes) / 1e6:.0f} MB, {sum(s[3] for s in sizes) / 1e6:.1f} MB sent compressed; " + ", ".join(f"{n} {b / 1e6:.1f}/{g / 1e6:.1f}" for n, (b, g) in sorted(tot.items(), key=lambda x: -x[1][0])))
     print(f"ZIP areas in one state each: {len(of):,}; in two: {twice[:10]}; first three digits shared by two states: {sum(len(c) > 1 for c in by3.values())}, {len(exc)} ZIP codes listed one by one")
     print(border)
+    print("Placed without a map: " + "; ".join(f"by {k}: {n:,} systems, {q:,} people" for k, (n, q) in sorted(how.items(), key=lambda x: -x[1][1])))
+    off = [x for x in far if x["used"] == "no" and x["drawn_by"] != "EPA's model"]
+    print(f"Maps more than 8 km from EPA's county (far-maps.csv): {len(far)}; not used: {sum(x['used'] == 'no' for x in far)}, of them drawn by a state or utility: {len(off)}")
+    for x in off:
+        print(f"  {x['state']} {x['pwsid']} {x['name']}: {x['people']:,} people, {x['km']} km from {x['county']}")
     print("not built yet:", " ".join(s for s in ORDER if s not in done) or "none")
 
 

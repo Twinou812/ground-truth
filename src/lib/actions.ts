@@ -25,7 +25,7 @@ export function pickActions(r: Report): Action[] {
   // With more than one system listed, the person is on only one, so name it.
   // "If your water bill says ..." whenever we can't be sure which system is theirs.
   // A map pick is never certain either: service-area maps are rough at the edges.
-  const many = r.water.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county";
+  const many = r.water.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county" || r.water.some((w) => w.system.state);
   for (const { system: raw } of r.water) {
     // Names read in ordinary case in the actions too.
     const system = { ...raw, name: niceName(raw.name) };

@@ -5,7 +5,9 @@ Scope: active (PWS_ACTIVITY_CODE == 'A') community water systems (PWS_TYPE_CODE 
 state's letters, and systems on tribal land, which EPA numbers another way.
 Systems EPA's service map leaves out are tied to ZIP areas by the state's table (lands.py) or by their town (by_town.py). The rest are listed, never dropped.
 """
+from collections import defaultdict
 import pandas as pd, geopandas as gpd
+import by_town
 from common import *
 
 TODAY = pd.Timestamp(BUILT)
@@ -13,6 +15,9 @@ FIVE_Y = TODAY - pd.DateOffset(years=5)
 SOURCE = {"GW": "Groundwater", "SW": "Surface water", "GWP": "Purchased groundwater",
           "SWP": "Purchased surface water", "GU": "Groundwater under influence of surface water",
           "GUP": "Purchased groundwater under influence of surface water"}
+# Violations EPA calls health-based that aren't about anything found in water. pipeline/rule_names.py gives them to files already built.
+NOT_WATER = {("5200", "2E"): "Pipe list, late or not made public (not a lead test)",
+             ("0400", "12"): "Operator license rule (about staffing, not a water test)"}
 # plain-English names for contaminant codes that are acronyms or rule names in EPA's reference table
 PLAIN = {"2950": "Total trihalomethanes (disinfection byproduct)", "2456": "Haloacetic acids (disinfection byproduct)",
          "5200": "Lead and copper (rule requirements)", "5000": "Lead and copper (rule requirements)",
@@ -20,7 +25,7 @@ PLAIN = {"2950": "Total trihalomethanes (disinfection byproduct)", "2456": "Halo
          "8000": "Coliform bacteria (total coliform rule)", "3100": "Coliform bacteria", "3014": "E. coli bacteria",
          "0800": "Surface water treatment (Long Term 2 rule)", "0300": "Surface water treatment (interim enhanced rule)",
          "0200": "Surface water treatment", "0700": "Groundwater rule (treatment/source problems)",
-         "0400": "Filter backwash rule", "0999": "Chlorine (disinfectant)", "1040": "Nitrate", "1041": "Nitrite",
+         "0400": "Disinfection byproducts rule (treatment)", "0999": "Chlorine (disinfectant)", "1040": "Nitrate", "1041": "Nitrite",
          "1038": "Nitrate + nitrite"}
 ISSUE = {"arsenic": {"1005"}, "fluoride": {"1025"}, "nitrate": {"1040", "1041", "1038"}}
 D = "%m/%d/%Y"
@@ -47,7 +52,7 @@ def main():
         # can tell it apart from coliform treatment-technique violations (2A-2D).
         if row.CONTAMINANT_CODE == "8000" and row.VIOLATION_CODE == "1A":
             return "E. coli bacteria (total coliform rule)"
-        return plain(row.CONTAMINANT_CODE)
+        return NOT_WATER.get((row.CONTAMINANT_CODE, row.VIOLATION_CODE)) or plain(row.CONTAMINANT_CODE)
 
     pws = rd("pws.csv")
     pws = pws[(pws.PWS_TYPE_CODE == "CWS") & (pws.PWS_ACTIVITY_CODE == "A")].copy()
@@ -147,25 +152,49 @@ def main():
     if out_of_state:
         print(f"  map not used: {len(out_of_state)} areas drawn outside {ST_NAME}: {out_of_state[:20]}")
     # And an area can be drawn in the wrong county: EPA's computer model put Franklin Parish's Turkey Creek system on the village of Turkey Creek, 124 km
-    # away. A modeled area more than 8 km from every county EPA's own record gives isn't used. A map a state or utility drew, and a system that serves
-    # nobody directly (a wholesaler's plant or well field can be in another county), are only listed.
+    # away. A modeled area more than 8 km from every county EPA's own record gives isn't used. Nor is one from a state or utility that is more than 25 km
+    # away: Mississippi's map has Calhoun City, in Calhoun County, 219 km south, at a place called Calhoun. The ZIP codes a system gave EPA decide where
+    # there are any. A system that serves nobody directly (a wholesaler's plant or well field can be in another county) is only listed.
     cty, _ = counties()
     here = {}
     for x in cty[cty.STATEFP == ST_FIPS].itertuples():
         here.setdefault(county_key(x.NAME), []).append(x.geometry)
     people = dict(zip(pws.PWSID, pws.POPULATION_SERVED_COUNT.astype(float)))
-    far_off, far_kept = [], []
+    far_off, far_kept, far_rows = [], [], []
     is_model = lambda v_: isinstance(v_, str) and bool(v_.strip())
     ba0["model"] = ba0.Model_Method.map(is_model) if "Model_Method" in ba0 else False
+    told = defaultdict(set)              # the ZIP codes a system in EPA's PFAS testing said it serves
+    with open(split_csv("ucmr_zips.csv"), encoding="utf-8", newline="") as f:
+        for r_ in csv.DictReader(f):
+            told[r_["PWSID"]].add(r_["ZIP"])
+    zg = gpd.read_file(WORK / "zcta_st.gpkg").set_index("zcta").geometry
+    # EPA's county can be the wrong one, too: it puts Nunam Iqua, Alaska, in the next census area. A map a state or utility drew at the one town
+    # EPA's record says the system serves stays. (Not the town in its name: Mississippi's map puts Magnolia Water Association at another Magnolia.)
+    spots = defaultdict(list)
+    for t in json.loads((SITE / "towns.json").read_text(encoding="utf-8"))["rows"]:
+        spots[by_town.key(t["name"])].append((t["lon"], t["lat"]))
+    serves = {p: {by_town.served(c)[0] for c in g} for p, g in geo.dropna(subset=["CITY_SERVED"]).groupby("PWSID").CITY_SERVED}
+    mr = HERE / "places" / f"map_right-{ST}.csv"        # maps a person found to be right though EPA's county says otherwise
+    sure = {r_["pwsid"] for r_ in csv.DictReader(open(mr, encoding="utf-8"))} if mr.exists() else set()
+
+    def at_its_town(p, g):
+        one = [spots[k][0] for k in serves.get(p, ()) if len(spots.get(k, ())) == 1]
+        return bool(one) and gpd.GeoSeries(gpd.points_from_xy(*zip(*one)), crs=WGS84).to_crs(ALBERS).distance(g).min() < 10000
+
     check = ba0[~ba0.PWSID.isin(set(off_land) | set(out_of_state)) & ~ba0.PWSID.map(is_tribal)].copy()
     check["km"] = [min((g.distance(h) for c in said_counties.get(p, []) for k in county_keys(c, here) for h in here[k]), default=0) / 1000 for p, g in zip(check.PWSID, check.geometry)]
     for x in check.sort_values("km").drop_duplicates("PWSID").sort_values("PWSID").itertuples():      # a system drawn in two pieces goes by the nearer one
         said, km = said_counties.get(x.PWSID, []), x.km
         if km > 8:
-            use = not x.model or not people.get(x.PWSID)
+            mine = [zg[q] for q in told[x.PWSID] if q in zg.index]
+            fits = any(x.geometry.distance(g) < 1000 for g in mine) if mine else None
+            use = not people.get(x.PWSID) or (fits if fits is not None else not x.model and (km <= 25 or at_its_town(x.PWSID, x.geometry))) or x.PWSID in sure
             (far_kept if use else far_off).append(x.PWSID)
+            far_rows.append({"pwsid": x.PWSID, "people": int(people.get(x.PWSID) or 0), "km": round(km), "county": "; ".join(said), "drawn_by": "EPA's model" if x.model else "a state or utility",
+                             "zips_it_gave_epa": "" if fits is None else "where it is drawn" if fits else "somewhere else", "used": "yes" if use else "no"})
             c = gpd.GeoSeries([x.geometry.representative_point()], crs=ALBERS).to_crs(WGS84).iloc[0]
-            print(f"  {'map kept, look at it' if use else 'map not used'}: {x.PWSID}, {people.get(x.PWSID, 0):.0f} people, drawn near {c.y:.3f}, {c.x:.3f}, {km:.0f} km from {', '.join(said)} (EPA's record); {'EPA model' if x.model else 'a state or utility map'}")
+            print(f"  {'map kept, look at it' if use else 'map not used'}: {x.PWSID}, {people.get(x.PWSID, 0):.0f} people, drawn near {c.y:.3f}, {c.x:.3f}, {km:.0f} km from {', '.join(said)} (EPA's record); {'EPA model' if x.model else 'a state or utility map'}" + ("" if fits is None else f"; the ZIP codes it gave EPA are {'there' if fits else 'somewhere else'}"))
+    (WORK / "far_maps.json").write_text(json.dumps(far_rows))
     mw = HERE / "places" / f"map_wrong-{ST}.csv"       # areas a person found to be in the wrong place, though they pass the checks above
     by_hand = sorted({r_["pwsid"] for r_ in csv.DictReader(open(mw, encoding="utf-8"))} & set(b.PWSID)) if mw.exists() else []
     if by_hand:
@@ -229,6 +258,7 @@ def main():
         "violations_5y: health-based violations whose noncompliance began on or after " + FIVE_Y.strftime("%Y-%m-%d") + "; one entry per violation, i.e. per (PWSID, VIOLATION_ID): EPA reuses violation IDs between systems, and the raw file repeats a violation once per enforcement action.",
         "end = 'open' when EPA status is Unaddressed or Addressed (not yet returned to compliance); otherwise the noncompliance period end date.",
         "Coliform rule (contaminant 8000): violation code 1A (E. coli maximum contaminant level) is named 'E. coli bacteria (total coliform rule)'; treatment-technique codes 2A-2D stay 'Coliform bacteria (total coliform rule)'.",
+        "Lead and Copper Rule Revisions (contaminant 5200): violation code 2E is the list of pipes due October 16, 2024, late or not made public, and has its own name. It is not a lead test.",
         "has_arsenic/fluoride/nitrate_issue = at least one of those health-based violations in the 5-year window (nitrate includes nitrite and nitrate+nitrite). Not based on raw sample results.",
         "lead_copper: latest ended monitoring period's 90th-percentile value. EPA reports lead in mg/L; converted to ppb (x1000). Action levels 15 ppb lead, 1.3 mg/L copper.",
         f"Copper: {cu_note} {future} LCR rows with future period end dates were ignored.",
@@ -267,9 +297,9 @@ def main():
                 here[z_].add(pid)
     # systems the service map leaves out, tied to ZIP areas by the communities EPA's record names (lands.py)
     comm = json.loads((WORK / "community_links.json").read_text())
-    n_comm = 0
+    n_comm, on_map = 0, set(ov.PWSID)
     for pid, e in comm.items():
-        if pid not in ids or pid in btype:        # not active, or EPA has added a map for it: the map wins
+        if pid not in ids or pid in on_map or (pid in btype and ST in ("TX", "LA", "NM")):        # not active, or EPA has added a map for it: the map wins, unless it lies in a neighbor's ZIP areas
             continue
         for z_ in e["zctas"]:
             if z_ in zset and pid not in {x["pwsid"] for x in out.get(z_, [])}:

@@ -5,6 +5,8 @@ usage: GT_STATE=XX python -I pipeline-us/by_town.py [--names-only]        (build
 The rules are pipeline/add_by_town.py's. A match needs a town (the one in the system's own name, else EPA's CITY_SERVED), exactly one town of that
 name, and the system's county. When only CITY_SERVED names the town it has to be small (at most 2 ZIP areas centered within 5 miles, at most 20,000
 people), because in a city the middle of town says little about where a small system is. Everything else is listed, nothing is guessed.
+Before that, a system in EPA's PFAS testing goes to the ZIP codes it told EPA it serves (those that touch its county). After it: a county that is all one ZIP
+area places its systems, and in Puerto Rico so does a barrio of the system's name. A system left over is named in its county (counties_served).
 unplaced.csv holds every system no ZIP area lists, with all EPA says about where it is, and for tribal ones what the Census files suggest.
 """
 import collections, re, sys, unicodedata
@@ -29,6 +31,15 @@ def key(s):
     s = re.sub(r"[^A-Z0-9 ]", "", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().upper().replace("&", " ").replace("-", " "))
     s = re.sub(r"\bSAINT\b", "ST", re.sub(r"\bFORT\b", "FT", s))
     return " ".join(s.split())
+
+
+COUNTY_END = re.compile(r" (County|Parish|Municipio|Borough|Census Area|Municipality)$")
+
+
+def served(c):
+    """A town in EPA's record: (its key, 'T', 'V', 'C' or ''). New York's say which kind: 'BETHEL (T)' is the town, 'AKRON (V)' the village."""
+    m = re.match(r"(.*?)\s*\(\s*([TVC])\s*\)\s*$", c.upper())
+    return (key(m.group(1)), m.group(2)) if m else (key(c), "")
 
 
 TOWN_NOW = {"AK": {"BARROW": "UTQIAGVIK", "LITTLE DIOMEDE": "DIOMEDE"}}.get(ST, {})      # EPA's name -> the Census Bureau's
@@ -101,15 +112,25 @@ def big_places():
     return big
 
 
-def put_counties(site, text, ws, left, county, zc):
+def big_townships():
+    """Towns and townships of more than 20,000 people: more ground than one ZIP area, even where a small village has the same name."""
+    p, _ = raw_or_none("sub-est2025.csv")
+    if not p:
+        return set()
+    with open(p, encoding="latin-1", newline="") as f:
+        return {key(re.sub(r" (town|township|charter township)$", "", r_["NAME"])) for r_ in csv.DictReader(f) if r_["STATE"] == ST_FIPS and r_["SUMLEV"] == "061" and int(r_["POPESTIMATE2025"]) > 20000}
+
+
+def put_counties(site, text, ws, left, county, zc, near):
     """A system nothing places keeps the county EPA's record gives it, so a report names it in that county and not in the whole state."""
     if dump(ws) != text:
         sys.exit("add_by_town: water-systems.json isn't written the way the pipeline writes it. The counties were not written.")
     shown = {county_key(r["county_name"]): r["county_name"] for r in zc["rows"]}
+    shown.update(near)
     todo = {x[0] for x in left}
     for r in ws["rows"]:
         r.pop("counties_served", None)
-        cs = sorted(shown[k] for k in county.get(r["pwsid"], ()) if k in shown)
+        cs = sorted({shown[k] for k in county.get(r["pwsid"], ()) if k in shown})
         if r["pwsid"] in todo and cs:
             r["counties_served"] = cs
     note = " counties_served: only for a system in no ZIP area's list, the county EPA's record gives."
@@ -129,7 +150,19 @@ def main(names_only=False):
     city, county, said = (collections.defaultdict(set) for _ in range(3))
     known = {county_key(r.get("county_name")) for r in zc["rows"]}
     big = set() if names_only else big_places()
+    big_t = set() if names_only else big_townships()
+    told, touch, one_zip, near = collections.defaultdict(set), collections.defaultdict(set), {}, {}
+    main_county = {r["zcta"]: r.get("county_name") for r in zc["rows"]}
     if not names_only:
+        cz = json.loads((WORK / "county_zips.json").read_text())
+        for x in cz.values():
+            k = county_key(x["name"])
+            touch[k] |= set(x["zips"])
+            if x["one"]:
+                one_zip[k] = (re.sub(COUNTY_END, "", x["name"]), x["one"])
+            if k not in known and x["zips"]:        # no ZIP area is mostly in it, so a report names its systems in the county that has most of its main ZIP area
+                near[k] = main_county[x["zips"][0]]
+        known |= set(near)
         with open(split_csv("geo.csv"), encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
                 if r["PWSID"] in todo:
@@ -138,6 +171,13 @@ def main(names_only=False):
                     if r["COUNTY_SERVED"].strip():
                         said[r["PWSID"]].add(r["COUNTY_SERVED"].strip())
                         county[r["PWSID"]] |= county_keys(r["COUNTY_SERVED"], known)
+        for p, cs in city.items():                  # Virginia's cities are counties of their own, and EPA's record then names only the city
+            if not said[p]:
+                county[p] = {k for c in cs if c.upper().endswith(" CITY") for k in county_keys(c, known)}
+        with open(split_csv("ucmr_zips.csv"), encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r["PWSID"] in todo:
+                    told[r["PWSID"]].add(r["ZIP"])
     fips = {str(r.get("county_fips")): county_key(r.get("county_name")) for r in zc["rows"]}
     for p in todo:
         if number_county(p) in fips:
@@ -147,7 +187,21 @@ def main(names_only=False):
     towns = collections.defaultdict(list)
     for t in tw["rows"]:
         towns[key(t["name"])].append(t)
+    tight = collections.defaultdict(list)           # EPA has 'LACROSSE' and 'LACYGNE', the Census Bureau 'La Crosse' and 'La Cygne'
+    for k, ts in towns.items():
+        tight[k.replace(" ", "")] += ts
+    town_zip = {}
+    if not names_only:                              # town_ids.json has the towns in the order of towns.json
+        ids, one = json.loads((WORK / "town_ids.json").read_text()), json.loads((WORK / "town_one_zip.json").read_text())
+        assert [n for _, n in ids] == [t["name"] for t in tw["rows"]], "town_ids.json and towns.json differ"
+        town_zip = {id(t): one[i] for (i, _), t in zip(ids, tw["rows"]) if i in one}
     zip_at = {}
+    squash = lambda n: re.sub(r"(.)\1", r"\1", key(n))       # EPA has 'COTTO LAUREL', the Census Bureau 'Coto Laurel'
+    barrio = collections.defaultdict(list)
+    if not names_only and ST == "PR":
+        for b in json.loads((WORK / "barrios.json").read_text()):
+            if b["county"] in cz:
+                barrio[squash(b["name"])].append({**b, "in": county_key(cz[b["county"]]["name"]), "muni": re.sub(COUNTY_END, "", cz[b["county"]]["name"])})
 
     def zip_of(t):
         k = (t["lon"], t["lat"])
@@ -155,13 +209,18 @@ def main(names_only=False):
             zip_at[k] = next((q for q, rings in shapes if q in cname and inside(t["lon"], t["lat"], rings)), None)
         return zip_at[k]
 
-    def crowded(t):
-        if key(t["name"]) in big:
+    def crowded(t, kind=""):
+        if key(t["name"]) in (big_t if kind == "T" else big):
             return True
         c = math.cos(math.radians(t["lat"]))
         return sum(math.hypot((r["lon"] - t["lon"]) * 69.17 * c, (r["lat"] - t["lat"]) * 69) <= 5 for r in zc["rows"] if r.get("lat") is not None) > 2
 
+    table = HERE / "places" / f"{ST}.csv"            # a person looked at these and found no place: kind none
+    by_hand = {} if names_only or not table.exists() else {x["pwsid"]: x["basis"] for x in csv.DictReader(open(table, encoding="utf-8")) if x["kind"] == "none"}
+
     def place(p, r):
+        if p in by_hand:
+            return None, by_hand[p]
         if re.match(r"\d{9}$|NN", p):
             return None, "on tribal land: placed only from the state's table"
         if not r["population"]:
@@ -169,36 +228,60 @@ def main(names_only=False):
         cs = county[p]
         sure = re.search(rf"\b({KIND_OF}) OF\b", r["name"].upper())
         why = "no town in its name" + ("" if names_only else " or EPA's record")
-        for how, names in (("name", [town_in_name(r["name"])]), ("record", sorted({key(c) for c in city[p]}))):
-            for n in names:
-                hits = [(t, zip_of(t)) for t in towns.get(TOWN_NOW.get(n, n), [])]
-                hits = [(t, q) for t, q in hits if q and (cname[q] in cs if cs else sure and how == "name")]
+        for how, names in (("name", [(town_in_name(r["name"]), "")]), ("record", sorted({served(c) for c in city[p]}))):
+            for n, kind in names:
+                if how == "record" and not towns.get(TOWN_NOW.get(n, n)) and n.endswith(" CITY") and towns.get(n[:-5]):
+                    n = n[:-5]                      # 'PORTSMOUTH CITY'
+                hits = [(t, zip_of(t)) for t in towns.get(TOWN_NOW.get(n, n)) or (tight.get(n.replace(" ", ""), []) if not names_only and len(n) > 5 else [])]
+                hits = [(t, q) for t, q in hits if q and (cname[q] in cs or any(k in near and q in touch[k] for k in cs) if cs else sure or how == "record")]
+                if len(hits) > 1 and kind:           # a town and a village can have one name
+                    hits = [(t, q) for t, q in hits if (t.get("kind") in ("town", "township")) == (kind == "T")] or hits
                 if len(hits) > 1:
                     why = f"{len(hits)} towns named {n}"
-                elif hits and how == "record" and crowded(hits[0][0]):
+                elif hits and how == "record" and kind != "T" and town_zip.get(id(hits[0][0])) == hits[0][1]:
+                    return (hits[0][0]["name"], [hits[0][1]], "record, a town all in one ZIP area"), None
+                elif hits and how == "record" and crowded(hits[0][0], kind):
                     why = f"EPA's record says only {hits[0][0]['name']}, which is too big or has too many ZIP codes for its middle to say where this is"
                 elif hits:
-                    return (hits[0][0]["name"], hits[0][1], how), None
+                    return (hits[0][0]["name"], [hits[0][1]], how), None
                 elif n and how == "record":
                     why = f"EPA's record says {n}, which isn't one town in {', '.join(sorted(said[p])) or 'the state'}"
+        if len(cs) == 1 and next(iter(cs)) in one_zip:
+            n, q = one_zip[next(iter(cs))]
+            return (n, [q], "county is one ZIP area"), None
+        for n in [r["name"]] + sorted(city[p]):     # Puerto Rico
+            hits = [b for b in barrio.get(squash(re.sub(r"^(BO\.?|BARRIO)\s+", "", n.upper())), ()) if b["in"] in cs]
+            q = zip_of(hits[0]) if len(hits) == 1 else None
+            if q:
+                return (f"{hits[0]['name']}, {hits[0]['muni']}", [q], "barrio"), None
         return None, why
+
+    def told_epa(p, r):
+        """The ZIP codes the system itself gave EPA, when they are ZIP areas of the county EPA's record names. A post office's own ZIP code has no area."""
+        zs = sorted(q for q in told[p] if q in cname and (not county[p] or any(q in touch[k] for k in county[p])))
+        return (", ".join(zs), zs, "ZIP codes it gave EPA") if zs and r["population"] else None
 
     byzip = {r["zcta"]: r for r in zw["rows"]}
     old = {q: dump(r) for q, r in byzip.items()}
     placed, left = [], []
     for p, r in sorted(todo.items()):
-        hit, why = place(p, r)
+        hit, why = (told_epa(p, r), None) if told_epa(p, r) else place(p, r)
         (placed if hit else left).append((p, r["name"], r["population"], *(hit or (why,))))
-        if hit:
-            row = byzip.get(hit[1])
+        for q in hit[1] if hit else ():
+            row = byzip.get(q)
             if row is None:
-                row = byzip[hit[1]] = {"zcta": hit[1], "systems": []}
+                row = byzip[q] = {"zcta": q, "systems": []}
                 zw["rows"].append(row)
-            row["systems"].append({"pwsid": p, "match": "community", "places": [hit[0]]})
+            by_zip = hit[2] == "ZIP codes it gave EPA"
+            row["systems"].append({"pwsid": p, "match": "community", "places": ["ZIP code " + q if by_zip else hit[0]], **({"places_es": ["la zona del código postal " + q]} if by_zip else {})})
     print(f"add_by_town {st}: {len(todo)} systems were in no ZIP area; {len(placed)} placed by town ({sum(x[2] for x in placed):,} people), {len(left)} not placed ({sum(x[2] for x in left):,} people)")
+    for how in sorted({x[5] for x in placed}):
+        print(f"  placed by {how}: {sum(x[5] == how for x in placed)} systems, {sum(x[2] for x in placed if x[5] == how):,} people")
     (WORK / "placed_by_town.json").write_text(dump(placed))
     if not names_only:
-        put_counties(site, text["water-systems.json"], ws, left, county, zc)
+        put_counties(site, text["water-systems.json"], ws, left, county, zc, near)
+        bare = [r["pwsid"] for r in ws["rows"] if r["pwsid"] in {x[0] for x in left} and not r.get("counties_served") and r["population"]]
+        print(f"  not placed and with no county to name them in: {len(bare)}", [(p, "; ".join(sorted(said[p])) or "none in EPA's record") for p in bare[:40]])
     list_unplaced(left, todo, ws)
     if not placed:
         return

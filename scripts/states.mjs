@@ -70,7 +70,7 @@ fills.get("water_community_town").add("id");
 fills.get("act_well_test").add("also");
 /** Words a state can add that no other state has. */
 const ONLY = new Set(["air_radiation", "well_hauled", "pfas_state", "pfas_state_link", "who_ldh", "water_grade", "water_grade_score", "water_grade_note"]);
-const LAYERS = { fires: "fires.json", oilgas: "oil-gas.json", lands: "lands.json", grades: "water-grades.json", sites: "local-sites.json", facts: "local-facts.json", oilgas_points: "oil-gas-points.json", land_shapes: "lands-shapes.json" };
+const LAYERS = { fires: "fires.json", oilgas: "oil-gas.json", lands: "lands.json", grades: "water-grades.json", sites: "local-sites.json", facts: "local-facts.json", oilgas_points: "oil-gas-points.json", land_shapes: "lands-shapes.json", neighbors: "neighbors.json" };
 const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving"];
 const both = (o, where) => {
   for (const l of ["en", "es"]) if (!o?.[l]) throw new Error(`${where}: needs both en and es`);

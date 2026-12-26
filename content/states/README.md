@@ -31,9 +31,10 @@ should say what they are ("Fairbanks North Star Borough", "Baltimore city"), and
 
 ## Data only some states have
 The app looks for these in `public/data/XX/` and says nothing about them when they aren't there:
-`fires.json`, `lands.json`, `lands-shapes.json`, `oil-gas.json`, `oil-gas-points.json`, `water-grades.json`, and two that any
-state can use for its own map or records (shapes in `src/lib/types.ts`):
+`fires.json`, `lands.json`, `lands-shapes.json`, `oil-gas.json`, `oil-gas-points.json`, `water-grades.json`, and three that any
+state can use (shapes in `src/lib/types.ts`):
 - `local-sites.json`: places on a state's map, listed when they're close, like mine waste piles.
+- `neighbors.json`: water systems from across the state line that serve part of a ZIP code here (made by `pipeline-us/neighbors.py`).
 - `local-facts.json`: a number for each ZIP code from the state's records, like old wells left open.
 
 `oil-gas.json` can name counties the state keeps no records for in `meta.unknown_counties`; the report then says nothing there

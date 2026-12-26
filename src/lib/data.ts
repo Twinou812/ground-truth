@@ -120,13 +120,14 @@ async function fetchState(state: string): Promise<StateBundle> {
   const local = await localWait;
   const has = (layer: string) => !!local?.layers.includes(layer);
   const layer = <T,>(name: string, file: string, fallback: T) => (has(name) ? getLayer<T>(`${base}/${file}`, name, missing, fallback) : Promise.resolve(undefined));
-  const [grades, fires, oilGas, lands, sites, facts] = await Promise.all([
+  const [grades, fires, oilGas, lands, sites, facts, neighbors] = await Promise.all([
     layer<Rows<WaterGrade>>("grades", "water-grades.json", empty),
     layer<{ meta?: Meta; fires: Fire[]; rows: { zcta: string; fires: number[] }[] }>("fires", "fires.json", { fires: [], rows: [] }),
     layer<Rows<{ zcta: string; wells: number }>>("oilgas", "oil-gas.json", empty),
     layer<Rows<ZctaLands>>("lands", "lands.json", empty),
     layer<{ meta?: Meta; groups?: LocalSiteGroup[] }>("sites", "local-sites.json", {}),
     layer<{ meta?: Meta; facts?: LocalFact[] }>("facts", "local-facts.json", {}),
+    layer<{ systems?: WaterSystem[]; zctas?: ZctaWater[]; pfas?: PfasResult[] }>("neighbors", "neighbors.json", {}),
   ]);
   const meta: Record<string, Meta> = {
     zcta: zcta.meta ?? {},
@@ -150,7 +151,7 @@ async function fetchState(state: string): Promise<StateBundle> {
   const zctas = list<Zcta>(zcta.rows)
     .filter(hasPlace)
     .map((z) => ({ ...z, zcta: String(z.zcta).padStart(5, "0") }));
-  const waterRows = list<WaterSystem>(water.rows).map((w) => ({
+  const tidyWater = (rows: unknown) => list<WaterSystem>(rows).map((w) => ({
     ...w,
     population: num(w.population) ?? 0,
     // Only digits and a leading + survive, so a phone can only ever dial.
@@ -163,7 +164,9 @@ async function fetchState(state: string): Promise<StateBundle> {
       .filter((v) => v && typeof v.begin === "string")
       .map((v) => (typeof v.contaminant === "string" ? v : { ...v, contaminant: String(v.contaminant ?? "—") })),
   }));
-  const zw = list<ZctaWater>(zctaWater.rows).map((r) => ({ ...r, zcta: String(r.zcta).padStart(5, "0"), systems: list<ZctaWater["systems"][number]>(r.systems) }));
+  const waterRows = tidyWater(water.rows);
+  const tidyZips = (rows: unknown) => list<ZctaWater>(rows).map((r) => ({ ...r, zcta: String(r.zcta).padStart(5, "0"), systems: list<ZctaWater["systems"][number]>(r.systems) }));
+  const zw = tidyZips(zctaWater.rows);
   const wellRows = list<WellCell>(wells.rows)
     .filter(hasPlace)
     .map((c) => ({ ...c, aquifers: list<string>(c.aquifers) }));
@@ -202,7 +205,8 @@ async function fetchState(state: string): Promise<StateBundle> {
     dataCenters: list<DataCenter>(facilities.data_centers).filter(hasPlace),
     hazards: hz,
     limits: list<WaterLimit>(limits.rows).filter((l) => typeof l?.pwsid === "string" && typeof l?.reported === "string"),
-    pfas: list<PfasResult>(pfas.rows)
+    neighbors: neighbors && { water: tidyWater(neighbors.systems).filter((w) => typeof w.state === "string" && w.state !== state), zctaWater: tidyZips(neighbors.zctas) },
+    pfas: [...list<PfasResult>(pfas.rows), ...list<PfasResult>(neighbors?.pfas)]
       .filter((r) => typeof r?.pwsid === "string")
       .map((r) => ({ ...r, samples: num(r.samples) ?? 0, pfoa_max_ppt: num(r.pfoa_max_ppt), pfos_max_ppt: num(r.pfos_max_ppt), any_found: r.any_found === true })),
     flood: list<FloodClaims>(flood.rows)
