@@ -9,7 +9,7 @@ By land alone, 82930 (Evanston, Wyoming) opens Utah's report and 42223 (Fort Cam
   from tracts and land. It was fine for big ZIP areas and ran high for small ones: a tract's people live near its towns and roads, and the end at the
   state line is the empty end. Errol, New Hampshire (431 people) got 1,561, and before that five empty ZIP areas changed state on 0.3 people.
 - With fewer than 50 people in all, a ZIP area stays with its land.
-Nothing ever moves to a state that isn't the mail's. A move that touches a state in the app (Texas, Louisiana, New Mexico, Oklahoma) waits, and is
+Nothing ever moves to a state that isn't the mail's. A move that touches a state in the app (HELD below) waits, and is
 printed first, until its ZIP code is in places/zip_go.csv: line_zips.py then changes the live files.
 Writes data/work/US/_split/zip-moves.json (geography.py reads it) and us-results/zip-by-people.csv, every ZIP area with land in two states.
 """
@@ -24,7 +24,7 @@ CRS = "EPSG:5070"
 STRONG = 2 / 3          # so many of the people have to live there for a ZIP area to stay in a state its mail doesn't go to
 LAND = 0.05
 GO = HERE / "places" / "zip_go.csv"      # ZIP areas of a live state whose move goes on: zcta, day, why
-HELD = {*LIVE, "OK"}     # states whose files are in the app
+HELD = {*LIVE, "OK", "AK", "AZ"}      # states whose files are in the app: a ZIP area moves in or out of them only with a row in zip_go.csv
 FEWEST = 50             # people in the whole ZIP area
 
 

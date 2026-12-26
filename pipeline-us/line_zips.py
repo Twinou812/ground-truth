@@ -5,7 +5,8 @@ usage: .venv/bin/python -I pipeline-us/line_zips.py NM release/public/data/NM --
 
 A live state's files hold corrections made after they were built, so they are changed in place and only where the ZIP area is:
 - out: its rows and its outline go. A system whose only ZIP area it was takes the rebuilt state's word: other ZIP areas, or its county.
-- in: its rows and its outline come from us-compare/<state>/site.
+- in: its rows and its outline come from us-compare/<state>/site, with only the fields the live rows have.
+- neighbors.json: a ZIP area takes its systems from across the line with it. When the state has none left, the file goes.
 Then every other row, outline and system is compared with how it was. Without --write nothing is written; a problem stops it before anything is.
 """
 import argparse, copy, json, os
@@ -16,7 +17,22 @@ from shapely.geometry import MultiPolygon, Point, Polygon
 HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get("GT_ROOT") or HERE.parent)
 ROWS = ("zcta.json", "zcta-water.json", "zcta-hazards.json", "flood-claims.json", "lands.json", "fires.json", "oil-gas.json")
+OWN = {"systems.places", "systems.places_es", "systems.chapters", "systems.share"}      # fields the app knows, though a state may have none yet
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
+def fields(o, pre=""):
+    """Every field in these rows, with the ones inside them: {'nri', 'nri.wildfire', ...}."""
+    if isinstance(o, list):
+        return {f for x in o for f in fields(x, pre)}
+    return {f for k, v in o.items() for f in {pre + k} | fields(v, pre + k + ".")} if isinstance(o, dict) else set()
+
+
+def fit(o, known, pre=""):
+    """The row without the fields no live row has: Texas's live rows have no wildfire, and one ZIP code alone shouldn't."""
+    if isinstance(o, list):
+        return [fit(x, known, pre) for x in o]
+    return {k: fit(v, known, pre + k + ".") for k, v in o.items() if pre + k in known} if isinstance(o, dict) else o
 
 
 def flat(a):
@@ -127,7 +143,14 @@ def main():
             continue
         rows = [r for r in now[n]["rows"] if r["zcta"] not in a.out]
         order = [r["zcta"] for r in rows] == sorted(r["zcta"] for r in rows)
-        rows += [has(n, q, new) for q in a.into if n in new and n != "fires.json" and has(n, q, new)]
+        for q in a.into:
+            r = has(n, q, new) if n in new and n != "fires.json" else None
+            if r:
+                known = fields(rows) | (OWN if n == "zcta-water.json" else set())
+                rows.append(fit(r, known))
+                gone = sorted(fields(r) - known)
+                if gone:
+                    print(f"{n}: {q} without {', '.join(gone)}: no live row has that")
         now[n]["rows"] = sorted(rows, key=lambda r: r["zcta"]) if order else rows
     fire = new.get("fires.json")
     for q in a.into:                    # fires go by number, and the numbers differ from build to build
@@ -184,14 +207,28 @@ def main():
     if "bbox" in topo:
         topo["bbox"] = box_of(topo)
 
-    if "neighbors.json" in now:
-        nb, all_ = now["neighbors.json"], load(ROOT / "us-results" / "neighbors" / f"{a.state}.json")
-        nb["zctas"] = sorted([r for r in nb["zctas"] if r["zcta"] not in a.out] + [r for r in all_["zctas"] if r["zcta"] in a.into], key=lambda r: r["zcta"])
+    # Systems from across the line. neighbors.py writes no file for a state that has none any more (Dell City's was New Mexico's only one), and an app
+    # folder with an empty neighbors.json doesn't pass check-data: then the live file goes too, and the app doesn't ask for it.
+    lists = ROOT / "us-results" / "neighbors"
+    assert any(lists.glob("[A-Z][A-Z].json")), f"{lists} is empty: did neighbors.py run?"
+    mine = lists / f"{a.state}.json"
+    all_ = load(mine) if mine.exists() else {"meta": {}, "systems": [], "zctas": [], "pfas": []}
+    into = [r for r in all_["zctas"] if r["zcta"] in a.into]
+    gone = False
+    if "neighbors.json" in now or into:
+        nb = now.setdefault("neighbors.json", {"meta": all_["meta"], "systems": [], "zctas": [], "pfas": []})
+        stay = [r for r in nb["zctas"] if r["zcta"] not in a.out]
+        assert mine.exists() or not stay, f"neighbors.py has no list for {a.state}, but the live file still needs one for {', '.join(r['zcta'] for r in stay)}: did it run after build.py?"
+        nb["zctas"] = sorted(stay + into, key=lambda r: r["zcta"])
         need = {s["pwsid"] for r in nb["zctas"] for s in r["systems"]}
         for k in ("systems", "pfas"):
             have = {r["pwsid"]: r for r in all_[k]} | {r["pwsid"]: r for r in nb[k]}
             nb[k] = [have[p] for p in sorted(need) if p in have]
         assert {r["pwsid"] for r in nb["systems"]} == need, "neighbors.json lacks a system"
+        x, y = ({r["zcta"]: dump(r) for r in d} for d in (old.get("neighbors.json", {"zctas": []})["zctas"], nb["zctas"]))
+        assert all(x.get(q) == y.get(q) for q in (x.keys() | y.keys()) - {*a.out, *a.into}), "neighbors.json: another ZIP area changed too"
+        gone = not nb["zctas"]
+        print(f"neighbors.json: {len(x)} ZIP areas with a system from across the line before, {len(y)} now" + (": the file goes" if gone else ": a new file" if "neighbors.json" not in old else ""))
 
     # The test: nothing else changed.
     moved = {*a.out, *a.into}
@@ -212,11 +249,14 @@ def main():
     tied = {p for _, p in links(now)}
     assert all(y[p].get("counties_served") or p in tied for p in d), d
     print(f"water-systems.json: {len(y):,} systems, only counties_served differs, for: {', '.join(d) or 'none'}")
-    done = [n for n in names if dump(now[n]) != text[n]]
+    done = [n for n in now if n not in text or dump(now[n]) != text[n]]
     if a.write:
         for n in done:
-            (a.folder / n).write_text(dump(now[n]), encoding="utf-8")
-    print(("Written: " if a.write else "Nothing written (no --write). Would change: ") + ", ".join(done))
+            if n == "neighbors.json" and gone:
+                (a.folder / n).unlink()
+            else:
+                (a.folder / n).write_text(dump(now[n]), encoding="utf-8")
+    print(("Written: " if a.write else "Nothing written (no --write). Would change: ") + ", ".join(n + (" (taken out)" if n == "neighbors.json" and gone else "") for n in done))
 
 
 if __name__ == "__main__":

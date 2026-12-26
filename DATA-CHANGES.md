@@ -137,3 +137,6 @@ Changes made to the published data files after they were built by the pipeline.
 - water-systems.json and neighbors.json of TX, LA, NM, OK, AK and AZ now have "older": health violations that started before the report's five years, 73,332 at 5,140 systems in the six states' lists (TX 27,589, LA 8,078, NM 6,826, OK 19,542, AK 6,223, AZ 5,074), plus 209 in the neighbors files. Made by pipeline/older.py from EPA's file of 2026-12-22.
 - 326 of them are still open in EPA's file, at 134 systems (TX 20, LA 68, NM 28, OK 1, AK 8, AZ 9). None is for a measured limit.
 - A start before June 24, 1977, when the first federal limits took effect, is counted but given no date: 1, in Oklahoma (1901).
+
+## 2026-12-26 (JOB80b): Dell City, Texas
+- 79837 moved from New Mexico's files to Texas's: most of its land is in New Mexico, but its mail and 352 of its 389 people are in Texas (2020 Census). Its report now names its own water system, City of Dell, and Texas's offices. New Mexico has no water system from across the line left, so its neighbors.json is gone.
