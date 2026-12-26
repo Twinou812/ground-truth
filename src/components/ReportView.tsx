@@ -15,6 +15,7 @@ import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
 import { SaveState } from "./SaveState";
 import { BASES } from "@/lib/bases";
+import { chance, dataCenterName, pounds } from "@/lib/say";
 
 const NRI_ES: Record<string, string> = {
   "very high": "muy alto",
@@ -1065,7 +1066,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             {report.well.aquifers.length > 0 && <p className="text-stone-700">{t("well_aquifer", { aquifers: report.well.aquifers.join(", ") })}</p>}
           </>
         )}
-        {report.arsenicModelP !== null && <p>{t("well_model", { p: pct(report.arsenicModelP) })}</p>}
+        {report.arsenicModelP !== null && <p>{t("well_model", { p: chance(report.arsenicModelP, lang) })}</p>}
         {["arsenic", "uranium", "fluoride", "nitrate", "sulfate-and-sulfur-smell", "coliform-and-e-coli"].map((c) => (
           <CardDisclosure key={c} id={c} />
         ))}
@@ -1090,9 +1091,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
               {report.tri.map((f) => (
                 <li key={f.id}>
                   {f.total_onsite_lbs > 0 && BASES.has(f.id)
-                    ? t("nearby_base_item", { name: f.name, lbs: n(Math.round(f.total_onsite_lbs)), year: f.year })
+                    ? t("nearby_base_item", { name: f.name, lbs: pounds(f.total_onsite_lbs, lang), year: f.year })
                     : f.total_onsite_lbs > 0
-                    ? t("nearby_tri_item", { name: f.name, miles: f.miles.toFixed(1), lbs: n(Math.round(f.total_onsite_lbs)), year: f.year })
+                    ? t("nearby_tri_item", { name: f.name, miles: f.miles.toFixed(1), lbs: pounds(f.total_onsite_lbs, lang), year: f.year })
                     : t("nearby_tri_item_zero", { name: f.name, miles: f.miles.toFixed(1), year: f.year })}
                   {f.top_chemicals.length > 0 && (
                     <span className="text-stone-700" lang={enName}> ({f.top_chemicals.slice(0, 3).map((c) => c.name).join(", ")})</span>
@@ -1159,7 +1160,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <Nearest>
               {report.dataCenters.map((d) => (
                 <li key={d.osm_id}>
-                  {d.name || d.operator || "—"}, {t("miles_away", { miles: d.miles.toFixed(1) })}
+                  {dataCenterName(d, lang)}, {t("miles_away", { miles: d.miles.toFixed(1) })}
                 </li>
               ))}
             </Nearest>

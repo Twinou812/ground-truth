@@ -6,6 +6,8 @@ import { buildReport, MILES_NEARBY } from "../src/lib/lookup";
 import { featureContains } from "../src/lib/inside";
 import { STATES } from "../src/lib/states";
 import { BASES } from "../src/lib/bases";
+import { translate, type Lang } from "../src/lib/i18n";
+import { chance, dataCenterName, pounds } from "../src/lib/say";
 import type { StateBundle, StateLocal, Zcta } from "../src/lib/types";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 
@@ -57,3 +59,21 @@ for (const st of STATES) {
 }
 assert.ok(checked > 0, "no state's data was found");
 console.log(`${checked} states checked`);
+
+// Small numbers in words, and data centers with no name on the map.
+assert.deepEqual([0.2, 1, 1.4, 2, 1234.5].map((x) => pounds(x, "en")), ["less than 1 pound", "1 pound", "1 pound", "2 pounds", "1,235 pounds"]);
+assert.deepEqual([0.2, 1, 2].map((x) => pounds(x, "es")), ["menos de 1 libra", "1 libra", "2 libras"]);
+assert.deepEqual([0.004, 0.08, 0.8].map((x) => chance(x, "en")), ["less than 1%", "about 8%", "about 80%"]);
+assert.deepEqual([0.004, 0.8].map((x) => chance(x, "es")), ["menos del 1%", "más o menos el 80%"]);
+assert.equal(dataCenterName({ name: "Oso Grande", operator: "X" }, "en"), "Oso Grande");
+assert.equal(dataCenterName({ operator: "CenturyLink" }, "en"), "Unnamed data center (run by CenturyLink)");
+assert.equal(dataCenterName({ operator: "CenturyLink" }, "es"), "Centro de datos sin nombre (lo opera CenturyLink)");
+assert.equal(dataCenterName({}, "es"), "Centro de datos sin nombre");
+const line = (lang: Lang, k: string) => translate(lang, k, { p: chance(0.8, lang), name: "X", miles: "1.0", lbs: pounds(1, lang), year: 2024 });
+assert.equal(line("en", "well_model"), "A U.S. Geological Survey model puts the chance that a private well here is above the arsenic limit at about 80%.");
+assert.equal(line("es", "well_model"), "Un modelo del Servicio Geológico de EE. UU. calcula una probabilidad de más o menos el 80% de que un pozo privado aquí supere el límite de arsénico.");
+assert.equal(line("en", "nearby_tri_item"), "X, 1.0 miles away, reported releasing 1 pound at the site in 2024");
+assert.equal(line("es", "nearby_tri_item"), "X, a 1.0 millas, reportó 1 libra de químicos soltados en la misma planta en 2024");
+assert.equal(line("en", "nearby_base_item"), "X, a military base or range, reported releasing 1 pound somewhere on its land in 2024");
+assert.equal(line("es", "nearby_base_item"), "X, una base o un campo de tiro militar, reportó 1 libra de químicos soltados en alguna parte de su terreno en 2024");
+console.log("ok small amounts, chances and data centers with no name read right in both languages");
