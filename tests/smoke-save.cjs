@@ -1,4 +1,4 @@
-// Optional page check of "Use this state with no signal", with a pretend browser cache. Run like tests/smoke.cjs.
+// Optional page check of saving a state for no signal, with a pretend browser cache. Run like tests/smoke.cjs.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const BASE = "http://localhost:8765/";
@@ -43,15 +43,34 @@ const said = (el) => el?.textContent.replace(/\s+/g, " ") ?? "nothing";
   Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, "76537");
   box.dispatchEvent(new w.Event("input", { bubbles: true })); await wait(100);
   d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
-  console.log("nothing saved by looking:", store.size === 0, "|", said(d.getElementById("gt-save")));
-  [...d.querySelectorAll("#gt-save button")][0].click(); await wait(4000);
-  console.log("after saving:", said(d.getElementById("gt-save")), "| caches:", [...store.keys()].join(), "| files:", [...store.values()].map((m) => m.size).join());
-  console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+  const top = () => d.getElementById("gt-save-top"), end = () => d.getElementById("gt-save");
+  console.log("nothing saved by looking:", store.size === 0, "| box at the end:", said(end()), "| top:", said(top()));
+  top().querySelector("button").click(); await wait(20);
+  console.log("while saving:", said(top()));
+  await wait(4000);
+  console.log("after saving, top:", said(top()), "| box at the end:", said(end()), "| caches:", [...store.keys()].join(), "| files:", [...store.values()].map((m) => m.size).join());
+  end().querySelector("button").click(); await wait(500);
+  console.log("after removing, top:", said(top()), "| box at the end:", said(end()), "| caches left:", store.size);
+  // No signal: the list of files doesn't come. Then it does.
+  const real = w.fetch;
+  w.fetch = async () => { throw new w.TypeError("Failed to fetch"); };
+  [...d.querySelectorAll("button")].find((x) => /Look up another place/.test(x.textContent)).click(); await wait(300);
+  console.log("first page:", said(d.getElementById("gt-save-hint")));
+  const again = d.getElementById("zip");
+  Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(again, "76537");
+  again.dispatchEvent(new w.Event("input", { bubbles: true })); await wait(100);
+  d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(1500);
+  console.log("no signal:", said(top()));
+  w.fetch = real;
+  top().querySelector("button").click(); await wait(800);
+  console.log("signal is back:", said(top()));
+  top().querySelector("button").click(); await wait(4000);
+  console.log("saved again:", store.size === 1, "| errors:", errs.slice(0, 5).join("\n") || "none");
   // Pretend an older version of the site had saved it.
   for (const m of store.values()) for (const [k, r] of m) if (k.startsWith("/saved/")) m.set(k, new Response(JSON.stringify({ ...(await r.clone().json()), from: "before" })));
   ({ w, d, errs } = await open("es"));
   const list = () => [...d.querySelectorAll("section")].find((x) => /Guardado en este aparato/.test(x.textContent));
-  console.log("first page, Spanish:", said(list()));
+  console.log("first page, Spanish:", said(d.getElementById("gt-save-hint")), "|", said(list()));
   [...list().querySelectorAll("button")].at(-1).click(); await wait(500);
   console.log("after keeping them:", said(list()));
   [...list().querySelectorAll("button")][0].click(); await wait(500);

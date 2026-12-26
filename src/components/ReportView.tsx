@@ -13,7 +13,7 @@ import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
-import { SaveState } from "./SaveState";
+import { SaveState, SaveTop } from "./SaveState";
 import { BASES } from "@/lib/bases";
 import { chance, dataCenterName, pounds } from "@/lib/say";
 
@@ -749,6 +749,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <button type="button" onClick={() => window.print()} className={btn}>
             {t("print")}
           </button>
+          <SaveTop state={report.state} className={btn} quiet={!!report.saved} />
         </div>
       </header>
 

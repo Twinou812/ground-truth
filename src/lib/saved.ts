@@ -74,14 +74,28 @@ export async function saveSize(state: string): Promise<SavedList | null> {
 }
 
 const running = new Map<string, Promise<void>>();
+// How far each save is, 0 to 1. Kept here, so a report opened while its state is being saved shows it too.
+const shares = new Map<string, number>();
+const watchers = new Set<() => void>();
+export const watchSaving = (f: () => void) => {
+  watchers.add(f);
+  return () => void watchers.delete(f);
+};
+export const savingShare = (state: string) => shares.get(state) ?? null;
+function setShare(state: string, share: number | null) {
+  if (share === null) shares.delete(state);
+  else shares.set(state, share);
+  watchers.forEach((f) => f());
+}
 
 /** Save a state, or bring a saved one up to date: files that haven't changed are copied over, not downloaded again.
  * Throws when it can't finish, and then the copy that was there before is still there. */
 export function saveState(state: string, onProgress?: (share: number) => void): Promise<void> {
   const now = running.get(state);
   if (now) return now;
-  const p = save(state, onProgress).finally(() => running.delete(state));
+  const p = save(state, (x) => (setShare(state, x), onProgress?.(x))).finally(() => (running.delete(state), setShare(state, null)));
   running.set(state, p);
+  setShare(state, 0);
   return p;
 }
 

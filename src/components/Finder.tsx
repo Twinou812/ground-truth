@@ -19,7 +19,7 @@ import type { StateBundle } from "@/lib/types";
 import { joinList, stateList } from "@/lib/i18n";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReportView } from "./ReportView";
-import { SavedStates } from "./SaveState";
+import { SavedStates, SaveHint } from "./SaveState";
 import { StateMap } from "./StateMap";
 import { TownFinder, type TownPick } from "./TownFinder";
 
@@ -335,6 +335,7 @@ export function Finder() {
           {t("tagline")}
         </h1>
         <p className="text-xl text-stone-700">{t("privacy_line")}</p>
+        <SaveHint />
       </div>
 
       {bundle?.sample && (
