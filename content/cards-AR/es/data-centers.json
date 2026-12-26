@@ -1,0 +1,117 @@
+{
+  "where_it_comes_from": "En diciembre de 2026 se estaban construyendo dos centros de datos muy grandes en Arkansas. Google construye uno en West Memphis, y una empresa llamada Serverfarm construye uno en Clarksville. Hay más planeados. AVAIO planea uno al sur de Little Rock, cerca de Wrightsville. Google planea uno en el puerto de Little Rock (Port of Little Rock). Una empresa que no se ha dado a conocer planea uno en Conway. Varios condados y ciudades han puesto en pausa los centros de datos nuevos mientras escriben reglas. Little Rock y el condado de Pulaski ya aprobaron reglas. AVAIO está peleando contra las reglas del condado en una corte federal, con un juicio esperado para mediados de 2027.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. En Arkansas, un borrador de permiso de aire del estado, de diciembre de 2026, para el sitio de AVAIO cerca de Little Rock tiene 76 generadores de emergencia de diésel. Dejaría que el sitio suelte hasta 125.9 toneladas de óxidos de nitrógeno y 8.1 toneladas de partículas al año. La revisión del estado usó un cálculo por computadora, no una medición. Puso el nivel más alto de óxidos de nitrógeno en una hora en cerca del 92% del límite federal. No se encontró ningún estudio de vecinos de centros de datos en Arkansas.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0-SOB.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la Organización Mundial de la Salud (OMS) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no se encontró un conteo público de estudios de ruido en Arkansas. Las reglas de Little Rock de 2026 cubren el ruido de los centros de datos. Las minas de criptomonedas, que también son edificios llenos de computadoras, causaron quejas por ruido en Arkansas y llevaron a nuevas leyes del estado en 2024. No se encontraron estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.ualrpublicradio.org/local-regional-news/2026-06-03/little-rock-city-board-passes-data-center-ordinance",
+        "https://www.ualrpublicradio.org/local-regional-news/2024-05-13/new-arkansas-laws-regulate-cryptocurrency-mining"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan o van a usar en total los centros de datos de Arkansas, ni el efecto en el agua de un pueblo en particular. No encontramos un conteo público de todo el estado, y solo unos pocos números de sitios individuales.",
+      "certainty": "unknown",
+      "who_studied": "El director de Central Arkansas Water (la compañía de agua del centro de Arkansas) dijo en mayo de 2026 que uno de los centros planeados en la zona de Little Rock podría usar 4 millones de galones al día en los días más calientes del año. La compañía de aguas residuales de Little Rock dice que aceptó tratar 300,000 galones al día del sitio planeado de Google. Las reglas de Little Rock de junio de 2026 prohíben usar agua subterránea o agua para tomar para enfriar. En Clarksville, Serverfarm dice que su sistema de enfriamiento va a reusar la misma agua por años después de llenarlo la primera vez. Dice que el resto del agua diaria, como la de lavabos y baños, será como la de unas 10 casas. Son planes y declaraciones de empresas, no mediciones. No se encontró ningún número de agua del sitio de Google en West Memphis.",
+      "sources": [
+        "https://www.newsfromthestates.com/article/they-own-it-split-screen-view-data-centers-comes-central-arkansas",
+        "https://lrwra.com/data-centers/",
+        "https://www.ualrpublicradio.org/local-regional-news/2026-06-03/little-rock-city-board-passes-data-center-ordinance",
+        "https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. En Arkansas, Entergy (la compañía de luz) dice que el acuerdo con Google les va a ahorrar dinero a sus otros clientes. Ese es un cálculo de la propia compañía. En el verano de 2026, Entergy también agregó a las facturas de los clientes un cargo de un poco más de medio centavo por kilovatio-hora para tres proyectos nuevos de electricidad. Uno de ellos le dará electricidad al sitio de Google en West Memphis. Google le pagará a Entergy $2.1 mil millones en 20 años. En septiembre de 2026, legisladores del estado preguntaron por qué los otros clientes también pagan. Entergy dice que es el mismo costo, solo que se cobra antes. No se encontró ningún estudio independiente sobre las facturas en Arkansas.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.entergy.com/wp-content/uploads/2026/03/GoogleDataCenterFactSheet.pdf",
+        "https://www.newsfromthestates.com/article/arkansas-lawmakers-question-utility-data-center-projects-impact-ratepayers"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Los constructores esperan muchos empleos de construcción pero muchos menos empleos duraderos. El estado deja de cobrar el impuesto sobre las ventas por los equipos y la electricidad, y las ciudades y los condados pueden dejar de cobrar gran parte del impuesto normal a la propiedad a cambio de pagos fijos.",
+      "certainty": "contested",
+      "who_studied": "En Clarksville, Serverfarm espera más de 2,000 empleos de construcción en el momento más alto y más de 200 empleos duraderos. El acuerdo baja 65% el impuesto a la propiedad por 30 años. La empresa calcula más de $548 millones en pagos a los gobiernos locales hasta 2060. La ciudad puede emitir hasta $55 mil millones en bonos, que debe pagar la empresa, no la ciudad. Cerca del 65% de los votantes aprobó los bonos en diciembre de 2026. Entergy dice que el sitio de Google en West Memphis tendrá unos 200 empleos duraderos. Son números de las empresas. No encontramos ningún informe del estado sobre cuánto cuesta la rebaja del impuesto sobre las ventas, ni ningún estudio independiente de estos acuerdos.",
+      "sources": [
+        "https://arkansasadvocate.com/2026/12/02/voters-approve-financing-for-6-6b-data-center-project-in-arkansas-town/",
+        "https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf",
+        "https://www.entergy.com/wp-content/uploads/2026/03/GoogleDataCenterFactSheet.pdf",
+        "https://www.kutakrock.com/newspublications/publications/2025/april/expansion-sales-use-tax-data-center-exemption"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Proyecto de centro de datos más pequeño que puede recibir la rebaja del impuesto sobre las ventas del estado",
+      "value": "$100,000,000",
+      "unit": "invertidos",
+      "note": "Es una regla de impuestos, no un límite de salud ni de seguridad. Eran $500 millones hasta que una ley de 2025 (Act 548) lo bajó. Las minas de criptomonedas no pueden usarla.",
+      "source": "https://www.kutakrock.com/newspublications/publications/2025/april/expansion-sales-use-tax-data-center-exemption"
+    }
+  ],
+  "honest_limits": "Mucho de lo que pasa con los centros de datos en Arkansas no es público o sigue cambiando. Funcionarios locales y grupos de negocios han firmado acuerdos para mantener las pláticas en secreto, y no se ha dado a conocer la empresa de Conway. La ley del estado deja que las oficinas no entreguen algunos registros de negocios. Las promesas de las empresas sobre el agua, la electricidad, los empleos y los ahorros no son mediciones. No encontramos una lista pública de los centros de datos más pequeños que ya funcionan en el estado. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "what_you_can_do": [
+    {
+      "step": "Revise las agendas del quorum court de su condado (la junta que hace las leyes del condado) y del concejo municipal. Ahí se vota sobre la zonificación, los bonos y los acuerdos de impuestos locales. Pida a la secretaría que lo ponga en la lista para recibir los avisos de reuniones. Según la ley de Arkansas, quienes lo piden deben recibir el aviso por lo menos 3 días antes de una reunión regular. Para una reunión especial, la ley solo les exige avisar a los medios de noticias, 2 horas antes. Por eso, pregunte cómo se anuncian las reuniones especiales. Usted tiene derecho a asistir y escuchar la discusión. Pregunte cómo puede hablar, porque las reglas varían.",
+      "cost": "gratis",
+      "source": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "step": "Pida a su condado, ciudad o sistema de agua los registros sobre el agua, los terrenos o los acuerdos de impuestos de un centro de datos. La Freedom of Information Act del estado (ley de acceso a la información) es para ciudadanos de Arkansas. Su motivo no importa. Las oficinas deben dejarle ver los registros públicos de inmediato, o dentro de 3 días hábiles si están en uso o guardados en un almacén. Algunos registros de negocios se pueden negar.",
+      "cost": "pedirlos es gratis; las copias pueden costar",
+      "source": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "step": "Busque el permiso de aire de un centro de datos. La Arkansas Division of Environmental Quality (DEQ, la agencia ambiental de Arkansas) publica en línea los borradores de permisos de aire. Un borrador para el sitio de AVAIO, que aparece como 'ADP Little Rock Data Hub', tiene fecha del 22 de diciembre de 2026. El público tiene por lo menos 30 días para comentar un borrador. Llame al 501-682-0744 y pregunte a la Air Permits Branch (oficina de permisos de aire) por la fecha límite.",
+      "cost": "gratis",
+      "source": "https://adeq.state.ar.us/air/permits/draft_noi.aspx"
+    },
+    {
+      "step": "¿Le preocupan las facturas de luz? La Arkansas Public Service Commission (la comisión que regula los servicios públicos) decide cuánto pueden cobrar Entergy y otras compañías reguladas. Usted puede hablar en sus audiencias públicas, y sus comentarios quedan en el registro. Llame al 1-800-482-1164 para preguntar cuándo es la próxima.",
+      "cost": "gratis",
+      "source": "https://apsc.arkansas.gov/consumer-services/participation-in-public-hearings/"
+    },
+    {
+      "step": "Si los generadores, el humo, el polvo o los derrames le molestan, lleve un registro (fecha, hora, lo que vio u oyó) y repórtelo a DEQ en línea o al 501-682-0744. Por el ruido, llame a su ciudad o condado, porque no encontramos una oficina del estado para el ruido. Pregunte si hay un límite local de ruido.",
+      "cost": "gratis",
+      "source": "https://www.adeq.state.ar.us/complaints"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El quorum court de su condado y su concejo municipal",
+      "why": "Aquí se vota, en reuniones abiertas, sobre la zonificación, los bonos, las pausas y los acuerdos de impuestos locales para centros de datos. El quorum court es la junta que hace las leyes de su condado.",
+      "url": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "name": "Arkansas Division of Environmental Quality, DEQ: agencia ambiental de Arkansas (501-682-0744 o 888-233-0326)",
+      "why": "Permisos de aire, comentarios del público y quejas por humo, polvo o derrames.",
+      "url": "https://www.adeq.state.ar.us/complaints"
+    },
+    {
+      "name": "Arkansas Public Service Commission: comisión que regula los servicios públicos (1-800-482-1164 o 501-682-1718)",
+      "why": "Revisa lo que cobran las compañías de luz reguladas, hace audiencias y recibe quejas. No regula las tarifas de las compañías que son de las ciudades.",
+      "url": "https://apsc.arkansas.gov/filing-a-complaint"
+    },
+    {
+      "name": "Arkansas Attorney General: procurador general del estado (1-800-482-8982 o 501-682-2007)",
+      "why": "Explica la ley del estado sobre registros públicos y reuniones abiertas.",
+      "url": "https://arkansasag.gov/divisions/opinions-foia/arkansas-freedom-of-information-act/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "AI translation, not yet read by a native speaker. Sources, conflicts and open questions are in the English file: cards-AR/data-centers.json. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker."
+}

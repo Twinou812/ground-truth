@@ -1,0 +1,58 @@
+{
+  "what_you_can_do": [
+    {
+      "step": "Conozca las señales de peligro. Llame al 911 si hay un golpe de calor: temperatura de 103°F o más, piel caliente y roja, confusión o desmayo. Lleve a la persona a un lugar fresco, enfríela con trapos mojados o un baño fresco, y no le dé nada de tomar. Si hay agotamiento por calor (mucho sudor, piel fría y húmeda, calambres, mareo), vaya a un lugar fresco y tome agua a sorbos. Busque atención médica si hay vómito, si empeora o si dura más de una hora.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Pregunte cómo están sus vecinos y familiares mayores al menos una vez al día durante las olas de calor. Mantenerse en contacto se relaciona con un menor riesgo de morir.",
+      "cost": "gratis",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "¿No tiene aire acondicionado, o está descompuesto? Pase las horas más calientes en un lugar fresco. El Arkansas Department of Health (el departamento de salud de Arkansas) sugiere una biblioteca, un centro para personas mayores o un centro comercial. Algunas ciudades abren centros de enfriamiento durante una ola de calor. Llame a la oficina de su ciudad (city hall), o llame al 2-1-1 y pregunte qué hay abierto cerca de usted.",
+      "cost": "gratis",
+      "source": "https://healthy.arkansas.gov/programs-services/topics/heat-risks"
+    },
+    {
+      "step": "Si tiene 65 años o más o tiene una discapacidad, pida desde ahora a su compañía de luz que lo ponga en su lista. En Arkansas, una compañía de luz regulada que ya sabe esto no puede cortarle la luz por una factura atrasada en un día muy caluroso. Eso quiere decir un día en que el pronóstico dice que habrá 95°F en las próximas 24 horas. Si quedarse sin luz empeoraría una enfermedad grave, su médico puede pedir que el corte se atrase hasta 30 días. Usted todavía debe la factura. El estado no regula las compañías de luz que son de las ciudades, así que pregunte a la suya por sus reglas.",
+      "cost": "gratis",
+      "source": "https://apsc.arkansas.gov/consumer-services/suspension-of-service/"
+    },
+    {
+      "step": "Pida ayuda con las facturas de luz para poder usar el aire acondicionado. El programa se llama LIHEAP. Haga la solicitud en la agencia local que atiende a su condado, no en la oficina del estado. Estaba cerrado cuando lo revisamos el 25 de diciembre de 2026. Normalmente acepta solicitudes de enero al 30 de abril, y otra vez de julio al 30 de septiembre, hasta que se acaba el dinero. También puede ayudar a evitar un corte de luz.",
+      "cost": "gratis",
+      "source": "https://adeq.state.ar.us/energy/assistance/liheap.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Señales de golpe de calor: confusión, desmayo, temperatura del cuerpo muy alta.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "Arkansas 2-1-1 (llame al 2-1-1)",
+      "why": "Lo opera United Way. Ayuda para encontrar refugio y ayuda con la renta y las facturas de servicios. Pregunte si saben de un lugar fresco abierto cerca de usted.",
+      "url": "https://portal.arkansas.gov/11-services/"
+    },
+    {
+      "name": "Arkansas Public Service Commission: comisión que regula los servicios públicos (1-800-482-1164 o 501-682-1718)",
+      "why": "Ayuda con un problema de corte en una compañía regulada de luz o de gas. No regula las tarifas ni el servicio de las compañías que son de las ciudades.",
+      "url": "https://apsc.arkansas.gov/filing-a-complaint"
+    },
+    {
+      "name": "Arkansas Energy Office: oficina de energía de Arkansas, LIHEAP (501-682-0744 o 888-233-0326)",
+      "why": "Pregunte qué agencia local atiende a su condado. La oficina del estado no recibe solicitudes.",
+      "url": "https://adeq.state.ar.us/energy/assistance/liheap.aspx"
+    },
+    {
+      "name": "Servicio Nacional de Meteorología: HeatRisk (riesgo por calor)",
+      "why": "Mapa de 7 días de qué tan peligroso es el calor. Escriba su código postal para ver el de su zona. El mapa está en español.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/esp/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "AI translation, not yet read by a native speaker. Sources, conflicts and open questions are in the English file: cards-AR/extreme-heat.json. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker. Links, Dec 26, 2026: HeatRisk pointed to its overview page, which has no map or forecast. It now opens the map (https://www.wpc.ncep.noaa.gov/heatrisk/), and in Spanish the same map in Spanish (/heatrisk/esp/). Both opened that day in Chrome: seven days, updated 2:51 PM CST. A ZIP code opens the right town in both languages (tried 38930 and 25962). A town name can open the wrong place (Greenwood, Mississippi did), so the card asks for the ZIP code."
+}

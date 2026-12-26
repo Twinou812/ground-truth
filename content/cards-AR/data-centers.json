@@ -1,0 +1,117 @@
+{
+  "where_it_comes_from": "Two very large data centers were being built in Arkansas in December 2026. Google is building one in West Memphis, and a company called Serverfarm is building one in Clarksville. More are planned. AVAIO plans one south of Little Rock, near Wrightsville. Google plans one at the Port of Little Rock. A company that has not been named plans one in Conway. Several counties and cities have paused new data centers while they write rules. Little Rock and Pulaski County have passed rules. AVAIO is fighting the county's rules in federal court, with a trial expected in mid-2027.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. In Arkansas, a draft state air permit from December 2026 for AVAIO's site near Little Rock lists 76 diesel emergency generators. It would let the site release up to 125.9 tons of nitrogen oxides and 8.1 tons of particles a year. The state's review used a computer estimate, not a measurement. It put the highest one-hour level of nitrogen oxides at about 92% of the federal limit. No study of neighbors of Arkansas data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0-SOB.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies in Arkansas was found. Little Rock's 2026 rules cover data center noise. Crypto mines, which are also buildings full of computers, drew noise complaints in Arkansas and led to new state laws in 2024. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.ualrpublicradio.org/local-regional-news/2026-06-03/little-rock-city-board-passes-data-center-ordinance",
+        "https://www.ualrpublicradio.org/local-regional-news/2024-05-13/new-arkansas-laws-regulate-cryptocurrency-mining"
+      ]
+    },
+    {
+      "statement": "We don't know how much water Arkansas's data centers use or will use in all, or the effect on any one town's water. We found no public statewide count, and only a few numbers for single sites.",
+      "certainty": "unknown",
+      "who_studied": "The head of Central Arkansas Water said in May 2026 that one of the planned Little Rock area centers could use 4 million gallons a day on the hottest days of the year. The Little Rock wastewater utility says it has agreed to treat 300,000 gallons a day from the planned Google site. Little Rock's June 2026 rules ban using ground water or drinking water for cooling. In Clarksville, Serverfarm says its cooling will reuse the same water for years after it is first filled. It says other daily water, like for sinks and toilets, will equal about 10 homes. These are plans and company statements, not measurements. No water figure for Google's West Memphis site was found.",
+      "sources": [
+        "https://www.newsfromthestates.com/article/they-own-it-split-screen-view-data-centers-comes-central-arkansas",
+        "https://lrwra.com/data-centers/",
+        "https://www.ualrpublicradio.org/local-regional-news/2026-06-03/little-rock-city-board-passes-data-center-ordinance",
+        "https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In Arkansas, Entergy says the Google deal will save its other customers money. That is the company's own estimate. In summer 2026, Entergy also added a charge of just over half a cent per kilowatt-hour to customers' bills for three new power projects. One of them will supply Google's West Memphis site. Google is to pay Entergy $2.1 billion over 20 years. In September 2026, state lawmakers questioned why other customers are paying too. Entergy says it is the same cost, only charged sooner. No independent study of Arkansas bills was found.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.entergy.com/wp-content/uploads/2026/03/GoogleDataCenterFactSheet.pdf",
+        "https://www.newsfromthestates.com/article/arkansas-lawmakers-question-utility-data-center-projects-impact-ratepayers"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but far fewer lasting ones. The state gives up sales tax on equipment and electricity, and cities and counties can give up much of the usual property tax in return for set payments.",
+      "certainty": "contested",
+      "who_studied": "In Clarksville, Serverfarm expects more than 2,000 construction jobs at the peak and more than 200 lasting jobs. The deal cuts property tax by 65% for 30 years. The company projects more than $548 million in payments to local governments through 2060. The city can issue up to $55 billion in bonds, which the company, not the city, must repay. About 65% of voters approved the bonds in December 2026. Entergy says Google's West Memphis site will have about 200 lasting jobs. These are company figures. We found no state report on what the sales tax break costs, and no independent study of these deals.",
+      "sources": [
+        "https://arkansasadvocate.com/2026/12/02/voters-approve-financing-for-6-6b-data-center-project-in-arkansas-town/",
+        "https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf",
+        "https://www.entergy.com/wp-content/uploads/2026/03/GoogleDataCenterFactSheet.pdf",
+        "https://www.kutakrock.com/newspublications/publications/2025/april/expansion-sales-use-tax-data-center-exemption"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Smallest data center project that can get the state's sales tax break",
+      "value": "$100,000,000",
+      "unit": "invested",
+      "note": "This is a tax rule, not a health or safety limit. It was $500 million until a 2025 law (Act 548) lowered it. Crypto mines can't use it.",
+      "source": "https://www.kutakrock.com/newspublications/publications/2025/april/expansion-sales-use-tax-data-center-exemption"
+    }
+  ],
+  "honest_limits": "Much about data centers in Arkansas is not public or keeps changing. Local officials and business groups have signed agreements to keep talks secret, and the Conway company has not been named. State law lets offices hold back some business records. Company promises about water, power, jobs and savings are not measurements. We didn't find a public list of the smaller data centers already running in the state. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your county quorum court and city council. Zoning, bonds and local tax deals are voted on there. Ask the clerk to put you on the list for meeting notices. Under Arkansas law, people who ask must get at least 3 days' notice of a regular meeting. For a special meeting, the law only makes them tell the news media, 2 hours before. So ask how special meetings are announced. You have a right to attend and hear the discussion. Ask how to speak, because rules differ.",
+      "cost": "free",
+      "source": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "step": "Ask your county, city or water system for records about a data center's water, land or tax deals. The state's Freedom of Information Act is for citizens of Arkansas. Your reason doesn't matter. Offices must let you see public records right away, or within 3 working days if they are in use or in storage. Some business records can be held back.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "step": "Look for a data center's air permit. The Arkansas Division of Environmental Quality (DEQ) lists draft air permits online. A draft for AVAIO's site, listed as 'ADP Little Rock Data Hub,' is dated December 22, 2026. The public gets at least 30 days to comment on a draft. Call 501-682-0744 and ask the Air Permits Branch for the deadline.",
+      "cost": "free",
+      "source": "https://adeq.state.ar.us/air/permits/draft_noi.aspx"
+    },
+    {
+      "step": "Worried about power bills? The Arkansas Public Service Commission decides what Entergy and other regulated companies can charge. You can speak at its public hearings, and your comments become part of the record. Call 1-800-482-1164 to ask when the next one is.",
+      "cost": "free",
+      "source": "https://apsc.arkansas.gov/consumer-services/participation-in-public-hearings/"
+    },
+    {
+      "step": "If generators, smoke, dust or spills bother you, keep a log (date, time, what you saw or heard) and report it to DEQ online or at 501-682-0744. For noise, call your city or county, because we found no state noise office. Ask if there is a local noise limit.",
+      "cost": "free",
+      "source": "https://www.adeq.state.ar.us/complaints"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county quorum court and city council",
+      "why": "Zoning, bonds, pauses and local tax deals for data centers are voted on here, in open meetings. The quorum court is your county's lawmaking body.",
+      "url": "https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf"
+    },
+    {
+      "name": "Arkansas Division of Environmental Quality, DEQ (501-682-0744 or 888-233-0326)",
+      "why": "Air permits, public comments, and complaints about smoke, dust or spills.",
+      "url": "https://www.adeq.state.ar.us/complaints"
+    },
+    {
+      "name": "Arkansas Public Service Commission (1-800-482-1164 or 501-682-1718)",
+      "why": "Reviews what regulated power companies charge, holds hearings and takes complaints. It does not regulate the rates of city-owned utilities.",
+      "url": "https://apsc.arkansas.gov/filing-a-complaint"
+    },
+    {
+      "name": "Arkansas Attorney General (1-800-482-8982 or 501-682-2007)",
+      "why": "Explains the state's open records and open meetings law.",
+      "url": "https://arkansasag.gov/divisions/opinions-foia/arkansas-freedom-of-information-act/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arkansas overlay written 2026-12-25; pages fetched that day (some served as stored copies). Certainty labels unchanged. Statements 1, 2 and 4 are word for word from the base card; statement 3 and the tax sentence of statement 5 were rewritten for Arkansas. Every Texas, ERCOT, TWDB and TCEQ line is replaced. CHECK TONE: must read as neutral. 1) STATUS, CHANGES FAST. Clarksville (Serverfarm, $6.6 billion) and West Memphis (Google, $4 billion) under construction: Arkansas Advocate Dec 2 and Dec 7, 2026 (https://arkansasadvocate.com/2026/12/02/voters-approve-financing-for-6-6b-data-center-project-in-arkansas-town/ and https://www.newsfromthestates.com/node/441423). AVAIO ($6 billion to start, up to $21 billion), Google at Little Rock ($1 billion, needed wetlands approvals in May 2026) and Conway (at least $1 billion, in design): https://www.newsfromthestates.com/article/arkansas-explained-understanding-data-center-boom-and-debate, https://www.arkansasbusiness.com/article/data-boom-proposed-data-center-would-bring-historic-investment-and-revenue/ and https://www.arkansasbusiness.com/article/top-stories-of-2026/. CONFLICT: May 2026 stories give Clarksville as $8 billion; later ones say $6.6 billion. Dollar sizes are left off the card. 2) POWER, left off the card for length: Google service starts Feb 2027 and reaches 600 megawatts by Oct 2029 (https://www.axios.com/local/nw-arkansas/2026/09/01/google-pay-716-million-data-center-power); Clarksville 432 MW with its own gas power plant next door; AVAIO contract 150 MW to start, up to 1,000, and more than 500 MW of its own gas power in a Feb 2026 story (https://talkbusiness.net/2026/02/hyperscale-data-centers-come-to-arkansas/). The Dec 2026 draft air permit lists NO gas turbines. 3) PAUSES AND RULES: Independence County (5 years), Union and Carroll counties (1 year), Russellville (6 months from July 2026), Fayetteville rules: https://www.ualrpublicradio.org/local-regional-news/2026-08-12/outside-of-little-rock-arkansas-counties-and-cities-move-ahead-on-data-center-moratoriums. Pulaski County passed rules, the county judge vetoed them, the court overrode the veto 10-4 on Oct 27, 2026: https://katv.com/news/local/pulaski-county-quorum-court-backs-override-of-hyde-veto-on-data-center-ordinance-10-4. A federal judge refused on Dec 7 to pause them; trial June or July 2027: https://katv.com/news/judge-denies-data-center-developers-request-to-block-new-pulaski-co-regulations. That page also says ADP Little Rock Data Hub is an AVAIO affiliate. 4) DRAFT AIR PERMIT 2517-AOP-R0, https://adeq.state.ar.us/downloads/WebDatabases/PermitsOnline/AirDrafts/2517-AOP-R0-SOB.pdf and list https://adeq.state.ar.us/air/permits/draft_noi.aspx: 76 emergency generators of 3,000 kW each, 125.9 tons a year NOx, 8.1 tons PM, highest modeled one-hour NOx 173.5 ug/m3 including background against the 188 limit (92.2%). The federal limit is for nitrogen dioxide; the document's table says NOx. Hour limits were not clear enough to publish. COMMENT PERIOD: the exact dates were not on the pages we read. REMOVE OR UPDATE THIS SENTENCE once it closes, probably late January 2027. A human should call to get the date. West Memphis: Google applied to DEQ in Sept 2025 for a major air permit for backup generators (https://www.route-fifty.com/artificial-intelligence/2025/10/google-state-and-local-officials-mark-start-4-billion-ai-data-center-west-memphis/408587/); its result was not read. 5) NOISE: the city's FINAL DRAFT ordinance had limits at the property line of a home of 60 dBA by day and 50 dBA by night, 1,000 feet from other uses for the biggest sites, and generator tests only on weekdays 10 AM to 4 PM (https://littlerock.gov/wp-content/uploads/Ordinance-Data-Centers-Final-Draft-HKR-CTB.pdf). We could not confirm the adopted text, so no numbers are on the card. Worth adding once someone reads the city code. 6) CRYPTO MINES: Act 851 of 2023 mostly barred local limits; two 2024 laws let counties regulate them (https://www.ualrpublicradio.org/local-regional-news/2024-05-13/new-arkansas-laws-regulate-cryptocurrency-mining; the reporter gives Act 851's history). Act 174 of 2024 and the Oil and Gas Commission's Rule K are blocked by a federal judge since April 29, 2025, and the Commission says it is not taking applications or complaints about crypto mines until the court says otherwise (https://ee.arkansas.gov/energy/oil-gas-commission/, copy of Dec 18, 2026). The acts themselves were not read, and reports differ on the noise and 2,000-foot rule, so details are off the card. 7) WATER: 4 million gallons a day (https://www.newsfromthestates.com/article/they-own-it-split-screen-view-data-centers-comes-central-arkansas, May 19, 2026; the story does not say which center). 300,000 gallons a day committed for wastewater: https://lrwra.com/data-centers/. Serverfarm claims: https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf (company fact sheet, Oct 2026). Who registers water use: the state Agriculture Department's Natural Resources Division registers large withdrawals, but its page gives no size or public line (https://agriculture.arkansas.gov/natural-resources/divisions/water-management/groundwater-protection-and-management-program/water-use-registration/non-agricultural-usage), so it is not on the card. 8) BILLS: https://www.newsfromthestates.com/article/arkansas-lawmakers-question-utility-data-center-projects-impact-ratepayers (Sept 15, 2026) and https://www.entergy.com/wp-content/uploads/2026/03/GoogleDataCenterFactSheet.pdf. CONFLICT: Entergy said $1.1 billion in customer benefits in Oct 2025 and 'at least $2.1 billion' in its 2026 fact sheet. The amount is left off the card, also because Google's own payments are reported as $2.1 billion over 20 years and readers would mix them up. West Memphis Utilities is separate and says its customers will not pay for the project (https://www.publicpower.org/periodical/article/west-memphis-utilities-clarifies-google-data-center-will-not-impact-customer-utility-bills). A bill to make data centers pay their full power cost (SB 11, for the 2027 session) was filed; recheck after the session starts. 9) TAXES: Act 819 of 2023 and Act 548 of 2025, law firm summary https://www.kutakrock.com/newspublications/publications/2025/april/expansion-sales-use-tax-data-center-exemption; the acts were not read. A larger class needs $2 billion and may include several sites. The state's FY2025 list of tax exemptions has no data center line (https://www.dfa.arkansas.gov/wp-content/uploads/SalesTaxExemptionsFY2025.pdf). 65% cut, $50 billion plus $5 billion bonds, about 1,006 votes: https://arkansasadvocate.com/2026/12/02/voters-approve-financing-for-6-6b-data-center-project-in-arkansas-town/; one other outlet's page suggested $55 billion could be a typo, but the Advocate gives the two parts. 10) OPEN RECORDS AND MEETINGS: Attorney General's FOIA Handbook, 22nd edition, 2026, https://media.ark.org/ag/APA-045-2026-FOIA-Handbook-22nd-Edition.pdf (first 100,000 characters read): 'any citizen of the State of Arkansas' (so a non-citizen of the state may be refused; the handbook says 'citizen' includes corporations and does not discuss people from other states or immigration status); motive 'is irrelevant'; 3 working days; copy fees no more than actual cost; exemptions for competitive advantage and for state economic development files; regular meetings 3 days' notice, special 2 hours. Act 505 of 2025 changes: https://www.mitchellwilliamslaw.com/the-future-of-foia-is-here-new-requirements-under-acts-505-and-922-of-2025. Neither source gives a right to speak. 11) Secrecy agreements: https://www.newsfromthestates.com/article/they-own-it-split-screen-view-data-centers-comes-central-arkansas and https://www.newsfromthestates.com/article/arkansas-explained-understanding-data-center-boom-and-debate. 12) No page listing existing smaller data centers in Arkansas was found. || SECOND READER 2026-12-25: LEGAL FIX: the 2-hour notice of a special meeting goes to the NEWS MEDIA, not to people on the clerk's list (FOIA Handbook, 22nd edition, re-read). The card had told residents they would get it. WATER: the '10 homes' figure is only for 'administrative and sanitary uses', now said. TAX: the $548 million is 'through 2060', not 'over 30 years'. Confirmed: 76 generators, 125.9 and 8.1 tons, 92.2% (173.5 of 188, with background; the sheet says NOx), 65% of voters, up to $55 billion in bonds repaid by the developer, 65% for 30 years, just over half a cent, three projects, $2.1 billion over 20 years. The Little Rock ordinance, crypto and court facts were not re-read."
+}

@@ -1,0 +1,116 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste or flood water. They can also leak in from the surface through a cracked cap, a damaged casing or a bad seal. In north and northwest Arkansas, rain can run through cracks in the rock straight into the groundwater. In a 1980 study in Benton County, about 2 in 3 of the wells tested had coliform. About 1 in 10 had the fecal kind, which comes from people or animals. A 2002 state study in the northeast found bacteria in only 1 of 62 wells and springs. These studies are old, and we found no recent count for home wells. In 2025, the state lists one public water system over the E. coli limit.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Arkansas.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "University of Arkansas Extension lists zero E. coli for drinking water, based on EPA's rules. If your test finds coliform or E. coli, don't drink the water until the well is repaired and a new test is clean.",
+      "source": "https://www.uaex.uada.edu/publications/pdf/FSA9803.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If a test finds E. coli, or your water system sends a boil water notice, use bottled water or boil it first. Bring it to a full rolling boil for 1 minute, then let it cool. Do this for water you drink, cook with or brush your teeth with, and for pets. If you feed a baby formula, use the ready-to-use kind if you can.",
+      "cost": "free",
+      "source": "https://cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Test your well for bacteria at least once a year, and after a flood, a well repair, or a change in taste, color or smell. Get the kit from your Local Health Unit. The state lab tests for coliform and E. coli. You pay by check or money order and sign up online first, so ask the health unit for help if you need it.",
+      "cost": "$17",
+      "source": "https://healthy.arkansas.gov/wp-content/uploads/ADH_PrivateDrinkingWaterCollectionInstructions113026.pdf"
+    },
+    {
+      "step": "Use only the bottle from the kit, and don't rinse it. The lab must get the sample within 30 hours, Monday to Friday, 8 am to 4 pm. You can drop it at the health unit before the courier leaves for the day, so ask what time that is. Results come in 2 to 3 business days.",
+      "cost": "included in the $17",
+      "source": "https://healthy.arkansas.gov/?p=18835"
+    },
+    {
+      "step": "If flood water covered your well, treat it as dirty until it is cleaned and tested. EPA says not to turn on the pump until a professional checks the wiring, because of electric shock. University of Arkansas Extension has a free guide to cleaning a well with strong chlorine. Never drink that strong chlorine water, and don't let it drain into your septic system. Flush it out until the chlorine smell is gone. EPA says to test 7 to 10 days after that, before you drink it.",
+      "cost": "free guide; chlorine costs extra",
+      "source": "https://www.uaex.uada.edu/publications/pdf/FSA-9538.pdf"
+    },
+    {
+      "step": "If the test keeps finding germs, the well may be cracked or badly sealed. Call the state well commission at 501-682-1611 and ask how to find a licensed well contractor. Contractors must have a state license.",
+      "cost": "free to ask; repairs vary",
+      "source": "https://agriculture.arkansas.gov/arkansas-water-well-construction/information-for-the-public"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your Local Health Unit (Arkansas Department of Health, 1-800-462-0599)",
+      "why": "Bacteria test kits, drop-off times, and what to do after a bad result.",
+      "url": "https://healthy.arkansas.gov/health-units/"
+    },
+    {
+      "name": "Arkansas state water bacteria lab (Water Microbiology Laboratory, 201 S. Monroe St., Little Rock)",
+      "why": "You can also bring a sample here yourself. The page gives no phone for the lab. Call 1-800-462-0599.",
+      "url": "https://healthy.arkansas.gov/?p=18835"
+    },
+    {
+      "name": "University of Arkansas Extension, state office (888-884-5565)",
+      "why": "Ask for your county's office, and for the free guide to cleaning a flooded well.",
+      "url": "https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx"
+    },
+    {
+      "name": "Arkansas Water Well Construction Commission (501-682-1611)",
+      "why": "Licensed well contractors and well construction rules.",
+      "url": "https://portal.arkansas.gov/state_agencies/department-of-agriculture/natural-resources-division/arkansas-water-well-construction-commission"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arkansas card written 2026-12-25. Unless a field is here, the base card (Texas file) text is used. Pages were read on 2026-12-25 through a fetch tool that summarizes and often returned a stored copy (dates seen: Sep to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) BACTERIA: Arkansas Department of Health (ADH) Water Microbiology Laboratory https://healthy.arkansas.gov/?p=18835 (page changed 2026-11-30): total coliform and E. coli only, for a fee; it 'does not test minerals, parasites, or chemicals in private well water'; 'Private well water is not regulated by EPA'; kits from a Local Health Unit or the lab; must reach the lab within 30 hours; results in the MyPWS account in 2 to 3 business days. The $17.00 fee is on the instruction sheet linked from that page https://healthy.arkansas.gov/wp-content/uploads/ADH_PrivateDrinkingWaterCollectionInstructions113026.pdf (113026 in the file name), and on an older sheet and a 2020 Extension list, so three sources agree. The health unit page gives only the general number 1-800-462-0599. (b) CHEMISTRY: Arkansas Water Resources Center (AWRC) Water Quality Lab, University of Arkansas, Fayetteville, 479-502-9843, https://awrc.uada.edu/water-quality-lab/ . Prices from form AGRI-422 'Rev. Nov 2025' https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf (it redirects to a wpmucdn.com file host): Domestic package $110; VA Home Loan package $65; chloride, fluoride, nitrate, sulfate $15 each; single elements $20 for the first and $10 for each more; trace elements $50; full metals $75; coliform and E. coli $30 or $40. Extension's page https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx lists pH $10, hardness $30, metals suite $50 and calls it a partial list. Domestic package: fluoride, chloride, sulfate, nitrate, pH, conductivity, alkalinity, hardness, dissolved solids, calcium, copper, iron, magnesium, manganese, sodium, corrosion index; NOT arsenic, lead or bacteria. Delivery https://awrc.uada.edu/water-quality-lab/sample-submission/ : overnight on ice, within 36 hours; Monday to Thursday 8:00 to 4:30, Friday before noon. Result times are not stated. The lab's page says it is closed for the holidays until Monday, January 4, 2027. (c) LIMIT OF THAT LAB: its own fact sheet FS-2017-02 (February 2017) https://awrc.uada.edu/files/2022/10/FS-2017-02-Domestic-Routine_V5.pdf says it does not have the 'level of precision and accuracy to detect metals such as arsenic, cadmium, and lead' at levels that cause problems. The 2025 form still sells both tests, and the lab has since moved to a new building. We don't know if this has changed, so the arsenic and lead cards tell people to ask first. HUMAN CHECK, IMPORTANT: call 479-502-9843 and ask for the arsenic and lead detection limits. (d) CERTIFIED LABS: no public Arkansas list was found. EPA's 2023 table says 'AR DW laboratory list (submit request)' under ADH: https://www.epa.gov/system/files/documents/2023-03/state-cert-programs-certify-labs-to-conduct-drinking-water-analyses.pdf . ADH Engineering Section 501-661-2623 is on the cover of ADH's 2025 compliance report https://healthy.arkansas.gov/wp-content/uploads/ACR-2025.pdf . We are assuming that office can send the list; HUMAN CHECK. (e) WELLS: the Arkansas Water Well Construction Commission (501-682-1611, https://portal.arkansas.gov/state_agencies/department-of-agriculture/natural-resources-division/arkansas-water-well-construction-commission ) regulates well construction and pump installation, and contractors must be licensed. No page said that any state office tests home wells unasked. || BACTERIA: Benton County study, Cox, Ogden and Slavik, 1980, Journal of the Arkansas Academy of Science 34, https://core.ac.uk/download/84120811.pdf : '68% (45/66) had counts of one or more colonies per 100 ml' for total coliform; fecal coliform 6 of 62 wells (the table says 63), about 9%. Fecal coliform is not the same test as E. coli. Strawberry River: WQ04-01-1, https://www.adeq.state.ar.us/water/planning/pdfs/publications/WQ04-01-1.pdf , 53 wells and 9 springs, August and September 2002 (a dry season); the one with bacteria was an open pool in Evening Shade. Rock and rain: https://pubs.usgs.gov/sir/2014/5149/pdf/sir2014-5149_Abstract.pdf . LEFT OUT: a law firm blog of April 7, 2009, quoting KTHV television and a state health official, says 28 of 84 tested wells in Conway County and 85 wells in Benton County had E. coli ( https://marlerclark.com/news_events/e-coli-showing-up-in-too-much-arkansas-private-well-water ). Not used: second hand, and people who send samples often already suspect a problem. HUMAN CHECK: ask the state lab for a recent yearly count of private well samples and positives; this is the biggest gap. 2025: one E. coli limit violation (Reed Waterworks, April 1, 2025), https://healthy.arkansas.gov/wp-content/uploads/ACR-2025.pdf . KIT: $17.00 check or money order; register as 'Private Submitter' at pws.adh.arkansas.gov, confirm by email, scan the bottle's QR code. This is hard for people with no internet; the sheet names no other way, and the offer of help at the health unit is assumed. HUMAN CHECK. MAIL: only overnight mail is advised. FLOOD GUIDE: FSA9538, November 2018, https://www.uaex.uada.edu/publications/pdf/FSA-9538.pdf : 100 to 200 ppm chlorine, stand at least 2 to 3 hours, flush; no recipe is copied. It was written with poultry farms in mind. It says little about retesting; 'test again' is from our base card. LICENSES: https://agriculture.arkansas.gov/arkansas-water-well-construction/information-for-the-public . HEALTH: base card's statements; only the Texas line in item 3 changed. LIMITS: only the well-test row changed; the source (FSA9803, for produce farms) gives zero generic E. coli for human consumption, and 'don't drink the water until' is our wording. BOIL TIME: CDC, 1 minute, or 3 minutes above 6,500 feet; no part of Arkansas is that high (general geography). Yearly testing: CDC page in the base card. OTHER LABS for bacteria in a 2023 Extension list (prices may be old): Fayetteville 479-502-9843, Little Rock 501-455-3233, Fort Smith 479-646-1585. || SECOND READER 2026-12-25: SAFETY FIX: the flood step sent people to clean a flooded well with no warning about the pump. Added EPA's electric shock warning and the 7 to 10 day wait before testing, https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf (re-read; Extension's guide does not mention electrical danger or a retest date). EPA updated that sheet in October 2024; the new PDF was not read. Boil time, ready-to-use formula, $17, 30 hours, 8 to 4, 2 to 3 business days and the no-rinse line all confirmed at the source. 1980 study re-read: 45 of 66 total coliform, 6 of 62 (or 63) fecal; wells from random sampling plus three small chicken farming communities. Trimmed: the one site with bacteria in 2002 was a spring pool open to the air in Evening Shade. 888-884-5565 is the toll-free line of Extension's STATE office, not a county office, so the contact name now says so and tells people to ask for their county.  Also moved here: floods and well repairs are common times for germs to get in (step 2 says to test then). 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

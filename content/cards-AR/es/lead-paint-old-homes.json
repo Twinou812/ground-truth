@@ -1,0 +1,77 @@
+{
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde que nacieron o desde bebés en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la mejor manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos. Los CDC dicen que una prueba de plomo en la sangre es la mejor manera de saber.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños menores de 6 años, sobre todo los bebés que gatean y los niños pequeños que se meten las manos y los juguetes a la boca, y las mujeres embarazadas (el plomo puede pasar al bebé). Las familias en viviendas de renta viejas con pintura pelada tienen el mayor riesgo. En 2023 se reportó que 277 niños de Arkansas tenían un nivel elevado de plomo en la sangre, dice el departamento de salud del estado. Ese número cuenta solo a los niños que tuvieron la prueba y fueron reportados, así que no puede mostrar cuántos niños tienen plomo.",
+  "what_you_can_do": [
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Pregunte al médico de su hijo sobre una prueba de plomo en la sangre. Las reglas federales de Medicaid exigen una prueba a los 12 meses y otra a los 24 meses. Un niño de 24 a 72 meses (2 a 6 años) sin ninguna prueba de plomo registrada también debe recibir una. Si su hijo tiene Medicaid de Arkansas, pida la prueba de sangre, no solo las preguntas sobre el plomo. Pregunte en la clínica si tiene algún costo.",
+      "cost": "varía",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa construida antes de 1978? Le deben dar un formulario de divulgación sobre el plomo, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato de renta. Los compradores tienen 10 días para hacer revisar la casa.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo (tampoco en seco). Para reparaciones o remodelaciones, contrate a un contratista con certificación de la EPA para trabajar de forma segura con plomo (lead-safe). Si lo que quiere es eliminar el peligro del plomo para siempre (en inglés, abatement), contrate a una empresa certificada por el Arkansas Department of Health (el departamento de salud de Arkansas). La lista está en la página de este enlace, o llame al 501-671-1472. Mantenga a los niños y a las mujeres embarazadas lejos hasta que termine la limpieza.",
+      "cost": "varía",
+      "source": "https://healthy.arkansas.gov/programs-services/topics/lead-based-paint-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas Department of Health, Lead-Based Paint Program: programa de pintura con plomo (501-671-1472)",
+      "why": "Certifica a las personas y empresas que eliminan pintura con plomo en Arkansas, y tiene la lista. Preguntas sobre la pintura con plomo en una casa vieja.",
+      "url": "https://healthy.arkansas.gov/programs-services/topics/lead-based-paint-program"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Preguntas sobre el plomo, sobre contratistas lead-safe para reparaciones y remodelaciones, y qué hacer si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "AI translation, not yet read by a native speaker. Sources, conflicts and open questions are in the English file: cards-AR/lead-paint-old-homes.json. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker."
+}

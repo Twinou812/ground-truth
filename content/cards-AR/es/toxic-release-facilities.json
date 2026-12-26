@@ -1,0 +1,65 @@
+{
+  "where_it_comes_from": "Algunas industrias, como plantas químicas, refinerías, plantas de electricidad y plantas de metales, deben reportar sobre los químicos de una lista. La regla cubre los sitios con 10 o más trabajadores de tiempo completo que usan más de una cantidad fija. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En Arkansas, el reporte de cada compañía va a la EPA y a la agencia ambiental del estado (DEQ).",
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI deja fuera los negocios pequeños, el tráfico y muchos químicos. También deja fuera los sitios de perforación y fracturación (fracking) de gas natural, aunque la EPA agregó las plantas que procesan gas en 2021. Arkansas tiene pozos de petróleo y de gas en el sur y en el norte. Por eso, un lugar sin instalaciones del TRI todavía puede tener contaminación.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un olor fuerte a químicos o a gas, o una persona herida, aléjese y llame primero al 911. Si hay un derrame o una fuga que necesita ayuda de inmediato, llame a la Arkansas Division of Emergency Management (la agencia de emergencias de Arkansas) al 1-800-322-4012. Luego llame al departamento ambiental del estado al 501-682-0716. Si nadie contesta fuera del horario, deje un mensaje.",
+      "cost": "gratis",
+      "source": "https://ee.arkansas.gov/faqs/where-do-i-submit-a-complaint-or-environmental-concern/"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Si hay olores, humo, polvo o basura tirada que no son una emergencia, anote la fecha, la hora, el lugar exacto y lo que nota, con puntos de referencia como calles y arroyos. Luego ponga una queja en línea con la Arkansas Division of Environmental Quality (DEQ, la agencia ambiental de Arkansas), o llame al 501-682-0744. DEQ dice que investiga las quejas sin nombre. Su queja es un registro público, así que no ponga su nombre si quiere mantenerlo en privado.",
+      "cost": "gratis",
+      "source": "https://www.adeq.state.ar.us/complaints/complaint_instructions.html"
+    },
+    {
+      "step": "Revise lo que encontró el estado. DEQ tiene listas públicas en línea de quejas, inspecciones y permisos. Puede buscar una instalación y ver qué se reportó y qué hizo DEQ.",
+      "cost": "gratis",
+      "source": "https://adeq.state.ar.us/home/databases.aspx"
+    },
+    {
+      "step": "Vea si una planta cercana está pidiendo un permiso de aire nuevo. DEQ publica los borradores de permisos de aire de más o menos los últimos 75 días. El público tiene por lo menos 30 días para comentar. Llame al 501-682-0744 y pregunte a la Air Permits Branch (oficina de permisos de aire) por la fecha límite.",
+      "cost": "gratis",
+      "source": "https://adeq.state.ar.us/air/permits/draft_noi.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas Division of Environmental Quality, DEQ: agencia ambiental de Arkansas (501-682-0744 o 888-233-0326)",
+      "why": "Reporte contaminación, basura tirada o posibles infracciones. Líneas directas: aire 501-682-0773, agua 501-682-0972, basura tirada 501-682-0877, desechos peligrosos 501-682-0833.",
+      "url": "https://www.adeq.state.ar.us/complaints"
+    },
+    {
+      "name": "Arkansas Division of Emergency Management: agencia de emergencias (1-800-322-4012)",
+      "why": "Derrames, fugas o emisiones que necesitan ayuda de inmediato. Si hay personas en peligro, llame primero al 911. Si nadie contesta, el estado también da el 501-683-6705.",
+      "url": "https://ee.arkansas.gov/faqs/where-do-i-submit-a-complaint-or-environmental-concern/"
+    },
+    {
+      "name": "Arkansas Oil and Gas Commission: comisión de petróleo y gas (sur: 870-862-4965; norte: 479-646-6611)",
+      "why": "Derrames y contaminación en pozos de petróleo y de gas. La oficina de El Dorado cubre el sur de Arkansas, y la de Fort Smith cubre el norte.",
+      "url": "https://aogc.state.ar.us/About/Directory.aspx"
+    },
+    {
+      "name": "National Response Center: centro nacional de respuesta (1-800-424-8802)",
+      "why": "Línea federal para reportar una emergencia ambiental. Llame primero al 911.",
+      "url": "https://echo.epa.gov/report-environmental-violations"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "AI translation, not yet read by a native speaker. Sources, conflicts and open questions are in the English file: cards-AR/toxic-release-facilities.json. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker."
+}

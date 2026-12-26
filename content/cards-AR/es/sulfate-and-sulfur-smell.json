@@ -1,0 +1,54 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que viven en los pozos y las tuberías y que no hacen daño. Si solo huele el agua caliente, la causa probable es una varilla de metal dentro del calentador de agua. En Arkansas, parte del sulfato más alto viene de pozos viejos y poco profundos de los condados de Drew y Lincoln. En 67 muestras de la capa de roca de ahí, el resultado del medio fue de 110 mg/L, y 26 pasaron de 250 mg/L, donde puede cambiar el sabor. El más alto fue de 3,080. Para el año 2000, los pozos que todavía funcionaban ahí se usaban sobre todo para jardines. En 127 pozos de casas analizados en 2011 en los condados de Van Buren y Faulkner, el resultado del medio fue de 4.3 mg/L.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, abra la llave del agua fría y luego la del agua caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Analice el sulfato. Lo hace el laboratorio de agua de la Universidad de Arkansas. Llame al 479-502-9843 para pedir una botella. Si está alto, use agua embotellada para preparar la fórmula del bebé. La lista del laboratorio no muestra el sulfuro de hidrógeno, así que pregunte. Ese gas sale rápido del agua y la muestra se maneja de forma especial.",
+      "cost": "$15 por el sulfato",
+      "source": "https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf"
+    },
+    {
+      "step": "Haga la prueba de bacterias del pozo para descartar aguas negras. La unidad de salud de su zona (Local Health Unit) tiene el kit.",
+      "cost": "$17",
+      "source": "https://healthy.arkansas.gov/wp-content/uploads/ADH_PrivateDrinkingWaterCollectionInstructions113026.pdf"
+    },
+    {
+      "step": "Si también tiene manchas rojas, cafés o negras, pida el paquete para casas del laboratorio. Mide hierro, manganeso, sulfato, nitrato, flúor y más. Las manchas rojas normalmente son de hierro, y las negras, de manganeso.",
+      "cost": "$110",
+      "source": "https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo, un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente). Los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas Water Resources Center Water Quality Lab (laboratorio de agua de la Universidad de Arkansas, en Fayetteville; 479-502-9843)",
+      "why": "Pida una prueba de sulfato. Pregunte por el sulfuro de hidrógeno.",
+      "url": "https://awrc.uada.edu/water-quality-lab/"
+    },
+    {
+      "name": "La unidad de salud de su zona (Local Health Unit, Arkansas Department of Health; 1-800-462-0599)",
+      "why": "Pida el kit para la prueba de bacterias.",
+      "url": "https://healthy.arkansas.gov/health-units/"
+    },
+    {
+      "name": "Extension de la Universidad de Arkansas, oficina estatal (University of Arkansas Extension; 888-884-5565)",
+      "why": "Pida la oficina de su condado. Puede ayudar con olores, manchas y opciones de tratamiento.",
+      "url": "https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx"
+    },
+    {
+      "name": "Arkansas Water Well Construction Commission (comisión estatal de construcción de pozos; 501-682-1611)",
+      "why": "Pregunte por contratistas de pozos con licencia si el pozo necesita trabajo.",
+      "url": "https://portal.arkansas.gov/state_agencies/department-of-agriculture/natural-resources-division/arkansas-water-well-construction-commission"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-AR/sulfate-and-sulfur-smell.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker."
+}

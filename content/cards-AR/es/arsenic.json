@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "En Arkansas, el arsénico alto se ha encontrado sobre todo en pozos poco profundos de las tierras planas de cultivo del Delta, en el este. El estado cree que sale de capas de hierro que cubren la arena bajo la tierra, no de productos químicos agrícolas. En 1999 y 2000 analizó 118 pozos poco profundos en el sureste, la mayoría pozos agrícolas. En 21 de ellos, más o menos 1 de cada 5, el arsénico pasó de 10 ppb, el límite para el agua pública. El más alto tenía cerca de 50 ppb. El resultado del medio en los pozos del Delta fue de 2.8 ppb. Otro grupo de resultados de pozos del Delta llegó hasta 80 ppb. El mismo informe no encontró ningún resultado de más de 10 ppb en los pozos que revisó en los Ozarks, en las montañas Ouachita y en los más profundos del este.",
+  "most_at_risk": "Las personas que toman por muchos años agua sin tratar de un pozo poco profundo en el Delta. Científicos federales usaron un modelo de computadora para calcular que unas 1,100 personas en Arkansas toman agua de pozos de casa con más de 10 ppb. El número real podría estar entre unas 800 y 1,700. Es menos de 1 de cada 100 personas que usan pozos de casa allí. No encontramos ningún estudio reciente del estado sobre el arsénico en pozos de casas, así que nadie puede decir en qué casas. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe qué tan profundo es su pozo. Revise los papeles de la persona que lo perforó. En el Delta, el estado encontró el problema del arsénico en los pozos poco profundos, no en los más profundos que usan los pueblos. Tener allí un pozo poco profundo es una buena razón para analizarlo.",
+      "cost": "gratis",
+      "source": "https://www.adeq.state.ar.us/water/planning/pdfs/publications/WQ03-03-1.pdf"
+    },
+    {
+      "step": "Llame al laboratorio de agua de la Universidad de Arkansas al 479-502-9843. Antes de pagar, pregunte si su prueba de arsénico puede medir hasta un nivel tan bajo como 10 ppb. La guía del propio laboratorio, de 2017, decía que no podía medir el arsénico con suficiente precisión en los niveles que importan para la salud. No sabemos si eso ha cambiado.",
+      "cost": "$20 solo por el arsénico; $110 por un paquete para casas que lo incluye",
+      "source": "https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf"
+    },
+    {
+      "step": "Si ese laboratorio no puede, pida al departamento de salud del estado su lista de laboratorios certificados de agua potable. Llame al 501-661-2623. Luego pida a un laboratorio una prueba de arsénico y el precio. El laboratorio del departamento de salud solo analiza gérmenes en los pozos de casas, no arsénico.",
+      "cost": "preguntar es gratis; los precios de los laboratorios varían",
+      "source": "https://www.epa.gov/system/files/documents/2023-03/state-cert-programs-certify-labs-to-conduct-drinking-water-analyses.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb, use otra fuente, como agua embotellada, para tomar y cocinar hasta que pueda tratarla. El riesgo principal viene de tragar arsénico por muchos años.",
+      "cost": "varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas Water Resources Center Water Quality Lab (laboratorio de agua de la Universidad de Arkansas, en Fayetteville; 479-502-9843)",
+      "why": "Pregunte por la prueba de arsénico, qué tan bajo puede medir y cómo enviar una muestra.",
+      "url": "https://awrc.uada.edu/water-quality-lab/"
+    },
+    {
+      "name": "Arkansas Department of Health, Engineering Section (oficina de agua potable del departamento de salud; 501-661-2623)",
+      "why": "Pida la lista de laboratorios certificados de agua potable. Si tiene agua de la ciudad, pregunte por los resultados de arsénico de su sistema.",
+      "url": "https://healthy.arkansas.gov/wp-content/uploads/ACR-2025.pdf"
+    },
+    {
+      "name": "Extension de la Universidad de Arkansas, oficina estatal (University of Arkansas Extension; 888-884-5565)",
+      "why": "Pida la oficina de su condado. Puede ayudar con el agua de pozo. Pregunte por las botellas para muestras y qué significa un resultado.",
+      "url": "https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-AR/arsenic.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

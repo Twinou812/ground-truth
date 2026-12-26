@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo por los fertilizantes de los cultivos, los sistemas sépticos y los desechos de animales. En el norte y el noroeste de Arkansas, la roca está llena de grietas, así que lo que hay en el suelo puede llegar rápido a los pozos. De 1993 a 1995, científicos federales analizaron 211 pozos y manantiales en los Ozarks de cuatro estados. El resultado del medio fue de 1.7 mg/L en la capa de roca de arriba y de 0.44 mg/L en la más profunda. Cuatro de 225 muestras pasaron el límite de 10 mg/L. En 2002, el estado analizó 62 pozos y manantiales en el noreste. El promedio fue de 1.3 mg/L, y dos pozos pasaron el límite. En el sur, científicos federales encontraron muchos pozos por encima del límite en los condados de Calhoun y Bradley, sobre todo pozos poco profundos. Estas pruebas son viejas.",
+  "most_at_risk": "Los bebés de menos de 6 meses que toman fórmula preparada con agua de pozo. Las personas embarazadas también pueden querer saber sus niveles. En Arkansas, las familias con pozos poco profundos o cavados a mano, y las familias cerca de pastos, gallineros o sistemas sépticos en los Ozarks, tienen más razones para hacer la prueba. Al agua de la ciudad se le hacen pruebas de nitrato. El estado dice que ningún sistema de agua pública de Arkansas pasó el límite de nitrato en 2025.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el nitrato. Hervirla hace que el nitrato quede más concentrado.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Haga analizar el nitrato de su pozo al menos una vez al año, y antes de que llegue un bebé a casa o si alguien queda embarazada. El laboratorio de agua de la Universidad de Arkansas hace la prueba. Llame al 479-502-9843 para pedir una botella. Mantenga la muestra en hielo y hágala llegar antes de 36 horas.",
+      "cost": "$15 más el envío",
+      "source": "https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf"
+    },
+    {
+      "step": "Haga la prueba de bacterias al mismo tiempo, porque el nitrato alto puede ser señal de que los desechos de una fosa séptica o de animales están llegando al pozo. La unidad de salud de su zona (Local Health Unit) tiene el kit. El laboratorio del estado solo busca gérmenes, no nitrato. Por eso necesita las dos pruebas, o el paquete para casas de $110 del laboratorio de la universidad, que incluye las dos.",
+      "cost": "$17",
+      "source": "https://healthy.arkansas.gov/wp-content/uploads/ADH_PrivateDrinkingWaterCollectionInstructions113026.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 mg/L, use agua embotellada para la fórmula del bebé hasta que una nueva prueba muestre que está por debajo de 10.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Para tratar el agua, la ósmosis inversa es el tipo que NSF tiene en su lista como certificado para nitrato. Mantenga las fosas sépticas, los fertilizantes, el estiércol de pollo y los corrales de animales lejos del pozo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas Water Resources Center Water Quality Lab (laboratorio de agua de la Universidad de Arkansas, en Fayetteville; 479-502-9843)",
+      "why": "Pida una prueba de nitrato. Pregunte cómo mantener fría la muestra y qué días enviarla.",
+      "url": "https://awrc.uada.edu/water-quality-lab/"
+    },
+    {
+      "name": "La unidad de salud de su zona (Local Health Unit, Arkansas Department of Health; 1-800-462-0599)",
+      "why": "Pida el kit para la prueba de bacterias y pregunte quién atiende los problemas de fosas sépticas en su condado.",
+      "url": "https://healthy.arkansas.gov/health-units/"
+    },
+    {
+      "name": "Extension de la Universidad de Arkansas, oficina estatal (University of Arkansas Extension; 888-884-5565)",
+      "why": "Pida la oficina de su condado. Puede ayudar con los pozos y para mantener lejos de ellos los fertilizantes y el estiércol de pollo.",
+      "url": "https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-AR/nitrate.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

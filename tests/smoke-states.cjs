@@ -136,5 +136,21 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }
+  // 7. States with their own wells, coal and stream records: every phone the place should show, its numbers, and no other state's offices.
+  for (const [z, lang, phone, expect] of [
+    ["71730", "en", [/870-862-4965/, /479-502-9843/], /orphaned well/], ["71730", "es", [/870-862-4965/, /479-502-9843/], /pozos? huérfanos?/], ["72201", "en", [/501-661-2623/], /Little Rock|Central Arkansas/],
+  ]) {
+    ({ w, d, errs } = await open());
+    if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
+    const box = d.getElementById("zip");
+    Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, z);
+    box.dispatchEvent(new w.Event("input", { bubbles: true }));
+    await wait(100);
+    d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+    t = text(d).replace(/\(globalThis\[[\s\S]*$/, "");
+    console.log(`typed ${z} (${lang}) -> state phone:`, phone.every((p) => p.test(t)), "| its own records:", expect.test(t), "| no other state's office:", !/TCEQ|NMED|LDEQ|AgriLife|ODEQ/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t));
+    console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+    if (process.env.SHOW === z + lang) console.log(t);
+  }
   process.exit(0);
 })();

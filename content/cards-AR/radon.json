@@ -1,0 +1,117 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets into homes through cracks and gaps. The best Arkansas home survey we found is from January to March 1989. It tested 262 homes. The average was 2.0 pCi/L, and half the homes were at 1.1 or less. But 33 of them, about 1 in 8, were over 4, the level where EPA says to fix a home. The highest was 30.9. High homes turned up in the west and northwest, and some in central Arkansas, but the type of rock did not predict which ones. Homes built underground averaged 6.6. Well water can add a little, usually under 5% of the radon in a home's air.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Call the state radon program at 501-661-2621 before you buy a kit. Ask if it knows of any free or low-cost kits now. We found no page that promises free kits in Arkansas.",
+      "cost": "free",
+      "source": "https://healthy.arkansas.gov/programs-services/public-health-safety/is-my-home-safe/radon-gas/"
+    },
+    {
+      "step": "Buy a test kit at a hardware store, or by phone at 1-800-767-7236. The state says a kit is a simple and inexpensive way to test. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. EPA says it costs about as much as other common home repairs. Get more than one price, and test again after.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check your contractor yourself before you pay. Arkansas does not license radon testers or contractors, and has no law on who may do this work. Ask for proof of certification from one of the two national programs EPA recognizes, NRPP or NRSB.",
+      "cost": "free",
+      "source": "https://healthy.arkansas.gov/wp-content/uploads/Arkansas-Radon-Fact-Sheet-6.10.2026.pdf"
+    },
+    {
+      "step": "Don't count on opening windows or only sealing cracks. Radon is usually back within about 12 hours after the windows close, and sealing alone hasn't been shown to work well.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arkansas radon program, Department of Health (501-661-2621)",
+      "why": "Questions about testing and your result. You can also email ADH.EPI.Radon@arkansas.gov. The state has its radon fact sheet and testing checklist in Spanish too.",
+      "url": "https://healthy.arkansas.gov/programs-services/public-health-safety/is-my-home-safe/radon-gas/"
+    },
+    {
+      "name": "National Radon Program Services, Kansas State University (1-800-767-7236)",
+      "why": "Buy a test kit by phone.",
+      "url": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arkansas card written 2026-12-25. Pages were read through a fetch tool that summarizes and often returned a stored copy, so a person should open each link once. Only where_it_comes_from, what_you_can_do and who_to_call are Arkansas's; every other field is copied word for word from the West Virginia card, itself copied from content/cards-NM/radon.json, whose reviewer_notes hold those sources. In what_you_can_do, items 3, 4, 5, 7 and 8 are also carried over (CDC and EPA). SURVEY: Metzger, 262 homes, January to March 1989, charcoal containers, https://aivc.org/sites/default/files/airbase_4567.pdf : mean 2.0, median 1.1, 33 homes (12.6%) above the 4 pCi/L action level, highest 30.9, underground homes 6.6; homes in counties thought to have more soil gas 2.1, others 1.9; 'Despite the absence of any apparent correlation between radon levels and geologic zone'. Homes were picked by geologic zone and housing type, so it is not a simple random sample. The number of underground homes was not read. Winter only. Not confirmed by a second source. PROGRAM: https://healthy.arkansas.gov/programs-services/public-health-safety/is-my-home-safe/radon-gas/ (changed August 17, 2026) gives 501-661-2621, and so does the August 17, 2026 fact sheet https://healthy.arkansas.gov/wp-content/uploads/Arkansas-Radon-Fact-Sheet-8.17.2026.pdf . CONFLICT: the June 10 and July 31, 2026 sheets give 501-661-2232. We used the newer one. HUMAN CHECK: call it. The page says kits are at 'a local hardware store' and gives no price and no free kits; EPA says free kits are 'sometimes' available: https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free . HUMAN CHECK: price at sosradon.org/purchase-kits (not opened). NO LICENSE: 'Arkansas does not have laws that regulate indoor radon or set qualifications for radon professionals', https://healthy.arkansas.gov/wp-content/uploads/Arkansas-Radon-Fact-Sheet-6.10.2026.pdf . MAP: https://healthy.arkansas.gov/wp-content/uploads/AR-Radon-Facts-orange-header-alpha-map-10.27.25.pdf says it comes from 'indoor radon data (2001-2015) analyzed by Alpha Energy'; the June 2026 sheet says results come from Eurofins, a testing lab. The county colors are only in the picture, so NO COUNTY LEVELS are given. HUMAN CHECK: open the map and add the zones by county, and ask the program for test counts. WELL WATER: USGS Circular 1158, https://pubs.usgs.gov/circ/circ1158/circ1158.4D.html : 73 wells (53 home, 20 town), 99 to 2,065 pCi/L, median 269, nearly 44% over 300; no split by state. EPA proposed 300 but never made it final. 'Under 5%' is from PMID 28215805, which cites EPA (read for the West Virginia card). SPANISH: the quit-smoking step uses the CDC Spanish line and link, as in the West Virginia card. || SECOND READER 2026-12-25: Metzger re-read: 262, mean 2.0, median 1.1, 33 homes (12.6%), about 20 underground homes averaging 6.6, of which 12 were over 4, and 30.9 was in an underground home; high levels were also found in central Arkansas, now said. REMOVED: 'tests from 2001 to 2015' for the county map, because the state's June 2026 fact sheet says 2001 to 2023 and the August one gives no years. Moved here: 73 Ozark wells in the 1990s, about 4 in 10 over a level EPA once proposed. Phone 501-661-2621 is on the state page and the August 17, 2026 sheet; the June sheet has 501-661-2232. The page itself hides the e-mail address; the fact sheets print it. National numbers and the Spanish quit line confirmed. "
+}

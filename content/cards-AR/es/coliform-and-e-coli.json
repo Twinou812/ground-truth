@@ -1,0 +1,116 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales o agua de inundaciones. También pueden entrar desde la superficie por una tapa agrietada, un revestimiento (casing) dañado o un mal sello. En el norte y el noroeste de Arkansas, la lluvia puede correr por las grietas de la roca directo al agua subterránea. En un estudio de 1980 en el condado de Benton, cerca de 2 de cada 3 pozos analizados tenían coliformes. Cerca de 1 de cada 10 tenía los de tipo fecal, que vienen de personas o animales. Un estudio del estado de 2002 en el noreste encontró bacterias en solo 1 de 62 pozos y manantiales. Estos estudios son viejos, y no encontramos un conteo reciente de pozos de casas. En 2025, el estado anotó un sistema de agua pública por encima del límite de E. coli.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Arkansas.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "La oficina de Extension de la Universidad de Arkansas indica cero E. coli para el agua potable, según las reglas de la EPA. Si su prueba encuentra coliformes o E. coli, no tome el agua hasta que se repare el pozo y una nueva prueba salga limpia.",
+      "source": "https://www.uaex.uada.edu/publications/pdf/FSA9803.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si una prueba encuentra E. coli, o su sistema de agua manda un aviso de hervir el agua, use agua embotellada o hiérvala primero. Deje que hierva con fuerza durante 1 minuto y luego déjela enfriar. Hágalo con el agua para tomar, cocinar o cepillarse los dientes, y para las mascotas. Si le da fórmula a un bebé, use la que viene lista para tomar si puede.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Haga la prueba de bacterias de su pozo al menos una vez al año, y después de una inundación, una reparación del pozo o un cambio de sabor, color u olor. Pida el kit en la unidad de salud de su zona (Local Health Unit). El laboratorio del estado busca coliformes y E. coli. Se paga con cheque o giro postal (money order) y primero hay que registrarse en internet, así que pida ayuda en la unidad de salud si la necesita.",
+      "cost": "$17",
+      "source": "https://healthy.arkansas.gov/wp-content/uploads/ADH_PrivateDrinkingWaterCollectionInstructions113026.pdf"
+    },
+    {
+      "step": "Use solo la botella del kit y no la enjuague. El laboratorio tiene que recibir la muestra antes de 30 horas, de lunes a viernes, de 8 am a 4 pm. Puede dejarla en la unidad de salud antes de que salga el mensajero ese día, así que pregunte a qué hora es. Los resultados llegan en 2 o 3 días hábiles.",
+      "cost": "incluido en los $17",
+      "source": "https://healthy.arkansas.gov/?p=18835"
+    },
+    {
+      "step": "Si el agua de una inundación cubrió su pozo, considérelo sucio hasta que se limpie y se analice. La EPA dice que no prenda la bomba hasta que un profesional revise los cables, por el peligro de una descarga eléctrica. La oficina de Extension de la Universidad de Arkansas tiene una guía gratis para limpiar un pozo con cloro fuerte. Nunca tome esa agua con cloro fuerte, y no deje que vaya a su fosa séptica. Déjela correr hasta que ya no huela a cloro. La EPA dice que haga la prueba de 7 a 10 días después, antes de tomar el agua.",
+      "cost": "guía gratis; el cloro se paga aparte",
+      "source": "https://www.uaex.uada.edu/publications/pdf/FSA-9538.pdf"
+    },
+    {
+      "step": "Si la prueba sigue encontrando gérmenes, el pozo puede estar agrietado o mal sellado. Llame a la comisión de pozos del estado al 501-682-1611 y pregunte cómo encontrar un contratista de pozos con licencia. Los contratistas deben tener licencia del estado.",
+      "cost": "preguntar es gratis; las reparaciones varían",
+      "source": "https://agriculture.arkansas.gov/arkansas-water-well-construction/information-for-the-public"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La unidad de salud de su zona (Local Health Unit, Arkansas Department of Health; 1-800-462-0599)",
+      "why": "Kits para la prueba de bacterias, horarios para dejar la muestra y qué hacer después de un mal resultado.",
+      "url": "https://healthy.arkansas.gov/health-units/"
+    },
+    {
+      "name": "Laboratorio estatal de bacterias en el agua de Arkansas (Water Microbiology Laboratory, 201 S. Monroe St., Little Rock)",
+      "why": "También puede llevar la muestra usted mismo. La página no da un teléfono del laboratorio. Llame al 1-800-462-0599.",
+      "url": "https://healthy.arkansas.gov/?p=18835"
+    },
+    {
+      "name": "Extension de la Universidad de Arkansas, oficina estatal (University of Arkansas Extension; 888-884-5565)",
+      "why": "Pida la oficina de su condado y la guía gratis para limpiar un pozo inundado.",
+      "url": "https://www.uaex.uada.edu/environment-nature/water/water-testing.aspx"
+    },
+    {
+      "name": "Arkansas Water Well Construction Commission (comisión estatal de construcción de pozos; 501-682-1611)",
+      "why": "Contratistas de pozos con licencia y reglas de construcción de pozos.",
+      "url": "https://portal.arkansas.gov/state_agencies/department-of-agriculture/natural-resources-division/arkansas-water-well-construction-commission"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-AR/coliform-and-e-coli.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

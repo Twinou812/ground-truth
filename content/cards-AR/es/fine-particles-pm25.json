@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El humo del escape de carros y camiones, las plantas de electricidad, las fábricas, los motores de diésel, la quema de leña o de basura, y el polvo. En Arkansas, el humo también viene de campos de cultivo que se queman después de la cosecha y de quemas planeadas en los bosques. El humo de incendios en otros estados y países también puede llegar con el viento. Los monitores del estado muestran que la mayoría de los lugares de Arkansas promediaron de 7.7 a 8.6 entre 2021 y 2023, por debajo de la norma anual de 9.0 (microgramos en un metro cúbico de aire). Dos monitores en el condado de Pulaski (9.3 y 10.0) y uno en El Dorado (9.3) la pasaron. En septiembre de 2026, la EPA le dijo al estado que uno o más monitores de Arkansas quizás no cumplan la norma. La decisión final debe salir a más tardar el 6 de febrero de 2027.",
+  "honest_limits": "Los datos del aire de su zona vienen de monitores o de modelos, muchas veces a millas de distancia. No son una medición del aire de su casa o de su calle. El aire cerca de una autopista con mucho tráfico o de un montón de cosas quemándose puede estar mucho peor que el número de la zona. Los resultados de salud son sobre promedios de largo plazo en muchas personas; no le pueden decir su propio riesgo. Arkansas tiene solo unos diez sitios que miden estas partículas para la norma anual, así que la mayoría de los pueblos no tienen ninguno. El estado dice que el humo de incendios forestales de Canadá y México subió algunas de sus mediciones de 2022 y 2023, y pidió a la EPA que no cuente esos días.",
+  "what_you_can_do": [
+    {
+      "step": "Revise la calidad del aire cada día en AirNow (sitio web o app gratis) y regístrese para recibir alertas gratis de EnviroFlash por correo electrónico. En los días con humo, mire su Fire and Smoke Map (mapa de incendios y humo). En los días malos, mantenga las ventanas cerradas y haga el ejercicio fuerte adentro.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "¿Hay humo de un campo o de un bosque? Puede ser una quema planeada. A los agricultores y a quienes manejan los bosques se les pide que sigan guías sobre el humo, pero las guías son voluntarias. Cierre las ventanas y quédese adentro hasta que se despeje. Si el fuego parece fuera de control, llame primero al 911. También puede reportar un incendio forestal al 1-800-468-8834.",
+      "cost": "gratis",
+      "source": "https://www.uaex.uada.edu/environment-nature/air-quality/smoke-management.aspx"
+    },
+    {
+      "step": "¿Un vecino quema basura? Las reglas de Arkansas prohíben quemar basura al aire libre, y eso incluye quemarla en barriles. Quemar hojas y ramas de su propio terreno se permite en algunos lugares, pero no se recomienda. Si hay peligro de fuego o una molestia, llame a los bomberos o al sheriff de su zona. Por la contaminación del aire, ponga una queja con la agencia ambiental del estado (DEQ).",
+      "cost": "gratis",
+      "source": "https://adeq.state.ar.us/air/compliance/yardwaste.aspx"
+    },
+    {
+      "step": "Haga un purificador con un ventilador de caja: pegue con cinta un filtro de calefacción MERV 13 de 20 x 20 pulgadas a un ventilador de caja (de 2012 o más nuevo, con la marca UL o ETL). Una cubierta de cartón ayuda. Cambie el filtro cuando se vea sucio, porque un filtro tapado casi no funciona.",
+      "cost": "unos $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    },
+    {
+      "step": "Si puede, use un purificador de aire HEPA en el cuarto donde duerme, del tamaño adecuado para ese cuarto.",
+      "cost": "varía",
+      "source": "PMID:37421892"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "La calidad del aire de hoy y el pronóstico para su zona, un mapa de incendios y humo, y alertas por correo electrónico.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "Arkansas Division of Environmental Quality, DEQ: agencia ambiental, contaminación del aire (501-682-0773)",
+      "why": "Reporte humo, polvo o quemas ilegales. También puede hacerlo en línea. No tiene que dar su nombre.",
+      "url": "https://www.adeq.state.ar.us/complaints"
+    },
+    {
+      "name": "Reportes de incendios forestales en Arkansas (1-800-468-8834)",
+      "why": "Línea del estado para reportar un incendio forestal. Si hay personas o casas en peligro, llame primero al 911.",
+      "url": "https://www.uaex.uada.edu/environment-nature/air-quality/smoke-management.aspx"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si tiene una enfermedad del corazón o de los pulmones, pregunte qué hacer en los días de aire malo.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "AI translation, not yet read by a native speaker. Sources, conflicts and open questions are in the English file: cards-AR/fine-particles-pm25.json. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,59 @@
+{
+  "where_it_comes_from": "El plomo normalmente llega al agua desde las tuberías, las llaves, la soldadura y las piezas de latón de la casa, o desde la línea que va a la calle. Las casas construidas antes de 1986 tienen más probabilidad de tener plomería con plomo. Los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa. Todos los sistemas de agua de Arkansas tenían que hacer una lista de los materiales de sus líneas de servicio antes del 16 de octubre de 2024. El estado dice que en 2023 se reportaron 277 niños de Arkansas con plomo alto en la sangre. Ese número solo cuenta a los niños que se hicieron la prueba, y no dice si la causa fue el agua. La pintura vieja y el polvo también son causas comunes. No encontramos ningún estudio sobre plomo en pozos de casas en Arkansas.",
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pida al médico o a la clínica de su hijo una prueba de plomo en la sangre. A los niños con Medicaid se les debe hacer la prueba a los 12 meses y otra vez a los 24 meses. A otros niños también se les puede hacer, así que pregunte.",
+      "cost": "varía",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Haga analizar el agua de su llave. Si tiene agua de la ciudad, primero pregunte a su compañía de agua de qué material es su línea de servicio y si puede analizar su agua. Para una prueba pagada, llame al laboratorio de agua de la Universidad de Arkansas al 479-502-9843. Pregunte primero si puede medir el plomo por debajo de 15 ppb, porque su guía de 2017 decía que no podía hacerlo con suficiente precisión. Si no puede, llame al 501-661-2623 y pregunte por los laboratorios certificados del estado.",
+      "cost": "$20 en el laboratorio de la universidad; otros laboratorios varían",
+      "source": "https://awrc.uada.edu/files/2026/01/AGRI-422_Sample-Submission.pdf"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte si su casa tiene una línea de servicio de plomo y cómo hacer analizar su agua. El número está en su recibo del agua.",
+      "url": "https://healthy.arkansas.gov/programs-services/public-health-safety/drinking-water-safety/lead-copper/"
+    },
+    {
+      "name": "Arkansas Department of Health, Lead-Based Paint Program (programa estatal de pintura con plomo; 501-671-1472)",
+      "why": "Preguntas sobre cómo proteger a los niños del plomo y sobre la pintura vieja.",
+      "url": "https://healthy.arkansas.gov/article/national-lead-poisoning-prevention-week-is-october-19-25-2025/"
+    },
+    {
+      "name": "Arkansas Department of Health, Engineering Section (oficina de agua potable del departamento de salud; 501-661-2623)",
+      "why": "La lista de laboratorios certificados y preguntas sobre el plomo en un sistema de agua pública.",
+      "url": "https://healthy.arkansas.gov/wp-content/uploads/ACR-2025.pdf"
+    },
+    {
+      "name": "National Lead Information Center (centro nacional de información sobre el plomo; 1-800-424-5323)",
+      "why": "Preguntas generales sobre el plomo en la casa.",
+      "url": "https://healthy.arkansas.gov/article/national-lead-poisoning-prevention-week-is-october-19-25-2025/"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-AR/lead.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: read line by line against the English and changed to match it; see the English file. Still an AI translation, not yet read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

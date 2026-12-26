@@ -152,3 +152,12 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB56b): ZIP codes of Texas, Louisiana, New Mexico and Oklahoma stand where their people live
 - 108 ZIP codes have another county and 68 only another point (pipeline-us/places/live_zip_places.csv), because the Census Bureau's point or most of the land was 10 miles or more from their people, or in another county. Distances start at the new point.
 - Oklahoma: the earthquake counts of 7 ZIP codes were counted again from there.
+
+## 2026-12-26 (JOB54): Arkansas added
+- Built by pipeline-us/ and pipeline-local/, not by hand. 658 community water systems, 0 of them told by county because nothing ties them to a ZIP code.
+- The county and the point of a ZIP code follow its people (pipeline-us/by_people.py): 16 have another county than by land, and 18 another point.
+- Sites that EPA's file has in the wrong place now stand where public papers show them (pipeline-us/places/facility_points.csv): Sloan Valve foundry.
+- 4,645 health violations from before the five years a report lists, 1 of them still open in EPA's file at 1 system (pipeline/older.py).
+- FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 308 ratings in 165 ZIP areas differ from the ones by land.
+- 72338 (Frenchmans Bayou) is in Arkansas's files: most of its land is on Tennessee's side, but its mail and 62 of its 75 people are in Arkansas (2020 Census).
+- 17,831 oil, gas and brine wells not marked plugged, 265 orphaned wells and 192 farms with a liquid waste permit, from the state's lists on December 25, 2026.

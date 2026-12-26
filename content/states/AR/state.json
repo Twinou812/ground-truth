@@ -1,0 +1,108 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      716,
+      729
+    ]
+  ],
+  "water_lookup": "https://health.arkansas.gov/Eng/WSlist.aspx",
+  "water_office": {
+    "phone": "5016612623",
+    "en": "the engineering section of the Arkansas Department of Health",
+    "es": "a la sección de ingeniería del Departamento de Salud de Arkansas"
+  },
+  "links": {
+    "boil": "https://health.arkansas.gov/wa_engTraining/boilwaterorder.aspx",
+    "radon": "https://healthy.arkansas.gov/programs-services/public-health-safety/is-my-home-safe/radon-gas/"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Arkansas posts the last 30 days of germ tests for each public water system. Pick your system to see its samples.",
+      "es": "Arkansas publica las pruebas de gérmenes de los últimos 30 días de cada sistema público de agua. Elija su sistema para ver sus muestras.",
+      "url": "https://health.arkansas.gov/Eng/BactiResults.aspx",
+      "link": {
+        "en": "See the last 30 days of germ tests",
+        "es": "Ver las pruebas de los últimos 30 días"
+      }
+    },
+    {
+      "section": "water",
+      "en": "We found no public list where you can look up the pipe that brings water to an Arkansas home. Water systems had to list what those pipes are made of by October 16, 2024. Call yours and ask if your line is lead. If your system can't tell you, or you have another question about public water, call the state's drinking water office at 501-661-2623.",
+      "es": "No encontramos una lista pública para buscar de qué es la tubería que lleva el agua a una casa en Arkansas. Los sistemas de agua tenían que hacer una lista del material de esas tuberías antes del 16 de octubre de 2024. Llame al suyo y pregunte si su tubería es de plomo. Si su sistema no puede decírselo, o tiene otra pregunta sobre el agua pública, llame a la oficina de agua potable del estado al 501-661-2623.",
+      "url": "https://healthy.arkansas.gov/programs-services/public-health-safety/drinking-water-safety/lead-copper/"
+    },
+    {
+      "section": "well",
+      "en": "To have a well tested for germs, get the kit from your county health unit. Call 1-800-462-0599 to find it. For arsenic, nitrate or lead, call the University of Arkansas water lab at 479-502-9843.",
+      "es": "Para analizar un pozo y buscar gérmenes, pida el kit en la unidad de salud de su condado. Llame al 1-800-462-0599 para encontrarla. Para arsénico, nitrato o plomo, llame al laboratorio de agua de la Universidad de Arkansas al 479-502-9843.",
+      "url": "https://healthy.arkansas.gov/health-units/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Arkansas",
+        "Ashley",
+        "Chicot",
+        "Clay",
+        "Craighead",
+        "Crittenden",
+        "Cross",
+        "Desha",
+        "Drew",
+        "Greene",
+        "Jackson",
+        "Jefferson",
+        "Lawrence",
+        "Lee",
+        "Lincoln",
+        "Lonoke",
+        "Mississippi",
+        "Monroe",
+        "Phillips",
+        "Poinsett",
+        "Prairie",
+        "Randolph",
+        "St. Francis",
+        "White",
+        "Woodruff"
+      ],
+      "zips": [
+        "72142"
+      ],
+      "en": "Shallow wells in the Delta can have arsenic and manganese even where the computer estimate says the chance is low. In one state study in the southeast, 21 of 118 shallow wells were over the arsenic limit for public water. Most of the wells tested were farm wells. If your well is shallow, test it.",
+      "es": "Los pozos poco profundos del Delta pueden tener arsénico y manganeso aunque el cálculo por computadora diga que la probabilidad es baja. En un estudio del estado en el sureste, 21 de 118 pozos poco profundos pasaban el límite de arsénico para el agua pública. La mayoría de los pozos analizados eran agrícolas. Si su pozo es poco profundo, mande analizar el agua.",
+      "url": "https://www.adeq.state.ar.us/water/planning/pdfs/publications/WQ03-03-1.pdf"
+    },
+    {
+      "section": "nearby",
+      "en": "For a spill at an oil or gas well, or an old well that leaks, call the Arkansas Oil and Gas Commission: 870-862-4965 in south Arkansas, 479-646-6611 in north Arkansas. If no one answers and it can't wait, call the state's emergency office at 1-800-322-4012. If there is fire or danger, call 911 first.",
+      "es": "Si hay un derrame en un pozo de petróleo o gas, o un pozo viejo con fugas, llame a la Arkansas Oil and Gas Commission: al 870-862-4965 en el sur de Arkansas, al 479-646-6611 en el norte. Si nadie contesta y no puede esperar, llame a la oficina de emergencias del estado al 1-800-322-4012. Si hay fuego o peligro, llame primero al 911.",
+      "url": "https://aogc.state.ar.us/About/Directory.aspx"
+    },
+    {
+      "section": "nearby",
+      "en": "This report doesn't map poultry barns or fields where poultry litter is spread. We found no public map of them in Arkansas.",
+      "es": "Este informe no muestra galpones de pollos ni campos donde se esparce el estiércol de aves. No encontramos un mapa público de ellos en Arkansas."
+    },
+    {
+      "section": "air",
+      "en": "Smoke from farm fields and planned forest burns can drift into towns. We found no public map of these burns in Arkansas. To see smoke near you right now, use the federal Fire and Smoke Map.",
+      "es": "El humo de los campos agrícolas y de las quemas planeadas de bosques puede llegar a los pueblos. No encontramos un mapa público de estas quemas en Arkansas. Para ver el humo cerca de usted en este momento, use el mapa federal de incendios y humo.",
+      "url": "https://fire.airnow.gov/",
+      "link": {
+        "en": "Open the Fire and Smoke Map",
+        "es": "Abrir el mapa (Fire and Smoke Map)"
+      }
+    }
+  ],
+  "must_have": {
+    "files": [
+      "oil-gas.json",
+      "oil-gas-points.json",
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  }
+}
