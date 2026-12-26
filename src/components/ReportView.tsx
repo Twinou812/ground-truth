@@ -634,6 +634,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         <h1 ref={heading} tabIndex={-1} className="text-3xl sm:text-4xl font-bold">
           {title}
         </h1>
+        {report.place.asked && (
+          <p id="gt-asked" className="rounded-xl border-2 border-stone-600 bg-white p-4 text-lg">
+            {t(report.place.asked.elsewhere ? "box_report_far" : "box_report", { zip: report.place.asked.zip, town: report.place.asked.town, to: report.place.zip ?? "" })}
+          </p>
+        )}
         {report.countyName && <p className="text-xl text-stone-700">{t("county", { county: report.countyName })}</p>}
         {report.place.kind === "pin" && report.zcta && (
           <p className="text-lg text-stone-700">

@@ -284,6 +284,8 @@ export interface StateLocal {
   studies: Study[];
   /** Factories, cleanup sites and old uranium mines inside a ZIP code area but far from its middle, by their ids. */
   in_zip?: Record<string, string[]>;
+  /** ZIP codes with no area of their own, or with one far from their town (box.ts). to: the one area the town is in; zips: its areas, when there are a few. */
+  box_zips?: Record<string, { town: string; to?: string; zips?: string[] }>;
 }
 
 /** Places on a state's own map that aren't in any national list, like Oklahoma's mine waste piles (local-sites.json). */

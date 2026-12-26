@@ -124,3 +124,7 @@ Changes made to the published data files after they were built by the pipeline.
 - 10 ZIP codes have the county and 94 the point where their people live, not where most of their land is (pipeline-us/by_people.py).
 - 87328 (Navajo, New Mexico) is now covered. By land it went to Arizona's side of the build.
 - EPA's two records of the Barry M. Goldwater Range (85369SMRNCCOUNA, 85337SRFRCHWY85) aren't in facilities.json: EPA has each at an address, and the range covers over 1.7 million acres. A line in content/states/AZ/state.json gives their pounds instead. Its numbers are for 2025: change them with the next year's file.
+
+## 2026-12-26 (JOB82): ZIP codes for post office boxes
+- 1,752 ZIP codes with no area on the Census map, or with a nearly empty one far from their town, now open their town's area or name the town (366 in the states that are live). Made by pipeline-us/box_zips.py from the towns in EPA's addresses.
+- No state's data changed. A ZIP code whose own area has people in it opens as before.

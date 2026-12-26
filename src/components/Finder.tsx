@@ -10,6 +10,7 @@ import {
   loadWaterBoundaries,
   loadZctaShapes,
 } from "@/lib/data";
+import { typedZip } from "@/lib/box";
 import { featureContains } from "@/lib/inside";
 import { buildReport, countyAt, zipsInCounty, type Report } from "@/lib/lookup";
 import { refreshSaved, savedStates } from "@/lib/saved";
@@ -31,7 +32,7 @@ function cleanZip(text: string): string | null {
 
 type Busy = "data" | "location" | "report" | null;
 /** A message, kept as a words key and state codes, so it follows a language switch. */
-type Msg = { key: string; state?: StateCode; saved?: StateCode[] };
+type Msg = { key: string; state?: StateCode; saved?: StateCode[]; fill?: Record<string, string>; zips?: string[] };
 
 /** Why a state's data didn't come: no signal (then say what is saved here), or something else. */
 async function whyNot(e: unknown, state: StateCode): Promise<Msg> {
@@ -65,7 +66,7 @@ export function Finder() {
 
   const say = (m: Msg) =>
     [
-      t(m.key, { states: stateList(lang, STATES), ...(m.state ? { state: stateName(m.state, lang), place: stateName(m.state, lang) } : {}) }),
+      t(m.key, { states: stateList(lang, STATES), ...m.fill, ...(m.state ? { state: stateName(m.state, lang), place: stateName(m.state, lang) } : {}) }),
       m.saved?.length ? t("no_signal_has", { states: joinList(lang, m.saved.map((s) => stateName(s, lang))) }) : "",
     ].join(" ");
 
@@ -184,12 +185,10 @@ export function Finder() {
       const b = await dataFor(state);
       if (mine !== seq.current) return;
       show(state, b);
-      const zc = b.zctas.find((x) => x.zcta === z);
-      if (!zc) {
-        fail({ key: "zip_not_found" });
-        return;
-      }
-      setReport(buildReport(b, { kind: "zip", zip: z, lat: zc.lat, lon: zc.lon }));
+      const hit = typedZip(b, z);
+      if (!hit) fail({ key: "zip_no_area" });
+      else if ("place" in hit) setReport(buildReport(b, hit.place));
+      else fail({ key: hit.zips.length ? "box_pick" : "box_none", state, fill: { zip: z, town: hit.town }, zips: hit.zips });
     } catch (e) {
       const m = await whyNot(e, state);
       if (mine === seq.current) fail(m);
@@ -412,6 +411,24 @@ export function Finder() {
             </p>
           )}
         </div>
+        {!!zipError?.zips?.length && (
+          <div id="gt-town-zips" role="group" aria-labelledby="zip-error" className="flex flex-wrap gap-3">
+            {zipError.zips.map((z) => (
+              <button
+                key={z}
+                type="button"
+                disabled={busy === "report"}
+                onClick={() => {
+                  setZipError(null);
+                  reportForZip(z, zipError.state!, setZipError);
+                }}
+                className="min-h-12 rounded-xl border-2 border-emerald-800 bg-white px-5 py-2 text-xl font-semibold text-emerald-900 disabled:opacity-60"
+              >
+                {z}
+              </button>
+            ))}
+          </div>
+        )}
       </form>
 
       <p className="text-center text-lg text-stone-700">{t("or")}</p>

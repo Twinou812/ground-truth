@@ -42,6 +42,8 @@ export const MIN_HOUSING_UNITS = 50; // well-data grid cells are about 10 km acr
 export interface Place {
   kind: "zip" | "pin";
   zip?: string;
+  /** The ZIP code that was typed, where the report is for another one: the area its town is in (box.ts). elsewhere: the typed one has an area too, but not where the town is. */
+  asked?: { zip: string; town: string; elsewhere: boolean };
   lat: number;
   lon: number;
 }

@@ -117,6 +117,19 @@ function farInZip(d) {
   }
   return out;
 }
+/** ZIP codes with no area of their own, or one far from their town (content/box-zips.json). Only those whose numbers open this
+ * state, and only toward areas its data has, so a ZIP code that moved to another state's files can't leave a dead end. */
+const boxes = maybe("content/box-zips.json", { states: {} }).states;
+function boxZips(d) {
+  const has = new Set((maybe(`public/data/${d}/zcta.json`, null)?.rows ?? []).map((r) => String(r.zcta)));
+  const out = {};
+  for (const [z, x] of Object.entries(boxes[d] ?? {})) {
+    if ((except[z] ?? zip3[z.slice(0, 3)]) !== d || !x.town) continue;
+    if (x.to && has.has(x.to) && x.to !== z) out[z] = { town: x.town, to: x.to };
+    else if (!has.has(z)) out[z] = { town: x.town, zips: (x.zips ?? (x.to ? [x.to] : [])).filter((q) => has.has(q)) };
+  }
+  return out;
+}
 const shared = maybe("content/studies.json", { rows: [] }).rows;
 const baseCards = new Set(readdirSync(at("public/data/cards/")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
 for (const d of offered) {
@@ -150,7 +163,7 @@ for (const d of offered) {
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d), box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));
