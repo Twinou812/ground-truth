@@ -1,0 +1,91 @@
+{
+  "id": "valley-fever",
+  "name": "Fiebre del valle (un hongo en la tierra)",
+  "category": "air",
+  "what_it_is": "La fiebre del valle es una enfermedad de los pulmones que da al respirar esporas muy pequeñas de un hongo (Coccidioides) que vive en la tierra del desierto. Se puede sentir como la gripe o una neumonía. No se pasa de una persona a otra, ni entre personas y animales.",
+  "where_it_comes_from": "El hongo vive en la tierra del desierto de Arizona. El viento, las excavaciones, el trabajo del campo y la construcción pueden levantar las esporas al aire. El departamento de salud del estado (ADHS) contó 12,371 pruebas positivas, 842 hospitalizaciones y 71 muertes en 2025. Más de 9 de cada 10 casos fueron en los condados de Maricopa, Pima y Pinal, pero cualquier persona que vive en Arizona o la visita puede enfermarse.",
+  "health": [
+    {
+      "statement": "Respirar el hongo sí enferma a algunas personas. Cerca de 4 de cada 10 personas infectadas se enferman. Las otras 6 tienen síntomas leves o ninguno.",
+      "certainty": "strong",
+      "who_studied": "El Departamento de Servicios de Salud de Arizona y los CDC, con muchos años de seguimiento de casos. Los CDC dicen que los síntomas normalmente empiezan de 1 a 3 semanas después de respirar las esporas.",
+      "sources": [
+        "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf",
+        "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/",
+        "https://www.cdc.gov/valley-fever/hcp/clinical-overview/index.html"
+      ]
+    },
+    {
+      "statement": "La mayoría de las personas mejora sola en semanas o meses. Entre 5 y 10 de cada 100 tienen problemas de los pulmones serios o de larga duración. En cerca de 1 de cada 100 se extiende a otras partes del cuerpo, como la piel, los huesos, las articulaciones o el cerebro. Eso sí necesita atención médica.",
+      "certainty": "strong",
+      "who_studied": "El resumen de los CDC para el público.",
+      "sources": [
+        "https://www.cdc.gov/valley-fever/about/index.html"
+      ]
+    },
+    {
+      "statement": "Muchas veces la fiebre del valle no se reconoce al principio, porque se parece a otras enfermedades. A las personas que ya habían oído de ella antes de enfermarse se la diagnosticaron un poco más pronto.",
+      "certainty": "moderate",
+      "who_studied": "Entrevistas con 493 pacientes de Arizona en 2007 y 2008: la mitad esperó 55 días o más desde los primeros síntomas hasta el diagnóstico. Un estudio posterior de 276 pacientes de Tucson encontró que el 43% esperó más de un mes después de buscar atención por primera vez.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3294516",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6711243"
+      ]
+    },
+    {
+      "statement": "Los científicos no están de acuerdo en si las tormentas de polvo grandes causan más casos. Las esporas también pueden estar en el aire en días tranquilos. Los CDC de todos modos dicen que se quede adentro durante las tormentas de polvo.",
+      "certainty": "contested",
+      "who_studied": "Un estudio de la Universidad de Arizona de todas las tormentas de polvo registradas cerca de Phoenix y de Bakersfield, California, de 2006 a 2020 no encontró una relación constante con los casos posteriores. Una revisión de 2024 de muchos estudios dijo que las tormentas de polvo se han relacionado con más casos.",
+      "sources": [
+        "PMID:34877441",
+        "PMID:39432997",
+        "https://www.cdc.gov/valley-fever/prevention/index.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Cualquiera puede enfermarse, también las personas sanas. Es más probable que sea grave en personas con el sistema inmunitario débil (por ejemplo por VIH, cáncer, un trasplante de órgano o medicinas con esteroides), personas con diabetes, mujeres embarazadas y adultos mayores. Los CDC y el estado también mencionan a las personas de ascendencia afroamericana o filipina. Las personas que excavan o trabajan con tierra, como en el campo y la construcción, respiran más polvo.",
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Aprenda las señales: cansancio, tos, fiebre, dolor de cabeza, sudores por la noche, dolor de articulaciones o músculos, o un sarpullido. Si duran, o si le dicen que tiene neumonía, pregunte a su médico o clínica sobre una prueba de la fiebre del valle. Diga que vive en Arizona o que la visitó.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf"
+    },
+    {
+      "step": "Quédese adentro durante las tormentas de polvo y cierre las ventanas.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/valley-fever/prevention/index.html"
+    },
+    {
+      "step": "Moje la tierra antes de excavar, para que se levante menos polvo.",
+      "cost": "gratis",
+      "source": "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/"
+    },
+    {
+      "step": "Si usted tiene más riesgo, trate de no hacer trabajo de jardín ni excavar, y aléjese de lugares con polvo, como las obras de construcción. Si no puede evitar el polvo, use una mascarilla N95 que le quede bien ajustada.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/valley-fever/prevention/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su médico o clínica",
+      "why": "Pregunte sobre una prueba de sangre para la fiebre del valle.",
+      "url": "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/"
+    },
+    {
+      "name": "ADHS, oficina de enfermedades infecciosas (602-364-3676)",
+      "why": "Preguntas generales sobre la fiebre del valle en Arizona.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf"
+    },
+    {
+      "name": "Clínicas de fiebre del valle de Banner University: Tucson (520-694-8888), Phoenix (602-521-4675)",
+      "why": "Clínicas que atienden la fiebre del valle. El Valley Fever Center de la Universidad de Arizona tiene la lista de estas y otras.",
+      "url": "https://vfce.arizona.edu/valley-fever-people/find-doctor"
+    }
+  ],
+  "honest_limits": "Esta app no tiene ninguna medición del hongo en su patio, su calle o su código postal. Los conteos de casos solo muestran a las personas que se hicieron la prueba y se reportaron, así que el número real probablemente es más alto. La Universidad de Arizona dice que el conteo del estado se queda muy corto. Estos pasos pueden bajar cuánto polvo respira, pero el estado dice que no son una manera segura de prevenirla. Solo un médico o una clínica puede decirle si tiene fiebre del valle.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/valley-fever.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

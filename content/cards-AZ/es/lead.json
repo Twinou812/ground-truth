@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "El plomo normalmente entra al agua por las tuberías, las llaves, la soldadura y las piezas de latón dentro de la casa, no del río ni del acuífero. Las casas construidas antes de 1986 tienen más probabilidad de tener tuberías con plomo. Las tuberías de plomo en la calle parecen ser raras en Arizona. En noviembre de 2024, el estado dijo que los sistemas de agua habían revisado más de 2.3 millones de líneas de servicio y encontrado cinco de plomo, todas en un sitio federal en Yuma. Pero cerca del 27% de las líneas todavía aparecían como 'desconocidas'. Los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa.",
+  "most_at_risk": "Los bebés, los niños pequeños y las personas embarazadas. La fórmula preparada con agua de la llave es una fuente importante para los bebés. Las familias en casas viejas y las familias con pozos privados, que nadie más analiza, tienen más probabilidad de estar expuestas sin saberlo.",
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr la llave antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo sobre una prueba de plomo en la sangre. En Arizona, a los niños con AHCCCS (el Medicaid del estado) se les debe hacer a los 12 meses y a los 24 meses, o por lo menos una vez antes de los 6 años si no se la hicieron. Para los demás niños, el departamento de salud del estado (ADHS) recomienda la prueba si usted vive en un código postal de alto riesgo.",
+      "cost": "varía",
+      "source": "https://azdhs.gov/documents/preparedness/epidemiology-disease-control/lead-poisoning/testing-1-and-2.pdf"
+    },
+    {
+      "step": "Haga analizar el agua de su llave en un laboratorio certificado (vea 'a quién llamar'). La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Si tiene agua de la ciudad, llame primero a su compañía de agua y pregunte sobre el plomo.",
+      "cost": "unos $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte de qué material es su línea de servicio. Los sistemas con más de 50,000 personas deben poner su lista en línea. Los más pequeños deben darla si usted la pide.",
+      "url": "https://azdeq.gov/pr/lsl"
+    },
+    {
+      "name": "Lista de laboratorios certificados de agua potable de ADHS (departamento de salud de Arizona; 602-364-0720)",
+      "why": "Encuentre un laboratorio que analice el plomo en el agua de la llave o de pozo. ADHS dice que todo pozo nuevo se debe analizar para plomo.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Programa de ADHS para prevenir el envenenamiento por plomo en niños (602-364-3118)",
+      "why": "Preguntas sobre pruebas de plomo en la sangre, códigos postales de alto riesgo y qué hacer después de un resultado alto.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/lead-poisoning/lead-screening-and-management-recommendations.pdf"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "Pregunte qué puntos para cargar agua cerca de usted en la Nación Navajo (Diné) están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "Para el agua pública en tierras tribales. La página da una persona y un teléfono para cada nación, incluidas la Hopi Tribe, la Tohono O'odham Nation, la San Carlos Apache Tribe, la White Mountain Apache Tribe, la Hualapai Tribe y la Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/lead.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

@@ -1,0 +1,140 @@
+{
+  "id": "uranium",
+  "name": "Uranium",
+  "category": "well",
+  "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water.",
+  "where_it_comes_from": "Uranium in Arizona well water comes from natural deposits in rock. The University of Arizona says wells that draw from a rock layer called the Supai Sandstone, on the Colorado Plateau in northern Arizona, can be over the limit. Past mining also left waste on the Navajo Nation. In Sanders, in Apache County, a small water company's water was over the federal limit in state records from 2003 to 2015. In April 2016 the state approved moving those homes to the Navajo Tribal Utility Authority's water. A uranium mine is running today near the Grand Canyon, called Pinyon Plain. The state requires well testing there. The Havasupai Tribe, which drinks from that aquifer, objects to the state's July 2026 permit change, which raised the arsenic limit for one test well under the mine. The state says that arsenic is natural.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and the New Mexico Department of Health. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. New Mexico's health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk.",
+      "sources": [
+        "PMID:39983494",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in uranium for years, and babies fed formula mixed with that water. Families who haul drinking water from livestock wells, windmill wells or springs may also be at risk, because those are not routinely tested. In a study of unregulated water sources across the Navajo Nation, about 13 in 100 were over the uranium limit. Sources close to abandoned uranium mines had higher levels.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer and kidney harm as the reasons for its uranium rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 30 ppb as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of uranium. Boiling leaves metals more concentrated.",
+      "cost": "free",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "If you haul water on the Navajo Nation, use a regulated watering point. Windmill wells are for livestock only. Navajo Nation policy does not allow unregulated sources to be used for people's drinking water.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/navajo-nation-uranium-cleanup/what-are-health-effects-uranium"
+    },
+    {
+      "step": "Test your well for uranium at a certified lab. The state health department (ADHS) says to test every new well, and then every 5 years. It calls uranium one of the easiest and cheapest things to test for in well water.",
+      "cost": "varies",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/guide-to-your-well-water.pdf"
+    },
+    {
+      "step": "If your water is over 30 ppb, don't give it to babies under 1 year old, or use it to make their formula or food. Use bottled water for them.",
+      "cost": "varies",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/sanders-health-consultation.pdf"
+    },
+    {
+      "step": "If your well is over 30 ppb, it needs treatment. Until then, use another source for drinking and cooking if you can. Reverse osmosis is the most common type for uranium. A water treatment expert can help you choose. Test the treated water after it is installed, and then every year. Bathing and showering are usually not a health concern.",
+      "cost": "varies",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "ADHS list of certified drinking water labs (602-364-0720)",
+      "why": "Find a lab that tests for uranium. Ask for the test by name, the price, and how to collect the sample.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Arizona Department of Health Services (ADHS), private well questions (602-364-3118)",
+      "why": "Ask about well tests, results and health. Email: WellWaterQuality@azdhs.gov.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (928-871-7755)",
+      "why": "Ask which watering points near you on the Navajo Nation (Diné) are regulated and tested.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Navajo Superfund Program, Navajo Nation EPA (1-800-314-1846)",
+      "why": "Questions about old uranium mines on the Navajo Nation.",
+      "url": "https://www.epa.gov/system/files/documents/2026-04/epa-factsheet-old-church-rock-aum.pdf"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "For public water on tribal lands. The page lists a person and phone number for each nation, including the Hopi Tribe, Tohono O'odham Nation, San Carlos Apache Tribe, White Mountain Apache Tribe, Hualapai Tribe and Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Uranium can be high in one well and low in the next, so only a test of your own well tells you. We found no statewide count of Arizona private wells tested for uranium. Studies in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover uranium miners, or mine waste and dust. For radon gas in the air, see the radon card.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arizona card written 2026-12-25. Any field not here uses the base card's text. All pages were read on 2026-12-25 through a fetch tool that summarizes, often from a stored copy, so a person should open each link once. || URANIUM: whole card built from New Mexico's. what_it_is, health, most_at_risk and limits are New Mexico's text; only one line changed, to say 'New Mexico's health department' instead of 'the state health department'. See cards-NM/uranium.json for that review (study numbers were not re-read today, except PMID 28553666). New for Arizona: where_it_comes_from, honest_limits, steps, who_to_call. Supai Sandstone: UA AZ1503, 2009 ('sometimes exceeding the MCL'). SANDERS: ADHS health consultation, Feb 24, 2016: 38.9 to 69.3 ppb from 2003 to 2015; it did not expect harm for adults or children over 1, but advised bottled water for babies under 1. Navajo Times, April 14, 2016 (https://navajotimes.com/reznews/sanders-will-soon-getting-cleaner-safer-water): the Corporation Commission approved the move to the Navajo Tribal Utility Authority on April 12, 2016. No page was read with today's test results: HUMAN CHECK. PINYON PLAIN: ADEQ page (https://azdeq.gov/WQD/PinyonPlainMine) and KJZZ, July 9, 2026 (https://www.kjzz.org/indigenous-affairs/2026-07-09/arizona-permits-higher-arsenic-levels-under-uranium-mine-despite-tribal-opposition). The permit change was about ARSENIC in a well under the mine: the state says it is natural; the owner, Energy Fuels, says nothing is leaving the site; the Tribe calls it a weakening of protection and says the aquifer is its only drinking water. A PERSON SHOULD DECIDE if this belongs on the card, and the Havasupai Tribe should be asked to read it. ADHS's exempt well table has gross alpha (a rough check for radioactivity) but no uranium. Some Hopi villages moved to a new water system for arsenic, not uranium. Connecticut's page is used for treatment and bathing because no Arizona page covers them; retesting is our own common-sense line. A clinician should read the baby formula step. PHONES TO CALL-CHECK (each was on the linked page, none was called): 602-364-0720, 602-364-3118, 800-314-1846, 928-871-7755. || SECOND READER, 2026-12-25: Step 5: added 'use another source until treated' (NMDOH uranium page: treat it or use water from a different source) and yearly testing of treated water (Connecticut page). Permit change now says it was about arsenic, 0.050 to 0.055 mg/L at well MW-02. Study numbers checked against PubMed today. The mine's running status is inferred from ore hauling in KJZZ and state quarterly reports; no page read says 'producing' outright."
+}

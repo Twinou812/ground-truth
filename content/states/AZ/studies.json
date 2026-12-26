@@ -1,0 +1,536 @@
+{
+  "meta": {
+    "built": "2026-12-25",
+    "notes": "Published studies, in our own words. Each was read twice against its source.",
+    "sources": [
+      {
+        "name": "Arsenic and lead in homes and children near the Iron King Mine, Dewey-Humboldt (University of Arizona)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344033"
+      },
+      {
+        "name": "Lead in the air and in children's blood in Hayden and Winkelman (Arizona Department of Health Services)",
+        "url": "https://www.atsdr.cdc.gov/HAC/pha/haydenWinkelman/ADHS_Hayden_Air_HC-508.pdf"
+      },
+      {
+        "name": "Arsenic tests of people in Hayden and Winkelman (U.S. Agency for Toxic Substances and Disease Registry)",
+        "url": "https://atsdr.cdc.gov/HAC/pha/AsarcoHaydenSmelterSite/Asarco_Hayden_Smelter_Site_HC_EI_2019-508.pdf"
+      },
+      {
+        "name": "Arsenic in home drinking water on Hopi lands (University of Arizona and the Hopi Tribe)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373582"
+      },
+      {
+        "name": "Uranium and arsenic in unregulated wells on the western Navajo Nation (Northern Arizona University)",
+        "url": "https://www.grandcanyontrust.org/sites/default/files/resources/Jonesetal2020_Uranium_western_Navajo_Nation_groundwater.pdf"
+      },
+      {
+        "name": "Private wells along the Santa Cruz River, from Nogales to Tubac (University of Arizona and Friends of the Santa Cruz River)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6539867"
+      },
+      {
+        "name": "PFAS in wells south of Luke Air Force Base (U.S. Air Force)",
+        "url": "https://www.luke.af.mil/Portals/58/Luke%20AFB%20PFOS-PFOA%20briefing.pdf"
+      },
+      {
+        "name": "PFAS in groundwater under Tucson's south side (U.S. Environmental Protection Agency)",
+        "url": "https://www.epa.gov/system/files/documents/2024-05/pws-ao-2024-010-emer-admin-order-response-action-tucson-international-airport-superfund-site-2024-05-29.pdf"
+      },
+      {
+        "name": "Arsenic and lead in rainwater collected from roofs (University of Arizona and Sonora Environmental Research Institute)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10293945"
+      },
+      {
+        "name": "Uranium in springs and wells around the Grand Canyon (U.S. Geological Survey)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8595346"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "ua-mesh-children-dewey-humboldt-2011-2013",
+      "state": "AZ",
+      "who": "University of Arizona",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Dewey-Humboldt, around the former Iron King Mine and Humboldt Smelter",
+          "lat": 34.5174,
+          "lon": -112.2497,
+          "radius_miles": 4
+        }
+      ],
+      "en": {
+        "title": "Arsenic and lead in homes and children near the Iron King Mine, Dewey-Humboldt",
+        "when": "October 2011 to about the middle of 2013",
+        "found": "Researchers tested the soil, house dust and tap water at 34 homes, and tested 70 children ages 1 to 11 who lived there. Tap water in 18 homes was over the arsenic limit of 10 parts per billion (ppb). The highest was 240. Soil at 27 homes was over Arizona's arsenic level for a closer look, 10 parts per million. For 22 of the 68 children who gave urine samples, arsenic was higher than in 95% of U.S. children. Lead was better news: the highest result among the 46 children who had a blood test was 3 micrograms per deciliter, under the federal action level of 5 at that time. But tap water in 2 homes was over the lead action level of 15 ppb.",
+        "cant_tell": "Families volunteered, so these homes may not stand for the whole area. The study says it can't tell how much of the arsenic is natural and how much is from the mine and smelter. The arsenic in well water there is likely natural. Homes on private wells are on their own for testing. This is from more than ten years ago, and it can't tell you what is in your water or yard.",
+        "who": "the University of Arizona"
+      },
+      "es": {
+        "title": "Arsénico y plomo en casas y niños cerca de la mina Iron King, Dewey-Humboldt",
+        "when": "de octubre de 2011 a mediados de 2013, más o menos",
+        "found": "Investigadores analizaron la tierra, el polvo de la casa y el agua de la llave en 34 casas, y a 70 niños de 1 a 11 años que vivían allí. El agua de la llave de 18 casas superaba el límite de arsénico de 10 partes por mil millones (ppb, por sus siglas en inglés). La más alta tenía 240. La tierra de 27 casas superaba el nivel de arsénico en que Arizona pide revisar más, de 10 partes por millón. En 22 de los 68 niños que dieron muestras de orina, el arsénico fue más alto que en el 95% de los niños del país. Con el plomo hubo mejores noticias: el resultado más alto de los 46 niños que se hicieron un análisis de sangre fue de 3 microgramos por decilitro, por debajo del nivel de acción federal de 5 en ese momento. Pero el agua de la llave de 2 casas superaba el nivel de acción para el plomo de 15 ppb.",
+        "cant_tell": "Las familias fueron voluntarias, así que estas casas quizá no representen a toda la zona. El estudio dice que no puede saber cuánto del arsénico es natural y cuánto viene de la mina y la fundición. El arsénico del agua de pozo de allí probablemente es natural. Quien tiene un pozo privado debe encargarse de analizarlo. Esto es de hace más de diez años, y no puede decirle qué hay en su agua o en su patio.",
+        "who": "la Universidad de Arizona"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5344033",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "86327",
+        "86329"
+      ]
+    },
+    {
+      "id": "adhs-lead-hayden-winkelman-2011-2017",
+      "state": "AZ",
+      "who": "Arizona Department of Health Services",
+      "who_kind": "state agency",
+      "places": [
+        {
+          "name": "Hayden",
+          "lat": 32.995,
+          "lon": -110.7799,
+          "radius_miles": 1.5
+        },
+        {
+          "name": "Winkelman",
+          "lat": 32.9817,
+          "lon": -110.7617,
+          "radius_miles": 1.5
+        }
+      ],
+      "en": {
+        "title": "Lead in the air and in children's blood in Hayden and Winkelman",
+        "when": "2011 to 2017, reported in May 2018",
+        "found": "The state looked at lead in the air near the copper smelter and at blood tests. The federal air limit is 0.15 micrograms per cubic meter (µg/m³) over three months. The highest three-month average was 1.19 at the smelter parking lot, 0.29 on Hillcrest Avenue and 0.04 at Hayden High School. From 2014 to 2016, 8 of 110 children tested (7.3%) had blood lead at or above 5 micrograms per deciliter, the level for follow-up then. Statewide it was 0.9%. In 2017, 2 of 13 children tested were at or above it, and the source was found to be lead paint.",
+        "cant_tell": "These numbers are from 2011 to 2017. A 2015 agreement with EPA requires new pollution controls at the smelter, and this report came too soon to show whether they worked. Few children were tested, and Arizona tests children more likely to have lead, so the state comparison is rough. It can't tell you your child's level. A blood test through your child's doctor can.",
+        "who": "the Arizona Department of Health Services (a state agency), using air monitors run by the state and EPA, and blood tests by several agencies"
+      },
+      "es": {
+        "title": "Plomo en el aire y en la sangre de niños de Hayden y Winkelman",
+        "when": "2011 a 2017, publicado en mayo de 2018",
+        "found": "El estado revisó el plomo en el aire cerca de la fundición de cobre y los análisis de sangre. El límite federal para el aire es de 0.15 microgramos por metro cúbico (µg/m³) en tres meses. El promedio de tres meses más alto fue de 1.19 en el estacionamiento de la fundición, 0.29 en Hillcrest Avenue y 0.04 en la escuela Hayden High School. De 2014 a 2016, 8 de 110 niños analizados (7.3%) tenían 5 microgramos por decilitro o más de plomo en la sangre, el nivel que entonces pedía seguimiento. En todo el estado fue el 0.9%. En 2017, 2 de 13 niños analizados llegaban a ese nivel o lo superaban, y se encontró que la fuente era pintura con plomo.",
+        "cant_tell": "Estas cifras son de 2011 a 2017. Un acuerdo de 2015 con la EPA exige nuevos controles de contaminación en la fundición, y este informe salió demasiado pronto para mostrar si funcionaron. Se analizó a pocos niños, y Arizona analiza más a los niños con mayor probabilidad de tener plomo, así que la comparación con el estado es aproximada. No puede decirle el nivel de su hijo o hija. Un análisis de sangre con su médico sí puede.",
+        "who": "el Departamento de Servicios de Salud de Arizona (una agencia del estado), con monitores de aire del estado y de la EPA, y análisis de sangre de varias agencias"
+      },
+      "url": "https://www.atsdr.cdc.gov/HAC/pha/haydenWinkelman/ADHS_Hayden_Air_HC-508.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85135",
+        "85192"
+      ]
+    },
+    {
+      "id": "atsdr-arsenic-hayden-winkelman-2017",
+      "state": "AZ",
+      "who": "U.S. Agency for Toxic Substances and Disease Registry",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Hayden",
+          "lat": 32.995,
+          "lon": -110.7799,
+          "radius_miles": 1.5
+        },
+        {
+          "name": "Winkelman",
+          "lat": 32.9817,
+          "lon": -110.7617,
+          "radius_miles": 1.5
+        }
+      ],
+      "en": {
+        "title": "Arsenic tests of people in Hayden and Winkelman",
+        "when": "October 2017, reported in 2019",
+        "found": "The federal health agency ATSDR tested the urine of 33 people from 13 homes while the smelter was running as usual. It focused on children, teens and women who could become pregnant. Arsenic levels were about the same as in the rest of the country. The highest was 11.8 micrograms per gram of creatinine, well under the follow-up level of 28.4.",
+        "cant_tell": "Urine shows arsenic only around the time of the test, and only 33 people were tested, so it can't speak for everyone in town or for past years. ATSDR said residents are still at risk of contact with arsenic and lead from outdoor air, mine waste and some soil, and that older homes may have lead paint.",
+        "who": "the Agency for Toxic Substances and Disease Registry (ATSDR, a federal health agency)"
+      },
+      "es": {
+        "title": "Pruebas de arsénico a personas de Hayden y Winkelman",
+        "when": "octubre de 2017, publicado en 2019",
+        "found": "La agencia federal de salud ATSDR analizó la orina de 33 personas de 13 casas mientras la fundición funcionaba como de costumbre. Se centró en niños, adolescentes y mujeres que podrían quedar embarazadas. Los niveles de arsénico fueron más o menos iguales a los del resto del país. El más alto fue de 11.8 microgramos por gramo de creatinina, muy por debajo del nivel de seguimiento de 28.4.",
+        "cant_tell": "La orina muestra el arsénico solo alrededor del momento de la prueba, y solo se analizó a 33 personas, así que no puede hablar por todo el pueblo ni por años pasados. La ATSDR dijo que los residentes todavía corren riesgo de contacto con arsénico y plomo del aire de afuera, los desechos de la mina y parte de la tierra, y que las casas más antiguas pueden tener pintura con plomo.",
+        "who": "la Agencia para Sustancias Tóxicas y el Registro de Enfermedades (ATSDR, una agencia federal de salud)"
+      },
+      "url": "https://atsdr.cdc.gov/HAC/pha/AsarcoHaydenSmelterSite/Asarco_Hayden_Smelter_Site_HC_EI_2019-508.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85135",
+        "85192"
+      ]
+    },
+    {
+      "id": "ua-hopi-home-water-2016-2020",
+      "state": "AZ",
+      "who": "University of Arizona and the Hopi Tribe",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "First Mesa, Hopi Tribe",
+          "lat": 35.8317,
+          "lon": -110.3689,
+          "radius_miles": 3
+        },
+        {
+          "name": "Second Mesa, Hopi Tribe",
+          "lat": 35.8097,
+          "lon": -110.5334,
+          "radius_miles": 3
+        },
+        {
+          "name": "Kykotsmovi, Third Mesa, Hopi Tribe",
+          "lat": 35.8102,
+          "lon": -110.6568,
+          "radius_miles": 3
+        },
+        {
+          "name": "Hotevilla-Bacavi, Third Mesa, Hopi Tribe",
+          "lat": 35.9207,
+          "lon": -110.6407,
+          "radius_miles": 3
+        },
+        {
+          "name": "Moenkopi, Hopi Tribe",
+          "lat": 36.1125,
+          "lon": -111.2213,
+          "radius_miles": 1
+        }
+      ],
+      "en": {
+        "title": "Arsenic in home drinking water on Hopi lands",
+        "when": "over four years, about 2016 to 2020, published in 2022",
+        "found": "Researchers and the Hopi Tribe tested the water in 76 homes. Of 118 piped water samples, 54 (46%) were over the arsenic limit of 10 parts per billion (ppb). Piped water averaged 17.1 ppb on First Mesa, 18.4 on Second Mesa and 5.2 on Third Mesa. The average in Moenkopi was under the limit too. Water hauled from community spigots averaged 10.2. Bottled water averaged about 1. Uranium was under its limit in every sample.",
+        "cant_tell": "These numbers can't tell you what is in your tap today. In November 2024, EPA said the systems at First Mesa, Sipaulovi, Shungopavi and Mishongnovi had joined a new regional water system and meet the arsenic limit again. The latest test results from your water system can. Levels differ by village and by home. The paper says delivered bottled water or a treatment unit made for arsenic can cut how much you take in.",
+        "distance_note": "This is about homes on Hopi lands, not other homes that share this ZIP code.",
+        "who": "the University of Arizona (a university) and the Hopi Tribe"
+      },
+      "es": {
+        "title": "Arsénico en el agua para beber de casas en tierras hopi",
+        "when": "durante cuatro años, más o menos de 2016 a 2020, publicado en 2022",
+        "found": "Investigadores y la Tribu Hopi analizaron el agua de 76 casas. De 118 muestras de agua de la llave, 54 (46%) superaban el límite de arsénico de 10 partes por mil millones (ppb, por sus siglas en inglés). El agua de la llave promedió 17.1 ppb en First Mesa, 18.4 en Second Mesa y 5.2 en Third Mesa. El promedio en Moenkopi también estuvo por debajo del límite. El agua acarreada desde llaves comunitarias promedió 10.2. El agua embotellada promedió más o menos 1. El uranio estuvo por debajo de su límite en todas las muestras.",
+        "cant_tell": "Estas cifras no pueden decirle qué hay hoy en su llave. En noviembre de 2024, la EPA dijo que los sistemas de First Mesa, Sipaulovi, Shungopavi y Mishongnovi se habían conectado a un nuevo sistema regional de agua y cumplen otra vez con el límite de arsénico. Los resultados más recientes de su sistema de agua sí pueden. Los niveles cambian según el pueblo y la casa. El estudio dice que el agua embotellada a domicilio o un equipo de tratamiento hecho para el arsénico pueden reducir la cantidad que usted consume.",
+        "distance_note": "Esto trata de casas en tierras hopi, no de otras casas que comparten este código postal.",
+        "who": "la Universidad de Arizona (una universidad) y la Tribu Hopi"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373582",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "86042",
+        "86043",
+        "86039",
+        "86030",
+        "86045"
+      ]
+    },
+    {
+      "id": "nau-wells-western-navajo-nation-2018",
+      "state": "AZ",
+      "who": "Northern Arizona University",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Cameron, Navajo Nation",
+          "lat": 35.8532,
+          "lon": -111.4286,
+          "radius_miles": 5
+        },
+        {
+          "name": "Tuba City, Navajo Nation",
+          "lat": 36.1251,
+          "lon": -111.2467,
+          "radius_miles": 5
+        },
+        {
+          "name": "Leupp, Navajo Nation",
+          "lat": 35.2966,
+          "lon": -111.0036,
+          "radius_miles": 5
+        },
+        {
+          "name": "Kaibeto, Navajo Nation",
+          "lat": 36.592,
+          "lon": -111.1071,
+          "radius_miles": 5
+        },
+        {
+          "name": "LeChee, Navajo Nation",
+          "lat": 36.8609,
+          "lon": -111.4244,
+          "radius_miles": 5
+        },
+        {
+          "name": "Tonalea, Navajo Nation",
+          "lat": 36.3217,
+          "lon": -110.9667,
+          "radius_miles": 5
+        },
+        {
+          "name": "Shonto, Navajo Nation",
+          "lat": 36.587,
+          "lon": -110.6625,
+          "radius_miles": 5
+        }
+      ],
+      "en": {
+        "title": "Uranium and arsenic in unregulated wells on the western Navajo Nation",
+        "when": "2018",
+        "found": "Researchers tested 82 wells and other water sources that no agency tests regularly, in 12 chapters of the western Navajo Nation. Uranium was over the drinking water limit of 30 parts per billion (ppb) in 9 of them. Arsenic was over its limit of 10 ppb in 14. The highest results were 560 ppb of uranium and 234 ppb of arsenic. The highest levels were in the southwest part of Coalmine Canyon Chapter.",
+        "cant_tell": "This is not about water piped to homes by a public water system. Many of these are windmill wells put in for livestock, and the study didn't know which ones people drink from. Many samples came from storage tanks, so they may not match the water in the ground. The paper doesn't list results for each chapter. If you haul water, a source that is tested regularly is the safer choice.",
+        "distance_note": "The study covered a wide area. The points used here are towns in chapters where it sampled, not the wells themselves.",
+        "who": "Northern Arizona University (a university), with the University of Arizona"
+      },
+      "es": {
+        "title": "Uranio y arsénico en pozos no regulados del oeste de la Nación Navajo",
+        "when": "2018",
+        "found": "Investigadores analizaron 82 pozos y otras fuentes de agua que ninguna agencia revisa con regularidad, en 12 capítulos (comunidades locales) del oeste de la Nación Navajo. El uranio superaba el límite para agua potable de 30 partes por mil millones (ppb, por sus siglas en inglés) en 9 de ellos. El arsénico superaba su límite de 10 ppb en 14. Los resultados más altos fueron de 560 ppb de uranio y 234 ppb de arsénico. Los niveles más altos estaban en el suroeste del capítulo de Coalmine Canyon.",
+        "cant_tell": "Esto no trata del agua que un sistema público lleva a las casas. Muchos son pozos de molino de viento hechos para el ganado, y el estudio no sabía de cuáles bebe la gente. Muchas muestras salieron de tanques, así que quizá no sean iguales al agua del subsuelo. El estudio no da los resultados de cada capítulo. Si usted acarrea agua, una fuente que se analiza con regularidad es la opción más segura.",
+        "distance_note": "El estudio cubrió una zona amplia. Los puntos que usamos aquí son pueblos de capítulos donde tomó muestras, no los pozos mismos.",
+        "who": "Northern Arizona University (una universidad), con la Universidad de Arizona"
+      },
+      "url": "https://www.grandcanyontrust.org/sites/default/files/resources/Jonesetal2020_Uranium_western_Navajo_Nation_groundwater.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "86020",
+        "86045",
+        "86035",
+        "86053",
+        "86044",
+        "86054",
+        "86040"
+      ]
+    },
+    {
+      "id": "ua-wells-santa-cruz-river-2013-2014",
+      "state": "AZ",
+      "who": "University of Arizona and Friends of the Santa Cruz River",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Tubac",
+          "lat": 31.6107,
+          "lon": -111.057,
+          "radius_miles": 3
+        },
+        {
+          "name": "Tumacacori-Carmen",
+          "lat": 31.571,
+          "lon": -111.0477,
+          "radius_miles": 3
+        },
+        {
+          "name": "Rio Rico, along the Santa Cruz River",
+          "lat": 31.4982,
+          "lon": -110.9878,
+          "radius_miles": 3
+        },
+        {
+          "name": "Nogales, Arizona",
+          "lat": 31.3619,
+          "lon": -110.9348,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Private wells along the Santa Cruz River, from Nogales to Tubac",
+        "when": "June to August of 2013 and 2014",
+        "found": "Researchers tested the tap water of 22 homes on private wells within a mile of the river or the Nogales Wash, 80 samples in all. In the dry season, 27.5% of samples were over the arsenic limit, and 27.5% were over the nitrate limit. In the rainy season it was 20% for arsenic and 22.5% for nitrate. E. coli, a germ from human or animal waste, turned up in 7.5% of dry season samples and 48% of rainy season samples. Lead was under the federal action level in every sample.",
+        "cant_tell": "Only 22 wells were tested, and their owners volunteered, so they can't stand for every well in the area. It is from 2013 and 2014. The study couldn't say for sure where the arsenic, nitrate or germs came from. It can't tell you what is in your well. The rainy season may be a good time to test for germs.",
+        "distance_note": "This is about private wells close to the river, not city or water company taps.",
+        "who": "the University of Arizona (a university) and the nonprofit Friends of the Santa Cruz River"
+      },
+      "es": {
+        "title": "Pozos privados a lo largo del río Santa Cruz, de Nogales a Tubac",
+        "when": "de junio a agosto de 2013 y 2014",
+        "found": "Investigadores analizaron el agua de la llave de 22 casas con pozo privado a menos de una milla del río o del Nogales Wash, 80 muestras en total. En la temporada seca, el 27.5% de las muestras superaba el límite de arsénico y el 27.5% superaba el de nitrato. En la temporada de lluvias fue el 20% para el arsénico y el 22.5% para el nitrato. La E. coli, un germen de desechos humanos o animales, apareció en el 7.5% de las muestras de la temporada seca y en el 48% de las de lluvias. El plomo estuvo por debajo del nivel de acción federal en todas las muestras.",
+        "cant_tell": "Solo se analizaron 22 pozos, y sus dueños fueron voluntarios, así que no pueden representar a todos los pozos de la zona. Es de 2013 y 2014. El estudio no pudo decir con seguridad de dónde venían el arsénico, el nitrato o los gérmenes. No puede decirle qué hay en su pozo. La temporada de lluvias puede ser un buen momento para analizar si hay gérmenes.",
+        "distance_note": "Esto trata de pozos privados cerca del río, no del agua de la ciudad ni de una compañía de agua.",
+        "who": "la Universidad de Arizona (una universidad) y la organización sin fines de lucro Friends of the Santa Cruz River"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6539867",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85646",
+        "85640",
+        "85648",
+        "85621"
+      ]
+    },
+    {
+      "id": "af-pfas-wells-luke-afb-2019-2021",
+      "state": "AZ",
+      "who": "U.S. Air Force",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Between Luke Air Force Base and Litchfield Park",
+          "lat": 33.5018,
+          "lon": -112.3595,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "PFAS in wells south of Luke Air Force Base",
+        "when": "April 2019 to August 2021",
+        "found": "The Air Force tested 25 private drinking water wells near the base. Three home wells were over 70 parts per trillion (ppt) for PFOS and PFOA, the level used then. Two had 627 and 611 ppt and were within a mile south of the base's wastewater plant. The third had 95 ppt and was one to two miles south. The other 22 had none found. In February 2021, three wells of a local water company, Valley Utilities, were also over 70 ppt. About 5,000 people got bottled water until a treatment system was working in August 2021. The Air Force says the homes with the three wells are now on a public water system.",
+        "cant_tell": "This comes from an Air Force slide show, not a full report. The limits EPA set in April 2024, 4 ppt each for PFOS and PFOA, are much stricter than 70. In 2023 the Air Force said 15 wells might be over 4 ppt, or were tested in a way that couldn't tell. PFAS in groundwater can move. Your water company's yearly report, or a test of your own well, can tell you about your water.",
+        "distance_note": "This is about wells just south of the base, not every home in this ZIP code.",
+        "who": "the U.S. Air Force (a federal agency)"
+      },
+      "es": {
+        "title": "PFAS en pozos al sur de la Base Aérea Luke",
+        "when": "abril de 2019 a agosto de 2021",
+        "found": "La Fuerza Aérea analizó 25 pozos privados de agua potable cerca de la base. Tres pozos de casas superaban 70 partes por billón (ppt, por sus siglas en inglés) de PFOS y PFOA, el nivel que se usaba entonces. Dos tenían 627 y 611 ppt y estaban a menos de una milla al sur de la planta de aguas residuales de la base. El tercero tenía 95 ppt y estaba de una a dos millas al sur. En los otros 22 no se encontró nada. En febrero de 2021, tres pozos de una compañía de agua local, Valley Utilities, también superaban 70 ppt. Unas 5,000 personas recibieron agua embotellada hasta que un sistema de tratamiento empezó a funcionar en agosto de 2021. La Fuerza Aérea dice que las casas con los tres pozos ya están conectadas a un sistema público de agua.",
+        "cant_tell": "Esto viene de una presentación de la Fuerza Aérea, no de un informe completo. Los límites que la EPA fijó en abril de 2024, de 4 ppt cada uno para el PFOS y el PFOA, son mucho más estrictos que 70. En 2023 la Fuerza Aérea dijo que 15 pozos podrían superar 4 ppt, o que la prueba no permitía saberlo. Los PFAS en el agua subterránea pueden moverse. El informe anual de su compañía de agua, o una prueba de su propio pozo, puede decirle cómo está su agua.",
+        "distance_note": "Esto trata de pozos justo al sur de la base, no de cada casa de este código postal.",
+        "who": "la Fuerza Aérea de EE. UU. (una agencia federal)"
+      },
+      "url": "https://www.luke.af.mil/Portals/58/Luke%20AFB%20PFOS-PFOA%20briefing.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85340",
+        "85309",
+        "85307"
+      ]
+    },
+    {
+      "id": "epa-pfas-groundwater-tucson-airport-2016-2024",
+      "state": "AZ",
+      "who": "U.S. Environmental Protection Agency",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "South side of Tucson, around the Tucson International Airport Area cleanup site",
+          "lat": 32.1478,
+          "lon": -110.9354,
+          "radius_miles": 3.5
+        }
+      ],
+      "en": {
+        "title": "PFAS in groundwater under Tucson's south side",
+        "when": "2016 to 2024, reported in May 2024",
+        "found": "EPA reported PFAS in the groundwater under the airport area cleanup site. The highest levels were 53,000 parts per trillion (ppt) of PFHxS, 30,000 of PFOS and 2,400 of PFOA. The drinking water limits EPA had just set were 10 ppt for PFHxS and 4 each for PFOS and PFOA. The city stopped sending water from its treatment plant there to homes in 2021. Five of the wells that fed the plant were still shut off in 2024 because of PFAS.",
+        "cant_tell": "These are the highest levels in water underground, not what comes out of taps. The state says Tucson's city water in this area now comes from wells outside the site. The order doesn't give the exact spots or dates of the highest results. In late 2019 the state found three private wells here over the PFAS level used then. If you drink from a private well here, ask the state about testing.",
+        "distance_note": "The site runs roughly from Ajo Way south past the airport, between Interstate 19 and Alvernon Way.",
+        "who": "the U.S. Environmental Protection Agency (EPA, a federal agency), in an order to the Air Force and the Arizona Air National Guard"
+      },
+      "es": {
+        "title": "PFAS en el agua subterránea del lado sur de Tucson",
+        "when": "2016 a 2024, publicado en mayo de 2024",
+        "found": "La EPA informó de PFAS en el agua subterránea del sitio de limpieza de la zona del aeropuerto. Los niveles más altos fueron de 53,000 partes por billón (ppt, por sus siglas en inglés) de PFHxS, 30,000 de PFOS y 2,400 de PFOA. Los límites para agua potable que la EPA acababa de fijar eran de 10 ppt para el PFHxS y de 4 para el PFOS y el PFOA, cada uno. La ciudad dejó de enviar a las casas agua de su planta de tratamiento de esa zona en 2021. Cinco de los pozos que abastecían la planta seguían cerrados en 2024 por los PFAS.",
+        "cant_tell": "Son los niveles más altos en el agua bajo la tierra, no lo que sale de la llave. El estado dice que el agua de la ciudad de Tucson en esta zona ahora viene de pozos fuera del sitio. La orden no da los lugares ni las fechas exactas de los resultados más altos. A finales de 2019, el estado encontró tres pozos privados aquí por encima del nivel de PFAS que se usaba entonces. Si usted toma agua de un pozo privado en esta zona, pregunte al estado cómo analizarla.",
+        "distance_note": "El sitio va más o menos de Ajo Way hacia el sur, más allá del aeropuerto, entre la Interestatal 19 y Alvernon Way.",
+        "who": "la Agencia de Protección Ambiental de EE. UU. (EPA, una agencia federal), en una orden a la Fuerza Aérea y a la Guardia Nacional Aérea de Arizona"
+      },
+      "url": "https://www.epa.gov/system/files/documents/2024-05/pws-ao-2024-010-emer-admin-order-response-action-tucson-international-airport-superfund-site-2024-05-29.pdf",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85706",
+        "85714"
+      ]
+    },
+    {
+      "id": "ua-project-harvest-rainwater-2017-2020",
+      "state": "AZ",
+      "who": "University of Arizona and Sonora Environmental Research Institute",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Hayden",
+          "lat": 32.995,
+          "lon": -110.7799,
+          "radius_miles": 1.5
+        },
+        {
+          "name": "Winkelman",
+          "lat": 32.9817,
+          "lon": -110.7617,
+          "radius_miles": 1.5
+        },
+        {
+          "name": "Globe",
+          "lat": 33.3936,
+          "lon": -110.7411,
+          "radius_miles": 3
+        },
+        {
+          "name": "Miami",
+          "lat": 33.3951,
+          "lon": -110.8724,
+          "radius_miles": 2
+        },
+        {
+          "name": "Dewey-Humboldt",
+          "lat": 34.5174,
+          "lon": -112.2497,
+          "radius_miles": 3
+        }
+      ],
+      "en": {
+        "title": "Arsenic and lead in rainwater collected from roofs",
+        "when": "December 2017 to February 2020",
+        "found": "Residents of four Arizona communities collected rainwater from their roofs, 577 samples in all. In Hayden and Winkelman, 17.2% of samples were over the drinking water limit for arsenic, and 5.4% were over the action level for lead. In Globe and Miami it was none for arsenic and 2.4% for lead. In Dewey-Humboldt it was 3.8% for arsenic and none for lead. In Tucson it was 0.7% and 3.6%. Levels were higher in the summer monsoon than in winter.",
+        "cant_tell": "Most people in the study used this water for plants, not for drinking, and there are no federal rules for metals in roof rainwater. Volunteers took the samples. Your roof and tank may be different. The study found that being closer to a mine or smelter mattered in Hayden, Winkelman, Globe and Miami, and that screens and first-flush systems didn't make a clear difference. Don't drink roof water unless it has been tested and treated.",
+        "who": "the University of Arizona (a university) and the nonprofit Sonora Environmental Research Institute, with trained residents"
+      },
+      "es": {
+        "title": "Arsénico y plomo en agua de lluvia recogida de los techos",
+        "when": "diciembre de 2017 a febrero de 2020",
+        "found": "Residentes de cuatro comunidades de Arizona recogieron agua de lluvia de sus techos, 577 muestras en total. En Hayden y Winkelman, el 17.2% de las muestras superaba el límite de arsénico para agua potable y el 5.4% superaba el nivel de acción para el plomo. En Globe y Miami no hubo ninguna para el arsénico y fue el 2.4% para el plomo. En Dewey-Humboldt fue el 3.8% para el arsénico y ninguna para el plomo. En Tucson fue el 0.7% y el 3.6%. Los niveles fueron más altos en el monzón de verano que en invierno.",
+        "cant_tell": "La mayoría de las personas del estudio usaba esta agua para las plantas, no para beber, y no hay normas federales sobre metales en el agua de lluvia de los techos. Las muestras las tomaron voluntarios. Su techo y su tanque pueden ser distintos. El estudio encontró que estar más cerca de una mina o fundición sí importaba en Hayden, Winkelman, Globe y Miami, y que las mallas y los sistemas que desvían la primera lluvia no hacían una diferencia clara. No beba agua del techo a menos que se haya analizado y tratado.",
+        "who": "la Universidad de Arizona (una universidad) y la organización sin fines de lucro Sonora Environmental Research Institute, con residentes capacitados"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10293945",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "85135",
+        "85192",
+        "85501",
+        "85539",
+        "86327",
+        "86329"
+      ]
+    },
+    {
+      "id": "usgs-uranium-grand-canyon-1981-2020",
+      "state": "AZ",
+      "who": "U.S. Geological Survey",
+      "who_kind": "federal agency",
+      "places": [
+        {
+          "name": "Grand Canyon Village",
+          "lat": 36.0595,
+          "lon": -112.1579,
+          "radius_miles": 4
+        },
+        {
+          "name": "Tusayan",
+          "lat": 35.955,
+          "lon": -112.1202,
+          "radius_miles": 4
+        }
+      ],
+      "en": {
+        "title": "Uranium in springs and wells around the Grand Canyon",
+        "when": "September 1981 to October 2020",
+        "found": "The U.S. Geological Survey looked at 573 samples from 180 springs and 26 wells across the region. At 195 of the 206 places (95%), uranium was always under the drinking water limit of 30 parts per billion (ppb). The highest, 293 ppb, was at a spring in the Horn Creek area, just below the old Orphan Mine on the South Rim. Springs near a campground on the Bright Angel Trail had only 1.6 to 2.3 ppb. Two wells at the Pinyon Plain Mine south of Tusayan had 0.9 to 15.3 ppb, before the mine had produced any ore.",
+        "cant_tell": "This covers a very wide area, and most samples are from springs, not taps. It is about uranium only, not arsenic or other metals. The study says any effect from mining could take many years to reach a spring or well. Your water system's yearly report can tell you about the water in your home.",
+        "distance_note": "The springs and wells are spread across the region. If you hike, ask the park which water is safe to drink.",
+        "who": "the U.S. Geological Survey (USGS, a federal agency)"
+      },
+      "es": {
+        "title": "Uranio en manantiales y pozos alrededor del Gran Cañón",
+        "when": "septiembre de 1981 a octubre de 2020",
+        "found": "El Servicio Geológico de EE. UU. revisó 573 muestras de 180 manantiales y 26 pozos de toda la región. En 195 de los 206 lugares (95%), el uranio siempre estuvo por debajo del límite para agua potable de 30 partes por mil millones (ppb, por sus siglas en inglés). El más alto, de 293 ppb, fue en un manantial de la zona de Horn Creek, justo debajo de la antigua mina Orphan, en el borde sur (South Rim). Los manantiales cerca de un campamento en el sendero Bright Angel tenían solo de 1.6 a 2.3 ppb. Dos pozos en la mina Pinyon Plain, al sur de Tusayan, tenían de 0.9 a 15.3 ppb, antes de que la mina hubiera producido mineral.",
+        "cant_tell": "Cubre una zona muy amplia, y la mayoría de las muestras son de manantiales, no de la llave. Trata solo del uranio, no del arsénico ni de otros metales. El estudio dice que cualquier efecto de la minería podría tardar muchos años en llegar a un manantial o pozo. El informe anual de su sistema de agua puede decirle cómo es el agua de su casa.",
+        "distance_note": "Los manantiales y pozos están repartidos por toda la región. Si hace caminatas, pregunte al parque qué agua es segura para beber.",
+        "who": "el Servicio Geológico de EE. UU. (USGS, una agencia federal)"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8595346",
+      "checked": "2026-12-25",
+      "also_zips": [
+        "86023"
+      ]
+    }
+  ]
+}

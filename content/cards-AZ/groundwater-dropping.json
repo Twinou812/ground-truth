@@ -1,0 +1,105 @@
+{
+  "id": "groundwater-dropping",
+  "name": "Falling groundwater and dry wells",
+  "category": "well",
+  "what_it_is": "Groundwater is the water under the ground that wells pull from. In parts of Arizona it is being pumped out faster than nature puts it back, so the water level falls. Wells can go dry, and the land can sink or crack.",
+  "where_it_comes_from": "Heavy pumping, over many years, in dry places where little water soaks back in. The University of Arizona says more than half (56%) of the state's home wells are in areas where groundwater is falling. In the Ranegras Plain in La Paz and Yuma counties, the state says one well's water level has dropped more than 240 feet since the 1980s. The state now manages groundwater more closely there and in the Willcox area of Cochise and Graham counties.",
+  "health": [
+    {
+      "statement": "When the water level gets close to the bottom of a well, the pump may pull in air and grit, and the home can lose its water.",
+      "certainty": "moderate",
+      "who_studied": "University of Arizona Water Resources Research Center, in a 2026 fact sheet for well owners.",
+      "sources": [
+        "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+      ]
+    },
+    {
+      "statement": "Pumping groundwater does make land sink in parts of Arizona. Some places in Maricopa and Pinal counties have dropped more than 18 feet since the early 1900s. This mostly can't be undone.",
+      "certainty": "strong",
+      "who_studied": "The Arizona Department of Water Resources, which has tracked sinking land by satellite since 2002.",
+      "sources": [
+        "https://www.azwater.gov/node/990"
+      ]
+    },
+    {
+      "statement": "Sinking land does open long cracks called earth fissures. The state has mapped 169 miles of them in Cochise, La Paz, Maricopa, Pima and Pinal counties. They have damaged roads, canals, pipelines and private property.",
+      "certainty": "strong",
+      "who_studied": "The Arizona Geological Survey, which has mapped fissures since 2006.",
+      "sources": [
+        "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence",
+        "https://www.azwater.gov/node/990"
+      ]
+    },
+    {
+      "statement": "Heavy pumping may raise arsenic in well water in some places. We don't know whether this happens in Arizona.",
+      "certainty": "low",
+      "who_studied": "One 2018 Stanford study in California's San Joaquin Valley. It found more arsenic where recent pumping had made the land sink. We did not find a study like it for Arizona.",
+      "sources": [
+        "PMID:29872050"
+      ]
+    }
+  ],
+  "most_at_risk": "Families with shallow home wells near large farms or other heavy pumping, and families who can't pay to drill deeper. People who live near a fissure should watch children, pets and livestock.",
+  "limits": [
+    {
+      "label": "Small home well ('exempt well')",
+      "value": "35",
+      "unit": "gallons a minute or less",
+      "note": "Arizona's definition, by pump size. Most of the state's pumping rules are for bigger wells.",
+      "source": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your well. The state water department (ADWR) has a free online registry and a map of nearby wells with their depth and water levels. Search by your parcel number, or call 602-771-8527 for help finding your well's number.",
+      "cost": "free",
+      "source": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "step": "Use less and fix leaks. If the pump keeps turning on and off, or there are wet spots in the yard, you may have a leak. Saving water also helps your neighbors' wells.",
+      "cost": "free",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "If you live within 100 miles of Phoenix or Tucson, ask the nonprofit RCAC for a free check of your well: 916-447-2854.",
+      "cost": "free",
+      "source": "https://www.azwater.gov/sites/default/files/2026-04/2026_Resources.pdf"
+    },
+    {
+      "step": "If your well is going dry or has gone dry, report it to ADWR online. You will need the well's registry number or its legal location (township, range and section). It won't fix your well, but the state uses the reports to see where water is running out.",
+      "cost": "free",
+      "source": "https://app.azwater.gov/eforms/forms/drywell/drywellrpt.aspx"
+    },
+    {
+      "step": "Found a long crack in the ground? Keep children, pets and livestock away, and don't let rain or irrigation water run into it. Tell your county emergency office. Ask a ground engineer (geotechnical) before you build near it.",
+      "cost": "free",
+      "source": "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arizona Department of Water Resources (ADWR): wells (602-771-8527), main line (602-771-8500)",
+      "why": "Well records, water levels, and permits to deepen or replace a well.",
+      "url": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "name": "RCAC household well loans (1-855-979-7322)",
+      "why": "Low-interest loans (1%, up to $15,000) for rural homeowners with low incomes, to fix or replace a well. Ask about today's limits, because the flyer is from 2023.",
+      "url": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "name": "Arizona Geological Survey (520-621-2470)",
+      "why": "Maps of earth fissures and questions about cracks in the ground.",
+      "url": "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence"
+    },
+    {
+      "name": "Arizona Attorney General, dry well form",
+      "why": "You can also tell the Attorney General's office about a dry well, online or by mail.",
+      "url": "https://www.azag.gov/complaints/ENVProtect"
+    }
+  ],
+  "honest_limits": "This app can't tell you how deep your well is, how much water is left, or when a well might go dry. Water levels change from one well to the next. State maps show wells that someone measured, which may not be near you. Not all fissures are mapped, and new ones can open.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "NEW WHOLE CARD, Arizona only, written 2026-12-25. Pages were read through a fetch tool that summarizes, often from a stored copy, so a person should open each link once. The 'health' list here is really about water supply and land, not illness; the schema has no other place for it. Only item 4 is about health. 56%: UA Water Resources Research Center fact sheet, June 2026, which adds that nearly half of those wells are where levels drop more than 1 foot a year. Ranegras Plain: ADWR, Jan 2026 (https://www.azwater.gov/news/articles/2026-01-14), designated Jan 9, 2026. Willcox: ADWR (https://www.azwater.gov/node/5934), designated Dec 19, 2024; that page gives no rate of decline. 'Manages more closely' means both are now state Active Management Areas; in Ranegras new irrigated acres are banned. FISSURES: the survey's page says 26 study areas in one place and 28 in another; 169 miles mapped, 180 more miles not confirmed. ARSENIC: PMID 29872050, read as an abstract. 'Not all fissures are mapped' is our plain reading of the unconfirmed miles, not a quote. LIMIT ROW: definition from ADWR's FAQ (A.R.S. 45-402); 'most rules are for bigger wells' is from ADWR's Ranegras notice, which puts measuring rules on non-exempt wells. RCAC: the free well check is in ADWR's 2026 resource list; the loan flyer is from November 2023 (13 western states, rural places up to 50,000 people, own and live in the home, Arizona income limit then $35,497). BOTH MUST BE CALL-CHECKED. Colonias households may also get USDA grants (602-280-8765, same ADWR list). The Attorney General's form is in English only; its general line is 602-542-5025. Not found: a state fund that pays for one family's dry well, or an official list of water haulers. PHONES TO CALL-CHECK: 602-771-8527, 602-771-8500, 916-447-2854, 1-855-979-7322, 520-621-2470. || SECOND READER, 2026-12-25: Dry well form asks for the registry number or the legal location; the parcel number is optional there. ADWR's page gives January 8, 2025 as Willcox's designation date (the note above says Dec 19, 2024). The app needs Spanish for the unit 'gallons a minute or less'."
+}

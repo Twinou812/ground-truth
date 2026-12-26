@@ -533,15 +533,25 @@ t("New Mexico ZIPs, county wording and state names in both languages", () => {
   assert.match(translate("es", "act_well_test", {}, "NM"), /uranio.*877-654-8720/);
   assert.ok(!/Texas|TCEQ|AgriLife/.test(["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "loading", "map_label", "about_private_3"].map((k) => translate("en", k, {}, "NM") + translate("es", k, {}, "NM")).join(" ")));
   assert.equal(stateList("en", ["TX", "LA", "NM"]), "Texas, Louisiana and New Mexico");
-  assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ", "AR"]), "7 states and territories");
+  assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ"]), "Texas, Louisiana, New Mexico, Oklahoma, Alaska and Arizona");
+  assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ", "AR"]), "7 states");
+  assert.equal(stateList("es", ["TX", "LA", "NM", "OK", "AK", "AZ", "AR"]), "7 estados");
+  assert.equal(stateList("en", ["TX", "LA", "NM", "OK", "AK", "AZ", "PR"]), "7 states and territories");
+  assert.equal(stateList("es", ["TX", "LA", "NM", "OK", "AK", "AZ", "PR"]), "7 estados y territorios");
   assert.equal(stateList("es", ["TX", "LA", "NM"]), "Texas, Luisiana y Nuevo México");
 });
 
 t("states built from their own files: ZIP codes, boroughs, and steps that name no other state's office", () => {
   assert.equal(stateForZip("99559"), "AK");
+  assert.equal(stateForZip("85034"), "AZ");
+  assert.equal(stateForZip("86045"), "AZ");
+  // Window Rock, the Navajo Nation's capital: most of the land with its ZIP code is in New Mexico, its people are in Arizona.
+  assert.equal(stateForZip("86515"), "AZ");
+  assert.equal(stateForZip("87328"), "NM"); // Navajo, New Mexico
   assert.equal(translate("en", "county", { county: "Fairbanks North Star Borough" }, "AK"), "Fairbanks North Star Borough");
   assert.equal(translate("en", "county", { county: "Bethel Census Area" }, "AK"), "Bethel Census Area");
-  for (const [st, phone] of [["AK", /907-269-7656/]] as const) for (const l of ["en", "es"] as const) {
+  assert.equal(translate("en", "county", { county: "Apache" }, "AZ"), "Apache County");
+  for (const [st, phone] of [["AK", /907-269-7656/], ["AZ", /602-364-0720/]] as const) for (const l of ["en", "es"] as const) {
     assert.match(translate(l, "act_well_test", {}, st), phone);
     const all = ["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "air_none", "radon_intro", "act_radon", "well_hauled"].map((k) => translate(l, k, {}, st)).join(" ");
     assert.ok(!/Texas|TCEQ|AgriLife|Louisiana|New Mexico|Oklahoma/.test(all), all);

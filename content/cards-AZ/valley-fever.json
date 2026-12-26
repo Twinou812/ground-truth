@@ -1,0 +1,91 @@
+{
+  "id": "valley-fever",
+  "name": "Valley fever (a fungus in the soil)",
+  "category": "air",
+  "what_it_is": "Valley fever is a lung illness you can get by breathing in tiny spores of a fungus (Coccidioides) that lives in desert soil. It can feel like the flu or pneumonia. It does not spread from person to person, or between people and animals.",
+  "where_it_comes_from": "The fungus lives in Arizona's desert soil. Wind, digging, farm work and construction can lift the spores into the air. The state health department (ADHS) counted 12,371 positive tests, 842 hospital stays and 71 deaths in 2025. More than 9 in 10 cases were in Maricopa, Pima and Pinal counties, but anyone who lives in or visits Arizona can get it.",
+  "health": [
+    {
+      "statement": "Breathing in the fungus does cause illness in some people. About 4 in 10 people who are infected get sick. The other 6 have mild symptoms or none.",
+      "certainty": "strong",
+      "who_studied": "The Arizona Department of Health Services and CDC, from many years of tracking cases. CDC says symptoms usually start 1 to 3 weeks after breathing in the spores.",
+      "sources": [
+        "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf",
+        "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/",
+        "https://www.cdc.gov/valley-fever/hcp/clinical-overview/index.html"
+      ]
+    },
+    {
+      "statement": "Most people get better on their own in weeks or months. About 5 to 10 in 100 get serious or long-lasting lung problems. In about 1 in 100, it spreads to other parts of the body, like the skin, bones, joints or brain. That does need medical care.",
+      "certainty": "strong",
+      "who_studied": "CDC's summary for the public.",
+      "sources": [
+        "https://www.cdc.gov/valley-fever/about/index.html"
+      ]
+    },
+    {
+      "statement": "Valley fever is often missed at first, because it looks like other illnesses. People who had heard of it before they got sick were diagnosed a little sooner.",
+      "certainty": "moderate",
+      "who_studied": "Interviews with 493 Arizona patients in 2007 and 2008: half waited 55 days or more from first symptoms to diagnosis. A later study of 276 Tucson patients found 43% waited more than a month after first seeking care.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3294516",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6711243"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether big dust storms lead to more cases. Spores can also be in the air on calm days. CDC still says to stay inside during dust storms.",
+      "certainty": "contested",
+      "who_studied": "A University of Arizona study of every recorded dust storm around Phoenix and Bakersfield, California, from 2006 to 2020 found no steady link with later cases. A 2024 review of many studies said dust storms have been tied to more cases.",
+      "sources": [
+        "PMID:34877441",
+        "PMID:39432997",
+        "https://www.cdc.gov/valley-fever/prevention/index.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Anyone can get it, even healthy people. Severe illness is more likely for people with a weak immune system (such as from HIV, cancer, an organ transplant or steroid medicine), people with diabetes, pregnant women, and older adults. CDC and the state also list people of African American or Filipino ancestry. People who dig or work in dirt, like in farming and construction, breathe in more dust.",
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Learn the signs: tiredness, cough, fever, headache, night sweats, joint or muscle aches, or a rash. If they last, or you are told you have pneumonia, ask your doctor or clinic about a Valley fever test. Say that you live in or visited Arizona.",
+      "cost": "varies",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf"
+    },
+    {
+      "step": "Stay inside during dust storms and close your windows.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/valley-fever/prevention/index.html"
+    },
+    {
+      "step": "Wet the soil before you dig, so less dust gets in the air.",
+      "cost": "free",
+      "source": "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/"
+    },
+    {
+      "step": "If you are more at risk, try not to do yard work or digging, and stay away from dusty places like building sites. If you can't avoid the dust, wear an N95 mask that fits well.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/valley-fever/prevention/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your doctor or clinic",
+      "why": "Ask about a Valley fever blood test.",
+      "url": "https://directorsblog.health.azdhs.gov/beyond-the-myths-4-valley-fever-facts-for-arizonans/"
+    },
+    {
+      "name": "ADHS Office of Infectious Disease Services (602-364-3676)",
+      "why": "General questions about Valley fever in Arizona.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/valley-fever/valley-fever-brochure-english.pdf"
+    },
+    {
+      "name": "Banner University Valley Fever clinics: Tucson (520-694-8888), Phoenix (602-521-4675)",
+      "why": "Clinics that treat Valley fever. The University of Arizona's Valley Fever Center lists these and others.",
+      "url": "https://vfce.arizona.edu/valley-fever-people/find-doctor"
+    }
+  ],
+  "honest_limits": "This app has no measurement of the fungus in your yard, your street or your ZIP code. Case counts only show people who were tested and reported, so the real number is likely higher. The University of Arizona calls the state's count a 'significant undercount.' These steps can lower how much dust you breathe, but the state says they are not a sure way to prevent it. Only a doctor or clinic can tell you if you have Valley fever.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "NEW WHOLE CARD, Arizona only, written 2026-12-25. Pages were read through a fetch tool that summarizes, often from a stored copy, so a person should open each link once. A CLINICIAN MUST READ THIS CARD BEFORE LAUNCH. 2025 figures are ADHS's own (director's blog 'Beyond the Myths'): 12,371 positive tests, 842 hospitalizations, 71 deaths, 93.6% in three counties. CONFLICT: a University of Arizona article gives 12,423 cases for 2025. ADHS's 2024 report: 14,763 cases (up to 800 may be false positives from bad test kits, January to March 2024), 986 hospital stays, 86 deaths. Highest 2024 case rate was at ages 75 to 84; the older-adult risk line rests on that and on the UA article (https://vfce.arizona.edu/sites/default/files/2026-06/Valley-fever-is-prevalent-in-Arizona-9-things-to-know.pdf). The 'significant undercount' quote is from that same article. DIAGNOSIS: PMC3294516 (493 interviews, median 55 days from symptoms; those who knew of the disease were diagnosed in a median 20 vs 25 days). PMC6711243 (276 patients, median 23 days, 43% over a month). A Phoenix study of 139 patients is similar (PMC6711213). DUST: PMID 34877441 (single author, University of Arizona) and PMID 39432997 (review), both read as abstracts. ANCESTRY: CDC and ADHS both list African American and Filipino ancestry; a person should decide on the wording. ADHS says these groups are 'more likely to get it'; CDC says severe disease; the card follows CDC. Step 1 adds 'if they last': UA's Dr. Galgiani says testing should be routine for people sick longer than 2 to 3 weeks; the card gives no number of days. No treatment advice is given. The category is 'air' because the schema has no soil category. limits is empty on purpose: no legal limit exists for this fungus. The app needs a place to show a card with no measurement. PHONES TO CALL-CHECK: 602-364-3676 (from an undated ADHS brochure), 520-694-8888, 602-521-4675. Mayo Clinic Arizona (480-342-0115) and St. Joseph's (602-406-4300) are also on the UA list. Step 2 and 4 are from CDC; step 3 from ADHS. || SECOND READER, 2026-12-25: All numbers match their pages. CDC's list does not name older adults; that line rests on the University of Arizona article, which says people over 60 have a higher risk of severe illness."
+}

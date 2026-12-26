@@ -88,9 +88,15 @@ export function Finder() {
         setBusy((x) => (x === "data" ? null : x));
       });
   }
+  // The list moves with the arrow keys on some computers, so wait a moment before downloading what it passes over.
+  const [picked, setPicked] = useState<StateCode | null>(null);
+  const pickTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   /** Show this state. A new one forgets the old one's data and choices, then the effect below loads it. `ready` is its data
    * when a lookup already has it, so an earlier "didn't load" doesn't stay on the page. */
   function show(state: StateCode, ready?: StateBundle) {
+    // A ZIP code or a location looked up right after a pick on the list wins over that pick.
+    if (pickTimer.current) clearTimeout(pickTimer.current);
+    setPicked(null);
     if (state !== st) {
       setSt(state);
       setBundle(null);
@@ -107,16 +113,10 @@ export function Finder() {
       setLoadError(null);
     }
   }
-  // The list moves with the arrow keys on some computers, so wait a moment before downloading what it passes over.
-  const [picked, setPicked] = useState<StateCode | null>(null);
-  const pickTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   function pickSoon(state: StateCode) {
     setPicked(state);
     if (pickTimer.current) clearTimeout(pickTimer.current);
-    pickTimer.current = setTimeout(() => {
-      setPicked(null);
-      show(state);
-    }, 500);
+    pickTimer.current = setTimeout(() => show(state), 500);
   }
   function loadData() {
     if (!st) return;

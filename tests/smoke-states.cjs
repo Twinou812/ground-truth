@@ -1,6 +1,8 @@
 // Optional page check for the state choice (needs jsdom and the built
 // site served on port 8765): JSDOM_PATH=/path/to/jsdom node tests/smoke-states.cjs
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
+const { readFileSync } = require("node:fs");
+const { choices, pick } = require("./pick-state.cjs");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 async function open() {
   const vc = new VirtualConsole(); const errs = [];
@@ -24,9 +26,11 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   // 1. Pick Louisiana, then a parish and a ZIP.
   let { w, d, errs } = await open();
   const setSel = (el, v) => { Object.getOwnPropertyDescriptor(w.HTMLSelectElement.prototype, "value").set.call(el, v); el.dispatchEvent(new w.Event("change", { bubbles: true })); };
-  const la = d.querySelector('input[name="gt-state"][value="LA"]');
-  console.log("state radios:", d.querySelectorAll('input[name="gt-state"]').length, "| none picked:", !d.querySelector('input[name="gt-state"]:checked'), "| no map or towns yet:", !d.getElementById("gt-map") && !d.getElementById("gt-county"));
-  la.click(); await wait(1500);
+  const { offered } = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8"));
+  const seen = choices(d);
+  console.log(`state ${seen.as}:`, seen.codes.length, "| every state the app has, once:", [...seen.codes].sort().join() === [...offered].sort().join(), "| in order by name:", seen.names.join() === [...seen.names].sort((a, b) => a.localeCompare(b, "en")).join(), "| none picked:", seen.now === "", "| no map or towns yet:", !d.getElementById("gt-map") && !d.getElementById("gt-county"));
+  pick(w, d, "LA"); await wait(2000);
+  console.log("picked:", choices(d).now);
   console.log("map label:", d.querySelector("svg[aria-label], [aria-label^='Map of']")?.getAttribute("aria-label"));
   const c = d.getElementById("gt-county");
   console.log("parish label:", d.querySelector('label[for="gt-county"]')?.textContent, "options:", c && c.options.length);
@@ -40,6 +44,26 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   console.log("LDH link:", [...d.querySelectorAll("a")].some((a) => a.href === "https://sdw.ldh.la.gov/"));
   console.log("source lines:", /Reported by EPA\./.test(t), /Worked out by Ground Truth from EPA's water service area maps/.test(t), /Reported by the Louisiana Department of Health/.test(t), /low grade doesn't by itself/.test(t), "| not affiliated:", /independent project/.test(t));
   console.log("LDEQ action:", /225-219-3640/.test(t), "| no TCEQ:", !/TCEQ/.test(t.replace(/Texas[^.]*\./g, "")));
+  console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+  // The same choices in Spanish. Passing over a state with the arrow keys doesn't download it. A ZIP code of another state moves the choice.
+  ({ w, d, errs } = await open());
+  [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500);
+  const es = choices(d), group = d.querySelector(seen.as === "list" ? "#gt-state" : 'input[name="gt-state"]').closest("fieldset");
+  console.log("in Spanish:", es.codes.length === seen.codes.length, "| Luisiana, Nuevo México:", es.names.includes("Luisiana") && es.names.includes("Nuevo México"), "| in order by name:", es.names.join() === [...es.names].sort((a, b) => a.localeCompare(b, "es")).join(), "| the group's question:", group.querySelector("legend").textContent,
+    ...(seen.as === "list" ? ["| the list's own name:", d.getElementById("gt-state").getAttribute("aria-label"), "| before a choice it says:", d.getElementById("gt-state").options[0].textContent] : []));
+  if (seen.as === "list") {
+    const got = [], real = w.fetch;
+    w.fetch = (u, o) => { got.push(String(u)); return real(u, o); };
+    pick(w, d, "NM"); await wait(100); pick(w, d, "TX"); await wait(2500);
+    console.log("passed over New Mexico:", !got.some((u) => u.startsWith("/data/NM/")), "| loaded Texas:", got.some((u) => u.startsWith("/data/TX/")), "| picked:", choices(d).now);
+  } else { pick(w, d, "TX"); await wait(2000); }
+  pick(w, d, "NM"); // and at once a ZIP code of another state: the ZIP code wins
+  const other = d.getElementById("zip");
+  Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(other, "70068");
+  other.dispatchEvent(new w.Event("input", { bubbles: true })); await wait(100);
+  d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+  [...d.querySelectorAll("button")].find((b) => /Buscar otro lugar/.test(b.textContent)).click(); await wait(500);
+  console.log("after a Louisiana ZIP code the choice is:", choices(d).now, "| parishes listed:", d.getElementById("gt-county")?.options.length);
   console.log("errors:", errs.slice(0, 5).join("\n") || "none");
   // 2. A Louisiana ZIP typed before any state is picked.
   ({ w, d, errs } = await open());
@@ -94,8 +118,8 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }
-  // 6. Alaska: Bethel, where water is hauled, Fairbanks's air, and Nome.
-  for (const [z, lang] of [["99559", "en"], ["99559", "es"], ["99705", "en"], ["99762", "en"]]) {
+  // 6. Alaska: Bethel, where water is hauled, Fairbanks's air, and Nome. Arizona: Hopi and Navajo land, the uranium mines, and Phoenix's heat.
+  for (const [z, lang] of [["99559", "en"], ["99559", "es"], ["99705", "en"], ["99762", "en"], ["86045", "en"], ["86045", "es"], ["86033", "en"], ["86515", "en"], ["86515", "es"], ["85009", "en"], ["85009", "es"], ["85541", "en"]]) {
     ({ w, d, errs } = await open());
     if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
     const box = d.getElementById("zip");
@@ -106,7 +130,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     t = text(d).replace(/\(globalThis\[[\s\S]*$/, "");
     const es = lang === "es", ak = z.startsWith("99");
     console.log(`typed ${z} (${lang}) -> county line:`, (t.match(/[A-Z][\w ]+ (Borough|Census Area|County|Municipality)|[Cc]ondado de [A-Z]\w+/) ?? ["NONE"])[0],
-      "| state notice:", (es ? /la lista del estado mostraba|el estado tenía/ : /state's list showed|the state listed/).test(t), "| tribal land named:", /Navajo Nation|Hopi|Native village|ANVSA|Bethel/.test(t), "| old mines:", (es ? /minas? de uranio/ : /uranium mines?/).test(t),
+      "| state notice:", (es ? /la lista del estado mostraba|el estado tenía/ : /state's list showed|the state listed/).test(t), "| tribal land named:", /Navajo Nation|Nación Navajo|Hopi|Native village|ANVSA|Bethel/.test(t), "| old mines:", (es ? /minas? de uranio/ : /uranium mines?/).test(t),
       ak ? "| no air number:" : "| air number:", ak ? (es ? /No tenemos un dato anual del aire/ : /We don't have a yearly air number/).test(t) : /µg|microgram/.test(t),
       "| state phone:", (ak ? /907-\d{3}-\d{4}/ : /602-\d{3}-\d{4}/).test(t), "| no other state left over:", !/TCEQ|NMED|LDEQ|Texas|Louisiana|Luisiana|Oklahoma/.test(t), "| no raw words:", !/\{\w+\}|\b[a-z]+_[a-z_]+\b/.test(t));
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");

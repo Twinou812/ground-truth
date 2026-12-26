@@ -1,0 +1,78 @@
+{
+  "where_it_comes_from": "Las casas construidas antes de 1978 probablemente tienen algo de pintura con plomo, muchas veces debajo de capas más nuevas. El polvo se junta en las repisas de las ventanas, los pisos, los porches y las escaleras, y lijar o raspar pintura vieja lo esparce. En los pueblos de Arizona con fundiciones de cobre, el plomo también puede estar en la tierra. En Hayden y Winkelman, en 2008 y 2009 se sacó y se reemplazó la tierra contaminada en unas 250 propiedades.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde que nacieron o desde bebés en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la mejor manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos. Los CDC dicen que una prueba de plomo en la sangre es la mejor manera de saber.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños menores de 6 años, sobre todo los bebés que gatean y los niños pequeños que se meten las manos y los juguetes a la boca, y las mujeres embarazadas (el plomo puede pasar al bebé). Las familias en viviendas de renta viejas con pintura pelada tienen el mayor riesgo.",
+  "what_you_can_do": [
+    {
+      "step": "Limpie cada semana para que no se junte el polvo. Limpie los pisos, las repisas de las ventanas y otras superficies duras con un trapo o trapeador húmedo. Lave los juguetes de los niños y deje los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo sobre una prueba de plomo en la sangre. En Arizona, a los niños con AHCCCS (el Medicaid del estado) se les debe hacer a los 12 meses y a los 24 meses, o por lo menos una vez antes de los 6 años si no se la hicieron. Para los demás niños, el departamento de salud del estado recomienda la prueba si usted vive en un código postal de alto riesgo.",
+      "cost": "varía",
+      "source": "https://azdhs.gov/documents/preparedness/epidemiology-disease-control/lead-poisoning/testing-1-and-2.pdf"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa construida antes de 1978? Antes de firmar, le deben dar lo que se sabe sobre el plomo en la casa, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato. Los compradores tienen 10 días para hacer revisar la casa.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo. Para reparaciones, contrate a un contratista con certificación de la EPA para trabajar de forma segura con plomo (lead-safe). Los CDC dicen que los niños y las mujeres embarazadas no deben estar cerca de la obra hasta que se termine la limpieza.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Programa de ADHS para prevenir el envenenamiento por plomo en niños (602-364-3118)",
+      "why": "Preguntas sobre pruebas de plomo en la sangre, códigos postales de alto riesgo y qué hacer después de un resultado alto.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/lead-poisoning/lead-screening-and-management-recommendations.pdf"
+    },
+    {
+      "name": "National Lead Information Center, centro nacional de información sobre el plomo (1-800-424-5323)",
+      "why": "Preguntas sobre el plomo, y si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://hud.gov/program_offices/healthy_homes/enforcement/disclosure"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/lead-paint-old-homes.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

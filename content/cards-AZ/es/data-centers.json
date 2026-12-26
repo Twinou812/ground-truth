@@ -1,0 +1,105 @@
+{
+  "where_it_comes_from": "Arizona está entre los cinco estados con más centros de datos, según los reguladores del estado en abril de 2026. Dijeron que había más de 2,000 megavatios funcionando y más de 10,600 planeados. Los conteos de edificios no coinciden: los reguladores dijeron que hay unas dos docenas abiertos, las compañías de luz dijeron que casi 100, y un mapa privado tiene 172 abiertos o en desarrollo. Se planean más cerca de Phoenix y en otras partes del estado.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, WHO) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. Un centro de datos planeado en la zona de Ahwatukee, en Phoenix, pidió al condado de Maricopa un permiso para 72 motores de diésel en 2026. Su dueño dice que funcionarían solo para pruebas, mantenimiento y apagones. No se encontró ningún estudio de vecinos de centros de datos en Arizona.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.kjzz.org/business/2026-12-15/residents-ags-office-voice-concerns-as-county-considers-air-permit-for-ahwatukee-data-center"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la WHO (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no se encontró un conteo público de estudios de ruido en centros de datos de Arizona. No se encontraron estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Los investigadores dicen que los centros de datos usan menos agua en el sitio de lo que piensa la mayoría de la gente, pero las plantas eléctricas que les dan luz también usan agua. No sabemos el efecto en los pozos de un pueblo en particular, porque las compañías de luz no tienen que reportar cuánta agua usan sus plantas.",
+      "certainty": "unknown",
+      "who_studied": "Reportaje de KJZZ de octubre de 2026. Cita un estudio del grupo Ceres, que dijo que el agua ligada a la electricidad de los centros de datos podría subir hasta 400%, a 14.5 mil millones de galones al año, si se construyen todos los planeados. Es una proyección, no una medición.",
+      "sources": [
+        "https://kjzz.org/science/2026-10-28/arizona-data-centers-drive-up-water-demand-but-not-the-way-you-might-think"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. En Arizona, un estudio de un defensor de los consumidores dijo que los hogares que son clientes de la compañía APS pueden haber estado cubriendo costos causados por los usuarios grandes. APS no está de acuerdo. Los reguladores del estado han hablado de tarifas especiales para que esos costos no pasen a las facturas de los hogares.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://kjzz.org/business/2026-10-26/arizona-utilities-scramble-to-keep-up-as-data-center-boom-drives-rapid-expansion-of-the-power-grid",
+        "https://www.azcc.gov/news/home/2026/04/20/acc-large-load-data-center-workshop-highlights"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos dejan más dinero de impuestos de lo que cuestan. En 2026 Arizona pausó por tres años las nuevas rebajas del impuesto a las ventas para centros de datos. Los que ya tienen la rebaja la conservan.",
+      "certainty": "contested",
+      "who_studied": "KJZZ, con registros de impuestos del estado: los centros de datos evitaron casi $56 millones en impuesto a las ventas de Arizona en 2026. Un informe pagado por un grupo de la industria dice que pagaron $1.2 mil millones en impuestos estatales y locales en 2024. El estado no publica un total propio. No se encontró un conteo independiente de empleos duraderos en Arizona.",
+      "sources": [
+        "https://kjzz.org/politics/2026-12-17/report-recommends-taxing-data-center-energy-use-to-offset-impacts-existing-incentives"
+      ]
+    }
+  ],
+  "most_at_risk": "No se sabe en cuanto a la salud. Las personas con más probabilidad de notar efectos son los vecinos más cercanos (ruido, luces, tráfico, pruebas de generadores), las zonas rurales que dependen de la misma agua subterránea y las comunidades donde los acuerdos de impuestos o los costos de las líneas eléctricas se deciden con poco aviso al público.",
+  "limits": [
+    {
+      "label": "Regla de Phoenix para 'grandes usuarios de agua'",
+      "value": "250,000",
+      "unit": "gallons a day or more",
+      "note": "Desde 2024, quien quiera usar esta cantidad de agua de la ciudad debe pedir permiso primero. Al menos nueve compañías de agua de Arizona tenían reglas parecidas en 2025.",
+      "source": "https://kjzz.org/science/2026-10-28/arizona-data-centers-drive-up-water-demand-but-not-the-way-you-might-think"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Revise las agendas del concejo municipal, de la junta del condado y de las reuniones de planificación. La ley de Arizona dice que las agendas deben salir por lo menos 24 horas antes. Cualquier persona puede asistir y escuchar. Puede que no tenga derecho a hablar, así que pregunte cómo dar un comentario.",
+      "cost": "gratis",
+      "source": "https://www.azoca.gov/wp-content/uploads/Open-Meeting-Law-101.pdf"
+    },
+    {
+      "step": "En el condado de Maricopa, revise los avisos públicos del departamento de calidad del aire sobre permisos nuevos, por ejemplo para generadores de respaldo. Puede comentar por escrito o pedir una audiencia pública hasta el día 30 después de que salga el aviso. Escriba a AQPermits@maricopa.gov. Su comentario necesita su nombre, dirección postal, firma y las razones por las que se debe o no se debe dar el permiso.",
+      "cost": "gratis",
+      "source": "https://www.maricopa.gov/1624"
+    },
+    {
+      "step": "Pida a su ciudad, condado o sistema de agua los registros sobre el agua, los terrenos o los acuerdos de impuestos de un centro de datos. El público tiene derecho a ver los registros públicos y a recibir copias por un costo razonable. Si tiene problemas, la oficina estatal del ombudsman (defensor del ciudadano) puede ayudar: 602-277-7292.",
+      "cost": "gratis",
+      "source": "https://www.azoca.gov/arizona-public-records-law/"
+    },
+    {
+      "step": "Si el humo o el polvo le molestan, lleve un registro (fecha, hora, lo que vio) y repórtelo. Condado de Maricopa: 602-372-2703. Condado de Pima: 520-724-7400. Condado de Pinal: 520-866-6929. En los demás lugares: 602-771-2286. Por el ruido, llame a su ciudad, condado o tribu.",
+      "cost": "gratis",
+      "source": "https://azdeq.gov/EnvironmentalComplaints"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arizona Corporation Commission (602-542-4251 o 800-222-7000)",
+      "why": "Regula a la mayoría de las compañías de luz privadas y sus tarifas, y recibe quejas. No atiende las que son de las ciudades.",
+      "url": "https://azcc.gov/utilities/consumer-services"
+    },
+    {
+      "name": "Departamento de Recursos Hídricos de Arizona (ADWR; 602-771-8500)",
+      "why": "Preguntas sobre las reglas del agua subterránea y los pozos donde usted vive.",
+      "url": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "name": "Línea de calidad del aire del condado de Maricopa (602-372-2703)",
+      "why": "Preocupaciones por humo, polvo y generadores en la zona de Phoenix.",
+      "url": "https://www.maricopa.gov/2132/Report-a-Concern-or-Violation"
+    },
+    {
+      "name": "Arizona Ombudsman-Citizens' Aide, defensor del ciudadano (602-277-7292)",
+      "why": "Ayuda con registros públicos y reuniones abiertas.",
+      "url": "https://www.azoca.gov/arizona-public-records-law/"
+    }
+  ],
+  "honest_limits": "Mucho de lo que pasa con los centros de datos en Arizona no es público o sigue cambiando. Hasta el número de centros cambia de una fuente a otra. Las compañías de luz no tienen que reportar el agua que usan sus plantas. Las promesas de las empresas y las proyecciones de los investigadores sobre el agua y la electricidad no son mediciones. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/data-centers.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

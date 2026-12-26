@@ -1,0 +1,102 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The Arizona Geological Survey names hot spots around Cardinal Avenue in Tucson, Cave Creek, parts of the Verde Valley and the Granite Dells near Prescott. In a state survey of over 4,000 homes in 1987 to 1989, the middle home had about 1.6 pCi/L (picocuries per liter, the way radon is measured), a little above the U.S. average. In 51 homes tested on the Navajo Nation in 2014 and 2015, the average was also about 1.6.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Order a free test kit from the state health department (ADHS). The order form is online on its radon page. If you can't get one, you can buy one by phone (see 'who to call').",
+      "cost": "free",
+      "source": "https://azdhs.gov/licensing/radiation-regulatory/radon/index.php"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in, in the middle of a room, about 3 feet off the floor. Follow the directions and send it to the lab named on the package.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, hire a certified radon contractor and get more than one price. EPA says it costs about as much as other common home repairs. Test again after. Don't count on opening windows, because radon is usually back within about 12 hours after they close, and EPA doesn't recommend only sealing cracks.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke, and don't let anyone smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arizona Department of Health Services (ADHS), radon page (general line 602-542-1025)",
+      "why": "Free test kits. The number is the health department's main line, so ask for radon.",
+      "url": "https://azdhs.gov/licensing/radiation-regulatory/radon/index.php"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. To buy a test kit, call 1-800-767-7236. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Navajo Nation EPA Superfund office (800-314-1846)",
+      "why": "If your home on the Navajo Nation may have been built with rock or wood from an old uranium mine, ask if you can get a free check of your house and yard. Ask if they test for radon too.",
+      "url": "https://www.epa.gov/navajo-nation-uranium-cleanup/addressing-uranium-contaminated-structures"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arizona card written 2026-12-25 from New Mexico's whole card. what_it_is, health, most_at_risk, limits and honest_limits are New Mexico's text word for word (it names no state) and were NOT re-read against their sources today except CDC's testing and about pages; see cards-NM/radon.json for that review. New for Arizona: where_it_comes_from, steps 1 and 2, and who_to_call. Hot spots and survey: https://azgs.arizona.edu/natural-hazards/radon ; the page gives a median ('middle home'), and the U.S. comparison there is about 1.4. The survey is almost 40 years old, and AZGS says it is not assessing radon now. It also says levels can be higher in summer when air conditioning is on, so New Mexico's 'winter is best' line was removed. Navajo homes: PMID 32325838 (mean 60.5 Bq/m3; 37 Bq/m3 is 1 pCi/L). HUMAN CHECK: open the ADHS page, make sure the free kit form (a Google Form) still works and what the return postage costs. Contractors: ADHS says they are licensed by the Arizona Registrar of Contractors. The page has a 'Radon Hotline' menu item but the number was not shown. The quit line is printed as 1-800-QUIT-NOW. Not checked: whether the hotlines answer in Spanish. PHONES TO CALL-CHECK: 602-542-1025, 1-800-767-7236, 1-800-557-2366, 1-800-644-6999, 800-314-1846, 1-800-784-8669. || SECOND READER, 2026-12-25: Health numbers, limits, phones and steps were re-read today and match. The free kit page gives no limits or end date."
+}

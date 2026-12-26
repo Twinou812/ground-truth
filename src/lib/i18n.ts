@@ -445,6 +445,7 @@ const en: Dict = {
   overseer_epa: "This system is on tribal land, so EPA oversees it, not the state. Ask the system for its yearly report, or ask EPA's Region {region} tribal drinking water program.",
   who_limits: "the state",
   states_many: "{n} states and territories",
+  states_only: "{n} states",
   state_pick: "Choose a state",
   state_first: "Pick a state to see its map and its list of towns.",
   card_other_steps: "The science on this card applies anywhere, but its steps, labs and phone numbers are for {from}.",
@@ -941,6 +942,7 @@ const es: Dict = {
   overseer_epa: "Este sistema está en tierra tribal, así que lo supervisa la EPA, no el estado. Pida al sistema su informe anual, o pregunte al programa de agua potable tribal de la Región {region} de la EPA.",
   who_limits: "el estado",
   states_many: "{n} estados y territorios",
+  states_only: "{n} estados",
   state_pick: "Escoja un estado",
   state_first: "Escoja un estado para ver su mapa y su lista de pueblos.",
   card_other_steps: "La ciencia de esta tarjeta vale en cualquier lugar, pero sus pasos, laboratorios y teléfonos son de {from}.",
@@ -1035,7 +1037,10 @@ export function joinList(lang: Lang, items: string[]) {
 
 /** "Louisiana, New Mexico and Texas", or a count when the list would be too long to read. */
 export function stateList(lang: Lang, states: string[]) {
-  if (states.length > 6) return dicts[lang].states_many.replace("{n}", String(states.length));
+  if (states.length > 6) {
+    const other = states.some((s) => ["AS", "DC", "GU", "MP", "PR", "VI"].includes(s));
+    return dicts[lang][other ? "states_many" : "states_only"].replace("{n}", String(states.length));
+  }
   return joinList(lang, states.map((s) => stateName(s, lang)));
 }
 

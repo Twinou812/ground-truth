@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. En Arizona, el departamento de salud del estado dice que muchos pozos pequeños analizados en Ranegras Plain, en el oeste, tenían mucho sulfato. La minería también puede agregarlo. Cerca de Green Valley, una compañía minera bombea agua subterránea para contener el sulfato de sus desechos. Su informe de abril de 2025 dice que los pozos de agua potable de ahí estaban por debajo de la guía de sabor de 250 mg/L.",
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y los visitantes o nuevos residentes que no están acostumbrados al agua con mucho sulfato. El gas de sulfuro de hidrógeno se puede acumular en espacios cerrados como los fosos y las casetas de pozo, así que solo personas capacitadas deben entrar en ellos.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, huela el agua de la llave fría y luego la de la caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua. Pregunte a un plomero o vendedor de calentadores si conviene cambiar la varilla de metal (ánodo).",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Haga analizar las bacterias y el nitrato del pozo cada año en un laboratorio certificado, para descartar aguas negras. Pida que agreguen la prueba de sulfato.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "step": "Si el sulfato está alto, use agua embotellada para preparar la fórmula del bebé.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Para bajar el sulfato en el agua para tomar, el departamento de salud de Nuevo México menciona la ósmosis inversa y la destilación. Pregunte a un laboratorio certificado o a un experto en tratamiento de agua cuál le conviene.",
+      "cost": "varía",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Para un olor a huevo podrido que viene del pozo mismo, un filtro de carbón activado puede funcionar en niveles bajos (menos de 1 mg/L, aproximadamente). Los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Un tratamiento fuerte con cloro, de una sola vez, puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios certificados de agua potable de ADHS (departamento de salud de Arizona; 602-364-0720)",
+      "why": "Encuentre un laboratorio para pruebas de bacterias, sulfato o sulfuro de hidrógeno. Llame y pregunte, porque no todos hacen todas las pruebas.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Departamento de Servicios de Salud de Arizona (ADHS), preguntas sobre pozos privados (602-364-3118)",
+      "why": "Pregunte sobre pruebas de pozo, resultados y salud. Correo: WellWaterQuality@azdhs.gov.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "name": "Departamento de Calidad Ambiental de Arizona (ADEQ), programa de muestreo de agua subterránea (602-771-8259)",
+      "why": "ADEQ toma muestras de algunos pozos privados para estudiar el agua subterránea. Los dueños que participan reciben sus resultados sin costo. Pregunte si está tomando muestras cerca de usted. No trabaja en tierras tribales.",
+      "url": "https://azdeq.gov/GW_quality_n_monitoring"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "Pregunte qué puntos para cargar agua cerca de usted en la Nación Navajo (Diné) están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "Para el agua pública en tierras tribales. La página da una persona y un teléfono para cada nación, incluidas la Hopi Tribe, la Tohono O'odham Nation, la San Carlos Apache Tribe, la White Mountain Apache Tribe, la Hualapai Tribe y la Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/sulfate-and-sulfur-smell.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

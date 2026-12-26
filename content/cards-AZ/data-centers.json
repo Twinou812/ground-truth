@@ -1,0 +1,105 @@
+{
+  "where_it_comes_from": "Arizona is one of the top five states for data centers, according to state regulators in April 2026. They said over 2,000 megawatts were running and more than 10,600 were planned. Counts of the buildings don't match: regulators said about two dozen are open, power companies said nearly 100, and one private map lists 172 open or being developed. New ones are planned around Phoenix and other parts of the state.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. One data center planned in Phoenix's Ahwatukee area asked Maricopa County for a permit for 72 diesel engines in 2026. Its owner says they would run only for testing, upkeep and power outages. No study of neighbors of Arizona data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.kjzz.org/business/2026-12-15/residents-ags-office-voice-concerns-as-county-considers-air-permit-for-ahwatukee-data-center"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies at Arizona data centers was found. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Researchers say data centers use less water on site than most people think, but the power plants that run them use water too. We don't know the effect on any one town's wells, because power companies don't have to report how much water their plants use.",
+      "certainty": "unknown",
+      "who_studied": "Reporting by KJZZ in October 2026. It cites a study by the group Ceres, which said water tied to data center electricity could rise by as much as 400%, to 14.5 billion gallons a year, if every planned center is built. That is a projection, not a measurement.",
+      "sources": [
+        "https://kjzz.org/science/2026-10-28/arizona-data-centers-drive-up-water-demand-but-not-the-way-you-might-think"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In Arizona, a consumer advocate's study said home customers of the power company APS may have been covering costs driven by large users. APS disputes it. State regulators have discussed special rates to keep those costs off home bills.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://kjzz.org/business/2026-10-26/arizona-utilities-scramble-to-keep-up-as-data-center-boom-drives-rapid-expansion-of-the-power-grid",
+        "https://www.azcc.gov/news/home/2026/04/20/acc-large-load-data-center-workshop-highlights"
+      ]
+    },
+    {
+      "statement": "Whether data centers bring in more tax money than they cost is disputed. In 2026 Arizona paused new sales tax breaks for data centers for three years. Centers that already have the break keep it.",
+      "certainty": "contested",
+      "who_studied": "KJZZ, from state tax records: data centers avoided nearly $56 million in Arizona sales tax in 2026. A report paid for by a data center trade group says they paid $1.2 billion in state and local taxes in 2024. The state does not publish a total of its own. No independent count of lasting jobs in Arizona was found.",
+      "sources": [
+        "https://kjzz.org/politics/2026-12-17/report-recommends-taxing-data-center-energy-use-to-offset-impacts-existing-incentives"
+      ]
+    }
+  ],
+  "most_at_risk": "Unknown for health. People most likely to notice effects are close neighbors (noise, lights, traffic, generator testing), rural areas that depend on the same groundwater, and communities where tax deals or power line costs are decided with little public notice.",
+  "limits": [
+    {
+      "label": "Phoenix 'large water user' rule",
+      "value": "250,000",
+      "unit": "gallons a day or more",
+      "note": "Since 2024, anyone who wants to use this much city water must apply first. At least nine Arizona water utilities had similar rules by 2025.",
+      "source": "https://kjzz.org/science/2026-10-28/arizona-data-centers-drive-up-water-demand-but-not-the-way-you-might-think"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your city council, county board and planning meetings. Arizona law says agendas must be out at least 24 hours before. Anyone may attend and listen. You may not have a right to speak, so ask how to comment.",
+      "cost": "free",
+      "source": "https://www.azoca.gov/wp-content/uploads/Open-Meeting-Law-101.pdf"
+    },
+    {
+      "step": "In Maricopa County, check the air quality department's public notices for new permits, such as for backup generators. You can comment in writing or ask for a public hearing until the 30th day after the notice first comes out. Email AQPermits@maricopa.gov. Your comment needs your name, mailing address, signature and the reasons the permit should or should not be given.",
+      "cost": "free",
+      "source": "https://www.maricopa.gov/1624"
+    },
+    {
+      "step": "Ask your city, county or water system for records about a data center's water, land or tax deals. The public has a right to look at public records and to get copies for a fair fee. If you get stuck, the state ombudsman can help: 602-277-7292.",
+      "cost": "free",
+      "source": "https://www.azoca.gov/arizona-public-records-law/"
+    },
+    {
+      "step": "If smoke or dust bothers you, keep a log (date, time, what you saw) and report it. Maricopa County: 602-372-2703. Pima County: 520-724-7400. Pinal County: 520-866-6929. Everywhere else: 602-771-2286. For noise, call your city, county or tribe.",
+      "cost": "free",
+      "source": "https://azdeq.gov/EnvironmentalComplaints"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arizona Corporation Commission (602-542-4251 or 800-222-7000)",
+      "why": "Regulates most private power companies and their rates, and takes complaints. It does not handle city-owned utilities.",
+      "url": "https://azcc.gov/utilities/consumer-services"
+    },
+    {
+      "name": "Arizona Department of Water Resources (602-771-8500)",
+      "why": "Questions about groundwater rules and wells where you live.",
+      "url": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "name": "Maricopa County air quality hotline (602-372-2703)",
+      "why": "Smoke, dust and generator concerns in the Phoenix area.",
+      "url": "https://www.maricopa.gov/2132/Report-a-Concern-or-Violation"
+    },
+    {
+      "name": "Arizona Ombudsman-Citizens' Aide (602-277-7292)",
+      "why": "Help with public records and open meetings.",
+      "url": "https://www.azoca.gov/arizona-public-records-law/"
+    }
+  ],
+  "honest_limits": "Much about data centers in Arizona is not public or keeps changing. Even the number of them differs from one source to the next. Power companies don't have to report the water their plants use. Company promises and researchers' projections about water and power are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arizona card written 2026-12-25. Any field not here uses the base card's text. All pages were read on 2026-12-25 through a fetch tool that summarizes, often from a stored copy, so a person should open each link once. || DATA CENTERS: keep the tone neutral. Every Texas mention in the base card is overridden here (where, health, limits, honest_limits, steps, contacts). Counts: Corporation Commission workshop, April 20, 2026; KJZZ, Oct 26 and Oct 28, 2026. Most Arizona facts rest on one news outlet, KJZZ. Health items 1, 2 and 4 keep the base wording; IARC, PMID 29470452 and Columbia were not re-read today. Item 2 (noise) is about traffic, not data centers. TAX: the $1.2 billion is from a PwC report paid for by the Data Center Coalition; the governor called the breaks a $38 million handout in June 2026 while state records reported in December give nearly $56 million, so the figure needs a check at the Department of Revenue. AHWATUKEE: no county decision had been made as of Dec 15, 2026. HUMAN CHECK for an outcome before launch. A consumer advocate's study, a Western Resource Advocates estimate ($136 million) and APS's reply are all in KJZZ's Oct 26 story. Open meetings: agenda 24 hours (A.R.S. 38-431.02). 'Help with records' is our reading of the ombudsman's Public Access Unit. The Commission page says it can't handle city utilities; SRP is also outside its rate control, not read on a page. Not covered: Tucson's Project Blue, seen only in search results. PHONES TO CALL-CHECK (each was on the linked page, none was called): 520-724-7400, 520-866-6929, 602-277-7292, 602-372-2703, 602-542-4251, 602-771-2286, 602-771-8500, 800-222-7000. || SECOND READER, 2026-12-25: Added that a permit comment must give reasons (Maricopa County page). IARC, PMID 29470452 and the Columbia review were read today and match. Columbia also found prices up to 20 percent higher locally near data centers. The app needs Spanish for the unit 'gallons a day or more'."
+}

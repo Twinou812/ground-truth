@@ -1,0 +1,56 @@
+{
+  "where_it_comes_from": "En Arizona, el polvo que levanta el viento y el humo de los incendios forestales son fuentes grandes, junto con el humo del escape de carros y camiones, los motores de diésel, las plantas de electricidad y la quema de leña o de basura. Las tormentas del monzón de verano pueden empujar paredes de polvo sobre carreteras y ciudades. La mayor parte del polvo son partículas más gruesas (PM10). La zona de Phoenix no cumple el límite federal para ellas. El humo de incendios lejanos también puede llegar con el viento.",
+  "most_at_risk": "Las personas con enfermedades del corazón o de los pulmones (como asma o EPOC), las personas con diabetes, los adultos mayores, los niños y las personas de bajos ingresos. Las personas que viven cerca de calles con mucho tráfico o que trabajan al aire libre respiran más de estas partículas.",
+  "what_you_can_do": [
+    {
+      "step": "Revise la calidad del aire cada día en AirNow (sitio web o app gratis). En los días con humo, vea su mapa de incendios y humo (Fire and Smoke Map). En los días malos, mantenga las ventanas cerradas y haga el ejercicio fuerte adentro.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "¿Va manejando y llega el polvo? Hágase a un lado y siga con vida. Baje la velocidad y salga por completo del pavimento, nunca en un carril ni en el carril de emergencia. Apague todas las luces, también las intermitentes, para que nadie las siga y le choque. Ponga el freno de mano, quite el pie del freno, deje puesto el cinturón y espere.",
+      "cost": "gratis",
+      "source": "https://pullasidestayalive.org/"
+    },
+    {
+      "step": "¿No hay un monitor cerca? La agencia ambiental del estado (ADEQ) usa el método 5-3-1 para el humo. Póngase de espaldas al sol y fíjese hasta dónde alcanza a ver. Unas 5 millas: los niños pequeños, los adultos de más de 65 años, las mujeres embarazadas y las personas con enfermedades del corazón o de los pulmones deben pasar menos tiempo afuera. Unas 3 millas: ellos deben quedarse adentro, y los demás también deben tratar de quedarse adentro. Alrededor de 1 milla: todos deben quedarse adentro, a menos que les digan que evacúen.",
+      "cost": "gratis",
+      "source": "https://azdeq.gov/wildfire-faqs"
+    },
+    {
+      "step": "En los días con humo, apague el enfriador evaporativo (swamp cooler) si está metiendo humo. Sus filtros no pueden atrapar el humo. Si hace demasiado calor adentro, vaya a un lugar más fresco. Con el calor de Arizona, mantenerse fresco es lo primero.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/air/FireAndSmoke.html"
+    },
+    {
+      "step": "Haga un purificador con un ventilador de caja: sujete un filtro de calefacción MERV 13 de 20 x 20 pulgadas a un ventilador de caja (de 2012 o más nuevo, con una marca de seguridad como UL). Un aro de cartón al frente ayuda. Cambie el filtro cuando se vea sucio.",
+      "cost": "varía",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "La calidad del aire de hoy, un mapa de incendios y humo, y alertas por correo electrónico.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "ADEQ, calidad del aire (602-771-2286)",
+      "why": "Reporte polvo o humo que no sea una emergencia, fuera de los condados de Maricopa, Pima y Pinal.",
+      "url": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "name": "Oficinas del aire de los condados: Maricopa (602-372-2703), Pima (520-724-7400), Pinal (520-866-6929)",
+      "why": "Reporte polvo, humo o quemas en estos condados.",
+      "url": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si tiene una enfermedad del corazón o de los pulmones, pregunte qué hacer en los días de aire malo.",
+      "url": "https://azdeq.gov/modules/custom/adeq_wildfire/pdfs/wildfire_smoke_FAQ.pdf"
+    }
+  ],
+  "honest_limits": "Los datos del aire de su zona vienen de monitores o de modelos, muchas veces a millas de distancia. No son una medición del aire de su casa o de su calle. El aire cerca de una autopista con mucho tráfico o de un montón de cosas quemándose puede estar mucho peor que el número de la zona. Los resultados de salud son sobre promedios de largo plazo en muchas personas; no le pueden decir su propio riesgo. El método 5-3-1 es solo una guía aproximada para el humo, no una medición.",
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/fine-particles-pm25.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

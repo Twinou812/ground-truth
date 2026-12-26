@@ -1,0 +1,105 @@
+{
+  "id": "groundwater-dropping",
+  "name": "Agua subterránea que baja y pozos secos",
+  "category": "well",
+  "what_it_is": "El agua subterránea es el agua bajo la tierra de donde sacan los pozos. En partes de Arizona se bombea más rápido de lo que la naturaleza la repone, así que el nivel del agua baja. Los pozos se pueden secar, y el terreno se puede hundir o agrietar.",
+  "where_it_comes_from": "El bombeo fuerte, por muchos años, en lugares secos donde poca agua vuelve a entrar a la tierra. La Universidad de Arizona dice que más de la mitad (56%) de los pozos de casa del estado están en zonas donde el agua subterránea está bajando. En Ranegras Plain, en los condados de La Paz y Yuma, el estado dice que el nivel de un pozo ha bajado más de 240 pies desde los años 1980. El estado ahora controla más de cerca el agua subterránea ahí y en la zona de Willcox, en los condados de Cochise y Graham.",
+  "health": [
+    {
+      "statement": "Cuando el nivel del agua llega cerca del fondo de un pozo, la bomba puede jalar aire y arena, y la casa se puede quedar sin agua.",
+      "certainty": "moderate",
+      "who_studied": "El centro de investigación del agua de la Universidad de Arizona (Water Resources Research Center), en una hoja informativa de 2026 para dueños de pozos.",
+      "sources": [
+        "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+      ]
+    },
+    {
+      "statement": "Bombear agua subterránea sí hace que el terreno se hunda en partes de Arizona. Algunos lugares de los condados de Maricopa y Pinal se han hundido más de 18 pies desde principios de los años 1900. En su mayor parte no se puede revertir.",
+      "certainty": "strong",
+      "who_studied": "El Departamento de Recursos Hídricos de Arizona (ADWR), que sigue el hundimiento del terreno por satélite desde 2002.",
+      "sources": [
+        "https://www.azwater.gov/node/990"
+      ]
+    },
+    {
+      "statement": "El hundimiento sí abre grietas largas en la tierra (earth fissures). El estado ha marcado 169 millas de ellas en los condados de Cochise, La Paz, Maricopa, Pima y Pinal. Han dañado carreteras, canales, tuberías y propiedad privada.",
+      "certainty": "strong",
+      "who_studied": "El Servicio Geológico de Arizona (Arizona Geological Survey), que hace mapas de las grietas desde 2006.",
+      "sources": [
+        "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence",
+        "https://www.azwater.gov/node/990"
+      ]
+    },
+    {
+      "statement": "El bombeo fuerte puede subir el arsénico en el agua de pozo en algunos lugares. No sabemos si esto pasa en Arizona.",
+      "certainty": "low",
+      "who_studied": "Un estudio de Stanford de 2018 en el valle de San Joaquín, en California. Encontró más arsénico donde el bombeo reciente había hundido el terreno. No encontramos un estudio parecido para Arizona.",
+      "sources": [
+        "PMID:29872050"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias con pozos de casa poco profundos cerca de campos grandes u otro bombeo fuerte, y las familias que no pueden pagar para perforar más hondo. Las personas que viven cerca de una grieta deben cuidar a los niños, las mascotas y el ganado.",
+  "limits": [
+    {
+      "label": "Pozo pequeño de casa ('exempt well', pozo exento)",
+      "value": "35",
+      "unit": "gallons a minute or less",
+      "note": "La definición de Arizona, según el tamaño de la bomba. La mayoría de las reglas del estado sobre el bombeo son para pozos más grandes.",
+      "source": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su pozo. El departamento de agua del estado (ADWR) tiene un registro gratis en línea y un mapa de los pozos cercanos con su profundidad y nivel del agua. Busque con el número de su parcela, o llame al 602-771-8527 si necesita ayuda para encontrar el número de su pozo.",
+      "cost": "gratis",
+      "source": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "step": "Use menos agua y arregle las fugas. Si la bomba se prende y se apaga a cada rato, o hay manchas mojadas en el patio, puede tener una fuga. Ahorrar agua también ayuda a los pozos de sus vecinos.",
+      "cost": "gratis",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "Si vive a menos de 100 millas de Phoenix o de Tucson, pida a la organización sin fines de lucro RCAC una revisión gratis de su pozo: 916-447-2854.",
+      "cost": "gratis",
+      "source": "https://www.azwater.gov/sites/default/files/2026-04/2026_Resources.pdf"
+    },
+    {
+      "step": "Si su pozo se está secando o ya se secó, repórtelo a ADWR en línea. Necesitará el número de registro del pozo o su ubicación legal (township, range y section). No arregla su pozo, pero el estado usa los reportes para ver dónde se está acabando el agua.",
+      "cost": "gratis",
+      "source": "https://app.azwater.gov/eforms/forms/drywell/drywellrpt.aspx"
+    },
+    {
+      "step": "¿Encontró una grieta larga en el terreno? Mantenga lejos a los niños, las mascotas y el ganado, y no deje que el agua de lluvia o de riego entre en ella. Avise a la oficina de emergencias de su condado. Pregunte a un ingeniero de suelos (geotécnico) antes de construir cerca.",
+      "cost": "gratis",
+      "source": "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Recursos Hídricos de Arizona (ADWR): pozos (602-771-8527), línea principal (602-771-8500)",
+      "why": "Registros de pozos, niveles del agua, y permisos para profundizar o reemplazar un pozo.",
+      "url": "https://www.azwater.gov/permitting-wells/frequently-asked-questions"
+    },
+    {
+      "name": "Préstamos de RCAC para pozos de casa (1-855-979-7322)",
+      "why": "Préstamos de bajo interés (1%, hasta $15,000) para dueños de casa rurales de bajos ingresos, para arreglar o reemplazar un pozo. Pregunte por los límites de hoy, porque el volante es de 2023.",
+      "url": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "name": "Servicio Geológico de Arizona (Arizona Geological Survey; 520-621-2470)",
+      "why": "Mapas de grietas en la tierra y preguntas sobre grietas en el terreno.",
+      "url": "https://azgs.arizona.edu/geohazards/earth-fissures-subsidence"
+    },
+    {
+      "name": "Procurador General de Arizona, formulario de pozos secos",
+      "why": "También puede informar a la oficina del Procurador General sobre un pozo seco, en línea o por correo.",
+      "url": "https://www.azag.gov/complaints/ENVProtect"
+    }
+  ],
+  "honest_limits": "Esta app no puede decirle qué tan hondo es su pozo, cuánta agua queda ni cuándo se podría secar un pozo. Los niveles del agua cambian de un pozo a otro. Los mapas del estado muestran pozos que alguien midió, que pueden no estar cerca de usted. No todas las grietas están en los mapas, y se pueden abrir nuevas.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/groundwater-dropping.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

@@ -1,0 +1,112 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked well cap or a damaged casing. Floods are a common time for this in Arizona. After the November 2026 floods in Yavapai County, county officials said about half of some 300 private wells checked had E. coli or coliform bacteria. In an older study of 22 private wells near the Santa Cruz River and Nogales Wash, E. coli was over the limit far more often in the wet season than in the dry season.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Arizona.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children, older adults, pregnant people and anyone with a weak immune system. Families on private wells, especially after a flood, and families who haul water from wells or springs that no one tests.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "Any coliform means germs may be getting in. Don't drink the water until the well has been disinfected and a new test is clean.",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/guide-to-your-well-water.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If flood water reached your well, or a test finds germs, don't use the water for drinking, cooking, washing dishes or brushing teeth. Use bottled water, or boil it at a full boil for at least 1 minute. EPA says 3 minutes above 5,000 feet. If you aren't sure how high you live, boil it for 3 minutes. Boiling kills germs, but it doesn't take out arsenic, nitrate or uranium. It doesn't take out fuel or chemicals either, so if the flood may have brought those in, use only bottled water. For baby formula, use bottled water, because boiling makes nitrate stronger.",
+      "cost": "free",
+      "source": "https://directorsblog.health.azdhs.gov/staying-safe-and-healthy-after-the-storm-flood-recovery-and-cleanup-guidance-for-arizonans/"
+    },
+    {
+      "step": "Hit by a flood? Call the state health department (ADHS, see 'who to call') and ask if you can get a free well test. After the November 2026 floods, it offered free tests to homes that qualified. Germs can come back for weeks or months, so test more than once.",
+      "cost": "free",
+      "source": "https://www.kjzz.org/fronteras-desk/2026-11-24/weeks-after-floods-private-wells-in-yavapai-county-are-testing-positive-for-e-coli"
+    },
+    {
+      "step": "If you haul water on the Navajo Nation, fill up at a chapter house or a Navajo Tribal Utility Authority watering point. That water is tested and chlorinated. Livestock wells and springs are not.",
+      "cost": "varies",
+      "source": "https://navajopublicwater.navajo-nsn.gov/Community-Corner/Water-Hauling"
+    },
+    {
+      "step": "Test your well for bacteria every year at a certified lab. Get a sterile bottle from the lab, keep the sample on ice, and bring it in within about 6 hours. Call first, because many labs don't take samples on Fridays.",
+      "cost": "varies",
+      "source": "https://extension.arizona.edu/sites/default/files/2024-08/az1486f.pdf"
+    },
+    {
+      "step": "If a test finds bacteria, ADHS says the whole well can be disinfected, and to talk with a well water professional. You can look for one at wellowner.org. Test again before you drink the water.",
+      "cost": "varies",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/guide-to-your-well-water.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Arizona Department of Health Services (ADHS), private well questions (602-364-3118)",
+      "why": "Ask about well tests, results and health. Email: WellWaterQuality@azdhs.gov.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "name": "ADHS list of certified drinking water labs (602-364-0720)",
+      "why": "Find a lab that tests for total coliform and E. coli. Ask for a sterile bottle.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (928-871-7755)",
+      "why": "Ask which watering points near you on the Navajo Nation (Diné) are regulated and tested.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "For public water on tribal lands. The page lists a person and phone number for each nation, including the Hopi Tribe, Tohono O'odham Nation, San Carlos Apache Tribe, White Mountain Apache Tribe, Hualapai Tribe and Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Arizona card written 2026-12-25. Any field not here uses the base card's text. All pages were read on 2026-12-25 through a fetch tool that summarizes, often from a stored copy, so a person should open each link once. || COLIFORM: Yavapai figures (about 300 wells, about half positive for E. coli OR coliform; free testing for eligible residents through an ADHS survey form; retest several times) are from one news report, KJZZ, Nov 24, 2026. HUMAN CHECK: call ADHS to ask whether the free testing is still open and for which counties; if closed, reword step 2. UA Cooperative Extension also links an ADHS letter about 'Water Testing Assistance ... due to Recent Flooding (November 2026)' (https://extension.arizona.edu/topics/wells-septic-systems). Santa Cruz study: PMC6539867, 22 wells, 80 samples, 2013 and 2014, E. coli over the limit in 7.5% of dry-season and 42.5% of wet-season samples. Boil times and the do-not-use list: ADHS Director's Blog, Nov 12, 2026. That boiling doesn't take out arsenic or nitrate is from ADHS's arsenic and nitrate sheets; uranium from NMDOH's treatment page (metals in general). Sample handling: UA AZ1486f (about 6 hours, up to 12 at some labs). The well-test limit row is our plain wording of ADHS's disinfection advice; ADHS's pamphlet has no line that says 'absent'. The Navajo page doesn't name windmill wells, so the step doesn't either. PHONES TO CALL-CHECK (each was on the linked page, none was called): 602-364-0720, 602-364-3118, 928-871-7755. || SECOND READER, 2026-12-25: BOIL TIME CHANGED: EPA says 3 minutes above 5,000 feet; CDC and ADHS say above 6,500 feet. The card now uses EPA's stricter line, because Flagstaff, Prescott, Show Low, Payson and Window Rock are near or above 5,000 feet. The linked ADHS page still says 6,500. New Mexico's card uses 6,500. EPA: https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water . Fuel and chemicals line: https://cdc.gov/water-emergency/about . EXPIRES: the free well test offer after the November 2026 floods has no end date on the page; call before launch."
+}

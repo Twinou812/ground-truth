@@ -1,0 +1,102 @@
+{
+  "id": "radon",
+  "name": "Radón (un gas dentro de las casas)",
+  "category": "home",
+  "what_it_is": "El radón es un gas radiactivo que se forma en la tierra y se puede acumular dentro de las casas. No se ve, no huele y no tiene sabor. La única manera de saber el nivel en su casa es hacer una prueba.",
+  "where_it_comes_from": "El radón se forma cuando el uranio natural de la tierra y la roca se descompone. Entra por grietas y huecos, sótanos y el espacio debajo de la casa. El Servicio Geológico de Arizona menciona zonas altas cerca de Cardinal Avenue en Tucson, Cave Creek, partes del Verde Valley y los Granite Dells cerca de Prescott. En una encuesta del estado de más de 4,000 casas entre 1987 y 1989, la casa de en medio tenía cerca de 1.6 pCi/L (picocuries por litro, la medida del radón), un poco más que el promedio de EE. UU. En 51 casas analizadas en la Nación Navajo en 2014 y 2015, el promedio también fue de cerca de 1.6.",
+  "health": [
+    {
+      "statement": "Respirar radón por muchos años sí aumenta el riesgo de cáncer de pulmón. En EE. UU. es la segunda causa principal de cáncer de pulmón, después de fumar.",
+      "certainty": "strong",
+      "who_studied": "La EPA, que calcula unas 21,000 muertes por cáncer de pulmón al año (podrían ser de 8,000 a 45,000), un número que también usan los CDC. Trece estudios europeos de 7,148 personas con cáncer de pulmón y 14,208 sin él encontraron que el riesgo subía de forma constante cuando subía el radón en la casa. Siete estudios de Norteamérica apuntaron a lo mismo.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "El radón es mucho más peligroso para las personas que fuman. Con 4 pCi/L toda la vida, la EPA calcula que unas 62 de cada 1,000 personas que fuman podrían tener cáncer de pulmón, y unas 7 de cada 1,000 que nunca fumaron.",
+      "certainty": "strong",
+      "who_studied": "Los cálculos de riesgo de la EPA, que salen de un modelo, no de contar casos. Los estudios europeos también encontraron un riesgo mucho más alto en las personas que fuman.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "No se sabe si los niños tienen más riesgo de cáncer que los adultos con el mismo nivel de radón. Puede que reciban una dosis más grande porque respiran más rápido.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay suficientes datos para saberlo.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que fuman o fumaban, y las que pasan mucho tiempo en un edificio con mucho radón, sobre todo en el piso más bajo o en un sótano.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para arreglar una casa",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "Es un consejo, no una línea segura. La EPA dice que no se conoce ningún nivel seguro, y que se piense en arreglar una casa que tenga entre 2 y 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Promedio dentro de las casas de EE. UU.",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "El aire de afuera tiene en promedio 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida una prueba gratis al departamento de salud del estado (ADHS). El formulario está en línea en su página del radón. Si no la consigue, puede comprar una por teléfono (vea 'a quién llamar').",
+      "cost": "gratis",
+      "source": "https://azdhs.gov/licensing/radiation-regulatory/radon/index.php"
+    },
+    {
+      "step": "Ponga la prueba en el piso más bajo donde vive su familia, en medio de un cuarto, a unos 3 pies del suelo. Siga las instrucciones y mándela al laboratorio que dice el paquete.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Si una prueba corta da 4 o más, haga una segunda. Si el promedio de las dos es de 4 o más, mande arreglar el problema.",
+      "cost": "varía",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Para arreglarlo, contrate a un contratista certificado en radón y pida más de un precio. La EPA dice que cuesta más o menos lo mismo que otras reparaciones comunes de la casa. Haga otra prueba después. No confíe en abrir las ventanas, porque el radón normalmente vuelve en unas 12 horas después de cerrarlas, y la EPA no recomienda solo sellar las grietas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "No fume, y no deje que nadie fume adentro. Para recibir ayuda gratis para dejar de fumar, llame al 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Servicios de Salud de Arizona (ADHS), página del radón (línea general 602-542-1025)",
+      "why": "Pruebas gratis. El número es la línea principal del departamento, así que pregunte por el radón.",
+      "url": "https://azdhs.gov/licensing/radiation-regulatory/radon/index.php"
+    },
+    {
+      "name": "National Radon Helpline (línea nacional de ayuda sobre el radón; 1-800-557-2366)",
+      "why": "Hable con una persona sobre el radón. Para comprar una prueba, llame al 1-800-767-7236. Si necesita ayuda para arreglar una casa, llame al 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Oficina Superfund de Navajo Nation EPA (800-314-1846)",
+      "why": "Si su casa en la Nación Navajo se pudo haber construido con piedra o madera de una mina vieja de uranio, pregunte si puede recibir una revisión gratis de su casa y su patio. Pregunte si también miden el radón.",
+      "url": "https://www.epa.gov/navajo-nation-uranium-cleanup/addressing-uranium-contaminated-structures"
+    }
+  ],
+  "honest_limits": "Su código postal no puede decirle el nivel en su casa, y tampoco la prueba de un vecino. La EPA tiene un mapa del radón por condado, pero dice que no se use para decidir si hacer la prueba, porque se han encontrado casas con mucho radón en todas las zonas. El radón sube y baja con la temporada y el clima, así que una sola prueba corta puede no mostrar el promedio del año. Los números de personas que podrían tener cáncer son cálculos, no una predicción para usted.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/radon.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El arsénico llega al agua de pozo de Arizona de forma natural, de la roca. El departamento de salud del estado (ADHS) dice que hay niveles altos por todo Arizona. Las pruebas del estado en pozos privados pequeños muestran cuánto cambia de un lugar a otro. En Ranegras Plain, en el oeste de Arizona, cerca de 17 de 31 pozos pasaron el límite federal. En las cuencas de San Simon y Gila Valley fueron cerca de 3 de cada 10. En la cuenca de Douglas fueron cerca de 2 de 33. La Universidad de Arizona dice que algunos pozos privados en el Verde Valley han dado más de 2,000 ppb.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años. Nadie analiza un pozo privado si el dueño no lo hace. Las familias que acarrean agua para tomar de pozos para ganado o de molino de viento también tienen riesgo. En un estudio de fuentes de agua no reguladas en toda la Nación Navajo (tierras diné en Arizona, Nuevo México y Utah), cerca de 15 de cada 100 pasaron el límite de arsénico. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla no lo quita y puede dejar más arsénico en cada vaso.",
+      "cost": "gratis",
+      "source": "https://azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/about-arsenic-groundwater.pdf"
+    },
+    {
+      "step": "Haga analizar su pozo en un laboratorio certificado y pida la prueba de arsénico por su nombre. ADHS dice que se analice todo pozo nuevo, y después cada 5 años. Espere el resultado antes de tomar agua de un pozo nuevo. Analícelo más pronto si hay una inundación, un incendio forestal o excavaciones cerca.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb, use otra fuente, como agua embotellada, para tomar y cocinar hasta que pueda tratarla.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/green-valley-groundwater-wells.pdf"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Si su nivel es más alto, pregunte primero a un laboratorio certificado o a un experto en tratamiento de agua. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios certificados de agua potable de ADHS (departamento de salud de Arizona; 602-364-0720)",
+      "why": "Encuentre un laboratorio que analice el arsénico. Llame antes, porque no todos hacen todas las pruebas. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Departamento de Servicios de Salud de Arizona (ADHS), preguntas sobre pozos privados (602-364-3118)",
+      "why": "Pregunte sobre pruebas de pozo, resultados y salud. Correo: WellWaterQuality@azdhs.gov.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "name": "Departamento de Calidad Ambiental de Arizona (ADEQ), programa de muestreo de agua subterránea (602-771-8259)",
+      "why": "ADEQ toma muestras de algunos pozos privados para estudiar el agua subterránea. Los dueños que participan reciben sus resultados sin costo. Pregunte si está tomando muestras cerca de usted. No trabaja en tierras tribales.",
+      "url": "https://azdeq.gov/GW_quality_n_monitoring"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "Pregunte qué puntos para cargar agua cerca de usted en la Nación Navajo (Diné) están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "Para el agua pública en tierras tribales. La página da una persona y un teléfono para cada nación, incluidas la Hopi Tribe, la Tohono O'odham Nation, la San Carlos Apache Tribe, la White Mountain Apache Tribe, la Hualapai Tribe y la Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/arsenic.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

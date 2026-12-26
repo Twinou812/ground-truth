@@ -116,3 +116,11 @@ Changes made to the published data files after they were built by the pipeline.
 - Kenai refinery, Alaska: EPA's release file has it by an address in Kenai. It stands in Nikiski, by the state's contaminated sites record (site report 312).
 - Big Lake gas plant, Texas: EPA's release file has it near Corpus Christi. It is in Reagan County, West Texas, by EPA's greenhouse gas list (facility 1013904). Only this site's point changed in Texas's facilities.json.
 - Both are in pipeline-us/places/facility_points.csv.
+
+## 2026-12-26 (JOB44E): Arizona added
+- Built by pipeline-us/ and pipeline-akaz/, not by hand. 915 community water systems, 169 of them on tribal land, 4 told by county.
+- 26 systems on the state's list of systems over a limit on December 26, 2026, 89 over a level in the state's PFAS tests, 502 old uranium mines from EPA's Navajo map.
+- 86515, Window Rock, moved from New Mexico's files to Arizona's: most of its land is in New Mexico, but its mail and 2,561 of its 3,634 people are in Arizona (2020 Census).
+- 10 ZIP codes have the county and 94 the point where their people live, not where most of their land is (pipeline-us/by_people.py).
+- 87328 (Navajo, New Mexico) is now covered. By land it went to Arizona's side of the build.
+- EPA's two records of the Barry M. Goldwater Range (85369SMRNCCOUNA, 85337SRFRCHWY85) aren't in facilities.json: EPA has each at an address, and the range covers over 1.7 million acres. A line in content/states/AZ/state.json gives their pounds instead. Its numbers are for 2025: change them with the next year's file.

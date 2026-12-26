@@ -1,0 +1,50 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, plantas de electricidad, plantas de metales y minas) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En Arizona, la minería pesa mucho. La EPA dice que las minas de metales, la mayoría en Nevada y Arizona, sumaron el 84% de todas las emisiones reportadas en su región del Pacífico Suroeste en 2021. Miami, Arizona, tiene una de las últimas dos fundiciones de cobre que trabajan en el país.",
+  "most_at_risk": "Las personas que viven pegadas a la cerca de plantas grandes, fundiciones y minas, las mujeres embarazadas, los niños pequeños y las personas con enfermedades de los pulmones o del corazón. Los trabajadores dentro de las plantas normalmente tienen más exposición que los vecinos.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un derrame grande o alguien está herido, aléjese y llame primero al 911. Los equipos de emergencia avisan a la agencia ambiental del estado (ADEQ) si hace falta.",
+      "cost": "gratis",
+      "source": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por nombre o lugar. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, permisos y emisiones reportadas.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/"
+    },
+    {
+      "step": "Para olores, humo o polvo que no son una emergencia, anote la fecha, la hora, el lugar y lo que nota. Después repórtelo. Condado de Maricopa: 602-372-2703 para humo o polvo; para olores ahí, llame a su ciudad. Condado de Pima: 520-724-7400. Condado de Pinal: 520-866-6929. En los demás lugares: ADEQ al 602-771-2286. En tierras tribales, llame a la oficina ambiental de su tribu.",
+      "cost": "gratis",
+      "source": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "step": "¿Vive cerca de una fundición o de desechos de mina? Científicos federales de salud les dijeron a las familias de Hayden que se limpien los zapatos en un tapete, trapeen los pisos duros con agua, laven las manos y los juguetes de los niños, laven las verduras del huerto, y no dejen que los niños jueguen en los montones de desechos ni en los arroyos cercanos.",
+      "cost": "gratis",
+      "source": "https://atsdr.cdc.gov/HAC/pha/AsarcoHaydenSmelterSite/Asarco_EI_Summary_of_Findings_2019_FS_508.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "ADEQ, quejas sobre el aire (602-771-2286)",
+      "why": "Para Arizona fuera de los condados de Maricopa, Pima y Pinal. De lunes a viernes, de 8 AM a 5 PM. También puede hacerlo en línea.",
+      "url": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "name": "Línea de calidad del aire del condado de Maricopa (602-372-2703)",
+      "why": "Polvo, humo y contaminación del aire en la zona de Phoenix. Las quejas se publican, así que no incluya datos privados.",
+      "url": "https://www.maricopa.gov/2132/Report-a-Concern-or-Violation"
+    },
+    {
+      "name": "Calidad del aire del condado de Pima (520-724-7400) y del condado de Pinal (520-866-6929)",
+      "why": "Problemas del aire en la zona de Tucson y en el condado de Pinal.",
+      "url": "https://azdeq.gov/EnvironmentalComplaints"
+    },
+    {
+      "name": "ADEQ, oficina principal (602-771-2300 o 800-234-5677)",
+      "why": "Si no sabe a quién llamar sobre el aire, el agua o los desechos.",
+      "url": "https://azdeq.gov/EnvironmentalComplaints"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/toxic-release-facilities.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}

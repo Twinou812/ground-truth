@@ -1,0 +1,140 @@
+{
+  "id": "uranium",
+  "name": "Uranio",
+  "category": "well",
+  "what_it_is": "El uranio es un metal natural que se encuentra en la roca, la tierra y el agua. Es un poco radiactivo, pero en el agua potable lo que más preocupa es su efecto en los riñones. Solo una prueba de laboratorio le puede decir si está en su agua.",
+  "where_it_comes_from": "El uranio en el agua de pozo de Arizona viene de depósitos naturales en la roca. La Universidad de Arizona dice que los pozos que sacan agua de una capa de roca llamada Supai Sandstone, en la meseta del Colorado en el norte de Arizona, pueden pasar el límite. La minería del pasado también dejó desechos en la Nación Navajo. En Sanders, en el condado de Apache, el agua de una compañía pequeña pasó el límite federal en registros del estado de 2003 a 2015. En abril de 2016 el estado aprobó pasar esas casas al agua de la Navajo Tribal Utility Authority (la compañía de servicios). Hoy trabaja una mina de uranio cerca del Gran Cañón, llamada Pinyon Plain. El estado exige que se analicen los pozos ahí. La Havasupai Tribe, que toma agua de ese acuífero, se opone al cambio de permiso que hizo el estado en julio de 2026, que subió el límite de arsénico para un pozo de prueba debajo de la mina. El estado dice que ese arsénico es natural.",
+  "health": [
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y el Departamento de Salud de Nuevo México. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Tomar agua de pozo con mucho uranio por años puede causar pequeños cambios en el trabajo de los riñones. Los estudios no están de acuerdo, y no está claro que los cambios lleven a una enfermedad. El departamento de salud de Nuevo México dice que parecen desaparecer cuando la gente deja de tomar el agua.",
+      "certainty": "low",
+      "who_studied": "Tres estudios de personas que tomaban agua de pozos perforados. Uno de 325 personas encontró pequeños cambios. Uno de 193 personas y otro de 301 personas no encontraron un daño claro en los riñones. Algunos de esos pozos estaban muy por encima del límite de EE. UU.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://nmtracking.doh.nm.gov/environment/water/Uranium.html"
+      ]
+    },
+    {
+      "statement": "Los niveles más bajos, aun por debajo del límite legal, pueden estar relacionados con enfermedad de los riñones y presión arterial alta. Esto no está resuelto, y estos estudios no pueden probar que el uranio fue la causa.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 88,185 mujeres en California encontró más enfermedad de los riñones donde el agua de la llave tenía más uranio. Un estudio de 1,453 personas indígenas americanas en varios estados encontró más presión alta en las que tenían más uranio en la orina. Midió la orina, no el agua.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "No se sabe si el uranio en el agua potable causa cáncer. La EPA menciona un mayor riesgo de cáncer como una de las razones de su límite, y fija su meta de salud en cero.",
+      "certainty": "unknown",
+      "who_studied": "Una revisión de 2025 de los estudios que encontró sobre elementos radiactivos naturales en el agua potable. Dijo que la evidencia es demasiado débil para confirmar o descartar un riesgo mayor.",
+      "sources": [
+        "PMID:39983494",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "No se sabe si el uranio en el agua daña a los bebés antes de nacer. En familias diné (navajo), los partos antes de tiempo fueron más comunes entre las madres con niveles altos de varios metales juntos. El estudio no pudo separar lo que hizo el uranio por sí solo.",
+      "certainty": "unknown",
+      "who_studied": "El Navajo Birth Cohort Study (estudio de nacimientos navajo), que empezó en 2010 por las preocupaciones de la comunidad. El estudio de partos antes de tiempo miró a 417 madres. Otra parte encontró que los niveles de uranio de las madres eran más del doble del nivel medio en EE. UU. ATSDR también dice que no se sabe si el uranio causa defectos de nacimiento en las personas.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por años agua de pozo sin tratar con mucho uranio, y los bebés que toman fórmula preparada con esa agua. Las familias que acarrean agua para tomar de pozos para ganado, pozos de molino de viento o manantiales también pueden estar en riesgo, porque esas fuentes no se analizan de forma regular. En un estudio de fuentes de agua no reguladas en toda la Nación Navajo, cerca de 13 de cada 100 pasaron el límite de uranio. Las fuentes cerca de minas de uranio abandonadas tenían niveles más altos.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante; 30 µg/L, lo mismo que 0.03 mg/L), obligatorio para los sistemas de agua pública desde diciembre de 2003.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria. La EPA menciona un mayor riesgo de cáncer y el daño a los riñones como las razones de su regla sobre el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use 30 ppb como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el uranio. Hervirla deja los metales más concentrados.",
+      "cost": "gratis",
+      "source": "https://nmtracking.doh.nm.gov/environment/water/private_wells/Treatment.html"
+    },
+    {
+      "step": "Si acarrea agua en la Nación Navajo, use un punto de agua regulado. Los pozos de molino de viento son solo para el ganado. La política de la Nación Navajo no permite usar fuentes no reguladas para que tome la gente.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/navajo-nation-uranium-cleanup/what-are-health-effects-uranium"
+    },
+    {
+      "step": "Haga analizar el uranio de su pozo en un laboratorio certificado. El departamento de salud del estado (ADHS) dice que se analice todo pozo nuevo, y después cada 5 años. Dice que el uranio es una de las cosas más fáciles y baratas de analizar en el agua de pozo.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/guide-to-your-well-water.pdf"
+    },
+    {
+      "step": "Si su agua pasa de 30 ppb, no la dé a bebés menores de 1 año, ni la use para preparar su fórmula o su comida. Use agua embotellada para ellos.",
+      "cost": "varía",
+      "source": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/sanders-health-consultation.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 30 ppb, el agua necesita tratamiento. Mientras tanto, si puede, use otra fuente para tomar y cocinar. La ósmosis inversa es el tipo más común para el uranio. Un experto en tratamiento de agua puede ayudarle a escoger. Analice el agua tratada después de instalarlo, y luego cada año. Bañarse o ducharse normalmente no es un problema de salud.",
+      "cost": "varía",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios certificados de agua potable de ADHS (departamento de salud de Arizona; 602-364-0720)",
+      "why": "Encuentre un laboratorio que analice el uranio. Pida la prueba por su nombre, y pregunte el precio y cómo tomar la muestra.",
+      "url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+    },
+    {
+      "name": "Departamento de Servicios de Salud de Arizona (ADHS), preguntas sobre pozos privados (602-364-3118)",
+      "why": "Pregunte sobre pruebas de pozo, resultados y salud. Correo: WellWaterQuality@azdhs.gov.",
+      "url": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/environmental-toxicology/well-water/labs-to-test-water-samples.pdf"
+    },
+    {
+      "name": "Navajo Nation EPA, Public Water Systems Supervision Program (programa de agua pública de la Nación Navajo; 928-871-7755)",
+      "why": "Pregunte qué puntos para cargar agua cerca de usted en la Nación Navajo (Diné) están regulados y se analizan.",
+      "url": "https://navajopublicwater.navajo-nsn.gov/Contact-Us"
+    },
+    {
+      "name": "Navajo Superfund Program, de la agencia ambiental de la Nación Navajo (1-800-314-1846)",
+      "why": "Preguntas sobre minas viejas de uranio en la Nación Navajo.",
+      "url": "https://www.epa.gov/system/files/documents/2026-04/epa-factsheet-old-church-rock-aum.pdf"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "Para el agua pública en tierras tribales. La página da una persona y un teléfono para cada nación, incluidas la Hopi Tribe, la Tohono O'odham Nation, la San Carlos Apache Tribe, la White Mountain Apache Tribe, la Hualapai Tribe y la Havasupai Tribe.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "El uranio puede estar alto en un pozo y bajo en el de al lado, así que solo un análisis de su propio pozo se lo puede decir. No encontramos un conteo estatal de pozos privados de Arizona analizados para uranio. Hay pocos estudios en personas y no coinciden. No han mostrado un nivel claro donde empieza el daño, y la mayoría miró solo a adultos. Esta tarjeta trata del agua potable. No cubre a los mineros de uranio, ni los desechos o el polvo de las minas. Para el gas radón en el aire, vea la tarjeta del radón.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of cards-AZ/uranium.json, same facts, numbers and links. See that file's reviewer_notes for every source and what could not be verified. Whether these phone lines answer in Spanish was not checked. Have a native Spanish speaker review before launch. || SECOND READER, 2026-12-25: text changed or checked together with the English; see the English file's notes."
+}
