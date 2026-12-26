@@ -148,3 +148,7 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB94): who to call, and ZIP codes that changed states
 - A water system with no phone number in its report now has the state's drinking water office (water_office in content/states/XX/state.json). 3,956 systems in 6 states show no number of their own, 3,836 of them because they serve 500 people or fewer.
 - The notes in zcta.json of New Mexico, Texas and Arizona now say which ZIP codes came or went by their people and mail: 87328, 86515 and 79837.
+
+## 2026-12-26 (JOB56b): ZIP codes of Texas, Louisiana, New Mexico and Oklahoma stand where their people live
+- 108 ZIP codes have another county and 68 only another point (pipeline-us/places/live_zip_places.csv), because the Census Bureau's point or most of the land was 10 miles or more from their people, or in another county. Distances start at the new point.
+- Oklahoma: the earthquake counts of 7 ZIP codes were counted again from there.

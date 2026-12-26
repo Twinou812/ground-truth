@@ -92,6 +92,13 @@ def zctas():
             i = ins[q].representative_point()
             moved.append(q)
             rows[-1].update(lat=r(i.y, 5), lon=r(i.x, 5))
+    if ST in BY_LAND:                            # made by land, but for the ones where a reader would notice (live_places.py)
+        import live_places
+        tab = live_places.table(ST)
+        for x in rows:
+            if x["zcta"] in tab and x["zcta"] not in moved_to:
+                v = tab[x["zcta"]]
+                x.update(lat=float(v["lat"]), lon=float(v["lon"]), county_fips=v["county_fips"], county=v["county"])
     print(f"  {len(rows)} ZIP areas; {len(moved)} whose Census point is missing or outside the outline, so a point inside is used: {moved[:20]}")
     mine = {x["zcta"] for x in rows}
     said = [x for x in said if x["zcta"] in mine and x["zcta"] not in moved_to]
