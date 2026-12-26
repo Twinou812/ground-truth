@@ -3,7 +3,7 @@
 import { niceName } from "./names";
 import { leadActionLevel, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import type { PfasResult, WaterLimit, WaterSystem } from "./types";
-import { currentViolations, isEcoli, isGerms } from "./violations";
+import { currentViolations, isEcoli, isGerms, isPipeList } from "./violations";
 
 export interface Action {
   key: string; // i18n key
@@ -50,6 +50,9 @@ export function pickActions(r: Report): Action[] {
         card: "coliform-and-e-coli",
         priority: 0,
       });
+    } else if (now && isPipeList(now.contaminant)) {
+      // It is the newest thing on record only when nothing about the water itself is. It ranks after things that were measured.
+      add({ key: many ? "act_pipe_list_if" : "act_pipe_list", params: { system: system.name }, card: "lead", priority: 4 });
     } else if (now) {
       const run = now.kind === "now" ? (now.limit ? "_over" : "_run") : "_violation";
       add({

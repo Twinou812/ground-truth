@@ -12,6 +12,9 @@ FIVE_Y = TODAY - pd.DateOffset(years=5)
 SOURCE = {"GW": "Groundwater", "SW": "Surface water", "GWP": "Purchased groundwater",
           "SWP": "Purchased surface water", "GU": "Groundwater under influence of surface water",
           "GUP": "Purchased groundwater under influence of surface water"}
+# Violations EPA calls health-based that aren't about anything found in water. pipeline/rule_names.py gives them to files already built.
+NOT_WATER = {("5200", "2E"): "Pipe list, late or not made public (not a lead test)",
+             ("0400", "12"): "Operator license rule (about staffing, not a water test)"}
 # plain-English names for contaminant codes that are acronyms or rule names in EPA's reference table
 PLAIN = {"2950": "Total trihalomethanes (disinfection byproduct)", "2456": "Haloacetic acids (disinfection byproduct)",
          "5200": "Lead and copper (rule requirements)", "5000": "Lead and copper (rule requirements)",
@@ -19,7 +22,7 @@ PLAIN = {"2950": "Total trihalomethanes (disinfection byproduct)", "2456": "Halo
          "8000": "Coliform bacteria (total coliform rule)", "3100": "Coliform bacteria", "3014": "E. coli bacteria",
          "0800": "Surface water treatment (Long Term 2 rule)", "0300": "Surface water treatment (interim enhanced rule)",
          "0200": "Surface water treatment", "0700": "Groundwater rule (treatment/source problems)",
-         "0400": "Filter backwash rule", "0999": "Chlorine (disinfectant)", "1040": "Nitrate", "1041": "Nitrite",
+         "0400": "Disinfection byproducts rule (treatment)", "0999": "Chlorine (disinfectant)", "1040": "Nitrate", "1041": "Nitrite",
          "1038": "Nitrate + nitrite"}
 ISSUE = {"arsenic": {"1005"}, "fluoride": {"1025"}, "nitrate": {"1040", "1041", "1038"}}
 D = "%m/%d/%Y"
@@ -47,7 +50,7 @@ def main():
         # can tell it apart from coliform treatment-technique violations (2A-2D).
         if row.CONTAMINANT_CODE == "8000" and row.VIOLATION_CODE == "1A":
             return "E. coli bacteria (total coliform rule)"
-        return plain(row.CONTAMINANT_CODE)
+        return NOT_WATER.get((row.CONTAMINANT_CODE, row.VIOLATION_CODE)) or plain(row.CONTAMINANT_CODE)
 
     pws = tx(rd("SDWA_PUB_WATER_SYSTEMS.csv"))
     pws = pws[(pws.PWS_TYPE_CODE == "CWS") & (pws.PWS_ACTIVITY_CODE == "A")].copy()
@@ -156,6 +159,7 @@ def main():
         "violations_5y: health-based violations whose noncompliance began on or after " + FIVE_Y.strftime("%Y-%m-%d") + "; one entry per violation, i.e. per (PWSID, VIOLATION_ID): EPA reuses violation IDs between systems, and the raw file repeats a violation once per enforcement action.",
         "end = 'open' when EPA status is Unaddressed or Addressed (not yet returned to compliance); otherwise the noncompliance period end date.",
         "Coliform rule (contaminant 8000): violation code 1A (E. coli maximum contaminant level) is named 'E. coli bacteria (total coliform rule)'; treatment-technique codes 2A-2D stay 'Coliform bacteria (total coliform rule)'.",
+        "Lead and Copper Rule Revisions (contaminant 5200): violation code 2E is the list of pipes due October 16, 2024, late or not made public, and has its own name. It is not a lead test.",
         "has_arsenic/fluoride/nitrate_issue = at least one of those health-based violations in the 5-year window (nitrate includes nitrite and nitrate+nitrite). Not based on raw sample results.",
         "lead_copper: latest ended monitoring period's 90th-percentile value. EPA reports lead in mg/L; converted to ppb (x1000). Action levels 15 ppb lead, 1.3 mg/L copper.",
         f"Copper: {cu_note} {future} LCR rows with future period end dates were ignored.",

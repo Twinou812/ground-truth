@@ -65,6 +65,15 @@ Changes made to the published data files after they were built by the pipeline.
   "Small private water system (TX1260090)", from pipeline/name_overrides.csv, so a refresh keeps it. Business names
   are unchanged.
 
+## 2026-12-25 (JOB64): a late pipe list is no longer called "Lead and copper"
+
+- 1,383 water systems (Texas 1,034, Louisiana 173, New Mexico 176) showed "Lead and copper (rule requirements)" for one violation of October 17, 2024. It is the list
+  of pipes every community system owed by October 16, 2024: late, or not made public (EPA's code 5200 with violation code 2E). Nobody tested water for it. For
+  943 of them it was the only violation shown, and 321 were still open. It is now "Pipe list, late or not made public (not a lead test)", looked up one by one in EPA's
+  file by pipeline/rule_names.py. Dates, status and the number of violations are unchanged. The older lead rule's violations keep their name.
+- water.py gives new builds the same name. It also stops calling code 0400 "Filter backwash rule": with violation code 12 it is about an operator's license.
+  No system in Texas, Louisiana or New Mexico showed it.
+
 ## 2026-12-25 (JOB62): systems drawn in the wrong place, and New Mexico's state and tribal well tests
 
 - EPA's service map draws 13 systems in Texas and Louisiana in another county, or in another state: 3 in Louisiana and 10 in Texas (pipeline/wrong_maps.csv,

@@ -8,10 +8,10 @@ import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
 import { isOutage, leadAbove, needsLook, pickActions } from "../src/lib/actions";
-import { currentViolations, isOpen, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
+import { currentViolations, isOpen, isPipeList, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
-import type { StateBundle, StateLocal, Violation } from "../src/lib/types";
+import type { StateBundle, StateLocal, Violation, WaterSystem } from "../src/lib/types";
 import type { FeatureCollection, Geometry } from "geojson";
 
 const r = (f: string) => JSON.parse(readFileSync(`sample-data/TX/${f}`, "utf8"));
@@ -694,6 +694,32 @@ t("records that aren't kept by quarter stay as they are, and the most urgent cur
   const open: Violation = { contaminant: "Arsenic", begin: "2025-03-01", end: "open", returned_to_compliance: false };
   assert.deepEqual(violationLines([open, ...quarters("Nitrate", Q(2026, 1), Q(2026, 2)), lead("2024-10-17", "2025-01-15")], "2026-06-30").map((l) => l.kind), ["now", "open", "past"]);
   assert.equal(violationLines(quarters("Carbon, total", Q(2026, 1), Q(2026, 2)), "2026-06-30")[0].limit, false);
+});
+
+t("a late pipe list is its own line, still reads as open, and never goes ahead of something measured", () => {
+  const list: Violation = { contaminant: "Pipe list, late or not made public (not a lead test)", rule: "Lead and Copper Rule Revisions", begin: "2024-10-17", end: "open", returned_to_compliance: false };
+  const arsenic: Violation = { contaminant: "Arsenic", begin: "2025-03-01", end: "open", returned_to_compliance: false };
+  assert.equal(isPipeList(list.contaminant), true);
+  assert.equal(isPipeList("Lead and copper (rule requirements)"), false);
+  assert.deepEqual(violationLines([list], null).map((l) => [l.kind, l.limit]), [["open", false]]);
+  assert.deepEqual(currentViolations([list, arsenic], null).map((l) => l.contaminant.slice(0, 7)), ["Arsenic", "Pipe li"]);
+  const rep = (s: Partial<WaterSystem>) => ({
+    place: { kind: "zip" }, state: "TX", waterScope: "zip", water: [{ system: { pwsid: "TX1", name: "TOWN", population: 900, source: "ground", violations_5y: [list], ...s } }],
+    limits: {}, pfas: {}, newestQuarter: null, well: null, tri: [], hazards: null, arsenicModelP: null,
+  }) as unknown as Parameters<typeof pickActions>[0];
+  assert.deepEqual(pickActions(rep({})).filter((x) => /pipe|water|lead/.test(x.key)).map((x) => x.key), ["act_pipe_list"]);
+  const lead = { lead_90th_ppb: 26, copper_90th_mgl: null, period_end: "2025-12-31", lead_above_action: true, copper_above_action: false };
+  assert.deepEqual(pickActions(rep({ lead_copper: lead })).filter((x) => /pipe|water|lead/.test(x.key)).map((x) => x.key), ["act_lead_water", "act_pipe_list"]);
+  assert.deepEqual(pickActions(rep({ violations_5y: [list, arsenic] })).filter((x) => /pipe|water/.test(x.key)).map((x) => x.key), ["act_water_violation"]);
+});
+
+t("no state's data calls a late pipe list lead and copper", () => {
+  for (const st of STATES.filter((x) => existsSync(`public/data/${x}/water-systems.json`))) {
+    const rows = JSON.parse(readFileSync(`public/data/${st}/water-systems.json`, "utf-8")).rows as WaterSystem[];
+    const revised = rows.flatMap((r) => r.violations_5y).filter((v) => v.rule === "Lead and Copper Rule Revisions");
+    const wrong = revised.filter((v) => !isPipeList(v.contaminant));
+    assert.equal(wrong.length, 0, `${st}: ${wrong.length} of ${revised.length}. Run pipeline/rule_names.py for it`);
+  }
 });
 
 t("a few early reports don't move the newest quarter, and an empty record has none", () => {

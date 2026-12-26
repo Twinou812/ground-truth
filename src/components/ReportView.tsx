@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
-import { currentViolations, violationLines, type VioLine } from "@/lib/violations";
+import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, type NamedSystem, type Report } from "@/lib/lookup";
 import { stateInfo, tribalOverseer } from "@/lib/states";
@@ -92,20 +92,25 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
     <>
       {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
+      {lines.some((l) => isPipeList(l.contaminant)) && <p>{t("pipe_list_note")}</p>}
     </>
   );
 }
 
+/** The lines that show: the first few, and the pipe list always, so it is never one of "3 more" without its name. */
+const shownLines = (lines: VioLine[], max: number) => lines.filter((l, i) => i < max || isPipeList(l.contaminant));
+
 /** A system's violations, one line per run of quarters. */
 function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
   const { t, lang } = useLang();
-  const first = lines.slice(0, max);
+  const first = shownLines(lines, max);
+  const rest = lines.filter((l) => !first.includes(l));
   return (
     <>
       <ul className="list-disc pl-6">
         {first.map((l, i) => (
           <li key={i}>
-            <span lang={lang === "es" ? "en" : undefined}>{l.contaminant}</span>
+            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" ? "en" : undefined}>{l.contaminant}</span>}
             {l.kind === "open" ? (
               <>
                 {" "}({monthYear(l.begin, lang)}):{" "}
@@ -118,7 +123,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
           </li>
         ))}
       </ul>
-      {lines.length > max && <p>{t("violations_more", { n: lines.slice(max).reduce((n, l) => n + l.count, 0) })}</p>}
+      {rest.length > 0 && <p>{t("violations_more", { n: rest.reduce((n, l) => n + l.count, 0) })}</p>}
     </>
   );
 }
@@ -326,7 +331,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
               </li>
             ))}
           </ul>
-          <ViolationNotes lines={flagged.flatMap((x) => lines(x).slice(0, 3))} newest={newest} />
+          <ViolationNotes lines={flagged.flatMap((x) => shownLines(lines(x), 3))} newest={newest} />
         </>
       )}
       {rest.length > 0 &&
@@ -470,9 +475,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     const limit = report.limits[s.pwsid];
     if (limit && isOutage(limit)) return t("limit_outage", { date: monthYear(limit.reported, lang) });
     const v = lines.find((l) => l.kind !== "past");
-    if (v) {
+    // A late pipe list never stands in front of a lead test over the limit.
+    if (v && !(isPipeList(v.contaminant) && leadAbove(s))) {
       const open = howLongSince(v.begin, t);
-      return `${v.contaminant}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
+      return `${isPipeList(v.contaminant) ? t("pipe_list") : v.contaminant}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
     if (leadAbove(s)) return `${t("lead_result", { date: monthYear(s.lead_copper?.period_end, lang), ppb: s.lead_copper?.lead_90th_ppb ?? "—" })}`;
     if (s.history?.serious_violator) return t("hist_serious");
@@ -690,6 +696,22 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const sysAct = flaggedSystem(s);
                 const shareLine =
                   how === "overlap" && typeof share === "number" ? t("water_share", { share: share < 0.01 ? "<1%" : pct(share) }) : null;
+                const leadResult = lc && typeof lc.lead_90th_ppb === "number" && (
+                  <>
+                    <p>
+                      {lc.lead_90th_ppb === 0
+                        ? t("lead_result_zero", { date: monthYear(lc.period_end, lang) })
+                        : t("lead_result", { date: monthYear(lc.period_end, lang), ppb: lc.lead_90th_ppb })}{" "}
+                      {leadAbove(s) ? <strong>{t("lead_above", { level })}</strong> : t("lead_below", { level })}
+                    </p>
+                    <p className="text-stone-700">{t("lead_system_note")}</p>
+                    {lc.period_end && new Date().getFullYear() - Number(lc.period_end.slice(0, 4)) > 5 && (
+                      <p className="text-stone-700">{t("lead_old", { year: lc.period_end.slice(0, 4) })}</p>
+                    )}
+                  </>
+                );
+                // A lead test over the limit comes before the violations when one of those is only the pipe list.
+                const leadFirst = leadAbove(s) && lines.some((l) => isPipeList(l.contaminant));
                 const body = (
                   <>
                     <p className="text-stone-700">
@@ -773,6 +795,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {typeof s.history?.formal_actions_5y === "number" && s.history.formal_actions_5y > 0 && (
                       <p>{t(`${s.history.formal_actions_5y === 1 ? "hist_formal_one" : "hist_formal"}${tribal ? "_tribal" : ""}`, { n: s.history.formal_actions_5y })}</p>
                     )}
+                    {leadFirst && leadResult}
                     {s.violations_5y.length === 0 ? (
                       <p>{since ? t("violations_none_since", { since }) : t("violations_none")}</p>
                     ) : (
@@ -787,7 +810,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                               : t("violations_some", { n: s.violations_5y.length })}
                         </p>
                         <ViolationList lines={lines} max={6} />
-                        <ViolationNotes lines={lines.slice(0, 6)} newest={report.newestQuarter} />
+                        <ViolationNotes lines={shownLines(lines, 6)} newest={report.newestQuarter} />
                         {radTerms(s.violations_5y).length > 0 && (
                           <>
                             <p className="text-stone-700">{t("rad_intro")}</p>
@@ -800,20 +823,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         )}
                       </>
                     )}
-                    {lc && typeof lc.lead_90th_ppb === "number" && (
-                      <>
-                        <p>
-                          {lc.lead_90th_ppb === 0
-                            ? t("lead_result_zero", { date: monthYear(lc.period_end, lang) })
-                            : t("lead_result", { date: monthYear(lc.period_end, lang), ppb: lc.lead_90th_ppb })}{" "}
-                          {leadAbove(s) ? <strong>{t("lead_above", { level })}</strong> : t("lead_below", { level })}
-                        </p>
-                        <p className="text-stone-700">{t("lead_system_note")}</p>
-                        {lc.period_end && new Date().getFullYear() - Number(lc.period_end.slice(0, 4)) > 5 && (
-                          <p className="text-stone-700">{t("lead_old", { year: lc.period_end.slice(0, 4) })}</p>
-                        )}
-                      </>
-                    )}
+                    {!leadFirst && leadResult}
                     {report.pfas[s.pwsid] &&
                       (() => {
                         const p = report.pfas[s.pwsid];

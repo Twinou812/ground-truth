@@ -19,7 +19,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from water import PLAIN, SOURCE as SOURCE_WORDS
+from water import NOT_WATER, PLAIN, SOURCE as SOURCE_WORDS
 
 ROOT = HERE.parent
 V4RAW = ROOT / "pipeline-v4" / "raw"
@@ -80,6 +80,8 @@ def work_out(z, ss_zip, ids, built, window):
     def contaminant(code, viol):
         if code == "8000" and viol == "1A":
             return "E. coli bacteria (total coliform rule)"
+        if (code, viol) in NOT_WATER:
+            return NOT_WATER[code, viol]
         if code in PLAIN:
             return PLAIN[code]
         n = (cname.get(code) or code or "").strip()

@@ -70,6 +70,7 @@ export function newestQuarterEnd(systems: Pick<WaterSystem, "violations_5y">[]):
 /** How urgent a violation is to health: lower is more urgent. E. coli
  * can make people sick within days; nitrate harms babies fast; then the rest. */
 export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
+  if (isPipeList(v.contaminant) || /^operator license\b/i.test(v.contaminant)) return 6;   // not about anything found in the water
   const c = `${v.contaminant} ${v.rule ?? ""}`.toLowerCase();
   if (isEcoli(c)) return 0;
   if (c.includes("coliform")) return 1;
@@ -78,6 +79,12 @@ export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
   if (c.includes("turbidity") || c.includes("surface water treatment") || c.includes("disinfect")) return 3;
   if (c.includes("arsenic")) return 4;
   return 5;
+}
+
+/** The list of pipes every system owed by October 16, 2024: late, or not made public (EPA's contaminant code 5200 with violation code 2E).
+ * EPA files it under its lead rule as a health violation, but nobody tested any water for it. The pipeline gives it this name. */
+export function isPipeList(contaminant: string) {
+  return /^pipe list\b/i.test(contaminant);
 }
 
 export function isEcoli(contaminant: string) {
@@ -89,7 +96,7 @@ export function isGerms(contaminant: string) {
 }
 
 /** Rules about treatment, pipes or germs, where "over the limit" would be the wrong words. */
-const NOT_A_LIMIT = /rule|treatment|coliform|e\.? ?coli|carbon|lead|copper|acrylamide|epichlorohydrin|turbidity/i;
+const NOT_A_LIMIT = /pipe list|rule|treatment|coliform|e\.? ?coli|carbon|lead|copper|acrylamide|epichlorohydrin|turbidity/i;
 
 /** The lines for one system, in the order to show them: what is open or runs to the newest quarter first, the most urgent first;
  * then what ended, newest first. `newest` is the state's newest quarter end, `start` the first day its records cover. */
