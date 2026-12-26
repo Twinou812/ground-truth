@@ -3,7 +3,7 @@
 import { niceName } from "./names";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
-import { currentViolations, isEcoli, isGerms, isPipeList } from "./violations";
+import { currentViolations, isEcoli, isGerms, isPipeList, olderOpen } from "./violations";
 
 export interface Action {
   key: string; // i18n key
@@ -63,6 +63,11 @@ export function pickActions(r: Report): Action[] {
         card: cardFor(now.contaminant),
         priority: 2,
       });
+    }
+    // Open in EPA's file since before the five years above: worth asking about, after what is newer or was measured.
+    const old = olderOpen(system)[0];
+    if (!now && old?.from) {
+      add({ key: many ? "act_water_older_if" : "act_water_older", params: { what: old.contaminant, system: system.name, date: old.from }, card: cardFor(old.contaminant), priority: 4 });
     }
   }
 
@@ -133,7 +138,7 @@ export function pfasOver(p?: PfasResult | null) {
 
 /** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. */
 export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null, notice?: unknown) {
-  return !!notice || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
+  return !!notice || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027). */

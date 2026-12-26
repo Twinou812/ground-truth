@@ -27,7 +27,10 @@ const ES: Record<string, string> = {
   nitrate: "nitrato",
   nitrite: "nitrito",
   "nitrate + nitrite": "nitrato y nitrito",
-  // EPA's own names for what has a legal limit.
+  // EPA's own names for what has a legal limit, or had one once.
+  "coliform (pre-tcr)": "bacterias coliformes (norma anterior)", "fecal coliform": "coliformes fecales", silver: "plata", lead: "plomo", copper: "cobre", tritium: "tritio", "strontium-90": "estroncio-90",
+  "gross alpha, excl. radon & u": "radiactividad alfa total", "gross alpha, incl. radon & u": "radiactividad alfa total", "gross alpha, excl. radon and u": "radiactividad alfa total", aldicarb: "aldicarb", "aldicarb sulfoxide": "sulfóxido de aldicarb", "aldicarb sulfone": "sulfona de aldicarb",
+  "filter backwash rule": "norma del lavado de filtros", "total coliform": "coliformes totales",
   arsenic: "arsénico", "antimony, total": "antimonio total", asbestos: "asbesto", barium: "bario", "beryllium, total": "berilio total", cadmium: "cadmio",
   chromium: "cromo", cyanide: "cianuro", fluoride: "fluoruro", mercury: "mercurio", nickel: "níquel", selenium: "selenio", "thallium, total": "talio total",
   "carbon, total": "carbono orgánico total", turbidity: "turbidez", "copper, free": "cobre", "lead summary": "plomo", "copper summary": "cobre",

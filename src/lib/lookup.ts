@@ -133,7 +133,7 @@ export interface Report {
 }
 
 /** A system the report only names, with its violations so they can be read there too. */
-export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "state">;
+export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "older" | "state">;
 
 /** The Census Bureau has areas two or more nations share, named for all of them ("Miami Tribe of Oklahoma and Peoria Tribe
  * of Indians of Oklahoma"). Beside each nation's own area, that says every name twice. Here every nation is named once: an
@@ -228,7 +228,7 @@ function toShow(water: Report["water"], look: (s: WaterSystem) => boolean) {
   return water.filter((w) => fits(w) || look(w.system));
 }
 
-const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, state }) => ({ pwsid, name, violations_5y, ...(state ? { state } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
+const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, older, state }) => ({ pwsid, name, violations_5y, ...(older ? { older } : {}), ...(state ? { state } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
 
 /** Systems that serve people and are in no ZIP area's list, where they could be: this county's, by their number (Texas and
  * Louisiana) or by the county in EPA's record, or on Navajo Nation land when EPA gives none. `nowhere` has the ones no record

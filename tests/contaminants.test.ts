@@ -3,8 +3,10 @@
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "../src/lib/contaminants";
+import { needsLook, pickActions } from "../src/lib/actions";
+import { translate } from "../src/lib/i18n";
 import { STATES } from "../src/lib/states";
-import { isPipeList } from "../src/lib/violations";
+import { isPipeList, olderOpen } from "../src/lib/violations";
 import type { WaterSystem } from "../src/lib/types";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
@@ -30,13 +32,40 @@ for (const rule of ["Lead and copper (rule requirements)", "Surface water treatm
   assert.match(violationFor(rule, "es"), /^de la norma /, rule);
 console.log("ok a broken rule is said to be one in Spanish");
 
+// Violations from before the five years a report lists (pipeline/older.py): one that is still open gives the mark and an action, and
+// never says over the limit; a closed one gives neither.
+{
+  const open = [{ contaminant: "Groundwater rule (treatment/source problems)", limit: false, n: 12, from: "2011-02-14", to: "2017-05-02" }, { contaminant: "Coliform bacteria (total coliform rule)", limit: false, n: 1, from: "2018-09-01", to: "2018-09-01" }];
+  const past = [{ contaminant: "Fluoride", limit: true, n: 2, from: "2017-01-01", to: "2017-06-30", runs: 1 }];
+  const sys = (more: Partial<WaterSystem>) => ({ pwsid: "TX1", name: "TOWN", population: 900, source: "ground", violations_5y: [], ...more }) as WaterSystem;
+  const rep = (s: WaterSystem) => ({ place: { kind: "zip" }, state: "TX", waterScope: "zip", water: [{ system: s }], waterOthers: [], unplaced: [], nowhere: [], notices: {}, limits: {}, pfas: {}, grades: {}, well: null, tri: [], superfund: [], mines: [], notes: [], newestQuarter: "2026-06-30", missing: [] }) as unknown as Parameters<typeof pickActions>[0];
+  assert.deepEqual(olderOpen(sys({ older: { open, past } })).map((v) => v.contaminant.slice(0, 5)), ["Colif", "Groun"]);
+  assert.equal(needsLook(sys({ older: { open } }), null), true);
+  assert.equal(needsLook(sys({ older: { past } }), null), false);
+  const act = pickActions(rep(sys({ older: { open, past } }))).find((a) => /water/.test(a.key))!;
+  assert.deepEqual([act.key, act.params?.date, act.priority], ["act_water_older", "2018-09-01", 4]);
+  assert.equal(pickActions(rep(sys({ older: { past } }))).some((a) => /water/.test(a.key)), false);
+  // What is open or running in the five years comes first, and one line about a system's violations is enough.
+  const now = [{ contaminant: "Arsenic", begin: "2025-01-01", end: "open" as const, returned_to_compliance: false }];
+  assert.deepEqual(pickActions(rep(sys({ violations_5y: now, older: { open } }))).filter((a) => /water/.test(a.key)).map((a) => a.key), ["act_water_violation"]);
+  for (const lang of ["en", "es"] as const) {
+    const said = ["older_open_head", "older_open_one", "older_open_many", "older_open_note", "older_open_flag", "act_water_older", "act_water_older_if"].map((k) => translate(lang, k)).join(" ");
+    assert.ok(!/over the limit|por encima del l\u00edmite/.test(said) && !/act_water|older_/.test(said), lang);
+  }
+  console.log("ok an older violation still open is asked about, and a closed one only stands in the record");
+}
+
 for (const st of STATES) {
   const read = (f: string) => (existsSync(`public/data/${st}/${f}`) ? JSON.parse(readFileSync(`public/data/${st}/${f}`, "utf8")) : {});
   const water = [...(read("water-systems.json").rows ?? []), ...(read("neighbors.json").systems ?? [])] as WaterSystem[];
   if (!water.length) continue;
   const count = new Map<string, number>();
   for (const w of water) for (const v of w.violations_5y ?? []) if (!isPipeList(v.contaminant)) count.set(v.contaminant, (count.get(v.contaminant) ?? 0) + 1);
+  for (const w of water) for (const v of [...(w.older?.open ?? []), ...(w.older?.past ?? [])]) if (!isPipeList(v.contaminant)) count.set(v.contaminant, (count.get(v.contaminant) ?? 0) + v.n);
   const missing = [...count].filter(([c]) => !hasSpanish(c)).sort((a, b) => b[1] - a[1]);
   if (missing.length) console.log(`LOOK ${st}: still in English in Spanish reports: ${missing.map(([c, x]) => `${c} (${x})`).join(", ")}`);
   else console.log(`ok ${st}: all ${count.size} names have a Spanish one`);
+  const own = (read("water-systems.json").rows ?? []) as WaterSystem[];
+  const open = own.filter((w) => w.older?.open?.length), past = own.filter((w) => w.older?.past?.length);
+  console.log(`   ${st}: ${open.length} systems have an older violation still open, ${open.filter((w) => !w.violations_5y.length).length} of them with nothing in the five years; ${past.length} have older ones that aren't open, ${past.filter((w) => !w.violations_5y.length && w.older!.past!.some((v) => v.limit)).length} of them with nothing in the five years and once over a limit`);
 }

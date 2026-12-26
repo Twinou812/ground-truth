@@ -32,6 +32,21 @@ export interface Violation {
   status?: string | null;
 }
 
+/** One substance or rule, and every violation of it that began before the five years a report lists. */
+export interface OlderViolation {
+  contaminant: string;
+  /** Over a measured limit, not a treatment or paperwork rule. */
+  limit?: boolean;
+  /** How many of EPA's violations it stands for. */
+  n: number;
+  /** YYYY-MM-DD. Null when EPA's file has no start date that can be right. */
+  from: string | null;
+  /** Open ones: the newest start. Past ones: the last day of the last one. */
+  to: string | null;
+  /** Past ones: how many separate stretches. */
+  runs?: number;
+}
+
 export interface WaterSystem {
   pwsid: string;
   name: string;
@@ -42,6 +57,8 @@ export interface WaterSystem {
   counties?: string[] | null;
   counties_served?: string[] | null;
   violations_5y: Violation[];
+  /** Health violations that began before the five years above (pipeline/older.py). */
+  older?: { open?: OlderViolation[]; past?: OlderViolation[] };
   lead_copper?: {
     lead_90th_ppb: number | null;
     copper_90th_mgl: number | null;

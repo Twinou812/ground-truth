@@ -28,6 +28,7 @@ import type {
   StateLocal,
   LocalSiteGroup,
   LocalFact,
+  OlderViolation,
 } from "./types";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature as topoFeature } from "topojson-client";
@@ -166,6 +167,8 @@ async function fetchState(state: string): Promise<StateBundle> {
   const zctas = list<Zcta>(zcta.rows)
     .filter(hasPlace)
     .map((z) => ({ ...z, zcta: String(z.zcta).padStart(5, "0") }));
+  const tidyOlder = (rows: unknown) => list<OlderViolation>(rows).filter((v) => typeof v?.contaminant === "string" && num(v.n) !== null)
+    .map((v) => ({ ...v, from: typeof v.from === "string" ? v.from : null, to: typeof v.to === "string" ? v.to : null }));
   const tidyWater = (rows: unknown) => list<WaterSystem>(rows).map((w) => ({
     ...w,
     population: num(w.population) ?? 0,
@@ -178,6 +181,7 @@ async function fetchState(state: string): Promise<StateBundle> {
     violations_5y: list<WaterSystem["violations_5y"][number]>(w.violations_5y)
       .filter((v) => v && typeof v.begin === "string")
       .map((v) => (typeof v.contaminant === "string" ? v : { ...v, contaminant: String(v.contaminant ?? "—") })),
+    ...(w.older ? { older: { open: tidyOlder(w.older.open), past: tidyOlder(w.older.past) } } : {}),
   }));
   const waterRows = tidyWater(water.rows);
   const tidyZips = (rows: unknown) => list<ZctaWater>(rows).map((r) => ({ ...r, zcta: String(r.zcta).padStart(5, "0"), systems: list<ZctaWater["systems"][number]>(r.systems) }));

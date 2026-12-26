@@ -4,11 +4,11 @@ import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
-import { currentViolations, isPipeList, violationLines, type VioLine } from "@/lib/violations";
+import { currentViolations, isPipeList, olderOpen, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { stateInfo, stateName, tribalOverseer } from "@/lib/states";
-import type { WaterSystem } from "@/lib/types";
+import type { OlderViolation, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
@@ -128,6 +128,69 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
         ))}
       </ul>
       {rest.length > 0 && <p>{t("violations_more", { n: rest.reduce((n, l) => n + l.count, 0) })}</p>}
+    </>
+  );
+}
+
+/** The name of what a violation is about, marked as English for a screen reader when it has no Spanish one. */
+function VioName({ name, open = false }: { name: string; open?: boolean }) {
+  const { lang } = useLang();
+  return <span lang={lang === "es" && !hasSpanish(name) ? "en" : undefined}>{violationStart(name, lang, open)}</span>;
+}
+
+/** What EPA's file still has open from before the five years a report lists. Never "over the limit today": open is about the file. */
+function OlderOpenList({ list, since }: { list: OlderViolation[]; since: string }) {
+  const { t, lang } = useLang();
+  if (!list.length) return null;
+  return (
+    <>
+      <p className="font-semibold">{t("older_open_head", { since })}</p>
+      <ul className="list-disc pl-6">
+        {list.map((v, i) => (
+          <li key={i}>
+            <VioName name={v.contaminant} open />: <strong>{!v.from ? t("older_open_undated") : t(v.n > 1 ? "older_open_many" : "older_open_one", { n: v.n, date: monthYear(v.from, lang) })}</strong>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+/** How many of the older violations that aren't open stand in the quiet line. With more, the rest fold under it. */
+const OLDER_SHOWN = 3;
+/** Violations from before the five years a report lists that EPA's file has closed or archived: one quiet line with the dates, the newest first. */
+function OlderLine({ list, since }: { list: OlderViolation[]; since: string }) {
+  const { t, lang } = useLang();
+  if (!list.length) return null;
+  const what = (v: OlderViolation) => {
+    if (!v.from) return t(v.limit ? "older_over_undated" : "older_rule_undated");
+    const p = { when: monthSpan(v.from, v.to ?? v.from, lang), n: v.n };
+    return v.limit ? t((v.runs ?? 1) > 1 ? "older_over_times" : "vio_over", p) : t(v.n > 1 ? "older_rule_many" : "vio_rule", p);
+  };
+  return (
+    <>
+      <p className="text-stone-700">
+        {t("older_lead", { since })}{" "}
+        {list.slice(0, OLDER_SHOWN).map((v, i) => (
+          <span key={i}>
+            {i > 0 && "; "}
+            <VioName name={v.contaminant} />, {what(v)}
+          </span>
+        ))}
+        .
+      </p>
+      {list.length > OLDER_SHOWN && (
+        <details data-section className="text-stone-700">
+          <summary className="min-h-12 cursor-pointer font-semibold">{t("older_all", { n: list.length, since })}</summary>
+          <ul className="list-disc pl-6">
+            {list.map((v, i) => (
+              <li key={i}>
+                <VioName name={v.contaminant} />: {what(v)}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </>
   );
 }
@@ -310,8 +373,10 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
   const { t, lang } = useLang();
   const [find, setFind] = useState("");
   const named = (x: NamedSystem) => `${niceName(x.name)}${x.state ? ` (${stateName(x.state, lang)})` : ""}`;
-  const withV = list.filter((x) => x.violations_5y.length > 0);
-  const clean = list.filter((x) => x.violations_5y.length === 0);
+  const marked = (x: NamedSystem) => x.violations_5y.length > 0 || olderOpen(x).length > 0;
+  const withV = list.filter(marked);
+  const clean = list.filter((x) => !marked(x));
+  const past = (x: NamedSystem) => since && <OlderLine list={x.older?.past ?? []} since={since} />;
   const long = list.length > LONG_LIST;
   const words = find.toLowerCase().split(/\s+/).filter(Boolean);
   const hit = (x: NamedSystem) => words.every((w) => `${x.name} ${niceName(x.name)}`.toLowerCase().includes(w));
@@ -320,7 +385,10 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
   const bare = (
     <ul className="list-disc space-y-2 pl-6">
       {rest.map((x) => (
-        <li key={x.pwsid}>{named(x)}</li>
+        <li key={x.pwsid}>
+          {named(x)}
+          {past(x)}
+        </li>
       ))}
     </ul>
   );
@@ -342,17 +410,20 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
       {long && words.length > 0 && flagged.length + rest.length === 0 && <p role="status">{t("water_filter_none")}</p>}
       {flagged.length > 0 && (
         <>
-          <p>{t(since ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>
+          <p>{t(since && !list.some((x) => x.older) ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>
           <ul className="list-disc space-y-2 pl-6">
             {flagged.map((x) => (
               <li key={x.pwsid}>
                 {named(x)}
                 <div className="pb-2">
+                  {since && <OlderOpenList list={olderOpen(x)} since={since} />}
                   <ViolationList lines={lines(x)} max={3} />
+                  {past(x)}
                 </div>
               </li>
             ))}
           </ul>
+          {flagged.some((x) => olderOpen(x).length > 0) && <p className="text-stone-700">{t("older_open_note")}</p>}
           <ViolationNotes lines={flagged.flatMap((x) => shownLines(lines(x), 3))} newest={newest} />
         </>
       )}
@@ -510,6 +581,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     if (leadAbove(s)) return `${t("lead_result", { date: monthYear(s.lead_copper?.period_end, lang), ppb: s.lead_copper?.lead_90th_ppb ?? "—" })}`;
     if (s.history?.serious_violator) return t("hist_serious");
     if (limit) return t("limit_use", { date: monthYear(limit.reported, lang), stage: limit.stage ?? limit.priority ?? "" });
+    const old = olderOpen(s)[0];
+    if (old && !pfasOver(report.pfas[s.pwsid])) return `${violationStart(old.contaminant, lang, true)}: ${t(old.from ? "older_open_flag" : "older_open_flag_undated", { date: monthYear(old.from, lang) })}.`;
     return t("flag_pfas");
   };
   const waterAct = report.water.some((w) => flaggedSystem(w.system));
@@ -596,7 +669,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The two lists nothing on a map ties to this ZIP code.
   const unsure = [...report.unplaced, ...report.nowhere];
   const unsureNotices = unsure.filter((x) => report.notices[x.pwsid]);
-  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0);
+  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0 || olderOpen(x).length > 0);
   const missing = left > 0 && (
     <details>
       <summary className="min-h-12 cursor-pointer font-semibold">{t(unsure.length === 0 ? "water_missing" : report.waterOthers.length === 0 ? "water_missing_unsure" : "water_missing_both", { n: report.waterOthers.length, m: unsure.length })}{unplacedLook && <>. <strong>{t("needs_look")}</strong></>}</summary>
@@ -692,7 +765,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? a.text[lang]
                     : t(a.key, {
                         ...a.params,
-                        ...(a.params?.what ? { what: /_(violation|run)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
+                        ...(a.params?.what ? { what: /_(violation|run|older)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
                       })}
@@ -736,8 +809,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const serves = (lang === "es" ? places_es : undefined) ?? places;
                 const lc = s.lead_copper;
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
+                const open = since ? olderOpen(s) : [];
+                const past = since ? (s.older?.past ?? []) : [];
                 const cards = new Set<string>();
-                s.violations_5y.forEach((v) => {
+                [...s.violations_5y, ...open, ...past.slice(0, OLDER_SHOWN)].forEach((v) => {
                   const c = cardFor(v.contaminant);
                   if (c) cards.add(c);
                 });
@@ -869,6 +944,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <p>{t(`${s.history.formal_actions_5y === 1 ? "hist_formal_one" : "hist_formal"}${tribal ? "_tribal" : ""}`, { n: s.history.formal_actions_5y })}</p>
                     )}
                     {leadFirst && leadResult}
+                    {since && <OlderOpenList list={open} since={since} />}
+                    {open.length > 0 && <p className="text-stone-700">{t("older_open_note")}</p>}
                     {s.violations_5y.length === 0 ? (
                       <p>{since ? t("violations_none_since", { since }) : t("violations_none")}</p>
                     ) : (
@@ -884,16 +961,18 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         </p>
                         <ViolationList lines={lines} max={6} />
                         <ViolationNotes lines={shownLines(lines, 6)} newest={report.newestQuarter} />
-                        {radTerms(s.violations_5y).length > 0 && (
-                          <>
-                            <p className="text-stone-700">{t("rad_intro")}</p>
-                            <ul className="list-disc pl-6 text-stone-700">
-                              {radTerms(s.violations_5y).map((k) => (
-                                <li key={k}>{t(k)}</li>
-                              ))}
-                            </ul>
-                          </>
-                        )}
+                      </>
+                    )}
+                    {since && <OlderLine list={past} since={since} />}
+                    {past.length > 0 && !shownLines(lines, 6).some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
+                    {radTerms([...s.violations_5y, ...past]).length > 0 && (
+                      <>
+                        <p className="text-stone-700">{t("rad_intro")}</p>
+                        <ul className="list-disc pl-6 text-stone-700">
+                          {radTerms([...s.violations_5y, ...past]).map((k) => (
+                            <li key={k}>{t(k)}</li>
+                          ))}
+                        </ul>
                       </>
                     )}
                     {!leadFirst && leadResult}
@@ -961,7 +1040,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                           {/* "Nothing flagged" alone would hide a long record that has ended. */}
                           {s.violations_5y.length > 0 && since
                             ? t(s.violations_5y.length === 1 ? "sys_nothing_open_one" : "sys_nothing_open", { n: n(s.violations_5y.length), since })
-                            : t("sys_nothing_flagged")}
+                            : past.length > 0
+                              ? t("sys_nothing_flagged_older", { since: since ?? "" })
+                              : t("sys_nothing_flagged")}
                         </span>
                       </summary>
                       <div className="space-y-3 pt-2">{body}</div>

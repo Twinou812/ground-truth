@@ -132,3 +132,8 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB85): fewer ZIP codes offered for post office boxes
 - A town's own ZIP codes are offered only when the list is whole. Big cities offer none now. 74040 and 85391 are out: no list of ZIP codes has them.
 - No state's data changed.
+
+## 2026-12-26 (JOB89): older water violations
+- water-systems.json and neighbors.json of TX, LA, NM, OK, AK and AZ now have "older": health violations that started before the report's five years, 73,332 at 5,140 systems in the six states' lists (TX 27,589, LA 8,078, NM 6,826, OK 19,542, AK 6,223, AZ 5,074), plus 209 in the neighbors files. Made by pipeline/older.py from EPA's file of 2026-12-22.
+- 326 of them are still open in EPA's file, at 134 systems (TX 20, LA 68, NM 28, OK 1, AK 8, AZ 9). None is for a measured limit.
+- A start before June 24, 1977, when the first federal limits took effect, is counted but given no date: 1, in Oklahoma (1901).

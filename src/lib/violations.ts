@@ -4,7 +4,7 @@
 // The end date only closes that quarter. EPA's own words: "Archived" means "not Resolved", and a violation with an end date
 // can still be one "not returned to compliance" (ECHO's SDWA data dictionary; SDWIS Federal Reports data dictionary).
 // So nothing here is ever called fixed, and quarters in a row read as one run.
-import type { Violation, WaterSystem } from "./types";
+import type { OlderViolation, Violation, WaterSystem } from "./types";
 
 export interface VioLine {
   contaminant: string;
@@ -145,6 +145,11 @@ export function violationLines(list: Violation[], newest: string | null, start?:
     rank[a.kind] - rank[b.kind] ||
     (a.kind === "past" ? 0 : urgency(a) - urgency(b) || Number(a.kind === "now") - Number(b.kind === "now")) ||
     (b.end ?? b.begin ?? "").localeCompare(a.end ?? a.begin ?? ""));
+}
+
+/** Violations from before the five years a report lists that EPA's file still has open, the most urgent to health first. */
+export function olderOpen(s: Pick<WaterSystem, "older">): OlderViolation[] {
+  return [...(s.older?.open ?? [])].sort((a, b) => urgency(a) - urgency(b));
 }
 
 /** Lines that would read the same become one that says how many times EPA's file has it. The count of violations stays whole. */

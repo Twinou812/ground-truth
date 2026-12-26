@@ -49,6 +49,7 @@ The full build takes a few minutes and runs these steps in order. Each step can 
 | H | `publish.py` | publishing rules: phone null for systems of 500 people or fewer; OpenStreetMap/ODbL credit in `facilities.json`; every file's `meta.sources` has name, https url and pulled date (stops the build if not) |
 | E | `checks.py` | `BUILD-REPORT.md` (counts, missing data, file sizes, ZIP spot checks, problems) |
 | last | `check_violations.py TX` | recounts violations, lead values and formal actions straight from EPA's raw file and compares with `site/water-systems.json`; any difference stops the build (non-zero exit). Louisiana runs it as `check_violations.py LA` from `pipeline-la/build_all.py`. |
+| after | `older.py release/public/data TX` | adds each system's health violations from before the five years to `water-systems.json` and `neighbors.json` in the app's data, the ones still open apart from the rest. For any state, live or new; `npm run check-data` stops when a state lacks them |
 
 The website loads only `site-data/TX/site/`; the other files in `site-data/TX/` are the fuller Step A-D outputs kept for checking. `common.py` holds shared helpers. `data/work/` holds in-between files that the website doesn't need.
 
