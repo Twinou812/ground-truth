@@ -7,8 +7,10 @@ import { featureContains } from "../src/lib/inside";
 import { STATES } from "../src/lib/states";
 import { BASES } from "../src/lib/bases";
 import { translate, type Lang } from "../src/lib/i18n";
+import { higherPart, highShare } from "../src/lib/ratings";
+import { pickActions } from "../src/lib/actions";
 import { chance, dataCenterName, pounds } from "../src/lib/say";
-import type { StateBundle, StateLocal, Zcta } from "../src/lib/types";
+import type { PartRating, StateBundle, StateLocal, Zcta } from "../src/lib/types";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 
 let checked = 0;
@@ -77,3 +79,18 @@ assert.equal(line("es", "nearby_tri_item"), "X, a 1.0 millas, reportó 1 libra d
 assert.equal(line("en", "nearby_base_item"), "X, a military base or range, reported releasing 1 pound somewhere on its land in 2024");
 assert.equal(line("es", "nearby_base_item"), "X, una base o un campo de tiro militar, reportó 1 libra de químicos soltados en alguna parte de su terreno en 2024");
 console.log("ok small amounts, chances and data centers with no name read right in both languages");
+
+// FEMA's ratings: a part of the ZIP code that is rated higher is named, and a high part asks people to look at the flood map.
+const moderate: PartRating = { rating: "Relatively Moderate", score: 55, people: [0, 0.17, 0.41, 0.28, 0.14] };
+assert.deepEqual([higherPart(moderate)!.share.toFixed(2), higherPart(moderate)!.to], ["0.42", "Very High"]);
+assert.equal(higherPart({ rating: "Relatively Low", score: 30, people: [0.1, 0.89, 0.01, 0, 0] }), null, "1 in 100 is within the error");
+assert.equal(higherPart({ rating: "Relatively Low", score: 30, people: [0.1, 0.88, 0.02, 0, 0] })?.to, "Relatively Moderate");
+assert.equal(higherPart({ rating: "Relatively Low", score: 30 }), null);
+assert.deepEqual(higherPart({ rating: "No Rating", score: 0, people: [0, 0, 0, 0.05, 0] }), { share: 0.05, to: "Relatively High" });
+const flood = (x: PartRating) => pickActions({ place: { kind: "zip" }, hazards: { zcta: "1", nri: { riverine_flooding: x } }, water: [], waterMore: 0, waterScope: "zip", tri: [], superfund: [], mines: [], dataCenters: [], limits: {}, pfas: {}, notices: {} } as unknown as Parameters<typeof pickActions>[0]).some((a) => a.key === "act_flood");
+assert.deepEqual([flood(moderate), flood({ rating: "Relatively Low", score: 1, people: [0, 0.91, 0, 0.09, 0] }), flood({ rating: "Relatively High", score: 1 })], [true, false, true]);
+assert.equal(highShare(moderate).toFixed(2), "0.42");
+const part = (lang: Lang) => translate(lang, "climate_part", { p: "42%", rating: lang === "en" ? "Very High" : "muy alto" });
+assert.equal(part("en"), "About 42% of its people live where FEMA rates it higher, up to Very High.");
+assert.equal(part("es"), "Cerca del 42% de su gente vive donde el riesgo es más alto según FEMA, hasta muy alto.");
+console.log("ok a part of a ZIP code that FEMA rates higher is named in both languages");

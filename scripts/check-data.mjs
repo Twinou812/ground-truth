@@ -134,10 +134,18 @@ for (const [id, zip] of must.towns ?? []) {
 const zw = read("zcta-water.json")?.rows ?? [];
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);
+// FEMA's ratings go by where people live (pipeline-us/risk_by_people.py). By land, a suburb with a lot of desert got the desert's rating.
+if ((read("zcta-hazards.json")?.rows ?? []).some((r) => r.nri) && !read("zcta-hazards.json").meta?.ratings_by_people) problems.push(`${st}/zcta-hazards.json: FEMA's ratings are still by land: run pipeline-us/risk_by_people.py release/public/data ${st} --write`);
 for (const r of read("zcta-hazards.json")?.rows ?? []) {
   for (const k of ["heat_wave", "riverine_flooding", "coastal_flooding", "hurricane", "wildfire"]) {
     const rating = r.nri?.[k]?.rating;
     if (rating !== undefined && rating !== null && typeof rating !== "string") { problems.push(`${st}/zcta-hazards.json: ${r.zcta} ${k} rating isn't text`); break; }
+    // The rating shown is the middle one, and a higher part of the ZIP code is only named from these shares.
+    const people = r.nri?.[k]?.people;
+    if (!people) continue;
+    const at = ["Very Low", "Relatively Low", "Relatively Moderate", "Relatively High", "Very High"].indexOf(rating), sum = (xs) => xs.reduce((a, b) => a + b, 0);
+    if (people.length !== 5 || sum(people) > 1.03 || !sum(people.slice(at + 1)) || (at >= 0 && (sum(people.slice(at)) < sum(people) / 2 - 0.03 || sum(people.slice(0, at + 1)) < sum(people) / 2 - 0.03)))
+      problems.push(`${st}/zcta-hazards.json: ${r.zcta} ${k}: its people's shares don't fit its rating`);
   }
 }
 const fac = read("facilities.json");

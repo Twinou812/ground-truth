@@ -15,6 +15,7 @@ One build for all 56, made from the New Mexico scripts. It reads the national fi
 .venv/bin/python -I pipeline-us/neighbors.py              # systems of a neighbor state that serve homes across the line
 .venv/bin/python -I pipeline-us/line_zips.py NM release/public/data/NM --out 86515 --in 87328   # change a live state's files when a ZIP code moves (see places/zip_go.csv)
 .venv/bin/python -I pipeline-us/test_rules.py             # how often the rules for systems without a map are right, on systems that have one
+.venv/bin/python -I pipeline-us/risk_by_people.py release/public/data AR --write   # once a state's files are in the app: FEMA's ratings from where its people live (test_risk_by_people.py tests it)
 .venv/bin/python -I pipeline-us/by_people.py TX LA NM OK AZ   # ZIP areas whose county, point or outline doesn't fit where their people are; only a list
 ```
 

@@ -40,6 +40,9 @@ state can use (shapes in `src/lib/types.ts`):
 After a state's `water-systems.json` and `neighbors.json` are in `public/data/XX/`, or are made again, run `pipeline/older.py` for it (see
 `pipeline/README.md`): it adds the water violations from before the five years a report lists. The release check stops without it.
 
+After its `zcta-hazards.json` is there, or is made again, run `pipeline-us/risk_by_people.py public/data XX --write` for it, so FEMA's heat, flood and fire
+ratings come from where people live. `npm run build` stops for a live state without it.
+
 `oil-gas.json` can name counties the state keeps no records for in `meta.unknown_counties`; the report then says nothing there
 instead of "none". A ZIP code area that is mostly in such a county and reaches past its line can still have a row, for the wells
 on the other side.

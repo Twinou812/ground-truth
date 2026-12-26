@@ -140,3 +140,7 @@ Changes made to the published data files after they were built by the pipeline.
 
 ## 2026-12-26 (JOB80b): Dell City, Texas
 - 79837 moved from New Mexico's files to Texas's: most of its land is in New Mexico, but its mail and 352 of its 389 people are in Texas (2020 Census). Its report now names its own water system, City of Dell, and Texas's offices. New Mexico has no water system from across the line left, so its neighbors.json is gone.
+
+## 2026-12-26 (JOB93b): FEMA's ratings from where people live
+- Heat, floods, hurricanes and wildfire: a ZIP code area now has the middle rating of its people, not the rating of most of its land (pipeline-us/risk_by_people.py). It changed in 1,413 ZIP areas (TX 709, LA 186, NM 103, OK 178, AK 20, AZ 217). With fewer than 50 people it stays by land.
+- Floods and wildfire: the share of people under each rating is kept where some live under a higher one, and the report says so (1,696 ZIP areas for river flooding).

@@ -8,7 +8,8 @@ import { currentViolations, isPipeList, olderOpen, violationLines, type VioLine 
 import { hasWords, joinList, pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { stateInfo, stateName, tribalOverseer } from "@/lib/states";
-import type { OlderViolation, WaterSystem } from "@/lib/types";
+import { higherPart } from "@/lib/ratings";
+import type { OlderViolation, PartRating, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
@@ -565,6 +566,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     if (!r) return "—";
     return lang === "es" ? (NRI_ES[r.toLowerCase()] ?? r) : r;
   };
+  // "About 42% of its people live where FEMA rates it higher, up to Very High." Nothing where hardly anyone does.
+  const part = (x?: PartRating, key = "climate_part") => {
+    const h = higherPart(x);
+    return h ? ` ${t(key, { p: pct(h.share), rating: nri(h.to) })}` : "";
+  };
 
   const flaggedSystem = (s: WaterSystem) => needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid], report.notices[s.pwsid]);
   /** The most urgent reason a system has its mark, in one sentence, for its folded line. */
@@ -619,6 +625,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const nearbyTitle = t("sec_nearby", { list: joinList(lang, nearby.map((x) => t(`part_${x}`))) });
   const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length, dc: report.dataCenters.length };
   const secNearby = nearbyTitle.charAt(0).toUpperCase() + nearbyTitle.slice(1);
+  const folded = (x?: PartRating) => {
+    const h = higherPart(x);
+    return h && rated(x) ? t("sum_part", { rating: nri(x?.rating), high: nri(h.to) }) : nri(x?.rating);
+  };
   const secHome = t(hasCard("radon") ? "sec_home_radon" : "sec_home");
   const secClimate = t(fire ? "sec_climate_fire" : "sec_climate");
   const housingOk = !!report.hazards?.housing && housingShown(report.hazards.housing);
@@ -643,7 +653,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       : t(hasCard("radon") ? "sum_home_none_radon" : "sum_home_none"),
     safe: t("sum_safe"),
     climate: nri0
-      ? t(fire ? "sum_climate_fire" : "sum_climate", { heat: nri(nri0.heat_wave?.rating), flood: nri(nri0.riverine_flooding?.rating), fire: nri(nri0.wildfire?.rating) })
+      ? t(fire ? "sum_climate_fire" : "sum_climate", { heat: nri(nri0.heat_wave?.rating), flood: folded(nri0.riverine_flooding), fire: folded(nri0.wildfire) })
       : t("sum_none"),
     air: air ? t(air.from === "monitor" ? "sum_air_monitor" : "sum_air", { v: air.v.toFixed(1) }) : t("sum_none"),
     moving: t("sum_moving"),
@@ -1340,15 +1350,27 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {report.hazards?.nri ? (
           <ul className="list-disc pl-6 space-y-2">
             {rated(report.hazards.nri.heat_wave) && <li>{t("climate_heat", { rating: nri(report.hazards.nri.heat_wave?.rating) })}</li>}
-            {rated(report.hazards.nri.wildfire) && <li>{t("climate_wildfire", { rating: nri(report.hazards.nri.wildfire?.rating) })}</li>}
+            {rated(report.hazards.nri.wildfire) && <li>{t("climate_wildfire", { rating: nri(report.hazards.nri.wildfire?.rating) })}{part(report.hazards.nri.wildfire)}</li>}
             {rated(report.hazards.nri.riverine_flooding) && (
-              <li>{t("climate_flood", { rating: nri(report.hazards.nri.riverine_flooding?.rating) })}</li>
+              <li>
+                {t("climate_flood", { rating: nri(report.hazards.nri.riverine_flooding?.rating) })}
+                {part(report.hazards.nri.riverine_flooding)} {t("climate_flood_home")}{" "}
+                <a href="https://msc.fema.gov/portal/search" target="_blank" rel="noopener noreferrer" className="underline">
+                  {t("climate_flood_map")}
+                </a>
+                .
+              </li>
             )}
             {rated(report.hazards.nri.hurricane) && (
               <li>{t("climate_hurricane", { rating: nri(report.hazards.nri.hurricane?.rating) })}</li>
             )}
-            {rated(report.hazards.nri.coastal_flooding) && (
-              <li>{t("climate_coast", { rating: nri(report.hazards.nri.coastal_flooding?.rating) })}</li>
+            {rated(report.hazards.nri.coastal_flooding) ? (
+              <li>
+                {t("climate_coast", { rating: nri(report.hazards.nri.coastal_flooding?.rating) })}
+                {part(report.hazards.nri.coastal_flooding)}
+              </li>
+            ) : (
+              higherPart(report.hazards.nri.coastal_flooding) && <li>{part(report.hazards.nri.coastal_flooding, "climate_coast_part").trim()}</li>
             )}
           </ul>
         ) : null}
@@ -1366,7 +1388,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <span className="text-stone-700">{t("flood_claims_note")}</span>
           </p>
         )}
-        <p className="text-stone-700">{t("climate_note")}</p>
+        {Object.values(report.hazards?.nri ?? {}).some(rated) && (
+          <p className="text-stone-700">
+            {t(report.hazards?.nri_by_land ? "climate_note_land" : "climate_note_people")} {t("climate_note")}
+          </p>
+        )}
         {miss("fires") && didntLoad}
         {report.fires.length > 0 && (
           <>

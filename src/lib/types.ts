@@ -204,6 +204,14 @@ export interface ZctaLands {
 /** What a Census outline of tribal land is. A statistical area is for counting people, not a reservation boundary. */
 export type LandKind = "land" | "trust land" | "statistical area" | "native village area" | "home land";
 
+/** `people`: the share of the ZIP code's people under each of FEMA's five ratings, from Very Low to Very High. Only there when some live
+ * under a higher one than `rating`. */
+export interface PartRating {
+  rating: string;
+  score: number | null;
+  people?: number[];
+}
+
 export interface ZctaHazards {
   zcta: string;
   pm25?: { year: number; value: number }[];
@@ -211,11 +219,13 @@ export interface ZctaHazards {
   pm25_days_over_35?: { year: number; days: number }[];
   nri?: {
     heat_wave?: { rating: string; score: number | null };
-    wildfire?: { rating: string; score: number | null };
+    wildfire?: PartRating;
     hurricane?: { rating: string; score: number | null };
-    riverine_flooding?: { rating: string; score: number | null };
-    coastal_flooding?: { rating: string; score: number | null };
+    riverine_flooding?: PartRating;
+    coastal_flooding?: PartRating;
   };
+  /** Fewer than 50 people: the ratings are those of most of the land. */
+  nri_by_land?: boolean;
   housing?: {
     built_before_1950: number | null;
     built_before_1980: number | null;

@@ -2,6 +2,7 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { niceName } from "./names";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
+import { highShare } from "./ratings";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
 import { currentViolations, isEcoli, isGerms, isPipeList, olderOpen } from "./violations";
 
@@ -103,9 +104,9 @@ export function pickActions(r: Report): Action[] {
 
   const heat = r.hazards?.nri?.heat_wave?.rating?.toLowerCase() ?? "";
   if (NRI_HIGH.some((h) => heat.includes(h))) add({ key: "act_heat", card: "extreme-heat", priority: 6 });
-  const flood = [r.hazards?.nri?.riverine_flooding?.rating, r.hazards?.nri?.coastal_flooding?.rating]
-    .map((x) => x?.toLowerCase() ?? "")
-    .some((x) => NRI_HIGH.some((h) => x.includes(h)));
+  const flood = [r.hazards?.nri?.riverine_flooding, r.hazards?.nri?.coastal_flooding].some(
+    (x) => NRI_HIGH.some((h) => x?.rating?.toLowerCase().includes(h)) || highShare(x) >= 0.1,
+  );
   if (flood) add({ key: "act_flood", card: "flooding-and-mold", priority: 6 });
 
   // Anyone on public water can read their water system's yearly report.
