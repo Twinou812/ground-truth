@@ -280,6 +280,8 @@ export interface StateLocal {
   /** Cards no fixed part of the report opens; each goes at the end of its category's section. */
   extra_cards: { id: string; category: ScienceCard["category"] }[];
   studies: Study[];
+  /** Factories, cleanup sites and old uranium mines inside a ZIP code area but far from its middle, by their ids. */
+  in_zip?: Record<string, string[]>;
 }
 
 /** Places on a state's own map that aren't in any national list, like Oklahoma's mine waste piles (local-sites.json). */

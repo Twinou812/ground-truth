@@ -70,7 +70,7 @@ export interface Report {
   nowhere: NamedSystem[];
   /** The last day of the newest quarter this state's violation records cover (YYYY-MM-DD). */
   newestQuarter: string | null;
-  /** The closest old uranium mill site within 10 miles, whose cleanup is one reason wells are tested. */
+  /** The closest old uranium mill site within 10 miles, or in the ZIP code area, whose cleanup is one reason wells are tested. */
   nearestMill: { name: string; miles: number } | null;
   /** Layers that didn't load, so their sections say so instead of "none". */
   missing: string[];
@@ -97,12 +97,12 @@ export interface Report {
   well: WellCell | null;
   /** USGS arsenic model for the nearest cell that has it (may be a cell with no tests). */
   arsenicModelP: number | null;
+  /** Nearest first. For a ZIP code: in its area, or within 3 miles of its middle. For a pin: within 3 miles of it. */
   tri: (TriFacility & { miles: number })[];
   superfund: (Superfund & { miles: number })[];
   dataCenters: (DataCenter & { miles: number })[];
   hazards: ZctaHazards | null;
   mines: (UraniumMine & { miles: number })[];
-  minesMore: number;
   /** The state has a list of old uranium mines, so the report can speak of them even where none is near. */
   hasMines: boolean;
   /** Active oil and gas wells: in the ZIP area, or within a mile of a pin. Null when not known. */
@@ -171,10 +171,11 @@ export function nearestZcta(bundle: StateBundle, lat: number, lon: number) {
   return best;
 }
 
-function within<T extends { lat: number; lon: number }>(rows: T[], lat: number, lon: number, miles: number) {
+/** Rows within so many miles of a spot, nearest first, and any whose id is in `also` however far they are. */
+function within<T extends { lat: number; lon: number; id?: string | null }>(rows: T[], lat: number, lon: number, miles: number, also?: Set<string>) {
   return rows
     .map((r) => ({ ...r, miles: milesBetween(lat, lon, r.lat, r.lon) }))
-    .filter((r) => r.miles <= miles)
+    .filter((r) => r.miles <= miles || (!!r.id && !!also?.has(r.id)))
     .sort((a, b) => a.miles - b.miles);
 }
 
@@ -451,7 +452,11 @@ export function buildReport(
 
   const shown = toShow(water, look);
   const others = byName([...water.filter((w) => !shown.includes(w)).map((w) => w.system), ...slivers]);
-  const mines = within(bundle.mines ?? [], place.lat, place.lon, MILES_NEARBY);
+  // A ZIP code's distances start at its middle, so what stands inside a big one, far from there, comes from its own list.
+  const inZip = new Set(place.kind === "zip" && zcta ? (bundle.local?.in_zip?.[zcta.zcta] ?? []) : []);
+  const mines = within(bundle.mines ?? [], place.lat, place.lon, MILES_NEARBY, inZip)
+    // Mills first: each is one large site, and a long list of mines would push it out of view.
+    .sort((a, b) => Number(b.kind === "mill") - Number(a.kind === "mill") || a.miles - b.miles);
   const zipFires = new Set(zcta ? (bundle.fires?.byZip.find((r) => r.zcta === zcta.zcta)?.fires ?? []) : []);
   const fires = (bundle.fires?.fires ?? [])
     .filter((f) => (place.kind === "pin" ? nearFire(f, place.lat, place.lon, MILES_CLOSE) : zipFires.has(f.id)))
@@ -504,9 +509,8 @@ export function buildReport(
     notes,
     sites,
     facts,
-    mines: mines.slice(0, 8),
+    mines,
     hasMines: (bundle.mines ?? []).length > 0,
-    minesMore: Math.max(0, mines.length - 8),
     oilGas,
     fires,
     lands: place.kind === "pin" && opts.landShapes ? (pinLand ? [{ name: pinLand, kind: kindOf(pinLand) }] : []) : withoutRepeats(zipLands.filter((l) => l.share >= 0.02).map((l) => ({ name: l.name, kind: l.kind ?? "land" }))),
@@ -522,7 +526,7 @@ export function buildReport(
     water: shown,
     waterMore: others.length,
     waterOthers: others,
-    nearestMill: within((bundle.mines ?? []).filter((m) => m.kind === "mill" && m.name), place.lat, place.lon, MILES_DATA_CENTERS).map((m) => ({ name: m.name!, miles: m.miles }))[0] ?? null,
+    nearestMill: within((bundle.mines ?? []).filter((m) => m.kind === "mill" && m.name), place.lat, place.lon, MILES_DATA_CENTERS, inZip).map((m) => ({ name: m.name!, miles: m.miles }))[0] ?? null,
     ...(bundle.missing?.includes("water") ? { unplaced: [], nowhere: [] } : noZip(bundle, zcta)),
     newestQuarter,
     missing: bundle.missing ?? [],
@@ -559,14 +563,14 @@ export function buildReport(
         .pop() ?? null,
     well,
     arsenicModelP: model,
-    tri: within(bundle.tri, place.lat, place.lon, MILES_NEARBY).slice(0, 6),
+    tri: within(bundle.tri, place.lat, place.lon, MILES_NEARBY, inZip),
     studies: (bundle.studies ?? []).filter(
       (s) =>
         s.places.some((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon) && milesBetween(place.lat, place.lon, p.lat, p.lon) <= (p.radius_miles ?? 0)) ||
         (!!zcta && Array.isArray(s.also_zips) && s.also_zips.includes(zcta.zcta)),
     ),
-    superfund: within(bundle.superfund, place.lat, place.lon, MILES_NEARBY),
-    dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS).slice(0, 6),
+    superfund: within(bundle.superfund, place.lat, place.lon, MILES_NEARBY, inZip),
+    dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS),
     hazards: zcta ? (bundle.hazards.find((h) => h.zcta === zcta.zcta) ?? null) : null,
   };
 }

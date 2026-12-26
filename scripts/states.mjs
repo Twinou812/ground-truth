@@ -77,6 +77,46 @@ const both = (o, where) => {
 };
 rmSync(at("public/data/local/"), { recursive: true, force: true });
 mkdirSync(at("public/data/local/"), { recursive: true });
+/** Is this spot inside the shape? On a flat map, which is fine for a ZIP code area. */
+const holds = (rings, x, y) => {
+  let inside = false;
+  for (const r of rings) for (let i = 1; i < r.length; i++) {
+    const [a, b] = r[i - 1], [c, e] = r[i];
+    if (b > y !== e > y && x < ((c - a) * (y - b)) / (e - b) + a) inside = !inside;
+  }
+  return inside;
+};
+/** Miles between two spots, as in src/lib/lookup.ts. */
+const milesApart = (a, b, c, d) => {
+  const r = Math.PI / 180;
+  const h = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2;
+  return 3958.8 * 2 * Math.asin(Math.sqrt(h));
+};
+/**
+ * Factories, cleanup sites and old uranium mines that stand inside a ZIP code area but far from its middle. A report counts
+ * from the middle, so without this list a big ZIP code would read "0" with a site inside it. { zcta: [ids] }, only from 2 miles on.
+ */
+function farInZip(d) {
+  const sites = maybe(`public/data/${d}/facilities.json`, null);
+  const shapes = maybe(`public/data/${d}/zcta-shapes.json`, null);
+  const zips = maybe(`public/data/${d}/zcta.json`, null)?.rows;
+  if (!sites || !shapes || !zips) return {};
+  const middle = new Map(zips.map((z) => [String(z.zcta), z]));
+  const fc = shapes.type === "Topology" ? Object.values(shapes.objects).flatMap((o) => feature(shapes, o).features ?? []) : (shapes.features ?? []);
+  const areas = fc.filter((f) => f.geometry && middle.has(String(f.properties?.zcta))).map((f) => {
+    const rings = f.geometry.type === "MultiPolygon" ? f.geometry.coordinates.flat() : f.geometry.coordinates;
+    const xs = rings.flatMap((r) => r.map((p) => p[0])), ys = rings.flatMap((r) => r.map((p) => p[1]));
+    const [w, e, s, n] = [xs, ys].flatMap((v) => [v.reduce((a, b) => Math.min(a, b)), v.reduce((a, b) => Math.max(a, b))]);
+    return { zip: String(f.properties.zcta), rings, w, e, s, n };
+  });
+  const out = {};
+  for (const x of [...(sites.tri ?? []), ...(sites.superfund ?? []), ...(sites.uranium_mines ?? [])]) {
+    if (!x.id || !Number.isFinite(x.lat) || !Number.isFinite(x.lon)) continue;
+    const area = areas.find((a) => x.lon >= a.w && x.lon <= a.e && x.lat >= a.s && x.lat <= a.n && holds(a.rings, x.lon, x.lat));
+    if (area && milesApart(middle.get(area.zip).lat, middle.get(area.zip).lon, x.lat, x.lon) > 2) (out[area.zip] ??= []).push(x.id);
+  }
+  return out;
+}
 const shared = maybe("content/studies.json", { rows: [] }).rows;
 const baseCards = new Set(readdirSync(at("public/data/cards/")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
 for (const d of offered) {
@@ -109,7 +149,7 @@ for (const d of offered) {
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: farInZip(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

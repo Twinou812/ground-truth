@@ -147,6 +147,23 @@ const radTerms = (vs: { contaminant: string }[]) =>
 /** "_0", "_1" or "": which wording fits a count. */
 const count = (x: number) => (x === 0 ? "_0" : x === 1 ? "_1" : "");
 
+/** A list of places: six in view, and the rest folded under one line that says how many. */
+function Nearest({ children }: { children: React.ReactNode[] }) {
+  const { t } = useLang();
+  const ul = (rows: React.ReactNode[]) => <ul className="list-disc pl-6 space-y-2">{rows}</ul>;
+  return (
+    <>
+      {ul(children.slice(0, 6))}
+      {children.length > 6 && (
+        <details data-section>
+          <summary className="min-h-12 cursor-pointer font-semibold">{t("nearby_more", { n: children.length - 6 })}</summary>
+          <div className="pt-2">{ul(children.slice(6))}</div>
+        </details>
+      )}
+    </>
+  );
+}
+
 function Section({
   id,
   title,
@@ -463,9 +480,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const didntLoad = <p className="font-semibold text-red-800">{t("layer_failed")}</p>;
   // ZIP lookups measure from the middle of the ZIP area; say so.
   const fromWhere = report.place.kind === "zip" ? t("from_zip_middle") : "";
+  const where = t(report.place.kind === "zip" ? "nearby_where_zip" : "nearby_where_pin", { mi: MILES_NEARBY });
   const level = leadActionLevel();
   // "Osage County", and in the middle of a Spanish sentence "condado de Osage".
-  const outsideOf = (county: string) => (lang === "es" ? t("county", { county }).replace(/^Condado/, "condado") : t("county", { county }));
+  const inText = (county: string) => (lang === "es" ? t("county", { county }).replace(/^Condado/, "condado") : t("county", { county }));
   const noZipData = report.place.kind === "pin" && !report.zcta;
   const nri = (r?: string) => {
     if (!r) return "—";
@@ -520,7 +538,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The heading names what this state has: every state has factories, cleanup sites and data centers; some have more.
   const nearby = ["factories", "cleanup", ...(report.hasMines ? ["uranium"] : []), ...(hasLayer("oilgas") ? ["oilgas"] : []), "dc"];
   const nearbyTitle = t("sec_nearby", { list: joinList(lang, nearby.map((x) => t(`part_${x}`))) });
-  const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length + report.minesMore, dc: report.dataCenters.length };
+  const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length, dc: report.dataCenters.length };
   const secNearby = nearbyTitle.charAt(0).toUpperCase() + nearbyTitle.slice(1);
   const secHome = t(hasCard("radon") ? "sec_home_radon" : "sec_home");
   const secClimate = t(fire ? "sec_climate_fire" : "sec_climate");
@@ -685,7 +703,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   : report.waterScope === "zip_near"
                   ? t("water_intro_near", { zip: report.zcta?.zcta ?? "" })
                   : report.waterScope === "county"
-                    ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : "water_intro_county", { county: report.countyName ?? "" })
+                    ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : "water_intro_county", { county: inText(report.countyName ?? "") })
                     : t("water_intro_zip")}
             </p>
             <ul className="space-y-5">
@@ -704,7 +722,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 if (wi === firstLead) cards.add("lead");
                 const sysAct = flaggedSystem(s);
                 const shareLine =
-                  how === "overlap" && typeof share === "number" ? t("water_share", { share: share < 0.01 ? "<1%" : pct(share) }) : null;
+                  how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t("water_share", { share: pct(share) }) : null;
                 const leadResult = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
                     <p>
@@ -1039,12 +1057,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {fromWhere && <p className="text-stone-700">{fromWhere}</p>}
         {miss("facilities") && didntLoad}
         {!miss("facilities") && report.tri.length === 0 && report.superfund.length === 0 ? (
-          <p>{t("nearby_none", { mi: MILES_NEARBY })}</p>
+          <p>{t("nearby_none", { where })}</p>
         ) : null}
         {report.tri.length > 0 && (
           <>
-            <p className="font-semibold">{t("nearby_tri", { mi: MILES_NEARBY })}</p>
-            <ul className="list-disc pl-6 space-y-2">
+            <p className="font-semibold">{t("nearby_tri", { where })}</p>
+            <Nearest>
               {report.tri.map((f) => (
                 <li key={f.id}>
                   {f.total_onsite_lbs > 0
@@ -1055,15 +1073,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   )}
                 </li>
               ))}
-            </ul>
+            </Nearest>
             <p className="text-stone-700">{t("nearby_tri_note")}</p>
             <CardDisclosure id="toxic-release-facilities" />
           </>
         )}
         {report.superfund.length > 0 && (
           <>
-            <p className="font-semibold">{t("nearby_superfund", { mi: MILES_NEARBY })}</p>
-            <ul className="list-disc pl-6 space-y-2">
+            <p className="font-semibold">{t("nearby_superfund", { where })}</p>
+            <Nearest>
               {report.superfund.map((s) => (
                 <li key={s.id}>
                   {s.url && /^https:\/\//i.test(s.url) ? (
@@ -1077,14 +1095,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   , {t("miles_away", { miles: s.miles.toFixed(1) })}
                 </li>
               ))}
-            </ul>
+            </Nearest>
             <CardDisclosure id="superfund-sites" />
           </>
         )}
         {report.mines.length > 0 && (
           <>
-            <p className="font-semibold">{t("mines_intro", { mi: MILES_NEARBY })}</p>
-            <ul className="list-disc pl-6 space-y-2">
+            <p className="font-semibold">{t("mines_intro", { where })}</p>
+            <Nearest>
               {report.mines.map((m) => (
                 <li key={`${m.kind}-${m.id}-${m.lat}`}>
                   {[
@@ -1096,8 +1114,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     .join(", ")}
                 </li>
               ))}
-            </ul>
-            {report.minesMore > 0 && <p className="text-stone-700">{t("mines_more", { n: report.minesMore })}</p>}
+            </Nearest>
             <p className="text-stone-700">{t("mines_note")}{report.studies.some((s) => s.id.startsWith("epa-soil-")) && <> {t("mines_soil")}</>}</p>
             <CardDisclosure id="uranium" />
           </>
@@ -1105,20 +1122,20 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {miss("oilgas") && didntLoad}
         {report.oilGas && (
           <p>
-            {t(`oilgas_${report.oilGas.outside ? "part" : report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE, county: outsideOf(report.oilGas.outside ?? "") })}{" "}
+            {t(`oilgas_${report.oilGas.outside ? "part" : report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE, county: inText(report.oilGas.outside ?? "") })}{" "}
             <span className="text-stone-700">{t("oilgas_note")}</span>
           </p>
         )}
         {report.dataCenters.length > 0 ? (
           <>
             <p className="font-semibold">{t("nearby_dc", { mi: MILES_DATA_CENTERS })}</p>
-            <ul className="list-disc pl-6 space-y-2">
+            <Nearest>
               {report.dataCenters.map((d) => (
                 <li key={d.osm_id}>
                   {d.name || d.operator || "—"}, {t("miles_away", { miles: d.miles.toFixed(1) })}
                 </li>
               ))}
-            </ul>
+            </Nearest>
           </>
         ) : miss("facilities") ? null : (
           <p>{t("nearby_dc_none", { mi: MILES_DATA_CENTERS })}</p>

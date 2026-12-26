@@ -1,7 +1,7 @@
 // Picks the three most useful things a person can do, from the facts in a report.
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { niceName } from "./names";
-import { leadActionLevel, MIN_HOUSING_UNITS, type Report } from "./lookup";
+import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
 import { currentViolations, isEcoli, isGerms, isPipeList } from "./violations";
 
@@ -76,8 +76,9 @@ export function pickActions(r: Report): Action[] {
     add({ key: "act_default_well", card: "coliform-and-e-coli", priority: 6 });
   }
 
-  // An old uranium mine or mill within a mile.
+  // An old uranium mine or mill within a mile, or, for a ZIP code, anywhere in its area.
   if (r.mines?.some((m) => m.miles <= 1)) add({ key: "act_uranium_mine", card: "uranium", priority: 4 });
+  else if (r.place.kind === "zip" && r.mines?.length) add({ key: "act_uranium_zip", card: "uranium", priority: 5 });
 
   // Radon: only a test tells, so testing the home is good advice in every state that has a radon card, after anything found here.
   if (r.local?.cards.includes("radon")) add({ key: "act_radon", card: "radon", priority: 8 });
@@ -90,7 +91,7 @@ export function pickActions(r: Report): Action[] {
   if (pre80 !== null && pre80 >= 0.3) add({ key: "act_lead_paint", card: "lead-paint-old-homes", priority: 4 });
 
   // Facilities that report only off-site transfers (0 lb released on site) don't trigger this.
-  if (r.tri.some((f) => (f.total_onsite_lbs ?? 0) > 0)) add({ key: "act_tri", card: "toxic-release-facilities", priority: 5 });
+  if (r.tri.some((f) => f.miles <= MILES_NEARBY && (f.total_onsite_lbs ?? 0) > 0)) add({ key: "act_tri", card: "toxic-release-facilities", priority: 5 });
 
   const latestPm = r.hazards?.pm25?.slice().sort((a, b) => b.year - a.year)[0];
   if (latestPm && latestPm.value > 9) add({ key: "act_pm", card: "fine-particles-pm25", priority: 5 });
