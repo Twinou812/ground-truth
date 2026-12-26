@@ -111,3 +111,8 @@ Changes made to the published data files after they were built by the pipeline.
 
 ## 2026-12-26 (JOB57): Alaska's mines stand where they are
 - EPA's release file has 4 of Alaska's sites at an office or another wrong place. They now stand where a public permit, cleanup record or notice shows them (pipeline-us/places/facility_points.csv): Greens Creek mine, Kensington gold mine, Pogo mine, Usibelli coal mine. Kensington had been 1.9 miles from the middle of Juneau's ZIP code 99801 and is about 45 miles from Juneau.
+
+## 2026-12-26 (JOB58): two sites stand where they are
+- Kenai refinery, Alaska: EPA's release file has it by an address in Kenai. It stands in Nikiski, by the state's contaminated sites record (site report 312).
+- Big Lake gas plant, Texas: EPA's release file has it near Corpus Christi. It is in Reagan County, West Texas, by EPA's greenhouse gas list (facility 1013904). Only this site's point changed in Texas's facilities.json.
+- Both are in pipeline-us/places/facility_points.csv.
