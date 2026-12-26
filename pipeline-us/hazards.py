@@ -3,13 +3,14 @@
 Fine particles: CDC's estimates cover only the lower 48 states and DC. Home age: the Census survey file has no ZIP areas for the smaller island territories.
 Where a source leaves the state out, the field is empty and the summary says so; nothing is filled in."""
 import pandas as pd, geopandas as gpd
+from by_people import home_part
 from common import *
 
 NRI_HAZ = {"heat_wave": "HWAV", "riverine_flooding": "IFLD", "coastal_flooding": "CFLD", "hurricane": "HRCN", "wildfire": "WFIR"}
 
 
 def main():
-    zc = gpd.read_file(WORK / "zcta_st.gpkg")
+    zc = home_part(gpd.read_file(WORK / "zcta_st.gpkg"), homes())
     zc["zarea"] = zc.area
     tr_p, tr_row = raw("cb_2024_us_tract_500k")
     pm_p, pm_row = raw_or_none(f"pm25_tract_annual_{ST}_")

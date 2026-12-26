@@ -104,3 +104,7 @@ Changes made to the published data files after they were built by the pipeline.
 ## 2026-12-26 (JOB44): Alaska added
 - Built by pipeline-us/ and pipeline-akaz/, not by hand. 408 community water systems, 3 of them told by county because nothing ties them to a ZIP code.
 - 44 systems with an open boil water or do-not-drink notice on the state's list on December 26, 2026.
+
+## 2026-12-26 (JOB49): Alaska's ZIP codes stand where their people live
+- 4 ZIP codes have another county and 93 another point (pipeline-us/by_people.py). 99503, midtown Anchorage, and 99701, downtown Fairbanks, also hold empty land far away: hazards, fires and water shares there go by the part where people live.
+- Three small water systems are tied to where they are and not to their office: Port Protection, the Chitina housing and Victory Bible Camp.

@@ -15,6 +15,7 @@ One build for all 56, made from the New Mexico scripts. It reads the national fi
 .venv/bin/python -I pipeline-us/neighbors.py              # systems of a neighbor state that serve homes across the line
 .venv/bin/python -I pipeline-us/line_zips.py NM release/public/data/NM --out 86515 --in 87328   # change a live state's files when a ZIP code moves (see places/zip_go.csv)
 .venv/bin/python -I pipeline-us/test_rules.py             # how often the rules for systems without a map are right, on systems that have one
+.venv/bin/python -I pipeline-us/by_people.py TX LA NM OK AZ   # ZIP areas whose county, point or outline doesn't fit where their people are; only a list
 ```
 
 ## What a state's own work adds
@@ -35,6 +36,7 @@ Then run build.py and check.py for that state again. Nothing needs downloading.
 - An outline EPA drew from a computer model that lies more than 8 km from every county in EPA's record isn't used, and neither is one a state or utility drew more than 25 km away. The ZIP codes a system gave EPA in its PFAS testing decide where there are any, and a state's or utility's map at the one town EPA's record names stays. Systems that serve 0 people are only listed. Every one is in `us-results/far-maps.csv`.
 - A system EPA's map leaves out goes, in this order, to: the ZIP codes it gave EPA in its PFAS testing; the town in its name; the town in EPA's record, when it is small or all in one ZIP area; its county, when that is all one ZIP area; in Puerto Rico, the barrio of its name. The rest are named in their county.
 - Alaska, Hawaii and the islands use their own equal-area projection. The 180th meridian is handled (`one_side`).
+- A ZIP area's county is the one most of its people live in, its point moves to a town when the people are at least 3 miles closer to it, and where most of the land is 25 miles or more from them and in another county, hazards, fires and water shares go by the rest (`by_people.py`). No outline is ever cut: a far piece can be a village. The files of Texas, Louisiana, New Mexico and Oklahoma still go by land.
 - Connecticut keeps its eight counties. The Census Bureau's planning regions replaced them in 2022, but EPA and older tables still use them.
 - Towns and townships that aren't Census places are in the town list where most people live in them (`TOWNSHIPS`).
 - Data centers come from one question to OpenStreetMap's query service, not a file per state.

@@ -104,6 +104,13 @@ def write_json(name, obj):
     return p
 
 
+def homes():
+    """{ZIP area: the part most of its people live in}, for the few whose land is mostly far away (by_people.py). What is weighed by land goes by that part."""
+    import geopandas as gpd
+    p = WORK / "zcta_home.gpkg"
+    return dict(zip((g := gpd.read_file(p)).zcta, g.geometry)) if p.exists() else {}
+
+
 def geojson_fc(gdf, meta_obj, precision=5):
     import shapely
     g = gdf.copy()

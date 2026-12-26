@@ -9,6 +9,9 @@ from states import BY_FIPS
 
 KIND = {"25": "city", "43": "town", "47": "village", "57": "community", "21": "borough", "62": "urban area", "55": "community"}
 TAIL = re.compile(r" (city and borough|city|town|village|CDP|borough|municipality|zona urbana|comunidad|unified government|metropolitan government|metro government|consolidated government|urban county|corporation)( \(balance\))?$")
+# The live files of these were made by land, so they are built again by land. Not the same list as zip_state.py's HELD: Alaska and Arizona join the app
+# too, but made by people, and by land 99503 (Anchorage) would go back to the Bethel area.
+BY_LAND = {*LIVE, "OK"}
 LIKE_CITY = {"city", "city and borough", "municipality"}
 
 
@@ -24,6 +27,19 @@ def zctas():
     zc = z[z.intersects(st)][["GEOID20", "geometry"]].rename(columns={"GEOID20": "zcta"})
     if zc.empty:
         raise SystemExit(f"{ST}: the Census ZIP area file has none in this state, so there is nothing to build on")
+    gz = zread(gz_p, gz_p.name.replace(".zip", ".txt"), sep="|", dtype={"GEOID": str})
+    gz.columns = gz.columns.str.strip()
+    gz = gz.set_index("GEOID")
+    # The county and the point can follow the people, and what is weighed by land can leave out empty land far from them (by_people.py). Outlines stay whole.
+    homes, ppl_county, ppl_point, said = {}, {}, {}, []
+    if ST not in BY_LAND:
+        import by_people
+        zc = zc.reset_index(drop=True)
+        zc["geometry"] = zc.make_valid()
+        known = [q for q in zc.zcta if q in gz.index]
+        spots = gpd.GeoSeries(gpd.points_from_xy(gz.INTPTLONG[known], gz.INTPTLAT[known]), crs=WGS84).to_crs(ALBERS)
+        homes, ppl_county, ppl_point, said = by_people.settle(zc, cty, *by_people.sources(zc, cty, ALBERS), dict(zip(known, spots)))
+        ppl_point = dict(zip(ppl_point, gpd.GeoSeries(list(ppl_point.values()), crs=ALBERS).to_crs(WGS84))) if ppl_point else {}
     ov = gpd.overlay(zc, cty[["GEOID", "NAME", "STATEFP", "geometry"]], how="intersection", keep_geom_type=True)
     ov["a"] = ov.area
     # A ZIP area at a state line can go to the state its mail goes to, though most of its land is in the other (zip_state.py). The live states' own builds go by land.
@@ -52,30 +68,44 @@ def zctas():
         nb.to_file(WORK / "zcta_next.gpkg")
     zc = zc[zc.zcta.isin(keep)].copy()
     zc.to_file(WORK / "zcta_st.gpkg")
+    if (WORK / "zcta_home.gpkg").exists():
+        (WORK / "zcta_home.gpkg").unlink()
+    homes = {q: g for q, g in homes.items() if q in keep}
+    if homes:
+        gpd.GeoDataFrame({"zcta": list(homes)}, geometry=list(homes.values()), crs=zc.crs).to_file(WORK / "zcta_home.gpkg")
 
-    gz = zread(gz_p, gz_p.name.replace(".zip", ".txt"), sep="|", dtype={"GEOID": str})
-    gz.columns = gz.columns.str.strip()
-    gz = gz.set_index("GEOID")
     ins = one_side(zc.to_crs(WGS84)).set_index("zcta").geometry
     moved, rows = [], []
     for q in sorted(zc.zcta):
         g = gz.loc[q] if q in gz.index else None
         b = best.loc[q]
+        if q in ppl_county and q not in moved_to and ppl_county[q][:2] == ST_FIPS:
+            b = cty.set_index("GEOID", drop=False).loc[ppl_county[q]]
         rows.append({"zcta": q, "lat": r(g.INTPTLAT, 5) if g is not None else None, "lon": r(g.INTPTLONG, 5) if g is not None else None,
                      "county_fips": b.GEOID, "county": b.NAME, "land_sq_mi": r(g.ALAND_SQMI, 2) if g is not None else None})
         pt = shapely.Point(rows[-1]["lon"], rows[-1]["lat"]) if g is not None else None
         if q in moved_to:                        # the Census point is on the empty side
             rows[-1].update(lat=moved_to[q]["lat"], lon=moved_to[q]["lon"])
+        elif q in ppl_point and ins[q].contains(ppl_point[q]):
+            rows[-1].update(lat=r(ppl_point[q].y, 5), lon=r(ppl_point[q].x, 5))
         elif pt is None or not ins[q].contains(pt):
             i = ins[q].representative_point()
             moved.append(q)
             rows[-1].update(lat=r(i.y, 5), lon=r(i.x, 5))
     print(f"  {len(rows)} ZIP areas; {len(moved)} whose Census point is missing or outside the outline, so a point inside is used: {moved[:20]}")
+    mine = {x["zcta"] for x in rows}
+    said = [x for x in said if x["zcta"] in mine and x["zcta"] not in moved_to]
+    if said:
+        print(f"  {len(said)} ZIP areas whose people aren't where most of their land is:")
+        by_people.tell(said)
+    lst = lambda f: ", ".join(sorted(x["zcta"] for x in said if f(x))) or "none"
     m = meta(f"{ST_NAME} ZIP code areas (ZCTAs)",
              [source_entry(gz_row, "Census 2026 Gazetteer, ZCTA national file"), source_entry(zc_row, "Census 2020 cartographic boundary ZCTAs (500k)"),
               source_entry(co_row, "Census 2024 cartographic boundary counties (500k)")],
              ["A ZCTA is the Census Bureau's area approximation of a USPS ZIP code; some ZIPs (PO boxes, single buildings) have no ZCTA.",
               f"Included: ZCTAs whose largest overlap (equal-area) is with a county in {ST_NAME}; county = that largest-overlap county." + (f" Not by land but by where their mail goes and their people live (pipeline-us/zip_state.py): {', '.join(sorted(q for q in moved_to if q in keep)) or 'none here'}." if moved_to else ""),
+              *([f"By people, not land, as the Census survey's counts by town and tract place them (pipeline-us/by_people.py): the county of {lst(lambda x: x.get('county') != x.get('county_by_land'))}; the point of {lst(lambda x: 'miles' in x)}. "
+                 f"Most of the land of {lst(lambda x: 'far_land' in x)} is {by_people.FAR} miles or more from most of the people. It is in the outline, but hazards, fires and the share a water system covers go by the rest."] if said else []),
               *(["Connecticut's eight counties are used, not the planning regions that replaced them in Census files in 2022."] if ST == "CT" else []),
               f"lat/lon is the Census internal point (INTPTLAT/INTPTLONG), not a centroid of homes; where that point is missing or falls outside the outline ({', '.join(moved) or 'none'}), a point inside it is used.",
               f"{len(dropped)} ZCTAs touch {ST_NAME} but lie mostly in another state and are excluded: {', '.join(dropped)}"], count=len(rows))

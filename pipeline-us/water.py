@@ -8,6 +8,7 @@ Systems EPA's service map leaves out are tied to ZIP areas by the state's table 
 from collections import defaultdict
 import pandas as pd, geopandas as gpd
 import by_town
+from by_people import shares
 from common import *
 
 TODAY = pd.Timestamp(BUILT)
@@ -216,7 +217,7 @@ def main():
     ov = gpd.overlay(zc, ba, how="intersection", keep_geom_type=True)
     ba["sarea"] = ba.area
     ov = ov.join(ba.groupby("PWSID").sarea.sum(), on="PWSID")
-    ov["share"] = ov.area / ov.zarea
+    ov["share"] = shares(ov, homes())
     ov["sys_share"] = ov.area / ov.sarea
     ov = ov[(ov.share >= 0.005) | (ov.sys_share >= 0.05)]   # drop slivers relative to both shapes
     if ST in ("TX", "LA"):            # live there: a system in the hand-made tribal table goes by the table, with the tribe's name, even where EPA has since drawn a map

@@ -268,7 +268,8 @@ def fires():
                     both_ = f"{p_['name']} (started {p_['day']}, {p_['poly_GISAcres']:,.0f} acres) and {q_['name']} (started {q_['day']}, {q_['poly_GISAcres']:,.0f} acres)"
                     two = SEPARATE_FIRES.get((yr, p_["name"], q_["name"])) == (p_["day"], q_["day"])
                     print(f"  fires: {'two fires, both kept:' if two else 'CHECK'} {both_} overlap by {part_in:.0%} of the smaller one")
-    zc = gpd.read_file(WORK / "zcta_st.gpkg")[["zcta", "geometry"]]
+    from by_people import home_part
+    zc = home_part(gpd.read_file(WORK / "zcta_st.gpkg")[["zcta", "geometry"]], homes())
     zc["zarea"] = zc.area
     ov = gpd.overlay(zc, g[["id", "geometry"]], how="intersection", keep_geom_type=True)
     ov["acres"], ov["share"] = ov.area / 4046.8564, ov.area / ov.zarea
