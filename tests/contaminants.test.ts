@@ -11,6 +11,7 @@ import type { WaterSystem } from "../src/lib/types";
 import { allCards, allCardsEs } from "../src/lib/cards-server";
 import { niceName } from "../src/lib/names";
 import { plainWords } from "../src/lib/violations";
+import { violationLines } from "../src/lib/violations";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
 assert.equal(contaminantName("Arsenic", "es"), "arsénico");
@@ -119,3 +120,9 @@ for (const [cards, lang] of [[allCards(), "en"], [allCardsEs(), "es"]] as const)
 const smell = allCards().find((c) => c.id === "sulfate-and-sulfur-smell")!;
 assert.ok(smell.what_you_can_do[0].always && smell.pick?.length === STATES.length);
 console.log("ok a card's page shows no state's own steps or numbers before one is picked");
+
+// Names from pipeline/rule500.py: each has a Spanish one, and the rule with no name of its own reads as a rule that was broken, not as a limit.
+for (const c of ["PFOA (a forever chemical)", "PFOS (a forever chemical)", "1,4-Dioxane", "MTBE (a gasoline additive)", "Chloride", "Iron", "Manganese", "Zinc", "Odor", "Color", "Dichloroethylene, total", "o-Xylene", "Turbidity"]) assert.ok(hasSpanish(c), c);
+assert.equal(violationFor("Treatment rule (EPA's record doesn't say which)", "es"), "de la norma de tratamiento (el registro de la EPA no dice cuál)");
+assert.equal(violationLines([{ contaminant: "Treatment rule (EPA's record doesn't say which)", begin: "2025-04-01", end: "2025-04-30", returned_to_compliance: true, status: "Archived" }], "2026-06-30")[0].limit, false);
+console.log("ok names for limits that a state set itself");

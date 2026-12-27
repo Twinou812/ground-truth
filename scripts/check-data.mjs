@@ -116,6 +116,7 @@ for (const r of read("water-systems.json")?.rows ?? []) {
 for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "systems"]]) {
   const j = read(f);
   if (!j) continue;
+  if (!j.meta?.rule500) problems.push(`${st}/${f}: the violations that EPA's download leaves out aren't in: run pipeline/rule500.py release/public/data ${st} --write, after older.py`);
   if (!j.meta?.older) problems.push(`${st}/${f}: no older violations: run pipeline/older.py release/public/data ${st}`);
   const odd = (j[rows] ?? []).filter((r) => [...(r.older?.open ?? []), ...(r.older?.past ?? [])].some((v) => typeof v.contaminant !== "string" || !(v.n > 0) || (v.from && !/^(19[789]|20)\d+-\d\d-\d\d$/.test(v.from))));
   if (odd.length) problems.push(`${st}/${f}: ${odd.length} systems with an older violation that has no name, no count or an odd date (${odd.slice(0, 3).map((r) => r.pwsid).join(", ")})`);

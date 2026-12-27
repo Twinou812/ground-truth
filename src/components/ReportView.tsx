@@ -450,6 +450,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
           </ul>
           {flagged.some((x) => olderOpen(x).length > 0) && <p className="text-stone-700">{t("older_open_note")}</p>}
           <ViolationNotes lines={flagged.flatMap((x) => shownLines(lines(x), 3))} newest={newest} />
+          {flagged.some((x) => x.envirofacts) && <p className="text-stone-700">{t("vio_envirofacts_some")}</p>}
           <PlainNotes names={flagged.flatMap((x) => [...shownLines(lines(x), 3), ...olderOpen(x)].map((l) => l.contaminant))} />
         </>
       )}
@@ -563,6 +564,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         : null;
   const since = winStart ? monthYear(winStart, lang) : null;
   const qEnd = typeof wMeta?.quarters_end === "string" ? (wMeta.quarters_end as string) : null;
+  const readOn = (wMeta?.rule500 as { read?: string } | undefined)?.read ?? null;
   const title = report.place.kind === "zip" ? t("report_for_zip", { zip: report.place.zip ?? "" }) : t("report_for_pin");
   // The tab title never names the place: browsers sync titles into history.
   useDocTitle(`${t("doc_title_report")} · Ground Truth`);
@@ -1042,6 +1044,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {(staff > 0 || open.some((v) => isStaffing(v.contaminant))) && <p>{t("staff_note")}</p>}
                     <PlainNotes names={[...shownLines(lines, 6), ...open].map((l) => l.contaminant)} />
                     {since && <OlderLine list={past} since={since} />}
+                    {!!s.envirofacts && (
+                      <p className="text-stone-700">{t(s.envirofacts === 1 ? "vio_envirofacts_one" : "vio_envirofacts", { n: n(s.envirofacts), date: fullDate(readOn, lang) })}</p>
+                    )}
                     {past.length > 0 && !shownLines(lines, 6).some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
                     {radTerms([...s.violations_5y, ...past]).length > 0 && (
                       <>

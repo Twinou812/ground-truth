@@ -36,6 +36,11 @@ const ES: Record<string, string> = {
   "carbon, total": "carbono orgánico total", turbidity: "turbidez", "copper, free": "cobre", "lead summary": "plomo", "copper summary": "cobre",
   bromate: "bromato", chlorite: "clorito", chloramine: "cloramina", chlorine: "cloro", "chlorine dioxide": "dióxido de cloro",
   "gross beta particle activity": "radiactividad beta total", "combined radium (-226 & -228)": "radio-226 y radio-228 (radiactivos)", "radium-226": "radio-226", "radium-228": "radio-228",
+  // Names from pipeline/rule500.py: limits and rules that EPA files as outside its national ones.
+  "pfoa (a forever chemical)": "PFOA (un «químico eterno»)", "pfos (a forever chemical)": "PFOS (un «químico eterno»)", "1,4-dioxane": "1,4-dioxano",
+  "treatment rule (epa's record doesn't say which)": "norma de tratamiento (el registro de la EPA no dice cuál)", "mtbe (a gasoline additive)": "MTBE (un aditivo de la gasolina)",
+  chloride: "cloruro", iron: "hierro", manganese: "manganeso", zinc: "zinc", aluminum: "aluminio", odor: "olor", color: "color", chloromethane: "clorometano", bromomethane: "bromometano",
+  chloroethane: "cloroetano", "1,2,4-trimethylbenzene": "1,2,4-trimetilbenceno", "dichloroethylene, total": "dicloroetileno total", "o-xylene": "o-xileno",
   "1,1-dichloroethylene": "1,1-dicloroetileno", "cis-1,2-dichloroethylene": "cis-1,2-dicloroetileno", "trans-1,2-dichloroethylene": "trans-1,2-dicloroetileno",
   "1,2-dichloroethane": "1,2-dicloroetano", "1,1,1-trichloroethane": "1,1,1-tricloroetano", "1,1,2-trichloroethane": "1,1,2-tricloroetano", "1,2-dichloropropane": "1,2-dicloropropano",
   "1,2,4-trichlorobenzene": "1,2,4-triclorobenceno", "o-dichlorobenzene": "o-diclorobenceno", "p-dichlorobenzene": "p-diclorobenceno", chlorobenzene: "clorobenceno",

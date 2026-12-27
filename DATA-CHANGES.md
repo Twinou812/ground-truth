@@ -172,3 +172,8 @@ Changes made to the published data files after they were built by the pipeline.
 - 1,651 health violations from before the five years a report lists, 57 of them still open in EPA's file at 34 systems (pipeline/older.py).
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
+
+## 2026-12-27 (JOB112b): violations that EPA's download leaves out
+- EPA's big download (ECHO, SDWA_latest_downloads.zip) has no violation with rule code 500, 'Not Regulated' in EPA's national rules. EPA's Envirofacts database has them, marked health-based. pipeline/rule500.py adds them from there, read 2026-12-27: 3 since each state's first day and 1,685 older ones, at 514 systems in TX, LA, NM, OK, AK, AR and WV. None of the older ones is still open.
+- Left out: 29 that stand beside the same finding in EPA's file, like radium-228 beside radium-226 and -228 at AZ0408082.
+- The two databases agreed on 99.6% or more of each state's other health violations.

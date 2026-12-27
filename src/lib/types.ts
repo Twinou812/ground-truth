@@ -59,6 +59,8 @@ export interface WaterSystem {
   violations_5y: Violation[];
   /** Health violations that began before the five years above (pipeline/older.py). */
   older?: { open?: OlderViolation[]; past?: OlderViolation[] };
+  /** How many of all of these come from EPA's Envirofacts database, because its main download leaves them out (pipeline/rule500.py). */
+  envirofacts?: number;
   lead_copper?: {
     lead_90th_ppb: number | null;
     copper_90th_mgl: number | null;
