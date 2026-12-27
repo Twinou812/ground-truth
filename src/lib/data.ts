@@ -213,6 +213,7 @@ async function fetchState(state: string): Promise<StateBundle> {
     },
     oilGas: oilGas && list<{ zcta: string; wells: number }>(oilGas.rows).filter((r) => num(r?.wells) !== null).map((r) => ({ ...r, zcta: String(r.zcta) })),
     oilGasUnknown: list<string>((oilGas?.meta as { unknown_counties?: string[] } | undefined)?.unknown_counties),
+    oilGasPart: (oilGas?.meta as { unknown_zips?: Record<string, string> } | undefined)?.unknown_zips ?? {},
     lands: lands && list<ZctaLands>(lands.rows).map((r) => ({ zcta: String(r.zcta), lands: list<ZctaLands["lands"][number]>(r.lands).filter((l) => typeof l?.name === "string") })),
     sites: list<LocalSiteGroup>(sites?.groups).map((g) => ({ ...g, sites: list<LocalSiteGroup["sites"][number]>(g.sites).filter(hasPlace) })),
     facts: list<LocalFact>(facts?.facts).filter((f) => !!f?.zips && !!f.en && !!f.es),

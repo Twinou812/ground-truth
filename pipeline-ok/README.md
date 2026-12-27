@@ -16,7 +16,7 @@ records have, in the shapes any state can use (`content/states/README.md`):
 | local-facts.json | Orphan wells in each ZIP code area. Earthquakes of magnitude 3 or more within 25 miles of its middle since 2009. | The Commission; USGS |
 | local-sites.json | Lead and zinc mine waste areas around Tar Creek, as mapped in 2012 | Oklahoma DEQ |
 
-- **Osage County has no count.** The Commission has no oil and gas jurisdiction there, so a zero would be false. The report says who to call. A ZIP code area that is mostly in Osage County but reaches past its line (74003, 74127, 74070) has a count for the wells on the other side.
+- **Osage County has no count.** The Commission has no oil and gas jurisdiction there, so a zero would be false. The report says who to call. A ZIP code area that lies on both sides of the line (74003, 74022, 74063) has a count for the wells on the other side, and the report says that it is only for that part. This goes by land (`meta.unknown_zips`, 1% or more of it), not by the county the ZIP code is named for: that one follows the people, and can be the next county.
 - **A new well status stops the build.** Look up what it means before counting it or leaving it out. One status in the file, SIFORDER
   (1,571 wells on Dec 25, 2026), isn't on the Commission's page of meanings. Its own map puts all of them under state-funded
   plugging, so they count as wells waiting for the state.

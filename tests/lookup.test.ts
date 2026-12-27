@@ -622,6 +622,10 @@ t("fires and oil and gas wells: by ZIP area, or within a mile of a pin", () => {
   assert.equal(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
   // A ZIP code area mostly in a county with no records, that reaches past its line, still gets the count for the other side.
   assert.deepEqual(buildReport({ ...nm, oilGasUnknown: ["San Juan"] }, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).oilGas, { wells: 250, around: "zip", outside: "San Juan" });
+  // It goes by land: a ZIP code area named for the next county says so too when a part of it is in that one. A spot goes by its own county.
+  const part = { ...nm, oilGasUnknown: ["Osage"], oilGasPart: { "87401": "Osage", "87420": "Osage" } };
+  assert.deepEqual(buildReport(part, { kind: "zip", zip: "87401", lat: 36.7, lon: -108.2 }).oilGas, { wells: 250, around: "zip", outside: "Osage" });
+  assert.equal(buildReport(part, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).oilGas, null);
   // A pin goes by the county it's in, not by the ZIP code area's.
   const pts = { lat: [368000], lon: [-1087000] };
   const pinIn = (countyName: string) => buildReport({ ...nm, oilGasUnknown: ["Osage"] }, { kind: "pin", lat: 36.8, lon: -108.7 }, { countyName, oilGasPoints: pts }).oilGas;
@@ -644,6 +648,45 @@ t("a New Mexico system that nothing ties to a ZIP is named, and the nearest old 
   assert.equal(rep.nearestMill?.name, "Old Mill");
   assert.equal(buildReport({ ...b, missing: ["water"] }, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 }).unplaced.length, 0);
   for (const l of ["en", "es"] as const) for (const k of ["well_uranium_where", "water_missing_unplaced", "water_community_town", "water_intro_community_town"]) assert.notEqual(translate(l, k, {}, "NM"), k);
+});
+
+t("a system that serves nobody straight from it is in the list and leads nothing, unless its own home tap tests found too much lead", () => {
+  const plant = nmSys("NM3500901", "REGIONAL WATER PLANT", 0);
+  const pipes = [{ contaminant: "Pipe list, late or not made public (not a lead test)", begin: "2024-10-17", end: "open", returned_to_compliance: false }];
+  const at = (ids: string[], more: object = {}) =>
+    buildReport({ ...nm, water: [{ ...plant, violations_5y: pipes, ...more }, nmSys("NM3500902", "SOME TOWN", 900)], zctaWater: [{ zcta: "87420", systems: ids.map((pwsid, i) => ({ pwsid, share: 0.4 - i / 10, match: "overlap" })) }] } as unknown as StateBundle, { kind: "zip", zip: "87420", lat: 36.8, lon: -108.7 });
+  const rep = at(["NM3500902", "NM3500901"]);
+  assert.deepEqual(rep.water.map((w) => w.system.pwsid), ["NM3500902", "NM3500901"]);
+  assert.ok(!pickActions(rep).some((a) => a.key.startsWith("act_pipe_list")));
+  // The only one there: nobody is told to ask it for a yearly report, and a well test stays in.
+  const only = at(["NM3500901"]);
+  assert.deepEqual(only.water.map((w) => w.system.pwsid), ["NM3500901"]);
+  assert.ok(!pickActions(only).some((a) => /pipe_list|ccr/.test(a.key)));
+  assert.equal(pickActions(at(["NM3500902", "NM3500901"], { lead_copper: { lead_90th_ppb: 100, period_end: "2024-12-31" } }))[0].key, "act_lead_water_if");
+});
+
+t("one system is said to be one, in both languages and in each state's own words", () => {
+  for (const st of [null, ...STATES])
+    for (const l of ["en", "es"] as const)
+      for (const k of ["water_intro_zip", "water_intro_near", "water_intro_county", "water_intro_community", "water_intro_community_land", "water_intro_community_town", "water_missing_zip", "water_missing_countywide", "water_missing_unplaced", "water_missing_nowhere"]) {
+        const said = translate(l, `${k}_1`, {}, st);
+        assert.ok(said !== `${k}_1` && !/\b(these|them|systems serve|estos sistemas|los relacionamos por el pueblo)\b/i.test(said), `${st} ${l} ${k}: ${said}`);
+        // A state that says the line in its own words has its own for one system, too.
+        const own = st && locals[st].words?.[l];
+        if (own && k in own) assert.ok(`${k}_1` in own, `${st} ${l} ${k}_1`);
+      }
+});
+
+t("in the published Oklahoma data, a ZIP code area with land in Osage County says its well count leaves that part out", () => {
+  const dir = "public/data/OK";
+  if (!existsSync(`${dir}/oil-gas.json`)) return console.log("   (no Oklahoma data here yet, so this check was skipped)");
+  const read = (f: string) => JSON.parse(readFileSync(`${dir}/${f}`, "utf8"));
+  const part = read("oil-gas.json").meta.unknown_zips ?? {};
+  const orphans = read("local-facts.json").facts.find((f: { key: string }) => f.key === "orphan_wells");
+  // Named for Washington, Washington, Tulsa, Tulsa, Tulsa and Kay County, with 40% or more of their land in Osage County.
+  for (const z of ["74003", "74022", "74063", "74073", "74127", "74604"]) assert.ok(part[z] === "Osage" && orphans.part.includes(z), z);
+  assert.deepEqual(orphans.part.filter((z: string) => !(z in part)), []);
+  for (const z of ["73102", "74103", "74354"]) assert.ok(!(z in part), z);
 });
 
 t("in the published New Mexico data, every ZIP's own point lands in that ZIP on the map", () => {

@@ -8,7 +8,7 @@ import { currentViolations, isPipeList, olderOpen, violationLines, type VioLine 
 import { hasWords, joinList, pct } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
-import { higherPart } from "@/lib/ratings";
+import { higherPart, namedPart } from "@/lib/ratings";
 import type { OlderViolation, PartRating, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
@@ -212,6 +212,8 @@ const LONG_LIST = 12;
 /** The kinds of radioactivity named in a system's violations, for the plain-words list under them. */
 const radTerms = (vs: { contaminant: string }[]) =>
   [["rad_uranium", /uranium/i], ["rad_radium", /radium/i], ["rad_alpha", /gross alpha/i]].flatMap(([k, re]) => (vs.some((v) => (re as RegExp).test(v.contaminant)) ? [k as string] : []));
+/** "This water system", not "these", over a list with one name in it. */
+const one = (key: string, list: unknown[]) => (list.length === 1 ? `${key}_1` : key);
 /** "_0", "_1" or "": which wording fits a count. */
 const count = (x: number) => (x === 0 ? "_0" : x === 1 ? "_1" : "");
 
@@ -626,8 +628,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length, dc: report.dataCenters.length };
   const secNearby = nearbyTitle.charAt(0).toUpperCase() + nearbyTitle.slice(1);
   const folded = (x?: PartRating) => {
-    const h = higherPart(x);
-    return h && rated(x) ? t("sum_part", { rating: nri(x?.rating), high: nri(h.to) }) : nri(x?.rating);
+    const high = namedPart(x);
+    return high && rated(x) ? t("sum_part", { rating: nri(x?.rating), high: nri(high) }) : nri(x?.rating);
   };
   const secHome = t(hasCard("radon") ? "sec_home_radon" : "sec_home");
   const secClimate = t(fire ? "sec_climate_fire" : "sec_climate");
@@ -635,7 +637,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const sum = {
     water: miss("water")
       ? t("layer_failed_short")
-      : report.water.length === 0
+      : !report.water.some((w) => w.system.population !== 0)
         ? t("sum_water_none")
         : report.water.length + report.waterMore === 1
           ? t("sum_water_one")
@@ -686,7 +688,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       <div className="space-y-3 pt-2">
         {report.waterOthers.length > 0 && (
           <>
-            <p>{t(report.waterScope === "county" ? "water_missing_countywide" : "water_missing_zip", { county: hereCounty })}</p>
+            <p>{t(one(report.waterScope === "county" ? "water_missing_countywide" : "water_missing_zip", report.waterOthers), { county: hereCounty })}</p>
             {names(report.waterOthers)}
           </>
         )}
@@ -697,13 +699,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         ))}
         {report.unplaced.length > 0 && (
           <>
-            <p>{t("water_missing_unplaced", { county: hereCounty })}</p>
+            <p>{t(one("water_missing_unplaced", report.unplaced), { county: hereCounty })}</p>
             {names(report.unplaced)}
           </>
         )}
         {report.nowhere.length > 0 && (
           <>
-            <p>{t("water_missing_nowhere")}</p>
+            <p>{t(one("water_missing_nowhere", report.nowhere))}</p>
             {names(report.nowhere)}
           </>
         )}
@@ -802,17 +804,19 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         ) : (
           <>
             <p>
-              {report.waterScope === "spot"
+              {!report.water.some((w) => w.system.population !== 0)
+                ? t("water_intro_sellers")
+                : report.waterScope === "spot"
                 ? report.water.length > 1
                   ? t("water_intro_pin_many", { zip: report.zcta?.zcta ?? "" })
                   : t("water_intro_pin_one")
                 : report.waterScope === "community"
-                  ? t(report.water.some((w) => w.how === "community" && w.system.pwsid.startsWith("NN")) ? "water_intro_community" : report.water.some((w) => w.how === "community" && tribalOverseer(w.system.pwsid)) ? "water_intro_community_land" : "water_intro_community_town")
+                  ? t(one(report.water.some((w) => w.how === "community" && w.system.pwsid.startsWith("NN")) ? "water_intro_community" : report.water.some((w) => w.how === "community" && tribalOverseer(w.system.pwsid)) ? "water_intro_community_land" : "water_intro_community_town", report.water))
                   : report.waterScope === "zip_near"
-                  ? t("water_intro_near", { zip: report.zcta?.zcta ?? "" })
+                  ? t(one("water_intro_near", report.water), { zip: report.zcta?.zcta ?? "" })
                   : report.waterScope === "county"
-                    ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : "water_intro_county", { county: inText(report.countyName ?? "") })
-                    : t("water_intro_zip")}
+                    ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : one("water_intro_county", report.water), { county: inText(report.countyName ?? "") })
+                    : t(one("water_intro_zip", report.water))}
             </p>
             <ul className="space-y-5">
               {report.water.map(({ system: s, how, share, places, places_es }, wi) => {
@@ -859,7 +863,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       </p>
                     )}
                     <p className="text-stone-700">
-                      {t(tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
+                      {t(s.population === 0 ? "water_people_none" : tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
                       {" · "}
                       {s.source === "ground"
                         ? t("water_source_ground")
@@ -904,7 +908,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <p>
                         {t(noPhone(s.population))}
                         {/* A system on tribal land doesn't answer to the state: who to contact comes further down. */}
-                        {!tribal && office && (
+                        {!tribal && office && s.population > 0 && (
                           <>
                             {" "}
                             {t("water_office", { office: office[lang] })}{" "}

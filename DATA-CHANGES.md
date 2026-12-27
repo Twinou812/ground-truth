@@ -161,3 +161,6 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 308 ratings in 165 ZIP areas differ from the ones by land.
 - 72338 (Frenchmans Bayou) is in Arkansas's files: most of its land is on Tennessee's side, but its mail and 62 of its 75 people are in Arkansas (2020 Census).
 - 17,831 oil, gas and brine wells not marked plugged, 265 orphaned wells and 192 farms with a liquid waste permit, from the state's lists on December 25, 2026.
+
+## 2026-12-26 (JOB95): Oklahoma's Osage County line goes by land
+- 15 ZIP code areas with 1% or more of their land in Osage County and wells on the other side now say that their well counts leave that county out, whatever county they are named for (meta.unknown_zips in oil-gas.json). It was 7 before. No count changed.

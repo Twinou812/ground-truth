@@ -26,8 +26,11 @@ export function pickActions(r: Report): Action[] {
   // With more than one system listed, the person is on only one, so name it.
   // "If your water bill says ..." whenever we can't be sure which system is theirs.
   // A map pick is never certain either: service-area maps are rough at the edges.
-  const many = r.water.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county" || r.water.some((w) => w.system.state);
-  for (const { system: raw } of r.water) {
+  // One that serves nobody straight from it, like a plant that sells its water to towns, is on nobody's bill, so nothing here leads
+  // with it. Its record stays in the list. Too much lead does lead: those tests are taken at home taps, whatever EPA's count says.
+  const served = r.water.filter((w) => w.system.population !== 0 || leadAbove(w.system));
+  const many = served.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county" || served.some((w) => w.system.state);
+  for (const { system: raw } of served) {
     // Names read in ordinary case in the actions too.
     const system = { ...raw, name: niceName(raw.name) };
     const lim = r.limits?.[system.pwsid];
@@ -78,7 +81,7 @@ export function pickActions(r: Report): Action[] {
     add({ key: risky ? "act_well_test" : "act_default_well", card: pickWellCard(w), priority: risky ? 3 : 8, ...(risky ? { ask: wellAsks(r) } : {}) });
   } else if (risky) {
     add({ key: "act_well_test", card: "arsenic", priority: 3, ask: wellAsks(r) });
-  } else if (r.water.length === 0) {
+  } else if (served.length === 0) {
     add({ key: "act_default_well", card: "coliform-and-e-coli", priority: 6 });
   }
 
@@ -110,7 +113,7 @@ export function pickActions(r: Report): Action[] {
   if (flood) add({ key: "act_flood", card: "flooding-and-mold", priority: 6 });
 
   // Anyone on public water can read their water system's yearly report.
-  if (r.water.length > 0) add({ key: "act_ccr", card: null, priority: 9 });
+  if (served.length > 0) add({ key: "act_ccr", card: null, priority: 9 });
 
   return out.sort((a, b) => a.priority - b.priority).slice(0, 3);
 }

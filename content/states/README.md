@@ -46,7 +46,8 @@ After its `zcta-hazards.json` is there, or is made again, run `pipeline-us/risk_
 ratings come from where people live. `npm run build` stops for a live state without it.
 
 `oil-gas.json` can name counties the state keeps no records for in `meta.unknown_counties`; the report then says nothing there
-instead of "none". A ZIP code area that is mostly in such a county and reaches past its line can still have a row, for the wells
-on the other side.
+instead of "none". A ZIP code area that lies on both sides of such a county's line has a row for the wells on the other side, and
+`meta.unknown_zips` (`{"74003": "Osage"}`) says so: every ZIP code area with 1% or more of its land in that county, whatever
+county it is named for. The report then says that the count is only for the part outside.
 
 A file that is honestly empty says why in `meta.none`, or the release check stops.

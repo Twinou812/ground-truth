@@ -7,7 +7,7 @@ import { featureContains } from "../src/lib/inside";
 import { STATES } from "../src/lib/states";
 import { BASES } from "../src/lib/bases";
 import { translate, type Lang } from "../src/lib/i18n";
-import { higherPart, highShare } from "../src/lib/ratings";
+import { higherPart, highShare, namedPart } from "../src/lib/ratings";
 import { pickActions } from "../src/lib/actions";
 import { chance, dataCenterName, pounds } from "../src/lib/say";
 import type { PartRating, StateBundle, StateLocal, Zcta } from "../src/lib/types";
@@ -86,6 +86,13 @@ assert.deepEqual([higherPart(moderate)!.share.toFixed(2), higherPart(moderate)!.
 assert.equal(higherPart({ rating: "Relatively Low", score: 30, people: [0.1, 0.89, 0.01, 0, 0] }), null, "1 in 100 is within the error");
 assert.equal(higherPart({ rating: "Relatively Low", score: 30, people: [0.1, 0.88, 0.02, 0, 0] })?.to, "Relatively Moderate");
 assert.equal(higherPart({ rating: "Relatively Low", score: 30 }), null);
+// The folded line gives no share, so 1 or 2 in 100 under the top rating don't put its name there: it names the next one down, or none.
+assert.equal(higherPart({ rating: "Very Low", score: 9, people: [0.64, 0.35, 0, 0, 0.01] })?.to, "Very High");
+assert.equal(namedPart({ rating: "Very Low", score: 9, people: [0.64, 0.35, 0, 0, 0.01] }), "Relatively Low");
+assert.equal(namedPart({ rating: "Very Low", score: 9, people: [0.62, 0.35, 0, 0.02, 0.01] }), "Relatively High");
+assert.equal(namedPart({ rating: "Relatively Low", score: 9, people: [0.1, 0.88, 0, 0, 0.02] }), null);
+assert.equal(namedPart(moderate), "Very High");
+assert.equal(namedPart({ rating: "Relatively Low", score: 30 }), null);
 assert.deepEqual(higherPart({ rating: "No Rating", score: 0, people: [0, 0, 0, 0.05, 0] }), { share: 0.05, to: "Relatively High" });
 const flood = (x: PartRating) => pickActions({ place: { kind: "zip" }, hazards: { zcta: "1", nri: { riverine_flooding: x } }, water: [], waterMore: 0, waterScope: "zip", tri: [], superfund: [], mines: [], dataCenters: [], limits: {}, pfas: {}, notices: {} } as unknown as Parameters<typeof pickActions>[0]).some((a) => a.key === "act_flood");
 assert.deepEqual([flood(moderate), flood({ rating: "Relatively Low", score: 1, people: [0, 0.91, 0, 0.09, 0] }), flood({ rating: "Relatively High", score: 1 })], [true, false, true]);

@@ -72,12 +72,12 @@ for (const st of STATES) {
 
 // A report never leaves a water system with nobody to call: its own number, the state's office, or who oversees it on tribal land.
 assert.ok(tooSmall(500) && !tooSmall(501));
-for (const lang of ["en", "es"] as const) for (const k of [noPhone(500), noPhone(501), "water_office", "water_office_free"]) assert.notEqual(translate(lang, k), k);
+for (const lang of ["en", "es"] as const) for (const k of [noPhone(0), noPhone(500), noPhone(501), "water_office", "water_office_free"]) assert.notEqual(translate(lang, k), k);
 for (const st of STATES) {
   const office = stateInfo(st).waterOffice;
   const file = `public/data/${st}/water-systems.json`;
   if (!existsSync(file)) continue;
-  const none = (JSON.parse(readFileSync(file, "utf8")).rows as WaterSystem[]).filter((s) => !s.phone || tooSmall(s.population));
+  const none = (JSON.parse(readFileSync(file, "utf8")).rows as WaterSystem[]).filter((s) => s.population > 0 && (!s.phone || tooSmall(s.population)));
   const big = none.filter((s) => !tooSmall(s.population));
   const tribal = none.filter((s) => tribalOverseer(s.pwsid)).length;
   console.log(`${office ? "ok" : "LOOK"} ${st}: ${none.length} water systems with no phone number shown (${big.length} serve more than 500 people); ${office ? `${none.length - tribal} name the state's office` : "no state office to name"}, ${tribal} are on tribal land`);

@@ -481,19 +481,21 @@ export function buildReport(
     .filter((f) => (place.kind === "pin" ? nearFire(f, place.lat, place.lon, MILES_CLOSE) : zipFires.has(f.id)))
     .map(({ id, name, year, acres }) => ({ id, name, year, acres }))
     .sort((a, b) => b.year - a.year || b.acres - a.acres);
-  const noRecords = !!bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(opts.countyName ?? zcta?.county_name));
+  // The county there that the state has no well records for. A ZIP code area goes by its land: one named for the next county, where most
+  // of its people live, can still reach into this one, and a count that didn't say so would read as complete.
+  const named = opts.countyName ?? zcta?.county_name;
+  const noRecords = (place.kind === "zip" && zcta && bundle.oilGasPart?.[zcta.zcta]) || (bundle.oilGasUnknown?.some((c) => countyKey(c) === countyKey(named)) ? (named ?? "") : "");
   const oilGas: Report["oilGas"] =
     !bundle.oilGas ||
     bundle.missing.includes("oilgas") ||
-    // Most of the place is in a county the state has no records for. A ZIP code area that reaches past the county line
-    // still gets the count for its other side, when the file has one.
+    // A ZIP code area that lies on both sides of that county's line still gets the count for its other side, when the file has one.
     (noRecords && !(place.kind === "zip" && bundle.oilGas.some((r) => r.zcta === zcta?.zcta && r.wells > 0)))
       ? null
       : place.kind === "pin"
         ? opts.oilGasPoints
           ? { wells: countWells(opts.oilGasPoints, place.lat, place.lon, MILES_CLOSE), around: "pin" }
           : null
-        : { wells: bundle.oilGas?.find((r) => r.zcta === zcta?.zcta)?.wells ?? 0, around: "zip", ...(noRecords ? { outside: zcta?.county_name ?? "" } : {}) };
+        : { wells: bundle.oilGas?.find((r) => r.zcta === zcta?.zcta)?.wells ?? 0, around: "zip", ...(noRecords ? { outside: noRecords } : {}) };
 
   // The state's own notes, places and numbers for this spot.
   const kindOf = (name: string): LandKind => bundle.lands?.flatMap((l) => l.lands).find((l) => l.name === name)?.kind ?? "land";

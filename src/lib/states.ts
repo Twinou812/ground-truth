@@ -63,4 +63,4 @@ export function tribalOverseer(pwsid: string): { by: "nnepa" } | { by: "epa"; re
 /** Very small systems often list an owner's own phone, so the app shows none. */
 export const tooSmall = (people: number) => people <= 500;
 /** The line in place of a phone number. */
-export const noPhone = (people: number) => (tooSmall(people) ? "water_no_phone_small" : "water_no_phone");
+export const noPhone = (people: number) => (people === 0 ? "water_no_phone_none" : tooSmall(people) ? "water_no_phone_small" : "water_no_phone");

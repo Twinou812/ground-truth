@@ -9,7 +9,8 @@
 - local-sites.json: lead and zinc mine waste areas around Tar Creek, as DEQ mapped them in 2012.
 
 The Commission has no oil and gas jurisdiction in Osage County, so nothing is counted there and the file says so
-(meta.unknown_counties). Its status AC means drilled and not plugged. It doesn't mean the well is producing.
+(meta.unknown_counties, and meta.unknown_zips for the ZIP code areas that reach into it). Its status AC means drilled and not
+plugged. It doesn't mean the well is producing.
 """
 import collections, csv, datetime as dt, json, math, os, sys, time, urllib.parse, urllib.request
 from pathlib import Path
@@ -34,6 +35,8 @@ LEFT_OUT = {"PA", "EX", "NE", "ND", "SP"}  # plugged (PA and everything starting
 # Rows with no status aren't counted; the file says how many there are.
 NOT_EXPLAINED = {""}
 STATUS_PAGE = "https://oklahoma.gov/occ/divisions/oil-gas/oil-and-gas-faq/well-status-definition.html"
+# Less of a ZIP code area's land than this in Osage County isn't said: the app's outlines are simplified, and can be off by that.
+LAND = 0.01
 BOX = (33.5, 37.1, -103.1, -94.3)  # south, north, west, east
 
 
@@ -166,6 +169,15 @@ def zips():
     return json.loads((SITE / "zcta.json").read_text())["rows"]
 
 
+def osage_zips(zs, shapes, county):
+    """The ZIP code areas with land in Osage County, whatever county each is named for: 74003 is named for Washington County, where
+    most of its people live, and 84% of its land is in Osage County. {ZIP code: share of its land there}"""
+    import geopandas as gpd
+    flat = shapes[shapes.zcta.isin([z["zcta"] for z in zs])].set_index("zcta").geometry.to_crs(5070)
+    share = flat.intersection(gpd.GeoSeries([county], crs=4326).to_crs(5070).iloc[0]).area / flat.area
+    return {z: float(s) for z, s in share.items() if s >= LAND}
+
+
 def save(name, obj):
     (SITE / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False), encoding="utf-8")
     print(f"  {name}: {(SITE / name).stat().st_size:,} bytes")
@@ -186,23 +198,24 @@ def build():
     pts = gpd.GeoDataFrame({"api": [w[0] for w in ws], "s": [w[3] for w in ws]}, geometry=gpd.points_from_xy([w[2] for w in ws], [w[1] for w in ws]), crs=4326)
     j = gpd.sjoin(pts, shapes, predicate="within").drop_duplicates("api")
     zs = zips()
-    # A ZIP code area that is mostly in Osage County can reach past the county line, like Bartlesville's 74003. The Commission does
-    # have wells there, so they are counted. One the list puts in another county but more than a mile inside Osage has a wrong place
-    # or a wrong county, and isn't counted for such a ZIP code area. (The app's county line is simplified, so it gets that mile.)
-    line = {z["zcta"] for z in zs if z["county_name"] == "Osage"}
+    # A ZIP code area can lie on both sides of Osage County's line, like Bartlesville's 74003. The Commission does have the wells
+    # on the other side, so they are counted, and the report says that the count is only for that part. One the list puts in another
+    # county but more than a mile inside Osage has a wrong place or a wrong county, and isn't counted for such a ZIP code area. (The
+    # app's county line is simplified, so it gets that mile.)
     osage = next(shapely.geometry.shape(f["geometry"]) for f in json.loads((SITE / "counties.json").read_text())["features"] if f["properties"]["name"] == "Osage")
+    line = osage_zips(zs, shapes, osage)
     deep = gpd.GeoSeries([osage], crs=4326).to_crs(5070).iloc[0].buffer(-1609.344)
-    wrong = j.zcta.isin(line) & j.geometry.to_crs(5070).within(deep)
+    wrong = j.zcta.isin(list(line)) & j.geometry.to_crs(5070).within(deep)
     print(f"{int(wrong.sum()):,} wells the list puts in another county are more than a mile inside Osage County: not counted for its ZIP code areas")
     j = j[~wrong]
     n, orphans = j.groupby("zcta").size().to_dict(), j[j.s.isin(list(ORPHAN))].groupby("zcta").size().to_dict()
     known = [z["zcta"] for z in zs]
-    print("ZIP code areas mostly in Osage County, with wells past its line:", ", ".join(f"{z} {n[z]:,} ({orphans.get(z, 0):,} orphans)" for z in sorted(line) if n.get(z)) or "none")
+    print("ZIP code areas with land in Osage County and wells past its line:", ", ".join(f"{z} {line[z]:.0%} of its land there, {n[z]:,} wells ({orphans.get(z, 0):,} orphans)" for z in sorted(line) if n.get(z)) or "none")
     note = ("Wells the Commission's list shows as not plugged (" + ", ".join(f"{k}: {v}" for k, v in {**NOT_PLUGGED, **ORPHAN}.items()) + "). Not plugged doesn't mean producing. "
             "The Commission has no oil and gas jurisdiction in Osage County, so nothing is counted there. A ZIP code area that reaches past its line has a count for the other side. "
             f"Left out: {sum(q['status'][s] for s in NOT_EXPLAINED):,} rows with no status, and {q['noplace']:,} wells not plugged that have no usable location.")
     meta = lambda src, notes, **k: {"sources": src, "built": built, "notes": notes, **k}
-    save("oil-gas.json", {"meta": meta([occ], note, unknown_counties=["Osage"]), "rows": [{"zcta": z, "wells": int(n.get(z, 0))} for z in known if n.get(z, 0)]})
+    save("oil-gas.json", {"meta": meta([occ], note, unknown_counties=["Osage"], unknown_zips={z: "Osage" for z in sorted(line)}), "rows": [{"zcta": z, "wells": int(n.get(z, 0))} for z in known if n.get(z, 0)]})
     o = sorted((round(w[1] * 1e4), round(w[2] * 1e4)) for w in ws)
     save("oil-gas-points.json", {"meta": meta([occ], note + " Degrees x 10,000, sorted by latitude."), "lat": [a for a, _ in o], "lon": [b for _, b in o]})
 
@@ -230,7 +243,7 @@ def build():
                 "note": "No se acerque a los sitios de pozos viejos. El estado dice que hay más de estos pozos que los que tiene en su lista.",
                 "source": "Calculado por Ground Truth con la lista de pozos de la Oklahoma Corporation Commission."},
          "zips": {z: int(v) for z, v in sorted(orphans.items()) if z in set(known)},
-         "part": sorted(line & set(orphans))},
+         "part": sorted(set(line) & set(orphans))},
         {"key": "quakes", "section": "nearby", "url": "https://earthquake.usgs.gov/earthquakes/search/",
          "en": {"zero": "No earthquake of magnitude 3 or more has been centered within 25 miles of the middle of this ZIP code area since 2009.",
                 "one": "1 earthquake of magnitude 3 or more has been centered within 25 miles of the middle of this ZIP code area since 2009.",
@@ -335,10 +348,10 @@ def check():
     orph, quake = facts["orphan_wells"], facts["quakes"]
     part = next(x["part"] for x in load("local-facts.json")["facts"] if x["key"] == "orphan_wells")
     rows = zips()
-    osage = {r["zcta"] for r in rows if r["county_name"] == "Osage"}
+    osage = set(load("oil-gas.json")["meta"].get("unknown_zips") or {})
     if part != sorted(osage & set(orph)):
         bad.append(f"orphan wells: the file says that {part} count only a part of the ZIP code area, and it should be {sorted(osage & set(orph))}")
-    if not osage or load("oil-gas.json")["meta"].get("unknown_counties") != ["Osage"]:
+    if {r["zcta"] for r in rows if r["county_name"] == "Osage"} - osage or not osage or load("oil-gas.json")["meta"].get("unknown_counties") != ["Osage"]:
         bad.append(f"Osage County: {len(osage)} ZIP code areas, or the file doesn't say that nobody counts there")
     z = zcta_outlines().set_index("zcta").geometry
 
@@ -363,7 +376,20 @@ def check():
                 f = max(0, min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy))) if dx or dy else 0
                 best = min(best, math.hypot(ax + f * dx, ay + f * dy))
         return math.radians(best) * EARTH > 1
-    # A sample across the state, and every ZIP code area that is mostly in Osage County.
+    # Whether a ZIP code area has land there, seen another way: 1,600 points laid over each one near the county.
+    xs, ys = [x for r in county for x, _ in r], [y for r in county for _, y in r]
+    for r in rows:
+        g = z[r["zcta"]]
+        x0, y0, x1, y1 = g.bounds
+        if x1 < min(xs) or x0 > max(xs) or y1 < min(ys) or y0 > max(ys):
+            continue
+        rings = [[list(q.exterior.coords)] + [list(h.coords) for h in q.interiors] for q in getattr(g, "geoms", [g]) if q.geom_type == "Polygon"]
+        dots = [(y0 + (y1 - y0) * (a + 0.5) / 40, x0 + (x1 - x0) * (b + 0.5) / 40) for a in range(40) for b in range(40)]
+        dots = [d for d in dots if any(sum(inside(c, *d) for c in q) % 2 for q in rings)]
+        there = sum(any(inside(c, *d) for c in county) for d in dots) / max(1, len(dots))
+        if (r["zcta"] in osage and there < LAND / 4) or (r["zcta"] not in osage and there > LAND * 2.5):
+            bad.append(f"{r['zcta']}: {there:.1%} of its land seems to be in Osage County, and the file {'says' if r['zcta'] in osage else 'does not say'} it reaches in")
+    # A sample across the state, and every ZIP code area with land in Osage County.
     tested = sorted(set(og) - osage, key=og.get)[:: max(1, len(og) // 12)] + sorted(osage)
     for code in tested:
         g = z[code]

@@ -366,6 +366,8 @@ export interface StateBundle {
   oilGas?: { zcta: string; wells: number }[];
   /** Counties the state's well list leaves out, so nothing there reads as "no wells". */
   oilGasUnknown?: string[];
+  /** ZIP code areas with land in such a county, whatever county they are named for: { "74003": "Osage" }. */
+  oilGasPart?: Record<string, string>;
   lands?: ZctaLands[];
   /** Systems of a neighbor state that serve part of a ZIP code area here, and which ones each area has. */
   neighbors?: { water: WaterSystem[]; zctaWater: ZctaWater[] };
