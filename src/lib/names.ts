@@ -5,6 +5,11 @@ const KEEP = new Set([
   "WSC", "SUD", "MUD", "WCID", "FWSD", "PUD", "UD", "WSD", "MWD", "RV", "LLC", "LP", "LLP", "II", "III", "IV",
   "USA", "US", "TX", "ISD", "HOA", "POA", "WS", "WSA", "SSUD", "RUD", "MHP", "MHC", "RVP", "WTP",
   "MDWCA", "MDWC", "MDWUA", "MDW", "MSWA", "MSW", "SWA", "WUA", "NTUA", "BIA", "NAPI", "AFB", "NMSU", "RWA", "DWID", "WID", "EPCOR",
+  // Letters that stand for a kind of system or an owner. They stay as EPA has them: no source we read says how each is spelled out.
+  "PWA", "PWWA", "WWA", "DWUA", "MDWA", "MDCA", "MDWWCA", "MDWCASW", "FLMDWC", "EMWT", "LCU", "PUA", "UA", "WSID", "RDA", "CHPSD", "FCMTC", "BBAHC", "CAAIR", "CRBRHA", "CRNA",
+  "LPWDN", "GOWC", "NSBU", "SJWTX", "CLWSC", "LPSCO", "UTRWD", "CRWA", "GBRA", "LCRA", "RRA", "SJRA", "TRA", "AWC", "NGWSP", "RWSWMG", "RWSWMD", "RWSGSWM", "RWSGSWMD",
+  "ADC", "ADOC", "ADOT", "ASPC", "CCA", "USDJ", "USAF", "USCG", "USMC", "USFS", "JBSA", "JBER", "IBWC", "FAA", "HUD", "NRA", "OSU", "UT", "CISD", "CNA", "MIA", "SDA", "OSR", "EMC", "EOL", "LGRVR", "ASP", "IH",
+  "VA", "AZ", "AK", "AR", "NE", "SE", "H2O",
 ]);
 const SMALL = new Set(["OF", "THE", "AND", "AT", "IN", "ON", "FOR", "DE", "DEL", "LA", "LAS", "LOS", "EL", "Y"]);
 // Spanish words that start many place names ("La Joya", "Del Rio", "El Paso", "Los Fresnos").
@@ -22,8 +27,17 @@ function rightWayRound(raw: string) {
   return of ? `${of[2]} ${of[1]}` : raw;
 }
 
+/** West Virginia American Water runs 15 systems that EPA's file starts with "WVAWC" or "WVAW". The company's own list of water quality
+ * reports has them by these places, and its name is what the bill says (amwater.com/wvaw, read December 27, 2026). */
+const WVAW = /^WVAWC?\b[\s-]*/;
+const WVAW_PLACE: Record<string, string> = { "NEW RIVER REGIONAL WTR TRTMT PLT": "NEW RIVER" };
+
 export function niceName(name: string): string {
   if (!name || /[a-z]/.test(name)) return name; // already mixed case
+  if (WVAW.test(name)) {
+    const place = name.replace(WVAW, "").trim();
+    return `West Virginia American Water (${niceName((WVAW_PLACE[place] ?? place).replace(/\bDIST$/, "DISTRICT"))})`;
+  }
   const raw = rightWayRound(name.trim());
   let prev = "";
   return raw
@@ -34,6 +48,8 @@ export function niceName(name: string): string {
       const before = prev;
       prev = bare;
       if (KEEP.has(bare)) return w;
+      // "RW&SG" and "A&M" are letters, not words.
+      if (w.includes("&") && w.split("&").every((x) => /^\(?[B-DF-HJ-NP-TV-XZ]*\)?$/.test(x) || /^[A-Z]$/.test(x))) return w;
       // "ST JAMES" → "St. James" (Saint), unless ST is the last word.
       if (bare === "ST" && w === "ST" && arr.slice(i + 1).some((x) => /[A-Z]/.test(x))) return "St.";
       if (/^\d/.test(w)) return w;

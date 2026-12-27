@@ -19,13 +19,28 @@ function extras() {
   return out;
 }
 
-/** Reviewer notes are for us, not for the public pages. The shared cards were written for Texas first, so one with a Texas
- * agency in it says so, unless the reader is looking at a state (then CardPage gets that state's own card). */
-function ready(c: ScienceCard, from?: string): ScienceCard {
+/** Words that make a step or a number one state's own. */
+const TEXAN = /Texas|TCEQ|TWDB|AgriLife|ERCOT|DSHS|TDHCA|commissioners court|appraisal district/i;
+const texan = (x: unknown) => TEXAN.test(JSON.stringify(x));
+
+/** Reviewer notes are for us, not for the public pages. The shared cards were written for Texas first, and radon's comes from the
+ * first state that has one. On a page anyone can open, one state's labs and phone numbers would read as everybody's, so they are left
+ * out until the reader picks a state (then CardPage gets that state's own card). A step about danger right now always stays.
+ * `en`: the English card, which says what is one state's own, so both languages leave out the same lines. */
+function ready(c: ScienceCard, from?: string, en: ScienceCard = c): ScienceCard {
   const copy = { ...c };
   delete copy.reviewer_notes;
-  const local_for = from ?? (/Texas|TCEQ|TWDB|AgriLife|ERCOT/.test(JSON.stringify(copy)) ? "TX" : undefined);
-  return local_for ? { ...copy, local_for } : copy;
+  if (!from && !texan({ ...en, reviewer_notes: "" })) return copy;
+  const pick = STATES.filter((s) => !from || existsSync(path.join(root, "content", `cards-${s}`, `${c.id}.json`)));
+  // Valley fever's card and a few more are about one state: nothing to pick, and the page says whose steps they are.
+  if (from && pick.length === 1) return { ...copy, local_for: from };
+  const general = {
+    ...copy,
+    pick,
+    what_you_can_do: copy.what_you_can_do.filter((s, i) => s.always || (!from && !texan(en.what_you_can_do[i]))),
+    who_to_call: from ? [] : copy.who_to_call.filter((_, i) => !texan(en.who_to_call[i])),
+  };
+  return from || texan(general) ? { ...general, local_for: from ?? "TX" } : general;
 }
 
 export function allCards(): ScienceCard[] {
@@ -43,7 +58,8 @@ export function getCard(id: string): ScienceCard | null {
 export function getCardEs(id: string): ScienceCard | null {
   try {
     const x = extras().get(id);
-    return ready(read(path.join(x?.dir ?? dir, "es", `${id}.json`)), x?.state);
+    const from = x?.dir ?? dir;
+    return ready(read(path.join(from, "es", `${id}.json`)), x?.state, read(path.join(from, `${id}.json`)));
   } catch {
     return null;
   }

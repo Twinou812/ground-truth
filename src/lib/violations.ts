@@ -95,6 +95,13 @@ export function isStaffing(contaminant: string) {
   return /^operator license\b/i.test(contaminant);
 }
 
+/** EPA names some violations by a rule or a word few people know. Which plain line goes with this one: "swt" for the surface water
+ * treatment rules, "toc" for total organic carbon ("Carbon, total" in EPA's file). Null for the rest. */
+export function plainWords(contaminant: string): "swt" | "toc" | null {
+  if (/^surface water treatment\b/i.test(contaminant)) return "swt";
+  return /^carbon, total$/i.test(contaminant.trim()) ? "toc" : null;
+}
+
 export function isEcoli(contaminant: string) {
   return /\be\.? ?coli\b/i.test(contaminant);
 }

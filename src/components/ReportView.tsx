@@ -4,7 +4,7 @@ import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
-import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, violationLines, type VioLine } from "@/lib/violations";
+import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
@@ -104,6 +104,18 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
       {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
       {lines.some((l) => isPipeList(l.contaminant)) && <p>{t("pipe_list_note")}</p>}
+    </>
+  );
+}
+
+/** What a rule's name or EPA's word means, in plain words: once for each, under the lines that name it. */
+function PlainNotes({ names }: { names: string[] }) {
+  const { t } = useLang();
+  const has = new Set(names.map(plainWords));
+  return (
+    <>
+      {has.has("swt") && <p>{t("swt_note")}{names.some((x) => /long term 2/i.test(x)) && <> {t("swt_note_lt2")}</>} {t("swt_note_ask")}</p>}
+      {has.has("toc") && <p>{t("toc_note")}</p>}
     </>
   );
 }
@@ -437,6 +449,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
           </ul>
           {flagged.some((x) => olderOpen(x).length > 0) && <p className="text-stone-700">{t("older_open_note")}</p>}
           <ViolationNotes lines={flagged.flatMap((x) => shownLines(lines(x), 3))} newest={newest} />
+          <PlainNotes names={flagged.flatMap((x) => [...shownLines(lines(x), 3), ...olderOpen(x)].map((l) => l.contaminant))} />
         </>
       )}
       {rest.length > 0 &&
@@ -635,12 +648,19 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The heading names what this state has: every state has factories, cleanup sites and data centers; some have more.
   const nearby = ["factories", "cleanup", ...(report.hasMines ? ["uranium"] : []), ...(hasLayer("oilgas") ? ["oilgas"] : []), "dc"];
   const nearbyTitle = t("sec_nearby", { list: joinList(lang, nearby.map((x) => t(`part_${x}`))) });
+  // The closed line also counts what the state's own files add here, but only when there is some: wells, old mine areas, the state's cleanup list.
+  const wells = report.oilGas?.wells ? t(report.oilGas.outside ? "sum_oilgas_part" : "sum_oilgas", { n: n(report.oilGas.wells) }) : "";
+  const nearbyMore = [wells, ...report.facts.filter((f) => f.n > 0 && ["old_mine_areas", "cleanup"].includes(f.key)).map((f) => t(`sum_fact_${f.key}`, { n: n(f.n) }))].filter(Boolean);
   const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length, dc: report.dataCenters.length };
   const secNearby = nearbyTitle.charAt(0).toUpperCase() + nearbyTitle.slice(1);
   const folded = (x?: PartRating) => {
     const high = namedPart(x);
+    if (x?.rating && !rated(x)) return high ? t("sum_unrated_part", { high: nri(high) }) : t("sum_unrated");
     return high && rated(x) ? t("sum_part", { rating: nri(x?.rating), high: nri(high) }) : nri(x?.rating);
   };
+  /** What the closed line names and FEMA has no rating for, here or for most of the people: said in the open part too. */
+  const unrated = ([["heat", nri0?.heat_wave], ...(fire ? [["fire", nri0?.wildfire]] : []), ["flood", nri0?.riverine_flooding]] as [string, PartRating | undefined][])
+    .filter(([, x]) => x?.rating && !rated(x));
   const secHome = t(hasCard("radon") ? "sec_home_radon" : "sec_home");
   const secClimate = t(fire ? "sec_climate_fire" : "sec_climate");
   const housingOk = !!report.hazards?.housing && housingShown(report.hazards.housing);
@@ -659,13 +679,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         : t("sum_well_none"),
     nearby: miss("facilities")
       ? t("layer_failed_short")
-      : nearby.filter((x) => x in nearbyCounts).map((x) => t(`sum_${x}`, { n: nearbyCounts[x] })).join(" · "),
+      : nearby.filter((x) => x in nearbyCounts).map((x) => t(`sum_${x}`, { n: nearbyCounts[x] })).concat(nearbyMore).join(" · "),
     home: housingOk
       ? t(hasCard("radon") ? "sum_home_radon" : "sum_home", { p: pct(report.hazards!.housing!.built_before_1980) })
       : t(hasCard("radon") ? "sum_home_none_radon" : "sum_home_none"),
     safe: t("sum_safe"),
     climate: nri0
-      ? t(fire ? "sum_climate_fire" : "sum_climate", { heat: nri(nri0.heat_wave?.rating), flood: folded(nri0.riverine_flooding), fire: folded(nri0.wildfire) })
+      ? t(fire ? "sum_climate_fire" : "sum_climate", { heat: folded(nri0.heat_wave), flood: folded(nri0.riverine_flooding), fire: folded(nri0.wildfire) })
       : t("sum_none"),
     air: air ? t(air.from === "monitor" ? "sum_air_monitor" : "sum_air", { v: air.v.toFixed(1) }) : t("sum_none"),
     moving: t("sum_moving"),
@@ -792,6 +812,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
                       })}
+                  {a.params?.what && plainWords(a.params.what) && ` ${t(`act_plain_${plainWords(a.params.what)}`)}`}
                 </li>
               ))}
             </ol>
@@ -1018,6 +1039,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       </>
                     )}
                     {(staff > 0 || open.some((v) => isStaffing(v.contaminant))) && <p>{t("staff_note")}</p>}
+                    <PlainNotes names={[...shownLines(lines, 6), ...open].map((l) => l.contaminant)} />
                     {since && <OlderLine list={past} since={since} />}
                     {past.length > 0 && !shownLines(lines, 6).some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
                     {radTerms([...s.violations_5y, ...past]).length > 0 && (
@@ -1415,6 +1437,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
               </li>
             ) : (
               higherPart(report.hazards.nri.coastal_flooding) && <li>{part(report.hazards.nri.coastal_flooding, "climate_coast_part").trim()}</li>
+            )}
+            {unrated.map(([k, x]) => {
+              const h = higherPart(x);
+              return h && <li key={k}>{t("climate_part_only", { what: t(`nri_${k}`), p: pct(h.share), rating: nri(h.to) })}</li>;
+            })}
+            {unrated.some(([, x]) => !higherPart(x)) && Object.values(report.hazards.nri).some(rated) && (
+              <li>{t("climate_unrated", { list: joinList(lang, unrated.filter(([, x]) => !higherPart(x)).map(([k]) => t(`nri_in_${k}`))) })}</li>
             )}
           </ul>
         ) : null}

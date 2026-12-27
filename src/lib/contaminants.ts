@@ -49,12 +49,16 @@ const ES: Record<string, string> = {
   methoxychlor: "metoxicloro", oxamyl: "oxamilo", picloram: "picloram", toxaphene: "toxafeno", "2,4-d": "2,4-D", "2,4,5-tp": "2,4,5-TP",
 };
 
+/** EPA's file calls total organic carbon "Carbon, total". */
+const EN: Record<string, string> = { "carbon, total": "Total organic carbon" };
+
 /** Whether the name has a Spanish one. */
 export const hasSpanish = (name: string) => Object.prototype.hasOwnProperty.call(ES, name.trim().toLowerCase());
 
 /** The name in the reader's language. `start` is for the first word of a line, which gets a capital. */
 export function contaminantName(name: string, lang: "en" | "es", start = false): string {
-  if (lang !== "es" || !hasSpanish(name)) return name;
+  if (lang !== "es") return EN[name.trim().toLowerCase()] ?? name;
+  if (!hasSpanish(name)) return name;
   const es = ES[name.trim().toLowerCase()];
   return start ? es.charAt(0).toUpperCase() + es.slice(1) : es;
 }
@@ -64,7 +68,7 @@ const isRule = (name: string) => hasSpanish(name) && ES[name.trim().toLowerCase(
 /** The name after "the violation for" or "la infracción": a rule is broken ("de la norma de..."), a substance is over its
  * limit ("por arsénico"). */
 export function violationFor(name: string, lang: "en" | "es"): string {
-  if (lang !== "es") return name;
+  if (lang !== "es") return contaminantName(name, lang);
   return isRule(name) ? `de la ${contaminantName(name, lang)}` : `por ${contaminantName(name, lang)}`;
 }
 

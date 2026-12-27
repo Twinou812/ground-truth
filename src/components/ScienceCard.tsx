@@ -25,11 +25,15 @@ const ES_WORDS: Record<string, string> = {
   none: "ninguno",
 };
 
+/** A step that says to call 911, like the gas leak: a price beside it would read wrong. */
+const urgent = (s: Card["what_you_can_do"][number]) => !!s.always || /\b911\b/.test(s.step);
+
 export function ScienceCardView({
   card,
   compact = false,
   english = false,
   level,
+  picker,
 }: {
   card: Card;
   compact?: boolean;
@@ -37,6 +41,8 @@ export function ScienceCardView({
   english?: boolean;
   /** Heading level for the card's parts. On its own page the card name is the h1 and parts are h2. */
   level?: 2 | 3 | 4;
+  /** On the card's own page: where to pick a state, so the steps and phone numbers are that state's. */
+  picker?: React.ReactNode;
 }) {
   const { t, lang, st } = useLang();
   const w = (x: string) => (lang === "es" ? (ES_WORDS[x] ?? x) : x);
@@ -54,7 +60,7 @@ export function ScienceCardView({
       {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{card.name}</h1>}
       {card.local_for && card.local_for !== st && (
         <p lang={ui} className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
-          {t("card_other_steps", { from: stateName(card.local_for, lang) })}
+          {t(card.pick ? "card_other_examples" : "card_other_steps", { from: stateName(card.local_for, lang) })}
         </p>
       )}
       <section>
@@ -107,13 +113,16 @@ export function ScienceCardView({
       )}
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_do")}</H>
-        <ol className="mt-2 space-y-3 list-decimal pl-6">
-          {card.what_you_can_do.map((s, i) => (
-            <li key={i}>
-              {s.step} <span className="text-stone-700">({t("cost", { cost: s.cost })})</span>
-            </li>
-          ))}
-        </ol>
+        {card.what_you_can_do.length > 0 && (
+          <ol className="mt-2 space-y-3 list-decimal pl-6">
+            {card.what_you_can_do.map((s, i) => (
+              <li key={i}>
+                {s.step}{!urgent(s) && <span className="text-stone-700"> ({t("cost", { cost: s.cost })})</span>}
+              </li>
+            ))}
+          </ol>
+        )}
+        {picker && <div lang={ui}>{picker}</div>}
       </section>
       {card.who_to_call.length > 0 && (
         <section>

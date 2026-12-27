@@ -398,13 +398,16 @@ export interface ScienceCard {
   name: string;
   /** The state whose local steps the card gives, when it may not be the reader's. */
   local_for?: string;
+  /** On the card's own page, before a state is picked: the states that have their own steps and phone numbers for it. */
+  pick?: string[];
   category: "water" | "air" | "home" | "well" | "climate" | "industry";
   what_it_is: string;
   where_it_comes_from: string;
   health: { statement: string; certainty: Certainty; who_studied: string; sources: string[] }[];
   most_at_risk: string;
   limits: { label: string; value: string; unit: string; note?: string; source?: string }[];
-  what_you_can_do: { step: string; cost: string; source?: string }[];
+  /** always: about danger right now, so it shows in every state, first. */
+  what_you_can_do: { step: string; cost: string; source?: string; always?: boolean }[];
   who_to_call: { name: string; why: string; url?: string }[];
   honest_limits: string;
   last_checked: string;

@@ -2,12 +2,16 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { loadCard } from "@/lib/data";
+import { stateName } from "@/lib/states";
 import type { ScienceCard } from "@/lib/types";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ScienceCardView } from "./ScienceCard";
 
 export function CardPage({ en, es }: { en: ScienceCard; es: ScienceCard | null }) {
-  const { lang, t, st } = useLang();
+  const { lang, t, st: looking } = useLang();
+  // Picked here, for this card only: it doesn't change the state the rest of the site shows.
+  const [picked, setPicked] = useState<string | null>(null);
+  const st = picked ?? looking;
   // While someone is looking at a state, the card gives that state's own steps and phone numbers.
   const [own, setOwn] = useState<{ card: ScienceCard; english: boolean; st: string; lang: string } | null>(null);
   useEffect(() => {
@@ -19,6 +23,25 @@ export function CardPage({ en, es }: { en: ScienceCard; es: ScienceCard | null }
   }, [en.id, lang, st]);
   const mine = own && own.st === st && own.lang === lang ? own : null;
   const card = mine?.card ?? (lang === "es" && es ? es : en);
+  const states = en.pick ?? [];
+  const picker = states.length > 0 && (
+    <div className="mt-4 space-y-2 rounded-xl border-2 border-stone-300 p-4">
+      <p>{t("card_pick")}</p>
+      <label className="flex flex-wrap items-center gap-3 font-semibold">
+        {t("card_pick_label")}
+        <select
+          className="min-h-12 rounded-lg border-2 border-stone-600 bg-white px-3 text-lg font-normal"
+          value={st && states.includes(st) ? st : ""}
+          onChange={(e) => setPicked(e.target.value || null)}
+        >
+          <option value="">{t("card_pick_none")}</option>
+          {states.map((s) => (
+            <option key={s} value={s}>{stateName(s, lang)}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+  );
   useDocTitle(`${card.name} · Ground Truth`);
   return (
     <div className="space-y-6">
@@ -26,7 +49,7 @@ export function CardPage({ en, es }: { en: ScienceCard; es: ScienceCard | null }
         <span aria-hidden="true">←&nbsp;</span>
         {t("back_to_science")}
       </Link>
-      <ScienceCardView card={card} english={lang === "es" && (mine ? mine.english : !es)} />
+      <ScienceCardView card={card} english={lang === "es" && (mine ? mine.english : !es)} picker={picker} />
     </div>
   );
 }

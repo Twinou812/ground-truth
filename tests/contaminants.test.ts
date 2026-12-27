@@ -8,6 +8,9 @@ import { translate } from "../src/lib/i18n";
 import { noPhone, stateInfo, STATES, tooSmall, tribalOverseer } from "../src/lib/states";
 import { isPipeList, olderOpen } from "../src/lib/violations";
 import type { WaterSystem } from "../src/lib/types";
+import { allCards, allCardsEs } from "../src/lib/cards-server";
+import { niceName } from "../src/lib/names";
+import { plainWords } from "../src/lib/violations";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
 assert.equal(contaminantName("Arsenic", "es"), "arsénico");
@@ -92,3 +95,27 @@ for (const st of STATES) for (const [lang, leak] of [["en", /gas leak/], ["es", 
   assert.equal(steps.filter((s) => leak.test(s)).length, 1, `${st} ${lang}`);
 }
 console.log("ok the card on rotten egg smell starts with the gas leak in every state, in both languages");
+
+// Names people know: a company by the name on its bill, and letters that stand for a kind of system in capitals.
+for (const [raw, said] of [
+  ["WVAWC-KANAWHA VALLEY DIST", "West Virginia American Water (Kanawha Valley District)"], ["WVAW -  WESTON", "West Virginia American Water (Weston)"],
+  ["WVAWC NEW RIVER REGIONAL WTR TRTMT PLT", "West Virginia American Water (New River)"], ["IDABEL PWA", "Idabel PWA"], ["MID-ARKANSAS UTILITIES P.W.A", "Mid-Arkansas Utilities P.W.A"],
+  ["TEXAS A&M UNIVERSITY MAIN CAMPUS", "Texas A&M University Main Campus"], ["WATER & SEWER DISTRICT", "Water & Sewer District"], ["CITY OF GEORGETOWN", "City of Georgetown"],
+]) assert.equal(niceName(raw), said);
+// EPA's rule names and "Carbon, total" get plain words, under the record and in the things to do.
+assert.deepEqual(["Surface water treatment (Long Term 2 rule)", "Surface water treatment", "Carbon, total", "Arsenic", "Groundwater rule (treatment/source problems)"].map(plainWords), ["swt", "swt", "toc", null, null]);
+assert.equal(contaminantName("Carbon, total", "en", true), "Total organic carbon");
+for (const lang of ["en", "es"] as const) for (const k of ["swt_note", "swt_note_lt2", "swt_note_ask", "toc_note", "act_plain_swt", "act_plain_toc", "sum_oilgas", "sum_oilgas_part", "sum_fact_old_mine_areas", "sum_fact_cleanup",
+  "sum_unrated", "sum_unrated_part", "climate_unrated", "climate_part_only", ...["heat", "fire", "flood"].flatMap((x) => [`nri_${x}`, `nri_in_${x}`]), "card_pick", "card_pick_label", "card_pick_none", "card_other_examples"]) assert.notEqual(translate(lang, k), k);
+console.log("ok names people know, and plain words for the rules few people do");
+
+// A card's own page belongs to no state until the reader picks one, so no state's labs or phone numbers stand on it before that.
+for (const [cards, lang] of [[allCards(), "en"], [allCardsEs(), "es"]] as const) for (const c of cards) {
+  if (c.local_for && !c.pick) continue; // about one state only, and the page says which
+  const lines = JSON.stringify([c.what_you_can_do.filter((s) => !s.always), c.who_to_call]);
+  assert.ok(!/Texas|TCEQ|TWDB|AgriLife|DSHS|TDHCA/.test(lines) && !/\b(?!800|833|844|855|866|877|888)[2-9]\d\d-\d{3}-\d{4}/.test(lines), `${lang} ${c.id}`);
+  if (c.local_for && c.local_for !== "TX") assert.ok(c.pick?.includes(c.local_for) && !c.who_to_call.length, c.id);
+}
+const smell = allCards().find((c) => c.id === "sulfate-and-sulfur-smell")!;
+assert.ok(smell.what_you_can_do[0].always && smell.pick?.length === STATES.length);
+console.log("ok a card's page shows no state's own steps or numbers before one is picked");
