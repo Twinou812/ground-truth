@@ -1,14 +1,14 @@
 // Run: npx jiti tests/lookup.test.ts  (uses the made-up sample data)
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { buildReport, countWells, leadActionLevel, milesBetween, wellsOver, withoutRepeats, zipsInCounty } from "../src/lib/lookup";
+import { buildReport, countWells, leadActionLevel, milesBetween, wellsOver, withoutRepeats, zipsInCounty, type Report } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { numberCounty, STATES, stateForZip, stateFromFips, stateName, tribalOverseer } from "../src/lib/states";
 import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
 import { isOutage, leadAbove, needsLook, pickActions, wellAsks } from "../src/lib/actions";
-import { currentViolations, isOpen, isPipeList, newestQuarterEnd, urgency, violationLines } from "../src/lib/violations";
+import { currentViolations, isOpen, isPipeList, isStaffing, newestQuarterEnd, olderRecord, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
 import type { StateBundle, StateLocal, Violation, WaterSystem } from "../src/lib/types";
@@ -696,6 +696,31 @@ t("in the published New Mexico data, every ZIP's own point lands in that ZIP on 
   const shapes = asFeatures<{ zcta: string }>(JSON.parse(readFileSync(`${dir}/zcta-shapes.json`, "utf8")), "zcta");
   const off = zctas.filter((z: { zcta: string; lat: number; lon: number }) => !shapes!.features.some((f) => f.properties.zcta === z.zcta && featureContains(f, z.lon, z.lat))).map((z: { zcta: string }) => z.zcta);
   assert.deepEqual(off, []);
+});
+
+t("months without a licensed operator are one line about staff, after anything measured, and never a trouble for each month", () => {
+  const name = "Operator license rule (about staffing, not a water test)";
+  const month = (y: number, m: number): Violation => ({ contaminant: name, rule: "Stage 1 Disinfectants and Disinfection Byproducts Rule", begin: `${y}-${String(m).padStart(2, "0")}-01`, end: "open", returned_to_compliance: false, status: "Unaddressed" });
+  const ten = [7, 8, 9, 10, 11, 12].map((m) => month(2025, m)).concat([1, 2, 3, 4].map((m) => month(2026, m))).reverse();
+  const arsenic: Violation = { contaminant: "Arsenic", begin: "2026-01-01", end: "open", returned_to_compliance: false };
+  assert.ok(isStaffing(name) && !isStaffing("Groundwater rule (treatment/source problems)") && !isPipeList(name));
+  assert.deepEqual(violationLines(ten, "2026-06-30").map((l) => [l.kind, l.count, l.begin, l.lastBegin, l.limit]), [["open", 10, "2025-07-01", "2026-04-01", false]]);
+  assert.deepEqual(violationLines([...ten, arsenic], "2026-06-30").map((l) => [l.contaminant.slice(0, 7), l.count]), [["Arsenic", 1], ["Operato", 10]]);
+  const rep = (s: Partial<WaterSystem>, more = 0) => ({ ...buildReport(bundle, { kind: "zip", zip: "76537", lat: 30.82, lon: -97.6 }), water: Array.from({ length: 1 + more }, (_, i) => ({ system: { pwsid: `AR${i}`, name: "TOWN", population: 900, source: "ground", violations_5y: [], ...(i ? {} : s) } })) }) as unknown as Report;
+  const keys = (r: Report) => pickActions(r).map((a) => a.key).filter((k) => /staff|act_water_v|act_water_older|act_lead_w/.test(k));
+  assert.deepEqual(keys(rep({ violations_5y: ten })), ["act_staff"]);
+  assert.deepEqual(keys(rep({ violations_5y: ten }, 1)), ["act_staff_if"]);
+  assert.deepEqual(keys(rep({ violations_5y: [...ten, arsenic] })), ["act_water_violation"]);
+  // One violation that EPA's file holds twice, open and ended, is one line. Two real ones stay two.
+  const older = { open: [{ contaminant: name, n: 1, from: "2016-01-01", to: "2016-01-01" }], past: [{ contaminant: name, n: 1, from: "2016-01-01", to: "2026-06-30" }, { contaminant: "Coliform bacteria", n: 2, from: "2004-06-01", to: "2005-08-31", runs: 2 }] };
+  assert.deepEqual(olderRecord({ older } as never), { open: [{ ...older.open[0], ended: "2026-06-30" }], past: [older.past[1]] });
+  assert.deepEqual(keys(rep({ older } as never)), ["act_staff"]);
+  const other = { open: older.open, past: [{ ...older.past[0], from: "2014-03-01" }] };
+  assert.deepEqual(olderRecord({ older: other } as never), { open: other.open, past: other.past });
+  assert.deepEqual(olderRecord({}), { open: [], past: [] });
+  for (const l of ["en", "es"] as const) for (const k of ["staff_open", "staff_open_many", "staff_all", "staff_some", "staff_some_one", "staff_note", "act_staff", "act_staff_if", "older_open_twin", "oilgas_note_0"]) assert.notEqual(translate(l, k, {}, "AR"), k);
+  // With no well there, the note never speaks of "these wells".
+  for (const st of ["AR", "OK"]) assert.doesNotMatch(translate("en", "oilgas_note_0", {}, st) + translate("es", "oilgas_note_0", {}, st), /these wells|estos pozos/i);
 });
 
 t("in the published New Mexico data, every tribal water system is in a ZIP area, except the two no record places", () => {

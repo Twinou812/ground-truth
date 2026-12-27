@@ -4,7 +4,7 @@ import { niceName } from "./names";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import { highShare } from "./ratings";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
-import { currentViolations, isEcoli, isGerms, isPipeList, olderOpen } from "./violations";
+import { currentViolations, isEcoli, isGerms, isPipeList, isStaffing, olderOpen } from "./violations";
 
 export interface Action {
   key: string; // i18n key
@@ -59,6 +59,9 @@ export function pickActions(r: Report): Action[] {
     } else if (now && isPipeList(now.contaminant)) {
       // It is the newest thing on record only when nothing about the water itself is. It ranks after things that were measured.
       add({ key: many ? "act_pipe_list_if" : "act_pipe_list", params: { system: system.name }, card: "lead", priority: 4 });
+    } else if (now && isStaffing(now.contaminant)) {
+      // About staff, not water: it ranks with the pipe list, after things that were measured.
+      add({ key: many ? "act_staff_if" : "act_staff", params: { system: system.name }, card: null, priority: 4 });
     } else if (now) {
       const run = now.kind === "now" ? (now.limit ? "_over" : "_run") : "_violation";
       add({
@@ -70,7 +73,9 @@ export function pickActions(r: Report): Action[] {
     }
     // Open in EPA's file since before the five years above: worth asking about, after what is newer or was measured.
     const old = olderOpen(system)[0];
-    if (!now && old?.from) {
+    if (!now && old && isStaffing(old.contaminant)) {
+      add({ key: many ? "act_staff_if" : "act_staff", params: { system: system.name }, card: null, priority: 4 });
+    } else if (!now && old?.from) {
       add({ key: many ? "act_water_older_if" : "act_water_older", params: { what: old.contaminant, system: system.name, date: old.from }, card: cardFor(old.contaminant), priority: 4 });
     }
   }

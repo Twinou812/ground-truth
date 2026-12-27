@@ -4,8 +4,8 @@ import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
-import { currentViolations, isPipeList, olderOpen, violationLines, type VioLine } from "@/lib/violations";
-import { hasWords, joinList, pct } from "@/lib/i18n";
+import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, violationLines, type VioLine } from "@/lib/violations";
+import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
@@ -90,6 +90,12 @@ function closedLine(l: VioLine, t: (k: string, p?: Record<string, string | numbe
   return `${base}${row}${l.resolved ? `. ${t("vio_resolved")}` : ""}`;
 }
 
+/** An open line about the operator's license: which months EPA's file has it for. Not how long it has lasted, because one record can cover one month. */
+function staffLine(l: VioLine, t: ReturnType<typeof useLang>["t"], lang: Lang) {
+  const last = l.lastBegin ?? l.begin;
+  return t(l.count > 1 ? "staff_open_many" : "staff_open", { n: l.count, from: monthYear(l.begin, lang), to: monthYear(last, lang) });
+}
+
 /** What the end dates can and can't tell, for the lines shown. */
 function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | null }) {
   const { t, lang } = useLang();
@@ -102,8 +108,8 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
   );
 }
 
-/** The lines that show: the first few, and the pipe list always, so it is never one of "3 more" without its name. */
-const shownLines = (lines: VioLine[], max: number) => lines.filter((l, i) => i < max || isPipeList(l.contaminant));
+/** The lines that show: the first few, and the pipe list and the operator license always, so neither is one of "3 more" without its name. */
+const shownLines = (lines: VioLine[], max: number) => lines.filter((l, i) => i < max || isPipeList(l.contaminant) || isStaffing(l.contaminant));
 
 /** A system's violations, one line per run of quarters. */
 function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
@@ -116,7 +122,9 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
         {first.map((l, i) => (
           <li key={i}>
             {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" && !hasSpanish(l.contaminant) ? "en" : undefined}>{violationStart(l.contaminant, lang, l.kind === "open")}</span>}
-            {l.kind === "open" ? (
+            {l.kind === "open" && isStaffing(l.contaminant) ? (
+              <>: <strong>{staffLine(l, t, lang)}</strong></>
+            ) : l.kind === "open" ? (
               <>
                 {" "}({monthYear(l.begin, lang)}):{" "}
                 <strong>{howLongSince(l.begin, t) ? t("violation_open_for", { dur: howLongSince(l.begin, t) ?? "" }) : t("violation_open")}</strong>
@@ -140,7 +148,7 @@ function VioName({ name, open = false }: { name: string; open?: boolean }) {
 }
 
 /** What EPA's file still has open from before the five years a report lists. Never "over the limit today": open is about the file. */
-function OlderOpenList({ list, since }: { list: OlderViolation[]; since: string }) {
+function OlderOpenList({ list, since }: { list: (OlderViolation & { ended?: string })[]; since: string }) {
   const { t, lang } = useLang();
   if (!list.length) return null;
   return (
@@ -150,6 +158,7 @@ function OlderOpenList({ list, since }: { list: OlderViolation[]; since: string 
         {list.map((v, i) => (
           <li key={i}>
             <VioName name={v.contaminant} open />: <strong>{!v.from ? t("older_open_undated") : t(v.n > 1 ? "older_open_many" : "older_open_one", { n: v.n, date: monthYear(v.from, lang) })}</strong>
+            {v.ended && <>. {t("older_open_twin", { date: monthYear(v.ended, lang) })}</>}
           </li>
         ))}
       </ul>
@@ -582,7 +591,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     if (report.notices[s.pwsid]) return report.notices[s.pwsid][lang];
     const v = lines.find((l) => l.kind !== "past");
     // A late pipe list never stands in front of a lead test over the limit.
-    if (v && !(isPipeList(v.contaminant) && leadAbove(s))) {
+    if (v && !((isPipeList(v.contaminant) || isStaffing(v.contaminant)) && leadAbove(s))) {
+      if (v.kind === "open" && isStaffing(v.contaminant)) return `${violationStart(v.contaminant, lang, true)}: ${staffLine(v, t, lang)}.`;
       const open = howLongSince(v.begin, t);
       return `${isPipeList(v.contaminant) ? t("pipe_list") : violationStart(v.contaminant, lang, v.kind === "open")}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
@@ -825,8 +835,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const serves = (lang === "es" ? places_es : undefined) ?? places;
                 const lc = s.lead_copper;
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
-                const open = since ? olderOpen(s) : [];
-                const past = since ? (s.older?.past ?? []) : [];
+                const { open, past } = since ? olderRecord(s) : { open: [], past: [] };
+                const staff = s.violations_5y.filter((v) => isStaffing(v.contaminant)).length;
                 const cards = new Set<string>();
                 [...s.violations_5y, ...open, ...past.slice(0, OLDER_SHOWN)].forEach((v) => {
                   const c = cardFor(v.contaminant);
@@ -853,7 +863,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   </>
                 );
                 // A lead test over the limit comes before the violations when one of those is only the pipe list.
-                const leadFirst = leadAbove(s) && lines.some((l) => isPipeList(l.contaminant));
+                const leadFirst = leadAbove(s) && lines.some((l) => isPipeList(l.contaminant) || isStaffing(l.contaminant));
                 const body = (
                   <>
                     {/* First, because a person may be about to drink it. What to do and the source stand with the state's own lines below. */}
@@ -1002,8 +1012,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         </p>
                         <ViolationList lines={lines} max={6} />
                         <ViolationNotes lines={shownLines(lines, 6)} newest={report.newestQuarter} />
+                        {staff > 0 && s.violations_5y.length > 1 && (
+                          <p>{t(staff === s.violations_5y.length ? "staff_all" : staff === 1 ? "staff_some_one" : "staff_some", { k: staff, n: s.violations_5y.length })}</p>
+                        )}
                       </>
                     )}
+                    {(staff > 0 || open.some((v) => isStaffing(v.contaminant))) && <p>{t("staff_note")}</p>}
                     {since && <OlderLine list={past} since={since} />}
                     {past.length > 0 && !shownLines(lines, 6).some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
                     {radTerms([...s.violations_5y, ...past]).length > 0 && (
@@ -1279,7 +1293,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {report.oilGas && (
           <p>
             {t(`oilgas_${report.oilGas.outside ? "part" : report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE, county: inText(report.oilGas.outside ?? "") })}{" "}
-            <span className="text-stone-700">{t("oilgas_note")}</span>
+            <span className="text-stone-700">{t(report.oilGas.wells === 0 ? "oilgas_note_0" : "oilgas_note")}</span>
           </p>
         )}
         {report.dataCenters.length > 0 ? (

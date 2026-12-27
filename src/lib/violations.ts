@@ -24,6 +24,8 @@ export interface VioLine {
   resolved: boolean;
   /** How many of EPA's violations the line stands for. */
   count: number;
+  /** An open line that stands for several records: the newest one's start. */
+  lastBegin?: string;
   /** How many lines would read exactly like this one, such as one rule broken in two ways in the same months. They are one line. */
   same: number;
 }
@@ -70,7 +72,7 @@ export function newestQuarterEnd(systems: Pick<WaterSystem, "violations_5y">[]):
 /** How urgent a violation is to health: lower is more urgent. E. coli
  * can make people sick within days; nitrate harms babies fast; then the rest. */
 export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
-  if (isPipeList(v.contaminant) || /^operator license\b/i.test(v.contaminant)) return 6;   // not about anything found in the water
+  if (isPipeList(v.contaminant) || isStaffing(v.contaminant)) return 6;   // not about anything found in the water
   const c = `${v.contaminant} ${v.rule ?? ""}`.toLowerCase();
   if (isEcoli(c)) return 0;
   if (c.includes("coliform")) return 1;
@@ -85,6 +87,12 @@ export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
  * EPA files it under its lead rule as a health violation, but nobody tested any water for it. The pipeline gives it this name. */
 export function isPipeList(contaminant: string) {
   return /^pipe list\b/i.test(contaminant);
+}
+
+/** The rule that a system's operator holds the state's license (EPA's contaminant code 0400 with violation code 12). EPA's file marks it as a
+ * health violation, a treatment technique, but it is about staff: nobody tested any water for it. The pipeline gives it this name. */
+export function isStaffing(contaminant: string) {
+  return /^operator license\b/i.test(contaminant);
 }
 
 export function isEcoli(contaminant: string) {
@@ -107,8 +115,13 @@ export function violationLines(list: Violation[], newest: string | null, start?:
     contaminant: v.contaminant, rule: v.rule, kind, begin: v.begin, end: kind === "open" ? null : v.end, quarters: 0, fromStart: false,
     limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1,
   });
+  // A state can file a missing license as one record for each month, and leave every one of them open. "Not fixed yet, 14 months so far"
+  // on each would read as ten troubles, so they are one line with the first and the newest month.
+  const staff = list.filter((v) => isOpen(v) && isStaffing(v.contaminant)).sort((a, b) => a.begin.localeCompare(b.begin));
+  if (staff.length) lines.push({ ...one(staff[0], "open"), count: staff.length, lastBegin: staff[staff.length - 1].begin });
   for (const v of list) {
     const m = isOpen(v) ? null : wholeMonths(v);
+    if (isOpen(v) && isStaffing(v.contaminant)) continue;
     if (isOpen(v)) lines.push(one(v, "open"));
     else if (!m) lines.push(one(v, "past"));
     else {
@@ -150,6 +163,17 @@ export function violationLines(list: Violation[], newest: string | null, start?:
 /** Violations from before the five years a report lists that EPA's file still has open, the most urgent to health first. */
 export function olderOpen(s: Pick<WaterSystem, "older">): OlderViolation[] {
   return [...(s.older?.open ?? [])].sort((a, b) => urgency(a) - urgency(b));
+}
+
+/** The older violations of a system, for its record. EPA's file can hold one violation twice, once open and once ended: same rule, same first month.
+ * Those are one line, on the open side, with the month the other record ended. */
+export function olderRecord(s: Pick<WaterSystem, "older">): { open: (OlderViolation & { ended?: string })[]; past: OlderViolation[] } {
+  const past = [...(s.older?.past ?? [])];
+  const open = olderOpen(s).map((o) => {
+    const i = past.findIndex((p) => o.n === 1 && p.n === 1 && !!o.from && !!p.to && p.contaminant === o.contaminant && p.from?.slice(0, 7) === o.from.slice(0, 7));
+    return i < 0 ? o : { ...o, ended: past.splice(i, 1)[0].to ?? undefined };
+  });
+  return { open, past };
 }
 
 /** Lines that would read the same become one that says how many times EPA's file has it. The count of violations stays whole. */
