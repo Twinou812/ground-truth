@@ -82,3 +82,13 @@ for (const st of STATES) {
   const tribal = none.filter((s) => tribalOverseer(s.pwsid)).length;
   console.log(`${office ? "ok" : "LOOK"} ${st}: ${none.length} water systems with no phone number shown (${big.length} serve more than 500 people); ${office ? `${none.length - tribal} name the state's office` : "no state office to name"}, ${tribal} are on tribal land`);
 }
+
+// Gas companies make gas smell like rotten eggs, so the card on that smell in water starts with the gas leak, in every state and language.
+for (const st of STATES) for (const [lang, leak] of [["en", /gas leak/], ["es", /fuga de gas/]] as const) {
+  const file = `public/data/cards/all.${st}.${lang}.json`;
+  if (!existsSync(file)) continue;
+  const steps = (JSON.parse(readFileSync(file, "utf8")).cards as { id: string; what_you_can_do: { step: string }[] }[]).find((c) => c.id === "sulfate-and-sulfur-smell")!.what_you_can_do.map((s) => s.step);
+  assert.ok(leak.test(steps[0]) && /\b911\b/.test(steps[0]), `${st} ${lang}: ${steps[0]}`);
+  assert.equal(steps.filter((s) => leak.test(s)).length, 1, `${st} ${lang}`);
+}
+console.log("ok the card on rotten egg smell starts with the gas leak in every state, in both languages");

@@ -6,6 +6,9 @@
 // (and content/cards-XX/es/<id>.json): fields in the state's file replace the shared ones. A card that names a Texas agency
 // and has no file for the state is marked, so the page can say its steps are for Texas. A card the shared set doesn't have
 // (New Mexico's uranium and radon cards) is a whole card in the state's folder.
+//
+// A shared step marked "always" is about danger right now, like the gas leak step on the rotten egg card. A state's own list of
+// steps doesn't take its place: it stays on top, unless the state's own first step already says to call 911.
 import { readFileSync, readdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
 const dir = new URL("../public/data/cards/", import.meta.url);
 const { offered, names } = JSON.parse(readFileSync(new URL("../src/lib/states.gen.json", import.meta.url), "utf8"));
@@ -25,6 +28,11 @@ const es = ids.map((id, i) => {
   return existsSync(u) ? read(u) : { ...en[i], english: true };
 });
 const texan = (c) => /Texas|TCEQ|TWDB|AgriLife|ERCOT/.test(JSON.stringify(c));
+const urgent = (shared, c) => {
+  const always = shared.what_you_can_do.filter((s) => s.always);
+  if (!always.length || c.what_you_can_do.some((s) => s.always) || /\b911\b/.test(c.what_you_can_do[0]?.step ?? "")) return c;
+  return { ...c, what_you_can_do: [...always, ...c.what_you_can_do] };
+};
 const WHOLE = ["name", "category", "what_it_is", "where_it_comes_from", "health", "most_at_risk", "limits", "what_you_can_do", "who_to_call", "honest_limits", "last_checked"];
 for (const st of offered) {
   const from = new URL(`../content/cards-${st}/`, import.meta.url);
@@ -32,7 +40,7 @@ for (const st of offered) {
   const extra = own.filter((id) => !ids.includes(id)).sort();
   for (const [lang, base] of [["en", en], ["es", es]]) {
     const file = (id) => new URL(`${lang === "es" ? "es/" : ""}${id}.json`, from);
-    const cards = base.map((c) => (existsSync(file(c.id)) ? { ...c, ...read(file(c.id)), id: c.id } : texan(c) && st !== "TX" ? { ...c, local_for: "TX" } : c));
+    const cards = base.map((c) => (existsSync(file(c.id)) ? urgent(c, { ...c, ...read(file(c.id)), id: c.id }) : texan(c) && st !== "TX" ? { ...c, local_for: "TX" } : c));
     for (const id of extra) {
       const c = read(file(id));
       const missing = WHOLE.filter((k) => !c[k]);
