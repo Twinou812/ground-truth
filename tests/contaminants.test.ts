@@ -103,9 +103,9 @@ for (const [raw, said] of [
   ["TEXAS A&M UNIVERSITY MAIN CAMPUS", "Texas A&M University Main Campus"], ["WATER & SEWER DISTRICT", "Water & Sewer District"], ["CITY OF GEORGETOWN", "City of Georgetown"],
 ]) assert.equal(niceName(raw), said);
 // EPA's rule names and "Carbon, total" get plain words, under the record and in the things to do.
-assert.deepEqual(["Surface water treatment (Long Term 2 rule)", "Surface water treatment", "Carbon, total", "Arsenic", "Groundwater rule (treatment/source problems)"].map(plainWords), ["swt", "swt", "toc", null, null]);
+assert.deepEqual(["Surface water treatment (Long Term 2 rule)", "Surface water treatment", "Carbon, total", "Arsenic", "Groundwater rule (treatment/source problems)"].map(plainWords), ["swt", "swt", "toc", null, "gwr"]);
 assert.equal(contaminantName("Carbon, total", "en", true), "Total organic carbon");
-for (const lang of ["en", "es"] as const) for (const k of ["swt_note", "swt_note_lt2", "swt_note_ask", "toc_note", "act_plain_swt", "act_plain_toc", "sum_oilgas", "sum_oilgas_part", "sum_fact_old_mine_areas", "sum_fact_cleanup",
+for (const lang of ["en", "es"] as const) for (const k of ["swt_note", "swt_note_lt2", "swt_note_ask", "toc_note", "act_plain_swt", "act_plain_toc", "gwr_note", "act_plain_gwr", "sum_oilgas", "sum_oilgas_part", "sum_fact_old_mine_areas", "sum_fact_cleanup",
   "sum_unrated", "sum_unrated_part", "climate_unrated", "climate_part_only", ...["heat", "fire", "flood"].flatMap((x) => [`nri_${x}`, `nri_in_${x}`]), "card_pick", "card_pick_label", "card_pick_none", "card_other_examples"]) assert.notEqual(translate(lang, k), k);
 console.log("ok names people know, and plain words for the rules few people do");
 

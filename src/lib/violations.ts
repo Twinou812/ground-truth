@@ -96,8 +96,9 @@ export function isStaffing(contaminant: string) {
 }
 
 /** EPA names some violations by a rule or a word few people know. Which plain line goes with this one: "swt" for the surface water
- * treatment rules, "toc" for total organic carbon ("Carbon, total" in EPA's file). Null for the rest. */
-export function plainWords(contaminant: string): "swt" | "toc" | null {
+ * treatment rules, "toc" for total organic carbon ("Carbon, total" in EPA's file), "gwr" for the groundwater rule. Null for the rest. */
+export function plainWords(contaminant: string): "swt" | "toc" | "gwr" | null {
+  if (/^groundwater rule\b/i.test(contaminant)) return "gwr";
   if (/^surface water treatment\b/i.test(contaminant)) return "swt";
   return /^carbon, total$/i.test(contaminant.trim()) ? "toc" : null;
 }

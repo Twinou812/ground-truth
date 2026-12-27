@@ -116,6 +116,7 @@ function PlainNotes({ names }: { names: string[] }) {
     <>
       {has.has("swt") && <p>{t("swt_note")}{names.some((x) => /long term 2/i.test(x)) && <> {t("swt_note_lt2")}</>} {t("swt_note_ask")}</p>}
       {has.has("toc") && <p>{t("toc_note")}</p>}
+      {has.has("gwr") && <p>{t("gwr_note")}</p>}
     </>
   );
 }
