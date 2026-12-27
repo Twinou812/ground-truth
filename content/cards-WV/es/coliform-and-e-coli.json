@@ -1,0 +1,111 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde fosas sépticas, desechos de animales o agua de inundaciones. Entran por una tapa agrietada, un revestimiento (casing) dañado o un sello malo. En Virginia Occidental es común. Cuando los CDC y el estado analizaron 139 pozos privados en 10 condados en 2010, cerca de 1 de cada 3 tenía coliformes y 1 de cada 20 tenía E. coli. Los manantiales al lado del camino pueden ser peores. En un estudio pequeño de seis manantiales en los Apalaches centrales, uno de ellos en el condado de McDowell, todas las muestras tenían coliformes y más de la mitad tenían E. coli. En algunos lugares las aguas negras todavía van a los arroyos. En 2024, la EPA dijo que las casas de los pueblos de Keystone y Northfork, en el condado de McDowell, en general dependen de 'straight pipes' (tubos directos) que descargan en el arroyo Elkhorn (Elkhorn Creek).",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Virginia Occidental.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "El laboratorio del estado dice que el nivel permitido de bacterias coliformes en el agua potable es cero. Si su prueba encuentra alguna, no tome el agua hasta que se arregle el pozo y una nueva prueba salga limpia.",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si una prueba encuentra E. coli, o su sistema de agua manda un aviso de hervir el agua, use agua embotellada o hiérvala primero. Deje que hierva con fuerza durante 1 minuto y luego déjela enfriar. Hágalo con el agua para tomar, cocinar o cepillarse los dientes, y para las mascotas. Si le da fórmula a un bebé, use la que viene lista para tomar si puede.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "No confíe en un manantial al lado del camino, aunque el agua se vea clara, esté fría y sepa bien. El estado no aprueba los manantiales ni las cisternas para agua potable de la casa, a menos que tengan un clorador o luz ultravioleta (UV) para matar los gérmenes.",
+      "cost": "gratis",
+      "source": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "step": "Haga la prueba de bacterias de su pozo o manantial al menos una vez al año, y después de una inundación, una reparación del pozo o un cambio de sabor, color u olor. Empiece con el departamento de salud de su condado. Pida la prueba de bacterias en el agua (formulario SW-253). Muchas veces un trabajador capacitado puede tomar la muestra y revisar su pozo. En el condado de Greenbrier la visita cuesta $25, o nada si un médico pide la prueba, y el laboratorio del estado cobra $20 más.",
+      "cost": "lo fija cada condado; $45 en el condado de Greenbrier",
+      "source": "https://greenbrierhealth.wv.gov/environmental-health/water-septic/"
+    },
+    {
+      "step": "Si usted toma la muestra, use solo la botella estéril que le da el laboratorio y devuélvala rápido. El laboratorio del estado tiene que empezar la prueba antes de 30 horas. Solo recibe muestras directamente del público de vez en cuando y con arreglo previo, así que llame primero al 304-558-3530.",
+      "cost": "pregunte al llamar",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "step": "Si la prueba sale positiva, hay que arreglar y desinfectar el pozo y hacer otra prueba antes de tomar esa agua. El trabajador de salud de su condado le puede explicar cómo. Arregle primero las grietas y la tapa del pozo, o los gérmenes van a volver. Después de una inundación, no encienda la bomba hasta que un electricista o una compañía de pozos revise los cables, porque le puede dar una descarga eléctrica.",
+      "cost": "varía",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Pruebas de bacterias en el agua, ayuda para desinfectar un pozo, problemas de fosas sépticas y aguas negras, y permisos de pozos.",
+      "url": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "name": "West Virginia Office of Laboratory Services (laboratorio estatal de bacterias en el agua; 304-558-3530)",
+      "why": "Pregunte si pueden recibir su muestra o qué laboratorio cercano puede.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "name": "Laboratorios de agua potable certificados por Virginia Occidental (lista del estado, agosto de 2026)",
+      "why": "Encuentre un laboratorio certificado. Busque 'microbiology' (microbiología). Algunas plantas de agua de ciudades están en la lista. Llame antes para preguntar si aceptan muestras de pozos de casas.",
+      "url": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-WV/coliform-and-e-coli.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

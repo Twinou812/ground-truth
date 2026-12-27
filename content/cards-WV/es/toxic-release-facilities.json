@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de electricidad y plantas de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En Virginia Occidental, un lugar que el estado vigila de cerca es el valle del Kanawha, cerca de Charleston, donde plantas químicas de South Charleston e Institute sueltan óxido de etileno, un gas que se usa para hacer otros químicos. La EPA dice que respirar niveles elevados de este gas por muchos años puede aumentar el riesgo de algunos cánceres. El estado dice que las plantas redujeron estas emisiones un 76% en South Charleston y un 67% en Institute desde 2014.",
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI también deja fuera los negocios pequeños, el tráfico y muchos químicos, así que un lugar sin instalaciones del TRI todavía puede tener contaminación. Las pruebas de aire en el valle del Kanawha muestran lo difícil que es estar seguros. En 2022, el estado y Union Carbide tomaron muestras de 24 horas de óxido de etileno. De mayo a julio, un punto en Institute tuvo un promedio de cerca de 1.6 partes por mil millones según nuestro cálculo, con un máximo de 2.36. Un punto en North Charleston tuvo un promedio de cerca de 1.0, con un máximo de 2.48. Dos lugares elegidos para comparar, en Guthrie y Buffalo, tuvieron promedios de cerca de 0.5 y 0.3, con un máximo de 0.95. Así que algo de este gas también aparece en otros lugares. El informe del estado de 2023 cubre una ronda anterior. Encontró que varias muestras de comparación fueron más altas que otras tomadas cerca de las plantas. Pero un punto junto a la planta de Institute dio resultados relativamente más altos que los demás. El estado dice que un solo resultado no le puede decir a nadie su riesgo de por vida. Su revisión de registros de cáncer de 2019 no encontró niveles más altos de los cánceres relacionados en estas zonas. Aun así, su modelo por computadora de 2022 calculó que unas 4,440 personas viven donde el riesgo adicional de cáncer podría ser de más de 100 en 1 millón.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un olor fuerte a químicos o alguien está herido, aléjese y llame primero al 911. Después reporte el derrame o la emisión a la línea de emergencia para derrames del estado, 1-800-642-3074.",
+      "cost": "gratis",
+      "source": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "step": "Para olores, humo, polvo o residuos que caen del aire y que no son una emergencia, llame a la agencia ambiental del estado (WVDEP) al 304-926-0499 y pida la Division of Air Quality (división de calidad del aire). Llame mientras está pasando, porque el estado dice que avisar rápido le ayuda a actuar. Anote la fecha, la hora, la dirección del viento y lo que nota.",
+      "cost": "gratis",
+      "source": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "step": "Para agua contaminada, desechos o tanques con fugas, use el formulario en línea de WVDEP. Solo lo leen entre semana en horas de trabajo, así que no lo use para emergencias. Lo que usted escribe se vuelve público. Para que sea anónimo, marque la casilla y no ponga su nombre ni su teléfono.",
+      "cost": "gratis",
+      "source": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Opine sobre los permisos de aire. Anótese en la lista gratis de avisos públicos por correo electrónico de WVDEP. Cada aviso tiene una fecha límite para comentar, y usted puede pedir una audiencia pública antes de esa fecha.",
+      "cost": "gratis",
+      "source": "https://dep.wv.gov/daq/publicnoticeandcomment/Pages/default.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de emergencia para derrames de Virginia Occidental (1-800-642-3074)",
+      "why": "Reporte un derrame o una emisión. Llame primero al 911 si alguien está en peligro.",
+      "url": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "name": "West Virginia Department of Environmental Protection, WVDEP, la agencia ambiental del estado (304-926-0499)",
+      "why": "Olores, humo, polvo, basura tirada o agua contaminada que no es una emergencia.",
+      "url": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "name": "National Response Center, línea nacional de emergencias ambientales (1-800-424-8802)",
+      "why": "Línea federal para reportar una emergencia ambiental. Llame primero al 911.",
+      "url": "https://echo.epa.gov/report-environmental-violations"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the West Virginia English overlay (cards-WV/toxic-release-facilities.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker."
+}

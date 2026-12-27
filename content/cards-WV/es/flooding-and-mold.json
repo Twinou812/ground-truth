@@ -1,0 +1,64 @@
+{
+  "where_it_comes_from": "Muchos pueblos y casas de Virginia Occidental están en valles angostos junto a arroyos, donde el agua puede subir muy rápido. El 15 de febrero de 2025, una inundación golpeó el condado de McDowell y mató a varias personas. El 14 de junio de 2025, una inundación repentina golpeó la zona de Wheeling, en el condado de Ohio de este estado. Un pluviómetro de ahí midió 3 pulgadas de lluvia en cerca de una hora. Nueve personas murieron en las inundaciones de junio. La lluvia fuerte también puede causar deslizamientos de tierra en terrenos inclinados. Investigadores de West Virginia University calculan que el 53% de la tierra del estado tiene una probabilidad media o alta de tenerlos. Adentro, las goteras y fugas del techo, de las tuberías y de los aires acondicionados pueden causar humedad y moho aunque no haya inundación.",
+  "what_you_can_do": [
+    {
+      "step": "Busque su dirección exacta en el Flood Map Service Center (centro de mapas de inundación) de FEMA, que es gratis, para ver su zona de inundación. Recuerde: estar fuera de una zona de alto riesgo no es 'cero riesgo'.",
+      "cost": "gratis",
+      "source": "https://msc.fema.gov/portal/search"
+    },
+    {
+      "step": "¿El agua de la inundación llegó a su pozo privado? No tome el agua ni se lave con ella. No encienda la bomba ni la toque, porque le puede dar una descarga eléctrica. Las botas y los guantes de hule no protegen lo suficiente. Haga que un electricista o una compañía de pozos revise primero los cables. Pida a una compañía de pozos que limpie y desinfecte el pozo, y haga la prueba de bacterias de 7 a 10 días después. Espere a que la prueba salga limpia antes de tomarla. Pregunte por la prueba en el departamento de salud de su condado. En julio de 2026, el estado dijo que las personas afectadas por inundaciones podían analizar gratis el agua de su pozo de esa manera.",
+      "cost": "la prueba puede ser gratis después de una inundación; la limpieza varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    },
+    {
+      "step": "Antes de limpiar, tome fotos y video de todos los daños, para el seguro y para la ayuda. Use mangas largas, guantes y botas. Después llame a FEMA al 800-621-3362 para preguntar si hay ayuda para su condado, y a su compañía de seguros si tiene seguro contra inundaciones.",
+      "cost": "gratis",
+      "source": "https://ready.wv.gov/disaster-recovery"
+    },
+    {
+      "step": "Limpie el moho: pare el agua, seque por completo lo que esté mojado y talle las superficies duras con detergente y agua. No pinte ni ponga sellador encima del moho. Tire las alfombras y los paneles del techo que tengan moho. No use un sistema de calefacción o de aire acondicionado que pueda tener moho. Si el agua de la inundación vino del drenaje (aguas negras), llame a un profesional.",
+      "cost": "unos $5-20 para limpiar, más para reemplazar cosas",
+      "source": "https://www.epa.gov/mold/mold-cleanup-your-home"
+    },
+    {
+      "step": "¿Renta su casa? La ley de Virginia Occidental dice que su arrendador (landlord) debe hacer las reparaciones necesarias para que su casa esté en condiciones para vivir. Esa obligación puede parar si usted debe renta, así que siga pagando. La ley no pone un plazo para las reparaciones. Dígale por escrito qué hay que arreglar, y guarde fotos y copias. Si no lo arregla, llame a Legal Aid of West Virginia (ayuda legal gratis) al 1-866-255-4370 antes de dejar de pagar la renta.",
+      "cost": "gratis",
+      "source": "https://code.wvlegislature.gov/37-6-30/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Pregunte por la prueba de su pozo después de una inundación.",
+      "url": "https://health.wv.gov/article/west-virginia-department-health-urges-residents-protect-their-health-following-flooding"
+    },
+    {
+      "name": "FEMA: ayuda por desastres (800-621-3362)",
+      "why": "Pregunte si hay ayuda federal por inundación para su condado, y solicítela.",
+      "url": "https://ready.wv.gov/disaster-recovery"
+    },
+    {
+      "name": "West Virginia 2-1-1 (marque 2-1-1, o mande un mensaje de texto con su código postal al 898-211)",
+      "why": "Gratis, las 24 horas del día. Encuentra refugio, comida, ayuda para limpiar y otra ayuda local.",
+      "url": "https://bfa.wv.gov/page/west-virginia-211"
+    },
+    {
+      "name": "Legal Aid of West Virginia, ayuda legal (1-866-255-4370)",
+      "why": "Ayuda con un arrendador, un reclamo de seguro, un problema con un contratista, o documentos perdidos en una inundación.",
+      "url": "https://ready.wv.gov/disaster-recovery"
+    },
+    {
+      "name": "Cruz Roja Americana, American Red Cross (1-800-733-2767)",
+      "why": "Refugio y ayuda básica después de un desastre.",
+      "url": "https://ready.wv.gov/disaster-recovery"
+    },
+    {
+      "name": "FEMA Flood Map Service Center",
+      "why": "Mapa de inundaciones gratis. Escriba su dirección. La página está en inglés.",
+      "url": "https://msc.fema.gov/portal/search"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the West Virginia English overlay (cards-WV/flooding-and-mold.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker. Links, Dec 26, 2026: the FEMA items pointed to a page of questions and answers. It now opens the address search, https://msc.fema.gov/portal/search, opened that day; the page is in English only."
+}

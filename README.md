@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona and Arkansas.
+no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona, Arkansas and West Virginia.
 
 Live at https://ground-truth.onthehousesoftware.com
 

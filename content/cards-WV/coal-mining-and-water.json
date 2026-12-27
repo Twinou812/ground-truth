@@ -1,0 +1,185 @@
+{
+  "id": "coal-mining-and-water",
+  "name": "Coal mining and your water",
+  "category": "water",
+  "what_it_is": "Coal mining breaks up rock that was sealed underground. When air and water reach that rock, minerals and metals can wash out into streams and groundwater. Mining and blasting can also change how much water a well has.",
+  "where_it_comes_from": "It can come from working mines, old mines, 'valley fills' (broken rock dumped into valleys after mountaintops are mined) and coal slurry (the dirty water left from washing coal). It can bring iron, manganese, sulfate, aluminum, selenium and sometimes arsenic or lead, and it can make water acidic. Duke University scientists counted 1,544 valley fills in part of southern West Virginia. In the Upper Mud River, selenium and sulfate rose as more land upstream was mined. Mines replanted almost 20 years earlier were still adding pollution. But iron and manganese also come from natural rock. In federal samples from across the state from 1993 to 2008, 57% were over EPA's guide level for iron and 62% for manganese.",
+  "health": [
+    {
+      "statement": "Water with a lot of manganese may affect children's learning and attention. The studies don't all agree. Babies are the main worry, so EPA gives a special caution for them.",
+      "certainty": "low",
+      "who_studied": "A study of 362 children in Canada found lower IQ scores as manganese in tap water went up. A second Canadian study of 259 children, at lower levels, found no clear link. A review of 55 studies found that manganese in hair went with lower IQ, but found no clear effect when it combined the studies of water. A study of 643,401 children in Denmark linked water over 100 ppb with more of one type of ADHD. These studies can show a link, not prove a cause.",
+      "sources": [
+        "PMID:20855239",
+        "PMID:28716743",
+        "PMID:33008482",
+        "PMID:32955354",
+        "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+      ]
+    },
+    {
+      "statement": "People in Appalachian coal mining counties die at higher rates than people in other places, even after allowing for age. Scientists disagree about how much of that comes from the mining itself and how much from poverty, smoking and other causes.",
+      "certainty": "contested",
+      "who_studied": "Studies led by a West Virginia University researcher compared death records by county. They found more deaths in the heaviest mining counties, even after counting poverty and smoking. The university paid for two of them. A Yale team used similar records and found mining did not explain it on its own. The National Mining Association, a coal industry group, paid for that study. A University of Pittsburgh team found no link with total deaths, but 4% to 6% more cancer deaths in the counties that mined the most. Its money came from a research group funded by coal companies. All of these compared counties, not people, and none measured anyone's water.",
+      "sources": [
+        "PMID:19618791",
+        "PMID:18461350",
+        "PMID:22258162",
+        "PMID:25376412",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether living near mountaintop mining raises the risk of birth defects.",
+      "certainty": "contested",
+      "who_studied": "A study of 1.9 million births in four states found 26% more birth defects reported in mountaintop mining counties. A later study of West Virginia births found the gap almost disappeared once it counted which hospital reported the birth. A consulting firm did that study, with money from a research group funded by coal companies. A 2022 study looked at 95,581 births in eastern Kentucky, using distance from the mother's home. It found about twice as many stomach and bowel defects near mines, but that rested on 46 babies. It found no clear rise in other defects. It did not count which hospital reported the birth.",
+      "sources": [
+        "PMID:21689813",
+        "PMID:25388330",
+        "PMID:35951600",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Living close to active surface mining during pregnancy may slightly raise the chance of a baby being born early or small. The clues so far point more to dust in the air than to water.",
+      "certainty": "low",
+      "who_studied": "Virginia Tech scientists matched 194,084 birth records from West Virginia, Kentucky, Virginia and Tennessee to satellite pictures of mines within about 3 miles of the mother's home. The odds of an early birth were about 9% higher with more mining nearby, and of a small baby about 6% higher. When they looked at air and water separately, the link held for air and was weaker for water. An older study by a consulting firm, comparing counties, said smoking and other causes explained most of the difference in small babies.",
+      "sources": [
+        "PMID:35702501",
+        "PMID:33778360",
+        "PMID:28953269"
+      ]
+    },
+    {
+      "statement": "We don't know whether mountaintop mining makes people living nearby sick through their water. The best review so far said the studies were too weak to decide either way. That is not the same as finding it harmless.",
+      "certainty": "unknown",
+      "who_studied": "A 2017 review by scientists at the National Institutes of Health looked at 33 studies of people. It found serious weak points in all of them. It also noted who paid: 16 of the studies did not say, 5 had money from outside the mining industry, and 7 had money from energy companies, which said they had no role in the work. The only papers that found no harm had energy company money. In August 2017 the U.S. Interior Department told the National Academies to stop a new study of this question. It was never restarted, and no report came out.",
+      "sources": [
+        "PMID:28738262",
+        "https://www.nationalacademies.org/projects/DELS-BESR-16-03/past-events"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on private wells or springs near working or old mines, since no one tests that water for them. Babies on formula made with high-manganese water. In one Mingo County area, coal slurry was pumped underground. A biologist who tested water at 18 homes there told a journal in 2011 that half the wells had lead over the drinking water standard. Manganese ran as high as 4,063 ppb. Some other wells there were in good shape. In 2009, a state investigation found that slurry chemicals had moved into flooded mines at two of four sites. It found no harm to streams from slurry alone. It could not tell how far the groundwater was affected, because there was too little testing.",
+  "limits": [
+    {
+      "label": "EPA guide level for manganese (taste and stains)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "Secondary level, not enforceable and not based on health.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA health advisory for manganese",
+      "value": "0.3",
+      "unit": "mg/L (300 ppb)",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA guide level for iron",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Secondary level for taste, color and stains. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA guide level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary level for taste. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA legal limit for selenium (public water)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "MCL. None of 139 West Virginia private wells tested in 2010 was over it.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for arsenic (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL. See the arsenic card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No agency sets limits for private wells. Use the levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Start a water folder. Write down the date of any change in color, smell, taste or water level, take photos, and keep every test result. This is your proof if you ever need it.",
+      "cost": "free",
+      "source": "https://dep.wv.gov/WWE/Programs/nonptsource/HomeOwner/Documents/Monitoringyourwell.pdf"
+    },
+    {
+      "step": "Is your home within half a mile of the permit area of a new surface mine? Say yes to the 'preblast survey,' a check of your home and water before blasting. The mining company must tell you in writing at least 30 days before blasting starts. The survey must include a test of your well water, and the state must give you a copy. It also covers blasting on the surface for a new underground mine, like for roads or shafts, but not the digging underground. Don't sign a paper giving it up without thinking it over. It can be your best proof later.",
+      "cost": "free to ask for",
+      "source": "https://code.wvlegislature.gov/pdf/22-3-13a/"
+    },
+    {
+      "step": "Did your water go bad, change color or dry up near a working mine? Call the state's mining office at 304-926-0499 right away and ask for an inspector. Give the address, county and directions. For a spill or other mine emergency, call 1-800-642-3074. If someone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://dep.wv.gov/dmr"
+    },
+    {
+      "step": "Know what the law says. If mining harms your water supply, the company must replace it. It must bring emergency drinking water within 24 hours and temporary water within 72 hours. Within 30 days it must start on a permanent supply or give the state a plan. It has 2 years to finish, unless the state allows more. The law says this covers all mining, so it includes underground mines. One extra help is clear only for surface mines. If a state inspector finds damage, and a preblast survey showed good water before, the law assumes the mine did it unless the company proves otherwise. For underground mines, two parts of the law seem to disagree about that help, so ask a lawyer. You can also lose your right to new water by signing it away, so get advice before you sign.",
+      "cost": "free to read",
+      "source": "https://code.wvlegislature.gov/22-3-24/"
+    },
+    {
+      "step": "If you think an old, abandoned mine hurt your water, ask the state about its waterline program for abandoned mine areas. There is a form to ask for help. Call 304-926-0499.",
+      "cost": "free to ask",
+      "source": "https://dep.wv.gov/dlr/aml/Pages/Waterlines-ApplicationForAssistance.aspx"
+    },
+    {
+      "step": "If you have a well in the southern coalfields, ask your county health department about methane, a gas that can burn or explode. In 170 West Virginia wells tested from 1997 to 2005, 26 had enough to watch or act on. Of those, 22 were in eight southern coalfield counties. Keep flames and sparks away from the well. If a test finds a lot, call the health department right away and ask about venting the well.",
+      "cost": "free to ask",
+      "source": "https://pubs.usgs.gov/fs/2006/3011"
+    },
+    {
+      "step": "Test your well before mining starts, and again if anything changes. For homes near mining, the state lab suggests regulated metals ($60), secondary metals, which include manganese and aluminum ($45), and pH and dissolved solids ($30). Add iron ($20) and sulfate ($20). Call 304-965-2694.",
+      "cost": "about $175 plus fees for the full set",
+      "source": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Water%20Pamphlet.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "West Virginia DEP Division of Mining and Reclamation (304-926-0499)",
+      "why": "Report a mining problem, a damaged or dry well, or blasting damage.",
+      "url": "https://dep.wv.gov/dmr"
+    },
+    {
+      "name": "West Virginia DEP emergency spill line (1-800-642-3074)",
+      "why": "For an emergency only, such as a black water spill in a creek. If someone is in danger, call 911 first.",
+      "url": "https://dep.wv.gov/dmr"
+    },
+    {
+      "name": "West Virginia DEP abandoned mine lands waterline program (304-926-0499)",
+      "why": "Ask for the form if an old mine may have ruined your water.",
+      "url": "https://dep.wv.gov/dlr/aml/Pages/Waterlines-ApplicationForAssistance.aspx"
+    },
+    {
+      "name": "West Virginia Office of Laboratory Services, water chemistry lab (304-965-2694)",
+      "why": "Order metals, sulfate and pH tests for your well.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx"
+    },
+    {
+      "name": "Your county health department",
+      "why": "Bacteria tests, methane questions, and help understanding a result.",
+      "url": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a mine changed your water. High iron and manganese are common in West Virginia well water, so a bad test alone doesn't prove it. A test from before the mining is what shows a change. We also can't tell you if an illness came from mining. Rules and phone lines can change, and this card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "West Virginia card written 2026-12-25. Unless a field is here, the base card (Texas file) text is used. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Dec 8 to 24, 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) State lab, Office of Laboratory Services (OLS), Environmental Chemistry https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx : kits by phone at 304-965-2694 or by bottle request form; tests 'regulatory and household wells'. The page itself lists no prices. (b) Prices are on the water sample form, document QCDEC-049-R8 'effective May 2026' (file name says Apr2026) https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf , under state rule 64CSR51: private well set $212 (As, Ba, Be, Cd, Cr, Ni, Tl, Sb, Se, Pb, Cu, Hg, U, Na, Fe, fluoride, nitrate + nitrite); regulatory metals (includes arsenic) $60; lead or copper $20 each, $32 both; fluoride $20; nitrate + nitrite $15; iron $20; sulfate $20; secondary metals (Al, Mn, Ag, Zn) $45; wet chemistry (pH, dissolved solids, hardness and others) $30; $5 processing fee per sample except fluoride-only; a $12 handling fee 'may be applied'. The bottle request form (Apr 2026) shows the same prices and says to allow one week for delivery. Postage and result times are not stated. The $212 set does NOT include manganese, sulfate or bacteria. (c) OLS pamphlet for well owners https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Water%20Pamphlet.pdf (undated): start with total coliform, regulated metals, secondary metals, nitrate + nitrite; coliform and nitrate every year; for mining nearby, regulated and secondary metals, pH, dissolved solids. (d) Certified lab list dated 8-20-26 https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf : certificates, many expiring 1/31/2027, so the link will change; it does not say which labs take home-well samples; only the first 100,000 characters were read. (e) Well permits: a permit from the local (county) health department is needed before drilling, changing or abandoning a well, and a licensed driller must do it: https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/ (stored copy Dec 24, 2026). (f) CDC and state study of 139 private wells in 10 counties (Calhoun, Roane, Wirt; Greenbrier, Mercer, Summers; Grant, Hampshire, Hardy, Mineral), Aug to Sept 2010, full text read, PMID 28215805, https://doi.org/10.1016/j.scitotenv.2017.02.018 . Owners volunteered, so it is not a random sample, and it left out the southern coalfield counties and Berkeley and Jefferson. (g) NAMES: the health department (DHHR) was split into separate departments; these offices now sit in the West Virginia Department of Health, but their pages are still at dhhr.wv.gov and oehs.wvdhhr.org, so links may move. WVU: no current WVU Extension well-testing service was confirmed, so none is listed. HUMAN CHECK: call 304-965-2694 and ask if anyone can order a home-well kit, the full price with postage, and how long results take. || COAL CARD: new whole card, written for West Virginia. All studies were read in PubMed (abstracts; full text where noted). WHAT IT PUTS IN WATER: list of metals and slurry: EHP news story, PMID 22171378 (full text). 1,544 valley fills in an 11,500 square km area, and pH and selenium tied to fill size: PMID 26800154 (Duke). Upper Mud River: PMID 22160676 ('mines reclaimed nearly two decades ago continue to contribute significantly'). Iron 57%, manganese 62%, and 25% of samples over 300 ppb manganese: USGS SIR 2012-5186 abstract, https://pubs.usgs.gov/publication/sir20125186 ; it covers untreated groundwater, not only home wells. CDC and state 2010 study (PMID 28215805): iron over the guide in 30.9% and manganese in 48.9% of 139 wells, in all regions sampled; it did not measure mining and skipped the southern coalfields. Low pH: NIH review text (PMID 28738262) and PMID 26800154. MANGANESE: PMID 20855239 (362 children, Quebec, 2.4 IQ points lower per 10-fold rise), 28716743 (259 children, no clear link, girls and boys differed), 33008482 (55 studies; combined water result not significant), 32955354 (Denmark, 643,401; inattentive type only). Also read: 30797767 (10 of 12 cognitive studies reported harm) and 28564632 (Bangladesh, 1,265 children, no harm to cognition, more conduct problems). 'Low' is our judgment. MORTALITY: 19618791, 18461350 (Hendryx, West Virginia University at the time), 22258162 (Borak, Yale; correction published J Occup Environ Med 2012;54(7):899, and Hendryx and Ahern replied, PMID 22796918, not read), 25376412 (Pittsburgh; 4% to 6% cancer excess in the highest quartiles). Also read: 25806416 (Pittsburgh; higher death rates and poverty in West Virginia coal counties), 20503192, 20361230, 21786205 (door-to-door survey, 773 adults, self-reported cancer twice as common) and 23944284 (Kentucky, 952 adults, no difference in self-reported cancer). BIRTH DEFECTS: 21689813 (Ahern, 1,889,071 births, ratio 1.26), 25388330 (Lamm, consulting firm; hospital-adjusted ratio 1.08, 0.97 to 1.20), 35951600 (full text; 46 exposed babies with gut defects; authors did not adjust for hospital). EARLY OR SMALL BABIES: 35702501 (odds 1.09 early, 1.06 small; water path 'less evident'), 33778360, 36284528 (Virginia Tech); 28953269 (Lamm group; tobacco and other factors explained 75% to 100%); also read 20091110 (West Virginia, 16% higher odds of low birth weight in heavy mining counties). '3 miles' is their 5 km. NIH REVIEW: 28738262 full text; its funding counts (16, 5, 7) and 'The only papers to report no adverse effects of coal mining had energy sector funding' are its words; it adds that funders were said to have no role and that publication bias could explain it. It does not name which papers had the money. NATIONAL ACADEMIES: project page says 'This study was not restarted nor was a product released'; statement of August 21, 2017 gives the Interior Department's reason as a budget review of grants over $100,000. MINGO COUNTY: Ben Stout, Wheeling Jesuit University, quoted in PMID 22171378 (up to 4,063 ppb manganese); not a published study, tied to a lawsuit area, and some homes later got city water. SLURRY: WVDEP investigation, https://dep.wv.gov/dmr/studies%20and%20investigations/Documents/Slurry%20UIC%20Investigation.pdf ; it announced a moratorium on new injection approvals. HUMAN CHECK: whether that moratorium still stands was not found, so the card doesn't mention it. LAW: W. Va. Code 22-3-24 read twice. Subsection (g) says the presumption in (c) does not apply to underground mines, their surface effects; a closing paragraph added in 2006 says 'notwithstanding' (g) the section applies to all mining operations for water claims. How courts read the two together was not checked, so the card sends people to a lawyer. The owner can waive replacement. PREBLAST SURVEY: 22-3-13a: notice to owners and occupants within one-half mile of the permitted area, at least 30 days before; survey includes water analysis for supplies other than public utilities; state gives a copy. The text does not say who pays; the duty is on the operator. It does not cover all underground mining, which is why the first test may be the owner's own. HUMAN CHECK by a West Virginia lawyer or the DEP before launch. PRICES: from the state form in (b), the pamphlet (c) says which tests to run near mining; $60 + $45 + $30 + $20 + $20 = $175. PHONES: 304-926-0499 and 1-800-642-3074 are on https://dep.wv.gov/dmr (stored Dec 24, 2026). An older DEP guide (2018) gives 304-926-0490 for the mining division. ABANDONED MINES: the DEP page links a waterline application but we could not read who qualifies (the usual federal cutoff date was not confirmed, so it is not stated). METHANE: USGS Fact Sheet 2006-3011: 131 of 170 wells had some, 26 over 10 mg/L, 13 of those over 28 mg/L, none on hilltops. MANGANESE ADVISORY: EPA 2004 document read from a copy on South Dakota's state site. SELENIUM and ARSENIC limits: table 2 of PMID 28215805 lists the same numbers; the EPA table was checked for the base cards on 2026-12-23. LEFT OUT: miners' own health (black lung), dust, floods, the 2014 Elk River chemical spill, and drinking water violations near mines (a paper in the NIH review; most were missed tests). || SECOND READER 2026-12-25: LAW read at code.wvlegislature.gov on 2026-12-26. 22-3-24(b): 'Any operator shall replace the water supply ... proximately caused by the surface mining operation, unless waived by the owner'. (g) takes underground mines out of (c), the presumption, only. The closing paragraph (2006): 'Notwithstanding the provisions of subsection (g) ... the provisions of this section shall apply to all mining operations for water replacement claims'. The old card said 'That help is written for surface mines, not underground ones', which could make an underground neighbor think the company owes nothing. Within 30 days the operator may also file a plan, and the state may extend 2 years. HUMAN CHECK by a lawyer: does the presumption reach underground mines. 22-3-13a: half a mile is from 'the permitted area', not from the blast; (h) leaves out 'the extraction of minerals by underground mining methods', (a)(2) covers surface blasting for underground mines, haul roads and shafts, where the state may limit notice to half a mile from the blasting area. It doesn't say who pays. SLURRY: WVDEP report says 'Definitive conclusions could not be drawn on the extent of the effects of slurry injection' on groundwater; the old card wrongly said no harm was found there. MINGO: quote is 'half the wells had lead above drinking water standards'; 'the first time' was not seen and was cut; the news story has a correction (Dec 2011) that was not read. FUNDING: table in the NIH review's supplement: Borak 2012 'National Mining Association (states that funder had no role in work)'; Lamm 2015 and Buchanich 2014 'ARIES (states that authors are independent researchers)'; two Hendryx papers, Regional Research Institute, WVU; Ahern 2011 not reported. ARIES partners are coal companies and a railroad (Virginia Tech news, 2011). Lamm told Human Rights Watch that the companies had no role in the paper. KENTUCKY: medium exposure ratio 1.49 was not significant (high 1.99, low 1.88). All 19 PubMed records reread; numbers and certainty labels match. MUD RIVER: the paper says some solutes, selenium among them, were lower below the two closed mines, so the card now says only 'adding pollution'. MOVED OUT of where_it_comes_from: CDC and state 2010 test (iron and manganese high in every region sampled); 80% of the 300 federal wells were public supply wells, sampled before treatment. METHANE: over 28 mg/L, USGS says 'immediately contact' the county health department; 10 to 28, consider removing ignition sources."
+}

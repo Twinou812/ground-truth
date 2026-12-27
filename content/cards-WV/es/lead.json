@@ -1,0 +1,54 @@
+{
+  "where_it_comes_from": "El plomo normalmente llega al agua desde las tuberías, las llaves, la soldadura y las piezas de latón de la casa o de la línea que viene de la calle, no del río ni del acuífero. Las casas construidas antes de 1986 tienen más probabilidad de tener plomería con plomo, y los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa. En 2010, los CDC y el estado analizaron 139 pozos privados en Virginia Occidental. Uno pasó de 15 ppb, y cerca de 3 de cada 10 tenían algo de plomo. Esas muestras se tomaron después de dejar correr el agua 3 minutos, casi siempre de llaves de afuera, así que pueden no mostrar el plomo que se junta en las tuberías de la cocina durante la noche.",
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla. Limpie de vez en cuando la rejillita (aireador) de la llave, porque ahí se pueden juntar pedacitos de plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pida al médico o a la clínica de su hijo una prueba de plomo en la sangre. La regla de Virginia Occidental dice que a todos los niños se les debe hacer la prueba al cumplir 1 año y otra vez a los 2 años. También a los niños desde los 3 años y antes de cumplir 6 que nunca se la han hecho.",
+      "cost": "varía",
+      "source": "https://dhhr.wv.gov/wvchildhoodleadpoisoning/regulations"
+    },
+    {
+      "step": "Haga analizar su agua. La prueba de plomo del laboratorio estatal se pide al 304-965-2694. Pida la de 'first draw' (primera agua), que revisa el agua que estuvo parada en las tuberías. Si tiene agua de la ciudad, llame también a su compañía de agua y pregunte sobre el plomo.",
+      "cost": "$20 más un cargo de $5; $32 por plomo y cobre; puede haber un cargo de manejo de $12",
+      "source": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf"
+    },
+    {
+      "step": "Si se encuentra plomo, use un filtro certificado para reducir el plomo (debe decir que está certificado según una norma NSF/ANSI para reducir el plomo). Cambie el cartucho a tiempo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/lead-in-drinking-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Si tiene agua de la ciudad: pregunte si su casa tiene una línea de servicio de plomo y cómo hacer analizar su agua. El número está en su recibo del agua.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "name": "West Virginia Childhood Lead Poisoning Prevention Program (programa para prevenir el envenenamiento por plomo en niños; 304-558-5388 o 1-800-642-8522)",
+      "why": "Preguntas sobre la prueba de plomo en la sangre de un niño y qué hacer después de un resultado alto.",
+      "url": "https://dhhr.wv.gov/wvchildhoodleadpoisoning/regulations"
+    },
+    {
+      "name": "West Virginia Office of Laboratory Services (laboratorio estatal de química del agua; 304-965-2694)",
+      "why": "Pida una prueba de plomo para su llave o su pozo.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-WV/lead.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

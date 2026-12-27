@@ -164,3 +164,11 @@ Changes made to the published data files after they were built by the pipeline.
 
 ## 2026-12-26 (JOB95): Oklahoma's Osage County line goes by land
 - 15 ZIP code areas with 1% or more of their land in Osage County and wells on the other side now say that their well counts leave that county out, whatever county they are named for (meta.unknown_zips in oil-gas.json). It was 7 before. No count changed.
+
+## 2026-12-26 (JOB54j): West Virginia added
+- Built by pipeline-us/ and pipeline-local/, not by hand. 413 community water systems, 0 of them told by county because nothing ties them to a ZIP code.
+- The county and the point of a ZIP code follow its people (pipeline-us/by_people.py): 14 have another county than by land, and 5 another point.
+- Sites that EPA's file has in the wrong place now stand where public papers show them (pipeline-us/places/facility_points.csv): Weyerhaeuser Sutton OSB mill, Marshall County Coal Resources.
+- 1,651 health violations from before the five years a report lists, 57 of them still open in EPA's file at 34 systems (pipeline/older.py).
+- FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
+- 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.

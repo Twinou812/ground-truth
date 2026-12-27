@@ -1,0 +1,109 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      247,
+      268
+    ]
+  ],
+  "water_lookup": "https://oehs.wvdhhr.org/eed/compliance-enforcement/wv-drinking-water-viewer/",
+  "water_office": {
+    "phone": "3045582981",
+    "en": "West Virginia's Office of Environmental Health Services",
+    "es": "a la Oficina de Servicios de Salud Ambiental de Virginia Occidental"
+  },
+  "links": {
+    "boil": "https://oehsportal.wvdhhr.org/boilwater",
+    "radon": "https://oehs.wvdhhr.org/radon",
+    "pfas": "https://dep.wv.gov/key-issues/Pages/PFAS.aspx"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "West Virginia tested the untreated water of 279 public systems for PFAS from 2019 to 2021, and found some in 67 of them. In 2022, 37 of those systems had their treated water tested, and 27 had some. State law keeps system locations out of the public data files, so this report can't show yours. Call your water system and ask for its PFAS results in treated water.",
+      "es": "Virginia Occidental analizó el agua sin tratar de 279 sistemas públicos para buscar PFAS entre 2019 y 2021, y encontró algo en 67. En 2022 se analizó el agua ya tratada de 37 de esos sistemas, y 27 tenían algo. Una ley del estado no permite poner la ubicación de los sistemas en los archivos públicos, así que este informe no puede mostrar el suyo. Llame a su sistema de agua y pida sus resultados de PFAS en el agua ya tratada.",
+      "url": "https://dep.wv.gov/key-issues/Pages/PFAS.aspx"
+    },
+    {
+      "section": "water",
+      "en": "One visit by an inspector can put many lines on a water system's record on the same day. A long list doesn't always mean many problems over time. Look at the dates.",
+      "es": "Una sola visita de un inspector puede poner muchas líneas el mismo día en el historial de un sistema de agua. Una lista larga no siempre significa muchos problemas a lo largo del tiempo. Fíjese en las fechas."
+    },
+    {
+      "section": "well",
+      "en": "To have a well or spring tested for germs, start with your county health department. For arsenic, lead and other metals, call the state lab at 304-965-2694.",
+      "es": "Para analizar un pozo o un manantial y buscar gérmenes, empiece con el departamento de salud de su condado. Para arsénico, plomo y otros metales, llame al laboratorio del estado al 304-965-2694."
+    },
+    {
+      "section": "well",
+      "en": "Don't count on a roadside spring, even if the water is clear and cold. A study tested six springs in McDowell County and nearby parts of Virginia and Kentucky. Every sample had coliform bacteria, a sign that germs can get in, and more than half had E. coli.",
+      "es": "No confíe en un manantial al lado del camino, aunque el agua sea clara y fría. Un estudio analizó seis manantiales en el condado de McDowell y zonas cercanas de Virginia y Kentucky. Todas las muestras tenían bacterias coliformes, una señal de que pueden entrar gérmenes, y más de la mitad tenía E. coli.",
+      "url": "https://www.mdpi.com/2073-4441/12/3/888"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Boone",
+        "Fayette",
+        "Lincoln",
+        "Logan",
+        "McDowell",
+        "Mercer",
+        "Mingo",
+        "Raleigh",
+        "Wayne",
+        "Wyoming"
+      ],
+      "zips": [
+        "25962"
+      ],
+      "en": "If a coal mine is planned or working near you, test your well before and during the mining, and keep the results. State law says a mine operator must replace a water supply its mining harmed, unless the owner gave up that right. So read any paper before you sign it. An earlier test helps show what changed.",
+      "es": "Si planean o trabajan una mina de carbón cerca de usted, mande analizar su pozo antes y durante la minería, y guarde los resultados. La ley del estado dice que la compañía minera debe reemplazar el agua que su minería haya dañado, a menos que el dueño haya renunciado a ese derecho. Por eso, lea todo papel antes de firmarlo. Un análisis anterior ayuda a mostrar qué cambió.",
+      "url": "https://code.wvlegislature.gov/22-3-24/"
+    },
+    {
+      "section": "nearby",
+      "en": "This report can't tell you if there is an old mine under your home. The state's survey says its underground mine maps have gaps. For a mine opening, sinking ground or orange water, call the state at 1-304-926-0499. For danger, call 911.",
+      "es": "Este informe no puede decirle si hay una mina vieja debajo de su casa. El servicio geológico del estado dice que a sus mapas de minas subterráneas les faltan partes. Si ve una entrada de mina, tierra que se hunde o agua anaranjada, llame al estado al 1-304-926-0499. Si hay peligro, llame al 911.",
+      "url": "https://dep.wv.gov/dlr/aml/Pages/default.aspx"
+    },
+    {
+      "section": "climate",
+      "en": "About half of West Virginia's land has a medium or high chance of landslides, but only about 4 in 100 buildings are on it. We can't say which side your home is on. The state has a landslide map you can open.",
+      "es": "Cerca de la mitad de la tierra de Virginia Occidental tiene una probabilidad mediana o alta de deslizamientos de tierra (deslaves), pero solo unos 4 de cada 100 edificios están ahí. No podemos decir en qué lado está su casa. El estado tiene un mapa de deslaves que usted puede abrir.",
+      "url": "https://mapwv.gov/landslide",
+      "link": {
+        "en": "Open the state's landslide map",
+        "es": "Abrir el mapa de deslaves del estado"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Boone",
+        "Fayette",
+        "Lincoln",
+        "Logan",
+        "McDowell",
+        "Mercer",
+        "Mingo",
+        "Raleigh",
+        "Wayne",
+        "Wyoming",
+        "Clay",
+        "Nicholas",
+        "Webster"
+      ],
+      "en": "We found no state fine-particle monitor in this county. The number above comes from a computer model that fills in between monitors farther away.",
+      "es": "No encontramos un monitor estatal de partículas finas en este condado. El número de arriba viene de un modelo de computadora que calcula lo que hay entre monitores más lejanos."
+    }
+  ],
+  "must_have": {
+    "files": [
+      "oil-gas.json",
+      "oil-gas-points.json",
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  }
+}

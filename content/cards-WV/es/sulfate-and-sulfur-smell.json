@@ -1,0 +1,50 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. En Virginia Occidental, las minas de carbón también pueden agregar sulfato, porque la roca que rodea el carbón puede tener azufre. Un proyecto federal que vigiló pozos de casas cerca de minas de superficie en Virginia Occidental, Virginia y Kentucky en 2000 y 2001 encontró hasta 991 mg/L de sulfato en un pozo. Ese es el más alto, no uno típico.",
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y los visitantes o nuevos residentes que no están acostumbrados al agua con mucho sulfato. El gas de sulfuro de hidrógeno se puede acumular en espacios cerrados como los fosos y las casetas de pozo, así que solo personas capacitadas deben entrar en ellos. Las familias cerca de minas de carbón deben tomar más en serio un olor fuerte dentro de la casa. En casas de tres comunidades mineras de Virginia Occidental, analizadas de 2006 a 2011, un científico de la Universidad Marshall midió en el aire suficiente de este gas para pasar los niveles de seguridad para la salud mientras corría el agua. Fue un estudio de lugares con un problema, no de todo el estado.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, abra la llave del agua fría y luego la del agua caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Si el olor es fuerte dentro de su casa y vive cerca de una mina, avise a la oficina de minas del estado al 304-926-0499. Pregunte también al departamento de salud de su condado si alguien puede revisar el aire.",
+      "cost": "gratis",
+      "source": "https://dep.wv.gov/dmr"
+    },
+    {
+      "step": "Haga analizar el agua del pozo para ver si tiene bacterias coliformes y nitrato, para descartar aguas negras. El departamento de salud de su condado se encarga de la prueba de bacterias y fija el precio. La prueba de nitrato del laboratorio del estado cuesta $15 más un cargo de $5.",
+      "cost": "varía según el condado",
+      "source": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "step": "Analice el sulfato en el laboratorio del estado, 304-965-2694. Si está alto, use agua embotellada para preparar la fórmula del bebé. Pregunte también al laboratorio por el sulfuro de hidrógeno, porque el gas sale rápido del agua y la muestra se maneja de forma especial.",
+      "cost": "$20 más un cargo de $5; puede haber un cargo de manejo de $12",
+      "source": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Pruebas de bacterias y ayuda para saber si están llegando aguas negras al pozo.",
+      "url": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "name": "West Virginia Office of Laboratory Services (laboratorio estatal de química del agua; 304-965-2694)",
+      "why": "Pida pruebas de sulfato y nitrato. Pregunte cómo tomar una muestra para el sulfuro de hidrógeno.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx"
+    },
+    {
+      "name": "Division of Mining and Reclamation del West Virginia DEP (oficina estatal de minas; 304-926-0499)",
+      "why": "Si el olor o el sabor empezó después de que hubo minas o explosiones cerca.",
+      "url": "https://dep.wv.gov/dmr"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-WV/sulfate-and-sulfur-smell.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker."
+}

@@ -1,0 +1,111 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste or flood water. They get in through a cracked cap, a damaged casing or a bad seal. In West Virginia this is common. When CDC and the state tested 139 private wells in 10 counties in 2010, about 1 in 3 had coliform and 1 in 20 had E. coli. Roadside springs can be worse. In a small study of six springs in Central Appalachia, one of them in McDowell County, every sample had coliform and more than half had E. coli. In some places sewage still runs into creeks. In 2024, EPA said homes in the McDowell County towns of Keystone and Northfork generally rely on 'straight pipes' that empty into Elkhorn Creek.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in West Virginia.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "The state lab says the level of coliform bacteria allowed in drinking water is zero. If your test finds any, don't drink the water until the well is fixed and a new test is clean.",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If a test finds E. coli, or your water system sends a boil water notice, use bottled water or boil it first. Bring it to a full rolling boil for 1 minute, then let it cool. Do this for water you drink, cook with or brush your teeth with, and for pets. If you feed a baby formula, use the ready-to-use kind if you can.",
+      "cost": "free",
+      "source": "https://cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Don't count on a roadside spring, even if the water is clear, cold and tastes good. The state does not approve springs or cisterns for home drinking water unless they have a chlorinator or ultraviolet (UV) light to kill germs.",
+      "cost": "free",
+      "source": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "step": "Test your well or spring for bacteria at least once a year, and after a flood, a well repair, or a change in taste, color or smell. Start with your county health department. Ask for the bacteria water test (form SW-253). A trained worker can often collect the sample and look over your well. In Greenbrier County the visit costs $25, or nothing if a doctor asks for the test, and the state lab bills $20 more.",
+      "cost": "set by each county; $45 in Greenbrier County",
+      "source": "https://greenbrierhealth.wv.gov/environmental-health/water-septic/"
+    },
+    {
+      "step": "If you collect the sample yourself, use only the sterile bottle the lab gives you, and get it back fast. The state lab needs to start the test within 30 hours. It takes samples straight from the public only now and then, by arrangement, so call 304-558-3530 first.",
+      "cost": "ask when you call",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "step": "If the test is positive, the well needs to be fixed, disinfected and tested again before you drink from it. Your county health worker can explain how. Fix cracks and the well cap first, or the germs will come back. After a flood, don't turn on the pump until an electrician or well contractor has checked the wiring, because it can shock you.",
+      "cost": "varies",
+      "source": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Bacteria water tests, help disinfecting a well, septic and sewage problems, and well permits.",
+      "url": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "name": "West Virginia Office of Laboratory Services, water bacteria lab (304-558-3530)",
+      "why": "Ask if they can take your sample, or which nearby lab can.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx"
+    },
+    {
+      "name": "West Virginia certified drinking water labs (state list, August 2026)",
+      "why": "Find a certified lab. Look for microbiology. Some city water plants are on the list. Call first to ask if they take home-well samples.",
+      "url": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "West Virginia card written 2026-12-25. Unless a field is here, the base card (Texas file) text is used. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Dec 8 to 24, 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) State lab, Office of Laboratory Services (OLS), Environmental Chemistry https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx : kits by phone at 304-965-2694 or by bottle request form; tests 'regulatory and household wells'. The page itself lists no prices. (b) Prices are on the water sample form, document QCDEC-049-R8 'effective May 2026' (file name says Apr2026) https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf , under state rule 64CSR51: private well set $212 (As, Ba, Be, Cd, Cr, Ni, Tl, Sb, Se, Pb, Cu, Hg, U, Na, Fe, fluoride, nitrate + nitrite); regulatory metals (includes arsenic) $60; lead or copper $20 each, $32 both; fluoride $20; nitrate + nitrite $15; iron $20; sulfate $20; secondary metals (Al, Mn, Ag, Zn) $45; wet chemistry (pH, dissolved solids, hardness and others) $30; $5 processing fee per sample except fluoride-only; a $12 handling fee 'may be applied'. The bottle request form (Apr 2026) shows the same prices and says to allow one week for delivery. Postage and result times are not stated. The $212 set does NOT include manganese, sulfate or bacteria. (c) OLS pamphlet for well owners https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Water%20Pamphlet.pdf (undated): start with total coliform, regulated metals, secondary metals, nitrate + nitrite; coliform and nitrate every year; for mining nearby, regulated and secondary metals, pH, dissolved solids. (d) Certified lab list dated 8-20-26 https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf : certificates, many expiring 1/31/2027, so the link will change; it does not say which labs take home-well samples; only the first 100,000 characters were read. (e) Well permits: a permit from the local (county) health department is needed before drilling, changing or abandoning a well, and a licensed driller must do it: https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/ (stored copy Dec 24, 2026). (f) CDC and state study of 139 private wells in 10 counties (Calhoun, Roane, Wirt; Greenbrier, Mercer, Summers; Grant, Hampshire, Hardy, Mineral), Aug to Sept 2010, full text read, PMID 28215805, https://doi.org/10.1016/j.scitotenv.2017.02.018 . Owners volunteered, so it is not a random sample, and it left out the southern coalfield counties and Berkeley and Jefferson. (g) NAMES: the health department (DHHR) was split into separate departments; these offices now sit in the West Virginia Department of Health, but their pages are still at dhhr.wv.gov and oehs.wvdhhr.org, so links may move. WVU: no current WVU Extension well-testing service was confirmed, so none is listed. HUMAN CHECK: call 304-965-2694 and ask if anyone can order a home-well kit, the full price with postage, and how long results take. || BACTERIA: 47 of 139 wells (33.8%) had coliform and 7 (5.0%) had E. coli, in all counties sampled: PMID 28215805. SPRINGS: https://doi.org/10.3390/w12030888 : 7 samples from 6 springs in Kentucky, Virginia and West Virginia; 100% coliform, 57.1% E. coli; homes on private wells or springs in that study: 90% and 30%. A 2025 study of the region (PMID 41026134, 23 homes) also found bacteria more often in private supplies. STRAIGHT PIPES: EPA, May 2024, https://www.epa.gov/system/files/documents/2024-05/closing-wastewater-access-gap-mcdowell.pdf ('generally rely on straight pipes that dispense raw sewage into nearby Elkhorn Creek'; about 221 homes and other buildings; a sewer project was being planned, so check if it has been built). BOIL NOTICES: West Virginia Public Broadcasting, Dec 21, 2021, https://wvpublic.org/story/economy/mcdowell-communities-get-clean-tap-water-after-11-years-under-boil-water-advisory/ : Keystone under a notice since 2010, Northfork since 2013; phase two (about 450 residents) was still to be connected then. The exact end date is not known. A RAND report of Dec 14, 2026 ( https://www.rand.org/pubs/research_reports/RRA5401-1.html ) says West Virginia has the nation's highest rate of drinking water violations; not used, because violations include missed paperwork. TESTS: individual water page (e): form SW-253 goes to the local health department, which sets the fee (https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/). PRICE: Greenbrier County, https://greenbrierhealth.wv.gov/environmental-health/water-septic/ (undated): $25 collection fee, waived with a doctor's request, plus a $20 state lab bill; staff must collect the sample themselves and may not accept samples people bring in. It is the only county price we read. State lab page https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalMicrobiology.aspx : private owners 'should first contact their local county health departments'; 'on a limited basis and by prior arrangement, samples are received from private citizens'; testing must begin within 30 hours (a rule for public systems, used here as a guide); 304-558-3530. Springs and cisterns 'are not Department approved without the use of a chlorinator or ultraviolet light'. BOIL TIME: CDC, 1 minute, or 3 minutes above 6,500 feet; no part of West Virginia is that high (general geography, not from a page we read), so the card says 1 minute. DISINFECTING: the state's how-to PDF would not open to our tool ( https://oehs.wvdhhr.org/media/nslj3fdj/howtodisinfectaprivatewaterwell.pdf ), so no bleach recipe is given. HUMAN CHECK: open it and add the link. HEALTH: base card's statements; only the Texas line in item 3 changed. LIMITS: only the well-test row changed; 'don't drink the water until' is our wording. || SECOND READER 2026-12-25: PUMP warning added from EPA 816-F-05-021 ('DO NOT TURN ON THE PUMP'), https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf ; the step's own link covers the repair part. MOVED OUT of where_it_comes_from: Northfork was under a boil water notice from 2013 and Keystone from 2010; by Dec 21, 2021 the story says 'most Northfork residents are connected to a new water system' (the old card's 'just reaching that area' was off). Confirmed: 47 and 7 of 139; springs 100% and 57.1% of 7 samples; $25 and $20 in Greenbrier; 30 hours; zero coliform; form SW-253; boil 1 minute. PHONES: 304-558-3530 is the lab office's main number and the pamphlet gives it for bacteria samples. The page also lists 'Water Testing 304-414-2432' and a Kearneysville lab, 304-725-5832, which may help the Eastern Panhandle. HUMAN CHECK: ask which one books a private sample. The state's how-to-disinfect PDF is closed to our tool. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

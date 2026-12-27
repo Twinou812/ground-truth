@@ -142,6 +142,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     ["71730", "en", [/870-862-4965/, /479-502-9843/], /orphaned well/], ["71730", "es", [/870-862-4965/, /479-502-9843/], /pozos? huérfanos?/], ["72201", "en", [/501-661-2623/], /Little Rock|Central Arkansas/],
     // Marion's months without a licensed operator are one line, not one for each month.
     ["72301", "en", [/501-661-2623/], /EPA's file lists it \d+ times, from \w+ 20\d\d to \w+ 20\d\d, and none is marked fixed yet/], ["72301", "es", [/501-661-2623/], /la tiene \d+ veces, de \w+ de 20\d\d a \w+ de 20\d\d, y ninguna/],
+    ["25661", "en", [/1-304-926-0499/, /304-965-2694/], /65 old coal mine problem areas/], ["25661", "es", [/1-304-926-0499/, /304-965-2694/], /65 zonas con problemas de minas/], ["25301", "en", [/1-304-926-0499/, /304-965-2694/], /shows no unplugged oil or gas wells/],
   ]) {
     ({ w, d, errs } = await open());
     if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }

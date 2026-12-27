@@ -546,13 +546,14 @@ t("states built from their own files: ZIP codes, boroughs, and steps that name n
   assert.equal(stateForZip("85034"), "AZ");
   assert.equal(stateForZip("86045"), "AZ");
   assert.equal(stateForZip("72201"), "AR");
+  assert.equal(stateForZip("25661"), "WV");
   // Window Rock, the Navajo Nation's capital: most of the land with its ZIP code is in New Mexico, its people are in Arizona.
   assert.equal(stateForZip("86515"), "AZ");
   assert.equal(stateForZip("87328"), "NM"); // Navajo, New Mexico
   assert.equal(translate("en", "county", { county: "Fairbanks North Star Borough" }, "AK"), "Fairbanks North Star Borough");
   assert.equal(translate("en", "county", { county: "Bethel Census Area" }, "AK"), "Bethel Census Area");
   assert.equal(translate("en", "county", { county: "Apache" }, "AZ"), "Apache County");
-  for (const [st, phone] of [["AK", /907-269-7656/], ["AZ", /602-364-0720/], ["AR", /479-502-9843/]] as const) for (const l of ["en", "es"] as const) {
+  for (const [st, phone] of [["AK", /907-269-7656/], ["AZ", /602-364-0720/], ["AR", /479-502-9843/], ["WV", /304-965-2694/]] as const) for (const l of ["en", "es"] as const) {
     assert.match(translate(l, "act_well_test", {}, st), phone);
     const all = ["act_well_test", "act_tri", "act_lead_paint", "moving_flood", "boil_notices_note", "air_none", "radon_intro", "act_radon", "well_hauled"].map((k) => translate(l, k, {}, st)).join(" ");
     assert.ok(!/Texas|TCEQ|AgriLife|Louisiana|New Mexico|Oklahoma/.test(all), all);

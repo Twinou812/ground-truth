@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El arsénico en el agua de pozo de Virginia Occidental viene sobre todo de la roca natural. En 2010, los CDC y el estado analizaron 139 pozos privados en 10 condados. Diez de ellos, cerca de 7 de cada 100, pasaron el límite de 10 ppb que se usa para el agua pública. El más alto tenía más de tres veces el límite. Casi todos los pozos altos sacaban agua de roca de la edad pérmica, en su mayoría arenisca, que se encuentra en el centro y el oeste del estado. En más de la mitad de los 139 pozos el laboratorio no encontró arsénico.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años en zonas con mucho arsénico. En Virginia Occidental, los análisis de 2010 apuntan a los pozos del centro y el oeste del estado. Los condados del sur con minas de carbón y los condados de Berkeley y Jefferson, en el Eastern Panhandle (la franja este del estado), no estaban en ese estudio, así que no sabemos cómo se comparan. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "Llame al departamento de salud de su condado. Es la oficina que da los permisos de pozos, así que pregunte en qué tipo de roca está su pozo, si los pozos cercanos han tenido arsénico y cómo hacer una prueba.",
+      "cost": "gratis",
+      "source": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "step": "Pida un kit para arsénico al laboratorio del estado al 304-965-2694. Pida la prueba de 'regulated metals' (metales regulados). Revisa el arsénico y otros ocho metales. Las botellas pueden tardar más o menos una semana en llegar.",
+      "cost": "$60 más un cargo de $5; puede haber un cargo de manejo de $12",
+      "source": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf"
+    },
+    {
+      "step": "Si su pozo nunca se ha analizado, pregunte por el paquete para pozos privados del laboratorio estatal. Incluye arsénico, plomo, cobre, uranio, hierro, sodio, flúor, nitrato y más. No incluye gérmenes, manganeso ni sulfato, así que pida esas pruebas también.",
+      "cost": "$212 más cargos",
+      "source": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb, use otra fuente, como agua embotellada, para tomar y cocinar hasta que pueda tratarla. El riesgo principal viene de tragar arsénico por muchos años.",
+      "cost": "varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+    },
+    {
+      "step": "Para tratar el agua de una sola llave, busque un sistema de ósmosis inversa o un filtro certificado para arsénico. NSF tiene una lista de productos certificados para arsénico (la forma 'pentavalente') en niveles de hasta 50 ppb. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "West Virginia Office of Laboratory Services (laboratorio estatal de química del agua; 304-965-2694)",
+      "why": "Pida un kit para arsénico y pregunte el precio completo, cómo tomar la muestra y cuándo llegan los resultados.",
+      "url": "https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx"
+    },
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Permisos de pozos, preguntas sobre pozos de su zona y ayuda para entender un resultado.",
+      "url": "https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/"
+    },
+    {
+      "name": "Laboratorios de agua potable certificados por Virginia Occidental (lista del estado, agosto de 2026)",
+      "why": "Encuentre otro laboratorio certificado. Busque la sección de metales y llame para preguntar si acepta muestras de pozos de casas.",
+      "url": "https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-WV/arsenic.json. AI translation, not yet read by a native speaker. See the English file's reviewer_notes for every source, conflict and thing left out. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it."
+}

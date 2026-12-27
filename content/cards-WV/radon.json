@@ -1,0 +1,117 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. Most of West Virginia is in the EPA map zones for moderate or high radon. The American Lung Association says 28.5% of radon tests in West Virginia came back at or above EPA's action level, more than 1 in 4. That counts only places where someone tested, and the page doesn't say which years. Radon can also be in well water. In 2010, about 1 in 3 of 139 private wells tested was over a level EPA once proposed for water. Most of those were in the central and western part of the state. Well water usually adds under 5% of the radon in a home's air.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask the state for a free radon test kit. Call 304-352-5039 or email Radon@wv.gov. January is the busy season, so ask how long it will take.",
+      "cost": "free",
+      "source": "https://oehs.wvdhhr.org/radon"
+    },
+    {
+      "step": "If you can't get a free kit, buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. EPA says it costs about as much as other common home repairs. Get more than one price, and test again after.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check that the contractor has a West Virginia radon license before you pay. The state requires one for people and companies that test or fix homes for others. You can look up a license online or call 304-352-5011. You don't need a license to test or fix a home you own or rent.",
+      "cost": "free",
+      "source": "https://oehs.wvdhhr.org/rtia/licensing/"
+    },
+    {
+      "step": "Don't count on opening windows or only sealing cracks. Radon is usually back within about 12 hours after the windows close, and sealing alone hasn't been shown to work well.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "West Virginia radon program, Office of Environmental Health Services (304-352-5039)",
+      "why": "Free test kits and questions about your result. The office's general number is 304-558-2981.",
+      "url": "https://oehs.wvdhhr.org/radon"
+    },
+    {
+      "name": "West Virginia radon licensing (304-352-5011)",
+      "why": "Check that a radon tester or contractor has a state license.",
+      "url": "https://oehs.wvdhhr.org/rtia/licensing/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "West Virginia card written 2026-12-25. Unless a field is here, the base card (Texas file) text is used. All pages were read on 2026-12-25 through a fetch tool that often returned a stored copy (dates seen: Dec 8 to 24, 2026, some undated) and summarized it, so a person should open each link once. SHARED SOURCES: (a) State lab, Office of Laboratory Services (OLS), Environmental Chemistry https://dhhr.wv.gov/ols/labs/Pages/EnvironmentalChemistry.aspx : kits by phone at 304-965-2694 or by bottle request form; tests 'regulatory and household wells'. The page itself lists no prices. (b) Prices are on the water sample form, document QCDEC-049-R8 'effective May 2026' (file name says Apr2026) https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Sample%20Submisson%20Form%20-%20Water_R8-fillable-Apr2026.pdf , under state rule 64CSR51: private well set $212 (As, Ba, Be, Cd, Cr, Ni, Tl, Sb, Se, Pb, Cu, Hg, U, Na, Fe, fluoride, nitrate + nitrite); regulatory metals (includes arsenic) $60; lead or copper $20 each, $32 both; fluoride $20; nitrate + nitrite $15; iron $20; sulfate $20; secondary metals (Al, Mn, Ag, Zn) $45; wet chemistry (pH, dissolved solids, hardness and others) $30; $5 processing fee per sample except fluoride-only; a $12 handling fee 'may be applied'. The bottle request form (Apr 2026) shows the same prices and says to allow one week for delivery. Postage and result times are not stated. The $212 set does NOT include manganese, sulfate or bacteria. (c) OLS pamphlet for well owners https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/Water%20Pamphlet.pdf (undated): start with total coliform, regulated metals, secondary metals, nitrate + nitrite; coliform and nitrate every year; for mining nearby, regulated and secondary metals, pH, dissolved solids. (d) Certified lab list dated 8-20-26 https://dhhr.wv.gov/ols/labs/Documents/Environmental%20Chemistry/waterqualitylabs%20%282026%29%20-%20Updated%20List%20%288-20-26%29.pdf : certificates, many expiring 1/31/2027, so the link will change; it does not say which labs take home-well samples; only the first 100,000 characters were read. (e) Well permits: a permit from the local (county) health department is needed before drilling, changing or abandoning a well, and a licensed driller must do it: https://oehs.wvdhhr.org/phs/public-health-sanitation/individual-water-supplies/ (stored copy Dec 24, 2026). (f) CDC and state study of 139 private wells in 10 counties (Calhoun, Roane, Wirt; Greenbrier, Mercer, Summers; Grant, Hampshire, Hardy, Mineral), Aug to Sept 2010, full text read, PMID 28215805, https://doi.org/10.1016/j.scitotenv.2017.02.018 . Owners volunteered, so it is not a random sample, and it left out the southern coalfield counties and Berkeley and Jefferson. (g) NAMES: the health department (DHHR) was split into separate departments; these offices now sit in the West Virginia Department of Health, but their pages are still at dhhr.wv.gov and oehs.wvdhhr.org, so links may move. WVU: no current WVU Extension well-testing service was confirmed, so none is listed. HUMAN CHECK: call 304-965-2694 and ask if anyone can order a home-well kit, the full price with postage, and how long results take. || RADON: only where_it_comes_from, what_you_can_do and who_to_call are West Virginia's; every other field is copied word for word from content/cards-NM/radon.json, whose reviewer_notes hold those sources. STATE PROGRAM https://oehs.wvdhhr.org/radon (stored copy Dec 22, 2026): 'West Virginia residents can request a free Radon Test Kit by emailing Radon@wv.gov or calling 304-352-5039'; agency 304-558-2981. The page also shows 304-352-5039 as one staff member's line, but the health department's news releases (Jan 2024, Feb 2025, Jan 13, 2026) give it as the kit line. The January 2026 release said a month's worth of requests came in the first week. LICENSE: W. Va. Code 16-34-3, https://code.wvlegislature.gov/pdf/16-34/ : testers, mitigation specialists, contractors and labs need a state license; people testing or fixing a building they own or lease are exempt. License lookup https://oehsportal.wvdhhr.org/rtialicensesearch is linked from the licensing page; not opened. ZONES: 'the majority of West Virginia falls into Radon Zones 1 and 2' and 'under 5%' are from PMID 28215805, which cites EPA. WELL WATER: 48 of 139 (34.5%) over 300 pCi/L, a level EPA proposed for water but never made final; 27 of 47 located ones were in Permian rock. USGS (1993 to 2008) found 45% of groundwater samples over it: https://pubs.usgs.gov/publication/sir20125186 . 28.5%: headline of https://lung.org/media/press-releases/wv-radon-2024 , only the headline had the number; no years, count or test type. An earlier (2023) release says 29%. NO COUNTY AVERAGES: the state has a public Radon Dashboard (https://oehsportal.wvdhhr.org/wvradon/) but it is a map app our tool could not read. HUMAN CHECK: open it in a browser and add county averages with test counts and years. || SECOND READER 2026-12-25: 28.5% is of test results, not of homes: https://www.lung.org/research/state-of-lung-cancer/states/west-virginia (updated Nov 12, 2026): '28.5% of radon tests results were at or above the action level'. License exemption confirmed in 16-34-3(b)(1), for buildings you own or lease. House Bill 5625 (2026) would change radon rules for builders; no sign it became law was found. Phones confirmed on agency pages: 304-352-5039, 304-352-5011, 1-800-767-7236, 1-800-557-2366, 1-800-644-6999."
+}

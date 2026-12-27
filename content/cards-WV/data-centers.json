@@ -1,0 +1,111 @@
+{
+  "where_it_comes_from": "Companies have announced or started large data centers in several parts of West Virginia. A very large one, the Monarch Compute Campus near Point Pleasant in Mason County, was under construction. In December 2026 its builder, Nscale, paused work until it has the money secured. It plans to make its own power from natural gas. Others are planned in Mason (Tamarack), Tucker (Ridgeline), Putnam (Google), Berkeley, Mingo and Ohio counties. We did not find a public list of which data centers in the state are already running.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. In West Virginia, the planned Ridgeline project in Tucker County would have its own power plant, running mainly on natural gas with diesel as backup. A 2026 study ordered by the citizen group Tucker United estimated that fine particles from it could cost up to $35 million a year in health-related harm. That is a computed estimate, not a measurement. The developer says it will stay within its permit limits. No study of neighbors of West Virginia data centers was found.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://nhpr.org/2026-10-31/plans-for-a-data-center-threaten-scenic-wilderness-and-dark-skies-in-west-virginia",
+        "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies at West Virginia data centers was found. Under a 2025 state law, county and city noise rules don't apply to data centers the state certifies. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.wvlegislature.gov/Bill_Text_HTML/2025_SESSIONS/RS/bills/hb2014%20sub1%20enr.pdf"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers will use in West Virginia, or the effect on any one town's supply, because we found no statewide number and plans are still changing.",
+      "certainty": "unknown",
+      "who_studied": "Company plans, as reported in the news in 2026. The Tamarack project in Mason County says it will reuse its cooling water in a closed loop to use less. A project at an old foundry in Ohio County, near Wheeling, says its site has river water it could use for cooling. These are plans, not measurements.",
+      "sources": [
+        "https://wvpublic.org/story/energy-environment/second-certified-data-center-announced-for-mason-county/",
+        "https://wvpublic.org/story/energy-environment/states-sixth-data-center-announced-near-wheeling/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In West Virginia, some projects plan to make their own power on site. Google's planned site in Putnam County would get its power from the grid through Appalachian Power. The state's Public Service Commission filed proposed rules on power for data centers in October 2026, and lawmakers still have to approve them. No study of data centers and household bills in West Virginia was found.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://wvpublic.org/story/energy-environment/google-to-source-solar-power-for-planned-putnam-data-center/",
+        "https://wvpublic.org/story/energy-environment/psc-files-proposed-data-center-power-rule/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but fewer lasting ones. State law splits the new property tax. The county where the site is gets 30%, and all counties share 10%. The rest goes to state funds, mostly to lower the income tax.",
+      "certainty": "contested",
+      "who_studied": "The state Treasurer's office estimated in October 2026 that two Mason County projects could bring over $231 million a year in taxes, if built as planned. For a $4 billion project in Berkeley County, the plan is about 1,000 construction jobs and 125 permanent ones. An economist's study ordered by the group Tucker United found the Tucker County project would not clearly raise long-term jobs, and could lower nearby home values by $32 million to $64 million. All of these are estimates about places that are not finished.",
+      "sources": [
+        "https://www.wvlegislature.gov/Bill_Text_HTML/2025_SESSIONS/RS/bills/hb2014%20sub1%20enr.pdf",
+        "https://wvpublic.org/story/government/treasurers-office-releases-analysis-of-potential-tax-revenue-from-mason-county-data-centers/",
+        "https://wvpublic.org/story/government/high-impact-intelligence-center-coming-to-berkeley-county/",
+        "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
+      ]
+    }
+  ],
+  "most_at_risk": "Unknown for health. People most likely to notice effects are close neighbors (noise, lights, traffic, building dust, muddy runoff, generator testing) and communities where key decisions are made by the state, not the county or city. In July 2026 the state ordered fixes at the Monarch site in Mason County after heavy rain sent muddy water to nearby homes.",
+  "limits": [
+    {
+      "label": "'High impact data center' size in West Virginia law (HB 2014, 2025)",
+      "value": "90",
+      "unit": "megawatts or more",
+      "note": "Power for the computers alone. Once the state certifies a project, county and city rules on zoning, noise, lighting and land use don't apply to it. State air and water permits are separate.",
+      "source": "https://www.wvlegislature.gov/Bill_Text_HTML/2025_SESSIONS/RS/bills/hb2014%20sub1%20enr.pdf"
+    }
+  ],
+  "honest_limits": "Much about data centers in West Virginia is not public or keeps changing. State law lets a company mark business information as confidential, and that keeps it out of public records requests. Parts of the Tucker County air permit papers were blacked out as trade secrets. Company plans and hired studies are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written with help from Claude, an AI made by the company Anthropic. News reports in August 2026 said Anthropic agreed to buy computing power from the Monarch project in Mason County, for $45 billion over six years. A December 2026 report said the builder's own filing also speaks of agreements with Anthropic. Ground Truth takes no side for or against data centers.",
+  "what_you_can_do": [
+    {
+      "step": "Watch for state permit notices. Join the state environmental agency's (WVDEP) free email list for public notices. Each project still needs state permits, and this is where the public gets to speak. Send your comment, or ask for a public hearing, before the date in the notice.",
+      "cost": "free",
+      "source": "https://dep.wv.gov/daq/publicnoticeandcomment/Pages/default.aspx"
+    },
+    {
+      "step": "Go to county commission and city council meetings. State law keeps them from using zoning or noise rules on a certified data center, but they still make other local decisions. The agenda should be posted at least 3 business days before a regular meeting (2 for special meetings, or for boards that meet every week). Boards don't have to take public comments, so ask first.",
+      "cost": "free",
+      "source": "https://ethics.wv.gov/open-meetings-checklist"
+    },
+    {
+      "step": "Ask for records with a written Freedom of Information Act (FOIA) request to the state, county or city. Anyone can ask, and the office must answer within 5 business days. It can charge for copies, but not for the time spent searching. If it says no, it must tell you why in writing. One thing to ask WVDEP for: water use reports. Anyone who takes more than 300,000 gallons from a stream or well in 30 days must report it to the state.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://code.wvlegislature.gov/29b-1-3"
+    },
+    {
+      "step": "See dust, smoke or muddy runoff? Write down the date, time and what you saw, and take photos from your own property or a public place. Call WVDEP at 304-926-0499, or use its online form for water, mud and waste problems. For a spill, call 1-800-642-3074. If you are in danger, call 911.",
+      "cost": "free",
+      "source": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "step": "Tell state lawmakers and the Public Service Commission what you think about who should pay for new power. The commission's proposed rules on power for data centers went to lawmakers for a final decision. You can call the commission at 800-344-5113.",
+      "cost": "free",
+      "source": "https://wvpublic.org/story/energy-environment/psc-files-proposed-data-center-power-rule/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "West Virginia Department of Environmental Protection, WVDEP (304-926-0499)",
+      "why": "Air and water permits, public notices, and reports of dust, smoke or runoff.",
+      "url": "https://dep.wv.gov/Contact/Pages/Report-a-Complaint.aspx"
+    },
+    {
+      "name": "West Virginia Public Service Commission (800-344-5113)",
+      "why": "Regulates utilities, and wrote the proposed rules on power for data centers.",
+      "url": "https://www.wv.gov/agencies/public-service-commission"
+    },
+    {
+      "name": "Your county commission and city council",
+      "why": "Local decisions and local records. They can't use zoning on a project the state has certified.",
+      "url": "https://ethics.wv.gov/open-meetings-checklist"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "West Virginia overlay written 2026-12-25; pages read that day through the web fetch tool, which summarizes with a small model and often serves stored copies. A person should reopen every page before launch. THIS CARD AGES FAST: recheck in January 2027. Certainty labels unchanged. Statements 1, 2 and 4 are word for word from the base card; 3 and 5 were rewritten. The Columbia, IARC and noise study citations come from the base card and were not re-read.\nDISCLOSURE FOR THE OWNER: West Virginia Public Broadcasting (WVPB), Aug 28, 2026, citing Bloomberg, says Anthropic agreed to spend $45 billion over six years for about 460 megawatts at Monarch (https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/). The story has no direct confirmation from Anthropic or Nscale. Claude, made by Anthropic, drafted this card, so the conflict is stated in honest_limits. The owner decides whether to keep the wording; please don't drop it silently.\n1) Monarch, Mason County: about 2,250 acres, paused 'until financing can be secured', work expected to resume after financing closes in Q1 2027, on-site gas power: WVPB Dec 10, 2026, https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/. A Dec 21 WVPB story says part of a structure had collapsed before the pause (listed on the series page, story itself not read; not on the card). Flooding of neighbors: state unilateral order after rain of July 11, 2026, second event after one in May: https://wvpublic.org/story/energy-environment/data-center-development-faces-state-intervention-for-failing-to-prevent-flooding-of-neighbors/ (July 15, 2026). Power size varies by story (1.3, 2 and up to 8 gigawatts), so no figure is on the card.\n2) Tamarack (Starwood, Mason County): $12 billion, state certified, Sept 3, 2026. LIVE DATES not on the card because they expire: virtual state hearing on its storm water permit Jan 4, 2027, 6 PM, preregister; comments until Jan 14, 2027: https://wvpublic.org/story/energy-environment/public-hearing-scheduled-for-mason-county-data-center-water-permit/ (Dec 23, 2026).\n3) Ridgeline (Fundamental Data, Tucker County): air permit approved; appeals dismissed in Aug 2026 on which court should hear them, not on the merits; opponents plan to go to the state Supreme Court: https://wvpublic.org/story/energy-environment/community-conservation-groups-ask-courts-to-properly-review-challenges-to-data-center-permitting/ (Aug 31, 2026). Whether construction started: not found. NHPR (Oct 31, 2026) says first phase about 785 megawatts; opponents and local news figures left off.\n4) Google, Putnam County (Buffalo): land bought March 2026, up to eight buildings, grid power through Appalachian Power. Berkeley: Penzance, $4 billion, 548 acres, Feb 26, 2026. Mingo: state air permits R13-3714 and R13-3715 issued Oct 2, 2025 for two off-grid gas plants (TransGas), read only in the West Virginia Highlands Conservancy's own article (an environmental group): https://www.wvhighlands.org/?p=13563; current status in Dec 2026 not found. Ohio County: Centre Foundry (Silicon Foundation Energy), 10 to 100 megawatts. News counts conflict ('sixth' was used for two different projects), so the card gives no total. A full WVPB index: https://wvpublic.org/newsroom/series/tracking-data-center-development/.\n5) HB 2014 (2025) enrolled text: local zoning, noise, viewshed, lighting, development and land use ordinances don't apply (5B-2-21b); tax split 50% income tax reduction fund, 30% host county, 10% all counties by population, 5% and 5% to two other state funds (11-6N-4); 90 megawatts critical IT load (11-6N-2); confidential business information exempt from FOIA (5B-2-21a). NEEDS A LAWYER'S CHECK: that 90 megawatts is also the size used for certification in 5B-2-21a, and exactly which part is a tax definition. News stories say '70% to the state'; that counts the 10% shared by all counties.\n6) 2026 law: HB 4983 (in effect from passage, March 2026) approved the Commerce Department's certification rule, 145 CSR 20, and added 'or access of water' to one line. The rule text itself was not read. No 2026 law restoring local zoning was found, but the 2026 session was not searched in full.\n7) Tax estimate: Treasurer's office, Oct 15, 2026, best estimates; the Tax Commissioner warned real figures are years away. The listed shares add to about $225 million, not $231 million; the story doesn't explain it.\n8) Tucker study: Michael Hicks, Shenandoah University, commissioned by Tucker United (Dec 9, 2026). No developer reply in that story; the 'within the permit's limits' line is from NHPR and was about another opponents' estimate.\n9) Meetings: Ethics Commission open meetings checklist. FOIA: 29B-1-3 ('Every person'; five days not counting weekends and holidays; no search fee). 10) Complaints: WVDEP page; air complaints list a named staff extension, left off. 11) Water: large quantity users report '300,000 gallons withdrawn from surface or groundwater sources in any 30-day period': https://dep.wv.gov/WWE/wateruse/AnnualCertification-LargeQuantityUsers. That page doesn't say the reports are public, and a data center that buys city water would not report itself; the card says only to ask. || SECOND READER 2026-12-25: DISCLOSURE kept and made fuller. West Virginia Public Broadcasting, Aug 28, 2026, citing Bloomberg (Aug 26): 'agreed to spend $45 billion over six years', about 460 megawatts; no statement from Anthropic or Nscale. It is computing capacity, not electricity. Its Dec 10, 2026 story says Nscale's SEC filing had no binding commitments yet for the money needed for its Anthropic agreements, and that delays put the deal at risk. RIVER WATER: the story quotes the company website's 'access to river water for liquid cooling', not a plan. Confirmed: 90 megawatts; local rules list; FOIA exemption; tax split 50, 30, 10, 5, 5; five days and no search fee; 3 and 2 business days; 300,000 gallons in 30 days; $231 million; $35 million; $32 to $64 million; the July 14, 2026 state order; the pause; October 19, 2026 rules. HB 2014 also blocks local rules for certified microgrid districts (power for data centers). Not reread: Google, Berkeley, Mingo, Columbia review."
+}

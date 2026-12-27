@@ -1,0 +1,54 @@
+{
+  "where_it_comes_from": "El clima caliente y las olas de calor, que empeoran en lugares con mucho pavimento y pocos árboles, en casas sin aire acondicionado que funcione, y en cuartos del piso de arriba o casas móviles que atrapan el calor. Mucha gente no piensa en Virginia Occidental como un lugar caluroso, así que una ola de calor puede tomar a las familias sin estar preparadas. El 1 de julio de 2026, el estado avisó de una alerta de calor para el resto de esa semana, y algunos condados abrieron centros de enfriamiento.",
+  "what_you_can_do": [
+    {
+      "step": "Conozca las señales de peligro. Llame al 911 si hay un golpe de calor: temperatura de 103°F o más, piel caliente y roja, confusión o desmayo. Lleve a la persona a un lugar fresco, enfríela con trapos mojados o un baño fresco, y no le dé nada de tomar. Si hay agotamiento por calor (mucho sudor, piel fría y húmeda, calambres, mareo), vaya a un lugar fresco y tome agua a sorbos. Busque atención médica si la persona vomita, si empeora o si sigue mal después de una hora.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Pregunte cómo están sus vecinos y familiares mayores al menos una vez al día durante las olas de calor. Mantenerse en contacto se relaciona con un menor riesgo de morir.",
+      "cost": "gratis",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "Busque un lugar fresco para las horas de más calor. Llame al 2-1-1 a cualquier hora, de día o de noche, o mande un mensaje de texto con su código postal al 898-211, y pregunte por centros de enfriamiento cerca de usted. Si el 2-1-1 no conoce ninguno, llame a la oficina de manejo de emergencias de su condado. Una biblioteca o una tienda con aire acondicionado también ayuda. Aunque sean unas pocas horas en un lugar fresco, cuenta.",
+      "cost": "gratis",
+      "source": "https://bfa.wv.gov/page/west-virginia-211"
+    },
+    {
+      "step": "¿Su aire acondicionado no funciona o no es seguro? El programa Repair and Replace (reparación y reemplazo) del estado, parte de la ayuda de energía LIEAP, puede arreglar o cambiar un aparato para enfriar en hogares de bajos ingresos donde alguien tiene una discapacidad, tiene 60 años o más, o es un niño de 5 años o menos. Funciona fuera de los meses de invierno hasta que se acaba el dinero, así que haga su solicitud pronto en mylitt.com o en su agencia de Community Action. El LIEAP normal ayuda con las facturas de calefacción, no con las de enfriamiento.",
+      "cost": "gratis si califica",
+      "source": "https://bfa.wv.gov/utility-assistancelieap"
+    },
+    {
+      "step": "¿Recibió un aviso de corte de luz en el verano? Actúe rápido. La regla del estado sobre cortes de luz le protege en los días de temperaturas de congelación, pero no encontramos nada parecido para los días de calor. Llame a su compañía de luz antes de la fecha del corte y pida un plan de pagos. La regla no permite cortar la luz en viernes, en fin de semana ni en día feriado oficial. Si quedarse sin luz sería peligroso para la salud de alguien, dígaselo de inmediato a la compañía. Un médico, una enfermera especializada (nurse practitioner) o un asistente médico (physician assistant) debe mandar una nota dentro de 10 días. Hay que renovarla cada 30 días, a menos que la condición sea permanente. La nota obliga a la compañía a esforzarse más por comunicarse con usted antes, pero no detiene el corte. Así que planee también un lugar fresco a donde ir. Usted todavía debe la factura. Si la compañía no le ayuda, llame a la Public Service Commission (la comisión de servicios públicos) al 800-344-5113.",
+      "cost": "gratis",
+      "source": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-150-3-4"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Señales de golpe de calor: confusión, desmayo, temperatura del cuerpo muy alta.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "West Virginia 2-1-1 (marque 2-1-1, o mande un mensaje de texto con su código postal al 898-211)",
+      "why": "Gratis, las 24 horas del día. Encuentra ayuda local para mantenerse fresco, y con las facturas, la comida y el refugio.",
+      "url": "https://bfa.wv.gov/page/west-virginia-211"
+    },
+    {
+      "name": "West Virginia Public Service Commission, la comisión de servicios públicos del estado (800-344-5113)",
+      "why": "Problemas con una compañía de luz, como un corte. Primero hable con la compañía.",
+      "url": "https://www.wv.gov/agencies/public-service-commission"
+    },
+    {
+      "name": "Servicio Nacional de Meteorología: HeatRisk (riesgo por calor)",
+      "why": "Mapa de 7 días de qué tan peligroso es el calor. Escriba su código postal para ver el de su zona. El mapa está en español.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/esp/"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Spanish version of the West Virginia English overlay (cards-WV/extreme-heat.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker. SECOND READER 2026-12-25: every field read against the English and changed in step with it; still not read by a native speaker. Links, Dec 26, 2026: HeatRisk pointed to its overview page, which has no map or forecast. It now opens the map (https://www.wpc.ncep.noaa.gov/heatrisk/), and in Spanish the same map in Spanish (/heatrisk/esp/). Both opened that day in Chrome: seven days, updated 2:51 PM CST. A ZIP code opens the right town in both languages (tried 38930 and 25962). A town name can open the wrong place (Greenwood, Mississippi did), so the card asks for the ZIP code."
+}
