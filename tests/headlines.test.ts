@@ -2,12 +2,13 @@
 // The words on top of a part must not say "nothing" over what the state's own list says further down: open water notices, and the closest air monitor.
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { needsLook } from "../src/lib/actions";
+import { cardsFor, needsLook } from "../src/lib/actions";
 import { systemNotices, yearlyAir } from "../src/lib/headlines";
 import { translate } from "../src/lib/i18n";
 import { buildReport, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { STATES } from "../src/lib/states";
+import { weightiestFirst } from "../src/lib/violations";
 import type { LocalFact, StateBundle, StateLocal, WaterSystem, Zcta, ZctaHazards, ZctaWater } from "../src/lib/types";
 
 let n = 0;
@@ -127,4 +128,13 @@ for (const st of STATES) {
   if (lost.length) console.log(`LOOK ${st}: on the state's list and in no report by name: ${lost.join(", ")}`);
   console.log(`ok ${st}: ${seen.size} water systems with something open on the state's list are marked in ${marked} reports and named in ${onlyNamed} more (${Object.keys(noted).filter((id) => !known.has(id)).length} on the list aren't in our list of community systems); ${monitor} ZIP codes lead with the closest air monitor, ${over} of them over the yearly standard`);
 }
+t("an older record's science cards follow the whole list, and its short line names what weighs on health first", () => {
+  const past = ["Aluminum", "Copper, free", "Iron", "Lead", "Manganese", "Uranium", "Fluoride"].map((contaminant) => ({ contaminant, limit: true, n: 1, from: "2005-01-01", to: "2005-12-31", runs: 1 }));
+  assert.deepEqual(cardsFor(sys("NM3566026", { older: { past } })), ["lead", "uranium", "fluoride"]);
+  assert.deepEqual(weightiestFirst(past).map((v) => v.contaminant), ["Lead", "Uranium", "Fluoride", "Aluminum", "Copper, free", "Iron", "Manganese"]);
+  // The lead and copper rule isn't one of the light ones, and a list without any stays as it is.
+  const kept = ["Lead and copper (rule requirements)", "Coliform bacteria", "Uranium"].map((contaminant) => ({ ...past[0], contaminant }));
+  assert.deepEqual(weightiestFirst(kept), kept);
+});
+
 console.log(`${n} headline tests passed`);

@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
-import { cardFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
-import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, type VioLine } from "@/lib/violations";
+import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
+import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
 import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
@@ -194,7 +194,7 @@ function OlderLine({ list, since }: { list: OlderViolation[]; since: string }) {
     <>
       <p className="text-stone-700">
         {t("older_lead", { since })}{" "}
-        {list.slice(0, OLDER_SHOWN).map((v, i) => (
+        {(list.length > OLDER_SHOWN ? weightiestFirst(list) : list).slice(0, OLDER_SHOWN).map((v, i) => (
           <span key={i}>
             {i > 0 && "; "}
             <VioName name={v.contaminant} />, {what(v)}
@@ -861,11 +861,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
                 const { open, past } = since ? olderRecord(s) : { open: [], past: [] };
                 const staff = s.violations_5y.filter((v) => isStaffing(v.contaminant)).length;
-                const cards = new Set<string>();
-                [...s.violations_5y, ...open, ...past.slice(0, OLDER_SHOWN)].forEach((v) => {
-                  const c = cardFor(v.contaminant);
-                  if (c) cards.add(c);
-                });
+                const cards = new Set(cardsFor(since ? s : { violations_5y: s.violations_5y }));
                 // The lead explainer is the same for every system, so show it once, under the first that has lead tests.
                 const firstLead = report.water.findIndex((w) => typeof w.system.lead_copper?.lead_90th_ppb === "number");
                 if (wi === firstLead) cards.add("lead");

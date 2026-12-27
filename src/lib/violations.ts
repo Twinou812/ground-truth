@@ -173,6 +173,13 @@ export function olderOpen(s: Pick<WaterSystem, "older">): OlderViolation[] {
   return [...(s.older?.open ?? [])].sort((a, b) => urgency(a) - urgency(b));
 }
 
+/** The order for the one line that names only a few of a system's closed older violations: aluminum, iron and the like come last, so they don't push out
+ * uranium or fluoride. Everything else stays as it was, the one that ended last first. */
+export function weightiestFirst(list: OlderViolation[]): OlderViolation[] {
+  const minor = (v: OlderViolation) => /^(aluminum|chloride|color|copper|iron|manganese|odor|zinc)\b/i.test(v.contaminant.trim());
+  return [...list.filter((v) => !minor(v)), ...list.filter(minor)];
+}
+
 /** The older violations of a system, for its record. EPA's file can hold one violation twice, once open and once ended: same rule, same first month.
  * Those are one line, on the open side, with the month the other record ended. */
 export function olderRecord(s: Pick<WaterSystem, "older">): { open: (OlderViolation & { ended?: string })[]; past: OlderViolation[] } {

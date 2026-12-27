@@ -196,6 +196,11 @@ export function cardFor(contaminant: string): string | null {
   return null;
 }
 
+/** The science cards that go with a system's record: everything it lists, the older violations under "Show all" too. */
+export function cardsFor(s: Pick<WaterSystem, "violations_5y" | "older">): string[] {
+  return [...new Set([...s.violations_5y, ...olderOpen(s), ...(s.older?.past ?? [])].flatMap((v) => cardFor(v.contaminant) ?? []))];
+}
+
 /** Housing-age shares are shown only when enough homes were counted. Old data
  * without a unit count is shown as before. */
 export function housingShown(h: NonNullable<Report["hazards"]>["housing"] | undefined) {
