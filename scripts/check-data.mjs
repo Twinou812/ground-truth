@@ -140,6 +140,7 @@ for (const [id, zip] of must.towns ?? []) {
   for (const l of existsSync(f) ? readFileSync(f, "utf8").trim().split("\n").slice(1) : []) {
     const [s, id, what, zip] = l.split(",");
     if (s !== st) continue;
+    if (what === "cut") continue;       // one piece of an outline: its untie rows say which ZIP codes it left
     const at = links.filter((r) => (!zip || r.zcta === zip) && r.systems.some((x) => x.pwsid === id && (what === "tie" || x.match === "overlap")));
     const drawn = what === "unmap" && read("water-boundaries.json")?.objects?.water?.geometries?.some((g) => g.properties?.pwsid === id);
     if (what === "tie" ? !at.length : at.length || drawn) problems.push(`${st}: ${id} ${what} ${zip} isn't in the data as by_hand.csv says: run pipeline-us/by_hand.py public/data ${st} --write`);

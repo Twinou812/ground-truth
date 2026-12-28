@@ -189,6 +189,17 @@ t("Lafayette, Louisiana, has its own water system first in its own ZIP codes", (
   assert.ok(at(b, "70583").water.some((w) => w.system.pwsid === "LA1055017" && w.how === "zip_listed"));
 });
 
+t("a system isn't named on another one's land because their names are alike", () => {
+  for (const [st, gone, there] of [
+    ["AR", { AR0000204: ["72002", "72019", "72022", "72210"], AR0000257: ["72923", "72933", "72941"] }, { AR0000492: ["72002", "72019", "72022", "72210"], AR0001077: ["72923", "72933", "72941"], AR0000204: ["72576"], AR0000257: ["72536"] }],
+    ["AZ", { AZ0413023: ["86326"] }, { AZ0413104: ["86326"], AZ0413105: ["86326"], AZ0413106: ["86326"], AZ0413023: ["86333"] }],
+  ] as [string, Record<string, string[]>, Record<string, string[]>][]) {
+    const ties = new Map((JSON.parse(readFileSync(`public/data/${st}/zcta-water.json`, "utf8")).rows as ZctaWater[]).map((r) => [r.zcta, r.systems.map((x) => x.pwsid)]));
+    for (const [id, zips] of Object.entries(gone)) for (const z of zips) assert.ok(!ties.get(z)?.includes(id), `${id} is in ${z}`);
+    for (const [id, zips] of Object.entries(there)) for (const z of zips) assert.ok(ties.get(z)?.includes(id), `${id} isn't in ${z}`);
+  }
+});
+
 t("every new line on water is there in both languages", () => {
   for (const k of ["water_intro_county", "water_intro_county_across", "water_intro_sellers_few", "pin_no_zip", "pin_no_zip_plain", "no_zip_data", "water_share_seller"]) assert.notEqual(translate("es", k), translate("en", k));
 });
