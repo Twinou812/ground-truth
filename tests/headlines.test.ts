@@ -180,6 +180,15 @@ t("a wholesaler comes after the systems that serve homes, and doesn't say it cov
   for (const id of WHOLESALERS) assert.match(id, /^[A-Z]{2}\d{7}$/);
 });
 
+t("Lafayette, Louisiana, has its own water system first in its own ZIP codes", () => {
+  const read = (n: string) => JSON.parse(readFileSync(`public/data/LA/${n}.json`, "utf8")).rows;
+  const b = bundle({ zctas: read("zcta"), water: read("water-systems"), zctaWater: read("zcta-water") });
+  for (const z of ["70501", "70503", "70506", "70507", "70508"]) assert.equal(at(b, z).water[0].system.pwsid, "LA1055017", z);
+  // Where only a corner of the city reaches in, the town's own system stays ahead of it.
+  assert.deepEqual(at(b, "70583").water.slice(0, 1).map((w) => w.system.pwsid), ["LA1055026"]);
+  assert.ok(at(b, "70583").water.some((w) => w.system.pwsid === "LA1055017" && w.how === "zip_listed"));
+});
+
 t("every new line on water is there in both languages", () => {
   for (const k of ["water_intro_county", "water_intro_county_across", "water_intro_sellers_few", "pin_no_zip", "pin_no_zip_plain", "no_zip_data", "water_share_seller"]) assert.notEqual(translate("es", k), translate("en", k));
 });

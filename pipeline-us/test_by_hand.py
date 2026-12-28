@@ -35,9 +35,18 @@ f = files(); was = lines(f[2])
 apply([row("LA0000002", "untie", "70001")], *f, areas)
 ok("a tie goes from one ZIP code, and the outline stays", [len(r["systems"]) for r in f[1]["rows"]] == [1, 1] and f[1]["rows"][1]["zcta"] == "70004" and lines(f[2]) == was and "boundary_type" in f[0]["rows"][1])
 f = files()
+town = [row("LA0000001", "untie", "70001"), {**row("LA0000001", "tie", "70001", "in Town", "en Town"), "people": "0.98"}]
+apply(town, *f, areas)
+ok("a town's own system takes the place of its small share of the land", f[1]["rows"][0]["systems"] == [{"pwsid": "LA0000002", "share": .1, "match": "overlap"}, {"pwsid": "LA0000001", "match": "zip_listed", "places": ["in Town"], "places_es": ["en Town"], "people": .98}] and "boundary_type" in f[0]["rows"][0])
+g = copy.deepcopy(f)
+ok("and a second run of that changes nothing", apply(town, *f, areas) == [] and f == g)
+f = files(); f[1]["rows"][0]["systems"][0] = {"pwsid": "LA0000001", "match": "community", "places": ["Town"]}
+apply(town[1:], *f, areas)
+ok("and the place of its tie by name alone", [s["match"] for s in f[1]["rows"][0]["systems"]] == ["zip_listed", "overlap"])
+f = files()
 apply([row("LA0000002", "unmap"), row("LA0000002", "county", en="Orleans")], *f, areas)
 ok("one that only a county is known for", f[0]["rows"][1]["counties_served"] == ["Orleans"] and not any(s["pwsid"] == "LA0000002" for r in f[1]["rows"] for s in r["systems"]))
-for name, rows in (("a system that isn't there", [row("LA0000009", "tie", "70002", "a", "b")]), ("a ZIP code with no area", [row("LA0000001", "tie", "79999", "a", "b")]), ("a place in one language", [row("LA0000001", "tie", "70002", "a")]), ("one off the map with nowhere to go", [row("LA0000002", "unmap")])):
+for name, rows in (("a system that isn't there", [row("LA0000009", "tie", "70002", "a", "b")]), ("a ZIP code with no area", [row("LA0000001", "tie", "79999", "a", "b")]), ("a place in one language", [row("LA0000001", "tie", "70002", "a")]), ("one off the map with nowhere to go", [row("LA0000002", "unmap")]), ("a share of people over 1", [{**row("LA0000001", "tie", "70002", "a", "b"), "people": "98"}])):
     try:
         apply(rows, *files(), areas)
     except ValueError:

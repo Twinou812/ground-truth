@@ -120,8 +120,8 @@ export interface FloodClaims {
 
 export interface ZctaWater {
   zcta: string;
-  /** community: matched by the place or tribe it serves, not by a map of its pipes. zip_listed with places: tied there by hand (pipeline-us/by_hand.py). */
-  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[] }[];
+  /** community: matched by the place or tribe it serves, not by a map of its pipes. zip_listed with places: tied there by hand (pipeline-us/by_hand.py). people: for a town's own system, the share of the ZIP area's people who live in the town. */
+  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[]; people?: number }[];
 }
 
 export interface WellStat {

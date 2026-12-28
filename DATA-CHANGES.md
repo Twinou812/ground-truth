@@ -173,6 +173,10 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-28 (JOB125): Lafayette, Louisiana, names its own water system
+- EPA's computer drew Lafayette Utilities (LA1055017), which serves about 169,000 people, only in the north of the city, so 70507 alone named it. Its own yearly engineering report says it serves mainly the city, and some homes outside it. It is tied now to 70501, 70503, 70506 and 70508 too, and to 70583, where a corner of the city lies (pipeline-us/places/by_hand.csv). The app puts it in order by the share of each ZIP area's people who live in the city.
+- Two rural systems that EPA draws as small spots: Vermilion Waterworks District 1 (LA1113034) is tied to 70555 and 70548, by its plants in EPA's list, and Beauregard Water Works District 3 (LA1011008) to 70637, by its own notices for Dry Creek.
+
 ## 2026-12-28 (JOB92s): a cut-off name in Juneau, and Louisiana's points
 - 99801: Churchill Park's place read "Juneau City and". It reads "Juneau" now, and pipeline-us/by_town.py takes "City and Borough" off whole.
 - Louisiana's grades: the numbers are as they were. The words no longer say "out of 100", because the state can add as many as 10 points (LAC 51:XII.405). 183 of its 909 systems have more than 100.

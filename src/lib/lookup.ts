@@ -94,7 +94,7 @@ export interface Report {
   /** Where each data layer came from (sources, dates), for the source lines. */
   meta: Record<string, import("./types").Meta>;
   countyName: string | null;
-  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county" | "community"; share?: number; atSpot?: boolean; places?: string[]; places_es?: string[] }[];
+  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county" | "community"; share?: number; atSpot?: boolean; places?: string[]; places_es?: string[]; people?: number }[];
   /** What the water list covers: the spot itself, the ZIP, the ZIP when the
    * spot is outside every mapped service area, or the county when the ZIP
    * has none on record. Null when the list is empty. */
@@ -369,21 +369,23 @@ export function buildReport(
       const sys = byId.get(s.pwsid);
       if (!sys) continue;
       if (s.match === "community") water.push({ system: sys, how: "community", places: s.places, places_es: s.places_es });
-      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share, ...(s.places ? { places: s.places, places_es: s.places_es } : {}) });
+      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share, ...(s.places ? { places: s.places, places_es: s.places_es } : {}), ...(s.people ? { people: s.people } : {}) });
     }
     if (water.length || !edge) water.push(...across);
-    water.sort((a, b) => (b.share ?? 0) - (a.share ?? 0));
+    // A town's own system that EPA's map leaves out has no share of the land, so it goes by the share of the ZIP area's people who live in the town.
+    const part = (w: Report["water"][number]) => w.share ?? w.people ?? 0;
+    water.sort((a, b) => part(b) - part(a));
     // Systems EPA's map leaves out are matched by community. Where most of the ZIP area is Navajo Nation land,
     // or the pin is on it, they go first: the ones for the pin's own chapter, then the ones serving most people.
     const mostly = place.kind === "pin" && opts.landShapes ? pinLand === "Navajo Nation" : (zipLands.find((l) => l.name === "Navajo Nation")?.share ?? 0) >= 0.5;
     if (water.some((w) => w.how === "community")) {
       const own = new Set((row?.systems ?? []).filter((s) => pinChapter && s.chapters?.includes(pinChapter.cid)).map((s) => s.pwsid));
       const rank = (w: Report["water"][number]) => (w.how !== "community" ? 1 : own.has(w.system.pwsid) ? -1 : mostly ? 0 : 2);
-      water.sort((a, b) => rank(a) - rank(b) || (b.share ?? 0) - (a.share ?? 0) || (a.how === "community" ? (b.system.population ?? 0) - (a.system.population ?? 0) : 0));
+      water.sort((a, b) => rank(a) - rank(b) || part(b) - part(a) || (a.how === "community" ? (b.system.population ?? 0) - (a.system.population ?? 0) : 0));
     }
     // A city's own system matched by its name goes first when no mapped system covers a tenth of the ZIP area
     // and none on the map carries the city's name.
-    if (!mostly && Math.max(0, ...water.map((w) => (sellsOn(w.system) ? 0 : (w.share ?? 0)))) < 0.1) {
+    if (!mostly && Math.max(0, ...water.map((w) => (sellsOn(w.system) ? 0 : part(w)))) < 0.1) {
       const named = (w: Report["water"][number]) => (w.places?.[0] ?? "").toUpperCase();
       const own = (w: Report["water"][number]) =>
         w.how === "community" && !tribalOverseer(w.system.pwsid) && w.system.name.toUpperCase().includes(named(w)) && !water.some((o) => o.how !== "community" && o.system.name.toUpperCase().includes(named(w))) ? 0 : 1;
@@ -393,7 +395,7 @@ export function buildReport(
     // pick that only its area holds still starts with it.)
     water.sort((a, b) => Number(sellsOn(a.system)) - Number(sellsOn(b.system)));
     // Slivers (under 1% of the ZIP) aren't shown in full when a bigger system is there, except a town's own and any with something to look at; they are named under the list.
-    if (water.some((w) => !sellsOn(w.system) && (w.share ?? 0) >= 0.01)) {
+    if (water.some((w) => !sellsOn(w.system) && part(w) >= 0.01)) {
       for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && (water[i].share ?? 0) < 0.01 && !atSpot.includes(water[i].system) && !isTown(water[i].system.name) && !look(water[i].system)) slivers.push(...water.splice(i, 1).map((w) => w.system));
     }
   }

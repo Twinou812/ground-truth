@@ -5,6 +5,7 @@ usage: .venv/bin/python -I pipeline-us/by_hand.py <public/data> <XX ...> [--writ
 
 EPA's service map is a computer model for most rural systems. It draws many as one small spot, so the ZIP code next door named other systems or none.
 do=tie     the system also serves this ZIP area: match=zip_listed, with places ("in Lena"). The report says that EPA's map doesn't show it there, or only in part.
+           people: only for a town's own system, the share of the ZIP area's people who live in that town (own_towns.py). The app orders the list by it.
 do=untie   it doesn't serve this ZIP area, though EPA's outline reaches into it: that tie goes, the outline stays.
 do=unmap   EPA draws it somewhere it isn't: its outline, the word on who drew it and its ties by that outline go. Give it a tie row, or a county row.
 do=county  nothing says in which ZIP area it is, only the county: the county's reports name it apart.
@@ -45,6 +46,8 @@ def apply(rows, ws, zw, wb, areas):
             raise ValueError(f"{r['pwsid']} {r['zip']}: no such ZIP area here")
         if not r["basis"]:
             raise ValueError(f"{r['pwsid']}: how we know is missing")
+        if r.get("people") and not (r["do"] == "tie" and 0 < float(r["people"]) <= 1):
+            raise ValueError(f"{r['pwsid']} {r['zip']}: the share of people must be a number from 0 to 1, and only on a tie")
     who = lambda p: f"{p} {known[p]['name']} ({known[p]['population']:,} people)"
     off = {r["pwsid"] for r in rows if r["do"] == "unmap"}
     if off - {r["pwsid"] for r in rows if r["do"] in ("tie", "county")}:
@@ -75,13 +78,14 @@ def apply(rows, ws, zw, wb, areas):
         if r["do"] != "tie":
             continue
         q, p = r["zip"], r["pwsid"]
-        want = {"pwsid": p, "match": "zip_listed", "places": [r["places_en"]], "places_es": [r["places_es"]]}
+        want = {"pwsid": p, "match": "zip_listed", "places": [r["places_en"]], "places_es": [r["places_es"]], **({"people": float(r["people"])} if r.get("people") else {})}
         if q not in zips:                  # in the order of the numbers; the rows that are there keep theirs
             zips[q] = {"zcta": q, "systems": []}
             zw["rows"].insert(next((i for i, x in enumerate(zw["rows"]) if x["zcta"] > q), len(zw["rows"])), zips[q])
         at = zips[q]["systems"]
         have = next((s for s in at if s["pwsid"] == p), None)
-        if have and (have.get("match") != "zip_listed" or have == want):      # the map reaches it now, or an earlier run did it
+        by_name = have and have.get("match") == "community" and "people" in want       # by_town.py had it here by the town's name, with no share to order it by
+        if have and not by_name and (have.get("match") != "zip_listed" or have == want):      # the map reaches it now, or an earlier run did it
             continue
         if have:
             at[at.index(have)] = want
