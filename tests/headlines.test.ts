@@ -76,6 +76,13 @@ t("a place with no water system lists its county's only when they are near", () 
   assert.deepEqual(ids(at(b(50), "99549")), ["AK2260228"], "near enough where the state allows it");
 });
 
+t("a system that serves nobody itself comes after the ones that do, in a ZIP code's list and in a county's", () => {
+  const zctas = [{ zcta: "77401", lat: 29.7, lon: -95.4, county_name: "Harris County" }, { zcta: "77402", lat: 29.75, lon: -95.4, county_name: "Harris County" }] as unknown as Zcta[];
+  const b = bundle({ state: "TX", zctas, water: [sys("TX0000001", { population: 0, counties_served: ["Harris"] }), sys("TX0000002", { counties_served: ["Harris"] })],
+    zctaWater: [{ zcta: "77401", systems: [{ pwsid: "TX0000001", share: 0.9, match: "overlap" }, { pwsid: "TX0000002", share: 0.3, match: "overlap" }] }] });
+  for (const z of ["77401", "77402"]) assert.deepEqual(at(b, z).water.map((w) => w.system.pwsid), ["TX0000002", "TX0000001"], z);
+  assert.equal(at(b, "77402").waterScope, "county");
+});
 t("a system placed by hand says where, and isn't listed for the rest of the county", () => {
   const zctas = [["70001", 30, -91], ["70002", 30.1, -91], ["70003", 30.2, -91]].map(([zcta, lat, lon]) => ({ zcta, lat, lon, county_name: "X Parish" })) as unknown as Zcta[];
   const b = bundle({ zctas, water: [sys("LA0000001"), sys("LA0000002")], zctaWater: [{ zcta: "70001", systems: [{ pwsid: "LA0000001", match: "zip_listed", places: ["Lena"], places_es: ["Lena"] }] },

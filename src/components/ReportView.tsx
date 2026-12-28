@@ -16,7 +16,7 @@ import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
 import { SaveState, SaveTop } from "./SaveState";
 import { BASES } from "@/lib/bases";
-import { WHOLESALERS } from "@/lib/wholesalers";
+import { sellsOn, WHOLESALERS } from "@/lib/wholesalers";
 import { chance, dataCenterName, pounds } from "@/lib/say";
 
 const NRI_ES: Record<string, string> = {
@@ -671,7 +671,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const sum = {
     water: miss("water")
       ? t("layer_failed_short")
-      : report.water.every((w) => w.system.population === 0 || WHOLESALERS.has(w.system.pwsid))
+      : report.water.every((w) => sellsOn(w.system))
         ? t("sum_water_none")
         : report.water.length + report.waterMore === 1
           ? t("sum_water_one")
@@ -841,7 +841,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <p>
               {!report.water.some((w) => w.system.population !== 0)
                 ? t("water_intro_sellers")
-                : report.water.every((w) => w.system.population === 0 || WHOLESALERS.has(w.system.pwsid))
+                : report.water.every((w) => sellsOn(w.system))
                 ? t("water_intro_sellers_few")
                 : report.waterScope === "spot"
                 ? report.water.length > 1
@@ -905,7 +905,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                           : t("water_source_purchased")}
                     </p>
                     {report.water[wi].atSpot && <p className="font-semibold">{t("water_at_spot")}</p>}
-                    {shareLine && <p className="text-stone-700">{shareLine}</p>}
+                    {/* A folded system's line already says that it mostly sells its water. */}
+                    {shareLine && !(wi > 0 && !sysAct && WHOLESALERS.has(s.pwsid)) && <p className="text-stone-700">{shareLine}</p>}
                     {how === "zip_listed" && !!serves?.length && !report.water[wi].atSpot && <p className="text-stone-700">{t("water_by_hand", { places: serves.join(", ") })}</p>}
                     {how === "community" && (
                       <p className="text-stone-700">
