@@ -907,8 +907,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                           : t("water_source_purchased")}
                     </p>
                     {report.water[wi].atSpot && <p className="font-semibold">{t("water_at_spot")}</p>}
-                    {/* A folded system's line already says that it mostly sells its water. */}
-                    {shareLine && !(wi > 0 && !sysAct && WHOLESALERS.has(s.pwsid)) && <p className="text-stone-700">{shareLine}</p>}
+                    {/* The line of a folded system with nothing to look at says it already. */}
+                    {shareLine && (wi === 0 || sysAct) && <p className="text-stone-700">{shareLine}</p>}
                     {how === "zip_listed" && !!serves?.length && !report.water[wi].atSpot && <p className="text-stone-700">{t("water_by_hand", { places: serves.join(", ") })}</p>}
                     {how === "community" && (
                       <p className="text-stone-700">

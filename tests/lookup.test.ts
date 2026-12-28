@@ -671,10 +671,20 @@ t("one system is said to be one, in both languages and in each state's own words
     for (const l of ["en", "es"] as const)
       for (const k of ["water_intro_zip", "water_intro_near", "water_intro_county", "water_intro_community", "water_intro_community_land", "water_intro_community_town", "water_missing_zip", "water_missing_countywide", "water_missing_unplaced", "water_missing_nowhere"]) {
         const said = translate(l, `${k}_1`, {}, st);
-        assert.ok(said !== `${k}_1` && !/\b(these|them|systems serve|estos sistemas|los relacionamos por el pueblo)\b/i.test(said), `${st} ${l} ${k}: ${said}`);
+        assert.ok(said !== `${k}_1` && !/\b(these|them|systems serve|estos sistemas|los relacionamos por el (pueblo|lugar))\b/i.test(said), `${st} ${l} ${k}: ${said}`);
         // A state that says the line in its own words has its own for one system, too.
         const own = st && locals[st].words?.[l];
         if (own && k in own) assert.ok(`${k}_1` in own, `${st} ${l} ${k}_1`);
+      }
+});
+
+t("nothing says that EPA's service map leaves out a system that it may only draw in the wrong place", () => {
+  // A system with no ZIP code can be one that the map draws miles away (pipeline-us/places/by_hand.csv: unmap and county), or where no ZIP code area lies.
+  for (const st of [null, ...STATES])
+    for (const l of ["en", "es"] as const)
+      for (const k of ["water_missing_unplaced", "water_missing_unplaced_1", "water_community_town", "water_intro_community_town", "water_intro_community_town_1", "water_intro_community_land", "water_intro_community_land_1"]) {
+        const said = translate(l, k, {}, st);
+        assert.ok(said !== k && (!/leaves|no incluye|no lo incluye/.test(said) || /in the wrong place|en el lugar equivocado/.test(said)), `${st} ${l} ${k}: ${said}`);
       }
 });
 
