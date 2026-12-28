@@ -20,6 +20,7 @@ cd release && node ../pipeline-la/topo-check-la.mjs ../site-data/NM/site
 | Scope | EPA numbers systems on tribal land without the state's letters: 0635 (EPA Region 6), NN35 (Navajo Nation EPA), 0935 (EPA Region 9). `common.in_state()` counts them. Without it 99 systems would be missing. `pipeline/check_violations.py NM` uses the same rule, written separately. |
 | lands.py | Tribal land and Navajo chapters per ZIP area and for a map pin. Names follow the New Mexico Indian Affairs Department's directory. |
 | tribal_places.csv | EPA's service map has no Navajo Nation system. Each unmapped system is tied to the chapters or communities its EPA record or name gives; `basis` says why. Edit this file to correct a match. If EPA adds a map, the map wins. |
+| served_zips.csv | `pwsid,zip,basis`: a ZIP area that a system on EPA's map serves too, though the map doesn't reach it. `water.py` ties it there as `zip_listed`. |
 | water.py | A tribal system's area on EPA's map is used only if it is on or near tribal land. EPA draws Louisiana's Tunica-Biloxi system in New Mexico, so this can happen. |
 | wells.py | Adds uranium, by weight only. Nitrate without a USGS code is used only when the row says "as N" or "as NO3". |
 | facilities.py | Adds the state's list of old uranium mines and mills. |

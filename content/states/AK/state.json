@@ -14,6 +14,7 @@
     ]
   ],
   "county_miles": 20,
+  "own_place_only": ["AK2390586", "AK2390756"],
   "water_lookup": "https://dec.alaska.gov/DWW/",
   "water_office": {
     "phone": "9072697656",
@@ -27,6 +28,18 @@
     "pfas": "https://dec.alaska.gov/spar/csp/pfas/sample-results/"
   },
   "notes": [
+    {
+      "section": "water",
+      "zips": ["99755"],
+      "en": "The water system listed here is for the headquarters of Denali National Park. EPA's list shows no other community water system in this ZIP code area. If you live somewhere else here, your home likely has its own well or gets its water some other way.",
+      "es": "El sistema de agua que aparece aquí es para la sede del Parque Nacional Denali. La lista de la EPA no muestra ningún otro sistema de agua comunitario en la zona de este código postal. Si vive en otra parte de esta zona, lo más probable es que su casa tenga su propio pozo o consiga el agua de otra manera."
+    },
+    {
+      "section": "water",
+      "zips": ["99704"],
+      "en": "The water system listed here is for Clear Space Force Station. EPA's list shows none for the town of Anderson next to it. If you live in the town and not on the base, your home likely has its own well or gets its water some other way.",
+      "es": "El sistema de agua que aparece aquí es para la estación Clear de la Fuerza Espacial. La lista de la EPA no muestra ninguno para el pueblo de Anderson, que está al lado. Si vive en el pueblo y no en la base, lo más probable es que su casa tenga su propio pozo o consiga el agua de otra manera."
+    },
     {
       "section": "water",
       "zips": [

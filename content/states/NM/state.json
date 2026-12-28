@@ -19,6 +19,17 @@
     "radon": "https://www.env.nm.gov/rcb/indoor-radon-outreach-program/",
     "pfas": "https://www.env.nm.gov/pfas/state-pfas-study/"
   },
+  "own_place_only": ["NM3567701"],
+  "notes": [
+    {
+      "section": "water",
+      "zips": ["87117"],
+      "en": "If you live in family housing on Kirtland Air Force Base, your water most likely comes from Albuquerque's water utility, not from the base's own system. The base's water report for 2024 says that the utility has served most of the family housing since 2006, and that Maxwell is the only housing area still on the base's system.",
+      "es": "Si vive en las viviendas para familias de la base aérea Kirtland, lo más probable es que su agua venga del servicio de agua de Albuquerque y no del sistema de la base. El informe del agua de la base sobre 2024 dice que ese servicio atiende a la mayoría de esas viviendas desde 2006, y que Maxwell es la única zona de viviendas que sigue con el sistema de la base.",
+      "url": "https://www.kirtland.af.mil/Portals/52/KAFB%202024%20CCR.pdf",
+      "link": { "en": "Read the base's water report for 2024", "es": "Leer el informe del agua de la base sobre 2024 (en inglés)" }
+    }
+  ],
   "must_have": {
     "files": [
       "fires.json",

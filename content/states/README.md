@@ -21,6 +21,7 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
   `free` (toll-free), ten digits each and read on the office's own page, never a person's line. `en` and `es` follow "call" and "llame": "the ...", "al ..." or "a la ...".
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
 - `well_ask`: counties where a well test should also look for `arsenic`, `uranium` or `fluoride`, for a state whose usual test leaves them out. Its `act_well_test` line then has `{also}` where that sentence goes. What nearby tests point to is added by itself.
+- `own_place_only`: numbers of water systems that serve one place only, like a base or a park's headquarters. A place that no system is matched to lists its county's, but never these.
 - `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
   they are only for some places, `counties` or `zips`, or `not_counties` for everywhere else. `url` adds a link, `link` its words.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.

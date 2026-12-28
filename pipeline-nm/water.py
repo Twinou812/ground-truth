@@ -225,13 +225,18 @@ def main():
             if z_ in zset and pid not in {x["pwsid"] for x in out.get(z_, [])}:
                 out.setdefault(z_, []).append({"pwsid": pid, "share": None, "match": "community", "places": e["places"], "chapters": e["chapters"]})
                 n_comm += 1
+    # a ZIP area that a system on EPA's map serves too, though the map doesn't reach it, as a person found (served_zips.csv)
+    import csv as _csv
+    by_hand = [x for x in _csv.DictReader(open(Path(__file__).resolve().parent / "served_zips.csv", encoding="utf-8")) if x["pwsid"] in ids and x["zip"] in zset]
+    for x in by_hand:
+        if x["pwsid"] not in {y["pwsid"] for y in out.get(x["zip"], [])}:
+            out.setdefault(x["zip"], []).append({"pwsid": x["pwsid"], "share": None, "match": "zip_listed"})
     linked = {x["pwsid"] for v_ in out.values() for x in v_}
     trib = {p for p in ids if is_tribal(p)}
     qa = {"systems": len(ids), "tribal_systems": len(trib), "tribal_with_map": len(trib & set(btype)), "navajo_nation_epa_systems_with_map": sum(p[:2] == "NN" for p in btype),
           "community_links": n_comm, "tribal_map_off_tribal_land": off_land, "tribal_in_no_zip": sorted(trib - linked), "all_in_no_zip": len(ids - linked)}
     (WORK / "water_qa.json").write_text(json.dumps(qa, indent=1))
     # A tribal system in no ZIP area needs a row in tribal_places.csv: a place, or kind "none" with the reason. Otherwise a refresh could lose one quietly.
-    import csv as _csv
     reason = {x["pwsid"] for x in _csv.DictReader(open(Path(__file__).resolve().parent / "tribal_places.csv", encoding="utf-8")) if x["kind"] == "none"}
     lost = sorted(trib - linked - reason)
     if lost:
@@ -239,7 +244,7 @@ def main():
     print("  water QA:", json.dumps(qa))
     zm = meta(f"Water systems by {ST_NAME} ZCTA", srcs, [
         "match=boundary: service-area polygon overlaps the ZCTA; share = overlap area / ZCTA area (EPSG:5070 equal-area). Overlaps are kept if they cover at least 0.5% of the ZCTA or at least 5% of the service area (so small systems inside big ZCTAs are kept); smaller ones are dropped as slivers.",
-        f"match=zip_listed: the system lists this ZIP in ECHO ZIP_CODE_SERVED but its polygon does not overlap (or it has no polygon). {ST_NAME} systems list ZIPs for {len(zips)} systems.",
+        f"match=zip_listed: the system lists this ZIP in ECHO ZIP_CODE_SERVED but its polygon does not overlap (or it has no polygon). {ST_NAME} systems list ZIPs for {len(zips)} systems." + (f" A person found it for {', '.join(x['pwsid'] + ' in ' + x['zip'] for x in by_hand)} (pipeline-nm/served_zips.csv)." if by_hand else ""),
         "share uses the ZCTA polygon (cartographic, includes some water); shares can sum above 1 where service areas overlap.",
         "match=community: EPA's service map has no area for the system (true of every Navajo Nation system), or draws it far from any tribal land. It is tied to the ZIP areas of the Navajo chapters, places or lands its record or name gives; places lists them. It is not a map of where the pipes run.",
         "Homes on private wells are not served by any system; a ZCTA with low total share may have many well users."],

@@ -75,6 +75,16 @@ t("a place with no water system lists its county's only when they are near", () 
   assert.deepEqual(ids(at(b(50), "99549")), ["AK2260228"], "near enough where the state allows it");
 });
 
+t("a base's own system is listed for the base only", () => {
+  const zctas = [["99704", 64.29, -149.17], ["99744", 64.35, -149.19]].map(([zcta, lat, lon]) => ({ zcta, lat, lon, county_name: "Denali Borough" })) as unknown as Zcta[];
+  const b = (own?: string[]) => bundle({ zctas, water: [sys("AK2390756")], zctaWater: [{ zcta: "99704", systems: [{ pwsid: "AK2390756", match: "community", places: ["the base"], places_es: ["la base"] }] }] as unknown as ZctaWater[],
+    ...(own ? { local: { own_place_only: own } as unknown as StateLocal } : {}) });
+  const ids = (r: ReturnType<typeof at>) => r.water.map((w) => w.system.pwsid);
+  assert.deepEqual(ids(at(b(), "99744")), ["AK2390756"], "listed as the borough's without the setting");
+  assert.deepEqual(ids(at(b(["AK2390756"]), "99744")), []);
+  assert.deepEqual(ids(at(b(["AK2390756"]), "99704")), ["AK2390756"]);
+});
+
 // Every state's real files: how far the systems on a county list are.
 for (const st of STATES) {
   const dir = `public/data/${st}/`;

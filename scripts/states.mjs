@@ -172,6 +172,7 @@ for (const d of offered) {
     }
   }
   if (s.county_miles !== undefined && !(s.county_miles > 0)) throw new Error(`${where}/state.json: county_miles is a number of miles`);
+  if (s.own_place_only !== undefined && !(s.own_place_only.length && s.own_place_only.every((p) => /^[A-Z0-9]{9}$/.test(p)))) throw new Error(`${where}/state.json: own_place_only is a list of water system numbers`);
   for (const w of s.well_ask ?? []) if (!w.counties?.length || !w.for?.length || w.for.some((x) => !known.has(`ask_${x}`))) throw new Error(`${where}/state.json: well_ask needs counties and what to ask for`);
   if (s.well_ask && !["en", "es"].every((l) => words[l].act_well_test?.includes("{also}"))) throw new Error(`${where}: well_ask shows only where words.json's act_well_test has {also}`);
   const studies = [...shared.filter((r) => r.state === d), ...maybe(`content/states/${d}/studies.json`, { rows: [] }).rows.map((r) => ({ ...r, state: d }))];
@@ -184,7 +185,7 @@ for (const d of offered) {
   const far = farInZip(d);
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

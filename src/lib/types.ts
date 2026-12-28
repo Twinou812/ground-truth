@@ -304,6 +304,8 @@ export interface StateLocal {
   community_intro: boolean;
   /** How near a county's system must be to be listed for a place that no system is matched to, where the usual number of miles is too far. */
   county_miles?: number;
+  /** Systems that serve one place only, like a base or a park's headquarters: never listed for another place in the county. */
+  own_place_only?: string[];
   /** Files only some states have: fires, oilgas, oilgas_points, lands, land_shapes, grades, sites, facts, neighbors. */
   layers: string[];
   /** Science cards with this state's own steps. */

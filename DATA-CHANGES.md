@@ -173,6 +173,10 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-28 (JOB92q): three federal water systems stand where they are
+- 99755 names the water system of Denali National Park's headquarters (AK2390586), and 99704 that of Clear Space Force Station (AK2390756). EPA's model draws them about 10 and 4 miles north, on Healy and Anderson, so the reports of 99743 and 99744 each named one as their own. The state's points for their wells show where they are (pipeline-us/places/map_wrong-AK.csv, places/AK.csv). EPA's list has no other community water system for 99743 and 99744, and their reports say that we couldn't match one. A system that serves one such place only is never listed for another place in its county (own_place_only in state.json), so Cantwell (99729) doesn't get the park's. Notes in 99755 and 99704 say who the system there is for.
+- 87117 names Kirtland Air Force Base's own system (NM3567701). EPA's map shows only the north side of the base, in 87116 and 87123 (pipeline-nm/served_zips.csv). A note there says that most of the base's family housing gets Albuquerque's water. 87151 no longer lists the base's system among its county's.
+
 ## 2026-12-28 (JOB123): 7 ZIP codes said that hardly anyone lives there
 
 - 71998, 75884, 76466, 88004, 88244, 99680, 99692. They are tiny and full of people, like a campus, a prison or a small town in a big empty Census tract. Shared out by land, almost nobody was placed in them, so the report said "Hardly anyone lives in this ZIP code" and gave FEMA's ratings for the land. The Census survey counts 500 people or more in each.

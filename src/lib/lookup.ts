@@ -425,7 +425,7 @@ export function buildReport(
     }
     for (const [pwsid, share] of best) {
       const sys = byId.get(pwsid);
-      if (!sys || miles.get(pwsid)! > reach) continue;
+      if (!sys || miles.get(pwsid)! > reach || bundle.local?.own_place_only?.includes(pwsid)) continue;
       const listed = sys.counties ?? sys.counties_served;
       const serves = Array.isArray(listed) && listed.length ? listed.some((c) => norm(c) === key) : share >= 0.1;
       if (serves) water.push({ system: sys, how: "county" });
