@@ -9,6 +9,7 @@ import { buildReport, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { STATES } from "../src/lib/states";
 import { weightiestFirst } from "../src/lib/violations";
+import { WHOLESALERS } from "../src/lib/wholesalers";
 import type { LocalFact, StateBundle, StateLocal, WaterSystem, Zcta, ZctaHazards, ZctaWater } from "../src/lib/types";
 
 let n = 0;
@@ -145,6 +146,23 @@ t("an older record's science cards follow the whole list, and its short line nam
   // The lead and copper rule isn't one of the light ones, and a list without any stays as it is.
   const kept = ["Lead and copper (rule requirements)", "Coliform bacteria", "Uranium"].map((contaminant) => ({ ...past[0], contaminant }));
   assert.deepEqual(weightiestFirst(kept), kept);
+});
+
+t("a wholesaler comes after the systems that serve homes, and doesn't say it covers the ZIP code", () => {
+  const both = (order: string[]) => bundle({ water: [sys("CA1210013", { population: 680 }), sys("CA1210004", { population: 41000 })],
+    zctaWater: [{ zcta: "99559", systems: order.map((pwsid) => ({ pwsid, share: pwsid === "CA1210013" ? 1 : 0.19, match: "overlap" })) }] as unknown as ZctaWater[] });
+  for (const order of [["CA1210013", "CA1210004"], ["CA1210004", "CA1210013"]]) assert.deepEqual(at(both(order)).water.map((w) => w.system.pwsid), ["CA1210004", "CA1210013"]);
+  // Alone, it is still there.
+  assert.deepEqual(at(both(["CA1210013"])).water.map((w) => w.system.pwsid), ["CA1210013"]);
+  // On a map pick that both areas hold, too.
+  const area = (pwsid: string) => ({ type: "Feature", properties: { pwsid }, geometry: { type: "Polygon", coordinates: [[[-162, 60], [-161, 60], [-161, 61], [-162, 61], [-162, 60]]] } });
+  const pin = buildReport(both(["CA1210013", "CA1210004"]), { kind: "pin", lat: 60.8, lon: -161.7 }, { boundaries: { type: "FeatureCollection", features: [area("CA1210013"), area("CA1210004")] } as never });
+  assert.deepEqual(pin.water.map((w) => [w.system.pwsid, !!w.atSpot]), [["CA1210004", true], ["CA1210013", true]]);
+  for (const id of WHOLESALERS) assert.match(id, /^[A-Z]{2}\d{7}$/);
+});
+
+t("every new line on water is there in both languages", () => {
+  for (const k of ["water_intro_county", "water_intro_county_across", "water_intro_sellers_few", "pin_no_zip", "pin_no_zip_plain", "no_zip_data", "water_share_seller"]) assert.notEqual(translate("es", k), translate("en", k));
 });
 
 console.log(`${n} headline tests passed`);

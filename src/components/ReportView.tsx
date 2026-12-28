@@ -16,6 +16,7 @@ import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
 import { SaveState, SaveTop } from "./SaveState";
 import { BASES } from "@/lib/bases";
+import { WHOLESALERS } from "@/lib/wholesalers";
 import { chance, dataCenterName, pounds } from "@/lib/say";
 
 const NRI_ES: Record<string, string> = {
@@ -670,7 +671,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const sum = {
     water: miss("water")
       ? t("layer_failed_short")
-      : !report.water.some((w) => w.system.population !== 0)
+      : report.water.every((w) => w.system.population === 0 || WHOLESALERS.has(w.system.pwsid))
         ? t("sum_water_none")
         : report.water.length + report.waterMore === 1
           ? t("sum_water_one")
@@ -840,6 +841,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <p>
               {!report.water.some((w) => w.system.population !== 0)
                 ? t("water_intro_sellers")
+                : report.water.every((w) => w.system.population === 0 || WHOLESALERS.has(w.system.pwsid))
+                ? t("water_intro_sellers_few")
                 : report.waterScope === "spot"
                 ? report.water.length > 1
                   ? t("water_intro_pin_many", { zip: report.zcta?.zcta ?? "" })
@@ -867,7 +870,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 if (wi === firstLead) cards.add("lead");
                 const sysAct = flaggedSystem(s);
                 const shareLine =
-                  how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t("water_share", { share: pct(share) }) : null;
+                  how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t(WHOLESALERS.has(s.pwsid) ? "water_share_seller" : "water_share", { share: pct(share) }) : null;
                 const leadResult = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
                     <p>

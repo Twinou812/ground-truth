@@ -5,6 +5,7 @@ import { newestQuarterEnd } from "./violations";
 import { needsLook } from "./actions";
 import { systemNotices, type SystemNotice } from "./headlines";
 import { numberCounty, tribalOverseer } from "./states";
+import { WHOLESALERS } from "./wholesalers";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { LandShapes, OilGasPoints } from "./data";
 import type {
@@ -381,17 +382,21 @@ export function buildReport(
     }
     // A city's own system matched by its name goes first when no mapped system covers a tenth of the ZIP area
     // and none on the map carries the city's name.
-    if (!mostly && Math.max(0, ...water.map((w) => w.share ?? 0)) < 0.1) {
+    if (!mostly && Math.max(0, ...water.map((w) => (WHOLESALERS.has(w.system.pwsid) ? 0 : (w.share ?? 0)))) < 0.1) {
       const named = (w: Report["water"][number]) => (w.places?.[0] ?? "").toUpperCase();
       const own = (w: Report["water"][number]) =>
         w.how === "community" && !tribalOverseer(w.system.pwsid) && w.system.name.toUpperCase().includes(named(w)) && !water.some((o) => o.how !== "community" && o.system.name.toUpperCase().includes(named(w))) ? 0 : 1;
       water.sort((a, b) => own(a) - own(b));
     }
+    // One that mostly sells its water to other systems comes after the ones that serve homes here, however much land the map gives it. (A map
+    // pick that only its area holds still starts with it.)
+    water.sort((a, b) => Number(WHOLESALERS.has(a.system.pwsid)) - Number(WHOLESALERS.has(b.system.pwsid)));
     // Slivers (under 1% of the ZIP) aren't shown in full when a bigger system is there, except a town's own and any with something to look at; they are named under the list.
-    if (water.some((w) => (w.share ?? 0) >= 0.01)) {
+    if (water.some((w) => !WHOLESALERS.has(w.system.pwsid) && (w.share ?? 0) >= 0.01)) {
       for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && (water[i].share ?? 0) < 0.01 && !atSpot.includes(water[i].system) && !isTown(water[i].system.name) && !look(water[i].system)) slivers.push(...water.splice(i, 1).map((w) => w.system));
     }
   }
+  atSpot.sort((a, b) => Number(WHOLESALERS.has(a.pwsid)) - Number(WHOLESALERS.has(b.pwsid)));
   // The systems covering the spot go first, marked; one the ZIP list missed is added.
   for (const sys of atSpot.slice().reverse()) {
     const i = water.findIndex((w) => w.system.pwsid === sys.pwsid);
