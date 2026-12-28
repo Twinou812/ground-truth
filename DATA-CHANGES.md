@@ -173,6 +173,11 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-28 (JOB123): 7 ZIP codes said that hardly anyone lives there
+
+- 71998, 75884, 76466, 88004, 88244, 99680, 99692. They are tiny and full of people, like a campus, a prison or a small town in a big empty Census tract. Shared out by land, almost nobody was placed in them, so the report said "Hardly anyone lives in this ZIP code" and gave FEMA's ratings for the land. The Census survey counts 500 people or more in each.
+- Their ratings now come from the people of the tracts they are in (pipeline-us/risk_by_people.py --count). Nothing else in those files changed.
+
 ## 2026-12-27 (JOB112b): violations that EPA's download leaves out
 - EPA's big download (ECHO, SDWA_latest_downloads.zip) has no violation with rule code 500, 'Not Regulated' in EPA's national rules. EPA's Envirofacts database has them, marked health-based. pipeline/rule500.py adds them from there, read 2026-12-27: 3 since each state's first day and 1,685 older ones, at 514 systems in TX, LA, NM, OK, AK, AR and WV. None of the older ones is still open.
 - Left out: 29 that stand beside the same finding in EPA's file, like radium-228 beside radium-226 and -228 at AZ0408082.

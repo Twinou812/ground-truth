@@ -1,6 +1,6 @@
 """FEMA's ratings for heat, floods, hurricanes and wildfire, from where a ZIP code area's people live and not from its empty land.
 
-usage, from the project's folder:  .venv/bin/python -I pipeline-us/risk_by_people.py release/public/data <state> [<state> ...] [--write]
+usage, from the project's folder:  .venv/bin/python -I pipeline-us/risk_by_people.py release/public/data <state> [<state> ...] [--write] [--count]
 
 FEMA rates Census tracts. The builds gave a ZIP code area the rating of the tract with most of its land. 85338 (Goodyear, Arizona) is a suburb of Phoenix and a
 stretch of desert where hardly anyone lives, and by land it got the desert's "Very Low" for heat waves. FEMA's index is about expected losses to people, homes and
@@ -13,6 +13,9 @@ first, wherever some live under a higher rating than the one shown. The app says
 under High or Very High.
 Two exceptions:
 - fewer than FEWEST people: it stays as it was, by land, and "nri_by_land" says so.
+  The survey also counts each ZIP area by itself. One that is tiny and full, like a campus or a prison, can get fewer than FEWEST of its tract's people by land. Where
+  the survey counts MANY or more in it, "LOOK" names it, because the app then says that hardly anyone lives there. With --count it goes by its tracts' people instead.
+  States that came in before December 28, 2026 were made without --count.
 - FEMA gives some of its tracts no rating for a hazard, like coastal floods away from the coast. Where at least SOME of the people live in rated tracts, the rating
   comes from those, so a risk to a part of town isn't hidden. Otherwise it says that there is none.
 Only "nri" and "nri_by_land" in zcta-hazards.json change. Without --write it only prints. Running it again changes nothing. scripts/check-data.mjs asks for it.
@@ -30,6 +33,7 @@ ORDER = ["Very Low", "Relatively Low", "Relatively Moderate", "Relatively High",
 HIGH = ORDER[3:]
 PARTS = ("riverine_flooding", "coastal_flooding", "wildfire")
 FEWEST, SOME, SAME = 50, .25, .95
+MANY = 500
 SAID = .02              # the app names the higher part from here (src/lib/ratings.ts)
 NOTE = (" FEMA ratings by people (pipeline-us/risk_by_people.py): the middle rating of the ZIP area's people, and the score weighted by people, not by land as said above. "
         "For floods and wildfire, people is the share of its people under each rating from Very Low to Very High, given where some live under a higher one. With fewer than 50 people it stays by land (nri_by_land). Where at least a quarter of the people live in tracts FEMA rates for a hazard, the rating comes from those tracts.")
@@ -79,10 +83,10 @@ def score(d, col):
 words = lambda x: "No Rating" if x == "Not Applicable" else x
 
 
-def change(rows, parts, nri):
+def change(rows, parts, nri, full=()):
     """rows: the file's rows with the ratings by land. parts: zcta, tract, people, land. nri: FEMA's table by tract.
     Returns the new {zcta: nri}, how many ratings by land were the same as the file's, how many there were, the changes (with the share now under high or very high),
-    the ZIP areas that stay by land, and for PARTS the people in high tracts who aren't told: {hazard: [by land, by people]}."""
+    the ZIP areas that stay by land (never one in full), and for PARTS the people in high tracts who aren't told: {hazard: [by land, by people]}."""
     d = parts.join(nri, on="tract")
     by = dict(tuple(d.groupby("zcta")))
     out, same, all_, moved, stay, quiet = {}, 0, 0, [], set(), {k: [0, 0] for k in PARTS}
@@ -90,7 +94,7 @@ def change(rows, parts, nri):
         g, old = by.get(r["zcta"]), r.get("nri") or {}
         if g is None or not old:
             continue
-        new, few = {}, g.people.sum() < FEWEST
+        new, few = {}, g.people.sum() < FEWEST and r["zcta"] not in full
         if few:
             stay.add(r["zcta"])
         for k, v in old.items():
@@ -113,7 +117,7 @@ def change(rows, parts, nri):
     return out, same, all_, moved, stay, quiet
 
 
-def one(folder, st, write):
+def one(folder, st, write, count=False):
     import geopandas as gpd
     from by_people import pieces, sources
     from common import ALBERS, ROOT, counties, raw, raw_or_none, zread
@@ -129,7 +133,8 @@ def one(folder, st, write):
     z = gpd.read_file(f"zip://{raw('cb_2020_us_zcta520_500k')[0]}")
     z = z[z.GEOID20.isin({r["zcta"] for r in j["rows"]})].to_crs(ALBERS)[["GEOID20", "geometry"]].rename(columns={"GEOID20": "zcta"}).reset_index(drop=True)
     z["geometry"] = z.make_valid()
-    hit = pieces(z, *sources(z, counties()[0], ALBERS))
+    tr, pl, pop = sources(z, counties()[0], ALBERS)
+    hit = pieces(z, tr, pl, pop)
     hit["land"] = hit.area
     parts = hit.groupby(["zcta", "tract"], as_index=False).agg(people=("n", "sum"), land=("land", "sum"))
     parts = parts[parts.land / parts.groupby("zcta").land.transform("sum") >= .001]
@@ -138,7 +143,13 @@ def one(folder, st, write):
     nri = zread(path, "NRI_Table_CensusTracts.csv", dtype={"TRACTFIPS": str}, low_memory=False, usecols=lambda c: c == "TRACTFIPS" or c in cols)
     nri = nri.assign(TRACTFIPS=nri.TRACTFIPS.str.zfill(11)).set_index("TRACTFIPS")
     found = parts.tract.isin(nri.index).mean()
-    new, same, all_, moved, stay, quiet = change(j["rows"], parts, nri)
+    here = parts.groupby("zcta").people.sum()
+    full = {q: float(here.get(q, 0)) for q in z.zcta if here.get(q, 0) < FEWEST and pop.get(q, 0) >= MANY}
+    if full:
+        print(f"  {'Tiny and full, so by their tracts' if count else 'LOOK: these stay by land, and the app will say that hardly anyone lives there'}: " + ", ".join(f"{q} (the survey counts {pop[q]:,}, placed here {n:.1f})" for q, n in full.items()))
+    if count and not all(full.values()):
+        sys.exit(f"STOP {st}: nothing was written. No one was placed in {', '.join(q for q, n in full.items() if not n)}, though the survey counts people there")
+    new, same, all_, moved, stay, quiet = change(j["rows"], parts, nri, full if count else ())
     print(f"{st}: {len(j['rows']):,} ZIP areas, {found:.1%} of their tracts are in FEMA's table. By land, {same:,} of {all_:,} ratings are what the file says. By people, {len(moved):,} change in {len({m[0] for m in moved}):,} ZIP areas. {len(stay):,} stay by land")
     if found < .95 or all_ and same / all_ < SAME:
         sys.exit(f"STOP {st}: nothing was written. This file doesn't come from the same tracts or the same FEMA table")
@@ -189,13 +200,13 @@ def one(folder, st, write):
 
 def main(argv):
     if argv[:1] == ["--one"]:
-        return one(Path(argv[1]), argv[2], argv[3:] == ["--write"])
-    write = "--write" in argv
-    argv = [a for a in argv if a != "--write"]
+        return one(Path(argv[1]), argv[2], "--write" in argv[3:], "--count" in argv[3:])
+    how = [a for a in ("--write", "--count") if a in argv]
+    argv = [a for a in argv if a not in how]
     if len(argv) < 2:
         sys.exit(__doc__)
     for st in argv[1:]:                                             # one at a time, because the projection goes by GT_STATE
-        rc = subprocess.run([sys.executable, "-I", str(Path(__file__).resolve()), "--one", str(Path(argv[0]).resolve()), st, *(["--write"] if write else [])], env={**os.environ, "GT_STATE": st}).returncode
+        rc = subprocess.run([sys.executable, "-I", str(Path(__file__).resolve()), "--one", str(Path(argv[0]).resolve()), st, *how], env={**os.environ, "GT_STATE": st}).returncode
         if rc:
             sys.exit(rc)
 

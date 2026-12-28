@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import geopandas as gpd, shapely
-from by_people import MILE, home_part, settle, shares
+from by_people import MILE, home_part, pieces, settle, shares
 
 CRS = "EPSG:3338"
 box = lambda x, y, w, h: shapely.box(x * MILE, y * MILE, (x + w) * MILE, (y + h) * MILE)
@@ -62,4 +62,22 @@ p2 = frame(GEOID=["0900001"], geometry=[box(35, 0, 4, 4)])
 _, county, _, said = settle(frame(zcta=["06001"], geometry=[box(35, 0, 15, 4)]), c2, t2, p2, {"09110000100": 6000, "09190000200": 100, "0900001": 5000}, {"06001": box(44, 1, 1, 1).centroid})
 assert county == {"06001": "09001"}, (county, said)
 print("ok the county comes from the outline, not from the tract's number")
-print("by_people: 9 passed")
+
+# Louisville: a town on the map that the survey has no count for. Its people are the tract's
+t3 = frame(GEOID=["21111000100", "21111000200"], geometry=[box(0, 0, 4, 4), box(4, 0, 8, 4)])
+p3 = frame(GEOID=["2148000", "2170050"], NAME=["Louisville", "Shively"], geometry=[box(0, 0, 6, 4), box(10, 0, 2, 4)])
+z3, n3 = frame(zcta=["40202", "40216"], geometry=[box(0, 0, 4, 4), box(4, 0, 8, 4)]), {"21111000100": 4000, "21111000200": 6000, "2170050": 1500}
+got = pieces(z3, t3, p3, n3).groupby("zcta").n.sum()
+assert abs(got["40202"] - 4000) < 1 and abs(got["40216"] - 6000) < 1, got
+print("ok a town without a count of its own keeps the people of its tracts")
+def stops(*a):
+    try:
+        pieces(*a)
+    except SystemExit as e:
+        return str(e)
+    return ""
+assert "2170050 Shively" in stops(z3, t3, p3, {k: v for k, v in n3.items() if k != "2170050"})
+print("ok any other town without a count stops it by name")
+assert "21111000100" in stops(z3, t3, p3, {**n3, "2148000": 0})
+print("ok a tract that loses its people stops it too")
+print("by_people: 12 passed")

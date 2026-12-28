@@ -26,6 +26,10 @@ LEAD = .10
 CLOSER = 3
 SAY = 10             # points that move less than this many miles are only counted when the list is printed; the csv has them all
 FEWEST = 50          # with fewer people than this in the whole ZIP area, nothing changes
+# Towns on the Census Bureau's map that its survey gives no count of their own. Their people are in the count of each tract, so they are placed with the rest of the
+# tract. Any other town without a count stops the build by name: counted as 0, it emptied old Louisville on December 27, 2026, and six reports there said
+# "Hardly anyone lives in this ZIP code".
+NO_COUNT = {"2148000": "Louisville, Kentucky, inside its old city limits. The survey counts it with most of Jefferson County, as 2148006"}
 
 
 def groups(geom, reach):
@@ -46,12 +50,27 @@ def groups(geom, reach):
     return out
 
 
+def placed(tr, parts, pop):
+    """The people of the pieces must add up to the tracts' own counts. A few are always left over where a tract is all town and the town's count is a little lower."""
+    got, want = parts.groupby("tract").people.sum(), {t: pop.get(t, 0) for t in tr.GEOID}
+    all_, here = sum(want.values()), float(got.sum())
+    empty = [f"{t} ({n:,} people, {got.get(t, 0):,.0f} placed)" for t, n in want.items() if n >= 1000 and got.get(t, 0) < n / 10]
+    print(f"    people by the survey in these {len(want):,} tracts: {all_:,}, placed on the map: {here:,.0f} ({here / all_ if all_ else 1:.1%})")
+    if empty or here < .9 * all_:
+        sys.exit(f"STOP: people are missing from the map. Tracts that lost nearly all of theirs: {', '.join(empty[:20]) or 'none'}")
+
+
 def pieces(zc, tr, pl, pop):
     """The people of each ZIP area by piece: every town in every tract, and the rest of each tract. All frames in one projection in meters."""
     from zip_state import share_out
     tr = tr[tr.GEOID.isin(gpd.sjoin(tr, zc[["geometry"]], predicate="intersects").GEOID)].reset_index(drop=True)
     pl = pl[pl.GEOID.isin(gpd.sjoin(pl, tr[["geometry"]], predicate="intersects").GEOID)].reset_index(drop=True)
-    parts = share_out(tr, pl, pop)
+    counted = pl.GEOID.isin(pop)
+    lost = [f"{g} {n}" for g, n in zip(pl.GEOID[~counted], pl["NAME"][~counted] if "NAME" in pl else [""] * len(pl)) if g not in NO_COUNT]
+    if lost:
+        sys.exit(f"STOP: the survey has no count for {', '.join(lost)}. Find out where it counts their people, then add them to NO_COUNT in by_people.py")
+    parts = share_out(tr, pl[counted].reset_index(drop=True), pop)
+    placed(tr, parts, pop)
     hit = gpd.overlay(zc[["zcta", "geometry"]], parts, how="intersection", keep_geom_type=True)
     hit["n"] = hit.people * hit.area / hit.whole
     hit["spot"] = hit.representative_point()
@@ -144,13 +163,13 @@ def sources(zc, cty, crs):
     near = sorted(set(gpd.sjoin(cty[["STATEFP", "geometry"]], zc[["geometry"]], predicate="intersects").STATEFP))
     only = "STATEFP IN (" + ",".join(f"'{f}'" for f in near) + ")"
     def layer(name):
-        g = gpd.read_file(f"zip://{raw(name)[0]}", where=only).to_crs(crs)[["GEOID", "geometry"]]
+        g = gpd.read_file(f"zip://{raw(name)[0]}", where=only).to_crs(crs)[["GEOID", "NAME", "geometry"]]
         g["geometry"] = g.make_valid()
         return g
     pop = {}
     with open(raw("acsdt5y2024-b01003.dat")[0], encoding="utf-8", newline="") as f:
         for r_ in csv.DictReader(f, delimiter="|"):
-            if r_["GEO_ID"][:9] in ("1400000US", "1600000US"):
+            if r_["GEO_ID"][:9] in ("1400000US", "1600000US") or r_["GEO_ID"].startswith("860Z200US"):       # tracts, towns, and the ZIP areas' own counts
                 pop[r_["GEO_ID"][9:]] = max(0, int(float(r_["B01003_E001"] or 0)))
     assert any(len(k) == 11 for k in pop) and any(len(k) == 7 for k in pop), "the survey file has no tracts or no towns"
     return layer("cb_2024_us_tract_500k"), layer("cb_2024_us_place_500k"), pop

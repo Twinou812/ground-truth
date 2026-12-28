@@ -57,4 +57,10 @@ print("ok people in high tracts who aren't told are counted, by land and by peop
 r, p, h, q, m = town("No Rating", [0, 0, 0, 500, 0], 9500)
 assert (r, p, h) == ("No Rating", [0, 0, 0, .05, 0], .05) and town("Relatively High", [0, 0, 0, 1000, 0])[1] is None
 print("ok a small rated part is named where FEMA doesn't rate the rest, and nothing is added where no one lives higher")
-print("risk_by_people: 11 passed")
+p = pd.DataFrame({"zcta": "20002", "tract": ["a", "d"], "people": [10.0, 30.0], "land": [2.0, 1.0]})
+t = pd.DataFrame({"IFLD_RISKR": [RATED[0], RATED[3]], "IFLD_RISKS": [5.0, 80]}, index=["a", "d"])
+r = [{"zcta": "20002", "nri": {"riverine_flooding": {"rating": "Very Low", "score": 5.0}}}]
+a, b = change(r, p, t), change(r, p, t, {"20002": 40})
+assert a[4] == {"20002"} and a[0]["20002"] == r[0]["nri"] and not b[4] and b[0]["20002"]["riverine_flooding"]["rating"] == "Relatively High", (a, b)
+print("ok a tiny ZIP code area that the survey counts many people in goes by its tracts, only when asked")
+print("risk_by_people: 12 passed")
