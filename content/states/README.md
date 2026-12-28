@@ -42,6 +42,7 @@ state can use (shapes in `src/lib/types.ts`):
 
 After a state's `water-systems.json` and `neighbors.json` are in `public/data/XX/`, or are made again, run `pipeline/older.py` for it (see
 `pipeline/README.md`): it adds the water violations from before the five years a report lists. The release check stops without it.
+Then run `pipeline-us/by_hand.py public/data XX --write`: it ties the few systems that were placed by hand from their sources, where EPA's map doesn't show them.
 Then run `pipeline/rule500.py`: it adds the violations that EPA's download leaves out, like New York's own PFOA limit.
 
 After its `zcta-hazards.json` is there, or is made again, run `pipeline-us/risk_by_people.py public/data XX --write` for it, so FEMA's heat, flood and fire

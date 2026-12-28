@@ -146,7 +146,7 @@ function boxZips(d) {
   for (const [z, x] of Object.entries(boxes[d] ?? {})) {
     if ((except[z] ?? zip3[z.slice(0, 3)]) !== d || !x.town) continue;
     if (x.to && has.has(x.to) && x.to !== z) out[z] = { town: x.town, to: x.to };
-    else if (!has.has(z)) out[z] = { town: x.town, zips: (x.zips ?? (x.to ? [x.to] : [])).filter((q) => has.has(q)) };
+    else if (!has.has(z) || x.far) out[z] = { town: x.town, zips: (x.zips ?? (x.to ? [x.to] : [])).filter((q) => has.has(q)), ...(has.has(z) ? { far: true } : {}) };
   }
   return out;
 }

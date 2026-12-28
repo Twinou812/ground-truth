@@ -120,7 +120,7 @@ export interface FloodClaims {
 
 export interface ZctaWater {
   zcta: string;
-  /** community: matched by the place or tribe it serves, not by a map of its pipes. */
+  /** community: matched by the place or tribe it serves, not by a map of its pipes. zip_listed with places: tied there by hand (pipeline-us/by_hand.py). */
   systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[] }[];
 }
 
@@ -317,8 +317,8 @@ export interface StateLocal {
   in_zip?: Record<string, string[]>;
   /** Sites on land that is in no ZIP code area, by each area that is near them. */
   near_zip?: Record<string, string[]>;
-  /** ZIP codes with no area of their own, or with one far from their town (box.ts). to: the one area the town is in; zips: its areas, when there are a few. */
-  box_zips?: Record<string, { town: string; to?: string; zips?: string[] }>;
+  /** ZIP codes with no area of their own, or with one far from their town (box.ts). to: the one area the town is in; zips: its areas, when there are a few. far: it has an area, but not where the town is, and the town has several: that area's report isn't opened. */
+  box_zips?: Record<string, { town: string; to?: string; zips?: string[]; far?: boolean }>;
 }
 
 /** Places on a state's own map that aren't in any national list, like Oklahoma's mine waste piles (local-sites.json). */

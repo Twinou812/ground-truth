@@ -29,7 +29,7 @@ export function pickActions(r: Report): Action[] {
   // One that serves nobody straight from it, like a plant that sells its water to towns, is on nobody's bill, so nothing here leads
   // with it. Its record stays in the list. Too much lead does lead: those tests are taken at home taps, whatever EPA's count says.
   const served = r.water.filter((w) => w.system.population !== 0 || leadAbove(w.system));
-  const many = served.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county" || served.some((w) => w.system.state);
+  const many = served.length > 1 || r.place.kind === "pin" || r.waterScope === "zip_near" || r.waterScope === "county" || served.some((w) => w.system.state || (w.how === "zip_listed" && w.places?.length));
   for (const { system: raw } of served) {
     // Names read in ordinary case in the actions too.
     const system = { ...raw, name: niceName(raw.name) };

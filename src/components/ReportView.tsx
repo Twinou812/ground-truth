@@ -906,6 +906,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     </p>
                     {report.water[wi].atSpot && <p className="font-semibold">{t("water_at_spot")}</p>}
                     {shareLine && <p className="text-stone-700">{shareLine}</p>}
+                    {how === "zip_listed" && !!serves?.length && !report.water[wi].atSpot && <p className="text-stone-700">{t("water_by_hand", { places: serves.join(", ") })}</p>}
                     {how === "community" && (
                       <p className="text-stone-700">
                         {serves?.length ? t(tribal && places_es?.length ? "water_community" : "water_community_town", { places: serves.join(", "), id: s.pwsid }) : t("water_community_land")}
@@ -928,7 +929,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         {t("water_tests_after", { id: s.pwsid })}
                       </p>
                     )}
-                    {s.boundary_type === "modeled" && <p className="text-stone-700">{t("water_modeled")}</p>}
+                    {s.boundary_type === "modeled" && !(how === "zip_listed" && !!serves?.length && !report.water[wi].atSpot) && <p className="text-stone-700">{t("water_modeled")}</p>}
                     {s.phone && (
                       <p>
                         {t("water_call")}{" "}
@@ -1161,8 +1162,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {(miss("grades") || miss("lands") || miss("neighbors")) && didntLoad}
         <StateParts report={report} section="water" />
         <div className="space-y-1">
-          {report.water.length > 0 && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
+          {report.water.some((w) => w.atSpot || !(w.how === "zip_listed" && w.places?.length)) && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
           {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
+          {report.water.some((w) => w.how === "zip_listed" && w.places?.length) && <SourceLine kind="worked" who="who_by_hand" layer="zctaWater" report={report} pick={/^$/} />}
           {/* How systems the map leaves out were placed. Some states say it the same way for all of them, once. */}
           {[...new Map(
             report.water

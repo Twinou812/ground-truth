@@ -25,6 +25,8 @@ One build for all 56, made from the New Mexico scripts. It reads the national fi
 |---|---|
 | `places/XX.csv` | Water systems EPA's map leaves out, tied to a place by a person: `pwsid,kind,census_id,name,zips,serves_en,serves_es,basis`. kind is `chapter` (Census subdivision number), `land` (name as in lands.json), `town`, `zip`, or `none` with the reason. Start from `us-results/unplaced-XX.csv`. A row here wins over EPA's own record. |
 | `places/map_wrong-XX.csv` | `pwsid,reason`: systems EPA's map draws in the wrong place, as the operator or the state shows. The outline isn't used; give the place in `places/XX.csv`. |
+| `places/by_hand.csv` | `state,pwsid,do,zip,places_en,places_es,basis`: systems of any state placed by hand from their sources, where EPA's map doesn't show them or shows them wrongly. `by_hand.py` puts them into the built files. |
+| `places/box_add.csv` | `zip,state,town,to,zips,far,why`: post office box ZIP codes that the rules of `box_zips.py` miss. |
 | `places/map_right-XX.csv` | `pwsid,name,reason`: maps that are right though EPA's record gives another county. |
 | `places/live_zip_places.csv` | `state,zcta,county_fips,county,lat,lon,why`: ZIP codes of the live states whose county or point follows the people, made by `live_places.py pick`. `geography.py` reads it when one of them is built again. |
 | `places/facility_points.csv` | `id,name,lat,lon,basis`: factories and mines that EPA's release file has at an office. basis names the paper that shows the site; with no lat and lon the site is left out. `facility_check.py` lists the ones to look at. `facility_move.py` moves one in a live state's file. |

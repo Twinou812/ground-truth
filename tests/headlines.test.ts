@@ -2,7 +2,7 @@
 // The words on top of a part must not say "nothing" over what the state's own list says further down: open water notices, and the closest air monitor.
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { cardsFor, needsLook } from "../src/lib/actions";
+import { cardsFor, needsLook, pickActions } from "../src/lib/actions";
 import { systemNotices, yearlyAir } from "../src/lib/headlines";
 import { translate } from "../src/lib/i18n";
 import { buildReport, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
@@ -74,6 +74,18 @@ t("a place with no water system lists its county's only when they are near", () 
   for (const zip of ["99549", "99653"]) { assert.deepEqual(ids(at(b(20), zip)), []); assert.equal(at(b(20), zip).waterScope, null); }
   assert.deepEqual(ids(at(b(), "99653")), [], "too far in any state");
   assert.deepEqual(ids(at(b(50), "99549")), ["AK2260228"], "near enough where the state allows it");
+});
+
+t("a system placed by hand says where, and isn't listed for the rest of the county", () => {
+  const zctas = [["70001", 30, -91], ["70002", 30.1, -91], ["70003", 30.2, -91]].map(([zcta, lat, lon]) => ({ zcta, lat, lon, county_name: "X Parish" })) as unknown as Zcta[];
+  const b = bundle({ zctas, water: [sys("LA0000001"), sys("LA0000002")], zctaWater: [{ zcta: "70001", systems: [{ pwsid: "LA0000001", match: "zip_listed", places: ["Lena"], places_es: ["Lena"] }] },
+    { zcta: "70002", systems: [{ pwsid: "LA0000002", share: 0.4, match: "overlap" }] }] as unknown as ZctaWater[] });
+  const r = at(b, "70001");
+  assert.equal(r.waterScope, "zip"); assert.deepEqual(r.water.map((w) => [w.how, w.places]), [["zip_listed", ["Lena"]]]);
+  assert.deepEqual(at(b, "70003").water.map((w) => w.system.pwsid), ["LA0000002"]);
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "water_by_hand", { places: "Lena" }), /Lena/);
+  // Nobody knows if it reaches the reader's home, so what to do starts with "if".
+  assert.ok(!pickActions(at(bundle({ ...b, water: [sys("LA0000001", { violations_5y: [{ contaminant: "Nitrate", rule: "Nitrates", begin: "2026-01-01", end: "open", returned_to_compliance: false, status: "Unaddressed", fixed: null }] as unknown as WaterSystem["violations_5y"] })] }), "70001")).some((a) => /^act_(water|germs|staff|pipe|pfas|outage)/.test(a.key) && !a.key.endsWith("_if")));
 });
 
 t("a base's own system is listed for the base only", () => {

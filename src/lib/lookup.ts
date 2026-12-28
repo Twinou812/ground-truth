@@ -237,7 +237,8 @@ const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, 
 function noZip(b: StateBundle, zcta: Zcta | null): { unplaced: NamedSystem[]; nowhere: NamedSystem[] } {
   if (!zcta) return { unplaced: [], nowhere: [] };
   const navajo = !!b.lands?.find((l) => l.zcta === zcta.zcta)?.lands.some((l) => l.name === "Navajo Nation");
-  const placed = new Set(b.zctaWater.flatMap((r) => r.systems.map((s) => s.pwsid)));
+  // One tied by hand to a single ZIP area is still named for the rest of its county, when its number gives the county. In its own area it's on the list.
+  const placed = new Set(b.zctaWater.flatMap((r) => r.systems.filter((s) => !(s.match === "zip_listed" && s.places && numberCounty(s.pwsid)) || r.zcta === zcta.zcta).map((s) => s.pwsid)));
   const unplaced: WaterSystem[] = [];
   const nowhere: WaterSystem[] = [];
   for (const w of b.water) {
@@ -368,7 +369,7 @@ export function buildReport(
       const sys = byId.get(s.pwsid);
       if (!sys) continue;
       if (s.match === "community") water.push({ system: sys, how: "community", places: s.places, places_es: s.places_es });
-      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share });
+      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share, ...(s.places ? { places: s.places, places_es: s.places_es } : {}) });
     }
     if (water.length || !edge) water.push(...across);
     water.sort((a, b) => (b.share ?? 0) - (a.share ?? 0));
@@ -421,6 +422,8 @@ export function buildReport(
     for (const r of bundle.zctaWater) {
       if (!inCounty.has(r.zcta)) continue;
       for (const s of r.systems) {
+        // It was tied by hand to that ZIP area alone: it says nothing of the rest of the county.
+        if (s.match === "zip_listed" && s.places) continue;
         const share = s.match === "zip_listed" || s.match === "community" ? 1 : s.share ?? 0;
         best.set(s.pwsid, Math.max(best.get(s.pwsid) ?? 0, share));
         miles.set(s.pwsid, Math.min(miles.get(s.pwsid) ?? Infinity, inCounty.get(r.zcta)!));

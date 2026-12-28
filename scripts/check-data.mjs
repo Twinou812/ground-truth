@@ -132,6 +132,19 @@ for (const [id, zip] of must.towns ?? []) {
   const links = (read("zcta-water.json")?.rows ?? []).filter((r) => r.systems.some((s) => s.pwsid === id));
   if (!links.length) problems.push(`${st}/zcta-water.json: ${id} isn't tied to a ZIP code (it was ${zip})`);
 }
+// Systems placed by hand from their sources (pipeline-us/places/by_hand.csv). A data refresh would put EPA's map back.
+{
+  const f = "pipeline-us/places/by_hand.csv";
+  const links = read("zcta-water.json")?.rows ?? [];
+  // The first four columns have no commas or quotes.
+  for (const l of existsSync(f) ? readFileSync(f, "utf8").trim().split("\n").slice(1) : []) {
+    const [s, id, what, zip] = l.split(",");
+    if (s !== st) continue;
+    const at = links.filter((r) => (!zip || r.zcta === zip) && r.systems.some((x) => x.pwsid === id && (what === "tie" || x.match === "overlap")));
+    const drawn = what === "unmap" && read("water-boundaries.json")?.objects?.water?.geometries?.some((g) => g.properties?.pwsid === id);
+    if (what === "tie" ? !at.length : at.length || drawn) problems.push(`${st}: ${id} ${what} ${zip} isn't in the data as by_hand.csv says: run pipeline-us/by_hand.py public/data ${st} --write`);
+  }
+}
 const zw = read("zcta-water.json")?.rows ?? [];
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);

@@ -1,4 +1,4 @@
-{"note": "ZIP codes with no area on the Census map, or one far from their town, by state: the town, and the ZIP area it is in (to) or the few it is in (zips). Made by pipeline-us/box_zips.py from the addresses in EPA's files, not by hand.",
+{"note": "ZIP codes with no area on the Census map, or one far from their town, by state: the town, and the ZIP area it is in (to) or the few it is in (zips). Made by pipeline-us/box_zips.py from the addresses in EPA's files, and a few added by hand (places/box_add.csv). far: it has an area, somewhere else.",
 "states": {
 "AK": {
 "99509": {"town": "Anchorage"},
@@ -6,6 +6,7 @@
 "99511": {"town": "Anchorage"},
 "99512": {"town": "Anchorage"},
 "99514": {"town": "Anchorage"},
+"99519": {"town": "Anchorage", "far": true},
 "99520": {"town": "Anchorage"},
 "99521": {"town": "Anchorage"},
 "99522": {"town": "Anchorage"},
@@ -15,6 +16,7 @@
 "99629": {"town": "Wasilla", "to": "99654"},
 "99635": {"town": "Nikiski", "to": "99611"},
 "99687": {"town": "Wasilla", "to": "99654"},
+"99707": {"town": "Fairbanks", "zips": ["99701", "99703", "99709", "99712"], "far": true},
 "99708": {"town": "Fairbanks", "zips": ["99701", "99703", "99709", "99712"]},
 "99710": {"town": "Fairbanks", "zips": ["99701", "99703", "99709", "99712"]},
 "99711": {"town": "Fairbanks", "zips": ["99701", "99703", "99709", "99712"]},
@@ -1544,6 +1546,7 @@
 "76703": {"town": "Waco"},
 "76714": {"town": "Waco"},
 "76804": {"town": "Brownwood", "zips": ["76801", "76802"]},
+"76902": {"town": "San Angelo", "zips": ["76901", "76903", "76904", "76905", "76908", "76909"], "far": true},
 "76906": {"town": "San Angelo", "zips": ["76901", "76903", "76904", "76905", "76908", "76909"]},
 "77001": {"town": "Houston"},
 "77205": {"town": "Houston"},
@@ -1646,6 +1649,7 @@
 "78766": {"town": "Austin"},
 "78767": {"town": "Austin"},
 "78802": {"town": "Uvalde", "to": "78801"},
+"79066": {"town": "Pampa", "to": "79065"},
 "79073": {"town": "Plainview", "to": "79072"},
 "79105": {"town": "Amarillo"},
 "79114": {"town": "Amarillo"},

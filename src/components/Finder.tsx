@@ -178,17 +178,18 @@ export function Finder() {
     await reportForZip(z, zSt, setZipError);
   }
 
-  async function reportForZip(z: string, state: StateCode, fail: (m: Msg) => void) {
+  /** own: the ZIP code was picked from its county's list, so its own area is meant, wherever its post office boxes are. */
+  async function reportForZip(z: string, state: StateCode, fail: (m: Msg) => void, own = false) {
     const mine = ++seq.current;
     setBusy("report");
     try {
       const b = await dataFor(state);
       if (mine !== seq.current) return;
       show(state, b);
-      const hit = typedZip(b, z);
+      const hit = typedZip(b, z, own);
       if (!hit) fail({ key: "zip_no_area" });
       else if ("place" in hit) setReport(buildReport(b, hit.place));
-      else fail({ key: hit.zips.length ? "box_pick" : "box_none", state, fill: { zip: z, town: hit.town }, zips: hit.zips });
+      else fail({ key: `box_${hit.far ? "far_" : ""}${hit.zips.length ? "pick" : "none"}`, state, fill: { zip: z, town: hit.town }, zips: hit.zips });
     } catch (e) {
       const m = await whyNot(e, state);
       if (mine === seq.current) fail(m);
@@ -520,7 +521,7 @@ export function Finder() {
               }}
               zipsFor={(c) => (bundle ? zipsInCounty(bundle, c) : [])}
               tapped={tapped}
-              onZip={(z) => reportForZip(z, st, setPlaceError)}
+              onZip={(z) => reportForZip(z, st, setPlaceError, true)}
               onSpot={() => pin && showPin(pin.lat, pin.lon, st)}
               onFocus={(tw) => {
                 setTownFocus(tw);

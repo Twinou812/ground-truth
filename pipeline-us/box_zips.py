@@ -15,6 +15,8 @@ away. A wrong town is worse than none, so here every ZIP code has to pass all of
 - A ZIP code that has a Census area keeps its own report, unless hardly anyone lives there (FEW, by the 2020 Census), the town has at least TIMES as many people,
   is no more than NEAR miles away, and lies in one ZIP area.
 - It isn't in places/box_skip.csv (zip,why): those a person read and found wrong.
+places/box_add.csv has the few that these rules miss, added by hand: they go in as they stand there. far=yes: it has an area, but not where the town is, and the
+town has several, so the app names the town's and doesn't open that area.
 A town in several areas gets buttons for them only when the list is whole: every area with SHARE or more of the town's land, and every area that lies mostly in
 the town, however small, because the middle of a big city is made of small ones. Areas where hardly anyone lives (an airport) don't count. More than LIST of
 them, or less than COVER of the town's land in them, and the app shows none: Phoenix would have offered only two in its far north.
@@ -35,6 +37,7 @@ LIST = 8             # more than this and the app doesn't list them
 COVER = .8           # nor when they hold less than this much of the town's land
 SPELL = {("LA", "Laplace"): "LaPlace"}      # the town's own spelling, where the Census has another
 SKIP = Path(__file__).resolve().parent / "places" / "box_skip.csv"
+ADD = Path(__file__).resolve().parent / "places" / "box_add.csv"
 
 
 def judge(q, state, cities, zip3, places, area):
@@ -74,6 +77,14 @@ def judge(q, state, cities, zip3, places, area):
     if whole:
         return {"town": p["name"], "to": whole}, "no area, one town area"
     return {"town": p["name"], **({"zips": own} if 0 < len(own) <= LIST and land >= COVER else {})}, "no area, several town areas"
+
+
+def by_hand(rows):
+    """{state: {zip: the app's row}} from places/box_add.csv."""
+    out = collections.defaultdict(dict)
+    for r in rows:
+        out[r["state"]][r["zip"]] = {"town": r["town"], **({"to": r["to"]} if r["to"] else {}), **({"zips": r["zips"].split()} if r["zips"] else {}), **({"far": True} if r["far"] else {})}
+    return out
 
 
 def own_areas(zips, q=None):
@@ -219,9 +230,14 @@ def main(out=None):
     for (st, t), (n, there, zips, qs) in sorted(towns.items()):
         if st in live:
             print(f"    {st} | {t} | {n} areas of its own, {there:.0%} of its land | {' '.join(zips) or 'NO BUTTONS'} | typed: {' '.join(qs)}")
+    if ADD.exists():
+        with open(ADD, encoding="utf-8", newline="") as f:
+            for st, mine in by_hand(csv.DictReader(f)).items():
+                app.setdefault(st, {}).update(mine)
+                print(f"  {st}: by hand (places/box_add.csv): {' '.join(sorted(mine))}")
     if out:
         text = ",\n".join(f'{json.dumps(st)}: {{\n' + ",\n".join(f"{json.dumps(q)}: {json.dumps(x, ensure_ascii=False)}" for q, x in sorted(app[st].items())) + "\n}" for st in sorted(app))
-        note = "ZIP codes with no area on the Census map, or one far from their town, by state: the town, and the ZIP area it is in (to) or the few it is in (zips). Made by pipeline-us/box_zips.py from the addresses in EPA's files, not by hand."
+        note = "ZIP codes with no area on the Census map, or one far from their town, by state: the town, and the ZIP area it is in (to) or the few it is in (zips). Made by pipeline-us/box_zips.py from the addresses in EPA's files, and a few added by hand (places/box_add.csv). far: it has an area, somewhere else."
         Path(out).write_text(f'{{"note": {json.dumps(note)},\n"states": {{\n{text}\n}}}}\n', encoding="utf-8")
         json.loads(Path(out).read_text(encoding="utf-8"))
         print(f"  wrote {out}, {Path(out).stat().st_size / 1024:.0f} KB")
