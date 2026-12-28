@@ -146,6 +146,8 @@ for (const [id, zip] of must.towns ?? []) {
   }
 }
 const zw = read("zcta-water.json")?.rows ?? [];
+const cut = [...new Set(zw.flatMap((r) => (r.systems ?? []).flatMap((s) => [...(s.places ?? []), ...(s.places_es ?? [])])))].filter((p) => / (and|of|the|y|de|del|la)$/i.test(p));
+if (cut.length) problems.push(`${st}/zcta-water.json: a place's name is cut off: ${cut.join(" | ")}`);
 const unknown = zw.flatMap((r) => (r.systems ?? []).map((s) => s.pwsid)).filter((id) => systems.size && !systems.has(id));
 if (unknown.length) problems.push(`${st}/zcta-water.json: ${unknown.length} system ids not in water-systems.json`);
 // FEMA's ratings go by where people live (pipeline-us/risk_by_people.py). By land, a suburb with a lot of desert got the desert's rating.

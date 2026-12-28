@@ -33,7 +33,7 @@ def key(s):
     return " ".join(s.split())
 
 
-COUNTY_END = re.compile(r" (County|Parish|Municipio|Borough|Census Area|Municipality)$")
+COUNTY_END = re.compile(r" (City and Borough|County|Parish|Municipio|Borough|Census Area|Municipality)$")
 
 
 def served(c):

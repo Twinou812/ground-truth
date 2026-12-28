@@ -673,7 +673,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       ? t("layer_failed_short")
       : report.water.every((w) => sellsOn(w.system))
         ? t("sum_water_none")
-        : report.water.length + report.waterMore === 1
+        : report.waterScope === "county"
+          ? t(report.water.length + report.waterMore === 1 ? "sum_water_county_1" : "sum_water_county", { n: report.water.length + report.waterMore })
+          : report.water.length + report.waterMore === 1
           ? t("sum_water_one")
           : t("sum_water", { n: report.water.length + report.waterMore }),
     well: miss("wells") ? t("layer_failed_short") : report.well

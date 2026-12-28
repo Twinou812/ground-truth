@@ -173,6 +173,10 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-28 (JOB92s): a cut-off name in Juneau, and Louisiana's points
+- 99801: Churchill Park's place read "Juneau City and". It reads "Juneau" now, and pipeline-us/by_town.py takes "City and Borough" off whole.
+- Louisiana's grades: the numbers are as they were. The words no longer say "out of 100", because the state can add as many as 10 points (LAC 51:XII.405). 183 of its 909 systems have more than 100.
+
 ## 2026-12-28 (JOB92r): 13 ZIP codes name their own water system
 - EPA's service map draws many rural systems as one small spot, so the ZIP code next door named others or none. Each was placed by hand from its source, in EPA's list of wells and tanks, state records or the systems' own pages (pipeline-us/places/by_hand.csv says how for each): 70457, 70652, 71048, 71218, 71230, 71320, 71331, 71406, 71447, 71475 (Louisiana), 79527 (Texas), 25864 and 26845 (West Virginia). 70752 now names its two instead of its parish's.
 - Four ZIP codes for post office boxes no longer open the report of a Census area that isn't their town's: 99519 (Anchorage), 99707 (Fairbanks), 76902 (San Angelo) and 79066 (Pampa) (pipeline-us/places/box_add.csv).
