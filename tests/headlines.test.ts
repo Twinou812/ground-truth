@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { cardsFor, needsLook, pickActions } from "../src/lib/actions";
-import { systemNotices, yearlyAir } from "../src/lib/headlines";
+import { isFirmAdvice, systemNotices, yearlyAir } from "../src/lib/headlines";
 import { addWords, translate } from "../src/lib/i18n";
 import { buildReport, communityIntro, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
@@ -129,6 +129,21 @@ for (const st of STATES) {
     }
   }
   console.log(`ok ${st}: ${lists} ZIP codes list their county's systems, none over ${reach} miles away (the farthest ${Math.round(most)}); ${none} have none to list`);
+}
+
+// Advice on what to drink stands above the list of systems, and "ask the system" beside its warning. New words from a state have to be read and sorted by a person.
+for (const st of STATES) {
+  const f = `public/data/${st}/local-facts.json`;
+  if (!existsSync(f)) continue;
+  let firm = 0, ask = 0;
+  for (const x of JSON.parse(readFileSync(f, "utf8")).facts as LocalFact[]) {
+    if (!/^(boil|over|failing)_/.test(x.key) || !systemNotices([x])[x.key.split("_")[1]]) { assert.ok(!isFirmAdvice(x), x.key); continue; }
+    assert.ok(x.en.note && x.es.note && x.en.source && x.es.source && /\b20\d\d\b/.test(x.en.one) && /\b20\d\d\b/.test(x.es.one), `${x.key}: what to do, the source and the date`);
+    assert.equal(systemNotices([x])[x.key.split("_")[1]].todo!.en, x.en.note);
+    if (isFirmAdvice(x)) firm++;
+    else { assert.match(x.en.note!, /^(This is only about the water at that place\. )?Don't count on boiling to fix this\. Ask the system what to drink|Ask your water company what is wrong/, x.key); ask++; }
+  }
+  if (firm + ask) console.log(`ok ${st}: ${firm} lines with advice on what to drink stand above the list of systems, ${ask} that say to ask stand beside the warning`);
 }
 
 // Every state's real files: what the state's own list has open.

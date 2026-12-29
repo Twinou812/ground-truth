@@ -2,7 +2,7 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
-import { yearlyAir } from "@/lib/headlines";
+import { isFirmAdvice, yearlyAir } from "@/lib/headlines";
 import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
@@ -475,6 +475,42 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
 }
 
 type SectionName = Report["notes"][number]["section"];
+/** Advice in force on a water system here, from the state's own list, above the list of systems: a person may be about to drink it. */
+function AdviceBox({ report }: { report: Report }) {
+  const { t, lang } = useLang();
+  const list = report.facts.filter(isFirmAdvice);
+  return list.length === 0 ? null : (
+    <div data-term-block data-advice className="space-y-3 rounded-xl border-2 border-stone-300 p-4">
+      <h3 className="text-xl font-bold">{t(list.length === 1 ? "advice_title_one" : "advice_title")}</h3>
+      <p>{t(list.length === 1 ? "advice_who_one" : "advice_who")}</p>
+      <ul className="space-y-4">
+        {list.map((f) => (
+          <li key={f.key} className="space-y-1">
+            <p>
+              <strong><Words>{f[lang].one}</Words></strong> <Words>{f[lang].note ?? ""}</Words>
+            </p>
+            <Credit words={f[lang].source} url={f.url} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+function Credit({ words, url }: { words: string; url?: string }) {
+  const { t } = useLang();
+  return (
+    <p className="text-base text-stone-600">
+      {url && /^https:\/\//.test(url) ? (
+        <a href={url} target="_blank" rel="noopener noreferrer" className="underline">
+          {words}
+          <span className="sr-only"> {t("new_tab")}</span>
+        </a>
+      ) : (
+        words
+      )}
+    </p>
+  );
+}
 /** What the state's own files add to one part of the report: notes, places on its maps, its numbers, and any card that has no
  * fixed place. */
 function StateParts({ report, section }: { report: Report; section: SectionName }) {
@@ -482,18 +518,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
   const at = section === "nearby" ? "industry" : section;
   const n = (x: number) => x.toLocaleString(lang === "es" ? "es-US" : "en-US");
   const newTab = <span className="sr-only"> {t("new_tab")}</span>;
-  const credit = (words: string, url?: string) => (
-    <p className="text-base text-stone-600">
-      {url && /^https:\/\//.test(url) ? (
-        <a href={url} target="_blank" rel="noopener noreferrer" className="underline">
-          {words}
-          {newTab}
-        </a>
-      ) : (
-        words
-      )}
-    </p>
-  );
+  const credit = (words: string, url?: string) => <Credit words={words} url={url} />;
   return (
     <>
       {report.notes
@@ -513,7 +538,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           </p>
         ))}
       {report.facts
-        .filter((f) => f.section === section)
+        .filter((f) => f.section === section && !isFirmAdvice(f))
         .map((f) => {
           const w = f[lang];
           const line = f.n === 0 ? w.zero : f.n === 1 ? ((f.partOnly && w.part_one) || w.one) : ((f.partOnly && w.part_many) || w.many);
@@ -733,7 +758,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {unsureNotices.map((x) => (
           <p key={x.pwsid}>
-            <strong><Words>{report.notices[x.pwsid][lang]}</Words></strong>
+            <strong><Words>{report.notices[x.pwsid][lang]}</Words></strong> <Words>{report.notices[x.pwsid].todo?.[lang] ?? ""}</Words>
           </p>
         ))}
         {report.unplaced.length > 0 && (
@@ -837,10 +862,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
 
       <Section id="sec-water" title={t("sec_water")} tone={waterAct ? "act" : "plain"} flag={t("needs_look")} summary={sum.water}>
         {miss("water") ? (
-          didntLoad
+          <>
+            {didntLoad}
+            <AdviceBox report={report} />
+          </>
         ) : report.water.length === 0 ? (
           <>
             <p>{t("water_none")}</p>
+            <AdviceBox report={report} />
             {missing}
           </>
         ) : (
@@ -862,6 +891,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : one("water_intro_county", report.water), { county: inText(report.countyName ?? "") })
                     : t(one("water_intro_zip", report.water))}
             </p>
+            <AdviceBox report={report} />
             <ul className="space-y-5">
               {report.water.map(({ system: s, how, share, places, places_es }, wi) => {
                 const tribal = tribalOverseer(s.pwsid);
@@ -896,10 +926,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const leadFirst = leadAbove(s) && lines.some((l) => isPipeList(l.contaminant) || isStaffing(l.contaminant));
                 const body = (
                   <>
-                    {/* First, because a person may be about to drink it. What to do and the source stand with the state's own lines below. */}
+                    {/* First, because a person may be about to drink it, with what to do. The source stands with the state's own line. */}
                     {report.notices[s.pwsid] && (
                       <p>
-                        <strong><Words>{report.notices[s.pwsid][lang]}</Words></strong>
+                        <strong><Words>{report.notices[s.pwsid][lang]}</Words></strong> <Words>{report.notices[s.pwsid].todo?.[lang] ?? ""}</Words>
                       </p>
                     )}
                     <p className="text-stone-700">
