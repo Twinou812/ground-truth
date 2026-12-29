@@ -611,6 +611,15 @@ export function buildReport(
   };
 }
 
+/** The line above a list with systems that EPA's map leaves out. It says how those were matched, so it speaks of tribal land only when
+ * all of them were matched by it; with a town's system among them it says both ways. */
+export function communityIntro(water: Pick<Report["water"][number], "how" | "system">[]) {
+  const ids = water.filter((w) => w.how === "community").map((w) => w.system.pwsid);
+  if (ids.some((id) => id.startsWith("NN"))) return "water_intro_community";
+  const tribal = ids.filter((id) => tribalOverseer(id)).length;
+  return tribal === 0 ? "water_intro_community_town" : tribal === ids.length ? "water_intro_community_land" : "water_intro_community_mixed";
+}
+
 /**
  * How many of the wells tested for something were over a level. The files hold the share, rounded to a hundredth, so the count
  * is exact below 100 wells. From there on it's the share, but for 0, which means none below 200 wells (null: the file doesn't say).

@@ -19,11 +19,13 @@ export function CardDisclosure({ id, level = 3 }: { id: string; level?: 3 | 4 })
     };
   }, [id, lang, st]);
   const card = loaded?.card;
-  if (!card) return null;
+  // It marks its place before it has loaded, so a link in the report can tell that the card is here.
+  if (!card) return <span hidden data-card={id} />;
   const english = lang === "es" && loaded?.english;
   return (
     <details
-      className="mt-3 rounded-xl border-2 border-stone-300 bg-[var(--panel)]"
+      data-card={id}
+      className="mt-3 scroll-mt-4 rounded-xl border-2 border-stone-300 bg-[var(--panel)]"
       open={open}
       onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}
     >

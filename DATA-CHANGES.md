@@ -173,6 +173,9 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-29: one place name in Spanish
+- 86028 (Petrified Forest National Park, Arizona): the place that the park's system (AZ0401704) is listed by has its article in Spanish, so the report says "al Parque Nacional del Bosque Petrificado" (pipeline-us/places/AZ.csv). No figure changed.
+
 ## 2026-12-28 (JOB126): three systems leave land that is another system's
 - EPA's service map gave three systems the area of another one too, in another part of the state. Salem Waterworks in Fulton County, Arkansas (AR0000204), had that of Salem Water Users LLC: it no longer stands in 72002, 72019, 72022 and 72210. Franklin Waterworks in Izard County (AR0000257) had that of Franklin-Sebastian PWA: out of 72923, 72933 and 72941. Cordes Lakes Water Company in Arizona (AZ0413023) was also drawn at Verde Village, where Cottonwood's own systems have the land: out of 86326.
 - Those pieces are gone from the map too, so a pin there finds the right system. Each system keeps its own town. No other system, tie or outline changed (pipeline-us/places/by_hand.csv, "cut" and "untie").

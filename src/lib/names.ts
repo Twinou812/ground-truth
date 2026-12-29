@@ -21,6 +21,8 @@ const SPANISH_START = new Set(["DE", "DEL", "LA", "LAS", "LOS", "EL"]);
 function rightWayRound(raw: string) {
   // "MOA" only shortens the words after it.
   if (raw === "MOA MUNICIPALITY OF ANCHORAGE") return "MUNICIPALITY OF ANCHORAGE";
+  // EPA's file cuts two names off one letter short: Fulton County's in Arkansas, and the Angelina & Neches River Authority's in Texas.
+  if (/ AUTHORI$/.test(raw)) return `${raw}TY`;
   const the = /^(.+?),? \(?THE\)?$/.exec(raw);
   if (the) return `THE ${the[1]}`;
   const of = /^(.+?),? \(?((?:CITY|TOWN|VILLAGE|TOWNSHIP|BOROUGH) OF)\)?$/.exec(raw);

@@ -32,6 +32,17 @@ svg[tabindex]:focus-visible {
   outline-offset: -5px;
 }
 
+/* The name of an element or chemical that opens its science card. One calm blue everywhere: red and orange would read as a warning. */
+.term {
+  color: var(--term);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+/* On the dark green box of things to do. */
+.on-green .term {
+  color: var(--term-on-green);
+}
+
 /* Headings that receive focus from code (so screen readers read them) need no ring. */
 h1[tabindex="-1"]:focus,
 main:focus {
@@ -53,6 +64,8 @@ main:focus {
   --map-focus: #065f46;
   --pin: #b4441f;
   --pin-edge: #ffffff;
+  --term: #1d4ed8;
+  --term-on-green: #bfdbfe;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -68,6 +81,8 @@ main:focus {
   --map-focus: #6ee7b7;
   --pin: #f0855e;
   --pin-edge: #14110e;
+  --term: #93c5fd;
+  --term-on-green: #1e40af;
   --color-white: #1c1917;
   --color-black: #f5f5f4;
   --color-stone-50: #0c0a09;
@@ -160,6 +175,10 @@ main:focus {
     background: #fff;
     color: #000;
     font-size: 12pt;
+  }
+  .term,
+  .on-green .term {
+    color: inherit;
   }
   details > summary {
     list-style: none;

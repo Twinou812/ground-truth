@@ -12,6 +12,7 @@ import { allCards, allCardsEs } from "../src/lib/cards-server";
 import { niceName } from "../src/lib/names";
 import { plainWords } from "../src/lib/violations";
 import { violationLines } from "../src/lib/violations";
+import { asName, hasTermCard, termPieces } from "../src/lib/terms";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
 assert.equal(contaminantName("Arsenic", "es"), "arsénico");
@@ -102,6 +103,7 @@ for (const [raw, said] of [
   ["WVAWC-KANAWHA VALLEY DIST", "West Virginia American Water (Kanawha Valley District)"], ["WVAW -  WESTON", "West Virginia American Water (Weston)"],
   ["WVAWC NEW RIVER REGIONAL WTR TRTMT PLT", "West Virginia American Water (New River)"], ["IDABEL PWA", "Idabel PWA"], ["MID-ARKANSAS UTILITIES P.W.A", "Mid-Arkansas Utilities P.W.A"],
   ["TEXAS A&M UNIVERSITY MAIN CAMPUS", "Texas A&M University Main Campus"], ["WATER & SEWER DISTRICT", "Water & Sewer District"], ["CITY OF GEORGETOWN", "City of Georgetown"],
+  ["FULTON COUNTY WATER AUTHORI", "Fulton County Water Authority"], ["HOLMWOOD ANGELINA & NECHES RIVER AUTHORI", niceName("HOLMWOOD ANGELINA & NECHES RIVER AUTHORITY")],
 ]) assert.equal(niceName(raw), said);
 // EPA's rule names and "Carbon, total" get plain words, under the record and in the things to do.
 assert.deepEqual(["Surface water treatment (Long Term 2 rule)", "Surface water treatment", "Carbon, total", "Arsenic", "Groundwater rule (treatment/source problems)"].map(plainWords), ["swt", "swt", "toc", null, "gwr"]);
@@ -126,3 +128,32 @@ for (const c of ["PFOA (a forever chemical)", "PFOS (a forever chemical)", "1,4-
 assert.equal(violationFor("Treatment rule (EPA's record doesn't say which)", "es"), "de la norma de tratamiento (el registro de la EPA no dice cuál)");
 assert.equal(violationLines([{ contaminant: "Treatment rule (EPA's record doesn't say which)", begin: "2025-04-01", end: "2025-04-30", returned_to_compliance: true, status: "Archived" }], "2026-06-30")[0].limit, false);
 console.log("ok names for limits that a state set itself");
+
+// The names of elements and chemicals: the short form a water report prints, and the science card that goes with it.
+{
+  // "[Arsenic|As|arsenic]" is a name with its short form and its card.
+  const marked = (line: string, lang: "en" | "es" = "en") => termPieces(line, lang).map((x) => (typeof x === "string" ? x : `[${x.text}|${x.abbr ?? ""}|${x.card ?? ""}${x.tail ? `|${x.tail}` : ""}]`)).join("");
+  for (const [lang, line, want] of [
+    ["en", "It doesn't remove lead, arsenic or nitrate.", "It doesn't remove [lead|Pb|lead], [arsenic|As|arsenic] or [nitrate|NO3|nitrate]."],
+    ["es", "No quita el plomo, el arsénico, el flúor ni el nitrato.", "No quita el [plomo|Pb|lead], el [arsénico|As|arsenic], el [flúor|F|fluoride] ni el [nitrato|NO3|nitrate]."],
+    ["en", "Total trihalomethanes (disinfection byproduct)", "[Total trihalomethanes|TTHM|disinfection-byproducts|disinfection byproduct]"],
+    ["en", "too many trihalomethanes (TTHMs) in it", "too many [trihalomethanes (TTHMs)||disinfection-byproducts] in it"],
+    ["en", "It may have lead paint.", "It may have [lead|Pb|lead-paint-old-homes] paint."],
+    ["es", "pueden tener pintura con plomo", "pueden tener pintura con [plomo|Pb|lead-paint-old-homes]"],
+    ["en", "That can lead to more. Silver Creek and Leadville are places.", "That can lead to more. Silver Creek and Leadville are places."],
+    ["es", "La radio lo dijo.", "La radio lo dijo."],
+    ["en", `Call ${asName("Iron Mountain Water")} about iron.`, "Call Iron Mountain Water about [iron|Fe|]."],
+    ["en", "No level of PFAS", "No level of [PFAS||pfas]"],
+  ] as ["en" | "es", string, string][]) assert.equal(marked(line, lang), want);
+  // Every name of ours is there word for word when its pieces are put back together.
+  for (const c of ["Combined radium (-226 & -228) (radioactive)", "Total trihalomethanes (disinfection byproduct)", "Lead and copper (rule requirements)", "Nitrate + nitrite"]) for (const lang of ["en", "es"] as const) {
+    const line = contaminantName(c, lang);
+    assert.equal(termPieces(line, lang).map((x) => (typeof x === "string" ? x : x.text + (x.tail ? ` (${x.tail})` : ""))).join(""), line);
+  }
+  // A link only where the state has the card. The shared ones are in every state's file.
+  assert.equal(hasTermCard("uranium", ["radon"]), false);
+  assert.equal(hasTermCard("uranium", undefined), false);
+  assert.equal(hasTermCard("uranium", ["uranium"]), true);
+  for (const id of ["arsenic", "lead", "lead-paint-old-homes", "fluoride", "nitrate", "sulfate-and-sulfur-smell"]) assert.ok(hasTermCard(id, undefined) && allCards().some((c) => c.id === id) && allCardsEs().some((c) => c.id === id), id);
+}
+console.log("ok element names get their short form, and a link only where the state has the card");

@@ -1,12 +1,12 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { yearlyAir } from "@/lib/headlines";
 import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
-import { leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
+import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
 import type { OlderViolation, PartRating, WaterSystem } from "@/lib/types";
@@ -15,9 +15,11 @@ import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ReadAloud } from "./ReadAloud";
 import { SaveState, SaveTop } from "./SaveState";
+import { LooseCards, TermsProvider, Words } from "./Terms";
 import { BASES } from "@/lib/bases";
 import { sellsOn, WHOLESALERS } from "@/lib/wholesalers";
 import { chance, dataCenterName, pounds } from "@/lib/say";
+import { asName } from "@/lib/terms";
 
 const NRI_ES: Record<string, string> = {
   "very high": "muy alto",
@@ -104,7 +106,7 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
     <>
       {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
-      {lines.some((l) => isPipeList(l.contaminant)) && <p>{t("pipe_list_note")}</p>}
+      {lines.some((l) => isPipeList(l.contaminant)) && <p><Words>{t("pipe_list_note")}</Words></p>}
     </>
   );
 }
@@ -115,8 +117,8 @@ function PlainNotes({ names }: { names: string[] }) {
   const has = new Set(names.map(plainWords));
   return (
     <>
-      {has.has("swt") && <p>{t("swt_note")}{names.some((x) => /long term 2/i.test(x)) && <> {t("swt_note_lt2")}</>} {t("swt_note_ask")}</p>}
-      {has.has("toc") && <p>{t("toc_note")}</p>}
+      {has.has("swt") && <p>{t("swt_note")}{names.some((x) => /long term 2/i.test(x)) && <> <Words>{t("swt_note_lt2")}</Words></>} {t("swt_note_ask")}</p>}
+      {has.has("toc") && <p><Words>{t("toc_note")}</Words></p>}
       {has.has("gwr") && <p>{t("gwr_note")}</p>}
     </>
   );
@@ -135,7 +137,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
       <ul className="list-disc pl-6">
         {first.map((l, i) => (
           <li key={i}>
-            {isPipeList(l.contaminant) ? t("pipe_list") : <span lang={lang === "es" && !hasSpanish(l.contaminant) ? "en" : undefined}>{violationStart(l.contaminant, lang, l.kind === "open")}</span>}
+            {isPipeList(l.contaminant) ? t("pipe_list") : <VioName name={l.contaminant} open={l.kind === "open"} />}
             {l.kind === "open" && isStaffing(l.contaminant) ? (
               <>: <strong>{staffLine(l, t, lang)}</strong></>
             ) : l.kind === "open" ? (
@@ -158,7 +160,8 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
 /** The name of what a violation is about, marked as English for a screen reader when it has no Spanish one. */
 function VioName({ name, open = false }: { name: string; open?: boolean }) {
   const { lang } = useLang();
-  return <span lang={lang === "es" && !hasSpanish(name) ? "en" : undefined}>{violationStart(name, lang, open)}</span>;
+  const only = lang === "es" && !hasSpanish(name) ? "en" : undefined;
+  return <span lang={only}><Words lang={only}>{violationStart(name, lang, open)}</Words></span>;
 }
 
 /** What EPA's file still has open from before the five years a report lists. Never "over the limit today": open is about the file. */
@@ -497,7 +500,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
         .filter((x) => x.section === section)
         .map((x, i) => (
           <p key={`n${i}`}>
-            {x[lang]}
+            <Words>{x[lang]}</Words>
             {x.url && (
               <>
                 {" "}
@@ -517,7 +520,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           return line ? (
             <div key={f.key} className="space-y-1">
               <p>
-                {line.replace("{n}", n(f.n))} {w.note && <span className="text-stone-700">{w.note}</span>}
+                <Words>{line.replace("{n}", n(f.n))}</Words> {w.note && <span className="text-stone-700"><Words>{w.note}</Words></span>}
               </p>
               {credit(w.source, f.url)}
             </div>
@@ -529,14 +532,14 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           const w = g[lang];
           return (
             <div key={g.key} className="space-y-2">
-              <p className="font-semibold">{((report.place.kind === "zip" && w.title_zip) || w.title).replace("{mi}", n(g.miles))}</p>
+              <p className="font-semibold"><Words>{((report.place.kind === "zip" && w.title_zip) || w.title).replace("{mi}", n(g.miles))}</Words></p>
               <ul className="list-disc space-y-2 pl-6">
                 {g.near.map((x, i) => (
                   <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}{x.n > 1 && t("sites_same", { n: x.n })}</li>
                 ))}
               </ul>
               {g.more > 0 && <p className="text-stone-700">{t("mines_more", { n: g.more })}</p>}
-              <p className="text-stone-700">{w.note}</p>
+              <p className="text-stone-700"><Words>{w.note}</Words></p>
               {g.card && <CardDisclosure id={g.card} />}
               {credit(w.source, g.url)}
             </div>
@@ -730,7 +733,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {unsureNotices.map((x) => (
           <p key={x.pwsid}>
-            <strong>{report.notices[x.pwsid][lang]}</strong>
+            <strong><Words>{report.notices[x.pwsid][lang]}</Words></strong>
           </p>
         ))}
         {report.unplaced.length > 0 && (
@@ -751,6 +754,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   );
 
   return (
+    <TermsProvider cards={report.local?.cards}>
     <div className="xl:-mx-36 xl:grid xl:grid-cols-[13rem_minmax(0,1fr)] xl:items-start xl:gap-8">
     <SectionMenu items={menu} t={t} side />
     <div id="gt-report" className="space-y-6">
@@ -801,7 +805,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         </div>
       </header>
 
-      <section className="rounded-2xl bg-emerald-900 text-white p-5 sm:p-6 print:border-2 print:border-black print:bg-white print:text-black">
+      <section className="on-green rounded-2xl bg-emerald-900 text-white p-5 sm:p-6 print:border-2 print:border-black print:bg-white print:text-black">
         <h2 className="text-2xl font-bold mb-3">{actions.length === 3 ? t("three_things") : t("things_to_do")}</h2>
         {actions.length === 0 ? (
           <p className="text-lg">{report.missing.length ? t("nothing_some_missing") : t("nothing_urgent")}</p>
@@ -810,14 +814,15 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <ol className="list-decimal pl-6 space-y-3 text-lg leading-relaxed">
               {actions.map((a) => (
                 <li key={a.key}>
-                  {a.text
+                  <Words>{a.text
                     ? a.text[lang]
                     : t(a.key, {
                         ...a.params,
+                        ...(a.params?.system ? { system: asName(a.params.system) } : {}),
                         ...(a.params?.what ? { what: /_(violation|run|older)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
-                      })}
+                      })}</Words>
                   {a.params?.what && plainWords(a.params.what) && ` ${t(`act_plain_${plainWords(a.params.what)}`)}`}
                 </li>
               ))}
@@ -850,7 +855,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   ? t("water_intro_pin_many", { zip: report.zcta?.zcta ?? "" })
                   : t("water_intro_pin_one")
                 : report.waterScope === "community"
-                  ? t(one(report.water.some((w) => w.how === "community" && w.system.pwsid.startsWith("NN")) ? "water_intro_community" : report.water.some((w) => w.how === "community" && tribalOverseer(w.system.pwsid)) ? "water_intro_community_land" : "water_intro_community_town", report.water))
+                  ? t(one(communityIntro(report.water), report.water))
                   : report.waterScope === "zip_near"
                   ? t(one("water_intro_near", report.water), { zip: report.zcta?.zcta ?? "" })
                   : report.waterScope === "county"
@@ -876,14 +881,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const leadResult = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
                     <p>
-                      {lc.lead_90th_ppb === 0
+                      <Words>{lc.lead_90th_ppb === 0
                         ? t("lead_result_zero", { date: monthYear(lc.period_end, lang) })
-                        : t("lead_result", { date: monthYear(lc.period_end, lang), ppb: lc.lead_90th_ppb })}{" "}
-                      {leadAbove(s) ? <strong>{t("lead_above", { level })}</strong> : t("lead_below", { level })}
+                        : t("lead_result", { date: monthYear(lc.period_end, lang), ppb: lc.lead_90th_ppb })}</Words>{" "}
+                      {leadAbove(s) ? <strong><Words>{t("lead_above", { level })}</Words></strong> : <Words>{t("lead_below", { level })}</Words>}
                     </p>
-                    <p className="text-stone-700">{t("lead_system_note")}</p>
+                    <p className="text-stone-700"><Words>{t("lead_system_note")}</Words></p>
                     {lc.period_end && new Date().getFullYear() - Number(lc.period_end.slice(0, 4)) > 5 && (
-                      <p className="text-stone-700">{t("lead_old", { year: lc.period_end.slice(0, 4) })}</p>
+                      <p className="text-stone-700"><Words>{t("lead_old", { year: lc.period_end.slice(0, 4) })}</Words></p>
                     )}
                   </>
                 );
@@ -894,7 +899,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {/* First, because a person may be about to drink it. What to do and the source stand with the state's own lines below. */}
                     {report.notices[s.pwsid] && (
                       <p>
-                        <strong>{report.notices[s.pwsid][lang]}</strong>
+                        <strong><Words>{report.notices[s.pwsid][lang]}</Words></strong>
                       </p>
                     )}
                     <p className="text-stone-700">
@@ -1056,7 +1061,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         <p className="text-stone-700">{t("rad_intro")}</p>
                         <ul className="list-disc pl-6 text-stone-700">
                           {radTerms([...s.violations_5y, ...past]).map((k) => (
-                            <li key={k}>{t(k)}</li>
+                            <li key={k}><Words>{t(k)}</Words></li>
                           ))}
                         </ul>
                       </>
@@ -1072,11 +1077,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                               : t("pfas_over_one", { found: "PFOS", ppt: o ?? 0, none: "PFOA" });
                         return (
                           <p>
-                            {pfasOver(p)
+                            <Words>{pfasOver(p)
                               ? over
                               : p.any_found
                                 ? t("pfas_some")
-                                : t("pfas_none")}{" "}
+                                : t("pfas_none")}</Words>{" "}
                             <span className="text-stone-700">{t("pfas_rule")}</span>
                           </p>
                         );
@@ -1153,7 +1158,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             </p>
             {links.pfas && hasWords(report.state, "pfas_state") && (
               <p className="text-stone-700">
-                {t("pfas_state")}{" "}
+                <Words>{t("pfas_state")}</Words>{" "}
                 <a href={links.pfas} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
                   {t("pfas_state_link")}
                   {newTab}
@@ -1164,6 +1169,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {(miss("grades") || miss("lands") || miss("neighbors")) && didntLoad}
         <StateParts report={report} section="water" />
+        <LooseCards />
         <div className="space-y-1">
           {report.water.some((w) => w.atSpot || !(w.how === "zip_listed" && w.places?.length)) && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
           {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
@@ -1191,7 +1197,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
 
       <Section id="sec-well" title={t("sec_well")} tone={wellAct ? "act" : "plain"} flag={t("needs_look")} summary={sum.well}>
         <p>{t("well_intro")}</p>
-        {hasWords(report.state, "well_hauled") && <p>{t("well_hauled")}</p>}
+        {hasWords(report.state, "well_hauled") && <p><Words>{t("well_hauled")}</Words></p>}
         {miss("wells") ? (
           didntLoad
         ) : !report.well ? (
@@ -1211,12 +1217,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 };
                 return (
                   <li>
-                    {t(key, { wells: x.wells, n: n(over), ...(over2 ? { n2: n(over2) } : {}) })}
+                    <Words>{t(key, { wells: x.wells, n: n(over), ...(over2 ? { n2: n(over2) } : {}) })}</Words>
                     {x.newest_year && x.newest_year < year - 5 ? ` ${t("well_own_year", { year: x.newest_year })}` : ""}
                     {key === "well_uranium" && (x.share_over?.uranium_30 ?? 0) > 0 && (
                       <>
                         {" "}
-                        {t("well_uranium_where")}
+                        <Words>{t("well_uranium_where")}</Words>
                         {report.nearestMill && <> {t("well_uranium_mill", { name: report.nearestMill.name, miles: Math.max(1, Math.round(report.nearestMill.miles)) })}</>}
                       </>
                     )}
@@ -1240,7 +1246,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             {report.well.aquifers.length > 0 && <p className="text-stone-700">{t("well_aquifer", { aquifers: report.well.aquifers.join(", ") })}</p>}
           </>
         )}
-        {report.arsenicModelP !== null && <p>{t("well_model", { p: chance(report.arsenicModelP, lang) })}</p>}
+        {report.arsenicModelP !== null && <p><Words>{t("well_model", { p: chance(report.arsenicModelP, lang) })}</Words></p>}
         {["arsenic", "uranium", "fluoride", "nitrate", "sulfate-and-sulfur-smell", "coliform-and-e-coli"].map((c) => (
           <CardDisclosure key={c} id={c} />
         ))}
@@ -1270,7 +1276,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? t("nearby_tri_item", { name: f.name, miles: f.miles.toFixed(1), lbs: pounds(f.total_onsite_lbs, lang), year: f.year })
                     : t("nearby_tri_item_zero", { name: f.name, miles: f.miles.toFixed(1), year: f.year })}
                   {f.top_chemicals.length > 0 && (
-                    <span className="text-stone-700" lang={enName}> ({f.top_chemicals.slice(0, 3).map((c) => c.name).join(", ")})</span>
+                    <span className="text-stone-700" lang={enName}> ({f.top_chemicals.slice(0, 3).map((c, i) => <Fragment key={i}>{i > 0 && ", "}<Words lang="en" start>{c.name}</Words></Fragment>)})</span>
                   )}
                   {f.total_onsite_lbs > 0 && BASES.has(f.id) && t("nearby_base_spot", { miles: f.miles.toFixed(1) })}
                 </li>
@@ -1303,7 +1309,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         )}
         {report.mines.length > 0 && (
           <>
-            <p className="font-semibold">{t("mines_intro", { where: listed })}</p>
+            <p className="font-semibold"><Words>{t("mines_intro", { where: listed })}</Words></p>
             <Nearest>
               {report.mines.map((m) => (
                 <li key={`${m.kind}-${m.id}-${m.lat}`}>
@@ -1317,7 +1323,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 </li>
               ))}
             </Nearest>
-            <p className="text-stone-700">{t("mines_note")}{report.studies.some((s) => s.id.startsWith("epa-soil-")) && <> {t("mines_soil")}</>}</p>
+            <p className="text-stone-700"><Words>{t("mines_note")}</Words>{report.studies.some((s) => s.id.startsWith("epa-soil-")) && <> <Words>{t("mines_soil")}</Words></>}</p>
             <CardDisclosure id="uranium" />
           </>
         )}
@@ -1361,7 +1367,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       <Section id="sec-home" title={secHome} summary={sum.home}>
         {hasCard("radon") && (
           <>
-            <p>{t("radon_intro")}</p>
+            <p><Words>{t("radon_intro")}</Words></p>
             {links.radon && (
               <p>
                 <a href={links.radon} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
@@ -1373,7 +1379,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <CardDisclosure id="radon" />
           </>
         )}
-        <p>{t("home_intro")}</p>
+        <p><Words>{t("home_intro")}</Words></p>
         {miss("hazards") ? (
           didntLoad
         ) : noZipData ? (
@@ -1397,9 +1403,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
 
       <Section id="sec-safe" title={t("sec_safe_water")} summary={sum.safe}>
         <ul className="list-disc pl-6 space-y-2">
-          <li>{t("safe_boil")}</li>
+          <li><Words>{t("safe_boil")}</Words></li>
           <li>
-            {t("safe_baby")}{" "}
+            <Words>{t("safe_baby")}</Words>{" "}
             <a href="https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html" target="_blank" rel="noopener noreferrer" className="underline">
               CDC{newTab}
             </a>
@@ -1410,7 +1416,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
               CDC{newTab}
             </a>
           </li>
-          <li>{t("safe_no_water")}</li>
+          <li><Words>{t("safe_no_water")}</Words></li>
         </ul>
         <StateParts report={report} section="safe" />
       </Section>
@@ -1523,7 +1529,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             {latestDays.days > 0 && <span className="text-stone-700">{t("air_days_note")}</span>}
           </p>
         )}
-        {hasWords(report.state, "air_radiation") && <p className="text-stone-700">{t("air_radiation")}</p>}
+        {hasWords(report.state, "air_radiation") && <p className="text-stone-700"><Words>{t("air_radiation")}</Words></p>}
         <CardDisclosure id="fine-particles-pm25" />
         <StateParts report={report} section="air" />
         {air?.from === "area" && <SourceLine kind="worked" who="who_cdc" layer="hazards" report={report} pick={/data\.cdc\.gov/i} />}
@@ -1548,10 +1554,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     : t("study_who", { who: s.who, kind: t(`study_kind_${s.who_kind.replace(/ /g, "_")}`), when: words.when })}
                 </p>
                 <p>
-                  <strong>{t("study_found")}</strong> {words.found}
+                  <strong>{t("study_found")}</strong> <Words>{words.found}</Words>
                 </p>
                 <p>
-                  <strong>{t("study_cant")}</strong> {words.cant_tell}
+                  <strong>{t("study_cant")}</strong> <Words>{words.cant_tell}</Words>
                 </p>
                 <p>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
@@ -1561,19 +1567,19 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
               </article>
             );
           })}
-          <p className="text-stone-700">{t("studies_note")}</p>
+          <p className="text-stone-700"><Words>{t("studies_note")}</Words></p>
         </Section>
       )}
 
       <Section id="sec-moving" title={t("sec_moving")} summary={sum.moving}>
         <p>{t("moving_intro")}</p>
         <ul className="list-disc pl-6 space-y-2">
-          <li>{t("moving_water")}</li>
-          <li>{t("moving_well")}</li>
-          <li>{t("moving_flood")}</li>
-          <li>{t("moving_nearby")}</li>
-          <li>{t("moving_lead")}</li>
-          {hasCard("radon") && <li>{t("moving_radon")}</li>}
+          <li><Words>{t("moving_water")}</Words></li>
+          <li><Words>{t("moving_well")}</Words></li>
+          <li><Words>{t("moving_flood")}</Words></li>
+          <li><Words>{t("moving_nearby")}</Words></li>
+          <li><Words>{t("moving_lead")}</Words></li>
+          {hasCard("radon") && <li><Words>{t("moving_radon")}</Words></li>}
         </ul>
         <StateParts report={report} section="moving" />
       </Section>
@@ -1591,5 +1597,6 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       </div>
     </div>
     </div>
+    </TermsProvider>
   );
 }

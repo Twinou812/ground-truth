@@ -4,8 +4,8 @@ import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { cardsFor, needsLook, pickActions } from "../src/lib/actions";
 import { systemNotices, yearlyAir } from "../src/lib/headlines";
-import { translate } from "../src/lib/i18n";
-import { buildReport, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
+import { addWords, translate } from "../src/lib/i18n";
+import { buildReport, communityIntro, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
 import { STATES } from "../src/lib/states";
 import { weightiestFirst } from "../src/lib/violations";
@@ -202,6 +202,26 @@ t("a system isn't named on another one's land because their names are alike", ()
 
 t("every new line on water is there in both languages", () => {
   for (const k of ["water_intro_county", "water_intro_county_across", "water_intro_sellers_few", "pin_no_zip", "pin_no_zip_plain", "no_zip_data", "water_share_seller"]) assert.notEqual(translate("es", k), translate("en", k));
+});
+
+t("the line above a list says 'tribal land' only when every system matched by hand was matched by it", () => {
+  const w = (...ids: string[]) => ids.map((id) => ({ how: id.startsWith("m") ? "overlap" : "community", system: sys(id.replace("m", "")) })) as Parameters<typeof communityIntro>[0];
+  assert.equal(communityIntro(w("090400001", "090400002", "mAZ0400001")), "water_intro_community_land");
+  assert.equal(communityIntro(w("090400001", "AZ0400001")), "water_intro_community_mixed");
+  assert.equal(communityIntro(w("AZ0400001", "m090400001")), "water_intro_community_town");
+  assert.equal(communityIntro(w("NN0403008", "AZ0400001")), "water_intro_community");
+  assert.notEqual(translate("es", "water_intro_community_mixed"), translate("en", "water_intro_community_mixed"));
+});
+
+t("a system matched by its name or an address only 'may' serve the ZIP, and says it may not reach your home", () => {
+  for (const st of ["LA", "AK", "NM"]) addWords(st, JSON.parse(readFileSync(`content/states/${st}/words.json`, "utf8")));
+  for (const [lang, may, not] of [["en", /may also serve/, /may not reach your home/], ["es", /Es posible que/, /Puede que no llegue a su casa/]] as const) {
+    for (const k of ["water_missing_zip", "water_missing_zip_1"]) assert.match(translate(lang, k, {}, "LA"), may);
+    assert.match(translate(lang, "water_community_town", { places: "X" }, "AK"), not);
+    for (const k of ["who_town_match", "who_tribal_match"]) assert.doesNotMatch(translate(lang, k, {}, "NM"), /chapter/);
+  }
+  const tie = (JSON.parse(readFileSync("public/data/AZ/zcta-water.json", "utf8")).rows as ZctaWater[]).find((z) => z.zcta === "86028")!.systems.find((x) => x.pwsid === "AZ0401704")!;
+  assert.match(translate("es", "water_community_town", { places: tie.places_es!.join(", ") }, "AZ"), /(al|el) Parque Nacional del Bosque Petrificado/);
 });
 
 console.log(`${n} headline tests passed`);
