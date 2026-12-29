@@ -17,6 +17,8 @@ export interface SystemNotice {
   es: string;
   /** What to do about it, in the state list's own line, to stand right beside the notice. PFAS has its own words in the record. */
   todo?: { en: string; es: string };
+  /** The line of the state's list it comes from. */
+  from?: Pick<LocalFact, "key" | "url" | "en" | "es">;
 }
 
 /** Words that tell people what to drink or not to drink now. "Ask the system what to drink" isn't one of them. */
@@ -30,7 +32,7 @@ export const isFirmAdvice = (f: Pick<LocalFact, "key" | "section" | "en">) =>
 export function systemNotices(facts: LocalFact[]): Record<string, SystemNotice> {
   const rows = facts.flatMap((f) => {
     const m = ABOUT_A_SYSTEM.exec(f.key);
-    return m ? [{ kind: KINDS.indexOf(m[1]), id: m[2], words: { en: f.en.one, es: f.es.one, ...(m[1] !== "pfas" && f.en.note && f.es.note ? { todo: { en: f.en.note, es: f.es.note } } : {}) } }] : [];
+    return m ? [{ kind: KINDS.indexOf(m[1]), id: m[2], words: { en: f.en.one, es: f.es.one, from: { key: f.key, url: f.url, en: f.en, es: f.es }, ...(m[1] !== "pfas" && f.en.note && f.es.note ? { todo: { en: f.en.note, es: f.es.note } } : {}) } }] : [];
   });
   // One line for each system: written last wins, so the most urgent is written last.
   return Object.fromEntries(rows.sort((a, b) => b.kind - a.kind).map((r) => [r.id, r.words]));
@@ -40,6 +42,15 @@ export function systemNotices(facts: LocalFact[]): Record<string, SystemNotice> 
 export function adviceLines(r: Pick<Report, "facts" | "water" | "unplaced" | "nowhere">): Report["facts"] {
   const has = new Set([...r.water.map((w) => w.system.pwsid), ...[...r.unplaced, ...r.nowhere].map((x) => x.pwsid)]);
   return r.facts.filter((f) => isFirmAdvice(f) || (f.section === "water" && /^(boil|over)_/.test(f.key) && ABOUT_A_SYSTEM.test(f.key) && !!f.en.note && !has.has(f.key.split("_")[1])));
+}
+
+const DAY = { en: /[A-Z][a-z]+ \d{1,2}, 20\d\d|(first|second|third|fourth) quarter of 20\d\d/, es: /\d{1,2}(\.º)? de [a-z]+ de 20\d\d|(primer|segundo|tercer|cuarto) trimestre de 20\d\d/ };
+/** The short line in a system's record when its notice stands in full in the box above the list, with the day of the state's list. Null when the
+ * box doesn't have it: then the record has to say it in full. */
+export function noticeAbove(r: Parameters<typeof adviceLines>[0] & Pick<Report, "notices">, pwsid: string, lang: "en" | "es"): string | null {
+  const from = r.notices[pwsid]?.from;
+  const date = from && adviceLines(r).some((f) => f.key === from.key) && DAY[lang].exec(from[lang].one)?.[0];
+  return date ? translate(lang, from.key.startsWith("boil_") ? "notice_above" : "limit_above", { date }) : null;
 }
 
 /** Sentences of a note that the short form at the top of the report leaves out or says once in its own words. Any other sentence stays. */

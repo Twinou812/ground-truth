@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { cardsFor, needsLook, pickActions } from "../src/lib/actions";
-import { adviceLines, firstThing, isFirmAdvice, sentences, systemNotices, yearlyAir } from "../src/lib/headlines";
+import { adviceLines, firstThing, isFirmAdvice, noticeAbove, sentences, systemNotices, yearlyAir } from "../src/lib/headlines";
 import { addWords, translate } from "../src/lib/i18n";
 import { buildReport, communityIntro, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
@@ -166,6 +166,15 @@ for (const st of STATES) {
       assert.ok(sentences(f.en.note!).some((x) => said!.en.includes(x) && /drink|boil/.test(x)), f.key);
     }
     const has = new Set([...r.water.map((w) => w.system.pwsid), ...[...r.unplaced, ...r.nowhere].map((x) => x.pwsid)]);
+    // A record is short only when the box above has the whole notice, and then it gives the day.
+    for (const id of has) if (r.notices[id]) {
+      const boxed = adviceLines(r).some((f) => f.key === r.notices[id].from!.key);
+      for (const l of ["en", "es"] as const) {
+        const short = noticeAbove(r, id, l);
+        assert.equal(!!short, boxed, `${z.zcta} ${id} ${l}`);
+        if (short) assert.match(short, /20\d\d\)/, id);
+      }
+    }
     for (const f of r.facts.filter((x) => /^(boil|over)_/.test(x.key) && !isFirmAdvice(x))) {
       assert.equal(adviceLines(r).includes(f), !has.has(f.key.split("_")[1]), `${z.zcta} ${f.key}: beside its warning, or above the list when it has no record here`);
       if (adviceLines(r).includes(f)) alone++;

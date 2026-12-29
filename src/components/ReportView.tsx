@@ -2,7 +2,7 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
-import { adviceLines, yearlyAir } from "@/lib/headlines";
+import { adviceLines, noticeAbove, yearlyAir } from "@/lib/headlines";
 import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
@@ -496,6 +496,21 @@ function AdviceBox({ report }: { report: Report }) {
     </div>
   );
 }
+/** What the state's list has open on one system, inside its record. In full only when the box above the list doesn't have it, so nobody reads the same notice three times. */
+function Notice({ report, pwsid, name }: { report: Report; pwsid: string; /** Where the line doesn't stand under the system's name. */ name?: string }) {
+  const { lang } = useLang();
+  const x = report.notices[pwsid], short = noticeAbove(report, pwsid, lang);
+  return short ? (
+    <div className="space-y-1">
+      <p>{name && `${name}: `}<strong><Words>{short}</Words></strong></p>
+      <Credit words={x.from![lang].source} url={x.from!.url} />
+    </div>
+  ) : (
+    <p>
+      <strong><Words>{x[lang]}</Words></strong> <Words>{x.todo?.[lang] ?? ""}</Words>
+    </p>
+  );
+}
 function Credit({ words, url }: { words: string; url?: string }) {
   const { t } = useLang();
   return (
@@ -634,7 +649,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const whyFlagged = (s: WaterSystem, lines: VioLine[]) => {
     const limit = report.limits[s.pwsid];
     if (limit && isOutage(limit)) return t("limit_outage", { date: monthYear(limit.reported, lang) });
-    if (report.notices[s.pwsid]) return report.notices[s.pwsid][lang];
+    if (report.notices[s.pwsid]) return noticeAbove(report, s.pwsid, lang) ?? report.notices[s.pwsid][lang];
     const v = lines.find((l) => l.kind !== "past");
     // A late pipe list never stands in front of a lead test over the limit.
     if (v && !((isPipeList(v.contaminant) || isStaffing(v.contaminant)) && leadAbove(s))) {
@@ -758,9 +773,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           </>
         )}
         {unsureNotices.map((x) => (
-          <p key={x.pwsid}>
-            <strong><Words>{report.notices[x.pwsid][lang]}</Words></strong> <Words>{report.notices[x.pwsid].todo?.[lang] ?? ""}</Words>
-          </p>
+          <Notice key={x.pwsid} report={report} pwsid={x.pwsid} name={niceName(x.name)} />
         ))}
         {report.unplaced.length > 0 && (
           <>
@@ -929,9 +942,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   <>
                     {/* First, because a person may be about to drink it, with what to do. The source stands with the state's own line. */}
                     {report.notices[s.pwsid] && (
-                      <p>
-                        <strong><Words>{report.notices[s.pwsid][lang]}</Words></strong> <Words>{report.notices[s.pwsid].todo?.[lang] ?? ""}</Words>
-                      </p>
+                      <Notice report={report} pwsid={s.pwsid} />
                     )}
                     <p className="text-stone-700">
                       {t(s.population === 0 ? "water_people_none" : tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
