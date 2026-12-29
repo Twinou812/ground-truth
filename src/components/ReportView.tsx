@@ -106,7 +106,7 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
     <>
       {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
-      {lines.some((l) => isPipeList(l.contaminant)) && <p><Words>{t("pipe_list_note")}</Words></p>}
+      {lines.some((l) => isPipeList(l.contaminant)) && <p><Words yields>{t("pipe_list_note")}</Words></p>}
     </>
   );
 }
@@ -414,7 +414,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
   const bare = (
     <ul className="list-disc space-y-2 pl-6">
       {rest.map((x) => (
-        <li key={x.pwsid}>
+        <li key={x.pwsid} data-term-block>
           {named(x)}
           {past(x)}
         </li>
@@ -442,7 +442,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
           <p>{t(since && !list.some((x) => x.older) ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>
           <ul className="list-disc space-y-2 pl-6">
             {flagged.map((x) => (
-              <li key={x.pwsid}>
+              <li key={x.pwsid} data-term-block>
                 {named(x)}
                 <div className="pb-2">
                   {since && <OlderOpenList list={olderOpen(x)} since={since} />}
@@ -1097,7 +1097,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const nth = report.water.slice(0, wi).filter((w) => flaggedSystem(w.system)).length;
                 if (wi === 0 || (sysAct && nth < FULL_FLAGGED)) {
                   return (
-                    <li key={s.pwsid} className="border-t border-stone-200 pt-4">
+                    <li key={s.pwsid} data-term-block className="border-t border-stone-200 pt-4">
                       <h3 className="text-xl font-bold">{niceName(s.name)}</h3>
                       {sysAct && <p className="font-semibold text-amber-900">{t("needs_look")}</p>}
                       {body}
@@ -1106,7 +1106,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 }
                 if (sysAct) {
                   return (
-                    <li key={s.pwsid} className="border-t border-stone-200 pt-4">
+                    <li key={s.pwsid} data-term-block className="border-t border-stone-200 pt-4">
                       <details data-section>
                         <summary className="min-h-12 cursor-pointer">
                           <h3 className="inline text-xl font-bold">{niceName(s.name)}</h3>
@@ -1122,7 +1122,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                   );
                 }
                 return (
-                  <li key={s.pwsid} className="border-t border-stone-200 pt-4">
+                  <li key={s.pwsid} data-term-block className="border-t border-stone-200 pt-4">
                     <details data-section>
                       <summary className="min-h-12 cursor-pointer">
                         <h3 className="inline text-xl font-bold">{niceName(s.name)}</h3>

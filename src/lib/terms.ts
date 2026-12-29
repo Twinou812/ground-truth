@@ -99,6 +99,36 @@ export function termPieces(line: string, lang: "en" | "es"): (string | TermPiece
   return out;
 }
 
+/** Only words like these stand between two names that go together: "lead and copper", "el plomo, el arsénico". */
+const JOINED = /^(?:,|,? (?:and|or|y|e|o|u|ni|&|\+)|,(?: (?:and|or))?)(?: (?:el|la|los|las))? $/;
+/** For each piece, the number of the run of joined names it is in, if it is in one. "Lead and lead compounds" is one name twice, not a run. */
+export function termRuns(pieces: (string | TermPiece)[]): (number | undefined)[] {
+  const out: (number | undefined)[] = pieces.map(() => undefined);
+  let run = 0;
+  for (let i = 2; i < pieces.length; i++) {
+    const [a, between, b] = [pieces[i - 2], pieces[i - 1], pieces[i]];
+    if (typeof a === "string" || typeof between !== "string" || typeof b === "string" || a.tail || !JOINED.test(between)) continue;
+    if (pieces.some((x, j) => typeof x !== "string" && x.key === b.key && (j === i - 2 || (out[i - 2] !== undefined && out[j] === out[i - 2])))) continue;
+    out[i] = out[i - 2] ??= ++run;
+  }
+  return out;
+}
+
+/** Which names get their short form: in each block (one water system, or else one part of the report) the first of its kind, and one in plain
+ * view before one folded away deeper. Names that are joined get it together, so "Lead (Pb) and copper (Cu)" never has just one. */
+export function pickNames<T extends { key: string; block: unknown; depth: number; run?: string }>(names: T[]): T[] {
+  const best = new Map<unknown, Map<string, T>>();
+  for (const x of names) {
+    const mine = best.get(x.block) ?? new Map<string, T>();
+    best.set(x.block, mine);
+    const now = mine.get(x.key);
+    if (!now || x.depth < now.depth) mine.set(x.key, x);
+  }
+  const picked = new Set([...best.values()].flatMap((m) => [...m.values()]));
+  const runs = new Set([...picked].map((x) => x.run).filter(Boolean));
+  return names.filter((x) => picked.has(x) || (x.run && runs.has(x.run)));
+}
+
 /** The cards every state has (public/data/cards). A state's own list, in its local file, adds the rest. */
 const SHARED = new Set(["arsenic", "lead", "lead-paint-old-homes", "fluoride", "nitrate", "sulfate-and-sulfur-smell"]);
 export const hasTermCard = (id: string, own: string[] | undefined) => SHARED.has(id) || !!own?.includes(id);

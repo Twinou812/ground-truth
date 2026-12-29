@@ -12,7 +12,7 @@ import { allCards, allCardsEs } from "../src/lib/cards-server";
 import { niceName } from "../src/lib/names";
 import { plainWords } from "../src/lib/violations";
 import { violationLines } from "../src/lib/violations";
-import { asName, hasTermCard, termPieces } from "../src/lib/terms";
+import { asName, hasTermCard, pickNames, termPieces, termRuns } from "../src/lib/terms";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
 assert.equal(contaminantName("Arsenic", "es"), "arsénico");
@@ -157,3 +157,21 @@ console.log("ok names for limits that a state set itself");
   for (const id of ["arsenic", "lead", "lead-paint-old-homes", "fluoride", "nitrate", "sulfate-and-sulfur-smell"]) assert.ok(hasTermCard(id, undefined) && allCards().some((c) => c.id === id) && allCardsEs().some((c) => c.id === id), id);
 }
 console.log("ok element names get their short form, and a link only where the state has the card");
+
+// Each water system's record has the short forms itself, and joined names never have just one.
+{
+  let n = 0;
+  const line = (text: string, block: string, lang: "en" | "es" = "en", depth = 0) => {
+    const pieces = termPieces(text, lang), runs = termRuns(pieces), id = ++n;
+    return pieces.flatMap((x, i) => (typeof x === "string" ? [] : [{ key: x.key, block, depth, line: id, run: runs[i] === undefined ? undefined : `${id}-${runs[i]}` }]));
+  };
+  const said = (...lines: ReturnType<typeof line>[]) => { const all = lines.flat(); return pickNames(all).map((x) => `${x.block}${x.line - all[0].line}:${x.key}`).join(" "); };
+  assert.equal(said(line("Lead in the latest home tap tests", "a"), line("Lead in the latest home tap tests", "b"), line("might be lead", "b")), "a0:lead b1:lead", "every system's own lead line");
+  for (const [lang, test, rule] of [["en", "Lead in tests", violationStart("Lead and copper (rule requirements)", "en", false)], ["es", "Plomo en las pruebas", violationStart("Lead and copper (rule requirements)", "es", false)]] as const)
+    assert.equal(said(line(test, "a", lang), line(rule, "a", lang), line(test, "a", lang)), "a0:lead a1:lead a1:copper", `${lang}: both names of the pair, and no third time`);
+  assert.equal(said(line("lead and copper", "a"), line("lead and copper", "a")), "a0:lead a0:copper", "a pair that was said already");
+  assert.equal(said(line("arsenic", "a"), line("For arsenic, lead and other metals", "a")), "a0:arsenic a1:arsenic a1:lead");
+  assert.equal(said(line("arsenic", "a", "en", 1), line("arsenic", "a")), "a1:arsenic", "one in plain view first");
+  assert.equal(said(line("Lead and lead compounds", "a")), "a0:lead");
+}
+console.log("ok each water system has its own short forms, and joined names get theirs together, in both languages");
