@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { cardsFor, needsLook, pickActions } from "../src/lib/actions";
-import { isFirmAdvice, systemNotices, yearlyAir } from "../src/lib/headlines";
+import { adviceLines, firstThing, isFirmAdvice, sentences, systemNotices, yearlyAir } from "../src/lib/headlines";
 import { addWords, translate } from "../src/lib/i18n";
 import { buildReport, communityIntro, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
@@ -144,6 +144,34 @@ for (const st of STATES) {
     else { assert.match(x.en.note!, /^(This is only about the water at that place\. )?Don't count on boiling to fix this\. Ask the system what to drink|Ask your water company what is wrong/, x.key); ask++; }
   }
   if (firm + ask) console.log(`ok ${st}: ${firm} lines with advice on what to drink stand above the list of systems, ${ask} that say to ask stand beside the warning`);
+}
+
+// Every ZIP code with such advice: it is the first of the things to do, it names each system, and nothing in the state's lines is lost.
+for (const st of STATES) {
+  const dir = `public/data/${st}/`;
+  if (!existsSync(`${dir}local-facts.json`) || !existsSync(`${dir}water-systems.json`)) continue;
+  const rows = (f: string) => (existsSync(dir + f) ? JSON.parse(readFileSync(dir + f, "utf8")).rows : []);
+  const b = bundle({ state: st, zctas: rows("zcta.json"), water: rows("water-systems.json"), zctaWater: rows("zcta-water.json"), hazards: rows("zcta-hazards.json"), facts: JSON.parse(readFileSync(`${dir}local-facts.json`, "utf8")).facts });
+  let first = 0, alone = 0;
+  for (const z of b.zctas) {
+    const r = at(b, z.zcta), firm = r.facts.filter(isFirmAdvice), top = pickActions(r);
+    assert.ok(top.length <= 3, z.zcta);
+    assert.equal(top.findIndex((a) => a.key === "act_notice"), firm.length ? 0 : -1, z.zcta);
+    const said = firstThing(r.facts);
+    for (const f of firm) {
+      first++;
+      for (const l of ["en", "es"] as const) assert.ok(said![l].includes(f[l].one) && !said![l].includes("{"), `${z.zcta} ${f.key} ${l}`);
+      assert.equal(sentences(f.en.note!).length, sentences(f.es.note!).length, `${f.key}: the same sentences in both languages`);
+      // The sentence that says what to do is there, whole.
+      assert.ok(sentences(f.en.note!).some((x) => said!.en.includes(x) && /drink|boil/.test(x)), f.key);
+    }
+    const has = new Set([...r.water.map((w) => w.system.pwsid), ...[...r.unplaced, ...r.nowhere].map((x) => x.pwsid)]);
+    for (const f of r.facts.filter((x) => /^(boil|over)_/.test(x.key) && !isFirmAdvice(x))) {
+      assert.equal(adviceLines(r).includes(f), !has.has(f.key.split("_")[1]), `${z.zcta} ${f.key}: beside its warning, or above the list when it has no record here`);
+      if (adviceLines(r).includes(f)) alone++;
+    }
+  }
+  if (first) console.log(`ok ${st}: ${first} lines of advice lead the things to do, ${alone} that say to ask stand above the list because the place has no record`);
 }
 
 // Every state's real files: what the state's own list has open.

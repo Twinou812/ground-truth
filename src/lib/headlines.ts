@@ -1,5 +1,6 @@
 // The one-line words at the top of a part of the report, where they come from more than one file.
 // A state's own list can know something EPA's record doesn't, so a line on top must never say "nothing" over it.
+import { translate } from "./i18n";
 import type { Report } from "./lookup";
 import type { LocalFact } from "./types";
 
@@ -33,6 +34,32 @@ export function systemNotices(facts: LocalFact[]): Record<string, SystemNotice> 
   });
   // One line for each system: written last wins, so the most urgent is written last.
   return Object.fromEntries(rows.sort((a, b) => b.kind - a.kind).map((r) => [r.id, r.words]));
+}
+
+/** What stands in the box above the list of systems: firm advice, and "ask the system" for a place that has no record here to hold it, like a school with its own well. */
+export function adviceLines(r: Pick<Report, "facts" | "water" | "unplaced" | "nowhere">): Report["facts"] {
+  const has = new Set([...r.water.map((w) => w.system.pwsid), ...[...r.unplaced, ...r.nowhere].map((x) => x.pwsid)]);
+  return r.facts.filter((f) => isFirmAdvice(f) || (f.section === "water" && /^(boil|over)_/.test(f.key) && ABOUT_A_SYSTEM.test(f.key) && !!f.en.note && !has.has(f.key.split("_")[1])));
+}
+
+/** Sentences of a note that the short form at the top of the report leaves out or says once in its own words. Any other sentence stays. */
+const LEFT_OUT = /^(This is only (about|for) |A notice may cover only part|It may have ended since|Ask your water system, or look at|The state's list has today's|If your system isn't named here|The reason listed: |The state's drinking water office is at|Ask the people who run the water what they are doing|The list doesn't say if the problem is over|Your tap may have more or less|Ask for a test of your own tap)/;
+export const sentences = (s: string) => s.split(/(?<=[.!?]) (?=[A-ZÁÉÍÓÚÑ¿])/);
+/** Firm advice in force here, as one thing to do at the top of the report, in the words of the state's own lines. Null when there is none. */
+export function firstThing(facts: Report["facts"]): { en: string; es: string } | null {
+  const list = facts.filter(isFirmAdvice).map((f) => {
+    const keep = sentences(f.en.note!).map((x) => !LEFT_OUT.test(x));
+    const todo = (l: "en" | "es") => sentences(f[l].note!).filter((_, i) => keep[i]).join(" ");
+    return { en: { what: f.en.one, todo: todo("en") }, es: { what: f.es.one, todo: todo("es") } };
+  });
+  if (!list.length) return null;
+  const say = (l: "en" | "es") => {
+    // Notices with the same thing to do stand together, and it is said once.
+    const groups = new Map<string, string[]>();
+    for (const x of list) groups.set(x[l].todo, [...(groups.get(x[l].todo) ?? []), x[l].what]);
+    return translate(l, list.length === 1 ? "act_notice" : "act_notices", { lines: [...groups].map(([todo, what]) => `${what.join(" ")} ${todo}`).join(" ") });
+  };
+  return { en: say("en"), es: say("es") };
 }
 
 /** The yearly number for fine particles that the Air part leads with: the one for this place, or else the closest monitor's. Null when there is neither. */

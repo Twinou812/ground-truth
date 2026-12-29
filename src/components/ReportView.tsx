@@ -2,7 +2,7 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
-import { isFirmAdvice, yearlyAir } from "@/lib/headlines";
+import { adviceLines, yearlyAir } from "@/lib/headlines";
 import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
@@ -478,7 +478,7 @@ type SectionName = Report["notes"][number]["section"];
 /** Advice in force on a water system here, from the state's own list, above the list of systems: a person may be about to drink it. */
 function AdviceBox({ report }: { report: Report }) {
   const { t, lang } = useLang();
-  const list = report.facts.filter(isFirmAdvice);
+  const list = adviceLines(report);
   return list.length === 0 ? null : (
     <div data-term-block data-advice className="space-y-3 rounded-xl border-2 border-stone-300 p-4">
       <h3 className="text-xl font-bold">{t(list.length === 1 ? "advice_title_one" : "advice_title")}</h3>
@@ -516,6 +516,7 @@ function Credit({ words, url }: { words: string; url?: string }) {
 function StateParts({ report, section }: { report: Report; section: SectionName }) {
   const { t, lang } = useLang();
   const at = section === "nearby" ? "industry" : section;
+  const boxed = adviceLines(report);
   const n = (x: number) => x.toLocaleString(lang === "es" ? "es-US" : "en-US");
   const newTab = <span className="sr-only"> {t("new_tab")}</span>;
   const credit = (words: string, url?: string) => <Credit words={words} url={url} />;
@@ -538,7 +539,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           </p>
         ))}
       {report.facts
-        .filter((f) => f.section === section && !isFirmAdvice(f))
+        .filter((f) => f.section === section && !boxed.includes(f))
         .map((f) => {
           const w = f[lang];
           const line = f.n === 0 ? w.zero : f.n === 1 ? ((f.partOnly && w.part_one) || w.one) : ((f.partOnly && w.part_many) || w.many);

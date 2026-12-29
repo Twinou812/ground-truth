@@ -1,5 +1,6 @@
 // Picks the three most useful things a person can do, from the facts in a report.
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
+import { firstThing } from "./headlines";
 import { niceName } from "./names";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import { highShare } from "./ratings";
@@ -22,6 +23,10 @@ export function pickActions(r: Report): Action[] {
   const add = (a: Action) => {
     if (!out.some((x) => x.key === a.key)) out.push(a);
   };
+
+  // First of all, advice in force on what to drink: a boil water notice, or a limit a system here is over.
+  const notice = firstThing(r.facts ?? []);
+  if (notice) add({ key: "act_notice", text: notice, card: null, priority: -1 });
 
   // With more than one system listed, the person is on only one, so name it.
   // "If your water bill says ..." whenever we can't be sure which system is theirs.
