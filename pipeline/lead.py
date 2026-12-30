@@ -156,7 +156,9 @@ def main(argv):
             if (a or 0) > LEVEL or (b or 0) > LEVEL or "other" in now or "doubt" in now:
                 log.append({"state": st, "file": p.name, "pwsid": r["pwsid"], "name": r["name"], "people": r.get("population"), "was": [a, was.get("period_end")], "now": now})
         meta = whole.setdefault("meta", {})
-        meta["lead"] = {"epa_file_made": made.isoformat(), "epa_file_pulled": pulled.isoformat()}
+        # counted from EPA's own rows, not from what pick() chose, so check-data can tell a state without any (Pennsylvania) from one where they were skipped
+        in_file = sum(any(x.end > made for x in lead.get(r["pwsid"], [])) for r in rows)
+        meta["lead"] = {"epa_file_made": made.isoformat(), "epa_file_pulled": pulled.isoformat(), "systems_with_open": in_file}
         if p.name == "water-systems.json":
             meta["notes"] = meta.get("notes", "").replace(OLD_NOTE, "").replace(NOTE, "") + NOTE
         print(f"{st}/{p.name}: {dict(c)}")

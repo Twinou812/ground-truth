@@ -13,6 +13,7 @@ const ROWS = [
   ["TX", "76519", "North Milam", [/\b15\.6 ppb/, /\b0 ppb/], true],
   ["TX", "78028", "Bear Paw", [/\b15\.1 ppb/, /2\.6 ppb/], true],
   ["OH", "45402", "Dayton", [/470 ppb/, /mistake in the record|error en el registro/], false],
+  ["MA", "02169", "Quincy", [/\b21 ppb/, /8\.7 ppb/], true],
   ["RI", "02840", "Newport", [/4\.4 ppb/, /27\.7 ppb/], true],
 ];
 async function open(lang) {
