@@ -109,7 +109,7 @@ function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | 
     <>
       {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
-      {lines.some((l) => isPipeList(l.contaminant)) && <p><Words yields>{t("pipe_list_note")}</Words></p>}
+      {lines.some((l) => isPipeList(l.contaminant)) && <p><Words>{t("pipe_list_note")}</Words></p>}
     </>
   );
 }
@@ -140,7 +140,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
       <ul className="list-disc pl-6">
         {first.map((l, i) => (
           <li key={i}>
-            {isPipeList(l.contaminant) ? t("pipe_list") : <VioName name={l.contaminant} open={l.kind === "open"} />}
+            {isPipeList(l.contaminant) ? <Words>{t("pipe_list")}</Words> : <VioName name={l.contaminant} open={l.kind === "open"} />}
             {l.kind === "open" && isStaffing(l.contaminant) ? (
               <>: <strong>{staffLine(l, t, lang)}</strong></>
             ) : l.kind === "open" ? (
@@ -313,7 +313,7 @@ function Section({
             ▸
           </span>
           <span className="flex-1">
-            <h2 className="text-2xl font-bold">{title}</h2>
+            <h2 className="text-2xl font-bold"><Words title>{title}</Words></h2>
             {/* Says it in words too, so the warning doesn't rely on color alone. */}
             {tone === "act" && flag && (
               <span className="mt-2 inline-block rounded-lg border-2 border-amber-700 bg-white px-3 py-1 text-lg font-semibold text-amber-900">
@@ -323,7 +323,7 @@ function Section({
             )}
             {summary && (
               <span data-no-read className="mt-1 block text-lg text-stone-700 group-open:hidden">
-                {summary}
+                <Words title>{summary}</Words>
               </span>
             )}
           </span>
@@ -371,7 +371,7 @@ function SectionMenu({
             }}
             className="flex min-h-11 items-center gap-2 rounded-lg px-2 py-1 text-lg underline-offset-4 hover:bg-stone-100 hover:underline"
           >
-            <span className="flex-1">{it.title}</span>
+            <span className="flex-1"><Words title>{it.title}</Words></span>
             {it.act && (
               <span className="rounded border-2 border-amber-700 bg-white px-1 text-sm font-semibold text-amber-900">
                 <span aria-hidden="true">!</span>
@@ -531,7 +531,7 @@ function Limits({ report, groups }: { report: Report; groups: ReturnType<typeof 
     <li key={x.pwsid} data-limit={x.pwsid}>
       <strong>{x.name}</strong>: {x.v !== undefined && `${t("limit_found", { v: x.v.toLocaleString(lang === "es" ? "es-US" : "en-US"), unit: t(`limit_unit_${what}`) })}, `}
       {x.end ? monthSpan(x.begin, x.end, lang) : t("limit_open", { date: monthYear(x.begin, lang) })}.
-      {x.alpha && <> {t("limit_alpha_too", { v: (x.alpha.v ?? 15).toLocaleString(lang === "es" ? "es-US" : "en-US"), when: x.alpha.end ? monthSpan(x.alpha.begin, x.alpha.end, lang) : t("limit_open", { date: monthYear(x.alpha.begin, lang) }) })}</>}
+      {x.alpha && <> <Words>{t("limit_alpha_too", { v: (x.alpha.v ?? 15).toLocaleString(lang === "es" ? "es-US" : "en-US"), when: x.alpha.end ? monthSpan(x.alpha.begin, x.alpha.end, lang) : t("limit_open", { date: monthYear(x.alpha.begin, lang) }) })}</Words></>}
       {x.late && <> {t("limit_late")}</>}
       {x.phone && <> {t("limit_call")} {tel(x.phone)}.</>}
       {x.far && <> {t("limit_far")}</>}
@@ -1246,7 +1246,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                           <h3 className="inline text-xl font-bold">{niceName(s.name)}</h3>
                           <span className="block font-semibold text-amber-900">{t("needs_look")}</span>
                           <span className="block text-stone-700">
-                            {whyFlagged(s, lines)}{" "}
+                            <Words title>{whyFlagged(s, lines)}</Words>{" "}
                             {t("sys_flagged_open")}
                           </span>
                         </summary>
@@ -1279,7 +1279,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             {missing}
             <p className="text-stone-700">{t("records_miss")}</p>
             <p className="text-stone-700">
-              {t("boil_notices_note")}
+              <Words>{t("boil_notices_note")}</Words>
               {links.boil && (
                 <>
                   {" "}
@@ -1357,7 +1357,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <>
                         {" "}
                         <Words>{t("well_uranium_where")}</Words>
-                        {report.nearestMill && <> {t("well_uranium_mill", { name: report.nearestMill.name, miles: Math.max(1, Math.round(report.nearestMill.miles)) })}</>}
+                        {report.nearestMill && <> <Words>{t("well_uranium_mill", { name: asName(report.nearestMill.name), miles: Math.max(1, Math.round(report.nearestMill.miles)) })}</Words></>}
                       </>
                     )}
                   </li>
@@ -1481,7 +1481,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {report.oilGas && (
           <p>
             {t(`oilgas_${report.oilGas.outside ? "part" : report.oilGas.around}${count(report.oilGas.wells)}`, { n: n(report.oilGas.wells), mi: MILES_CLOSE, county: inText(report.oilGas.outside ?? "") })}{" "}
-            <span className="text-stone-700">{t(report.oilGas.wells === 0 ? "oilgas_note_0" : "oilgas_note")}</span>
+            <span className="text-stone-700"><Words>{t(report.oilGas.wells === 0 ? "oilgas_note_0" : "oilgas_note")}</Words></span>
           </p>
         )}
         {report.dataCenters.length > 0 ? (
@@ -1667,7 +1667,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           <p>{t("no_zip_data")}</p>
         ) : air ? (
           <p>
-            {air.from === "monitor" ? t("air_pm_monitor", { v: air.v.toFixed(1) }) : t("air_pm", { year: air.year ?? "", v: air.v.toFixed(1) })}{" "}
+            <Words>{air.from === "monitor" ? t("air_pm_monitor", { v: air.v.toFixed(1) }) : t("air_pm", { year: air.year ?? "", v: air.v.toFixed(1) })}</Words>{" "}
             {air.over ? <strong>{t("air_pm_above")}</strong> : t("air_pm_below")}
           </p>
         ) : (
@@ -1696,8 +1696,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             const words = lang === "es" ? s.es : s.en;
             return (
               <article key={s.id} className="space-y-2 rounded-xl border-2 border-stone-200 p-4">
-                <h3 className="text-xl font-bold">{words.title}</h3>
-                {words.distance_note && <p className="font-semibold">{words.distance_note}</p>}
+                <h3 className="text-xl font-bold"><Words title>{words.title}</Words></h3>
+                {words.distance_note && <p className="font-semibold"><Words>{words.distance_note}</Words></p>}
                 <p className="text-stone-700">
                   {words.who
                     ? t("study_who_full", { who: words.who, when: words.when })

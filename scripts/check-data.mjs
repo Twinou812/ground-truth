@@ -46,7 +46,8 @@ function check(p) {
     "lands.json": ["zcta", "lands"],
     "oil-gas.json": ["zcta", "wells"],
   }[name];
-  if (need) {
+  // The science card on PFAS has the same file name as the test results, and no rows.
+  if (need && !p.startsWith("public/data/cards/")) {
     const rows = j?.rows;
     if (!Array.isArray(rows) || (rows.length === 0 && !mayBeEmpty(p, name, j))) problems.push(`${p}: no rows`);
     else {

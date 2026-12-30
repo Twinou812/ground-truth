@@ -1,6 +1,6 @@
 // Run: npx jiti tests/contaminants.test.ts  (npm test does).
 // What a violation is about has a Spanish name in a Spanish report. Prints any name in a state's files that has none yet.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import assert from "node:assert/strict";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "../src/lib/contaminants";
 import { needsLook, pickActions } from "../src/lib/actions";
@@ -12,7 +12,7 @@ import { allCards, allCardsEs } from "../src/lib/cards-server";
 import { niceName } from "../src/lib/names";
 import { plainWords } from "../src/lib/violations";
 import { violationLines } from "../src/lib/violations";
-import { asName, hasTermCard, pickNames, termPieces, termRuns } from "../src/lib/terms";
+import { asName, cardIn, hasTermCard, pickNames, SHARED, termOf, termPieces, termRuns } from "../src/lib/terms";
 
 assert.equal(contaminantName("Haloacetic acids (disinfection byproduct)", "es", true), "Ácidos haloacéticos (subproducto de la desinfección)");
 assert.equal(contaminantName("Arsenic", "es"), "arsénico");
@@ -142,36 +142,71 @@ console.log("ok names for limits that a state set itself");
     ["es", "pueden tener pintura con plomo", "pueden tener pintura con [plomo|Pb|lead-paint-old-homes]"],
     ["en", "That can lead to more. Silver Creek and Leadville are places.", "That can lead to more. Silver Creek and Leadville are places."],
     ["es", "La radio lo dijo.", "La radio lo dijo."],
-    ["en", `Call ${asName("Iron Mountain Water")} about iron.`, "Call Iron Mountain Water about [iron|Fe|]."],
+    ["es", "Consiga un radio meteorológico. En un radio de 5 millas buscaron radio, un metal.", "Consiga un radio meteorológico. En un radio de 5 millas buscaron [radio|Ra|radium], un metal."],
+    ["en", `Call ${asName("Iron Mountain Water")} about iron.`, "Call Iron Mountain Water about [iron|Fe|other-chemicals]."],
     ["en", "No level of PFAS", "No level of [PFAS||pfas]"],
   ] as ["en" | "es", string, string][]) assert.equal(marked(line, lang), want);
   // Every name of ours is there word for word when its pieces are put back together.
-  for (const c of ["Combined radium (-226 & -228) (radioactive)", "Total trihalomethanes (disinfection byproduct)", "Lead and copper (rule requirements)", "Nitrate + nitrite"]) for (const lang of ["en", "es"] as const) {
+  for (const c of ["Combined radium (-226 & -228) (radioactive)", "Total trihalomethanes (disinfection byproduct)", "Lead and copper (rule requirements)", "Nitrate + nitrite", "Fine particles in the air (PM2.5), yearly average", "Partículas finas (PM2.5)"]) for (const lang of ["en", "es"] as const) {
     const line = contaminantName(c, lang);
     assert.equal(termPieces(line, lang).map((x) => (typeof x === "string" ? x : x.text + (x.tail ? ` (${x.tail})` : ""))).join(""), line);
   }
-  // A link only where the state has the card. The shared ones are in every state's file.
-  assert.equal(hasTermCard("uranium", ["radon"]), false);
-  assert.equal(hasTermCard("uranium", undefined), false);
-  assert.equal(hasTermCard("uranium", ["uranium"]), true);
-  for (const id of ["arsenic", "lead", "lead-paint-old-homes", "fluoride", "nitrate", "sulfate-and-sulfur-smell"]) assert.ok(hasTermCard(id, undefined) && allCards().some((c) => c.id === id) && allCardsEs().some((c) => c.id === id), id);
+  // A link only where the state has the card. The shared ones are in every state's file, in both languages.
+  assert.equal(hasTermCard("disinfection-byproducts", ["radon"]), false);
+  assert.equal(hasTermCard("disinfection-byproducts", undefined), false);
+  assert.equal(hasTermCard("disinfection-byproducts", ["disinfection-byproducts"]), true);
+  for (const id of SHARED) assert.ok(hasTermCard(id, undefined) && allCards().some((c) => c.id === id) && allCardsEs().some((c) => c.id === id && c.what_it_is !== allCards().find((x) => x.id === id)!.what_it_is), id);
 }
 console.log("ok element names get their short form, and a link only where the state has the card");
 
-// Each water system's record has the short forms itself, and joined names never have just one.
+// Every list item and paragraph has the short forms itself, however often the name stood above it, and joined names never have just one.
 {
   let n = 0;
-  const line = (text: string, block: string, lang: "en" | "es" = "en", depth = 0) => {
-    const pieces = termPieces(text, lang), runs = termRuns(pieces), id = ++n;
-    return pieces.flatMap((x, i) => (typeof x === "string" ? [] : [{ key: x.key, block, depth, line: id, run: runs[i] === undefined ? undefined : `${id}-${runs[i]}` }]));
+  const line = (...texts: string[]) => {
+    const at = ++n;
+    return (lang: "en" | "es") => texts.flatMap((text, k) => {
+      const pieces = termPieces(text, lang), runs = termRuns(pieces);
+      return pieces.flatMap((x, i) => (typeof x === "string" ? [] : [{ key: x.key, line: at, run: runs[i] === undefined ? undefined : `${at}-${k}-${runs[i]}` }]));
+    });
   };
-  const said = (...lines: ReturnType<typeof line>[]) => { const all = lines.flat(); return pickNames(all).map((x) => `${x.block}${x.line - all[0].line}:${x.key}`).join(" "); };
-  assert.equal(said(line("Lead in the latest home tap tests", "a"), line("Lead in the latest home tap tests", "b"), line("might be lead", "b")), "a0:lead b1:lead", "every system's own lead line");
-  for (const [lang, test, rule] of [["en", "Lead in tests", violationStart("Lead and copper (rule requirements)", "en", false)], ["es", "Plomo en las pruebas", violationStart("Lead and copper (rule requirements)", "es", false)]] as const)
-    assert.equal(said(line(test, "a", lang), line(rule, "a", lang), line(test, "a", lang)), "a0:lead a1:lead a1:copper", `${lang}: both names of the pair, and no third time`);
-  assert.equal(said(line("lead and copper", "a"), line("lead and copper", "a")), "a0:lead a0:copper", "a pair that was said already");
-  assert.equal(said(line("arsenic", "a"), line("For arsenic, lead and other metals", "a")), "a0:arsenic a1:arsenic a1:lead");
-  assert.equal(said(line("arsenic", "a", "en", 1), line("arsenic", "a")), "a1:arsenic", "one in plain view first");
-  assert.equal(said(line("Lead and lead compounds", "a")), "a0:lead");
+  const said = (lang: "en" | "es", ...lines: ReturnType<typeof line>[]) => { const all = lines.flatMap((l) => l(lang)); return pickNames(all).map((x) => `${x.line - all[0].line}:${x.key}`).join(" "); };
+  // Jackson, 39209: the open violation, the same rule in the list under it and again in the older ones, and the advice.
+  for (const lang of ["en", "es"] as const) {
+    const rule = (open: boolean) => line(violationStart("Lead and copper (rule requirements)", lang, open));
+    assert.equal(said(lang, rule(true), rule(false), rule(false)), "0:lead 0:copper 1:lead 1:copper 2:lead 2:copper", `${lang}: a second and a third mention further down the same record`);
+    const [a, b] = lang === "en" ? ["Total trihalomethanes", "How current is the lead advice? Few homes were over the limit for lead."] : ["Trihalometanos totales", "¿Qué tan actual es el consejo sobre el plomo? Pocas casas pasaban el límite de plomo."];
+    assert.equal(said(lang, line(a), line(a), line(b), line(b)), "0:tthm 1:tthm 2:lead 3:lead", `${lang}: once in each line, and not only lead`);
+  }
+  assert.equal(said("en", line("Lead in the latest tests", "that is over the limit for lead")), "0:lead", "one paragraph of two parts");
+  assert.equal(said("en", line("arsenic"), line("For arsenic, lead and other metals")), "0:arsenic 1:arsenic 1:lead");
+  assert.equal(said("en", line("Lead and lead compounds")), "0:lead");
 }
-console.log("ok each water system has its own short forms, and joined names get theirs together, in both languages");
+console.log("ok every line of a record has its own short forms, and joined names get theirs together, in both languages");
+
+// Every name EPA's records give in any offered state: it opens a card in that state, and has its short form where there is one. A new name in the data fails here
+// until src/lib/terms.ts knows it, or it is on this list of rules and tests that aren't about one substance.
+{
+  const NO_SUBSTANCE = /^(Groundwater rule|Pipe list|Surface water|Operator|Long Term|Interim Enhanced|Filter Backwash|Public notice|Consumer|Treatment rule|Turbidity|Color|Odor|pH|Total dissolved|Heterotrophic)/i;
+  // Names whose short form is the name, and tests that have none.
+  const NO_SHORT = new Set(["alpha", "germs", "pfas", "dbp", "asbestos", "benzene", "chloramine", "chlorite", "atrazine", "bap", "bromate", "ccl4", "chlorobenzene", "24d", "pdcb", "dca", "dce12", "dcm", "dcp", "endothall", "endrin", "epichlorohydrin", "ethylbenzene", "beta", "heptachlor", "lindane", "methoxychlor", "pcp", "simazine", "styrene", "toluene", "toxaphene", "silvex", "tca", "xylene", "acrylamide", "chloromethane", "bromomethane", "chloroethane", "dioxane", "tmb", "hexanal", "thf", "aldicarb", "mtbe"]);
+  let n = 0;
+  for (const st of STATES) {
+    const own = [...existsSync(`content/cards-${st}`) ? readdirSync(`content/cards-${st}`) : []].map((f) => f.replace(".json", ""));
+    const rows = JSON.parse(readFileSync(`public/data/${st}/water-systems.json`, "utf8")).rows as { violations_5y?: { contaminant: string }[]; older?: { open?: { contaminant: string }[]; past?: { contaminant: string }[] } }[];
+    for (const c of new Set(rows.flatMap((r) => [...(r.violations_5y ?? []), ...(r.older?.open ?? []), ...(r.older?.past ?? [])].map((v) => v.contaminant)))) {
+      if (NO_SUBSTANCE.test(c)) continue;
+      for (const lang of ["en", "es"] as const) {
+        const found = termOf(violationStart(c, lang, false), lang);
+        assert.ok(found.length, `${st} ${lang}: nothing marks "${violationStart(c, lang, false)}"`);
+        for (const x of found) {
+          const card = x.card && cardIn(x.card, st);
+          assert.ok((card && hasTermCard(card, own)) || (x.other && hasTermCard(x.other, own)), `${st} ${lang}: "${x.text}" has no card`);
+          assert.ok(x.abbr || x.text.endsWith("(PCB)") || NO_SHORT.has(x.key), `${st} ${lang}: "${x.text}" has no short form`);
+        }
+      }
+      n++;
+    }
+  }
+  assert.ok(n > 50, `${n} names`);
+}
+console.log("ok every name in every state's violations has its card and its short form, in both languages");

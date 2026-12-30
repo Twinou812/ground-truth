@@ -6,8 +6,10 @@ import { stateName } from "@/lib/states";
 import type { ScienceCard } from "@/lib/types";
 import { useDocTitle, useLang } from "./LangProvider";
 import { ScienceCardView } from "./ScienceCard";
+import { TermsProvider } from "./Terms";
 
-export function CardPage({ en, es }: { en: ScienceCard; es: ScienceCard | null }) {
+/** `all`: every card that has a page, so a name in this card links only to a page that is there. */
+export function CardPage({ en, es, all }: { en: ScienceCard; es: ScienceCard | null; all: string[] }) {
   const { lang, t, st: looking } = useLang();
   // Picked here, for this card only: it doesn't change the state the rest of the site shows.
   const [picked, setPicked] = useState<string | null>(null);
@@ -44,12 +46,14 @@ export function CardPage({ en, es }: { en: ScienceCard; es: ScienceCard | null }
   );
   useDocTitle(`${card.name} · Ground Truth`);
   return (
-    <div className="space-y-6">
+    <TermsProvider cards={all} within="gt-card">
+    <div id="gt-card" className="space-y-6">
       <Link href="/science/" className="inline-flex min-h-11 items-center text-lg underline underline-offset-4">
         <span aria-hidden="true">←&nbsp;</span>
         {t("back_to_science")}
       </Link>
       <ScienceCardView card={card} english={lang === "es" && (mine ? mine.english : !es)} picker={picker} />
     </div>
+    </TermsProvider>
   );
 }

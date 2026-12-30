@@ -1,0 +1,83 @@
+{
+  "id": "gross-alpha",
+  "name": "Gross alpha (a radiation test)",
+  "category": "well",
+  "what_it_is": "Gross alpha isn't one substance. It's a test that adds up one kind of radiation in the water, called alpha radiation. It comes from radium and other natural metals. Uranium and radon aren't counted in the federal limit.",
+  "where_it_comes_from": "EPA says it comes from the wearing away of natural deposits of certain minerals that are radioactive. Water from wells can pick them up from the rock around it.",
+  "health": [
+    {
+      "statement": "Drinking water over the limit for many years may raise the risk of cancer. The number alone can't say by how much, because it doesn't tell which metal is there.",
+      "certainty": "moderate",
+      "who_studied": "EPA, which gives a higher risk of cancer as the reason for its limit and sets its health goal at zero. The radium and uranium cards tell about the studies of each metal.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink the same water over the limit for many years, above all from wells that haven't been tested.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "15",
+      "unit": "pCi/L",
+      "note": "Picocuries per liter, the way radiation in water is measured. Uranium and radon aren't counted.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "pCi/L",
+      "note": "A goal, not enforceable.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 15 pCi/L as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to fix this. Boiling doesn't take metals out.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "If your water is from a public system that went over the limit, call the system. Ask which metal is behind the number, and for its newest radium and uranium tests.",
+      "cost": "free"
+    },
+    {
+      "step": "If you have a well, EPA says to test for radioactive metals every three years.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    },
+    {
+      "step": "For treatment at home, EPA says ion exchange and reverse osmosis systems work well for radioactive metals. Test again after it is installed. The used filter can collect too much radiation for ordinary trash, so ask the installer how to get rid of it.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for the newest gross alpha and radium results, and what they are doing if one is over the limit.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "EPA's page of certified labs in each state",
+      "why": "Pick your state to find a lab that can test your water for gross alpha and radium. Ask the price and how to collect the sample.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "This test is a first look. A number under the limit doesn't mean there is no radium or uranium, and a number over it doesn't say which metal is there. We can't tell you your own risk.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Written 2026-12-30 from EPA's table of limits and EPA RadTown on private wells, both read that day. The certainty label is ours. HUMAN CHECK: a clinician or toxicologist should read the health section."
+}

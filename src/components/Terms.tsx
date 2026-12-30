@@ -1,6 +1,6 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { hasTermCard, pickNames, termPieces, termRuns, type TermPiece } from "@/lib/terms";
+import { cardIn, LINE, hasTermCard, pickNames, termPieces, termRuns, type TermPiece } from "@/lib/terms";
 import { CardDisclosure } from "./CardDisclosure";
 import { useLang } from "./LangProvider";
 
@@ -13,6 +13,8 @@ type Ctx = {
   /** Something with a name in it came or went. */
   changed: () => void;
 };
+/** The science card that the words stand in: a name in its own card gets no link to that card. */
+export const InCard = createContext<string | null>(null);
 const TermsContext = createContext<Ctx | null>(null);
 const HINT = "gt-term-hint";
 const REPORT = "gt-report";
@@ -23,34 +25,27 @@ const tuckedAway = (el: Element) => {
   return !!d && !d.matches("section > details");
 };
 
-/** One water system's record, or else the part of the report. People compare a system's lines with its own yearly report, so each has the short forms. */
-const blockOf = (el: Element) => el.closest("[data-term-block]") ?? el.closest("section");
-/** How many folds it is under inside its block. */
-const folds = (el: Element, block: Element) => {
-  let n = 0;
-  for (let d = el.parentElement?.closest("details"); d && block.contains(d); d = d.parentElement?.closest("details")) n++;
-  return n;
-};
+/** The list item or paragraph that a name is in. People read one line of a record and not all of it, so each has the short forms and the links itself. */
+const lineOf = (el: Element) => el.closest(LINE);
 
-/** Goes around the report. It looks at the page itself to find each block's first mention, because only the page knows the order. */
-export function TermsProvider({ cards, children }: { cards: string[] | undefined; children: React.ReactNode }) {
+/** Goes around the report, or a science card on its own page (`within` is the id of the element to look at). It looks at the page itself to find the first mention in each line, because one line can be put together from several parts. */
+export function TermsProvider({ cards, children, within = REPORT }: { cards: string[] | undefined; children: React.ReactNode; within?: string }) {
   const { t } = useLang();
   const [found, setFound] = useState<{ first: ReadonlySet<string>; loose: string[] }>({ first: new Set(), loose: [] });
   const has = useCallback((card: string) => hasTermCard(card, cards), [cards]);
   const look = useCallback(() => {
-    const root = document.getElementById(REPORT);
+    const root = document.getElementById(within);
     if (!root) return;
     const els = pickNames(
-      [...root.querySelectorAll<HTMLElement>("[data-term]")].map((el) => {
-        const block = blockOf(el) ?? root;
-        return { el, key: el.dataset.term!, block, depth: folds(el, block) + (el.dataset.termYields ? 0.5 : 0), run: el.dataset.termRun };
-      }),
+      [...root.querySelectorAll<HTMLElement>("[data-term]")].map((el) => ({ el, key: el.dataset.term!, line: lineOf(el) ?? el, run: el.dataset.termRun })),
     ).map((x) => x.el);
     const first = new Set(els.map((el) => el.dataset.termId!));
-    const linked = new Set(els.flatMap((el) => (el.dataset.termCard && has(el.dataset.termCard) ? [el.dataset.termCard] : [])));
+    const linked = new Set(els.flatMap((el) => (el.dataset.termCard && has(el.dataset.termCard) && lineOf(el)?.closest<HTMLElement>("[data-card]")?.dataset.card !== el.dataset.termCard ? [el.dataset.termCard] : [])));
+    // A card someone is reading stays, even when the line that brought it is folded away.
+    root.querySelectorAll<HTMLElement>("[data-loose] details[data-card][open]").forEach((c) => linked.add(c.dataset.card!));
     const loose = [...linked].filter((id) => ![...root.querySelectorAll(`[data-card="${id}"]`)].some((c) => !c.closest("[data-loose]"))).sort();
     setFound((was) => (was.first.size === first.size && [...first].every((x) => was.first.has(x)) && was.loose.join() === loose.join() ? was : { first, loose }));
-  }, [has]);
+  }, [has, within]);
   // Many names come and go together, so one look at the end is enough. It still runs before the page is painted.
   const waiting = useRef(false);
   const changed = useCallback(() => {
@@ -85,11 +80,15 @@ function openCard(from: HTMLElement, id: string) {
   return true;
 }
 
-function Name({ piece, run, yields }: { piece: TermPiece; run?: string; yields?: boolean }) {
+function Name({ piece, run, title }: { piece: TermPiece; run?: string; title?: boolean }) {
   const id = useId();
   const ctx = useContext(TermsContext);
   const changed = ctx?.changed;
-  const { key, card, text, abbr, tail } = piece;
+  const { st } = useLang();
+  const { key, text, abbr, tail } = piece;
+  const own = useContext(InCard);
+  const main = piece.card && cardIn(piece.card, st);
+  const card = main && piece.other && !ctx?.has(main) ? piece.other : main;
   useLayoutEffect(() => {
     changed?.();
     return changed;
@@ -103,8 +102,8 @@ function Name({ piece, run, yields }: { piece: TermPiece; run?: string; yields?:
     </>
   );
   return (
-    <span data-term={key} data-term-id={id} data-term-card={card} data-term-run={run} data-term-yields={yields || undefined}>
-      {first && card && ctx?.has(card) ? (
+    <span data-term={key} data-term-id={id} data-term-card={title ? undefined : card} data-term-run={run}>
+      {first && !title && card && card !== own && ctx?.has(card) ? (
         <a
           href={`/science/${card}/`}
           aria-describedby={HINT}
@@ -125,17 +124,19 @@ function Name({ piece, run, yields }: { piece: TermPiece; run?: string; yields?:
   );
 }
 
-/** A line of the report. The names of elements and chemicals in it get their short form and a link, each at its first mention in that part, and in each water system's record.
+/** A line of the report. The names of elements and chemicals in it get their short form and a link, each at its first mention in that list item or paragraph, whatever stood before it.
  * `lang` is the language of the words when it isn't the reader's, like EPA's English names in a Spanish report. `start` is for the name of a
- * chemical: "Lead compounds" is about lead, and "Sodium nitrite" isn't what a water test calls nitrite. A line that
- * `yields` leaves the short form to a later line, like the note on pipe lists to the system's own lead test. */
-export function Words({ children, lang, start, yields }: { children: string; lang?: "en" | "es"; start?: boolean; yields?: boolean }) {
+ * chemical: "Lead compounds" is about lead, and "Sodium nitrite" isn't what a water test calls nitrite. `title` is for
+ * a heading, the line on a fold or the words of another link: the short form, and no link, because pressing it does something else. */
+export function Words({ children, lang, start, title }: { children: string; lang?: "en" | "es"; start?: boolean; title?: boolean }) {
   const reader = useLang().lang;
   const line = useId();
   const pieces = termPieces(children, lang ?? reader);
   if (start && typeof pieces[0] === "string") return children;
+  // Only the first name in "Barium compounds (except for barium sulfate)" is what the company reported.
+  if (start) return pieces.map((x, i) => (typeof x === "string" ? x : i === 0 ? <Name key={i} piece={x} /> : x.text + (x.tail ? ` (${x.tail})` : "")));
   const runs = termRuns(pieces);
-  return pieces.map((x, i) => (typeof x === "string" ? x : <Name key={i} piece={x} yields={yields} run={runs[i] === undefined ? undefined : `${line}-${runs[i]}`} />));
+  return pieces.map((x, i) => (typeof x === "string" ? x : <Name key={i} piece={x} title={title} run={runs[i] === undefined ? undefined : `${line}-${runs[i]}`} />));
 }
 
 /** The cards that a link opens and no part of this report has, like Lead where no lead test is on record. Closed, like every card. */

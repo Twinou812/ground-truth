@@ -1,0 +1,498 @@
+{
+  "id": "other-chemicals",
+  "name": "Otros metales y químicos en el agua",
+  "category": "water",
+  "what_it_is": "Un informe puede nombrar metales y químicos que no tienen su propia tarjeta, como el selenio, el cromo o el benceno. Esta tarjeta los pone en una lista, con el número de la EPA para el agua potable y la razón que da la EPA.",
+  "where_it_comes_from": "Depende de la sustancia. Unas vienen de la roca, otras de fábricas, minas, campos o tuberías viejas, y otras se ponen en el agua para matar gérmenes. La lista de abajo da lo que la EPA menciona para cada una.",
+  "health": [
+    {
+      "statement": "Tomar por muchos años agua que pasa de un límite legal puede causar el daño que dice la lista de abajo. Se trata de años, no de un vaso.",
+      "certainty": "moderate",
+      "who_studied": "La EPA, que da estos efectos como sus razones para cada límite. Nosotros no calificamos los estudios de cada sustancia, y la prueba es más fuerte para unas que para otras.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Un segundo grupo, como el hierro y el zinc, tiene guías por el sabor, el color y el olor. La EPA dice que no son una amenaza para la salud al nivel de la guía.",
+      "certainty": "moderate",
+      "who_studied": "La lista de guías de la EPA para químicos molestos. La ley federal no obliga a los sistemas de agua a cumplirlas.",
+      "sources": [
+        "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por años la misma agua que pasa de un límite. La lista de la EPA menciona a los bebés y niños pequeños para el clorito y el dióxido de cloro.",
+  "limits": [
+    {
+      "label": "Acrilamida, límite legal de la EPA (agua pública)",
+      "value": "norma de tratamiento",
+      "unit": "",
+      "note": "La razón de la EPA: problemas del sistema nervioso o de la sangre y un mayor riesgo de cáncer. De dónde viene: se agrega al agua durante el tratamiento. En vez de un número, la EPA limita cuánto puede usar un sistema de agua.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Antimonio, límite legal de la EPA (agua pública)",
+      "value": "6",
+      "unit": "ppb",
+      "note": "La razón de la EPA: cambios en el colesterol y el azúcar de la sangre. De dónde viene: refinerías, retardantes de fuego, cerámica, electrónica y soldadura.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Asbesto, límite legal de la EPA (agua pública)",
+      "value": "7",
+      "unit": "millones de fibras por litro",
+      "note": "La razón de la EPA: un mayor riesgo de pólipos benignos en el intestino. De dónde viene: el desgaste del cemento de asbesto en las tuberías principales, y depósitos naturales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Atrazina, límite legal de la EPA (agua pública)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del corazón y los vasos sanguíneos o para tener hijos. De dónde viene: un herbicida que se usa en los cultivos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Bario, límite legal de la EPA (agua pública)",
+      "value": "2,000",
+      "unit": "ppb",
+      "note": "La razón de la EPA: presión arterial más alta. De dónde viene: desechos de perforación, refinerías de metal y depósitos naturales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Benceno, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: anemia, menos plaquetas en la sangre y un mayor riesgo de cáncer. De dónde viene: fábricas, tanques de almacenamiento de gas y vertederos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Benzo(a)pireno, límite legal de la EPA (agua pública)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas para tener hijos y un mayor riesgo de cáncer. De dónde viene: el recubrimiento de tanques y tuberías de agua.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Berilio, límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "ppb",
+      "note": "La razón de la EPA: lesiones en el intestino. De dónde viene: refinerías de metal, fábricas que queman carbón, y plantas eléctricas y aeroespaciales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Bromato, límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "La razón de la EPA: un mayor riesgo de cáncer. De dónde viene: se forma al desinfectar el agua.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cadmio, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño a los riñones. De dónde viene: tuberías galvanizadas corroídas, depósitos naturales, refinerías de metal, y pilas y pinturas viejas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Tetracloruro de carbono, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado y un mayor riesgo de cáncer. De dónde viene: plantas químicas y otras fábricas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cloraminas, límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "La razón de la EPA: irritación de ojos o nariz, malestar de estómago y anemia. De dónde viene: los sistemas de agua las agregan para matar gérmenes.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cloro, límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "La razón de la EPA: irritación de ojos o nariz y malestar de estómago. De dónde viene: los sistemas de agua lo agregan para matar gérmenes.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Dióxido de cloro, límite legal de la EPA (agua pública)",
+      "value": "0.8",
+      "unit": "mg/L",
+      "note": "La razón de la EPA: anemia, y efectos en el sistema nervioso de bebés y niños pequeños. De dónde viene: los sistemas de agua lo agregan para matar gérmenes.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Clorito, límite legal de la EPA (agua pública)",
+      "value": "1",
+      "unit": "mg/L",
+      "note": "La razón de la EPA: anemia, y efectos en el sistema nervioso de bebés y niños pequeños. De dónde viene: se forma al desinfectar el agua.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Clorobenceno, límite legal de la EPA (agua pública)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado o los riñones. De dónde viene: fábricas de químicos y de productos agrícolas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cromo, límite legal de la EPA (agua pública)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "La razón de la EPA: reacciones alérgicas de la piel. De dónde viene: plantas de acero y de pulpa de papel, y depósitos naturales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cianuro, límite legal de la EPA (agua pública)",
+      "value": "200",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño a los nervios o problemas de la tiroides. De dónde viene: fábricas de acero, metal, plástico y fertilizante.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "2,4-D, límite legal de la EPA (agua pública)",
+      "value": "70",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas de los riñones, el hígado o las glándulas suprarrenales. De dónde viene: un herbicida que se usa en los cultivos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Ftalato de di(2-etilhexilo), límite legal de la EPA (agua pública)",
+      "value": "6",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas para tener hijos, problemas del hígado y un mayor riesgo de cáncer. De dónde viene: fábricas de hule y de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dibromo-3-cloropropano, límite legal de la EPA (agua pública)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas para tener hijos y un mayor riesgo de cáncer. De dónde viene: un químico para el suelo de los cultivos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "p-Diclorobenceno, límite legal de la EPA (agua pública)",
+      "value": "75",
+      "unit": "ppb",
+      "note": "La razón de la EPA: anemia, cambios en la sangre, y daño al hígado, los riñones o el bazo. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dicloroetano, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: un mayor riesgo de cáncer. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1-Dicloroetileno, límite legal de la EPA (agua pública)",
+      "value": "7",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "cis-1,2-Dicloroetileno, límite legal de la EPA (agua pública)",
+      "value": "70",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "trans-1,2-Dicloroetileno, límite legal de la EPA (agua pública)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Diclorometano, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado y un mayor riesgo de cáncer. De dónde viene: fábricas de medicinas y de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dicloropropano, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: un mayor riesgo de cáncer. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Endotal, límite legal de la EPA (agua pública)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del estómago y los intestinos. De dónde viene: un herbicida.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Endrín, límite legal de la EPA (agua pública)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado. De dónde viene: un insecticida prohibido.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Epiclorohidrina, límite legal de la EPA (agua pública)",
+      "value": "norma de tratamiento",
+      "unit": "",
+      "note": "La razón de la EPA: problemas del estómago con el tiempo y un mayor riesgo de cáncer. De dónde viene: fábricas de químicos, y puede quedar en algunos químicos para tratar el agua. En vez de un número, la EPA limita cuánto puede usar un sistema de agua.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Etilbenceno, límite legal de la EPA (agua pública)",
+      "value": "700",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado o los riñones. De dónde viene: refinerías de petróleo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Dibromuro de etileno, límite legal de la EPA (agua pública)",
+      "value": "0.05",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado, el estómago, los riñones o para tener hijos, y un mayor riesgo de cáncer. De dónde viene: refinerías de petróleo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Radiactividad beta total, una prueba de radiación, límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "milirems al año",
+      "note": "La razón de la EPA: un mayor riesgo de cáncer. De dónde viene: el desgaste de minerales radiactivos, naturales y hechos por el hombre.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Heptacloro, límite legal de la EPA (agua pública)",
+      "value": "0.4",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño al hígado y un mayor riesgo de cáncer. De dónde viene: un producto prohibido contra las termitas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Epóxido de heptacloro, límite legal de la EPA (agua pública)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño al hígado y un mayor riesgo de cáncer. De dónde viene: la descomposición del heptacloro.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lindano, límite legal de la EPA (agua pública)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado o los riñones. De dónde viene: un insecticida para ganado, madera y jardines.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Mercurio (inorgánico), límite legal de la EPA (agua pública)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño a los riñones. De dónde viene: depósitos naturales, refinerías, fábricas, vertederos y campos de cultivo. El mercurio del pescado es de otro tipo, y la parte del informe sobre pescado habla de él.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Metoxicloro, límite legal de la EPA (agua pública)",
+      "value": "40",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas para tener hijos. De dónde viene: un insecticida para frutas, verduras, alfalfa y ganado.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pentaclorofenol, límite legal de la EPA (agua pública)",
+      "value": "1",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado o los riñones y un mayor riesgo de cáncer. De dónde viene: fábricas que tratan la madera.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Bifenilos policlorados, límite legal de la EPA (agua pública)",
+      "value": "0.5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: cambios en la piel, problemas de la glándula del timo, defensas más débiles, problemas para tener hijos o del sistema nervioso, y un mayor riesgo de cáncer. De dónde viene: vertederos y desechos químicos. Este límite es para el agua, no para el pescado.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Selenio, límite legal de la EPA (agua pública)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "La razón de la EPA: pérdida de pelo o uñas, dedos entumecidos y problemas de circulación. De dónde viene: refinerías de petróleo, depósitos naturales y minas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Simazina, límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas de la sangre. De dónde viene: un herbicida.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Estireno, límite legal de la EPA (agua pública)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado, los riñones o la circulación. De dónde viene: fábricas de hule y de plástico, y vertederos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Tetracloroetileno, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado y un mayor riesgo de cáncer. De dónde viene: fábricas y tintorerías.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Talio, límite legal de la EPA (agua pública)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: pérdida de pelo, cambios en la sangre, y problemas de los riñones, el intestino o el hígado. De dónde viene: el procesamiento de minerales, y fábricas de electrónica, vidrio y medicinas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Tolueno, límite legal de la EPA (agua pública)",
+      "value": "1,000",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del sistema nervioso, los riñones o el hígado. De dónde viene: fábricas de petróleo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Toxafeno, límite legal de la EPA (agua pública)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas de los riñones, el hígado o la tiroides y un mayor riesgo de cáncer. De dónde viene: un insecticida para el algodón y el ganado.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "2,4,5-TP, límite legal de la EPA (agua pública)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado. De dónde viene: un herbicida prohibido.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1,1-Tricloroetano, límite legal de la EPA (agua pública)",
+      "value": "200",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado, el sistema nervioso o la circulación. De dónde viene: lugares donde se desengrasa metal, y otras fábricas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1,2-Tricloroetano, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado, los riñones o las defensas. De dónde viene: fábricas de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Tricloroetileno, límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "La razón de la EPA: problemas del hígado y un mayor riesgo de cáncer. De dónde viene: lugares donde se desengrasa metal, y otras fábricas.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cloruro de vinilo, límite legal de la EPA (agua pública)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "La razón de la EPA: un mayor riesgo de cáncer. De dónde viene: tuberías de PVC y fábricas de plástico.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Xilenos, límite legal de la EPA (agua pública)",
+      "value": "10,000",
+      "unit": "ppb",
+      "note": "La razón de la EPA: daño al sistema nervioso. De dónde viene: fábricas de petróleo y de químicos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Aluminio, guía de la EPA (no es un límite legal)",
+      "value": "50 a 200",
+      "unit": "ppb",
+      "note": "Por encima, la EPA menciona agua con color.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Cloruro, guía de la EPA (no es un límite legal)",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Por encima, la EPA menciona sabor salado.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Hierro, guía de la EPA (no es un límite legal)",
+      "value": "300",
+      "unit": "ppb",
+      "note": "Por encima, la EPA menciona color de óxido, sedimento, sabor a metal y manchas rojizas o anaranjadas.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Manganeso, guía de la EPA (no es un límite legal)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "Por encima, la EPA menciona color de negro a café, manchas negras y sabor amargo a metal.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Plata, guía de la EPA (no es un límite legal)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "Por encima, la EPA menciona cambio de color de la piel y del blanco de los ojos.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Zinc, guía de la EPA (no es un límite legal)",
+      "value": "5,000",
+      "unit": "ppb",
+      "note": "Por encima, la EPA menciona sabor a metal.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Níquel, amoniaco, torio, cobalto, vanadio, molibdeno, bromo, fósforo, perclorato, clorometano, bromometano, cloroetano, 1,4-dioxano, 1,2,4-trimetilbenceno, hexanal, tetrahidrofurano, sulfona de aldicarb y MTBE",
+      "value": "none",
+      "unit": "",
+      "note": "La lista de límites legales de la EPA no tiene un número propio para estos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Si su sistema de agua pasó un límite, llame y pida el resultado más reciente, y pregunte qué están haciendo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "No confíe en hervir el agua. Hervirla mata gérmenes, pero no quita los metales.",
+      "cost": "gratis",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Si tiene un pozo, pregunte a un laboratorio certificado qué pruebas convienen en su zona.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "step": "Antes de comprar un filtro, revise que esté certificado para la sustancia que quiere bajar. Ningún filtro quita todo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados más recientes de la sustancia que le interesa, y pregunte qué hacen si uno pasa del límite.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Página de la EPA con los laboratorios certificados de cada estado (en inglés)",
+      "why": "Escoja su estado para encontrar un laboratorio que analice la sustancia que le interesa en su agua. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "Esta es una lista corta, no una tarjeta completa de cada sustancia. Que una empresa reporte que soltó un químico no quiere decir que esté en su agua. Solo un análisis de su agua se lo puede decir.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Spanish version. Have a native Spanish speaker review."
+}

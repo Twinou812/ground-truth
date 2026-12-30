@@ -1,0 +1,99 @@
+{
+  "id": "radium",
+  "name": "Radio (Radium)",
+  "category": "well",
+  "what_it_is": "El radio (Radium) es un metal radiactivo natural. Se forma cuando el uranio y el torio se descomponen en la roca y la tierra. Puede disolverse en el agua subterránea. No es lo mismo que el radón, un gas que se forma cuando el radio (Radium) se descompone.",
+  "where_it_comes_from": "El radio (Radium) está en pequeñas cantidades en casi toda la roca y la tierra, y el agua de pozo puede tener más. La lista de límites de la EPA para el agua potable da como su origen el desgaste de depósitos naturales.",
+  "health": [
+    {
+      "statement": "Mucho radio (Radium) sí causa cáncer en las personas: de hueso, de hígado y de seno. Esto se vio con cantidades altas.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR). Dice que la EPA y un comité de la Academia Nacional de Ciencias llaman al radio (Radium) un carcinógeno humano conocido.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154"
+      ]
+    },
+    {
+      "statement": "Tomar por muchos años agua que pasa el límite puede aumentar el riesgo de cáncer. Esa es la razón del límite de la EPA. No sabemos cuánto sube el riesgo para una persona.",
+      "certainty": "moderate",
+      "who_studied": "La EPA, que da un mayor riesgo de cáncer como la razón de su límite y fija su meta de salud en cero.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El radio (Radium) también se ha relacionado con anemia, cataratas y dientes rotos. La página que leímos no dice con qué cantidades.",
+      "certainty": "low",
+      "who_studied": "ATSDR, en su hoja de datos sobre el radio (Radium).",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por muchos años agua con mucho radio (Radium), sobre todo de pozos que no se han analizado.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "5",
+      "unit": "pCi/L",
+      "note": "MCL (nivel máximo de contaminante) para el radio-226 y el radio-228 juntos, en picocuries por litro.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "pCi/L",
+      "note": "Meta (MCLG), no obligatoria.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use 5 pCi/L como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el radio (Radium). Hervirla no quita los metales.",
+      "cost": "gratis",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Si su agua viene de un sistema público que pasó el límite, llame al sistema. Pida su análisis de radio (Radium) más reciente, y pregunte si agregó un tratamiento u otra fuente de agua.",
+      "cost": "gratis"
+    },
+    {
+      "step": "Si tiene un pozo, la EPA dice que analice los metales radiactivos cada tres años. Pida la prueba de radio-226 y radio-228 por su nombre.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    },
+    {
+      "step": "Para tratar el agua en casa, la EPA dice que los sistemas de intercambio iónico y de ósmosis inversa funcionan bien. Vuelva a analizar el agua después de instalarlo. El filtro usado puede juntar demasiada radiación para la basura normal, así que pregunte al instalador cómo desecharlo.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados más recientes de radio (Radium), y pregunte qué hacen si uno pasa del límite.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Página de la EPA con los laboratorios certificados de cada estado (en inglés)",
+      "why": "Escoja su estado para encontrar un laboratorio que analice radio (Radium) en su agua. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "Los estudios más claros son de personas que recibieron mucho más radio (Radium) que el que se encuentra en el agua potable. No podemos decirle su propio riesgo. Esta tarjeta trata del agua potable. No cubre el gas radón, los desechos de minas ni los tratamientos médicos.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Spanish version. Have a native Spanish speaker review."
+}

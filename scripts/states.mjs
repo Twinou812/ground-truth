@@ -192,7 +192,9 @@ for (const d of offered) {
   const own = existsSync(at(cardDir)) ? readdirSync(at(cardDir)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)) : [];
   // Cards the app has no fixed place for go at the end of the section their category belongs to.
   const placed = new Set(["radon", "uranium", "disinfection-byproducts"]);
-  const extra = own.filter((id) => !baseCards.has(id) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
+  // Every state has a card for these since 2026-12-30. A state that wrote its own still shows it at the end of its section, linked to or not.
+  const wrote = new Set(["radium", "pfas"]);
+  const extra = own.filter((id) => (!baseCards.has(id) || wrote.has(id)) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   const far = farInZip(d);
   writeFileSync(

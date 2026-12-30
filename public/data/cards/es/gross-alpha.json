@@ -1,0 +1,83 @@
+{
+  "id": "gross-alpha",
+  "name": "Radiación alfa total (Gross alpha, una prueba de radiación)",
+  "category": "well",
+  "what_it_is": "La radiación alfa total no es una sola sustancia. Es una prueba que suma un tipo de radiación en el agua, llamada radiación alfa. Viene del radio (Radium) y otros metales naturales. El uranio y el radón no cuentan en el límite federal.",
+  "where_it_comes_from": "La EPA dice que viene del desgaste de depósitos naturales de ciertos minerales que son radiactivos. El agua de los pozos los puede recoger de la roca que la rodea.",
+  "health": [
+    {
+      "statement": "Tomar por muchos años agua que pasa del límite puede aumentar el riesgo de cáncer. El número solo no puede decir cuánto, porque no dice qué metal hay.",
+      "certainty": "moderate",
+      "who_studied": "La EPA, que da un mayor riesgo de cáncer como la razón de su límite y fija su meta de salud en cero. Las tarjetas del radio (Radium) y del uranio hablan de los estudios de cada metal.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por muchos años la misma agua que pasa del límite, sobre todo de pozos que no se han analizado.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "15",
+      "unit": "pCi/L",
+      "note": "Picocuries por litro, la medida de la radiación en el agua. El uranio y el radón no cuentan.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "pCi/L",
+      "note": "Es una meta, no es obligatoria.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use 15 pCi/L como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para arreglar esto. Hervirla no quita los metales.",
+      "cost": "gratis",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Si su agua viene de un sistema público que pasó el límite, llame al sistema. Pregunte qué metal explica el número, y pida sus análisis más recientes de radio (Radium) y uranio.",
+      "cost": "gratis"
+    },
+    {
+      "step": "Si tiene un pozo, la EPA dice que analice los metales radiactivos cada tres años.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    },
+    {
+      "step": "Para tratar el agua en casa, la EPA dice que los sistemas de intercambio iónico y de ósmosis inversa funcionan bien con los metales radiactivos. Vuelva a analizar el agua después de instalarlo. El filtro usado puede juntar demasiada radiación para la basura normal, así que pregunte al instalador cómo desecharlo.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados más recientes de radiación alfa total y radio (Radium), y pregunte qué hacen si uno pasa del límite.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Página de la EPA con los laboratorios certificados de cada estado (en inglés)",
+      "why": "Escoja su estado para encontrar un laboratorio que analice radiación alfa total y radio (Radium) en su agua. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "Esta prueba es un primer vistazo. Un número por debajo del límite no quiere decir que no haya radio (Radium) o uranio, y uno por encima no dice qué metal hay. No podemos decirle su propio riesgo.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Spanish version. Have a native Spanish speaker review."
+}

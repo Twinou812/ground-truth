@@ -4,6 +4,7 @@ import type { ScienceCard as Card } from "@/lib/types";
 import { CertaintyBadge } from "./Certainty";
 import { useLang } from "./LangProvider";
 import { SourceLink, sourceHref } from "./SourceLink";
+import { InCard, Words } from "./Terms";
 
 // Words inside the limits' value and unit fields, for Spanish readers.
 const ES_WORDS: Record<string, string> = {
@@ -45,19 +46,22 @@ export function ScienceCardView({
   picker?: React.ReactNode;
 }) {
   const { t, lang, st } = useLang();
+  // The names of elements and chemicals get their short form here too, and a link to their card when it's another one.
+  const words = (x: string) => <Words lang={lang === "es" && english ? "en" : undefined}>{x}</Words>;
   const w = (x: string) => (lang === "es" ? (ES_WORDS[x] ?? x) : x);
   const H = `h${level ?? (compact ? 3 : 2)}` as "h2" | "h3" | "h4";
   const englishOnly = lang === "es" && english;
   // When only the English card exists, the card text is English but our own labels stay Spanish.
   const ui = englishOnly ? "es" : undefined;
   return (
+    <InCard.Provider value={card.id}>
     <article className="space-y-5 text-lg leading-relaxed" lang={englishOnly ? "en" : undefined}>
       {englishOnly && (
         <p lang="es" className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
           {t("card_english_only")}
         </p>
       )}
-      {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{card.name}</h1>}
+      {!compact && <h1 className="text-3xl sm:text-4xl font-bold">{words(card.name)}</h1>}
       {card.local_for && card.local_for !== st && (
         <p lang={ui} className="rounded-lg bg-amber-50 border-2 border-amber-700 px-4 py-2 text-lg">
           {t(card.pick ? "card_other_examples" : "card_other_steps", { from: stateName(card.local_for, lang) })}
@@ -65,11 +69,11 @@ export function ScienceCardView({
       )}
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_what")}</H>
-        <p>{card.what_it_is}</p>
+        <p>{words(card.what_it_is)}</p>
       </section>
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_where")}</H>
-        <p>{card.where_it_comes_from}</p>
+        <p>{words(card.where_it_comes_from)}</p>
       </section>
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_health")}</H>
@@ -79,8 +83,8 @@ export function ScienceCardView({
               <div lang={ui}>
                 <CertaintyBadge c={h.certainty} />
               </div>
-              <p className="mt-2">{h.statement}</p>
-              <p className="mt-1 text-stone-700">{t("card_who_studied", { who: h.who_studied })}</p>
+              <p className="mt-2">{words(h.statement)}</p>
+              <p className="mt-1 text-stone-700">{words(t("card_who_studied", { who: h.who_studied }))}</p>
               <p className="mt-1 text-stone-700">
                 {t("sources")}:{" "}
                 {h.sources.map((s, j) => (
@@ -96,7 +100,7 @@ export function ScienceCardView({
       </section>
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_risk")}</H>
-        <p>{card.most_at_risk}</p>
+        <p>{words(card.most_at_risk)}</p>
       </section>
       {card.limits.length > 0 && (
         <section>
@@ -104,8 +108,8 @@ export function ScienceCardView({
           <ul className="mt-2 space-y-2">
             {card.limits.map((l, i) => (
               <li key={i}>
-                <span className="font-semibold">{l.label}:</span> {lang === "es" && l.value === "none" && l.label.startsWith("Meta") ? "ninguna" : w(l.value)} {w(l.unit)}
-                {l.note ? <span className="text-stone-700">: {l.note}</span> : null}
+                <span className="font-semibold">{words(l.label)}:</span> {lang === "es" && l.value === "none" && l.label.startsWith("Meta") ? "ninguna" : w(l.value)} {w(l.unit)}
+                {l.note ? <span className="text-stone-700">: {words(l.note)}</span> : null}
               </li>
             ))}
           </ul>
@@ -117,7 +121,7 @@ export function ScienceCardView({
           <ol className="mt-2 space-y-3 list-decimal pl-6">
             {card.what_you_can_do.map((s, i) => (
               <li key={i}>
-                {s.step}{!urgent(s) && <span className="text-stone-700"> ({t("cost", { cost: s.cost })})</span>}
+                {words(s.step)}{!urgent(s) && <span className="text-stone-700"> ({words(t("cost", { cost: s.cost }))})</span>}
               </li>
             ))}
           </ol>
@@ -138,9 +142,9 @@ export function ScienceCardView({
                       <span className="sr-only"> {t("new_tab")}</span>
                     </a>
                   ) : (
-                    <span className="font-semibold">{c.name}</span>
+                    <span className="font-semibold">{words(c.name)}</span>
                   )}
-                  : {c.why}
+                  : {words(c.why)}
                 </li>
               );
             })}
@@ -149,9 +153,10 @@ export function ScienceCardView({
       )}
       <section className="rounded-xl bg-stone-100 p-4">
         <H lang={ui} className="text-xl font-bold">{t("card_honest")}</H>
-        <p>{card.honest_limits}</p>
+        <p>{words(card.honest_limits)}</p>
       </section>
       <p className="text-stone-700">{t("last_checked", { date: card.last_checked })}</p>
     </article>
+    </InCard.Provider>
   );
 }

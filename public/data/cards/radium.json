@@ -1,0 +1,99 @@
+{
+  "id": "radium",
+  "name": "Radium",
+  "category": "well",
+  "what_it_is": "Radium is a natural radioactive metal. It forms as uranium and thorium break down in rock and soil. It can dissolve in groundwater. It isn't the same as radon, a gas that forms when radium breaks down.",
+  "where_it_comes_from": "Small amounts of radium are in most rock and soil, and well water can have more. EPA's list of drinking water limits names the wearing away of natural deposits as its source.",
+  "health": [
+    {
+      "statement": "A lot of radium does cause cancer in people: of the bone, liver and breast. This was seen with high amounts.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR). It says EPA and a National Academy of Sciences committee call radium a known human carcinogen.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154"
+      ]
+    },
+    {
+      "statement": "Drinking water over the limit for many years can raise the risk of cancer. That is the reason for EPA's limit. We don't know how much the risk goes up for one person.",
+      "certainty": "moderate",
+      "who_studied": "EPA, which gives a higher risk of cancer as the reason for its limit and sets its health goal at zero.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Radium has also been tied to anemia, cataracts and broken teeth. The page we read doesn't say at what amounts.",
+      "certainty": "low",
+      "who_studied": "ATSDR, in its fact sheet on radium.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water high in radium for many years, above all from wells that haven't been tested.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "5",
+      "unit": "pCi/L",
+      "note": "MCL for radium-226 and radium-228 together, in picocuries per liter.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "pCi/L",
+      "note": "Goal (MCLG), not enforceable.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 5 pCi/L as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of radium. Boiling doesn't take metals out.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "If your water is from a public system that went over the limit, call the system. Ask for its newest radium test, and if it has added treatment or another source of water.",
+      "cost": "free"
+    },
+    {
+      "step": "If you have a well, EPA says to test for radioactive metals every three years. Ask for radium-226 and radium-228 by name.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    },
+    {
+      "step": "For treatment at home, EPA says ion exchange and reverse osmosis systems work well. Test again after it is installed. The used filter can collect too much radiation for ordinary trash, so ask the installer how to get rid of it.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/radtown/natural-radionuclides-private-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for the newest radium results, and what they are doing if one is over the limit.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "EPA's page of certified labs in each state",
+      "why": "Pick your state to find a lab that can test your water for radium. Ask the price and how to collect the sample.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "The clearest studies are of people who took in far more radium than is found in drinking water. We can't tell you your own risk. This card is about drinking water. It does not cover radon gas, mine waste or medical treatments.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Made 2026-12-30 from content/cards-TX, with that state's own parts taken out, so every state has the card. A state's own file still takes its place. HUMAN CHECK: a clinician or toxicologist should read the health section."
+}

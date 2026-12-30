@@ -1,1 +1,124 @@
-{"cards": [{"id": "arsenic", "name": "Arsenic", "category": "well", "what_it_is": "Arsenic is a natural element found in some rocks and soil. In water it has no color, smell or taste, so you need a lab test to know."}, {"id": "coliform-and-e-coli", "name": "Coliform bacteria and E. coli", "category": "well", "what_it_is": "Coliforms are a big family of bacteria. Most aren't harmful, but finding them in water means germs may be getting in. E. coli is a type of coliform that comes from human or animal poop, so finding it means the water is likely contaminated with waste."}, {"id": "data-centers", "name": "Data centers", "category": "industry", "what_it_is": "A data center is a large building full of computers that run websites, apps and AI. Big ones use as much electricity as a small city and need cooling all day and night."}, {"id": "extreme-heat", "name": "Extreme heat", "category": "climate", "what_it_is": "Extreme heat means days that are much hotter than normal for your area, often with high humidity and warm nights. When your body can't cool itself by sweating, you can get sick fast."}, {"id": "fine-particles-pm25", "name": "Fine particles in the air (PM2.5)", "category": "air", "what_it_is": "PM2.5 is tiny bits of dust, soot and smoke floating in the air. They are so small (about 30 times thinner than a hair) that they can go deep into your lungs and even into your blood."}, {"id": "flooding-and-mold", "name": "Flooding and mold", "category": "home", "what_it_is": "Flooding is water rising into places that are usually dry, from heavy rain, rivers or storms. After water gets into a home, mold (a fungus) can start growing on wet walls, floors and furniture, and the home can stay damp."}, {"id": "fluoride", "name": "Fluoride (naturally high, in wells)", "category": "well", "what_it_is": "Fluoride is a natural mineral found in many rocks and in most water at some level. A small amount helps protect teeth from cavities, but too much while a child's teeth are forming can mark them for life."}, {"id": "lead-paint-old-homes", "name": "Lead paint in older homes", "category": "home", "what_it_is": "Lead is a metal that was mixed into house paint until 1978. When that old paint peels, chips or gets rubbed, it makes dust that young children can swallow or breathe."}, {"id": "lead", "name": "Lead", "category": "water", "what_it_is": "Lead is a heavy metal. You can't see, smell or taste it in water, so the only way to know is a test."}, {"id": "nitrate", "name": "Nitrate", "category": "well", "what_it_is": "Nitrate is a form of nitrogen, a nutrient plants use. In water it has no color, taste or smell, so you need a test to know."}, {"id": "sulfate-and-sulfur-smell", "name": "Sulfate and sulfur (rotten egg) smell", "category": "well", "what_it_is": "Two related things. Hydrogen sulfide is a gas that makes water smell like rotten eggs. Sulfate is a natural mineral salt in the water that you can't smell, but at high levels it can taste salty or bitter."}, {"id": "superfund-sites", "name": "Superfund sites (EPA's most serious polluted land)", "category": "industry", "what_it_is": "A Superfund site is land, water or a building where hazardous waste was dumped or spilled and needs long-term cleanup. The worst ones go on EPA's National Priorities List (NPL). As of October 2026 there were 1,337 sites on the list."}, {"id": "toxic-release-facilities", "name": "Factories that report toxic chemical releases (TRI)", "category": "industry", "what_it_is": "The Toxics Release Inventory (TRI) is a public EPA list of how much of certain toxic chemicals some factories and plants say they released into the air, water or land each year. It covers over 800 chemicals and chemical groups."}]}
+{
+  "cards": [
+    {
+      "id": "arsenic",
+      "name": "Arsenic",
+      "category": "well",
+      "what_it_is": "Arsenic is a natural element found in some rocks and soil. In water it has no color, smell or taste, so you need a lab test to know."
+    },
+    {
+      "id": "coliform-and-e-coli",
+      "name": "Coliform bacteria and E. coli",
+      "category": "well",
+      "what_it_is": "Coliforms are a big family of bacteria. Most aren't harmful, but finding them in water means germs may be getting in. E. coli is a type of coliform that comes from human or animal poop, so finding it means the water is likely contaminated with waste."
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "category": "water",
+      "what_it_is": "Copper is a metal used in many water pipes. Everyone needs a little of it in food. Too much, usually from drinking water, can make you sick."
+    },
+    {
+      "id": "data-centers",
+      "name": "Data centers",
+      "category": "industry",
+      "what_it_is": "A data center is a large building full of computers that run websites, apps and AI. Big ones use as much electricity as a small city and need cooling all day and night."
+    },
+    {
+      "id": "extreme-heat",
+      "name": "Extreme heat",
+      "category": "climate",
+      "what_it_is": "Extreme heat means days that are much hotter than normal for your area, often with high humidity and warm nights. When your body can't cool itself by sweating, you can get sick fast."
+    },
+    {
+      "id": "fine-particles-pm25",
+      "name": "Fine particles in the air (PM2.5)",
+      "category": "air",
+      "what_it_is": "PM2.5 is tiny bits of dust, soot and smoke floating in the air. They are so small (about 30 times thinner than a hair) that they can go deep into your lungs and even into your blood."
+    },
+    {
+      "id": "flooding-and-mold",
+      "name": "Flooding and mold",
+      "category": "home",
+      "what_it_is": "Flooding is water rising into places that are usually dry, from heavy rain, rivers or storms. After water gets into a home, mold (a fungus) can start growing on wet walls, floors and furniture, and the home can stay damp."
+    },
+    {
+      "id": "fluoride",
+      "name": "Fluoride (naturally high, in wells)",
+      "category": "well",
+      "what_it_is": "Fluoride is a natural mineral found in many rocks and in most water at some level. A small amount helps protect teeth from cavities, but too much while a child's teeth are forming can mark them for life."
+    },
+    {
+      "id": "gross-alpha",
+      "name": "Gross alpha (a radiation test)",
+      "category": "well",
+      "what_it_is": "Gross alpha isn't one substance. It's a test that adds up one kind of radiation in the water, called alpha radiation. It comes from radium and other natural metals. Uranium and radon aren't counted in the federal limit."
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "category": "water",
+      "what_it_is": "Lead is a heavy metal. You can't see, smell or taste it in water, so the only way to know is a test."
+    },
+    {
+      "id": "lead-paint-old-homes",
+      "name": "Lead paint in older homes",
+      "category": "home",
+      "what_it_is": "Lead is a metal that was mixed into house paint until 1978. When that old paint peels, chips or gets rubbed, it makes dust that young children can swallow or breathe."
+    },
+    {
+      "id": "nitrate",
+      "name": "Nitrate",
+      "category": "well",
+      "what_it_is": "Nitrate is a form of nitrogen, a nutrient plants use. In water it has no color, taste or smell, so you need a test to know."
+    },
+    {
+      "id": "other-chemicals",
+      "name": "Other metals and chemicals in water",
+      "category": "water",
+      "what_it_is": "A report can name metals and chemicals that don't have a card of their own, like selenium, chromium or benzene. This card lists each one, with EPA's number for drinking water and EPA's reason for it."
+    },
+    {
+      "id": "pfas",
+      "name": "PFAS (\"forever chemicals\")",
+      "category": "water",
+      "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied."
+    },
+    {
+      "id": "radium",
+      "name": "Radium",
+      "category": "well",
+      "what_it_is": "Radium is a natural radioactive metal. It forms as uranium and thorium break down in rock and soil. It can dissolve in groundwater. It isn't the same as radon, a gas that forms when radium breaks down."
+    },
+    {
+      "id": "radon",
+      "name": "Radon (a gas inside homes)",
+      "category": "home",
+      "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it."
+    },
+    {
+      "id": "sulfate-and-sulfur-smell",
+      "name": "Sulfate and sulfur (rotten egg) smell",
+      "category": "well",
+      "what_it_is": "Two related things. Hydrogen sulfide is a gas that makes water smell like rotten eggs. Sulfate is a natural mineral salt in the water that you can't smell, but at high levels it can taste salty or bitter."
+    },
+    {
+      "id": "superfund-sites",
+      "name": "Superfund sites (EPA's most serious polluted land)",
+      "category": "industry",
+      "what_it_is": "A Superfund site is land, water or a building where hazardous waste was dumped or spilled and needs long-term cleanup. The worst ones go on EPA's National Priorities List (NPL). As of October 2026 there were 1,337 sites on the list."
+    },
+    {
+      "id": "toxic-release-facilities",
+      "name": "Factories that report toxic chemical releases (TRI)",
+      "category": "industry",
+      "what_it_is": "The Toxics Release Inventory (TRI) is a public EPA list of how much of certain toxic chemicals some factories and plants say they released into the air, water or land each year. It covers over 800 chemicals and chemical groups."
+    },
+    {
+      "id": "uranium",
+      "name": "Uranium",
+      "category": "well",
+      "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "id": "other-chemicals",
+  "name": "Other metals and chemicals in water",
+  "category": "water",
+  "what_it_is": "A report can name metals and chemicals that don't have a card of their own, like selenium, chromium or benzene. This card lists each one, with EPA's number for drinking water and EPA's reason for it.",
+  "where_it_comes_from": "It depends on the substance. Some come from rock, some from factories, mines, farms or old pipes, and some are put in the water to kill germs. The list below gives what EPA names for each one.",
+  "health": [
+    {
+      "statement": "Drinking water that is over a legal limit for many years may cause the harm named in the list below. It is about years, not one glass.",
+      "certainty": "moderate",
+      "who_studied": "EPA, which gives these effects as its reasons for each limit. We didn't grade the studies of each substance ourselves, and the proof is stronger for some than for others.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "A second group, like iron and zinc, has guidelines for taste, color and smell. EPA says these aren't a health threat at the guideline level.",
+      "certainty": "moderate",
+      "who_studied": "EPA's list of guidelines for nuisance chemicals. Water systems don't have to meet them by federal law.",
+      "sources": [
+        "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink the same water over a limit for years. EPA's list names infants and young children for chlorite and chlorine dioxide.",
+  "limits": [
+    {
+      "label": "Acrylamide, EPA legal limit (public water)",
+      "value": "treatment rule",
+      "unit": "",
+      "note": "EPA's reason: nervous system or blood problems and a higher risk of cancer. Where it comes from: it is added to water during treatment. Instead of a number, EPA limits how much a water system can use.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Antimony, EPA legal limit (public water)",
+      "value": "6",
+      "unit": "ppb",
+      "note": "EPA's reason: changes in blood cholesterol and blood sugar. Where it comes from: refineries, fire retardants, ceramics, electronics and solder.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Asbestos, EPA legal limit (public water)",
+      "value": "7",
+      "unit": "million fibers per liter",
+      "note": "EPA's reason: a higher risk of benign polyps in the intestine. Where it comes from: the decay of asbestos cement in water mains, and natural deposits.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Atrazine, EPA legal limit (public water)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "EPA's reason: problems with the heart and blood vessels or with having children. Where it comes from: a weed killer used on row crops.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Barium, EPA legal limit (public water)",
+      "value": "2,000",
+      "unit": "ppb",
+      "note": "EPA's reason: higher blood pressure. Where it comes from: drilling waste, metal refineries and natural deposits.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Benzene, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: anemia, fewer blood platelets and a higher risk of cancer. Where it comes from: factories, gas storage tanks and landfills.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Benzo(a)pyrene, EPA legal limit (public water)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "EPA's reason: trouble having children and a higher risk of cancer. Where it comes from: the lining of water tanks and water mains.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Beryllium, EPA legal limit (public water)",
+      "value": "4",
+      "unit": "ppb",
+      "note": "EPA's reason: damage to the intestine. Where it comes from: metal refineries, coal-burning factories, and electrical and aerospace plants.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Bromate, EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "EPA's reason: a higher risk of cancer. Where it comes from: it forms when water is disinfected.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cadmium, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: kidney damage. Where it comes from: corroded galvanized pipes, natural deposits, metal refineries, and old batteries and paint.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Carbon tetrachloride, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems and a higher risk of cancer. Where it comes from: chemical plants and other factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chloramines, EPA legal limit (public water)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "EPA's reason: irritated eyes or nose, stomach discomfort and anemia. Where it comes from: water systems add them to kill germs.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chlorine, EPA legal limit (public water)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "EPA's reason: irritated eyes or nose and stomach discomfort. Where it comes from: water systems add it to kill germs.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chlorine dioxide, EPA legal limit (public water)",
+      "value": "0.8",
+      "unit": "mg/L",
+      "note": "EPA's reason: anemia, and effects on the nervous system of infants and young children. Where it comes from: water systems add it to kill germs.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chlorite, EPA legal limit (public water)",
+      "value": "1",
+      "unit": "mg/L",
+      "note": "EPA's reason: anemia, and effects on the nervous system of infants and young children. Where it comes from: it forms when water is disinfected.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chlorobenzene, EPA legal limit (public water)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "EPA's reason: liver or kidney problems. Where it comes from: chemical and farm chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Chromium, EPA legal limit (public water)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "EPA's reason: allergic skin reactions. Where it comes from: steel and pulp mills, and natural deposits.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Cyanide, EPA legal limit (public water)",
+      "value": "200",
+      "unit": "ppb",
+      "note": "EPA's reason: nerve damage or thyroid problems. Where it comes from: steel, metal, plastic and fertilizer factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "2,4-D, EPA legal limit (public water)",
+      "value": "70",
+      "unit": "ppb",
+      "note": "EPA's reason: kidney, liver or adrenal gland problems. Where it comes from: a weed killer used on row crops.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Di(2-ethylhexyl) phthalate, EPA legal limit (public water)",
+      "value": "6",
+      "unit": "ppb",
+      "note": "EPA's reason: trouble having children, liver problems and a higher risk of cancer. Where it comes from: rubber and chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dibromo-3-chloropropane, EPA legal limit (public water)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "EPA's reason: trouble having children and a higher risk of cancer. Where it comes from: a chemical once used on farm soil.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "p-Dichlorobenzene, EPA legal limit (public water)",
+      "value": "75",
+      "unit": "ppb",
+      "note": "EPA's reason: anemia, changes in the blood, and damage to the liver, kidneys or spleen. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dichloroethane, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: a higher risk of cancer. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1-Dichloroethylene, EPA legal limit (public water)",
+      "value": "7",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "cis-1,2-Dichloroethylene, EPA legal limit (public water)",
+      "value": "70",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "trans-1,2-Dichloroethylene, EPA legal limit (public water)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Dichloromethane, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems and a higher risk of cancer. Where it comes from: drug and chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,2-Dichloropropane, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: a higher risk of cancer. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Endothall, EPA legal limit (public water)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "EPA's reason: stomach and intestine problems. Where it comes from: a weed killer.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Endrin, EPA legal limit (public water)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems. Where it comes from: a banned insect killer.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Epichlorohydrin, EPA legal limit (public water)",
+      "value": "treatment rule",
+      "unit": "",
+      "note": "EPA's reason: stomach problems over a long time and a higher risk of cancer. Where it comes from: chemical factories, and it can be left in some chemicals that treat water. Instead of a number, EPA limits how much a water system can use.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Ethylbenzene, EPA legal limit (public water)",
+      "value": "700",
+      "unit": "ppb",
+      "note": "EPA's reason: liver or kidney problems. Where it comes from: petroleum refineries.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Ethylene dibromide, EPA legal limit (public water)",
+      "value": "0.05",
+      "unit": "ppb",
+      "note": "EPA's reason: problems with the liver, stomach, kidneys or having children, and a higher risk of cancer. Where it comes from: petroleum refineries.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Gross beta, a radiation test, EPA legal limit (public water)",
+      "value": "4",
+      "unit": "millirems per year",
+      "note": "EPA's reason: a higher risk of cancer. Where it comes from: the decay of natural and man-made radioactive minerals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Heptachlor, EPA legal limit (public water)",
+      "value": "0.4",
+      "unit": "ppb",
+      "note": "EPA's reason: liver damage and a higher risk of cancer. Where it comes from: a banned termite killer.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Heptachlor epoxide, EPA legal limit (public water)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "EPA's reason: liver damage and a higher risk of cancer. Where it comes from: the breakdown of heptachlor.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lindane, EPA legal limit (public water)",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "EPA's reason: liver or kidney problems. Where it comes from: an insect killer used on cattle, lumber and gardens.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Mercury (inorganic), EPA legal limit (public water)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "EPA's reason: kidney damage. Where it comes from: natural deposits, refineries, factories, landfills and croplands. The mercury in fish is another kind, and the fish part of the report covers it.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Methoxychlor, EPA legal limit (public water)",
+      "value": "40",
+      "unit": "ppb",
+      "note": "EPA's reason: trouble having children. Where it comes from: an insect killer used on fruit, vegetables, alfalfa and livestock.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pentachlorophenol, EPA legal limit (public water)",
+      "value": "1",
+      "unit": "ppb",
+      "note": "EPA's reason: liver or kidney problems and a higher risk of cancer. Where it comes from: factories that preserve wood.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Polychlorinated biphenyls, EPA legal limit (public water)",
+      "value": "0.5",
+      "unit": "ppb",
+      "note": "EPA's reason: skin changes, thymus gland problems, a weaker immune system, trouble having children or nervous system problems, and a higher risk of cancer. Where it comes from: landfills and waste chemicals. This is the limit for water, not for fish.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Selenium, EPA legal limit (public water)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "EPA's reason: hair or nail loss, numb fingers or toes, and problems with blood flow. Where it comes from: petroleum refineries, natural deposits and mines.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Simazine, EPA legal limit (public water)",
+      "value": "4",
+      "unit": "ppb",
+      "note": "EPA's reason: problems with the blood. Where it comes from: a weed killer.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Styrene, EPA legal limit (public water)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "EPA's reason: liver, kidney or blood flow problems. Where it comes from: rubber and plastic factories, and landfills.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Tetrachloroethylene, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems and a higher risk of cancer. Where it comes from: factories and dry cleaners.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Thallium, EPA legal limit (public water)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "EPA's reason: hair loss, changes in the blood, and problems with the kidneys, intestine or liver. Where it comes from: ore processing, and electronics, glass and drug factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Toluene, EPA legal limit (public water)",
+      "value": "1,000",
+      "unit": "ppb",
+      "note": "EPA's reason: nervous system, kidney or liver problems. Where it comes from: petroleum factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Toxaphene, EPA legal limit (public water)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "EPA's reason: kidney, liver or thyroid problems and a higher risk of cancer. Where it comes from: an insect killer used on cotton and cattle.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "2,4,5-TP, EPA legal limit (public water)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems. Where it comes from: a banned weed killer.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1,1-Trichloroethane, EPA legal limit (public water)",
+      "value": "200",
+      "unit": "ppb",
+      "note": "EPA's reason: liver, nervous system or blood flow problems. Where it comes from: places that take grease off metal, and other factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "1,1,2-Trichloroethane, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: liver, kidney or immune system problems. Where it comes from: chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Trichloroethylene, EPA legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "EPA's reason: liver problems and a higher risk of cancer. Where it comes from: places that take grease off metal, and other factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Vinyl chloride, EPA legal limit (public water)",
+      "value": "2",
+      "unit": "ppb",
+      "note": "EPA's reason: a higher risk of cancer. Where it comes from: PVC pipes and plastic factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Xylenes, EPA legal limit (public water)",
+      "value": "10,000",
+      "unit": "ppb",
+      "note": "EPA's reason: nervous system damage. Where it comes from: petroleum and chemical factories.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Aluminum, EPA guideline (not a legal limit)",
+      "value": "50 to 200",
+      "unit": "ppb",
+      "note": "Above it, EPA lists colored water.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Chloride, EPA guideline (not a legal limit)",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Above it, EPA lists a salty taste.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Iron, EPA guideline (not a legal limit)",
+      "value": "300",
+      "unit": "ppb",
+      "note": "Above it, EPA lists a rusty color, grit, a metallic taste and reddish or orange stains.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Manganese, EPA guideline (not a legal limit)",
+      "value": "50",
+      "unit": "ppb",
+      "note": "Above it, EPA lists a black to brown color, black stains and a bitter metallic taste.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Silver, EPA guideline (not a legal limit)",
+      "value": "100",
+      "unit": "ppb",
+      "note": "Above it, EPA lists skin that changes color, and graying of the white part of the eye.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Zinc, EPA guideline (not a legal limit)",
+      "value": "5,000",
+      "unit": "ppb",
+      "note": "Above it, EPA lists a metallic taste.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+    },
+    {
+      "label": "Nickel, ammonia, thorium, cobalt, vanadium, molybdenum, bromine, phosphorus, perchlorate, chloromethane, bromomethane, chloroethane, 1,4-dioxane, 1,2,4-trimethylbenzene, hexanal, tetrahydrofuran, aldicarb sulfone and MTBE",
+      "value": "none",
+      "unit": "",
+      "note": "EPA's list of legal limits has no number of its own for these.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "If your water system went over a limit, call and ask for the newest result, and what it is doing about it.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "Don't count on boiling. It kills germs, but it doesn't take metals out.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "If you have a well, ask a certified lab which tests make sense near you.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "step": "Before you buy a filter, check that it is certified for the one substance you want to lower. No filter takes out everything.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for the newest the substance you want to know about results, and what they are doing if one is over the limit.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "EPA's page of certified labs in each state",
+      "why": "Pick your state to find a lab that can test your water for the substance you want to know about. Ask the price and how to collect the sample.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    }
+  ],
+  "honest_limits": "This is a short list, not a full card for each substance. A company's report of releasing a chemical doesn't mean it is in your water. Only a test of your water can tell you that.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Written 2026-12-30. Every number and reason is from EPA's two tables, read that day (mg/L turned into ppb: 0.001 mg/L is 1 ppb). The certainty labels are ours. HUMAN CHECK: a clinician or toxicologist should read it."
+}

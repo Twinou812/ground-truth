@@ -1,0 +1,100 @@
+{
+  "id": "copper",
+  "name": "Cobre",
+  "category": "water",
+  "what_it_is": "El cobre es un metal que se usa en muchas tuberías de agua. Todos necesitamos un poco en la comida. Demasiado, casi siempre por el agua potable, puede enfermarle.",
+  "where_it_comes_from": "El cobre en el agua de la llave viene sobre todo de las tuberías del edificio. La lista de la EPA da como origen la corrosión de la plomería de las casas y el desgaste de depósitos naturales. La agencia federal ATSDR dice que los niveles altos son más probables cuando la casa tiene tuberías de cobre y agua ácida, y en casas nuevas o recién remodeladas. Por eso dos casas de la misma calle pueden tener resultados distintos.",
+  "health": [
+    {
+      "statement": "Tomar mucho cobre puede causar vómito, náuseas, dolor de estómago y diarrea poco después.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR). La EPA también menciona molestias del estómago y los intestinos por pasar poco tiempo sobre su nivel de acción.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Recibir demasiado cobre todos los días por mucho tiempo puede dañar el hígado y los riñones.",
+      "certainty": "moderate",
+      "who_studied": "La ATSDR dice que puede llevar a una enfermedad grave. La EPA menciona daño al hígado o a los riñones por pasar mucho tiempo sobre su nivel de acción.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "No se sabe si el cobre causa cáncer.",
+      "certainty": "unknown",
+      "who_studied": "La ATSDR, que dice que el departamento de salud de EE. UU. y la EPA no han evaluado si el cobre causa cáncer.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con la enfermedad de Wilson, que hace que el cobre se acumule en el cuerpo. La EPA dice que deben preguntar a su médico si su agua pasa del nivel de acción. La ATSDR espera que los bebés y los niños tengan los mismos síntomas que los adultos.",
+  "limits": [
+    {
+      "label": "Nivel de acción de la EPA (agua pública)",
+      "value": "1.3",
+      "unit": "mg/L",
+      "note": "Si más del 10% de las pruebas de llaves de casas de un sistema lo pasan, el sistema debe tomar más medidas, como hacer el agua menos corrosiva. No es un límite para una sola casa. La meta de salud de la EPA también es 1.3.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use 1.3 mg/L como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Fíjese si el agua sabe a metal o amarga, o si se ve verde azulada. La ATSDR dice que puede ser señal de demasiado cobre.",
+      "cost": "gratis",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    },
+    {
+      "step": "Si el agua ha estado en las tuberías por horas, deje correr el agua fría antes de tomarla o cocinar con ella. La ATSDR dice que esto puede ayudar.",
+      "cost": "gratis",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    },
+    {
+      "step": "Haga analizar su propia llave. Un laboratorio puede analizar el cobre y si el agua es ácida, y también el plomo al mismo tiempo.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "step": "Si su agua tiene mucho cobre, pregunte a su médico o clínica antes de tomar un suplemento que lo contenga.",
+      "cost": "gratis",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados más recientes de cobre, y pregunte qué hacen si uno pasa del límite.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Página de la EPA con los laboratorios certificados de cada estado (en inglés)",
+      "why": "Escoja su estado para encontrar un laboratorio que analice cobre en su agua. Pregunte el precio y cómo tomar la muestra.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "Preguntas a la EPA sobre el agua potable (formulario en línea)",
+      "why": "Pregunte a la EPA sobre las reglas y las pruebas del agua potable. Su página del agua potable tiene un formulario, en inglés, y no da ningún teléfono. Deje un correo electrónico para recibir respuesta.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    },
+    {
+      "name": "ATSDR (agencia federal de sustancias tóxicas), por medio de CDC-INFO (800-232-4636)",
+      "why": "Preguntas de salud sobre el cobre.",
+      "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    }
+  ],
+  "honest_limits": "El número de cobre de un sistema de agua viene de un grupo pequeño de casas, así que no le dice nada de su propia llave. \"Plomo y cobre (requisitos)\" en una infracción trata de las pruebas, el tratamiento o los papeles que pide la norma. Por sí solo no quiere decir que se encontró cobre.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Spanish version. Have a native Spanish speaker review."
+}

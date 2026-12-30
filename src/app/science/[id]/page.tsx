@@ -16,5 +16,5 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   const { id } = await params;
   const card = getCard(id);
   if (!card) notFound();
-  return <CardPage en={card} es={getCardEs(id)} />;
+  return <CardPage en={card} es={getCardEs(id)} all={allCards().map((c) => c.id)} />;
 }

@@ -1256,7 +1256,7 @@ const es: Dict = {
   rad_intro: "Qué significan:",
   rad_uranium: "Uranio (Uranium): un metal radiactivo natural. El límite es de 30 partes por mil millones (ppb). La EPA lo fija por el daño a los riñones y un mayor riesgo de cáncer a lo largo de muchos años.",
   rad_radium: "Radio (Radium): un metal radiactivo que se forma cuando el uranio y el torio naturales se descomponen en la roca. El límite es de 5 picocuries por litro. La EPA lo fija por un mayor riesgo de cáncer a lo largo de muchos años.",
-  rad_alpha: "Radiación alfa total (Gross alpha): no es una sola sustancia. Es una prueba que suma un tipo de radiación en el agua, del radio y otros metales naturales. El límite es de 15 picocuries por litro. La EPA lo fija por un mayor riesgo de cáncer a lo largo de muchos años.",
+  rad_alpha: "Radiación alfa total (Gross alpha): no es una sola sustancia. Es una prueba que suma un tipo de radiación en el agua, del radio (Radium) y otros metales naturales. El límite es de 15 picocuries por litro. La EPA lo fija por un mayor riesgo de cáncer a lo largo de muchos años.",
   mines_soil: "Las pruebas publicadas de la tierra de una antigua mina cerca de aquí están abajo en \"Estudios hechos cerca de usted\".",
   radon_kit: "Vea si el estado tiene pruebas gratis ahora",
   sec_home_radon: "Radón y pintura con plomo en las casas",

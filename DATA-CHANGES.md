@@ -221,3 +221,14 @@ Changes made to the published data files after they were built by the pipeline.
 - EPA's big download (ECHO, SDWA_latest_downloads.zip) has no violation with rule code 500, 'Not Regulated' in EPA's national rules. EPA's Envirofacts database has them, marked health-based. pipeline/rule500.py adds them from there, read 2026-12-27: 3 since each state's first day and 1,685 older ones, at 514 systems in TX, LA, NM, OK, AK, AR and WV. None of the older ones is still open.
 - Left out: 29 that stand beside the same finding in EPA's file, like radium-228 beside radium-226 and -228 at AZ0408082.
 - The two databases agreed on 99.6% or more of each state's other health violations.
+
+## 2026-12-30 (a card and a link for every element and chemical a report names)
+
+### public/data/cards
+- New shared cards, in English and Spanish, so every state has them: copper, gross-alpha, other-chemicals (one list for the metals and chemicals with
+  no card of their own), and radium, uranium, PFAS and radon. The last four come from state cards, with that state's own parts taken out. A state's
+  own file still takes their place. Every number is from EPA's tables of drinking water limits, read 2026-12-30.
+- index.json lists them.
+
+### content
+- cards-AR/es/fluoride.json and studies.json: the metal radium is "radio (Radium)" in Spanish, so it isn't taken for a radio.

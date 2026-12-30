@@ -1,0 +1,100 @@
+{
+  "id": "copper",
+  "name": "Copper",
+  "category": "water",
+  "what_it_is": "Copper is a metal used in many water pipes. Everyone needs a little of it in food. Too much, usually from drinking water, can make you sick.",
+  "where_it_comes_from": "Copper in tap water mostly comes from the pipes in the building. EPA's list names corrosion of household plumbing and the wearing away of natural deposits. The federal agency ATSDR says high levels are more likely when a home has copper pipes and acidic water, and in homes that are new or were just remodeled. That is why two homes on the same street can have different results.",
+  "health": [
+    {
+      "statement": "Drinking a lot of copper can cause vomiting, nausea, stomach pain and diarrhea, soon after.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR). EPA also names stomach and gut distress from a short time over its action level.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Taking in too much copper every day over time can harm the liver and kidneys.",
+      "certainty": "moderate",
+      "who_studied": "ATSDR says it can lead to severe illness. EPA names liver or kidney damage from a long time over its action level.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "It isn't known whether copper causes cancer.",
+      "certainty": "unknown",
+      "who_studied": "ATSDR, which says that the U.S. health department and EPA have not evaluated whether copper causes cancer.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+      ]
+    }
+  ],
+  "most_at_risk": "People with Wilson's disease, which makes copper build up in the body. EPA says they should ask their own doctor if their water is over the action level. ATSDR expects babies and children to have the same symptoms as adults.",
+  "limits": [
+    {
+      "label": "EPA action level (public water)",
+      "value": "1.3",
+      "unit": "mg/L",
+      "note": "If more than 10% of a system's home tap tests are above it, the system must take more steps, like making the water less corrosive. It isn't a limit for one home. EPA's health goal is also 1.3.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 1.3 mg/L as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Watch for water that tastes metallic or bitter, or looks green-blue. ATSDR says that can be a sign of too much copper.",
+      "cost": "free",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    },
+    {
+      "step": "If water has sat in the pipes for hours, run the cold tap before you drink or cook with it. ATSDR says flushing can help.",
+      "cost": "free",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    },
+    {
+      "step": "Test your own tap. A lab can test for copper and for acidic water, and lead can be tested at the same time.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "step": "Ask your doctor or clinic before you take a supplement with copper in it if your water is high.",
+      "cost": "free",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for the newest copper results, and what they are doing if one is over the limit.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "EPA's page of certified labs in each state",
+      "why": "Pick your state to find a lab that can test your water for copper. Ask the price and how to collect the sample.",
+      "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+    },
+    {
+      "name": "EPA drinking water questions (online form)",
+      "why": "Ask EPA about drinking water rules and testing. Its drinking water page has a form and lists no phone number. Leave an email address to get an answer.",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/forms/contact-us-about-ground-water-and-drinking-water"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about copper.",
+      "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=205&toxid=37"
+    }
+  ],
+  "honest_limits": "A water system's copper number comes from a small group of homes, so it can't tell you about your own tap. \"Lead and copper (rule requirements)\" in a violation is about the system's testing, treatment or paperwork under the rule. By itself it doesn't mean that copper was found.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Written 2026-12-30 from two pages read that day: ATSDR ToxFAQs for copper and EPA's table of limits. The certainty labels are ours. HUMAN CHECK: a clinician should read the health section."
+}

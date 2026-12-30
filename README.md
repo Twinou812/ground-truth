@@ -31,7 +31,8 @@ npm run release  # refuses to build if any sample data is still in public/data
 ```
 
 Optional page check (needs jsdom, not installed by default, and the built
-site served on port 8765): `JSDOM_PATH=/path/to/jsdom node tests/smoke-town.cjs`. `tests/print-report.cjs` writes reports out as text.
+site served on port 8765): `JSDOM_PATH=/path/to/jsdom node tests/smoke-town.cjs`. `tests/smoke-links.cjs 8765` reads every
+section, with every fold and card open, and fails when a line names an element or chemical with no short form or no link to its card. `tests/print-report.cjs` writes reports out as text.
 
 The output is a static site in `out/`, ready for any plain web host.
 

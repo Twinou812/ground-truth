@@ -30,8 +30,10 @@ const texan = (x: unknown) => TEXAN.test(JSON.stringify(x));
 function ready(c: ScienceCard, from?: string, en: ScienceCard = c): ScienceCard {
   const copy = { ...c };
   delete copy.reviewer_notes;
-  if (!from && !texan({ ...en, reviewer_notes: "" })) return copy;
-  const pick = STATES.filter((s) => !from || existsSync(path.join(root, "content", `cards-${s}`, `${c.id}.json`)));
+  // Uranium's shared card names no state, and a few states have their own: the page still offers those to pick.
+  const own = STATES.some((s) => existsSync(path.join(root, "content", `cards-${s}`, `${c.id}.json`)));
+  if (!from && !own && !texan({ ...en, reviewer_notes: "" })) return copy;
+  const pick = STATES.filter((s) => (!from && texan({ ...en, reviewer_notes: "" })) || existsSync(path.join(root, "content", `cards-${s}`, `${c.id}.json`)));
   // Valley fever's card and a few more are about one state: nothing to pick, and the page says whose steps they are.
   if (from && pick.length === 1) return { ...copy, local_for: from };
   const general = {

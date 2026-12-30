@@ -1,14 +1,17 @@
 "use client";
 import { useEffect, useState } from "react";
 import { loadCard } from "@/lib/data";
+import { cardIn } from "@/lib/terms";
 import type { ScienceCard } from "@/lib/types";
 import { useLang } from "./LangProvider";
 import { ScienceCardView } from "./ScienceCard";
+import { InCard, Words } from "./Terms";
 
 /** "What the science says about X" — opens the card right here, no new page.
  * `level` is the heading level for the card's own parts (one below the section it sits in). */
-export function CardDisclosure({ id, level = 3 }: { id: string; level?: 3 | 4 }) {
+export function CardDisclosure({ id: asked, level = 3 }: { id: string; level?: 3 | 4 }) {
   const { t, lang, st } = useLang();
+  const id = cardIn(asked, st);
   const [open, setOpen] = useState(false);
   const [loaded, setLoaded] = useState<{ card: ScienceCard | null; english: boolean } | null>(null);
   useEffect(() => {
@@ -30,7 +33,7 @@ export function CardDisclosure({ id, level = 3 }: { id: string; level?: 3 | 4 })
       onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}
     >
       <summary className="min-h-12 cursor-pointer px-4 py-3 text-lg font-semibold text-emerald-900">
-        {t("learn_more")}: <span lang={english ? "en" : undefined}>{card.name}</span>
+        {t("learn_more")}: <span lang={english ? "en" : undefined}><InCard.Provider value={id}><Words lang={english ? "en" : undefined}>{card.name}</Words></InCard.Provider></span>
       </summary>
       <div className="px-4 pb-4">{open && <ScienceCardView card={card} compact english={loaded?.english} level={level} />}</div>
     </details>
