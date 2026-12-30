@@ -3,13 +3,14 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
 import { adviceLines, noticeAbove, yearlyAir } from "@/lib/headlines";
-import { cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, pickActions, wellRisky } from "@/lib/actions";
+import { type Action, cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, topActions, wellRisky } from "@/lib/actions";
+import { FISH_CARDS, fishState } from "@/lib/fish";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
-import type { OlderViolation, PartRating, WaterSystem } from "@/lib/types";
+import type { FilesDiffer, OlderViolation, PartRating, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
@@ -162,6 +163,23 @@ function VioName({ name, open = false }: { name: string; open?: boolean }) {
   const { lang } = useLang();
   const only = lang === "es" && !hasSpanish(name) ? "en" : undefined;
   return <span lang={only}><Words lang={only}>{violationStart(name, lang, open)}</Words></span>;
+}
+
+/** Where EPA's two public files say something different about a violation: one line for each, with what each file says and its date. */
+function DiffersLines({ list }: { list?: FilesDiffer[] }) {
+  const { t, lang } = useLang();
+  if (!list?.length) return null;
+  const link = (href: string, k: "differs_link" | "differs_link_2") => <a href={href} target="_blank" rel="noopener noreferrer" className="font-semibold underline">{t(k)}<span className="sr-only"> {t("new_tab")}</span></a>;
+  return (
+    <>
+      {list.map((d, i) => (
+        <p key={i} data-differs className="text-stone-700">
+          <VioName name={d.contaminant} />: {t(d.kind === "real" ? "differs_real" : d.says === "Unaddressed" ? "differs_unaddressed" : "differs_status", { when: d.end ? monthSpan(d.begin, d.end, lang) : "", from: monthYear(d.begin, lang), to: d.end ? fullDate(d.end, lang) ?? "" : "", says: d.says, pulled: fullDate(d.pulled, lang) ?? "", read: fullDate(d.read, lang) ?? "" })}
+        </p>
+      ))}
+      <p>{link("https://echo.epa.gov/tools/data-downloads/sdwa-download-summary", "differs_link")} · {link("https://www.epa.gov/DWdata/sdwis-federal-reporting-services-data-dictionary", "differs_link_2")}</p>
+    </>
+  );
 }
 
 /** What EPA's file still has open from before the five years a report lists. Never "over the limit today": open is about the file. */
@@ -447,6 +465,7 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
                 <div className="pb-2">
                   {since && <OlderOpenList list={olderOpen(x)} since={since} />}
                   <ViolationList lines={lines(x)} max={3} />
+                  <DiffersLines list={x.differs} />
                   {past(x)}
                 </div>
               </li>
@@ -542,7 +561,8 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
         .map((x, i) => (
           <p key={`n${i}`}>
             <Words>{x[lang]}</Words>
-            {x.url && (
+            {/* The section on fish ends with a link to the state's list, so a note from that list doesn't link to it too. */}
+            {x.url && !(section === "fish" && x.url === report.local?.fish_list?.url) && (
               <>
                 {" "}
                 <a href={x.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
@@ -576,7 +596,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
               <p className="font-semibold"><Words>{((report.place.kind === "zip" && w.title_zip) || w.title).replace("{mi}", n(g.miles))}</Words></p>
               <ul className="list-disc space-y-2 pl-6">
                 {g.near.map((x, i) => (
-                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}{x.n > 1 && t("sites_same", { n: x.n })}</li>
+                  <li key={i}>{w.item.replace("{name}", x.name ?? "").replace("{fish}", x.fish?.[lang] ?? "").replace("{miles}", x.miles < 0.05 ? (lang === "es" ? "menos de 0.1" : "less than 0.1") : x.miles.toFixed(1)).trim()}{x.n > 1 && t("sites_same", { n: x.n })}</li>
                 ))}
               </ul>
               {g.more > 0 && <p className="text-stone-700">{t("mines_more", { n: g.more })}</p>}
@@ -587,7 +607,7 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
           );
         })}
       {(report.local?.extra_cards ?? [])
-        .filter((c) => c.category === at)
+        .filter((c) => (FISH_CARDS.includes(c.id) ? section === "fish" : c.category === at))
         .map((c) => (
           <CardDisclosure key={c.id} id={c.id} />
         ))}
@@ -595,10 +615,21 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
   );
 }
 
+/** Fish nobody should eat, in one sentence that points to the card with the full advice, its date and its source. */
+function FishLine({ a }: { a: Action }) {
+  const { t, lang } = useLang();
+  return (
+    <>
+      <Words>{t("act_fish", { fish: a.params?.[`fish_${lang}`] ?? "", date: fullDate(a.params?.as_of, lang) ?? "" })}</Words>{" "}
+      <a href="#sec-fish" onClick={(e) => { e.preventDefault(); goTo("sec-fish"); }} className="font-semibold underline">{t("act_fish_more")}</a>
+    </>
+  );
+}
+
 export function ReportView({ report, onReset }: { report: Report; onReset: () => void }) {
   const { t, lang } = useLang();
   const heading = useRef<HTMLHeadingElement>(null);
-  const actions = pickActions(report);
+  const { box: actions, under: fishUnder } = topActions(report);
   // The window the violation counts cover: from the pipeline when it says, else 5 years before our copy.
   const wMeta = report.meta?.water as (Record<string, unknown> & { built?: string }) | undefined;
   const winStart =
@@ -711,6 +742,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     .filter(([, x]) => x?.rating && !rated(x));
   const secHome = t(hasCard("radon") ? "sec_home_radon" : "sec_home");
   const secClimate = t(fire ? "sec_climate_fire" : "sec_climate");
+  const fish = fishState(report);
+  const fishWords = { state: stateName(report.state, lang), date: fullDate(fish.list?.read, lang), mi: fish.list?.miles ?? 0 };
+  /** What the state's list says here, or that nobody read it. Beside waters named above it, what those leave out. */
+  const fishAfter = fish.found || (fish.some && fish.how === "unread");
+  const fishSays = fish.how === "failed" ? didntLoad : fishAfter
+    ? t(fish.how === "read" ? "fish_others" : "fish_rest_unread", fishWords)
+    : fish.how === "read" ? t(fish.list?.miles ? "fish_none_miles" : "fish_none", fishWords) : t("fish_unread", fishWords);
   const housingOk = !!report.hazards?.housing && housingShown(report.hazards.housing);
   const sum = {
     water: miss("water")
@@ -727,6 +765,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             n: Math.max(report.well.arsenic?.wells ?? 0, report.well.fluoride?.wells ?? 0, report.well.nitrate?.wells ?? 0, report.well.sulfate?.wells ?? 0, report.well.uranium?.wells ?? 0),
           })
         : t("sum_well_none"),
+    fish: t(fish.found ? "sum_fish_found" : fish.how === "failed" ? "layer_failed_short" : fish.how === "read" ? "sum_fish_none" : fish.some ? "sum_fish_some" : "sum_fish_unread", { date: fullDate(fish.list?.read, lang) }),
     nearby: miss("facilities")
       ? t("layer_failed_short")
       : nearby.filter((x) => x in nearbyCounts).map((x) => t(`sum_${x}`, { n: nearbyCounts[x] })).concat(nearbyMore).join(" · "),
@@ -743,6 +782,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const menu: NavItem[] = [
     { id: "sec-water", title: t("sec_water"), act: waterAct },
     { id: "sec-well", title: t("sec_well"), act: wellAct },
+    { id: "sec-fish", title: t("sec_fish"), act: fish.found },
     { id: "sec-nearby", title: secNearby, act: false },
     { id: "sec-home", title: secHome, act: false },
     { id: "sec-safe", title: t("sec_safe_water"), act: false },
@@ -853,7 +893,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             <ol className="list-decimal pl-6 space-y-3 text-lg leading-relaxed">
               {actions.map((a) => (
                 <li key={a.key}>
-                  <Words>{a.text
+                  {a.key === "act_fish" ? <FishLine a={a} /> : <Words>{a.text
                     ? a.text[lang]
                     : t(a.key, {
                         ...a.params,
@@ -861,7 +901,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         ...(a.params?.what ? { what: /_(violation|run|older)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
-                      })}</Words>
+                      })}</Words>}
                   {a.params?.what && plainWords(a.params.what) && ` ${t(`act_plain_${plainWords(a.params.what)}`)}`}
                 </li>
               ))}
@@ -871,6 +911,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           </>
         )}
       </section>
+
+      {/* The box is full of things about drinking water, so the line on fish stands right under it, in the open. */}
+      {fishUnder && <p id="fish-line" className="text-lg leading-relaxed"><FishLine a={fishUnder} /></p>}
 
       <SectionMenu items={menu} t={t} />
 
@@ -1086,6 +1129,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         </p>
                         <ViolationList lines={lines} max={6} />
                         <ViolationNotes lines={shownLines(lines, 6)} newest={report.newestQuarter} />
+                        <DiffersLines list={s.differs} />
                         {staff > 0 && s.violations_5y.length > 1 && (
                           <p>{t(staff === s.violations_5y.length ? "staff_all" : staff === 1 ? "staff_some_one" : "staff_some", { k: staff, n: s.violations_5y.length })}</p>
                         )}
@@ -1297,6 +1341,22 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
           {report.well && <SourceLine kind="worked" who="who_wells" layer="wells" report={report} pick={/twdb\.texas\.gov|waterquality|wqp/i} />}
           {report.arsenicModelP !== null && <SourceLine kind="model" who="who_usgs" layer="wells" report={report} pick={/usgs|doi\.org\/10\.5066/i} />}
         </div>
+      </Section>
+
+      <Section id="sec-fish" title={t("sec_fish")} tone={fish.found ? "act" : "plain"} flag={t("needs_look")} summary={sum.fish}>
+        {/* What the state says about the waters here comes first. Without any, the first line says if its list was read, so nobody takes silence for "no warning". */}
+        {!fishAfter && <div>{fishSays}</div>}
+        <StateParts report={report} section="fish" />
+        {fishAfter && <div>{fishSays}</div>}
+        {fish.list && (
+          <p>
+            <a href={fish.list.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+              {t(fish.how === "read" ? "fish_full" : "fish_look")}
+              {newTab}
+            </a>
+          </p>
+        )}
+        {(fish.found || fish.how === "read") && <p className="text-base text-stone-600">{t(fish.list?.miles ? "fish_match_miles" : "fish_match", { mi: fish.list?.miles ?? 0 })}</p>}
       </Section>
 
       <Section id="sec-nearby" title={secNearby} tone="plain" summary={sum.nearby}>

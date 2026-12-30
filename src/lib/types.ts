@@ -32,6 +32,10 @@ export interface Violation {
   status?: string | null;
 }
 
+/** One violation in both of EPA's files. status: the same number, first day and last day, but another status. real: one file has it resolved and the other open.
+ * says: the big download's word; letter: Envirofacts' code (K: known, its period has an end date; O: open, no end date). Both K and O mean not returned to compliance. */
+export interface FilesDiffer { kind: "status" | "real"; contaminant: string; begin: string; end: string | null; says: string; letter: string; read: string; pulled: string }
+
 /** One substance or rule, and every violation of it that began before the five years a report lists. */
 export interface OlderViolation {
   contaminant: string;
@@ -61,6 +65,8 @@ export interface WaterSystem {
   older?: { open?: OlderViolation[]; past?: OlderViolation[] };
   /** How many of all of these come from EPA's Envirofacts database, because its main download leaves them out (pipeline/rule500.py). */
   envirofacts?: number;
+  /** Violations that EPA's two public files say something different about (pipeline/rule500.py). The report states each one. */
+  differs?: FilesDiffer[];
   lead_copper?: {
     lead_90th_ppb: number | null;
     copper_90th_mgl: number | null;
@@ -275,13 +281,24 @@ export type StateWords = { en: Record<string, string>; es: Record<string, string
 /** Things in well water that the report can tell a person to ask the lab for by name (ask_... in i18n.ts). */
 export type WellAsk = "arsenic" | "uranium" | "fluoride";
 
+export interface Words2 { en: string; es: string }
+
+/** Fish nobody should eat, from one water. what: "any fish", "carp"; from: "the Beaver River", and in Spanish with its "de": "del río Beaver". zips: only there, where the note covers more. short: for a long list of kinds, what the line at the top says when it would run on. */
+export interface FishNone { what: Words2; from: Words2; zips?: string[]; short?: Words2 }
+
+/** The state's own list of fish advice. read: the day we read all of it for waters where nobody should eat a fish; without it, we haven't.
+ * miles: its waters are matched by distance, not by the ZIP code areas they touch. */
+export interface FishList { url: string; read?: string; miles?: number }
+
 export interface StateNote {
-  section: "water" | "well" | "nearby" | "home" | "safe" | "climate" | "air" | "moving";
+  section: "water" | "well" | "nearby" | "home" | "safe" | "climate" | "air" | "moving" | "fish";
   /** County names, as in the data. */
   counties?: string[];
   /** Everywhere but these counties. */
   not_counties?: string[];
   zips?: string[];
+  /** Do-not-eat fish advice in this note, for the short line at the top of the report (fish.ts). Never advice to eat less. as_of: the day we last saw it at the note's url. */
+  fish?: { as_of: string; none: FishNone[] };
   en: string;
   es: string;
   /** A page to read more, with its own words when they help. */
@@ -298,6 +315,8 @@ export interface StateLocal {
   /** boil, radon, pfas: the state's own pages. */
   links: Record<string, string>;
   notes: StateNote[];
+  /** The state's own list of fish advice. */
+  fish_list?: FishList;
   /** What a well test should also look for, by county, where the state's usual test leaves it out (act_well_also). */
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
@@ -329,13 +348,15 @@ export interface LocalSiteGroup {
   miles: number;
   /** A science card that explains them. */
   card?: string;
-  /** title can use {mi}; item can use {name} and {miles}. title_zip is for a ZIP code, where the ones inside its area are listed too. */
+  /** title can use {mi}; item can use {name}, {miles} and {fish}. title_zip is for a ZIP code, where the ones inside its area are listed too. */
   en: { title: string; title_zip?: string; item: string; note: string; source: string };
   es: { title: string; title_zip?: string; item: string; note: string; source: string };
   url?: string;
+  /** The day the state's list was read, for a group whose places have fish nobody should eat (fish.ts). */
+  fish_as_of?: string;
   /** r: how far the place reaches from its middle point, in miles. */
   /** zips: the ZIP code areas it reaches into. */
-  sites: { name?: string | null; lat: number; lon: number; r?: number; zips?: string[] }[];
+  sites: { name?: string | null; lat: number; lon: number; r?: number; zips?: string[]; /** Fish nobody should eat from it. */ fish?: Words2 }[];
 }
 
 /** part_one and part_many say which part of the ZIP code area the number is for. */

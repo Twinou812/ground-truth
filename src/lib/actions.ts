@@ -1,6 +1,7 @@
 // Picks the three most useful things a person can do, from the facts in a report.
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { firstThing } from "./headlines";
+import { fishLine } from "./fish";
 import { niceName } from "./names";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import { highShare } from "./ratings";
@@ -14,6 +15,7 @@ export interface Action {
   params?: Record<string, string>;
   card: string | null; // science card id, if we have one
   priority: number; // lower = more urgent
+  water?: true; // about drinking water, from a tap or a well: the line on fish never takes its place
 }
 
 const NRI_HIGH = ["very high", "relatively high"];
@@ -103,7 +105,7 @@ export function pickActions(r: Report): Action[] {
   if (r.local?.cards.includes("radon")) add({ key: "act_radon", card: "radon", priority: 8 });
 
   // What the state's own files say to do here, like Oklahoma's free yard tests for lead in Ottawa County.
-  r.notes?.forEach((x, i) => x.action && add({ key: `note_${i}`, text: x.action, card: null, priority: x.action.priority }));
+  r.notes?.forEach((x, i) => x.action && add({ key: `note_${i}`, text: x.action, card: null, priority: x.action.priority, ...(x.section === "water" || x.section === "well" ? { water: true as const } : {}) }));
 
   const housing = r.hazards?.housing;
   const pre80 = housingShown(housing) ? (housing?.built_before_1980 ?? null) : null;
@@ -126,6 +128,21 @@ export function pickActions(r: Report): Action[] {
   if (served.length > 0) add({ key: "act_ccr", card: null, priority: 9 });
 
   return out.sort((a, b) => a.priority - b.priority).slice(0, 3);
+}
+
+const ABOUT_WATER = /^act_(notice|outage|pfas|lead_water|germs|pipe_list|staff|water|well_test|default_well|ccr)/;
+
+/** The box at the top: what pickActions chose, with the line on fish nobody should eat right after whatever is about drinking water.
+ * It takes the place of other things only. When all three are about drinking water it stands under the box instead. */
+export function topActions(r: Report): { box: Action[]; under: Action | null } {
+  const box = pickActions(r);
+  const line = fishLine(r.fish ?? []);
+  if (!line) return { box, under: null };
+  const fish: Action = { key: "act_fish", params: { fish_en: line.text.en, fish_es: line.text.es, as_of: line.as_of }, card: null, priority: 0 };
+  const isWater = (a: Action) => !!a.water || ABOUT_WATER.test(a.key);
+  const water = box.filter(isWater);
+  if (water.length >= 3) return { box, under: fish };
+  return { box: [...water, fish, ...box.filter((a) => !isWater(a))].slice(0, 3), under: null };
 }
 
 function pickWellCard(w: NonNullable<Report["well"]>) {

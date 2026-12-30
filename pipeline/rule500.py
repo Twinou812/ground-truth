@@ -30,6 +30,12 @@ report shows either word: the app looks at whether a violation is open, and whet
 The big file's words for the same violations are the test. For each state this reads every other health violation of the same years from Envirofacts,
 too, and compares it with what the report lists. If fewer than 99 in 100 agree on system, first day, last day and status, it stops and writes
 nothing. Then one of the two sources is newer, or this reading is wrong.
+A violation with the same number, first day and last day in both sources counts as the same one even where the status differs (decided
+December 29, 2026, as long as the difference is stated). Each of those, and each real difference, goes into the log, pipeline/status-differences.json, and
+into "differs" of its system, so the report says it. `compare` writes the log for every state named and changes no data:
+  .venv/bin/python -I pipeline/rule500.py compare release/public/data NC [TX ...]
+EPA's dictionary (epa.gov, SDWIS federal reporting services data dictionary, read December 29, 2026) says K and O are both "still in noncompliance", so
+"Addressed" in one and K in the other don't contradict each other: K only means the period has an end date.
 
 The date it was read is kept with the rows and in the files (meta.rule500). A second run changes nothing. Run older.py again only on fresh files: it
 would not know these rows, and stops.
@@ -49,7 +55,7 @@ KEEP = ("pwsid", "violation_id", "violation_code", "violation_category_code", "c
 AGREE = 0.99
 # Names for codes. 4109 is "Gross Alpha Particle Activity" in EPA's list of codes for this data (exchangenetwork.net, SDWA schema 2, "List Validations By
 # Element"), read December 27, 2026. The others are that list's names in plain spelling. PFOA, PFOS and 1,4-dioxane aren't in it: EPA's rows show what they are.
-NAMES = {"4109": PLAIN["4000"], "3000": PLAIN["3100"], "0100": "Turbidity", "1017": "Chloride", "1028": "Iron", "1030": "Lead", "1032": "Manganese", "1095": "Zinc", "1905": "Color", "1920": "Odor",
+NAMES = {"4109": PLAIN["4000"], "3000": PLAIN["3100"], "0100": "Turbidity", "1017": "Chloride", "1028": "Iron", "1030": "Lead", "1032": "Manganese", "1095": "Zinc", "1905": "Color", "1920": "Odor", "1930": "Total dissolved solids (TDS)",
          "2049": "1,4-Dioxane", "2210": "Chloromethane", "2214": "Bromomethane", "2216": "Chloroethane", "2251": "MTBE (a gasoline additive)", "2418": "1,2,4-Trimethylbenzene",
          "2650": "Dichloroethylene, total", "2805": "PFOS (a forever chemical)", "2806": "PFOA (a forever chemical)", "2997": "o-Xylene", "4002": "Gross alpha, incl. radon & U", "4100": "Gross beta particle activity"}
 SAME = {"4020": PLAIN["4010"], "4030": PLAIN["4010"], "4002": PLAIN["4000"]}      # codes for a part of what EPA's own limit counts together
@@ -142,16 +148,72 @@ def big_file(path, wanted):
     return cname, mark, collections.Counter((k[0][:2], h) for k, h in seen.items())
 
 
-def agree(st, rows, listed):
-    """The reading check: the other health violations of the same years, in both sources. (share of the report's found in Envirofacts, share the other way)"""
+def big_rows(path, wanted):
+    """What the big file says of each wanted (system, violation number): first day, last day, status, contaminant code, violation code."""
+    iso = lambda d: f"{d[6:]}-{d[:2]}-{d[3:5]}" if d else None
+    out = {}
+    with zipfile.ZipFile(path) as z:
+        rd = csv.reader(io.TextIOWrapper(z.open("SDWA_VIOLATIONS_ENFORCEMENT.csv"), encoding="latin-1", newline=""))
+        ix = {c: i for i, c in enumerate(next(rd))}
+        p, v, *rest = (ix[c] for c in ("PWSID", "VIOLATION_ID", "NON_COMPL_PER_BEGIN_DATE", "NON_COMPL_PER_END_DATE", "VIOLATION_STATUS", "CONTAMINANT_CODE", "VIOLATION_CODE"))
+        for r in rd:
+            if (r[p], r[v]) in wanted:
+                b, e, st, con, code = (r[i] for i in rest)
+                out[r[p], r[v]] = (iso(b), iso(e), st, con, code)
+    return out
+
+
+def agree(st, rows, listed, big, cname):
+    """The reading check: the other health violations of the same years, in both sources.
+    (share of the report's found in Envirofacts, share the other way, the violations the two say something different about)"""
+    word = lambda s: "Open" if s in older.OPEN else s
     a = collections.Counter((r["pwsid"], *read(r)) for r in rows if r["rule_code"] != "500" and r["pwsid"] in listed)
-    b = collections.Counter((p, v["begin"], v["end"], "Open" if v["status"] in older.OPEN else v["status"]) for p, vs in listed.items() if p.startswith(st) for v in vs)
-    both = sum((a & b).values())
-    print(f"{st}: the reading check: the report lists {sum(b.values()):,} other health violations, Envirofacts {sum(a.values()):,}. The same system, days and status: {both:,}. Open: {sum(n for k, n in b.items() if k[2] == 'open'):,} and {sum(n for k, n in a.items() if k[2] == 'open'):,}")
+    b = collections.Counter((p, v["begin"], v["end"], word(v["status"])) for p, vs in listed.items() if p.startswith(st) for v in vs if v["rule"] != RULE)
+    exact = sum((a & b).values())
+    left_a, left_b, differs = a - b, b - a, []
+    for r in rows:
+        ka = (r["pwsid"], *read(r))
+        x = big.get((r["pwsid"], str(r["violation_id"])))
+        if r["rule_code"] == "500" or not x or not left_a[ka]:
+            continue
+        b1, e1, s1, con, code = x
+        kb = (r["pwsid"], b1, "open" if s1 in older.OPEN else e1, word(s1))
+        if not left_b[kb]:
+            continue
+        n = older.name(con, code, cname)
+        if not any(v["contaminant"] == n and v["begin"] == b1 for v in listed[r["pwsid"]]):
+            sys.exit(f"{r['pwsid']}: the report has no {n} from {b1}")
+        left_a[ka] -= 1; left_b[kb] -= 1
+        e2 = str(r["compl_per_end_date"])[:10] if r.get("compl_per_end_date") else None
+        differs.append({"pwsid": r["pwsid"], "violation_id": str(r["violation_id"]), "contaminant": n, "begin": b1, "end": e1, "says": s1, "letter": r["compliance_status_code"], "their_begin": ka[1], "their_end": e2,
+                        "kind": "status" if (b1, e1) == (ka[1], e2) else "real"})
+    same = sum(d["kind"] == "status" for d in differs)
+    both = exact + same
+    print(f"{st}: the reading check: the report lists {sum(b.values()):,} other health violations, Envirofacts {sum(a.values()):,}. The same system, days and status: {exact:,}. The same number and days, but another status: {same:,}. Open: {sum(n for k, n in b.items() if k[2] == 'open'):,} and {sum(n for k, n in a.items() if k[2] == 'open'):,}")
     for what, left in (("only in the report", b - a), ("only in Envirofacts", a - b)):
         if left:
             print(f"  {what}: {sum(left.values()):,}, like {[' '.join(map(str, k)) for k in list(left)[:5]]}")
-    return both / max(1, sum(b.values())), both / max(1, sum(a.values()))
+    for d in differs:
+        print(f"  {'another status only' if d['kind'] == 'status' else 'REALLY DIFFERENT'}: {d['pwsid']} {d['violation_id']} {d['contaminant']}: the big file {d['begin']} to {d['end']} {d['says']}, Envirofacts {d['their_begin']} to {d['their_end']} {d['letter']}")
+    return both / max(1, sum(b.values())), both / max(1, sum(a.values())), differs
+
+
+def check(data, st, path, pulled):
+    """The reading check for one state, from its newest download. Its line in the log is written again each time."""
+    own = max(RAW.glob(f"20*/all-{st}.json"), default=None)
+    if not own:
+        return None
+    got = json.loads(own.read_text(encoding="utf-8"))
+    rows = json.loads((data / st / "water-systems.json").read_text(encoding="utf-8"))["rows"]
+    with zipfile.ZipFile(path) as z:
+        cname = {r["VALUE_CODE"]: r["VALUE_DESCRIPTION"] for r in csv.DictReader(io.TextIOWrapper(z.open("SDWA_REF_CODE_VALUES.csv"), encoding="latin-1", newline="")) if r["VALUE_TYPE"] == "CONTAMINANT_CODE"}
+    x, y, differs = agree(st, got["rows"], {r["pwsid"]: r["violations_5y"] for r in rows}, big_rows(path, {(r["pwsid"], str(r["violation_id"])) for r in got["rows"]}), cname)
+    log = data.parent.parent / "pipeline/status-differences.json"
+    j = json.loads(log.read_text(encoding="utf-8")) if log.exists() else {}
+    j[st] = {"envirofacts_read": got["read"], "big_file_pulled": str(pulled), "agree": round(min(x, y), 4), "differs": differs}
+    log.parent.mkdir(parents=True, exist_ok=True)
+    log.write_text(json.dumps(dict(sorted(j.items())), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return x, y, differs, got["read"]
 
 
 def main(argv):
@@ -159,6 +221,12 @@ def main(argv):
     argv = [a for a in argv if a != "--write"]
     if argv[:1] == ["fetch"] and len(argv) > 2:
         return fetch(Path(argv[1]).resolve(), [s.upper() for s in argv[2:]])
+    if argv[:1] == ["compare"] and len(argv) > 2:
+        path, pulled = older.newest_zip()
+        for st in argv[2:]:
+            r = check(Path(argv[1]).resolve(), st, path, pulled)
+            print(f"{st}: {min(r[:2]):.2%}\n" if r else f"{st}: no download to compare with\n")
+        return
     if len(argv) < 2:
         sys.exit(__doc__)
     data, states = Path(argv[0]).resolve(), [s.upper() for s in argv[1:]]
@@ -191,12 +259,14 @@ def main(argv):
                 stop.append(f"{st}/{f}: run pipeline/older.py first"); continue
             if f == "water-systems.json":
                 first = dt.date.fromisoformat(meta["window_start"])
-                own = days[-1] / f"all-{st}.json"
-                if not own.exists():
-                    stop.append(f"{st}: no {own.name} in {days[-1].name}: run fetch for it"); continue
-                x, y = agree(st, json.loads(own.read_text(encoding="utf-8"))["rows"], {r["pwsid"]: r["violations_5y"] for r in rows})
+                if not (days[-1] / f"all-{st}.json").exists():
+                    stop.append(f"{st}: no all-{st}.json in {days[-1].name}: run fetch for it"); continue
+                x, y, differs, seen = check(data, st, path, pulled)
                 if min(x, y) < AGREE:
                     stop.append(f"{st}: the two sources agree on {x:.1%} and {y:.1%} only"); continue
+                by = {r["pwsid"]: r for r in rows}
+                for d in differs:
+                    by[d["pwsid"]].setdefault("differs", []).append({k: d[k] for k in ("kind", "contaminant", "begin", "end", "says", "letter")} | {"read": seen, "pulled": str(pulled)})
             first = first_day(data, st)
             mine = {r["pwsid"]: r for r in rows if r["pwsid"] in ours}
             pool = older.read_epa(path, set(mine)) if mine else {}

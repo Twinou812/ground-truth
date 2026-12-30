@@ -4,6 +4,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 const { offered, names, zip3, except } = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8"));
 const problems = [];
+/** Violations that EPA's two public files say something different about, for each state (written by pipeline/rule500.py). The report has to state each one. */
+const differences = JSON.parse(readFileSync("pipeline/status-differences.json", "utf8"));
 /** What every state's report is made of. */
 const CORE = ["zcta.json", "zcta-shapes.json", "counties.json", "towns.json", "water-systems.json", "zcta-water.json", "water-boundaries.json", "wells-grid.json", "facilities.json", "zcta-hazards.json", "water-limits.json", "pfas.json", "flood-claims.json"];
 const notes = [];
@@ -116,6 +118,11 @@ for (const r of read("water-systems.json")?.rows ?? []) {
 for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "systems"]]) {
   const j = read(f);
   if (!j) continue;
+  if (f === "water-systems.json") for (const d of differences[st]?.differs ?? []) {
+    const said = j.rows.find((r) => r.pwsid === d.pwsid)?.differs?.some((x) => x.kind === d.kind && x.contaminant === d.contaminant && x.begin === d.begin && x.says === d.says && x.letter === d.letter);
+    if (!said) problems.push(`${st}/${f}: ${d.pwsid} ${d.contaminant}: EPA's two files differ on it (pipeline/status-differences.json), and its record doesn't say so`);
+    if (said && d.kind === "status" && !(["Addressed", "Unaddressed"].includes(d.says) && d.letter === "K")) problems.push(`${st}/${f}: ${d.pwsid}: the report's line on EPA's two files is written for Addressed or Unaddressed and K, not for ${d.says} and ${d.letter}`);
+  }
   if (!j.meta?.rule500) problems.push(`${st}/${f}: the violations that EPA's download leaves out aren't in: run pipeline/rule500.py release/public/data ${st} --write, after older.py`);
   if (!j.meta?.older) problems.push(`${st}/${f}: no older violations: run pipeline/older.py release/public/data ${st}`);
   const odd = (j[rows] ?? []).filter((r) => [...(r.older?.open ?? []), ...(r.older?.past ?? [])].some((v) => typeof v.contaminant !== "string" || !(v.n > 0) || (v.from && !/^(19[789]|20)\d+-\d\d-\d\d$/.test(v.from))));
@@ -193,11 +200,12 @@ const nowhere = (read("water-systems.json")?.rows ?? []).filter((r) => r.populat
 if (nowhere.length) notes.push(`${st}: ${nowhere.length} systems have no ZIP code and no county, so every report in the state names them (${nowhere.slice(0, 5).map((r) => r.pwsid).join(", ")})`);
 if (nowhere.length > 25) problems.push(`${st}/water-systems.json: ${nowhere.length} systems with no ZIP code and no county is too many to name on every report`);
 // The state's own places and numbers.
-const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving"];
+const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving", "fish"];
 for (const g of read("local-sites.json")?.groups ?? []) {
   if (!g.key || !SECTIONS.includes(g.section) || !(g.miles > 0)) problems.push(`${st}/local-sites.json: ${g.key ?? "a group"} needs a key, a section and miles`);
   for (const l of ["en", "es"]) for (const k of ["title", "item", "note", "source"]) if (!g[l]?.[k]) problems.push(`${st}/local-sites.json: ${g.key} has no ${l} ${k}`);
   if (!g.sites?.length || g.sites.some((x) => !Number.isFinite(x?.lat) || !Number.isFinite(x?.lon))) problems.push(`${st}/local-sites.json: ${g.key} has no places, or one without a location`);
+  if (g.sites?.some((x) => x.fish) && !(/^\d{4}-\d\d-\d\d$/.test(g.fish_as_of ?? "") && g.url && g.sites.every((x) => !x.fish || (x.name && x.fish.en && x.fish.es)))) problems.push(`${st}/local-sites.json: ${g.key} has fish nobody should eat, so it needs the day it was read, a link, and each water's name and fish in both languages`);
 }
 for (const f of read("local-facts.json")?.facts ?? []) {
   if (!f.key || !SECTIONS.includes(f.section)) problems.push(`${st}/local-facts.json: ${f.key ?? "a fact"} needs a key and a section`);

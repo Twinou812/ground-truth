@@ -141,6 +141,14 @@ def swap_file(name_, fn):
     def go():
         older_run(); p = day / name_; go.keep = (p, p.read_text()); j = json.loads(go.keep[1]); fn(j); p.write_text(json.dumps(j))
     return go
+def another_status(j):      # K where the big file says Resolved, the same number and days: the same violation, and the report says the status differs
+    for r in j["rows"][:6]:
+        if r["compliance_status_code"] == "R":
+            r["compliance_status_code"] = "K"
+files(); go = swap_file("all-NY.json", another_status); go(); code, out = run(data, "NY", "--write"); go.keep[0].write_text(go.keep[1])
+d = [(r["pwsid"], q["kind"], q["says"], q["letter"]) for r in json.loads((data / "NY/water-systems.json").read_text())["rows"] for q in r.get("differs", [])]
+log = json.loads((work / "release/pipeline/status-differences.json").read_text())["NY"]
+expect(not code and d == [(f"NY00000{i:02}", "status", "Resolved", "K") for i in (0, 2, 4)] and log["agree"] >= x.AGREE and len(log["differs"]) == 3, f"another status only counts as the same, goes in the log and in the system's own record ({d})")
 def newer(j):
     for r in j["rows"][:6]:
         r["compl_per_end_date"] = "2026-09-30 00:00:00"

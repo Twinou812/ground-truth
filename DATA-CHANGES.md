@@ -173,6 +173,15 @@ Changes made to the published data files after they were built by the pipeline.
 - FEMA's ratings are the middle rating of a ZIP code's people, not the rating of most of its land (pipeline-us/risk_by_people.py): 215 ratings in 129 ZIP areas differ from the ones by land.
 - 73,819 wells the state lists as not plugged, 3,787 orphan wells (USGS), 6,635 old coal mine problem areas, 1,436 coal sites the state took over, 81 coal waste ponds and 5,550 stream sections on the 2024 list of impaired waters, from lists read on December 25, 2026.
 
+## 2026-12-29: fish nobody should eat, in a section of its own
+- "Fish you catch" stands after the sections on drinking water. It names the waters where the state tells everyone to eat no fish, or none of a kind, and one short line in the green box points to it. "Eat less often" limits, and advice for some people only, are not matched to ZIP codes: the section says they exist and links to the state's list.
+- Read on December 29, 2026: the lists of Texas (15 waters), Louisiana (5), Arkansas (15), Oklahoma (10) and Arizona. Which ZIP code areas each water touches was worked out from USGS maps of rivers and lakes, and from Louisiana's own map of its advisories. A river counts with 400 meters or more in the area or within 100 meters of it, a lake with 2 hectares.
+- New Mexico, Alaska and West Virginia: their lists could not be opened, so the report says they haven't been checked (`fish_list` in content/states/XX/state.json).
+- Arizona, public/data/AZ/local-sites.json: both fish lists moved to the new section, and the list of fish nobody should eat names the fish. The point of Tonto Creek near Roosevelt Lake went to the "eat less" list: the state sets a limit on carp there, and its do-not-eat advice is for smallmouth bass farther up the creek.
+
+## 2026-12-29: where EPA's two files give a violation another status
+- For four violations EPA's big download says "Unaddressed" and EPA's Envirofacts says "Known", with the same number and dates. Both mean that it isn't resolved. The record of each system now says so: AZ0413069, AZ0415220 and AZ0415373 (nitrate) and NM3505226 (nitrate and nitrite). `differs` in water-systems.json has them, from pipeline/status-differences.json. No count changed.
+
 ## 2026-12-29: one place name in Spanish
 - 86028 (Petrified Forest National Park, Arizona): the place that the park's system (AZ0401704) is listed by has its article in Spanish, so the report says "al Parque Nacional del Bosque Petrificado" (pipeline-us/places/AZ.csv). No figure changed.
 

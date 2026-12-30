@@ -22,8 +22,14 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
 - `well_ask`: counties where a well test should also look for `arsenic`, `uranium` or `fluoride`, for a state whose usual test leaves them out. Its `act_well_test` line then has `{also}` where that sentence goes. What nearby tests point to is added by itself.
 - `own_place_only`: numbers of water systems that serve one place only, like a base or a park's headquarters. A place that no system is matched to lists its county's, but never these.
-- `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving), `en`, `es`, and if
+- `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving, fish), `en`, `es`, and if
   they are only for some places, `counties` or `zips`, or `not_counties` for everywhere else. `url` adds a link, `link` its words.
+  Everything on eating what you catch stands in section `fish`. `fish` on such a note also puts one short line in the green box: only advice to everyone to eat no fish at all from a water,
+  or none of a named kind, never "eat less often" and never advice for some people only. `as_of` is the day we last saw it at the note's `url`; each entry in
+  `none` has `what`, `from` (in Spanish with its "de"), `zips` where the note itself covers more, and `short` for a long list of kinds. A group in
+  local-sites.json does the same with `fish_as_of` and a `fish` on each place. See src/lib/fish.ts.
+- `fish_list`: every state has one. `url` is its own fish advice. `read` is the day we read all of it for waters where nobody should eat a fish: leave it out until
+  then, and the report says we haven't checked. `miles` when its waters are matched by distance and not by the ZIP code areas they touch.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.
 
 ## words.json: write at least these for a new state

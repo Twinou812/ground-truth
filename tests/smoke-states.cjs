@@ -156,5 +156,54 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     console.log("errors:", errs.slice(0, 5).join("\n") || "none");
     if (process.env.SHOW === z + lang) console.log(t);
   }
+  // 8. "Fish you catch": what the state says nobody should eat, a list we read with nothing here, and a list we haven't read. One section, after the ones on drinking water, closed like the rest.
+  const FISH = [
+    ["75211", "found", /Do you fish in Mountain Creek Lake\?.*common carp, freshwater drum or smallmouth buffalo/, /¿Pesca en Mountain Creek Lake\?/],
+    ["71765", "found", /Do you fish in the Felsenthal Wildlife Refuge\?.*pickerel/, /¿Pesca en el refugio de vida silvestre Felsenthal\?/],
+    ["70802", "found", /Do you fish in Capitol Lake in Baton Rouge\?/, /¿Pesca en Capitol Lake, en Baton Rouge\?/],
+    ["74728", "found", /Do you fish in Broken Bow Lake\?/, /¿Pesca en Broken Bow Lake\?/],
+    ["86301", "found", /Watson Lake, [\d.]+ miles away: don't eat largemouth bass/, /Watson Lake, a [\d.]+ millas: no coma lobina negra/],
+    ["78701", "read", /We read Texas's fish advice on December 29, 2026\. We found no water.*doesn't mean every fish here is safe/, /Leímos los consejos de Texas sobre el pescado el 29 de diciembre de 2026.*no quiere decir que todo el pescado de aquí sea seguro/],
+    ["87102", "unread", /We haven't checked New Mexico's fish advice/, /No hemos revisado los consejos de Nuevo México sobre el pescado/],
+    ["99501", "unread", /We haven't checked Alaska's fish advice/, /No hemos revisado los consejos de Alaska sobre el pescado/],
+    ["25301", "unread", /We haven't checked West Virginia's fish advice/, /No hemos revisado los consejos de Virginia Occidental sobre el pescado/],
+  ];
+  for (const [z, kind, en, es] of FISH) for (const lang of ["en", "es"]) {
+    ({ w, d, errs } = await open());
+    if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
+    const box = d.getElementById("zip");
+    Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, z);
+    box.dispatchEvent(new w.Event("input", { bubbles: true }));
+    await wait(100);
+    d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+    const main = [...d.querySelectorAll("#gt-report section > details[data-section]")], ids = main.map((x) => x.closest("section").id || x.id || x.parentElement.id);
+    const sec = d.getElementById("sec-fish"), own = sec?.textContent.replace(/\s+/g, " ") ?? "", nb = d.getElementById("sec-nearby");
+    const all = d.getElementById("gt-report").textContent.replace(/\s+/g, " ");
+    // Each line of advice, and each fish card, is on the page once.
+    const lines = (sec ? [...sec.querySelectorAll("p, li")] : []).map((x) => x.textContent.replace(/\s+/g, " ").trim()).filter((x) => x.length > 60);
+    const twice = lines.filter((x) => all.split(x).length > 2);
+    const top = [...d.querySelectorAll("section.on-green li, #fish-line")].filter((x) => x.querySelector('a[href="#sec-fish"]'));
+    const mark = (lang === "es" ? /Vale la pena revisar esto/ : /Worth a closer look/).test(sec?.querySelector("summary")?.textContent ?? "");
+    const none = lang === "es" ? /No encontramos ningún lago/ : /We found no water/, unread = lang === "es" ? /No hemos revisado/ : /We haven't checked/;
+    console.log(`fish in ${z} (${lang}, ${kind}) -> its words:`, (lang === "es" ? es : en).test(own), "| right after the well section:", ids.indexOf("sec-fish") > 0 && ids[ids.indexOf("sec-fish") - 1] === "sec-well", "| every section closed:", main.length > 5 && main.every((x) => !x.open),
+      "| same header as the next section:", !!sec && !!nb && sec.querySelector("h2")?.className === nb.querySelector("h2")?.className, "| marked only with advice:", mark === (kind === "found"), "| one line at the top only with advice:", top.length === (kind === "found" ? 1 : 0),
+      "| none said only when read:", none.test(own) === (kind === "read"), "| not checked said only then:", unread.test(own) === (kind === "unread"), "| link to the state's list:", !!sec?.querySelector('a[href^="https://"]'), "| its link once:", !!sec && [...sec.querySelectorAll('a[href^="https://"]')].filter((x) => /Read the state's|Leer l/.test(x.textContent)).length === 0, "| nothing twice:", twice.length === 0, twice[0] ?? "", "| no raw words:", !/\{\w+\}/.test(own));
+    console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+    if (process.env.SHOW === z + lang) console.log(own);
+  }
+  // 9. A violation that EPA's two public files give another status: its system's record says what each file says.
+  for (const [z, lang] of [["85325", "en"], ["85346", "es"], ["86322", "en"], ["87508", "en"], ["87508", "es"]]) {
+    ({ w, d, errs } = await open());
+    if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
+    const box = d.getElementById("zip");
+    Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, "value").set.call(box, z);
+    box.dispatchEvent(new w.Event("input", { bubbles: true }));
+    await wait(100);
+    d.querySelector("form").dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true })); await wait(2500);
+    const said = [...d.querySelectorAll("[data-differs]")].map((x) => x.textContent.replace(/\s+/g, " "));
+    console.log(`EPA's two files in ${z} (${lang}) -> said once:`, said.length === 1, "| what each one says:", (lang === "es" ? /"Unaddressed" \(sin atender\).*"Known" \(conocida\)/ : /"Unaddressed": it isn't resolved.*"Known"/).test(said[0] ?? ""), "| no raw words:", !/\{\w+\}/.test(said.join(" ")));
+    console.log("errors:", errs.slice(0, 5).join("\n") || "none");
+    if (process.env.SHOW === z + lang) console.log(said.join("\n"));
+  }
   process.exit(0);
 })();

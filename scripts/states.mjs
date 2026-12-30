@@ -74,7 +74,7 @@ fills.get("act_well_test").add("also");
 /** Words a state can add that no other state has. */
 const ONLY = new Set(["air_radiation", "well_hauled", "pfas_state", "pfas_state_link", "who_ldh", "water_grade", "water_grade_score", "water_grade_note"]);
 const LAYERS = { fires: "fires.json", oilgas: "oil-gas.json", lands: "lands.json", grades: "water-grades.json", sites: "local-sites.json", facts: "local-facts.json", oilgas_points: "oil-gas-points.json", land_shapes: "lands-shapes.json", neighbors: "neighbors.json" };
-const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving"];
+const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving", "fish"];
 const both = (o, where) => {
   for (const l of ["en", "es"]) if (!o?.[l]) throw new Error(`${where}: needs both en and es`);
 };
@@ -166,11 +166,23 @@ for (const d of offered) {
     both(n, `${where}/state.json note ${i + 1}`);
     if (!SECTIONS.includes(n.section)) throw new Error(`${where}/state.json note ${i + 1}: section must be one of ${SECTIONS.join(", ")}`);
     if (n.url && !/^https:\/\//.test(n.url)) throw new Error(`${where}/state.json note ${i + 1}: link must start with https://`);
+    if (n.fish && n.section !== "fish") throw new Error(`${where}/state.json note ${i + 1}: a note with do-not-eat fish advice stands in section fish`);
+    if (n.fish) {
+      if (!n.url || !/^\d{4}-\d\d-\d\d$/.test(n.fish.as_of ?? "") || !n.fish.none?.length) throw new Error(`${where}/state.json note ${i + 1}: its fish advice needs the day we last saw it, the note's link and at least one water`);
+      for (const x of n.fish.none) {
+        both(x.what ?? {}, `${where}/state.json note ${i + 1} fish, which`);
+        both(x.from ?? {}, `${where}/state.json note ${i + 1} fish, where`);
+        if (x.short) both(x.short, `${where}/state.json note ${i + 1} fish, in short`);
+        if (x.zips && !(x.zips.length && (n.counties || x.zips.every((z) => n.zips?.includes(z))))) throw new Error(`${where}/state.json note ${i + 1}: its fish advice names a ZIP code the note isn't shown for`);
+      }
+    }
     if (n.action) {
       both(n.action, `${where}/state.json note ${i + 1} action`);
       if (typeof n.action.priority !== "number") throw new Error(`${where}/state.json note ${i + 1}: its action needs a priority`);
     }
   }
+  // Every report says if the state's fish list was read, so silence is never taken for "no warning".
+  if (!/^https:\/\//.test(s.fish_list?.url ?? "") || (s.fish_list.read !== undefined && !/^\d{4}-\d\d-\d\d$/.test(s.fish_list.read)) || (s.fish_list.miles !== undefined && !(s.fish_list.miles > 0))) throw new Error(`${where}/state.json: fish_list needs the url of the state's fish advice, and read (the day) only when all of it was read`);
   if (s.county_miles !== undefined && !(s.county_miles > 0)) throw new Error(`${where}/state.json: county_miles is a number of miles`);
   if (s.own_place_only !== undefined && !(s.own_place_only.length && s.own_place_only.every((p) => /^[A-Z0-9]{9}$/.test(p)))) throw new Error(`${where}/state.json: own_place_only is a list of water system numbers`);
   for (const w of s.well_ask ?? []) if (!w.counties?.length || !w.for?.length || w.for.some((x) => !known.has(`ask_${x}`))) throw new Error(`${where}/state.json: well_ask needs counties and what to ask for`);
@@ -185,7 +197,7 @@ for (const d of offered) {
   const far = farInZip(d);
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], fish_list: s.fish_list, ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

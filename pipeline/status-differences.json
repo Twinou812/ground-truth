@@ -1,0 +1,100 @@
+{
+ "AK": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "AR": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "AZ": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "AZ0413069",
+    "violation_id": "6734",
+    "contaminant": "Nitrate",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   },
+   {
+    "pwsid": "AZ0415220",
+    "violation_id": "1",
+    "contaminant": "Nitrate",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   },
+   {
+    "pwsid": "AZ0415373",
+    "violation_id": "4",
+    "contaminant": "Nitrate",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
+ },
+ "LA": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "NM": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "NM3505226",
+    "violation_id": "124249",
+    "contaminant": "Nitrate + nitrite",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
+ },
+ "OK": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "TX": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "WV": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ }
+}

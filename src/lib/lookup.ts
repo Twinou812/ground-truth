@@ -1,5 +1,6 @@
 // Turns a ZIP code or a map pin into the facts for a report. Runs only in the
 // visitor's browser: the ZIP and the pin never leave their device.
+import { fishHere, type FishHere } from "./fish";
 import { featureContains } from "./inside";
 import { newestQuarterEnd } from "./violations";
 import { needsLook } from "./actions";
@@ -124,7 +125,9 @@ export interface Report {
   /** What the state's own report says about this place, by section. */
   notes: StateNote[];
   /** Places on the state's own maps that are close by. */
-  sites: (Omit<LocalSiteGroup, "sites"> & { near: { name?: string | null; miles: number; /** How many of that name are at that distance. */ n: number }[]; more: number })[];
+  sites: (Omit<LocalSiteGroup, "sites"> & { near: { name?: string | null; miles: number; /** How many of that name are at that distance. */ n: number; fish?: { en: string; es: string } }[]; more: number })[];
+  /** Fish the state says nobody should eat, from the waters here. */
+  fish: FishHere[];
   /** Numbers from the state's own records for this ZIP code area. */
   /** What the state's own list has open on a water system (a boil water notice, a limit it is over), by its number. */
   notices: Record<string, SystemNotice>;
@@ -134,7 +137,7 @@ export interface Report {
 }
 
 /** A system the report only names, with its violations so they can be read there too. */
-export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "older" | "envirofacts" | "state">;
+export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "older" | "envirofacts" | "differs" | "state">;
 
 /** The Census Bureau has areas two or more nations share, named for all of them ("Miami Tribe of Oklahoma and Peoria Tribe
  * of Indians of Oklahoma"). Beside each nation's own area, that says every name twice. Here every nation is named once: an
@@ -229,7 +232,7 @@ function toShow(water: Report["water"], look: (s: WaterSystem) => boolean) {
   return water.filter((w) => fits(w) || look(w.system));
 }
 
-const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, older, envirofacts, state }) => ({ pwsid, name, violations_5y, ...(older ? { older } : {}), ...(envirofacts ? { envirofacts } : {}), ...(state ? { state } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
+const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, older, envirofacts, differs, state }) => ({ pwsid, name, violations_5y, ...(older ? { older } : {}), ...(envirofacts ? { envirofacts } : {}), ...(differs ? { differs } : {}), ...(state ? { state } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
 
 /** Systems that serve people and are in no ZIP area's list, where they could be: this county's, by their number (Texas and
  * Louisiana) or by the county in EPA's record, or on Navajo Nation land when EPA gives none. `nowhere` has the ones no record
@@ -520,12 +523,12 @@ export function buildReport(
   );
   const sites = (bundle.sites ?? []).flatMap(({ sites: all, ...g }) => {
     const near = all
-      .map((x) => ({ name: x.name, miles: Math.max(0, milesBetween(place.lat, place.lon, x.lat, x.lon) - (x.r ?? 0)), inZip: place.kind === "zip" && !!x.zips?.includes(zip) }))
+      .map((x) => ({ name: x.name, ...(x.fish ? { fish: x.fish } : {}), miles: Math.max(0, milesBetween(place.lat, place.lon, x.lat, x.lon) - (x.r ?? 0)), inZip: place.kind === "zip" && !!x.zips?.includes(zip) }))
       .filter((x) => x.inZip || x.miles <= g.miles)
       .sort((a, b) => a.miles - b.miles)
-      .map(({ name, miles }) => ({ name, miles }));
+      .map(({ inZip: _, ...x }) => x);
     // Two with one name at one distance would read as a line printed twice, so they're one line that says how many.
-    const lines: { name?: string | null; miles: number; n: number }[] = [];
+    const lines: Report["sites"][number]["near"] = [];
     for (const x of near) {
       const same = lines.find((l) => (l.name ?? "") === (x.name ?? "") && l.miles.toFixed(1) === x.miles.toFixed(1));
       if (same) same.n++;
@@ -541,6 +544,7 @@ export function buildReport(
     local: bundle.local ?? null,
     notes,
     sites,
+    fish: fishHere(notes, bundle.sites, zip, (lat, lon) => milesBetween(place.lat, place.lon, lat, lon)),
     notices,
     facts,
     mines,

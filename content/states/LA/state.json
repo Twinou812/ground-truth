@@ -14,6 +14,94 @@
     "es": "a los ingenieros de agua del Departamento de Salud de Luisiana"
   },
   "community_intro": false,
+  "notes": [
+    {
+      "section": "fish",
+      "zips": ["70601", "70663", "70665", "70669"],
+      "en": "Do you fish in Bayou d'Inde or the Calcasieu Ship Channel? The state says not to eat catfish from there. The reasons are PCBs, dioxins and furans, chemicals that last for decades and build up in fish. On the ship channel, this is between markers 31 and 33. The state also says not to eat the fat of crabs from there, to eat no more than two meals a month of other fish, and not to swim. The advice dates from 2016. It is on the state's list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Bayou d'Inde o el canal Calcasieu (Calcasieu Ship Channel)? El estado dice que no se coma bagre (catfish) de ahí. Las razones son los PCB, las dioxinas y los furanos, químicos que duran décadas y se acumulan en los peces. En el canal, es entre los marcadores 31 y 33. El estado también dice que no se coma la grasa de las jaibas de ahí, que no se coman más de dos comidas al mes de otros peces, y que no se nade. El consejo es de 2016. Está en la lista del estado, que leímos el 29 de diciembre de 2026.",
+      "url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories",
+      "link": { "en": "Read the state's fishing and swimming advisories", "es": "Leer los avisos de pesca y de natación del estado (en inglés)" },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": { "en": "catfish", "es": "bagre (catfish)" },
+            "from": { "en": "Bayou d'Inde or the Calcasieu Ship Channel between markers 31 and 33", "es": "de Bayou d'Inde ni del canal Calcasieu entre los marcadores 31 y 33" }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": ["71203", "71220", "71229", "71280"],
+      "en": "Do you fish in Wham Brake? The state says not to eat any fish from there. The reason is dioxins, chemicals that last for decades and build up in fish. The advice dates from 2001. It is on the state's list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Wham Brake? El estado dice que no se coma ningún pescado de ahí. La razón son las dioxinas, químicos que duran décadas y se acumulan en los peces. El consejo es de 2001. Está en la lista del estado, que leímos el 29 de diciembre de 2026.",
+      "url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories",
+      "link": { "en": "Read the state's fishing and swimming advisories", "es": "Leer los avisos de pesca y de natación del estado (en inglés)" },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": { "en": "any fish", "es": "ningún pescado" },
+            "from": { "en": "Wham Brake", "es": "de Wham Brake" }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": ["70802"],
+      "en": "Do you fish in Capitol Lake in Baton Rouge? The state says not to eat any fish from there. The reason is PCBs, oily chemicals that last for decades and build up in fish. It is on the state's list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Capitol Lake, en Baton Rouge? El estado dice que no se coma ningún pescado de ahí. La razón son los PCB, químicos aceitosos que duran décadas y se acumulan en los peces. Está en la lista del estado, que leímos el 29 de diciembre de 2026.",
+      "url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories",
+      "link": { "en": "Read the state's fishing and swimming advisories", "es": "Leer los avisos de pesca y de natación del estado (en inglés)" },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": { "en": "any fish", "es": "ningún pescado" },
+            "from": { "en": "Capitol Lake in Baton Rouge", "es": "de Capitol Lake" }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": ["70807"],
+      "en": "Do you fish in Devil's Swamp, Devil's Swamp Lake or Bayou Baton Rouge? The state says not to eat any fish or crawfish from there. The reasons are mercury and PCBs, which build up in fish. The advice dates from 2015. It is on the state's list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Devil's Swamp, Devil's Swamp Lake o Bayou Baton Rouge? El estado dice que no se coma ningún pescado ni cangrejo de río (crawfish) de ahí. Las razones son el mercurio y los PCB, que se acumulan en los peces. El consejo es de 2015. Está en la lista del estado, que leímos el 29 de diciembre de 2026.",
+      "url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories",
+      "link": { "en": "Read the state's fishing and swimming advisories", "es": "Leer los avisos de pesca y de natación del estado (en inglés)" },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": { "en": "any fish or crawfish", "es": "ningún pescado ni cangrejo de río (crawfish)" },
+            "from": { "en": "Devil's Swamp, Devil's Swamp Lake or Bayou Baton Rouge", "es": "de Devil's Swamp, Devil's Swamp Lake ni Bayou Baton Rouge" }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": ["70091", "70357", "70358", "70548", "70631", "70632", "70643"],
+      "en": "Do you fish in the Gulf off Louisiana? The state says not to eat king mackerel over 39 inches long from there. The reason is mercury, a metal that builds up in fish and harms babies and young children most. Women who could get pregnant and young children should eat no king mackerel at all. The advice dates from 2006. It is on the state's list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el Golfo frente a Luisiana? El estado dice que no se coma king mackerel (carite lucio) de más de 39 pulgadas de ahí. La razón es el mercurio, un metal que se acumula en los peces y que daña más a los bebés y a los niños pequeños. Las mujeres que podrían quedar embarazadas y los niños pequeños no deben comer nada de king mackerel. El consejo es de 2006. Está en la lista del estado, que leímos el 29 de diciembre de 2026.",
+      "url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories",
+      "link": { "en": "Read the state's fishing and swimming advisories", "es": "Leer los avisos de pesca y de natación del estado (en inglés)" },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": { "en": "king mackerel over 39 inches long", "es": "king mackerel (carite lucio) de más de 39 pulgadas" },
+            "from": { "en": "the Gulf off Louisiana", "es": "del Golfo frente a Luisiana" }
+          }
+        ]
+      }
+    }
+  ],
+  "fish_list": {"url": "https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories", "read": "2026-12-29"},
   "must_have": {
     "tribal": [
       "061800001"
