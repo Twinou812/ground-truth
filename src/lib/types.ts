@@ -84,6 +84,8 @@ export interface WaterSystem {
     /** The newest isn't over 15, but the advice about lead stays because of `other`. */
     keep?: boolean;
   };
+  /** Over a federal limit for one of these in EPA's newest records (pipeline/limits.py). */
+  over?: OverLimit[];
   has_fluoride_issue?: boolean;
   has_arsenic_issue?: boolean;
   has_nitrate_issue?: boolean;
@@ -100,6 +102,15 @@ export interface WaterSystem {
   } | null;
   /** Only on a system from across a state line (neighbors.json): the state it is in. */
   state?: string;
+}
+
+export interface OverLimit {
+  what: "nitrate" | "arsenic" | "uranium" | "radium";
+  /** The highest number in EPA's file for those months: mg/L, ppb, ppb, pCi/L. */
+  v?: number;
+  begin: string;
+  /** Null while EPA's file has it open. */
+  end: string | null;
 }
 
 /** A water system that told TCEQ it is limiting water use or had an outage. */

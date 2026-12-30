@@ -86,7 +86,7 @@ async function real() {
       const fish = top.box.filter((a) => a.key === "act_fish").length + (top.under ? 1 : 0);
       assert.equal(fish, r.fish.length ? 1 : 0, z.zcta);
       assert.ok(top.box.length <= 3, z.zcta);
-      const isWater = (a: { key: string; water?: true }) => a.water || /^act_(notice|outage|pfas|lead_water|germs|pipe_list|staff|water|well_test|default_well|ccr)/.test(a.key);
+      const isWater = (a: { key: string; water?: true }) => a.water || /^act_(notice|limit|outage|pfas|lead_water|germs|pipe_list|staff|water|well_test|default_well|ccr)/.test(a.key);
       assert.deepEqual(top.box.filter(isWater).map((a) => a.key), before.filter(isWater).map((a) => a.key), z.zcta);
       const s = fishState(r), k = s.found ? "advice" : s.how === "read" ? "read, none here" : s.how;
       cases[k] = (cases[k] ?? 0) + 1;

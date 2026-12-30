@@ -6,7 +6,8 @@ import { adviceLines, noticeAbove, yearlyAir } from "@/lib/headlines";
 import { type Action, cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, topActions, wellRisky } from "@/lib/actions";
 import { FISH_CARDS, fishState } from "@/lib/fish";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
-import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
+import { hasWords, joinList, orList, pct, type Lang } from "@/lib/i18n";
+import { ADVICE_URL, boxedFor, limitGroups, type LimitItem, READ } from "@/lib/limits";
 import { leadKept, leadMore, leadOther, leadResult } from "@/lib/lead";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
@@ -499,11 +500,13 @@ type SectionName = Report["notes"][number]["section"];
 function AdviceBox({ report }: { report: Report }) {
   const { t, lang } = useLang();
   const list = adviceLines(report);
-  return list.length === 0 ? null : (
+  const limits = limitGroups(report);
+  const single = list.length + new Set(limits.flatMap((g) => g.items.map((x) => x.pwsid))).size === 1;
+  return list.length + limits.length === 0 ? null : (
     <div data-term-block data-advice className="space-y-3 rounded-xl border-2 border-stone-300 p-4">
-      <h3 className="text-xl font-bold">{t(list.length === 1 ? "advice_title_one" : "advice_title")}</h3>
-      <p>{t(list.length === 1 ? "advice_who_one" : "advice_who")}</p>
-      <ul className="space-y-4">
+      <h3 className="text-xl font-bold">{t(single ? "advice_title_one" : "advice_title")}</h3>
+      {list.length > 0 && <p>{t(list.length === 1 ? "advice_who_one" : "advice_who")}</p>}
+      {list.length > 0 && <ul className="space-y-4">
         {list.map((f) => (
           <li key={f.key} className="space-y-1">
             <p>
@@ -512,9 +515,47 @@ function AdviceBox({ report }: { report: Report }) {
             <Credit words={f[lang].source} url={f.url} />
           </li>
         ))}
-      </ul>
+      </ul>}
+      {limits.length > 0 && <Limits report={report} groups={limits} />}
     </div>
   );
+}
+/** Over a federal limit in EPA's newest records: what to do, once for each of the four, over the systems it is for. */
+function Limits({ report, groups }: { report: Report; groups: ReturnType<typeof limitGroups> }) {
+  const { t, lang } = useLang();
+  const all = groups.flatMap((g) => g.items);
+  const office = stateInfo(report.state).waterOffice;
+  const made = (report.meta?.water as { over?: { epa_file_made?: string } } | undefined)?.over?.epa_file_made;
+  const tel = (n: string) => <a href={`tel:${n}`} className="font-semibold underline whitespace-nowrap">{showPhone(n)}</a>;
+  const row = (what: string, x: LimitItem) => (
+    <li key={x.pwsid} data-limit={x.pwsid}>
+      <strong>{x.name}</strong>: {x.v !== undefined && `${t("limit_found", { v: x.v.toLocaleString(lang === "es" ? "es-US" : "en-US"), unit: t(`limit_unit_${what}`) })}, `}
+      {x.end ? monthSpan(x.begin, x.end, lang) : t("limit_open", { date: monthYear(x.begin, lang) })}.
+      {x.phone && <> {t("limit_call")} {tel(x.phone)}.</>}
+      {x.far && <> {t("limit_far")}</>}
+    </li>
+  );
+  return (
+    <>
+      <p>{t(new Set(all.map((x) => x.pwsid)).size === 1 ? "limit_who_one" : "limit_who")}</p>
+      {groups.map((g) => (
+        <div key={g.what} data-limit-group={g.what} className="space-y-2">
+          <p><strong><Words>{t(`limit_head_${g.what}`)}</Words></strong></p>
+          <ul className="list-disc space-y-1 pl-6">{g.items.map((x) => row(g.what, x))}</ul>
+          <p><Words>{t(`limit_do_${g.what}`)}</Words></p>
+          <Credit words={t(`limit_from_${g.what}`, { date: fullDate(READ, lang) })} url={ADVICE_URL[g.what]} />
+        </div>
+      ))}
+      {office && all.some((x) => !x.phone) && <p>{t("limit_office", { office: office[lang] })} {tel(office.phone)}.</p>}
+      <Credit words={t("limit_source", { date: fullDate(made ?? "", lang) })} url="https://echo.epa.gov/tools/data-downloads" />
+    </>
+  );
+}
+/** The short line in a system's record that sends the reader to that box. */
+function LimitAbove({ report, pwsid }: { report: Report; pwsid: string }) {
+  const { t, lang } = useLang();
+  const what = boxedFor(report, pwsid);
+  return what.length === 0 ? null : <p><strong><Words>{t("limit_box_above", { what: joinList(lang, what.map((x) => t(`limit_el_${x}`))) })}</Words></strong></p>;
 }
 /** What the state's list has open on one system, inside its record. In full only when the box above the list doesn't have it, so nobody reads the same notice three times. */
 function Notice({ report, pwsid, name }: { report: Report; pwsid: string; /** Where the line doesn't stand under the system's name. */ name?: string }) {
@@ -691,12 +732,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     }
     if (leadAbove(s)) return s.lead_copper ? (leadKept(s.lead_copper, leadActionLevel()) && leadOther(s.lead_copper, leadActionLevel(), t, lang)) || leadResult(s.lead_copper, t, lang) : t("lead_above", { level: leadActionLevel() });
     if (s.history?.serious_violator) return t("hist_serious");
+    // Its newest months on record are older than the state's newest quarter, as with radium, whose records come in later.
+    if (s.over?.length) return t("limit_flag", { what: joinList(lang, s.over.map((x) => t(`limit_el_${x.what}`))), date: monthYear(s.over[0].end ?? s.over[0].begin, lang) });
     if (limit) return t("limit_use", { date: monthYear(limit.reported, lang), stage: limit.stage ?? limit.priority ?? "" });
     const old = olderOpen(s)[0];
     if (old && !pfasOver(report.pfas[s.pwsid])) return `${violationStart(old.contaminant, lang, true)}: ${t(old.from ? "older_open_flag" : "older_open_flag_undated", { date: monthYear(old.from, lang) })}.`;
     return t("flag_pfas");
   };
-  const waterAct = report.water.some((w) => flaggedSystem(w.system));
+  const waterAct = report.water.some((w) => flaggedSystem(w.system)) || limitGroups(report).length > 0;
   const waterLookup = stateInfo(report.state).waterLookup;
   const links = report.local?.links ?? {};
   const hasCard = (id: string) => !!report.local?.cards.includes(id);
@@ -802,7 +845,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The two lists nothing on a map ties to this ZIP code.
   const unsure = [...report.unplaced, ...report.nowhere];
   const unsureNotices = unsure.filter((x) => report.notices[x.pwsid]);
-  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0 || olderOpen(x).length > 0);
+  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => x.over?.length) || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0 || olderOpen(x).length > 0);
   const missing = left > 0 && (
     <details>
       <summary className="min-h-12 cursor-pointer font-semibold">{t(unsure.length === 0 ? "water_missing" : report.waterOthers.length === 0 ? "water_missing_unsure" : "water_missing_both", { n: report.waterOthers.length, m: unsure.length })}{unplacedLook && <>. <strong>{t("needs_look")}</strong></>}</summary>
@@ -900,6 +943,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         ...a.params,
                         ...(a.params?.system ? { system: asName(a.params.system) } : {}),
                         ...(a.params?.what ? { what: /_(violation|run|older)/.test(a.key) ? violationFor(a.params.what, lang) : contaminantName(a.params.what, lang) } : {}),
+                        ...(a.params?.names ? { names: orList(lang, a.params.names.split("\n")).split(/( o | u | or |, )/).map((x, i) => (i % 2 ? x : asName(x))).join("") } : {}),
+                        ...(a.params?.els ? { els: orList(lang, a.params.els.split(",").map((x) => t(`limit_el_${x}`))) } : {}),
                         ...(a.params?.date ? { date: monthYear(a.params.date, lang) } : {}),
                         also: a.ask?.length ? ` ${t("act_well_also", { what: joinList(lang, a.ask.map((k) => t(`ask_${k}`))) })}` : "",
                       })}</Words>}
@@ -987,6 +1032,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {report.notices[s.pwsid] && (
                       <Notice report={report} pwsid={s.pwsid} />
                     )}
+                    <LimitAbove report={report} pwsid={s.pwsid} />
                     <p className="text-stone-700">
                       {t(s.population === 0 ? "water_people_none" : tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
                       {" · "}

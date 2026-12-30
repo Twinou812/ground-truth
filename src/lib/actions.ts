@@ -2,6 +2,7 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { firstThing } from "./headlines";
 import { fishLine } from "./fish";
+import { isAbout, limitGroups } from "./limits";
 import { niceName } from "./names";
 import { leadKept } from "./lead";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
@@ -31,6 +32,14 @@ export function pickActions(r: Report): Action[] {
   const notice = firstThing(r.facts ?? []);
   if (notice) add({ key: "act_notice", text: notice, card: null, priority: -1 });
 
+  // Over a federal limit in EPA's newest records. Nitrate can harm a baby within days, so it stands with those. A system that only its county
+  // is known for is in the box above the list, and here only when little else is.
+  const limits = limitGroups(r);
+  const named = (list: typeof limits, far: boolean) => [...new Set(list.flatMap((g) => g.items.filter((x) => x.far === far).map((x) => x.name)))].join("\n");
+  const baby = limits.filter((g) => g.what === "nitrate"), slow = limits.filter((g) => g.what !== "nitrate");
+  const near = named(baby, false), far = named(baby, true);
+  if (near || far) add({ key: "act_limit_baby", params: { names: near || far }, card: "nitrate", priority: near ? -1 : 5 });
+
   // With more than one system listed, the person is on only one, so name it.
   // "If your water bill says ..." whenever we can't be sure which system is theirs.
   // A map pick is never certain either: service-area maps are rough at the edges.
@@ -55,7 +64,9 @@ export function pickActions(r: Report): Action[] {
         : { key: "act_lead_water", card: "lead", priority: 1 });
     }
     // Everything still open or running to the newest quarter on record counts, the most urgent to health first (not the newest).
-    const now = currentViolations(system.violations_5y, r.newestQuarter)[0];
+    // What the box has advice for is said once, in the lines on limits.
+    const boxed = limits.filter((g) => g.items.some((x) => x.pwsid === system.pwsid)).map((g) => g.what);
+    const now = currentViolations(system.violations_5y, r.newestQuarter).filter((v) => !boxed.some((b) => isAbout(b, v.contaminant)))[0];
     if (now && now.kind === "open" && isGerms(now.contaminant)) {
       const kind = isEcoli(now.contaminant) ? "ecoli" : "coliform";
       add({
@@ -87,6 +98,9 @@ export function pickActions(r: Report): Action[] {
       add({ key: many ? "act_water_older_if" : "act_water_older", params: { what: old.contaminant, system: system.name, date: old.from }, card: cardFor(old.contaminant), priority: 4 });
     }
   }
+
+  const years = named(slow, false);
+  if (years) add({ key: "act_limit_years", params: { names: years, els: slow.filter((g) => g.items.some((x) => !x.far)).map((g) => g.what).join() }, card: null, priority: 1 });
 
   const w = r.well;
   const risky = wellRisky(r);
@@ -131,7 +145,7 @@ export function pickActions(r: Report): Action[] {
   return out.sort((a, b) => a.priority - b.priority).slice(0, 3);
 }
 
-const ABOUT_WATER = /^act_(notice|outage|pfas|lead_water|germs|pipe_list|staff|water|well_test|default_well|ccr)/;
+const ABOUT_WATER = /^act_(notice|limit|outage|pfas|lead_water|germs|pipe_list|staff|water|well_test|default_well|ccr)/;
 
 /** The box at the top: what pickActions chose, with the line on fish nobody should eat right after whatever is about drinking water.
  * It takes the place of other things only. When all three are about drinking water it stands under the box instead. */
@@ -170,7 +184,7 @@ export function pfasOver(p?: PfasResult | null) {
 
 /** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. */
 export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null, notice?: unknown) {
-  return !!notice || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
+  return !!notice || !!s.over?.length || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027), or a newer low number that doesn't settle an older high one. */
@@ -214,6 +228,7 @@ export function cardFor(contaminant: string): string | null {
   if (c.includes("coliform") || c.includes("e. coli") || c.includes("e.coli")) return "coliform-and-e-coli";
   // The next two open only in states that have the card.
   if (c.includes("uranium")) return "uranium";
+  if (c.includes("radium")) return "radium";
   if (c.includes("trihalomethane") || c.includes("tthm") || c.includes("haloacetic") || c.includes("haa5")) return "disinfection-byproducts";
   if (c.includes("sulfate")) return "sulfate-and-sulfur-smell";
   return null;

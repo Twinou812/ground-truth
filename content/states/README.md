@@ -51,6 +51,7 @@ After a state's `water-systems.json` and `neighbors.json` are in `public/data/XX
 Then run `pipeline-us/by_hand.py public/data XX --write`: it ties the few systems that were placed by hand from their sources, where EPA's map doesn't show them.
 Then run `pipeline/lead.py public/data XX --write`: it picks each system's newest lead test, also from a test period that isn't over yet. The release check stops without it.
 Then run `pipeline/rule500.py`: it adds the violations that EPA's download leaves out, like New York's own PFOA limit.
+Then run `pipeline/limits.py public/data XX --write`: it marks the systems over a limit for nitrate, arsenic, uranium or radium, so the report says what to drink. The release check stops without it.
 
 After its `zcta-hazards.json` is there, or is made again, run `pipeline-us/risk_by_people.py public/data XX --write` for it, so FEMA's heat, flood and fire
 ratings come from where people live. `npm run build` stops for a live state without it.

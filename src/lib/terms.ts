@@ -33,7 +33,7 @@ const TERMS: (Term & { en: string; es: string })[] = [
   { key: "nitrate", abbr: "NO3", card: NITRATE, en: "nitrates?", es: "nitratos?" },
   { key: "nitrite", abbr: "NO2", card: NITRATE, en: "nitrites?", es: "nitritos?" },
   { key: "uranium", abbr: "U", card: "uranium", en: "uranium", es: "uranio" },
-  { key: "radium", abbr: "Ra", en: "combined radium \\(-226 & -228\\)|radium-226 and -228|radium(?:-22[68])?", es: "radio-226 y radio-228|radio-22[68]|radio(?= \\(Radium\\))" },
+  { key: "radium", abbr: "Ra", card: "radium", en: "combined radium \\(-226 & -228\\)|radium-226 and -228|radium(?:-22[68])?", es: "radio-226 y radio-228|radio-22[68]|radio(?= \\(Radium\\))" },
   { key: "radon", abbr: "Rn", card: "radon", en: "radon", es: "radón" },
   { key: "tthm", abbr: "TTHM", card: DBP, en: "(?:total )?trihalomethanes", es: "trihalometanos(?: totales)?" },
   { key: "haa5", abbr: "HAA5", card: DBP, en: "haloacetic acids", es: "ácidos haloacéticos" },
