@@ -134,13 +134,13 @@ for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "sys
     if (wrong.length) problems.push(`${st}/${f}: ${wrong.length} lead results that weren't picked by pipeline/lead.py (${wrong.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
   }
   // A system over a federal limit now must have "over": the box that says what to drink is made from it (src/lib/limits.ts, tests/limits.test.ts).
-  if (!j.meta?.over?.through) problems.push(`${st}/${f}: the systems over a limit for nitrate, arsenic, uranium or radium aren't picked, so nobody is told what to drink: run pipeline/limits.py release/public/data ${st} --write`);
+  if (!j.meta?.over?.since) problems.push(`${st}/${f}: the systems over a limit for nitrate, arsenic, uranium, radium or gross alpha aren't picked, so nobody is told what to drink: run pipeline/limits.py release/public/data ${st} --write`);
   else {
-    const FOUR = { nitrate: /nitrate|nitrite/i, arsenic: /arsenic/i, uranium: /uranium/i, radium: /radium/i };
+    const FOUR = { nitrate: /nitrate|nitrite/i, arsenic: /arsenic/i, uranium: /uranium/i, radium: /radium/i, alpha: /gross alpha/i };
     const quiet = (j[rows] ?? []).flatMap((r) => Object.entries(FOUR).filter(([what, re]) => !r.over?.some((o) => o.what === what) && (
-      (r.violations_5y ?? []).some((v) => re.test(v.contaminant) && (!v.end || (j.meta.over.through[what] && v.end >= j.meta.over.through[what]))) || (r.older?.open ?? []).some((v) => re.test(v.contaminant)))).map(([what]) => `${r.pwsid} ${what}`));
+      (r.violations_5y ?? []).some((v) => re.test(v.contaminant) && (!v.end || (j.meta.over.since?.[what] && v.end >= j.meta.over.since[what]))) || (r.older?.open ?? []).some((v) => re.test(v.contaminant)))).map(([what]) => `${r.pwsid} ${what}`));
     if (quiet.length) problems.push(`${st}/${f}: ${quiet.length} over a federal limit in the newest records, and nothing says what to drink (${quiet.slice(0, 5).join(", ")}): run pipeline/limits.py again`);
-    const odd = (j[rows] ?? []).filter((r) => r.over?.some((o) => !FOUR[o.what] || !/^\d{4}-\d\d-\d\d$/.test(o.begin) || (o.end !== null && !/^\d{4}-\d\d-\d\d$/.test(o.end)) || (o.v !== undefined && !(o.v > { nitrate: 10, arsenic: 10, uranium: 30, radium: 5 }[o.what]))));
+    const odd = (j[rows] ?? []).filter((r) => r.over?.some((o) => !FOUR[o.what] || !/^\d{4}-\d\d-\d\d$/.test(o.begin) || (o.end !== null && !/^\d{4}-\d\d-\d\d$/.test(o.end)) || (o.v !== undefined && !(o.v > { nitrate: 10, arsenic: 10, uranium: 30, radium: 5, alpha: 15 }[o.what]))));
     if (odd.length) problems.push(`${st}/${f}: ${odd.length} systems with an odd entry in "over" (${odd.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
   }
   if (!j.meta?.older) problems.push(`${st}/${f}: no older violations: run pipeline/older.py release/public/data ${st}`);

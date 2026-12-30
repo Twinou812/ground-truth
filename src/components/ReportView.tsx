@@ -531,6 +531,8 @@ function Limits({ report, groups }: { report: Report; groups: ReturnType<typeof 
     <li key={x.pwsid} data-limit={x.pwsid}>
       <strong>{x.name}</strong>: {x.v !== undefined && `${t("limit_found", { v: x.v.toLocaleString(lang === "es" ? "es-US" : "en-US"), unit: t(`limit_unit_${what}`) })}, `}
       {x.end ? monthSpan(x.begin, x.end, lang) : t("limit_open", { date: monthYear(x.begin, lang) })}.
+      {x.alpha && <> {t("limit_alpha_too", { v: (x.alpha.v ?? 15).toLocaleString(lang === "es" ? "es-US" : "en-US"), when: x.alpha.end ? monthSpan(x.alpha.begin, x.alpha.end, lang) : t("limit_open", { date: monthYear(x.alpha.begin, lang) }) })}</>}
+      {x.late && <> {t("limit_late")}</>}
       {x.phone && <> {t("limit_call")} {tel(x.phone)}.</>}
       {x.far && <> {t("limit_far")}</>}
     </li>

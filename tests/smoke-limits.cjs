@@ -1,5 +1,5 @@
 // Page check for water over a federal limit: the built site on port 8765, run like tests/smoke-box.cjs.
-// Each row: ZIP code, the four that its box must have (in order), and words the box must have. A state that isn't offered is skipped, and says so.
+// Each row: ZIP code, those that its box must have (in order), and words the box must have. A state that isn't offered is skipped, and says so.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const BASE = "http://localhost:8765/";
@@ -7,11 +7,14 @@ const ROWS = [
   ["TX", "76305", ["nitrate"], [/Burkburnett/, /25 mg\/L/, /2026/]],
   ["TX", "76624", ["arsenic"], [/ppb/, /2026/]],
   ["TX", "76837", ["radium"], [/Millersview/i, /66 pCi\/L/]],
-  ["TX", "79706", ["nitrate", "arsenic"], [/Margies/i, /512\) 239-4691/]],
+  ["TX", "78389", ["alpha"], [/Skidmore/i, /17 pCi\/L/]],
+  ["TX", "76837", ["radium"], [/93 pCi\/L/]],
+  ["TX", "78611", ["radium"], [/Council Creek Village: 39 pCi\/L/i, /nothing newer|nada más nuevo/, /115 pCi\/L/]],
+  ["TX", "79706", ["nitrate", "arsenic", "uranium"], [/Margies/i, /512\) 239-4691/]],
   ["NM", "88007", ["uranium"], [/48 ppb/, /only bottled water|solo agua embotellada/]],
   ["AZ", "86322", ["nitrate", "arsenic"], [/Krazy K/i, /still open|todavía abierto/]],
 ];
-const DO = { nitrate: [/baby under 6 months.*Boiling makes nitrate/, /bebé de menos de 6 meses.*Hervir el agua concentra/], arsenic: [/Boiling doesn't take arsenic/, /Hervir el agua no quita el arsénico/], uranium: [/Boiling doesn't take uranium/, /Hervir el agua no quita el uranio/], radium: [/Boiling doesn't take radium/, /Hervir el agua no quita el radio/] };
+const DO = { nitrate: [/baby under 6 months.*Boiling makes nitrate/, /bebé de menos de 6 meses.*Hervir el agua concentra/], arsenic: [/Boiling doesn't take arsenic/, /Hervir el agua no quita el arsénico/], uranium: [/Boiling doesn't take uranium/, /Hervir el agua no quita el uranio/], radium: [/Boiling doesn't take radium/, /Hervir el agua no quita el radio/], alpha: [/isn't one substance.*Boiling doesn't take these metals/, /no es una sola sustancia.*Hervir el agua no quita estos metales/] };
 async function open(lang) {
   const vc = new VirtualConsole(); const errs = [];
   vc.on("jsdomError", (e) => errs.push("jsdomError " + e.message.slice(0, 200)));

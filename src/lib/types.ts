@@ -105,12 +105,14 @@ export interface WaterSystem {
 }
 
 export interface OverLimit {
-  what: "nitrate" | "arsenic" | "uranium" | "radium";
-  /** The highest number in EPA's file for those months: mg/L, ppb, ppb, pCi/L. */
+  what: "nitrate" | "arsenic" | "uranium" | "radium" | "alpha";
+  /** The highest number in EPA's file for those months: mg/L, ppb, ppb, pCi/L, pCi/L. */
   v?: number;
   begin: string;
   /** Null while EPA's file has it open. */
   end: string | null;
+  /** Only in the quarter before the newest one, which can still be coming in: EPA's file has nothing newer on it. */
+  late?: true;
 }
 
 /** A water system that told TCEQ it is limiting water use or had an outage. */

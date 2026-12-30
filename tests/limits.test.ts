@@ -1,4 +1,4 @@
-// Over a federal limit for nitrate, arsenic, uranium or radium: every report that lists such a system says what to drink. Run: npx jiti tests/limits.test.ts (after npm run prep)
+// Over a federal limit for nitrate, arsenic, uranium, radium or gross alpha: every report that lists such a system says what to drink. Run: npx jiti tests/limits.test.ts (after npm run prep)
 // How the systems are picked is tried in pipeline/test_limits.py, and scripts/check-data.mjs compares them with the violations themselves.
 import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
@@ -37,7 +37,7 @@ async function t(name: string, fn: () => void | Promise<void>) { await fn(); n++
           told.add(id);
         }
         for (const w of r.water) if (w.system.over?.length) assert.ok(needsLook(w.system, null), `${z.zcta} ${w.system.pwsid} isn't marked`);
-        // One entry for each of the four at most, and nitrate first.
+        // One entry for each of the five at most, and nitrate first.
         const groups = limitGroups(r).map((g) => g.what);
         assert.deepEqual(groups, LIMITED.filter((x) => groups.includes(x)));
         const acts = topActions(r).box.map((a) => a.key);

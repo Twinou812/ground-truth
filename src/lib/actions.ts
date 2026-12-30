@@ -2,7 +2,7 @@
 // Fixed rules, no AI at run time, so the same place always gets the same advice.
 import { firstThing } from "./headlines";
 import { fishLine } from "./fish";
-import { isAbout, limitGroups } from "./limits";
+import { boxedFor, isAbout, limitGroups } from "./limits";
 import { niceName } from "./names";
 import { leadKept } from "./lead";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
@@ -65,7 +65,7 @@ export function pickActions(r: Report): Action[] {
     }
     // Everything still open or running to the newest quarter on record counts, the most urgent to health first (not the newest).
     // What the box has advice for is said once, in the lines on limits.
-    const boxed = limits.filter((g) => g.items.some((x) => x.pwsid === system.pwsid)).map((g) => g.what);
+    const boxed = boxedFor(r, system.pwsid);
     const now = currentViolations(system.violations_5y, r.newestQuarter).filter((v) => !boxed.some((b) => isAbout(b, v.contaminant)))[0];
     if (now && now.kind === "open" && isGerms(now.contaminant)) {
       const kind = isEcoli(now.contaminant) ? "ecoli" : "coliform";
