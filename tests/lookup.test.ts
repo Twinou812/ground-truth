@@ -876,6 +876,9 @@ t("no violation wording in either language says fixed, and dates read naturally"
     assert.ok(text !== k && !text.includes("{"), `${lang} ${k}`);
     assert.doesNotMatch(text, /fixed|corregid/i, k);
   }
+  // EPA's date for "resolved" is only the quarter's last day, so the word never stands alone.
+  assert.match(translate("en", "vio_resolved"), /resolved\. That doesn't show if the water got better\.$/);
+  assert.match(translate("es", "vio_resolved"), /resuelta\. Eso no muestra si el agua mejoró\.$/);
   for (const k of ["violation_fixed", "violation_fixed_after", "violation_fixed_odd"]) assert.equal(translate("en", k), k);
   assert.equal(monthSpan("2022-01-01", "2026-06-30", "en"), "from January 2022 to June 2026");
   assert.equal(monthSpan("2026-04-01", "2026-06-30", "en"), "from April to June 2026");
