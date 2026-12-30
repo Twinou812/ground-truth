@@ -7,6 +7,7 @@ import { type Action, cardsFor, housingShown, isOutage, leadAbove, needsLook, pf
 import { FISH_CARDS, fishState } from "@/lib/fish";
 import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, pct, type Lang } from "@/lib/i18n";
+import { leadKept, leadMore, leadOther, leadResult } from "@/lib/lead";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
@@ -688,7 +689,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
       const open = howLongSince(v.begin, t);
       return `${isPipeList(v.contaminant) ? t("pipe_list") : violationStart(v.contaminant, lang, v.kind === "open")}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
-    if (leadAbove(s)) return `${t("lead_result", { date: monthYear(s.lead_copper?.period_end, lang), ppb: s.lead_copper?.lead_90th_ppb ?? "—" })}`;
+    if (leadAbove(s)) return s.lead_copper ? (leadKept(s.lead_copper, leadActionLevel()) && leadOther(s.lead_copper, leadActionLevel(), t, lang)) || leadResult(s.lead_copper, t, lang) : t("lead_above", { level: leadActionLevel() });
     if (s.history?.serious_violator) return t("hist_serious");
     if (limit) return t("limit_use", { date: monthYear(limit.reported, lang), stage: limit.stage ?? limit.priority ?? "" });
     const old = olderOpen(s)[0];
@@ -965,14 +966,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const sysAct = flaggedSystem(s);
                 const shareLine =
                   how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t(WHOLESALERS.has(s.pwsid) ? "water_share_seller" : "water_share", { share: pct(share) }) : null;
-                const leadResult = lc && typeof lc.lead_90th_ppb === "number" && (
+                const leadBlock = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
                     <p>
-                      <Words>{lc.lead_90th_ppb === 0
-                        ? t("lead_result_zero", { date: monthYear(lc.period_end, lang) })
-                        : t("lead_result", { date: monthYear(lc.period_end, lang), ppb: lc.lead_90th_ppb })}</Words>{" "}
-                      {leadAbove(s) ? <strong><Words>{t("lead_above", { level })}</Words></strong> : <Words>{t("lead_below", { level })}</Words>}
+                      <Words>{leadResult(lc, t, lang)}</Words>{" "}
+                      {lc.lead_90th_ppb > level ? <strong><Words>{t("lead_above", { level })}</Words></strong> : <Words>{t("lead_below", { level })}</Words>}
                     </p>
+                    {leadMore(lc, level, t, lang).map((x) => <p key={x}><Words>{x}</Words></p>)}
                     <p className="text-stone-700"><Words>{t("lead_system_note")}</Words></p>
                     {lc.period_end && new Date().getFullYear() - Number(lc.period_end.slice(0, 4)) > 5 && (
                       <p className="text-stone-700"><Words>{t("lead_old", { year: lc.period_end.slice(0, 4) })}</Words></p>
@@ -1111,7 +1111,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {typeof s.history?.formal_actions_5y === "number" && s.history.formal_actions_5y > 0 && (
                       <p>{t(`${s.history.formal_actions_5y === 1 ? "hist_formal_one" : "hist_formal"}${tribal ? "_tribal" : ""}`, { n: s.history.formal_actions_5y })}</p>
                     )}
-                    {leadFirst && leadResult}
+                    {leadFirst && leadBlock}
                     {since && <OlderOpenList list={open} since={since} />}
                     {open.length > 0 && <p className="text-stone-700">{t("older_open_note")}</p>}
                     {s.violations_5y.length === 0 ? (
@@ -1152,7 +1152,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         </ul>
                       </>
                     )}
-                    {!leadFirst && leadResult}
+                    {!leadFirst && leadBlock}
                     {report.pfas[s.pwsid] &&
                       (() => {
                         const p = report.pfas[s.pwsid];

@@ -11,7 +11,7 @@
     "sample": "node scripts/make-sample.mjs sample-data/TX && mkdir -p public/data/TX && cp sample-data/TX/*.json public/data/TX/",
     "check-data": "node scripts/check-data.mjs",
     "release": "npm run -s prep && node scripts/check-data.mjs && NEXT_TELEMETRY_DISABLED=1 next build && node scripts/stamp-sw.mjs",
-    "test": "npm run -s prep && npx jiti tests/lookup.test.ts && npx jiti tests/offline.test.ts && npx jiti tests/nearby.test.ts && npx jiti tests/headlines.test.ts && npx jiti tests/contaminants.test.ts && npx jiti tests/box.test.ts && npx jiti tests/fish.test.ts",
+    "test": "npm run -s prep && npx jiti tests/lookup.test.ts && npx jiti tests/offline.test.ts && npx jiti tests/nearby.test.ts && npx jiti tests/headlines.test.ts && npx jiti tests/contaminants.test.ts && npx jiti tests/box.test.ts && npx jiti tests/fish.test.ts && npx jiti tests/lead.test.ts",
     "counties": "node scripts/make-counties.mjs"
   },
   "dependencies": {

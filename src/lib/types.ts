@@ -70,9 +70,19 @@ export interface WaterSystem {
   lead_copper?: {
     lead_90th_ppb: number | null;
     copper_90th_mgl: number | null;
+    /** The test period. EPA's file never gives the day of the tests. */
+    period_start?: string | null;
     period_end: string | null;
     lead_above_action: boolean;
     copper_above_action: boolean;
+    /** The period ended after EPA made its file, so more tests may still change the number. */
+    open?: boolean;
+    /** Far above the system's other results: the highest of those. */
+    doubt?: number;
+    /** A result on the other side of 15 ppb (pipeline/lead.py). */
+    other?: { ppb: number; period_start: string | null; period_end: string | null; when: "before" | "unsure" | "same"; sent?: string; open?: boolean; doubt?: number };
+    /** The newest isn't over 15, but the advice about lead stays because of `other`. */
+    keep?: boolean;
   };
   has_fluoride_issue?: boolean;
   has_arsenic_issue?: boolean;

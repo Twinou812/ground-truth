@@ -124,6 +124,14 @@ for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "sys
     if (said && d.kind === "status" && !(["Addressed", "Unaddressed"].includes(d.says) && d.letter === "K")) problems.push(`${st}/${f}: ${d.pwsid}: the report's line on EPA's two files is written for Addressed or Unaddressed and K, not for ${d.says} and ${d.letter}`);
   }
   if (!j.meta?.rule500) problems.push(`${st}/${f}: the violations that EPA's download leaves out aren't in: run pipeline/rule500.py release/public/data ${st} --write, after older.py`);
+  if (!j.meta?.lead) problems.push(`${st}/${f}: the newest lead tests aren't picked: run pipeline/lead.py release/public/data ${st} --write`);
+  // EPA's file always has results for test periods that aren't over. A state without one means they were skipped again, and an old number would be called the latest.
+  if (f === "water-systems.json" && j.meta?.lead) {
+    const leads = j.rows.map((r) => r.lead_copper).filter(Boolean);
+    if (!leads.some((l) => l.open && l.period_end > j.meta.lead.epa_file_made)) problems.push(`${st}/${f}: no lead result from a test period that is still open: were they skipped?`);
+    const wrong = j.rows.filter((r) => r.lead_copper && ((r.lead_copper.period_end > j.meta.lead.epa_file_made) !== !!r.lead_copper.open || (r.lead_copper.keep && !(r.lead_copper.other?.ppb > 15))));
+    if (wrong.length) problems.push(`${st}/${f}: ${wrong.length} lead results that weren't picked by pipeline/lead.py (${wrong.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
+  }
   if (!j.meta?.older) problems.push(`${st}/${f}: no older violations: run pipeline/older.py release/public/data ${st}`);
   const odd = (j[rows] ?? []).filter((r) => [...(r.older?.open ?? []), ...(r.older?.past ?? [])].some((v) => typeof v.contaminant !== "string" || !(v.n > 0) || (v.from && !/^(19[789]|20)\d+-\d\d-\d\d$/.test(v.from))));
   if (odd.length) problems.push(`${st}/${f}: ${odd.length} systems with an older violation that has no name, no count or an odd date (${odd.slice(0, 3).map((r) => r.pwsid).join(", ")})`);

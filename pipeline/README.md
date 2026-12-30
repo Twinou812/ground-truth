@@ -50,6 +50,7 @@ The full build takes a few minutes and runs these steps in order. Each step can 
 | E | `checks.py` | `BUILD-REPORT.md` (counts, missing data, file sizes, ZIP spot checks, problems) |
 | last | `check_violations.py TX` | recounts violations, lead values and formal actions straight from EPA's raw file and compares with `site/water-systems.json`; any difference stops the build (non-zero exit). Louisiana runs it as `check_violations.py LA` from `pipeline-la/build_all.py`. |
 | after | `older.py release/public/data TX` | adds each system's health violations from before the five years to `water-systems.json` and `neighbors.json` in the app's data, the ones still open apart from the rest. For any state, live or new; `npm run check-data` stops when a state lacks them |
+| also after | `lead.py release/public/data TX --write` | picks each system's newest lead result, also from test periods that aren't over, and the older or overlapping one when the two are on different sides of 15 ppb. `test_lead.py` tries its rule; `npm run check-data` stops when a state lacks it or has no result from an open period |
 | after that | `rule500.py fetch release/public/data TX`, then `rule500.py release/public/data TX --write` | adds the health violations that EPA's download leaves out (rule code 500, mostly limits a state set itself), from EPA's Envirofacts. The only step here that goes online. On fresh files, always after `older.py`; `npm run check-data` stops when a state lacks them. Each violation the two files say something different about goes into `status-differences.json` and the system's `differs`, and the report states it. `rule500.py compare release/public/data TX` only writes that log |
 
 The website loads only `site-data/TX/site/`; the other files in `site-data/TX/` are the fuller Step A-D outputs kept for checking. `common.py` holds shared helpers. `data/work/` holds in-between files that the website doesn't need.
@@ -82,9 +83,10 @@ Counted in `violations_5y`: health-based (`IS_HEALTH_BASED_IND = Y`) violations 
 `NON_COMPL_PER_BEGIN_DATE` is on or after the build date minus 5 years (in this file that date equals
 `COMPL_PER_BEGIN_DATE`). Open = status Unaddressed or Addressed.
 
-Lead and copper: latest monitoring period that has ended (`SAMPLING_END_DATE` on or before the build date). When a
-system has two results for the same end date (about 200 Texas cases), the one with the later start date, then the
-higher `SAR_ID` (EPA's newer record), is used, so every run gives the same value.
+Lead and copper: `water.py` picks the latest monitoring period that has ended (`SAMPLING_END_DATE` on or before the build
+date; ties: the later start, then the higher `SAR_ID`). That is not always the newest result: EPA's file already has results
+for periods that run to the end of the year or longer. So `lead.py`, run on the app's data, replaces that pick with the
+newest result and marks one whose period isn't over. Its first lines say how it decides and what it keeps from the old rule.
 
 Other ID joins checked (2026-12-23): LCR samples are picked per (PWSID, contaminant), never by `SAMPLE_ID` (which
 EPA also reuses: 338 Texas IDs in more than one system); UCMR 5 PFAS are grouped per PWSID and sample events are

@@ -3,6 +3,7 @@
 import { firstThing } from "./headlines";
 import { fishLine } from "./fish";
 import { niceName } from "./names";
+import { leadKept } from "./lead";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import { highShare } from "./ratings";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
@@ -172,10 +173,10 @@ export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: 
   return !!notice || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
-/** Above today's lead action level, from the number itself (the level drops in 2027). */
+/** Above today's lead action level, from the number itself (the level drops in 2027), or a newer low number that doesn't settle an older high one. */
 export function leadAbove(s: WaterSystem, today = new Date()) {
   const ppb = s.lead_copper?.lead_90th_ppb;
-  if (typeof ppb === "number" && Number.isFinite(ppb)) return ppb > leadActionLevel(today);
+  if (typeof ppb === "number" && Number.isFinite(ppb)) return ppb > leadActionLevel(today) || leadKept(s.lead_copper, leadActionLevel(today));
   return !!s.lead_copper?.lead_above_action;
 }
 

@@ -23,6 +23,14 @@ export function monthYear(s: string | null | undefined, lang: "en" | "es") {
   return new Date(p[0], p[1], 1).toLocaleDateString(lang === "es" ? "es-US" : "en-US", { month: "long", year: "numeric" });
 }
 
+/** "January to December 2026", "January 2024 to December 2026", or the end alone when the start isn't known. */
+export function period(start: string | null | undefined, end: string | null | undefined, lang: "en" | "es") {
+  const a = parseMonth(start), b = parseMonth(end);
+  if (!a || !b || (a[0] === b[0] && a[1] === b[1])) return monthYear(end, lang);
+  const from = a[0] === b[0] ? new Date(a[0], a[1], 1).toLocaleDateString(lang === "es" ? "es-US" : "en-US", { month: "long" }) : monthYear(start, lang);
+  return `${from} ${lang === "es" ? "a" : "to"} ${monthYear(end, lang)}`;
+}
+
 /** "December 23, 2026" or "23 de diciembre de 2026", from "2026-12-23". */
 export function fullDate(s: string | null | undefined, lang: "en" | "es") {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec((s ?? "").trim());

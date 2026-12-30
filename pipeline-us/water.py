@@ -97,7 +97,7 @@ def main():
     lcr["val"] = pd.to_numeric(lcr.SAMPLE_MEASURE, errors="coerce")
     units = lcr.groupby("CONTAMINANT_CODE").UNIT_OF_MEASURE.unique().to_dict()
     future = int((lcr.end > TODAY).sum())
-    lcr = lcr[lcr.end <= TODAY]   # monitoring periods that have ended
+    lcr = lcr[lcr.end <= TODAY]   # monitoring periods that have ended. Not always the newest result: pipeline/lead.py puts that into the app's data
     # latest ended period per (system, contaminant). Ties on the end date (about 200 Texas cases: two reports for the
     # same period) are broken by the later period start, then the later SAR_ID (EPA's newer record), so the pick is
     # the same on every run. check_violations.py uses the same rule.
