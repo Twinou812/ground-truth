@@ -4,6 +4,8 @@ import { LangProvider } from "@/components/LangProvider";
 import { Footer, Header } from "@/components/SiteChrome";
 import { Offline } from "@/components/Offline";
 import { NewVersion } from "@/components/NewVersion";
+import { Opening } from "@/components/Opening";
+import { OPENING_SCRIPT } from "@/lib/opening";
 
 // Only this site may be contacted. No outside scripts, fonts, maps or trackers.
 const CSP = [
@@ -44,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: OPENING_SCRIPT }} />
         {process.env.NODE_ENV === "production" && <meta httpEquiv="Content-Security-Policy" content={CSP} />}
       </head>
       <body data-version="gt-version-dev" className="min-h-screen flex flex-col">
@@ -53,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" tabIndex={-1} className="mx-auto w-full max-w-3xl flex-1 px-4 py-6">{children}</main>
           <Footer />
           <Offline />
+          <Opening />
         </LangProvider>
       </body>
     </html>

@@ -2,6 +2,7 @@
 import type { SourceLine } from "@/lib/meta-server";
 import { useDocTitle, useLang } from "./LangProvider";
 import { fullDate } from "@/lib/dates";
+import { OPENING } from "@/lib/opening";
 
 export function About({ sources: list, built }: { sources: SourceLine[]; built: string | null }) {
   const { t, lang } = useLang();
@@ -17,7 +18,7 @@ export function About({ sources: list, built }: { sources: SourceLine[]; built: 
     current_h: t("about_current_h"),
     current: t("about_current"),
     private_h: t("about_private_h"),
-    private: [t("about_private_1"), t("about_private_2"), t("about_private_3")],
+    private: [t("about_private_1"), t("about_private_2"), t("about_private_3") + (OPENING === "first" ? ` ${t("about_private_ok")}` : "")],
     data_h: t("about_data_h"),
     data_intro: t("about_data_intro"),
     honest_h: t("about_honest_h"),

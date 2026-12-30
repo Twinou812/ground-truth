@@ -160,6 +160,15 @@ main:focus {
   outline-color: #f0855e;
 }
 
+/* The opening screen (src/components/Opening.tsx): while it is up, nothing else is drawn, reached by keyboard or read aloud. */
+#gt-opening,
+html[data-opening] body > :not(#gt-opening) {
+  display: none;
+}
+html[data-opening] #gt-opening {
+  display: block;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
