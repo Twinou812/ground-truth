@@ -10,12 +10,18 @@ export function About({ sources: list, built }: { sources: SourceLine[]; built: 
     title: t("about_title"),
     what_h: t("about_what_h"),
     what: t("about_what"),
+    for_h: t("about_for_h"),
+    for: t("about_for"),
+    gaps_h: t("about_gaps_h"),
+    gaps: t("about_gaps"),
+    current_h: t("about_current_h"),
+    current: t("about_current"),
     private_h: t("about_private_h"),
     private: [t("about_private_1"), t("about_private_2"), t("about_private_3")],
     data_h: t("about_data_h"),
     data_intro: t("about_data_intro"),
     honest_h: t("about_honest_h"),
-    honest: [t("about_honest_1"), t("about_honest_2"), t("about_honest_3"), t("about_honest_4")],
+    honest: [t("about_honest_1"), t("about_honest_2"), t("about_honest_3"), t("about_honest_4"), t("about_honest_5")],
     made_h: t("about_made_h"),
     made: t("about_made"),
     sci_h: t("about_sci_h"),
@@ -31,6 +37,27 @@ export function About({ sources: list, built }: { sources: SourceLine[]; built: 
       <section>
         <h2 className="text-2xl font-bold">{x.what_h}</h2>
         <p>{x.what}</p>
+      </section>
+      {/* The first page links here. */}
+      <section id="limits">
+        <h2 className="text-2xl font-bold">{x.for_h}</h2>
+        <p>{x.for}</p>
+      </section>
+      <section>
+        <h2 className="text-2xl font-bold">{x.honest_h}</h2>
+        <ul className="list-disc pl-6 space-y-2">
+          {x.honest.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
+      </section>
+      <section>
+        <h2 className="text-2xl font-bold">{x.gaps_h}</h2>
+        <p>{x.gaps}</p>
+      </section>
+      <section>
+        <h2 className="text-2xl font-bold">{x.current_h}</h2>
+        <p>{x.current}</p>
       </section>
       <section>
         <h2 className="text-2xl font-bold">{x.private_h}</h2>
@@ -71,14 +98,6 @@ export function About({ sources: list, built }: { sources: SourceLine[]; built: 
         </p>
         <p lang="en">This product uses the Federal Emergency Management Agency&apos;s OpenFEMA API, but is not endorsed by FEMA.</p>
         <p>{t("about_code_license")}</p>
-      </section>
-      <section>
-        <h2 className="text-2xl font-bold">{x.honest_h}</h2>
-        <ul className="list-disc pl-6 space-y-2">
-          {x.honest.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
       </section>
       <section>
         <h2 className="text-2xl font-bold">{x.sci_h}</h2>

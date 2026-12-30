@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import {
   loadAllCards,
@@ -370,6 +371,13 @@ export function Finder() {
       </div>
 
       <SavedStates before />
+
+      <div id="gt-limits" className="space-y-1 text-lg text-stone-700">
+        <p>{t("front_limits")}</p>
+        <Link href="/about/#limits" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+          {t("front_limits_link")}
+        </Link>
+      </div>
 
       <form
         onSubmit={showZip}
