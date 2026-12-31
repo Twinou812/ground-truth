@@ -1,0 +1,51 @@
+{
+  "where_it_comes_from": "Casi todo el arsénico del agua de Washington viene de la roca natural, dice el estado, y unas partes del estado tienen más que otras. En los registros públicos que usamos, unos 140 de 1,445 pozos de Washington tenían más de 10 ppb en su prueba más nueva, o 1 de cada 10. Nosotros hicimos la cuenta. Muchas de las pruebas son viejas, y los pozos no se eligieron al azar. Algunos pueden ser pozos de prueba cerca de basureros viejos, así que esto no es lo que tienen los pozos de las casas en promedio. En los últimos cinco años, 19 sistemas comunitarios de Washington pasaron el límite de arsénico (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). Alrededor de Tacoma, una fundición vieja de cobre también dejó arsénico en la tierra.",
+  "most_at_risk": "Las personas que toman por muchos años agua de pozo sin tratar donde el arsénico es alto. Ninguna agencia analiza un pozo de casa si el dueño no lo pide, así que las pruebas dependen de usted. Pueden correr más riesgo los bebés antes de nacer, los niños pequeños, las personas mayores y quienes ya están enfermos.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no traguen el agua.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Más de 10 ppb? Use agua embotellada, o un filtro certificado para arsénico, para tomar, cocinar y preparar fórmula. Los bebés, los niños pequeños y las personas embarazadas deben cambiar hoy. No la hierva: eso no quita el arsénico. Con más de 500 ppb, el estado dice que no tenga ningún contacto con el agua.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://doh.wa.gov/sites/default/files/2026-10/331-167.pdf"
+    },
+    {
+      "step": "¿Usa un pozo? Pida una prueba de arsénico por su nombre. La prueba común de gérmenes no lo muestra. El estado dice que la haga dos veces, una en verano y una en invierno, porque el nivel puede cambiar con la época del año. Use un laboratorio certificado por el estado.",
+      "cost": "$21 a $55 por una prueba, dice el estado",
+      "source": "https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water"
+    },
+    {
+      "step": "¿Tiene un resultado y no sabe qué quiere decir? Pregunte al laboratorio, al departamento de salud de su condado o a su médico. ¿Renta? Pida al dueño, por escrito, las pruebas de antes. ¿Vive cerca de la vieja fundición de Tacoma? Busque su patio en el mapa Dirt Alert del estado.",
+      "cost": "gratis",
+      "source": "https://ecology.wa.gov/spills-cleanup/contamination-cleanup/cleanup-sites/tacoma-smelter"
+    },
+    {
+      "step": "Para tratar el agua en una sola llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). ¿Tiene más? Siga con agua embotellada y pida consejo. Los suavizadores y los filtros sencillos de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Pregunte cómo analizar un pozo, dónde hay laboratorios y qué quiere decir un resultado.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Oficina estatal de agua potable (360-236-3100)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://doh.wa.gov/community-and-environment/drinking-water/contacts"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque un filtro certificado.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El arsénico puede ser alto en un pozo y bajo en otro cercano, porque depende de qué tan hondo es y de dónde saca el agua. Solo una prueba de su propio pozo se lo dice. Ninguna agencia analiza el pozo de una casa si el dueño no lo pide, así que usamos como medida el límite de 10 ppb del agua pública. La hoja estatal del arsénico, de mayo de 2011, solo da un consejo para más de 500 ppb. Lo demás del paso 2 es nuestro. El archivo de la EPA puede decir \"returned to compliance\" cuando termina un periodo. No muestra que el agua mejoró.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Old well tests counted in site-data/WA wells-grid.json (squares with 3 or more tested wells; shares are rounded, so counts say about). "
+}

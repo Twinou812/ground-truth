@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+ "category": "water",
+ "what_it_is": "Algunos peces de las aguas de Nuevo Hampshire tienen químicos que no se ven, no huelen ni tienen sabor. Los principales son el mercurio, un metal que se acumula en la carne, los PCB, químicos viejos de fábricas que se acumulan en la grasa, y en algunas lagunas el PFOS, uno de los PFAS (químicos eternos).",
+ "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. Por eso los consejos de Nuevo Hampshire cubren todos los lagos y ríos. Los PCB vienen de fábricas viejas. El estado dice que nadie debe comer pescado del río Androscoggin, de Berlin a la frontera con Maine, ni de una parte del río Souhegan en Milford.",
+ "health": [
+  {
+   "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+   "certainty": "moderate",
+   "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+   "certainty": "moderate",
+   "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en desarrollo y el corazón. No sabemos cuánto de ese riesgo viene del pescado de Nuevo Hampshire, porque el pescado también tiene grasas buenas para usted.",
+   "certainty": "low",
+   "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos sobre el pescado en 2026. Nuevo Hampshire tiene consejos por PFOS para algunas lagunas, y más en una parte de su página que no hemos leído.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+ "limits": [
+  {
+   "label": "La mayoría del pescado de agua dulce de Nuevo Hampshire: quien está embarazada, puede quedar embarazada o da pecho, y niños de hasta seis años",
+   "value": "1",
+   "unit": "comida al mes como máximo",
+   "note": "Consejo del estado de 2021, por el mercurio. Trucha arcoíris y café: una comida a la semana. De algunas aguas: nada. Es un consejo, no una ley.",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "label": "El mismo pescado: los demás",
+   "value": "4",
+   "unit": "comidas al mes, como máximo",
+   "note": "Consejo del estado de 2021, por el mercurio. Una comida son 8 onzas. Trucha arcoíris y café: seis comidas a la semana. Algunas aguas tienen límites más bajos.",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Antes de comer lo que pesca, abra la página del estado sobre el pescado. Nadie debe comer pescado del río Androscoggin, de Berlin a la frontera con Maine, ni del río Souhegan entre Riverway East y la presa Goldman, en Milford. Más aguas tienen límites más bajos. ¿Preguntas? Llame al estado entre semana: 603-271-3503.",
+   "cost": "gratis",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "¿Está embarazada, da pecho, puede quedar embarazada, o le da de comer a un niño de seis años o menos? El estado dice que no más de una comida al mes de la mayoría del pescado de agua dulce. La trucha arcoíris y la café tienen menos mercurio: hasta una comida a la semana. De algunos lagos y lagunas, dice que nada.",
+   "cost": "gratis",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "Cuente sus comidas, y quédese con los peces chicos. El estado dice que coma bass, pickerel, white perch y yellow perch solo si miden 12 pulgadas o menos. Los peces más chicos del mismo tipo suelen tener menos mercurio.",
+   "cost": "gratis",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "¿Pescó un pez con llagas o bultos? No lo coma. Lávese las manos después de tocarlo.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Departamento de medio ambiente del estado (603-271-3503, de lunes a viernes, 8 a.m. a 4 p.m.)",
+   "why": "Revisa el agua potable pública y responde preguntas sobre los pozos de las casas. Para su propio sistema, llámelo primero.",
+   "url": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "name": "Su médico o clínica",
+   "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "Leímos la hoja del estado sobre el pescado, con fecha de 2021, el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales, así que puede faltar un lugar. La página del estado también tiene una parte sobre los PFAS en el pescado. Estaba cerrada en la copia que leímos, así que no la hemos revisado. Si este informe no dice nada de su lago o río, eso no quiere decir que su pescado sea seguro ni que se analizó. Esta tarjeta es sobre lo que usted pesca, no sobre el pescado de la tienda.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "New Hampshire card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read December 30, 2026 from copies Jonathan saved; no script may ask nh.gov or nh.us. State sheet ARD-EHP-25, 2021. The page's 'PFAS in Fish' part was closed in the saved copy."
+}

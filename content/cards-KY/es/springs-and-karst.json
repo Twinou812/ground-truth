@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Manantiales, sumideros y agua en tierra de cuevas",
+  "category": "water",
+  "what_it_is": "Gran parte de Kentucky está sobre karst: roca caliza llena de grietas, cuevas y sumideros. Un sumidero (hundimiento del terreno, 'sinkhole') es un hoyo por donde la lluvia baja directo. En el karst, esa agua puede correr rápido bajo tierra y salir en un manantial o un pozo casi sin limpiarse en el camino.",
+  "where_it_comes_from": "Más de la mitad de Kentucky está sobre karst, según el estado. En casi todo terreno, el agua baja despacio por la tierra, que filtra algunos gérmenes. En el karst, la lluvia, el estiércol, las aguas negras, el aceite y la basura pueden bajar por un sumidero y saltarse ese filtro. Por eso un manantial puede verse claro y frío y aun así llevar gérmenes. Claro no es lo mismo que limpio. Royal Spring, la fuente principal del agua de la ciudad de Georgetown, lo muestra. En pruebas de 2021 a 2022, antes de que la ciudad trate el agua, casi todas las muestras tenían E. coli, una señal de desechos de personas o animales. El conteo típico fue de unos 117 por cada 100 mililitros. El más alto fue de 1,733. Georgetown filtra y desinfecta el agua antes de mandarla a las casas. En un manantial al lado del camino nadie hace eso.",
+  "health": [
+    {
+      "statement": "Tomar agua de manantial o de pozo que nadie trata sí enferma a la gente a veces, con diarrea, vómito y cólicos. Algunos brotes han causado muertes.",
+      "certainty": "strong",
+      "who_studied": "Científicos de los CDC revisaron 248 brotes en EE. UU. relacionados con agua subterránea sin tratar, de 1971 a 2008. Al menos 23,478 personas se enfermaron y 13 murieron. En 172 de los brotes pudieron buscar las causas. Las aguas negras humanas fueron la fuente principal de los gérmenes. En 45 de ellos, los gérmenes se habían movido rápido por roca como el karst. En 36, antes hubo lluvia fuerte o una inundación.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de un manantial en tierra de cuevas probablemente lleva gérmenes, aunque se vea clara.",
+      "certainty": "moderate",
+      "who_studied": "Científicos de la Universidad de Kentucky analizaron Royal Spring, en Georgetown, cerca de una vez por semana durante un año. Encontraron E. coli en casi todas las muestras, de 12 a 1,733 por cada 100 mililitros. Buscaron un tipo peligroso de E. coli (O157:H7) y no lo encontraron. En Irlanda, diez años de pruebas en 132 fuentes de agua encontraron que los pozos y manantiales en karst tenían más probabilidad de tener E. coli que los de roca que guarda poca agua.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "El Cryptosporidium, un parásito que causa diarrea, puede viajar de un sumidero a un manantial y a un pozo. El cloro no lo mata bien.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 2011 tomó 36 muestras de agua de un solo sistema de karst: un sumidero, un manantial y un pozo unidos bajo tierra. El parásito estaba en el 78 por ciento de ellas, en cantidades pequeñas. El estudio analizó el agua, no a personas. El resumen que leímos no dice dónde está el sistema.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de manantial en zonas de granjas también puede llevar herbicidas y fertilizante. No se sabe si las cantidades encontradas en manantiales de Kentucky dañan a quienes la toman por años.",
+      "certainty": "unknown",
+      "who_studied": "En 2004, científicos federales tomaron 48 muestras de manantiales y arroyos a lo largo de Sinking Creek, en el condado de Breckinridge. La atrazina, un herbicida que se usa en el maíz, estaba en todas. Dos muestras de manantial pasaron el límite para agua potable. El nitrato quedó por debajo de su límite. Un estudio de la Universidad de Kentucky de 71,768 nacimientos encontró más partos prematuros en los condados con más atrazina en el agua pública. Comparó condados, no lo que tomó cada madre, así que no puede probar una causa.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés, los niños pequeños, las personas mayores y las personas con las defensas débiles, según el estado, porque los mismos gérmenes las enferman más. También tienen más riesgo las familias cuya agua viene de un manantial, un pozo poco profundo o una cisterna en tierra de cuevas, porque ninguna agencia la analiza por ellas. También las personas que llenan garrafas en un manantial al lado del camino cuando no tienen agua en la llave o no confían en ella.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA para la E. coli y los coliformes totales",
+      "value": "0",
+      "unit": "",
+      "note": "La meta es que no haya nada. Los sistemas públicos tienen que analizarlos. Un manantial al lado del camino no tiene esa regla.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para el nitrato (agua pública)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL, medido como nitrógeno. Por encima de esto, nadie debe tomarla, y menos un bebé. Vea la tarjeta del nitrato.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para la atrazina (agua pública)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, como promedio anual. La atrazina es un herbicida que se usa en el maíz. 'ppb' quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Manantiales, pozos privados y cisternas",
+      "value": "none",
+      "unit": "",
+      "note": "Ni la EPA ni el estado les ponen límites ni los analizan. Use los niveles de arriba como guía.",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No tome agua de un manantial al lado del camino, aunque sea clara y fría y su familia siempre la haya usado. A la pregunta de si es segura, el estado contesta 'No'. El agua puede cambiar rápido, así que una buena prueba no lo resuelve. Use agua de la llave, o embotellada si no confía en su llave.",
+      "cost": "gratis, o lo que cueste el agua embotellada",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Reports/FactSheets/DOW-DrinkingSpringWater-ADA.pdf"
+    },
+    {
+      "step": "¿No hay agua en la llave y solo tiene un manantial? Si está turbia, deje que se asiente o cuélela con un trapo limpio. Luego hiérvala a borbotones por 3 minutos. Hervir mata los gérmenes. No quita combustible, metales, nitrato ni químicos agrícolas. Para un bebé, use fórmula lista para tomar o agua embotellada. Si huele a combustible, no la use para nada.",
+      "cost": "gratis",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Drinking/Pages/information-for-consumers.aspx"
+    },
+    {
+      "step": "¿No puede hervirla? Los CDC dicen que agregue 8 gotas de cloro común sin aroma (5% a 9%) a 1 galón de agua clara. Use 16 gotas si está turbia o muy fría. Revuelva y espere 30 minutos. Nunca mezcle el cloro con otra cosa. No mata todos los parásitos, así que hierva cuando pueda. Tampoco quita químicos.",
+      "cost": "unos centavos",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "¿Su casa usa un manantial, un pozo o una cisterna? Analice gérmenes y nitrato cada año, después de una inundación y cuando el agua salga con lodo o cambie. Si sale con lodo después de llover, deje de tomarla hasta que una prueba nueva salga bien. Empiece con el departamento de salud de su condado y pregunte el precio.",
+      "cost": "varía por condado",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx"
+    },
+    {
+      "step": "Nunca eche basura, animales muertos, aceite, pintura, químicos agrícolas ni aguas negras en un sumidero. Pueden acabar en su propio pozo, en el de un vecino o en el agua de un pueblo. La ley estatal prohíbe los basureros abiertos, y las reglas de desechos protegen el karst por su nombre. Tampoco deje entrar animales ni su escurrimiento.",
+      "cost": "gratis",
+      "source": "https://www.uky.edu/KGS/karst/karst_pollution.php"
+    },
+    {
+      "step": "¿Vio un derrame, aguas negras o basura entrando a un sumidero o a un arroyo que se hunde? Llame al 1-800-928-2380, de día o de noche. Avise a los vecinos con pozos y manantiales que no usen el agua hasta que el estado o el departamento de salud diga más. Si alguien está en peligro, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "step": "Guarde agua antes de necesitarla, para que un manantial nunca sea su única opción. Los CDC dicen 1 galón por persona al día para al menos 3 días, y 2 semanas si puede. En febrero de 2026, algunas casas de las montañas pasaron hasta 10 días sin agua. Cambie el agua guardada de la llave cada 6 meses.",
+      "cost": "gratis con envases limpios",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Pregunte cómo analizar un manantial, un pozo o una cisterna, y cuánto cuesta. También por aguas negras cerca de un sumidero.",
+      "url": "https://www.chfs.ky.gov/agencies/dph/dafm/Pages/lhd.aspx"
+    },
+    {
+      "name": "Kentucky Division of Water (oficina estatal del agua), oficina principal (502-564-3410)",
+      "why": "Preguntas sobre manantiales, sumideros y agua subterránea. Pida la oficina regional que cubre su condado.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Pages/Regional-Offices.aspx"
+    },
+    {
+      "name": "Línea de emergencias ambientales de Kentucky, de día y de noche (1-800-928-2380)",
+      "why": "Un derrame, aguas negras o basura que llega a un sumidero, un manantial o un arroyo.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "name": "Laboratorios de agua potable certificados por Kentucky (lista del estado, abril de 2025)",
+      "why": "Busque un laboratorio para nitrato o químicos agrícolas. Llame primero para preguntar el precio y si acepta muestras de casas.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/LabCert/Documents/KYCertifiedDWLaboratoryList.pdf"
+    }
+  ],
+  "honest_limits": "No encontramos una lista de resultados de pruebas de los manantiales al lado del camino en Kentucky. Nadie analiza la mayoría, así que no podemos decir qué tan malo es uno en particular. Las pruebas de Georgetown fueron del agua antes del tratamiento, durante un año, y no dicen nada malo del agua de la llave de la ciudad. Las pruebas de Sinking Creek tienen más de 20 años. Esta aplicación no puede decirle si su casa o su pozo está sobre una cueva, ni a dónde va el agua de un sumidero cercano. Un manantial o pozo que hoy sale bien puede dañarse después de una sola tormenta. Esta tarjeta trata del agua. Si el suelo se está abriendo o su casa se está agrietando, salga, no deje que nadie se acerque y llame al 911.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes). || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): Leída por un segundo lector (IA) el 27 de diciembre de 2026: mismos cambios que en el inglés. Falta la lectura de una persona de habla nativa."
+}

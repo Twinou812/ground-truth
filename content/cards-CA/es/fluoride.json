@@ -1,0 +1,109 @@
+{
+  "where_it_comes_from": "El fluoruro alto en los pozos es casi siempre natural, de los minerales de la roca. En California es sobre todo un problema del desierto. En el Valle de Coachella, el Servicio Geológico de EE. UU. (USGS) analizó 37 pozos de casas en 2020. Calcula que el 24 por ciento del agua subterránea que usan las casas ahí pasa del límite del estado de 2 mg/L. También encontró fluoruro alto en partes de la zona del río Mojave, en el condado de San Bernardino, en 2018. En las zonas de desierto en general, hasta el 10 por ciento del agua subterránea que usan los sistemas públicos puede tener niveles altos. La mayoría del agua de las ciudades tiene mucho menos. Algunas ciudades agregan un poco para los dientes: el estado dice que casi el 60 por ciento de los californianos con agua de sistemas comunitarios tenía fluoruro agregado en 2022.",
+  "limits": [
+    {
+      "label": "Límite legal de California (agua pública)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "La mitad del límite de la EPA. Un sistema de agua en California no debe pasar de 2. Cuando uno lo pasa, sí aparece en las infracciones que usa esta app.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Fluoridation.html"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL (nivel máximo de contaminante), obligatorio para los sistemas de agua pública, fijado para proteger contra enfermedades de los huesos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de California",
+      "value": "1",
+      "unit": "mg/L",
+      "note": "No es un límite legal. Los científicos del estado la fijaron en 1997, antes de los estudios más nuevos sobre el aprendizaje de los niños.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Nivel secundario de la EPA",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secundario (guía), fijado para proteger contra las manchas en los dientes. No es obligatorio, pero los sistemas de agua comunitarios que tienen entre 2 y 4 mg/L deben avisar a sus clientes. La EPA aconseja usar otra agua para los niños de 8 años o menos cuando pasa de este nivel.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Guía de la World Health Organization (Organización Mundial de la Salud)",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Valor guía; es el nivel que la revisión del NTP de 2024 usó como punto de referencia.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use los niveles públicos de arriba como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Su agua pasa de 2 mg/L? Dé a los niños de 8 años o menos otra agua para tomar. El agua embotellada que dice 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) tiene poco o nada de fluoruro, a menos que la etiqueta diga que se agregó. Para un bebé, use fórmula lista para tomar, o mezcle el polvo con esa agua. Con 4 mg/L o más, los adultos también deben usar otra agua, o un filtro que quite el fluoruro.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Con agua de la ciudad, pregunte a su compañía de agua su nivel de fluoruro, natural y agregado, o búsquelo en su reporte anual del agua. La tabla pública más nueva del estado con las ciudades que agregan fluoruro es de 2016, así que no se confíe de ella.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Fluoridation.html"
+    },
+    {
+      "step": "Si tiene pozo, pida la prueba de fluoruro por su nombre, sobre todo si tiene un niño de 8 años o menos. Las pruebas comunes de cada año, de gérmenes y nitrato, no lo muestran. El estado calcula unos $50 a $70. En el condado de Santa Clara, muchos dueños de pozos pueden tener una prueba gratis que incluye fluoruro: 408-630-2300.",
+      "cost": "de gratis a $70",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "Diga al dentista de su hijo el nivel de fluoruro de su agua, alto o bajo, para que le aconseje sobre la pasta de dientes y otros productos con fluoruro.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    },
+    {
+      "step": "No cuente con hervir el agua. Hervirla no quita el fluoruro.",
+      "cost": "gratis",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el fluoruro es el tipo que NSF tiene en su lista para el fluoruro. Repita la prueba después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Pregunte su nivel de fluoruro y si agrega. El número está en su factura. El enlace busca su sistema y la oficina estatal que lo vigila.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "Mapa de laboratorios acreditados por el estado",
+      "why": "Encuentre un laboratorio cerca de usted. Pida el fluoruro por su nombre, pregunte el precio y si analiza agua de pozos de casas.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    },
+    {
+      "name": "Santa Clara Valley Water District (distrito de agua del valle de Santa Clara), línea de agua subterránea (408-630-2300)",
+      "why": "Prueba gratis para pozos de casas dentro de sus zonas de agua subterránea. Cubre fluoruro, nitrato, bacterias, sulfato y más.",
+      "url": "https://www.valleywater.org/your-water/groundwater/free-testing-domestic-well-owners"
+    },
+    {
+      "name": "Departamento de Salud Pública de California (CDPH), salud bucal (916-558-1784)",
+      "why": "Preguntas generales sobre el fluoruro y los dientes. Esta oficina apoya agregar fluoruro al agua.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/CDCB/Pages/OralHealthProgram/Fluoridation.aspx"
+    },
+    {
+      "name": "Junta Estatal del Agua (State Water Board), programa SAFER (916-445-5615)",
+      "why": "¿No tiene agua segura en casa hoy? Pida ayuda aquí. Quizá no contesten de noche ni en fin de semana. Pregunte también por pruebas de pozo gratis donde vive y qué pueden pedir los inquilinos. Los hogares tribales también pueden llamar.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    }
+  ],
+  "honest_limits": "Esta tarjeta trata del fluoruro que es alto de forma natural en el agua de pozo. Si las ciudades deben agregar fluoruro al agua es un debate político aparte, y esta tarjeta no toma partido. Los números del USGS son cálculos para toda una zona a partir de pocos pozos, así que no le dicen nada de su pozo. No encontramos un conteo de pozos de casas con más de 2 mg/L para todo el estado. En 2025, dice el estado, nueve sistemas públicos de agua pasaron el límite de California. No encontramos una lista del estado más nueva que la de 2016 con las ciudades que agregan fluoruro. El fluoruro también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, como el azúcar, la falta de atención dental y la boca seca, así que los dientes manchados o con caries no quieren decir por sí solos que el agua tenga la culpa.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/fluoride.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

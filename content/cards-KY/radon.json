@@ -1,0 +1,117 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The American Lung Association says about 37% of homes tested in Kentucky were at or above EPA's action level, more than 1 in 3 (December 2025). That counts only homes where someone tested, so the share of all homes could be different. The rock under the house matters too. A University of Kentucky team looked at 71,930 home tests from 1986 to 2017. On limestone, 55% of tests were over 4. On loose soil and sand, it was 21%. No kind of rock was always low.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your county health department for a free radon test kit. Some have them, not all. Some libraries lend a radon detector. In 2024 that included libraries in Rowan, Pulaski, Logan and Christian counties.",
+      "cost": "free",
+      "source": "https://uknow.uky.edu/uk-healthcare/make-home-radon-testing-your-new-year-s-resolution"
+    },
+    {
+      "step": "No free kit near you? Buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed. Between 2 and 4, think about fixing it.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that send the radon outside. Ask them to check that gas, oil or wood heaters still vent outside. Get more than one price. Test again after. Opening windows isn't enough: radon is usually back about 12 hours after they close. Sealing cracks alone hasn't been shown to work well.",
+      "cost": "varies; EPA says about as much as other common home repairs",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check the contractor before you pay. Kentucky law says people who test or fix radon for others must be certified. Ask to see it, or call the Kentucky Board of Radon Safety at 502-782-2782. You don't need it to test or fix a single-family house you own and live in. Renting? Give your landlord the result in writing.",
+      "cost": "free",
+      "source": "https://radon.ky.gov/Documents/KBRS%20Law%20and%20Regulations%20Mar.%202023.pdf"
+    },
+    {
+      "step": "Don't smoke inside. Radon and smoking together are much worse than either one alone. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Ask about free radon test kits and what your result means. The page links to each county's own site.",
+      "url": "https://www.chfs.ky.gov/agencies/dph/dafm/Pages/lhd.aspx"
+    },
+    {
+      "name": "Kentucky Board of Radon Safety (502-782-2782)",
+      "why": "Check that a radon tester or contractor is certified. Email: Radon@ky.gov.",
+      "url": "https://radon.ky.gov/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Kentucky radon map (state geologists, University of Kentucky)",
+      "why": "Shows what homes on your kind of rock tended to read. It can't show the level in your home.",
+      "url": "https://kygs.uky.edu/geology/radon/"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. The state also used to send free kits to people who asked online, but that form was closed when we looked. We couldn't confirm a phone number for the state radon office, or which counties have free kits today, so start with your county health department.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card, complete, written 2026-12-26 by an AI helper. Second reader: December 27, 2026 (see CHECK-KY-CARDS-2.md). NOBODY HAS CALLED ANY NUMBER. Pages came through a fetch tool that summarizes, often from a stored copy. FROM THE CHECKED WEST VIRGINIA CARD, word for word: what_it_is, all health statements, most_at_risk, limits, the first part of honest_limits, and steps 2 to 5 (joined and shortened). KENTUCKY FACTS: (1) 37%: American Lung Association release, December 29, 2025, read again today: 'about 37% of homes tested for radon in Kentucky had results that were at or above the action level' https://www.lung.org/media/press-releases/2025-kentucky-radon-release . (2) ROCK: PMID 33283125, PMC7682569, 71,930 tests, share over 148 Bq/m3 (4 pCi/L): limestone 55, loose 21; homes tested more than once are in it; row kgs-uk-radon-map-1986-2017. (3) FREE KITS AND LIBRARIES: University of Kentucky page, January 22, 2024, read by the source writer. 'Many' rests on that page and a 2017 state release ('several local health departments'). The state's own county list (TestKitContacts.pdf) would not open. HUMAN CHECK. (4) CERTIFICATION: KRS 309.436, effective July 14, 2022, read today at Justia and in the board's own booklet (March 2023, 'unofficial'): no person may measure, mitigate or analyze radon without certification; exempt: 'a single-family residential building that he or she owns and occupies'; an owner may also measure, but not fix, another building they own. Tenants are not named in the exemptions; the card doesn't tell a renter that they may or may not test. HUMAN CHECK with the board. (5) 502-782-2782 and Radon@ky.gov: the board's home page, stored December 25, 2026. That page links two national 'find a pro' lists. LEFT OUT ON PURPOSE: 502-564-4856, the state radon program's number, printed only in a 2017 release ('call first'); county figures from the same 2017 release; kit price (none found). The state radon page still prints EPA's old water hotline; not copied. 'Much worse than either one alone' is from CDC's radon page (source of step 7) and the health section. The Spanish quit line number differs on purpose (the national Spanish line), so that step's source differs too, as on the checked West Virginia card: https://cdc.gov/tobacco/campaign/tips/spanish/dejar-fumar/llamar-linea-dejar-fumar/index.html . SECOND READER, December 27, 2026: (a) 502-782-2782 IS the board's own line, no staff name: 'You may contact the radon safety board by emailing Radon@ky.gov or calling 502-782-2782.' (b) 'Many have them' is now 'some': the university page says 'if it is on the radon program list'. (c) The state's online kit form (https://prd.webapps.chfs.ky.gov/GenLogEX/Default.aspx?TK=84 , copy stored November 24, 2026) says 'The logging type you requested is no longer available'. The January 2024 university page still tells people to use it. (d) Heater line added: EPA's guide says a contractor may be 'concerned about backdrafting of combustion appliances'; backdrafting puts exhaust, carbon monoxide too, into the home (that last part is ours)."
+}

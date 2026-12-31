@@ -1,0 +1,100 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (lead, PCBs and mercury)",
+  "category": "water",
+  "what_it_is": "Some fish in Missouri waters hold chemicals you can't see, smell or taste. The main ones are lead from old mines, PCBs (old factory chemicals that build up in fat) and mercury (a metal that builds up in the meat).",
+  "where_it_comes_from": "Lead came from old mines in southeast Missouri and still sits in the mud of some rivers. PCBs came from old factories. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Chlordane, an old bug killer, is behind some of the advice too. The state's list was last changed in March 2024. We read it on December 30, 2026. The state says it has no regular schedule for changing it.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "People who eat more fish they catch in the Great Lakes area likely have more PCBs, mercury and lead in their blood.",
+      "certainty": "moderate",
+      "who_studied": "New York's health department tested 409 adults with fishing licences and 206 Burmese refugees in western New York from 2010 to 2015. The link was seen in the group with licences. The study measured blood, not illness.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "Some fish from the Big River likely still hold more lead than the state's advice allows. The kinds tested were longear sunfish and redhorse suckers.",
+      "certainty": "moderate",
+      "who_studied": "The U.S. Geological Survey and the Missouri Department of Conservation, with fish caught from 2005 to 2012. Lead was lower than in the past. The study measured fish, not people.",
+      "sources": [
+        "https://doi.org/10.1007/s00128-016-1850-3"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children under 13, and anyone who is pregnant, nursing or could get pregnant. The state has stricter advice for them. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Most the state advises of walleye or bass over 12 inches, for people who are or could get pregnant, are nursing, or are under 13",
+      "value": "1",
+      "unit": "meal a month",
+      "note": "For all Missouri waters, because of mercury. A meal is 8 ounces before cooking, for a 150-pound adult. This is advice, not a law.",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your water before you eat the catch. The state's list names each river or lake, the fish, and how often you can eat it. Some lines say 'do not eat,' for everyone.",
+      "cost": "free",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Old mining country: because of lead, no one should eat carp, sunfish, redhorse or other suckers from the Big River or lower Flat River. The same goes for sunfish from Big Creek near Glover, and for bottom-feeding fish from Adair, Sweetwater and Logan creeks in Reynolds County.",
+      "cost": "free",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "No one should eat largemouth or smallmouth bass from Lake Buteo at Knob Noster State Park, because of mercury. No one should eat sturgeon eggs from the Missouri or Mississippi River, because of PCBs. The state also says not to eat fish eggs in general.",
+      "cost": "free",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "There are more limits, like one meal a month of shovelnose sturgeon or buffalo from the big rivers. In Madison County, the state has a special warning about lead in suckers, carp and other bottom feeders. Read how to cut and cook them first.",
+      "cost": "free",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat, so don't count on it for lead either.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health department, fish advice (866-628-9891)",
+      "why": "Ask about fish from your lake or river.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. Many small lakes and streams have never had their fish tested, so no warning doesn't mean the fish were checked. This card names only some of the waters. Where a river is a border, the other state may have its own advice. It is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked TN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

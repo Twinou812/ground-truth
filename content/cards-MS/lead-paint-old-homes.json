@@ -1,0 +1,83 @@
+{
+  "where_it_comes_from": "Homes built before 1978 likely have some lead paint, often under newer layers. Dust builds up on windowsills, floors, porches and stairs, and sanding or scraping old paint during repairs spreads it. In Mississippi, the state health department counted 845 cases of children under 6 with a confirmed blood lead level of 5 µg/dL or higher from 2017 to 2021. A child high in two years counts twice. That was about 1 case for every 200 children tested. CDC now flags children at 3.5, so the same tests today would flag more children. Testing fell by half in those years, so some children with lead were likely missed.",
+  "health": [
+    {
+      "statement": "Lead does harm children's learning and attention, even at low levels, and some of the harm can be permanent. No safe blood lead level in children has been found.",
+      "certainty": "strong",
+      "who_studied": "CDC's review for its 2021 blood lead reference value update, and a pooled study of 1,333 children followed from birth or infancy in seven countries, which found lower IQ scores as blood lead rose, including at levels under 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Most children with lead in their blood don't look or act sick, so a blood test is the best way to know.",
+      "certainty": "strong",
+      "who_studied": "CDC guidance for parents and doctors. CDC says a blood lead test is the best way to tell.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "In studies, teaching families about lead or extra dust cleaning, by themselves, did not clearly lower children's blood lead. Cleaning is still recommended, but it doesn't replace fixing peeling paint and getting your child tested.",
+      "certainty": "moderate",
+      "who_studied": "A 2020 Cochrane review of 17 trials with 3,282 children under 6, mostly in low-income city neighborhoods in North America. Education or dust-control alone showed no clear drop in blood lead. The reviewers said better trials that fix several lead sources at once are needed.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "honest_limits": "We can only guess from the year homes in your area were built. That doesn't tell you whether your home has lead paint or whether it's peeling. Only a paint inspection or risk assessment can tell about your home, and only a blood test can tell about your child. Lead also comes from soil, old water pipes, some imported spices, pottery and remedies, which this card doesn't cover. The Mississippi counts here are from 2017 to 2021. They only cover children who were tested, and the state report we read doesn't list counties.",
+  "what_you_can_do": [
+    {
+      "step": "Clean weekly with water: wet-mop floors and wipe windowsills and window wells with a damp cloth. Don't dry sweep. Wash children's hands and toys often, and take shoes off at the door.",
+      "cost": "free",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Ask your child's doctor about a blood lead test. Children with Mississippi Medicaid must be tested at 12 months and again at 24 months. A child 24 months to 6 years old who was never tested should get one too. With other insurance or none, ask about cost, or call the state lead program at 601-576-7447 to arrange a test.",
+      "cost": "free with Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "Renting or buying a pre-1978 home? You should get a lead disclosure form, the 'Protect Your Family From Lead' booklet and a lead warning in the lease. Buyers get 10 days to have the home checked.",
+      "cost": "free",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Keep kids away from peeling paint and from surfaces they chew, like windowsills. Cover spots with contact paper or duct tape until they're fixed.",
+      "cost": "about $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Don't sand or scrape old paint yourself. Mississippi's environment department (MDEQ) certifies lead inspectors and renovation firms. Look one up in MDEQ's online list before you hire. Keep children and pregnant women away until cleanup is done.",
+      "cost": "free to look up; the work varies",
+      "source": "https://opcgis.deq.state.ms.us/ensearchonline/mississippi-lead-based-paint-certifications.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Department of Health, Lead Poisoning Prevention and Healthy Homes (601-576-7447)",
+      "why": "Arrange a lead test, and get help after a high result. The program's papers say it visits the home to look for lead when a child's confirmed level is 15 µg/dL or higher. Below that, it gives advice by phone and mail, so ask for it.",
+      "url": "https://msdh.ms.gov/leadfree"
+    },
+    {
+      "name": "Mississippi Department of Environmental Quality, lead paint program (601-961-5171)",
+      "why": "Certifies lead inspectors and renovation firms. Its 2018 guide says only owners working on the home they live in can skip this, and not if a child there has a high lead level. So if you rent and see your landlord's workers sanding or scraping old paint, call and ask.",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2018/02/Lead-Program-Common-Questions-2.6.18.pdf"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Questions about lead, and if you didn't get the lead disclosure form when renting or buying an older home.",
+      "url": "https://www.epa.gov/lead/forms/nlic"
+    },
+    {
+      "name": "Your child's doctor or clinic",
+      "why": "Ask about a blood lead test.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Mississippi overlay written 2026-12-25. Sources per fact: 1) MSDH '2017-2021 Blood Lead Surveillance Snapshot' https://msdh.ms.gov/Page/resources/19985.pdf (undated PDF, read twice): tested children under 6 = 41,811 / 39,433 / 35,918 / 26,721 / 21,097, which adds up to 164,980 as printed; 845 confirmed at 5 µg/dL or higher = 0.51% (about 1 in 195, written 'about 1 in every 200'); yearly 218+176+150+142+159 = 845. 'Testing fell by half' = 41,811 to 21,097 (16.2% to 8.2% of children under 6). 'Some children with lead were likely missed' is our inference from the drop, not a sentence in the report. The page also says 15 µg/dL or higher (confirmed venous) gets a home visit and environmental assessment; 5 and up gets phone counselling and mailings; 'universal blood lead testing is required for all children on Medicaid', at 12 and 24 months. No county counts in the report. No newer report was found. MPB (Oct 23, 2024) repeats 'close to 850'. 2) Program page https://msdh.ms.gov/Page/44,0,360.html also says 'a single venous blood lead level >= 15 µg/dL' for assessments and gives 601-576-7447. CHECK BY PHONE: CDC's reference value has been 3.5 since 2021, and Mississippi may have lowered its home visit level since these papers. 3) Phone 601-576-7447 'arrange a lead screening' and 'MDEQ keeps a list of certified inspectors': https://msdh.ms.gov/leadfree and https://msdh.ms.gov/Page/41,0,176.html (undated). 4) Medicaid 24 to 72 months catch-up test: Medicaid.gov EPSDT lead page (as in the Texas base). 5) MDEQ certification: directory page lists Lead Inspector, Lead Renovator Firm, Lead Renovator, Risk Assessor and others, with expiry dates: https://opcgis.deq.state.ms.us/ensearchonline/mississippi-lead-based-paint-certifications.aspx . MDEQ 'Lead Program Common Questions' (Feb 2018) says no person may do lead paint work in pre-1978 housing or child-occupied places without certification as inspector, renovator, firm and so on, state renovation rules in force since March 31, 2010; an owner working in their own home is exempt unless others live there or a child there has a high lead level: https://www.mdeq.ms.gov/wp-content/uploads/2018/02/Lead-Program-Common-Questions-2.6.18.pdf . It gives the Lead Section as 601-961-5171 or toll free 1-877-671-7139; the toll-free number was seen only in that 2018 paper, so it is NOT on the card. 6) The MDEQ lead page itself lists only named staff lines (601-961-5630 coordinator, 5787, 5592, 5777) and two of them don't match their own links, so the card uses the main line 601-961-5171 (MDEQ contact page, 'General Inquiries'). Kept from the Texas base: cleaning, contact paper, disclosure steps and their sources; the 'only way to know' line softened to 'best way', which is CDC's wording. The base 'limits' have no Texas facts and are unchanged. || SECOND READER, 2026-12-26: (1) 845 is cases, not children: the report says a child positive in more than one year is counted in each. The yearly rate was 0.42% to 0.53%, then 0.75% in 2021. 'Would flag more' is plain arithmetic: a lower cutoff catches more children. (2) HOME VISIT AT 15: the state's clinician guide of May 31, 2023 also says 'BLL ≥15 refer for home visit and environmental assessment', so 15 is newer than 2021. The older report's own table puts home visits at 20 and up. Call 601-576-7447. (3) Landlords: the 2018 guide limits the exemption to 'residential dwellings they own and occupy'; it does not name landlords. (4) The Chemical Laboratory's 2024 list also has a lead test for paint chips or playground soil at $15 (662-325-3428). Not on the card: we didn't read how to take a chip safely."
+}

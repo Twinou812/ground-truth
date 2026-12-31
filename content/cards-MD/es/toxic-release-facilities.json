@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, papeleras, plantas de luz y de metal) con 10 o más trabajadores de tiempo completo deben informar si usan más de cierta cantidad de un químico de la lista. Los números son casi siempre cálculos anuales de las propias empresas. En Maryland, 159 instalaciones están en el archivo de la EPA para 2025 (Ground Truth las contó el 30 de diciembre de 2026).",
+  "what_you_can_do": [
+    {
+      "step": "¿Fuego, explosión, un olor químico fuerte, o alguien herido? Primero aléjese, y luego llame al 911. Después reporte el derrame o escape al estado, de día o de noche: 866-633-4686.",
+      "cost": "gratis",
+      "source": "https://mde.maryland.gov/Pages/EmergencyResponse.aspx"
+    },
+    {
+      "step": "Por olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame al estado: 866-633-4686. Repórtelo cada vez. Un registro de fechas y horas ayuda a un inspector.",
+      "cost": "gratis",
+      "source": "https://mde.maryland.gov/Pages/EmergencyResponse.aspx"
+    },
+    {
+      "step": "¿Le preocupa un niño, un embarazo o un químico cerca de usted? Llame a la línea estatal de salud ambiental: 866-703-3266. Dígales el nombre del químico o de la planta, si lo sabe, y lo que ha notado.",
+      "cost": "gratis",
+      "source": "https://health.maryland.gov/phpa/OEHFP/EH/Pages/harmful-algae-blooms.aspx"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "¿Vive cerca de una planta grande? Mire AirNow en los días malos, cierre las ventanas cuando huela humo o químicos, y pida a la planta su teléfono de emergencia y cómo avisa a los vecinos.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea estatal del medio ambiente, de día o de noche (866-633-4686)",
+      "why": "Reporte un derrame, aguas negras, humo, un olor fuerte, algas o peces muertos. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://mde.maryland.gov/Pages/EmergencyResponse.aspx"
+    },
+    {
+      "name": "Línea estatal de salud ambiental (866-703-3266)",
+      "why": "Pregunte por plomo, radón, algas y qué significa un resultado para su salud.",
+      "url": "https://health.maryland.gov/phpa/OEHFP/EH/Pages/harmful-algae-blooms.aspx"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no dicen qué llegó a su casa. Muchas emisiones están permitidas. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico y muchos químicos, así que un lugar sin instalaciones del TRI igual puede tener contaminación.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Maryland card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 159 facilities: facilities.json, reporting year 2025."
+}

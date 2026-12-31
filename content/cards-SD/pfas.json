@@ -1,0 +1,197 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"forever chemicals\")",
+  "category": "water",
+  "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied.",
+  "where_it_comes_from": "PFAS get into water from factories that make or use them and from some firefighting foams. They have also been used in food packaging, carpets, clothing and other products. Most people take in some PFAS from food too, so water may be only part of the total. Near polluted sites, drinking water can be the main source. In South Dakota, the best known place is Ellsworth Air Force Base, near Box Elder, where the pollution reached wells off the base. The Air Force counted 25 home wells, and one public well at a mobile home park, over its old line of 70 parts per trillion (ppt), as of March 31, 2026. EPA's limit for tap water is much lower: 4. In Sioux Falls, PFAS were found in city wells near the airport, and the city stopped using them. It says monthly tests of its treated water found none from November 2023 through May 2024. In September 2024, a river test found PFAS at 9 of 11 spots on the Big Sioux River. That is river water, not tap water.",
+  "health": [
+    {
+      "statement": "PFAS likely raise cholesterol, a fat in the blood.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies, a national science group, reviewed the human studies in 2022 and rated the evidence for this link \"sufficient.\" A 2025 review of 74 studies also found the link in adults, but not in pregnant women. Another 2025 review, by scientists at consulting firms, was less sure, because studies that followed people over time did not show it clearly. A 2020 review by scientists who studied one highly exposed community found no link with heart disease itself.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "PFOA likely raises the risk of kidney cancer in people with high exposure for years. Expert groups do not fully agree on how strong the proof in people is.",
+      "certainty": "moderate",
+      "who_studied": "A study of 32,254 adults whose water was polluted by a chemical plant, or who worked there, found more kidney cancer with more PFOA, but chance could not be ruled out. That research grew out of a lawsuit settlement paid for by the company that ran the plant, and a science panel chosen under the settlement ran it. The National Academies (2022) rated the kidney cancer link \"sufficient.\" The World Health Organization's cancer agency (IARC) said in 2023 that PFOA causes cancer, based mostly on animal studies and on changes seen in exposed people. It called the direct proof in people \"limited\" and PFOS only \"possibly\" cancer-causing. A 2025 review of three blood-test studies (1,011 patients) found no clear link.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "PFOA and PFOS in the mother's blood are likely linked with slightly lower birth weight.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated slower growth before and after birth \"sufficient.\" A 2023 review of 21 studies found babies weighed about 2 ounces (59 grams) less for each tenfold rise in the mother's PFOA. Some scientists think part of this may come from normal body changes in pregnancy and not from PFAS. In a town with very high PFAS in its water, boys weighed slightly less and girls slightly more.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "PFAS may also be linked with testicular cancer, high blood pressure in pregnancy, changes in liver tests, thyroid disease and ulcerative colitis (a bowel disease). This is not settled.",
+      "certainty": "low",
+      "who_studied": "The National Academies (2022) rated these links \"limited or suggestive.\" The science panel that studied the highly exposed community found a \"probable link\" in 2012 between PFOA and most of them. In 2020, former panel members said the evidence overall was still limited.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drank water high in PFAS for years, such as people living near a polluted site, and people who work where PFAS are made. Pregnancy, early childhood and older age are times when the body may be more sensitive. PFAS can pass to a baby before birth and in breast milk. Even so, ATSDR says the benefits of breastfeeding outweigh the possible risks from PFAS, based on what is known now.",
+  "limits": [
+    {
+      "label": "EPA legal limit for PFOA (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Set in 2024. Systems must meet it by April 26, 2029. In May 2026 EPA proposed letting systems ask for two more years, to April 2031. That was not final when we checked on December 25, 2026. The limit is a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "EPA legal limit for PFOS (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Same dates and same yearly average as PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "EPA health goal for PFOA and PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "A goal, not enforceable. EPA lists heart, immune and liver effects and some cancers as the reasons.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for PFHxS, PFNA and GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt for each one, in the 2024 rule. EPA proposed in May 2026 to drop these three limits. That was not final when we checked on December 25, 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "EPA limit for a mix of four PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "A score, called a Hazard Index, that adds up PFHxS, PFNA, GenX and PFBS. Over 1 is over the limit. EPA proposed in May 2026 to drop this one too. Not final when we checked.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "Level the Air Force used for help near Ellsworth",
+      "value": "70",
+      "unit": "ppt",
+      "note": "An older federal advice level, from 2016. The Air Force's count of wells still uses it. A base newsletter from March 2025 says wells over three times EPA's limits now come first for help. For PFOA and PFOS, that is 12 ppt (our math). Ask what applies to you today.",
+      "source": "https://www.afcec.af.mil/Portals/17/documents/Environment/Emerging%20contaminants/AirForce_PFAS_Snapshot_Q2_2026FINAL.pdf"
+    },
+    {
+      "label": "South Dakota limit",
+      "value": "none",
+      "unit": "",
+      "note": "We found no South Dakota limit of its own. The state's page gives the federal dates, and no South Dakota test results.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PFAS.aspx"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA does not regulate private wells. Use the public water limits as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Home well near Ellsworth, Box Elder or Boxelder Creek? Call the base: 605-385-5056. Ask for a PFAS test and your exact numbers. In March 2025 it said it would retest wells, and help first those over three times EPA's limit. Told you're 'under 70'? You may still be over. Until you know, drink and mix formula with bottled or certified-filter water.",
+      "cost": "cost of bottled water",
+      "source": "https://www.ellsworth.af.mil/Portals/146/March%202025%20Newsletter-Final.pdf"
+    },
+    {
+      "step": "On town or rural water, ask your water system for its newest PFOA and PFOS results, its yearly average, and what it plans to do. Water systems must have their first federal tests done by April 2027.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "step": "Don't boil water to get rid of PFAS. EPA says heating or boiling can't remove them. You can still bathe and shower. EPA says only a small amount gets in through the skin.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "If you breastfeed, ATSDR and CDC advise most mothers to keep going, and to bring questions to their doctor. Mixing formula with water high in PFAS? Use other water or a certified filter (next step). On a well, use bottled water until nitrate is tested too. Ready-to-feed formula needs no water.",
+      "cost": "free",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "To lower PFAS at home, look for a filter certified to NSF/ANSI 53 or NSF/ANSI 58 \"for PFAS reduction.\" Reverse osmosis, activated carbon and ion exchange filters can all work. Change the filter on schedule, because an old one can let more PFAS through.",
+      "cost": "about $20 to more than $1,000, plus new filters",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "Don't expect a filter to promise zero. NSF says a certified filter must bring PFAS below 20 ppt. EPA says certification doesn't yet show that a filter gets down to its limit of 4 ppt, but that lowering PFAS still helps.",
+      "cost": "free",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    },
+    {
+      "step": "On a well near an airport, a fire training site, a factory or a landfill? No agency tests it for you, and the state lab lists no PFAS test. The state's list of certified labs shows three, all out of state. Ask their price, and if they test home wells. Over 4 ppt of PFOA or PFOS? Drink other or filtered water.",
+      "cost": "varies; ask the lab",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/LaboratoryCert.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for PFAS test results, the yearly average, and the plan and date for lowering it.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Ellsworth Air Force Base, Public Affairs (605-385-5056)",
+      "why": "Home wells near the base: tests and filters. The number is from a March 2025 newsletter.",
+      "url": "https://www.ellsworth.af.mil/Portals/146/March%202025%20Newsletter-Final.pdf"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR), Drinking Water Program (605-773-3754)",
+      "why": "PFAS results and plans for a water system the state oversees.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8, water systems on tribal lands (1-800-227-8917)",
+      "why": "EPA, not the state, oversees most tribal water systems. Call your tribe's water office first, then ask EPA for the drinking water program. We found no after-hours number.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about PFAS. ATSDR also has a sheet to take to your doctor. A blood test can show some PFAS in your blood, but it can't tell you if you will get sick.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce PFOA and PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "A PFAS test shows the water on the day it was taken, and only for the PFAS that the lab looked for. The highest result is not the average, and neither one is a test of your own tap. No result on record does not mean there is no PFAS. Most studies compare groups of people, so they can't say what will happen to you. Many looked at people who also took in PFAS from food and other sources. The best known community studies looked at people with far more PFOA in their blood than most Americans. They were paid for under a lawsuit settlement. Federal rules may change: two EPA proposals and a court case about these limits were still open when we checked on December 25, 2026. The Ellsworth count is of wells over 70 ppt. It doesn't say how many are between 4 and 70. By 2023 the Air Force had tested 117 wells there. The Sioux Falls tests we could read end in May 2024. A 2023 test at Mount Rushmore found 9.8 ppt of PFOS, over the limit of 4. In May 2024, that was the only South Dakota place over in EPA's results, so check your report for newer ones. We found no PFAS tests of home wells in the rest of the state.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. SHARED SOURCES: (a) 605-773-3754 is the DANR Drinking Water Program, on its program page, the 2025 compliance report and the 2020 permitting guide; weekdays 8 to 5 Central is from the 2021 Public Notification Handbook. (b) State lab 605-773-3368 and 1-800-738-2301 (in state only) and prices: https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/ , 'Content last updated: September 22, 2026', read again today; shipping and turnaround are not on it. Bottle order form: test-a-private-well page, updated October 5, 2026. (c) The state's test of a new well covers bacteria, nitrate, sodium, sulfate and conductivity: https://danr.sd.gov/OfficeOfWater/DrinkingWater/NewWellSamplingProgram.aspx (read by the source helper). (d) EPA Region 8 1-800-227-8917: EPA contact list updated May 27, 2026; no after-hours number on it. (e) 2025 compliance report (May 9, 2026): 13 violations of a legal limit: nitrate 1, gross alpha 5, combined radium 3, E. coli 4. It names no system and doesn't say if tribal systems are in it. The PDF tables came through scrambled: HUMAN CHECK. (f) EPA violation records pulled December 28, 2026 by the source helper. (g) EPA's old hotline number, the operators' weekend line and staff members' own lines are left out on purpose. || PFAS. Whole card. Health, limits, filter, boiling and breastfeeding text: word for word the second-read Kentucky copy of the shared card (states/shared-cards/pfas.json; see its notes for the science and rule sources). RULE STATUS dates of December 25, 2026 are that card's check: RECHECK monthly. ELLSWORTH: Air Force snapshot, 'Current as of 31 March 2026': '25 off-base PDWWs impacted: 4 connected to municipal water, 17 FSI, 2 BWP, 1 pending response action, 1 well abandoned.' and '1 public well impacted: FSI at mobile home park'. The 70 ppt line: the snapshot's basis and the July 11, 2023 briefing (117 wells tested; 23 wells serving 94 homes over). Area words from EPA's community profile (https://semspub.epa.gov/work/08/2188125.pdf). HUMAN CHECK, call 605-385-5056 (only in a March 2025 newsletter): does help now start at 4 ppt? The 2026 town hall slides would not open. SIOUX FALLS: city page (https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/pfas-faqs), no page date. Number of wells shut (21) is from the press only, so left off. RIVER: Brookings Register, November 22, 2024. MOUNT RUSHMORE: news story, May 2024; the app's EPA data (UCMR 5) is newer and should win. LABS: state list read today, no date: PFAS at Energy Laboratories (Billings, 406-252-6325), Alliance Technical Group (Ohio, 330-253-8211), Symbio (San Diego, 858-257-0159); it doesn't say if they take home samples. State lab's price list has no PFAS row (our reader's answer today). April 2027 for first tests is from the checked cards. No South Dakota PFAS advice on fish was read, so the fish step is left out. || SECOND READER, December 28, 2026: SETTLED IN PART, the source files' open question of 70 or 4 ppt: the base's March 2025 newsletter, read twice, says 'Drinking water wells with PFAS levels greater than three times the MCLs will be prioritized,' 'point-of-use treatment systems (which filters water at a single tap) will be installed as an interim measure' and 'The Air Force will also resample wells that were tested previously to ensure PFAS levels are below the new MCLs.' Three times 4 ppt is 12 (our math). The newsletter doesn't mention bottled water, so that is off the contact line; the 2026 snapshot counts 2 wells on it. Nobody has confirmed the rule still holds: CALL 605-385-5056. The snapshot: 'Data based on previous DOW action level of 70 ppt for PFOA and PFOS.' Two staff members' lines in the newsletter are left off. Called December 31, 2026, number is right: 605-385-5056 (Ellsworth Air Force Base). Only the number was checked, not the open questions."
+}

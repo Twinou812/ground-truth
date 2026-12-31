@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap, a damaged casing or a bad seal. Floods and well repairs are common times for this. City water is treated, but a water system can put out a notice when something goes wrong. On the state's list for the third quarter of 2026, two small systems were out of line with the germ rule, one of them a school with E. coli. Another 24 systems had a problem with a well or tank that wasn't repaired in time. That is not a bad water test, but the state says it could affect health if it isn't fixed.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Nevada.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "The University of Nevada's well guide says any coliform means the water isn't clean enough to drink. Disinfect the well and test again before you drink from it.",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there's a water notice? Read exactly which kind, because the wrong step can hurt you. Call your water company (the number is on your bill) or check its website. We found no public list of water notices for Nevada, and this app can't show live ones. The state office answers weekdays, 8 to 5: 775-687-9521.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "step": "'Boil water'? Bring it to a full rolling boil for 1 minute, or 3 minutes above 6,500 feet, as on Mount Charleston. Do this for drinking, cooking, ice, brushing teeth and washing food, even with a filter. For a baby, use ready-to-feed formula if you can. You can shower, but don't swallow the water. Give small children a sponge bath.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "A 'do not drink' notice is different. Don't boil. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. Boiling makes nitrate and arsenic stronger, and it doesn't remove lead or algae toxins.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well, test for coliform every year, and after a flood, a repair, or a change in color, taste or smell. Get the clean bottle from the lab, don't rinse it, keep the sample cold and bring it back right away. In southern Nevada, ask about a free test: 702-759-1000.",
+      "cost": "varies, ask the lab",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "Well test positive? Use bottled water until the well is disinfected and a new test is clean. If you have none, boil it for 1 minute (3 above 6,500 feet). Don't give a baby boiled well water unless a test shows nitrate and arsenic are low. Arsenic is common in Nevada wells, and boiling makes it stronger.",
+      "cost": "varies",
+      "source": "https://www.waterboards.ca.gov/gama/docs/coc_bacteria_indicators.pdf"
+    },
+    {
+      "step": "Find how germs get in, such as a bad well cap or a nearby septic system. Then have a well contractor disinfect it (shock chlorination), and test again before you drink the water. If your well has arsenic, chlorine can raise it for a while, so test for that too. If germs keep coming back, add a chlorine or ultraviolet (UV) system.",
+      "cost": "varies",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well"
+    },
+    {
+      "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. Have an electrician or well contractor check it first. Use bottled water, and don't wash with the well water either, until a test is clean. Boiling or chlorine won't take out farm chemicals.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "State office for public water systems, weekdays 8 to 5. Ask about a notice, or how to read a well test.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District, well water tests (702-759-1000)",
+      "why": "Ask about a free test for home wells in southern Nevada.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "State sheet: how to clean a well with bleach",
+      "why": "In English. CDC says a well or pump contractor should do this job, because it can be dangerous. The sheet leaves out two warnings: turn off the power before you open the well, and don't drink or bathe in the water until the job is done. Use plain, unscented bleach, never with ammonia. Keep the flushed water out of your septic tank. Test for germs 7 to 10 days later.",
+      "url": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/disinfect_domestic_well.pdf"
+    },
+    {
+      "name": "Northern Nevada Public Health, Environmental Health front desk (775-328-2434)",
+      "why": "Permits to drill, deepen or plug a well in Washoe County. It doesn't oversee the water quality of home wells.",
+      "url": "https://www.nnph.org/programs-and-services/environmental-health/land-development/well-program.php"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "Ask for a coliform and E. coli test, the price and the drop-off hours. The list is a picture, so call the state if you can't read it.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "EPA, not the state, oversees public water on tribal lands. State lists leave it out, so call your tribe's water office first.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one clean test doesn't mean the well stays clean. A standard E. coli test doesn't tell you whether the dangerous kinds of E. coli are there. Area data says nothing about your own well; only testing does. We found no public list of boil or do-not-drink notices in force, for the state or for tribal lands. If this app shows no notice, that does not mean there is none. We found no count of Nevada home wells with germs. When EPA's record says a violation is 'returned', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || GERMS. STATE LIST: Rye Patch Petroleum (corrective actions) and Sandy Valley High School (120 people, E. coli limit; EPA rows from February 24, 2026); 24 systems with 'FAILURE ADDRESS DEFICIENCY (GWR)', the largest Jackpot, 1,240 people. 'a well or tank' is our plain wording for 'significant deficiencies'. BOIL: CDC, 1 minute, 3 above 6,500 feet. Mount Charleston as the example is from general knowledge (about 7,500 feet); Ely sits just under 6,500. STATE WELL SHEET read today: unscented bleach, stand 12 to 24 hours, sample after about a week. It has no date, prints 775-687-9520 and warns about neither electricity nor arsenic. The ammonia line is standard safety advice, not on the sheet. WELL GUIDE: University of Nevada Cooperative Extension SP 00-20, updated January 11, 2012: coliform at least once a year, sterile bottle, don't rinse, keep cool; its phones are old and not printed. Health statements and flood step: second-read cards. 775-328-2434 is the front desk on the county well page. || SECOND READER, Dec 27, 2026: the state's bleach sheet, which the card sent people to, has no warning about electricity or about drinking the water during the job. Added both, plus CDC's advice that a contractor should do it (https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html, read today) and the sheet's own septic tank warning. CDC says test 7 to 10 days later. State list and county page reopened and agree."
+}

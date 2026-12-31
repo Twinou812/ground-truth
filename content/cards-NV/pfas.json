@@ -1,0 +1,178 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"forever chemicals\")",
+  "category": "water",
+  "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied.",
+  "where_it_comes_from": "PFAS get into water from factories that make or use them and from some firefighting foams. They have also been used in food packaging, carpets, clothing and other products. Most people take in some PFAS from food too, so water may be only part of the total. Near polluted sites, drinking water can be the main source. Nevada has tested public water since November 2023, and its table has results for 164 water systems. Seven had at least one sample at 4 ppt or more of PFOA or PFOS. In Elko, one sample had 46 ppt of PFOS in January 2025. In Fernley, one well had 11.3 ppt of PFOS in May 2025, and water entering the city's pipes had 5.6 in April 2024 and 4.4 in November 2024. In the Reno area, one test spot had 47 ppt of PFOA and 20 of PFOS on one day in May 2023. By November its water company's highest PFOS was 6, and its 2026 report shows PFOS no higher than 5.3. That report doesn't list PFOA. Some high results are from single wells before mixing. But the ones from Elko and Reno were taken where water enters the pipes, so they may be close to what some people drank. The Las Vegas Valley Water District found no PFOA or PFOS in 2025. It found small amounts of two other PFAS that have no federal limit.",
+  "health": [
+    {
+      "statement": "PFAS likely raise cholesterol, a fat in the blood.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies, a national science group, reviewed the human studies in 2022 and rated the evidence for this link \"sufficient.\" A 2025 review of 74 studies also found the link in adults, but not in pregnant women. Another 2025 review, by scientists at consulting firms, was less sure, because studies that followed people over time did not show it clearly. A 2020 review by scientists who studied one highly exposed community found no link with heart disease itself.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "PFOA likely raises the risk of kidney cancer in people with high exposure for years. Expert groups do not fully agree on how strong the proof in people is.",
+      "certainty": "moderate",
+      "who_studied": "A study of 32,254 adults whose water was polluted by a chemical plant, or who worked there, found more kidney cancer with more PFOA, but chance could not be ruled out. That research grew out of a lawsuit settlement paid for by the company that ran the plant, and a science panel chosen under the settlement ran it. The National Academies (2022) rated the kidney cancer link \"sufficient.\" The World Health Organization's cancer agency (IARC) said in 2023 that PFOA causes cancer, based mostly on animal studies and on changes seen in exposed people. It called the direct proof in people \"limited\" and PFOS only \"possibly\" cancer-causing. A 2025 review of three blood-test studies (1,011 patients) found no clear link.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "PFOA and PFOS in the mother's blood are likely linked with slightly lower birth weight.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated slower growth before and after birth \"sufficient.\" A 2023 review of 21 studies found babies weighed about 2 ounces (59 grams) less for each tenfold rise in the mother's PFOA. Some scientists think part of this may come from normal body changes in pregnancy and not from PFAS. In a town with very high PFAS in its water, boys weighed slightly less and girls slightly more.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "PFAS may also be linked with testicular cancer, high blood pressure in pregnancy, changes in liver tests, thyroid disease and ulcerative colitis (a bowel disease). This is not settled.",
+      "certainty": "low",
+      "who_studied": "The National Academies (2022) rated these links \"limited or suggestive.\" The science panel that studied the highly exposed community found a \"probable link\" in 2012 between PFOA and most of them. In 2020, former panel members said the evidence overall was still limited.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drank water high in PFAS for years, such as people living near a polluted site, and people who work where PFAS are made. Pregnancy, early childhood and older age are times when the body may be more sensitive. PFAS can pass to a baby before birth and in breast milk. Even so, ATSDR says the benefits of breastfeeding outweigh the possible risks from PFAS, based on what is known now.",
+  "limits": [
+    {
+      "label": "EPA legal limit for PFOA (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Set in 2024. Systems must meet it by April 26, 2029. In May 2026 EPA proposed letting systems ask for two more years, to April 2031. That was not final when we checked on December 25, 2026. The limit is a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "EPA legal limit for PFOS (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Same dates and same yearly average as PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "EPA health goal for PFOA and PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "A goal, not enforceable. EPA lists heart, immune and liver effects and some cancers as the reasons.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for PFHxS, PFNA and GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt for each one, in the 2024 rule. EPA proposed in May 2026 to drop these three limits. That was not final when we checked on December 25, 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "EPA limit for a mix of four PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "A score, called a Hazard Index, that adds up PFHxS, PFNA, GenX and PFBS. Over 1 is over the limit. EPA proposed in May 2026 to drop this one too. Not final when we checked.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA does not regulate private wells. Use the public water limits as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your water system for its newest PFOA and PFOS results, its yearly average, and what it plans to do. Nevada approved testing for all public water systems in November 2024. In Fernley or Elko, ask if the sources with high results are still in use. Pregnant, or mixing formula there? Until you know, use a certified filter (step 5) or ready-to-feed formula.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/water/pfas-in-nevada/"
+    },
+    {
+      "step": "Don't boil water to get rid of PFAS. EPA says heating or boiling can't remove them.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "You can still bathe and shower. EPA says only a small amount of PFAS gets in through the skin.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "If you breastfeed, ATSDR and CDC advise most mothers to keep going, and to bring questions to their doctor. If you use powdered or concentrated formula, ATSDR says to use water from a safe source. If your water has high PFAS, that means other water or a certified filter (next step). Ready-to-feed formula needs no water.",
+      "cost": "free",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "To lower PFAS at home, look for a filter certified to NSF/ANSI 53 or NSF/ANSI 58 \"for PFAS reduction.\" Reverse osmosis, activated carbon and ion exchange filters can all work. Change the filter on schedule, because an old one can let more PFAS through.",
+      "cost": "about $20 to more than $1,000, plus new filters",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "Don't expect a filter to promise zero. NSF says a certified filter must bring PFAS below 20 ppt. EPA says certification doesn't yet show that a filter gets down to its limit of 4 ppt, but that lowering PFAS still helps.",
+      "cost": "free",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for PFAS test results, the yearly average, and the plan and date for lowering it.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "State office for public water systems. Ask for PFAS results for your system.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Nevada PFAS map",
+      "why": "The state's own results on a map. It also shows soil and groundwater tests on or near military bases, which are not tap water. Wells are drawn as areas about 3 miles wide.",
+      "url": "https://arcgis.water.nv.gov/enterprise/apps/experiencebuilder/experience/?id=05b295ce8d4a4e2bbbd8fb45625680d9"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about PFAS. ATSDR also has a sheet to take to your doctor. A blood test can show some PFAS in your blood, but it can't tell you if you will get sick.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce PFOA and PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "A PFAS test shows the water on the day it was taken, and only for the PFAS that the lab looked for. The highest result is not the average, and neither one is a test of your own tap. No result on record does not mean there is no PFAS. Most studies compare groups of people, so they can't say what will happen to you. Many looked at people who also took in PFAS from food and other sources. The best known community studies looked at people with far more PFOA in their blood than most Americans. They were paid for under a lawsuit settlement. Federal rules may change: two EPA proposals and a court case about these limits were still open when we checked on December 25, 2026. Nevada's 'at 4 ppt or more' means single samples, not yearly averages, so it is not a count of violations. We don't know if the high sources in Fernley, Elko and the Reno area are still used. We found no free PFAS test for home wells, and only a few home wells in Nevada have been tested for a public study.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || PFAS. Complete card, copied from the second-read Oregon card. Local parts: the end of where_it_comes_from, step 1, contacts 2 and 3, the end of honest_limits. STATE TABLE (https://arcgis.water.nv.gov/arcgis/rest/services/Hosted/NDEP_PFAS_Sampling_Locations_and_Results_view/FeatureServer/4), read live by the source helper on December 26, 2026, not by me: 164 systems with a number; seven with a sample at 4 ppt or more: Fernley (PFOS 11.3, Well 13, May 2025; 8.99 in January 2026; five wells at 4 or more), Elko (PFOS 46 at one entry point, January 2025; PFOA 5.9, July 2024), Truckee Meadows (one well, May 2023: PFOA 47, PFOS 20; PFOS 6 in November 2023), Topaz Lake Water Co, Natchez School, Hodges Transportation, Riverside Resort. Elko's 46 is an ENTRY POINT, which is closer to what people drink than a raw well. HUMAN CHECK FIRST: Elko, Fernley and Truckee Meadows (775-834-8118): are those sources in use, and what is the yearly average? RENO REPORT: 'PFOS 0.0053 ppb ND 0.0053' (a national survey test; year of the sample not clear). LAS VEGAS: PFOA and PFOS N/D; PFHxA up to 0.0056 and PFPeA up to 0.0048 ppb were found, no federal limit. PROGRAM: NDEP page read today: 'sampling began in November of 2023'; contract for all public water systems approved November 2024. HOME WELLS: same page: a 2023 USGS study found none in three private wells. Map link opened by the source helper only as a listing. The state follows EPA's limits, by its own page. || SECOND READER, Dec 27, 2026: reran the state's table for PFOS and PFOA at 4 or more, all seven systems agree. FIXED: the card said most high results were 'not tap water', but the table marks the Elko and Reno samples and two from Fernley in 2024 (5.6 and 4.4) as entry points, where water goes into the pipes. The Reno 47 is an entry point too. It may be one well's own entry point, so how many homes got it is not known. Elko had four PFOS samples at 4 or more: 12, 6.9, 46 and 7.9. The advice for pregnancy and formula until a family knows is ours. CALL Elko and Fernley first."
+}

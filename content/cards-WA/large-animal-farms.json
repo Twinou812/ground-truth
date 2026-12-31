@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise thousands of animals in one place, like chickens, hogs or cows. Manure and used bedding are kept in ponds or piles and then spread on fields. They hold germs and nitrogen, and give off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "The state's Department of Ecology gives a permit to places that keep animals in pens or barns for a long time and let pollution reach water. The permits in force now run from January 6, 2023 to January 5, 2028. This report doesn't count these farms or map them.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "EPA limit for nitrate in public drinking water",
+      "value": "10",
+      "unit": "mg/L",
+      "note": "It doesn't bind a home well, but it is a good yardstick for yours. Manure is one source of nitrate. We didn't look for a state rule on how far a farm must be from a home, or on smell.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Manure in a creek, a pond that is spilling, or spraying in the rain? Stay out of the water. Write down the place and time and take a photo from the road or your own land. Then call the state's spill line, day or night: 800-258-5990.",
+      "cost": "free",
+      "source": "https://ecology.wa.gov/footer-pages/report-an-environmental-issue/report-a-spill"
+    },
+    {
+      "step": "On a well? Test for germs and nitrate every year, and both after a flood. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger. Some homes in the Lower Yakima Valley can get a free test.",
+      "cost": "$21 to $55 for one test, the state says",
+      "source": "https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Want to know the rules for a farm near you? The state's page on animal farms has the permits, and the plans farms send in for the public to review. Ask the Department of Ecology if a farm near you has one.",
+      "cost": "free",
+      "source": "https://ecology.wa.gov/regulations-permits/permits-certifications/concentrated-animal-feeding-operation"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State Department of Ecology",
+      "why": "Ask how to see a permit file.",
+      "url": "https://ecology.wa.gov/regulations-permits/permits-certifications/concentrated-animal-feeding-operation"
+    },
+    {
+      "name": "State spill line, day and night (800-258-5990)",
+      "why": "If anyone is in danger, call 911 first.",
+      "url": "https://ecology.wa.gov/footer-pages/report-an-environmental-issue/report-a-spill"
+    },
+    {
+      "name": "Your county health department",
+      "why": "Ask how to test a home well, where the labs are, and what a result means.",
+      "url": "https://www.usa.gov/local-governments"
+    }
+  ],
+  "honest_limits": "This report doesn't count these farms in Washington, or say how close one is to your home. No farm shown doesn't mean there is none. A farm with a permit hasn't broken a rule just by having one. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. The studies here are about hog farms in North Carolina, not farms in Washington. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. "
+}

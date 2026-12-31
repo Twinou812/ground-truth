@@ -1,0 +1,98 @@
+{
+  "where_it_comes_from": "Nuestro mapa muestra 4 centros de datos en Massachusetts. Viene de OpenStreetMap, que hacen voluntarios, así que le pueden faltar algunos. El 8 de septiembre de 2026, el gobierno del estado emitió una orden sobre los centros de datos nuevos que usarían más de 25 megavatios de luz. Las agencias del estado no pueden darles un permiso hasta que muestren que cumplen lo que el estado espera sobre el aire, el agua y el trato con los vecinos, y entreguen un acuerdo de beneficios para la comunidad. Las reglas cambian rápido, así que pregunte también a su pueblo.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como causa conocida de cáncer en 2012, sobre todo por estudios de trabajadores muy expuestos, como mineros. No encontramos estudios de vecinos de centros de datos de Massachusetts.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usarán los centros de datos en Massachusetts, ni el efecto en el agua de un pueblo, porque no encontramos un número estatal y los planes siguen cambiando.",
+      "certainty": "unknown",
+      "who_studied": "La orden del estado de septiembre de 2026 nombra el agua entre lo que un centro de datos grande debe mostrar al estado antes de recibir un permiso. Un centro de datos que compra agua de la ciudad usa el agua del pueblo, así que pregunte a la compañía de agua.",
+      "sources": [
+        "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de la Universidad de Columbia sobre estudios de Estados Unidos encontró evidencia mixta y dijo que el aumento de la demanda no era la causa principal de las alzas recientes. No encontramos un estudio de centros de datos y recibos de luz en Massachusetts.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Centros de datos que cubre la orden del estado",
+      "value": "más de 25",
+      "unit": "megavatios en la hora de más uso",
+      "note": "Orden Ejecutiva 658. Es una regla sobre permisos, no un límite de salud.",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones de planificación y zonificación de su pueblo (planning board, zoning). Pregunte si el pueblo escribe reglas para centros de datos, cómo recibir los avisos de las reuniones y cuándo puede hablar la gente.",
+      "cost": "gratis",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su pueblo: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "Pida los documentos. La ley de documentos públicos de Massachusetts (Public Records Law) le da a toda persona el derecho de verlos. Si una oficina le dice que no, tiene 90 días para apelar ante el supervisor estatal de documentos públicos: 617-727-2832. La orden del estado también prohíbe los acuerdos de secreto entre las oficinas estatales de permisos y los proyectos de centros de datos, salvo donde la ley los permite.",
+      "cost": "preguntar es gratis; las copias pueden costar",
+      "source": "https://www.sec.state.ma.us/divisions/public-records/public-records.htm"
+    },
+    {
+      "step": "¿Le preocupa el agua? Pregunte a la compañía de agua si el proyecto usará su agua, y cuánta en un día de calor. Si su pozo baja, anote la fecha, tome una foto y avise a la junta de salud local.",
+      "cost": "gratis",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? La orden del estado dice que la oficina estatal de servicios públicos debe fijar tarifas para que los demás clientes no paguen las líneas que necesitan los centros de datos. ¿Preguntas? Llámela: 877-886-5066. Por humo o polvo, llame a la línea estatal de calidad del aire: 800-882-1497.",
+      "cost": "gratis",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de planificación de su pueblo",
+      "why": "Zonificación, reuniones y qué se planea cerca de usted.",
+      "url": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "name": "Oficina estatal de servicios públicos, DPU (877-886-5066)",
+      "why": "Pregunte por los precios de la luz y qué pagan los clientes.",
+      "url": "https://www.mass.gov/how-to/file-a-complaint-involving-a-gas-electric-or-water-company"
+    },
+    {
+      "name": "División estatal de documentos públicos (617-727-2832)",
+      "why": "Si una oficina del pueblo o del estado no le muestra un documento público.",
+      "url": "https://www.sec.state.ma.us/divisions/public-records/public-records.htm"
+    },
+    {
+      "name": "Línea estatal de calidad del aire (800-882-1497)",
+      "why": "Reporte humo, polvo o un olor fuerte de un negocio.",
+      "url": "https://www.mass.gov/info-details/open-burning-safety"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA hecha por la compañía Anthropic. La IA funciona en centros de datos, así que quien hizo la IA que escribió esto tiene un interés en el tema. No revisamos si usa uno en Massachusetts. Ground Truth no está a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces dice 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Massachusetts card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 4 mapped data centers: OpenStreetMap. Executive Order 658 read in full to section 5. Town pauses (Lowell, Westfield and others) were seen only in a search and are left out."
+}

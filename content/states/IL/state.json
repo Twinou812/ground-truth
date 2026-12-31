@@ -1,0 +1,3075 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      600,
+      629
+    ]
+  ],
+  "water_lookup": "https://water.epa.state.il.us/dww/index.jsp",
+  "water_office": {
+    "phone": "2177850561",
+    "en": "the state's drinking water office",
+    "es": "a la oficina estatal de agua potable"
+  },
+  "links": {
+    "boil": "https://epa.illinois.gov/content/dam/soi/en/web/epa/about-us/quick-answer-directory/documents/quick-answer-directory.pdf",
+    "radon": "https://iemaohs.illinois.gov/nrs/radon.html",
+    "pfas": "https://epa.illinois.gov/topics/water-quality/pfas.html"
+  },
+  "fish_list": {
+    "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+    "read": "2026-12-30"
+  },
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. In Illinois, EPA worked out about 4 in 5 of its water maps by computer, and 163 systems have no map. So a system listed here may not be yours, and yours may be missing. The order goes by how many people live inside each outline. It doesn't mean the first one serves you. No bill and no system? You may be on a well.",
+      "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. En Illinois, la EPA hizo por computadora cerca de 4 de cada 5 de sus mapas del agua, y 163 sistemas no tienen mapa. Así que un sistema de esta lista quizás no sea el suyo, y el suyo puede faltar. El orden va por cuánta gente vive dentro de cada contorno. No significa que el primero le sirva a usted. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Search the state's list of water systems",
+        "es": "Buscar en la lista de sistemas de agua del estado (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60403",
+        "60435",
+        "60441"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the city of Crest Hill, in Will County",
+        "es": "Consejo sobre el agua para la ciudad de Crest Hill, en el condado de Will"
+      },
+      "en": "Is your water from the city of Crest Hill? In EPA's tests, PFOA, a forever chemical, measured 11.1 parts per trillion (ppt) at one place in June 2023 and 13.7 in December 2023. Ground Truth worked out the average: 12.4. The state and federal limit is 4, but it doesn't apply until 2029. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Crest Hill? En las pruebas de la EPA, el PFOA, un químico eterno, tuvo 11.1 partes por billón (ppt) en un punto en junio de 2023 y 13.7 en diciembre de 2023. Ground Truth calculó el promedio: 12.4. El límite estatal y federal es 4, pero no se aplica hasta 2029. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the city of Crest Hill: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 12.4 parts per trillion of PFOA, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la ciudad de Crest Hill: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 12.4 partes por billón de PFOA, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "IL1970250"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1970250"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through December 2023. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta diciembre de 2023. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "62024"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the village of East Alton, in Madison County",
+        "es": "Consejo sobre el agua para el pueblo de East Alton, en el condado de Madison"
+      },
+      "en": "Is your water from the village of East Alton? In EPA's tests, PFOA, a forever chemical, measured 8.5 parts per trillion (ppt) in March 2025 and 16 in September 2025. Ground Truth worked out the average: 12.2. The state and federal limit is 4, but it doesn't apply until 2029. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del pueblo de East Alton? En las pruebas de la EPA, el PFOA, un químico eterno, tuvo 8.5 partes por billón (ppt) en marzo de 2025 y 16 en septiembre de 2025. Ground Truth calculó el promedio: 12.2. El límite estatal y federal es 4, pero no se aplica hasta 2029. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the village of East Alton: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 12.2 parts per trillion of PFOA, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene del pueblo de East Alton: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 12.2 partes por billón de PFOA, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "IL1190200"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1190200"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through September 2025. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta septiembre de 2025. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1194280"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "advice": true,
+      "en": "EPA's tests here didn't find PFOA, a forever chemical, in February 2024, and found 18 parts per trillion in August 2024. That averages 9, by our math. The state and federal limit of 4 doesn't apply until 2029. The two tests are far apart, so ask for a newer one, and if there is a filter. Until you know, a filter certified to reduce PFAS (NSF/ANSI 53 or 58) is a careful choice. Boiling doesn't help.",
+      "es": "Las pruebas de la EPA no encontraron aquí PFOA, un químico eterno, en febrero de 2024, y encontraron 18 partes por billón en agosto de 2024. Eso da un promedio de 9, según nuestra cuenta. El límite estatal y federal, 4, no se aplica hasta 2029. Las dos pruebas son muy distintas, así que pida una más nueva, y pregunte si hay un filtro. Hasta saberlo, un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58) es una opción prudente. Hervir no ayuda.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61554"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of Marquette Heights, in Tazewell County",
+        "es": "Consejo sobre el agua para la ciudad de Marquette Heights, en el condado de Tazewell"
+      },
+      "en": "Is your water from the city of Marquette Heights? The state's list shows three forever chemicals (PFAS) in a test of March 6, 2025: PFOA at 10 parts per trillion (ppt), PFOS at 12, and PFHxS at 21. The state's limits are 4, 4 and 10, but they don't apply until 2029. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Marquette Heights? La lista del estado muestra tres químicos eternos (PFAS) en una prueba del 6 de marzo de 2025: PFOA en 10 partes por billón (ppt), PFOS en 12 y PFHxS en 21. Los límites del estado son 4, 4 y 10, pero no se aplican hasta 2029. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the city of Marquette Heights: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. The state's list shows three of these chemicals over limits that start in 2029. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la ciudad de Marquette Heights: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. La lista del estado muestra tres de estos químicos por encima de los límites que empiezan en 2029. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "IL1790400"
+        ]
+      },
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1790400"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's list came out in 2025. It doesn't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La lista del estado salió en 2025. No muestra si después se agregó un filtro.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1970200"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 4.6 and PFOS at 5.9 parts per trillion here, from a test in June 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 4.6 y PFOS en 5.9 partes por billón, de una prueba de junio de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1190250"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 8.4 parts per trillion here, from a test in December 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 8.4 partes por billón, de una prueba de diciembre de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0970200"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOS at 5 parts per trillion here, from a test in August 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOS en 5 partes por billón, de una prueba de agosto de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1770200"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOS at 4.8 parts per trillion here, from a test in January 2025. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOS en 4.8 partes por billón, de una prueba de enero de 2025. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0950200"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 5.9 parts per trillion here, from a test in October 2023. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 5.9 partes por billón, de una prueba de octubre de 2023. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0950050"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 9.4 and PFOS at 4.8 parts per trillion here, from a test in June 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 9.4 y PFOS en 4.8 partes por billón, de una prueba de junio de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1075030"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 5.5 parts per trillion here, from a test in August 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 5.5 partes por billón, de una prueba de agosto de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1435030"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOS at 4.5 parts per trillion here, from a test in February 2025. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOS en 4.5 partes por billón, de una prueba de febrero de 2025. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0690160"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOS at 4.6 parts per trillion here, from a test in February 2025. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOS en 4.6 partes por billón, de una prueba de febrero de 2025. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1115700"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 8.3 parts per trillion here, from a test in November 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 8.3 partes por billón, de una prueba de noviembre de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0335030"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOS at 4.6 parts per trillion here, from a test in September 2024. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOS en 4.6 partes por billón, de una prueba de septiembre de 2024. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0890800"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 5.7 parts per trillion here, from a test in February 2025. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 5.7 partes por billón, de una prueba de febrero de 2025. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1975105"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFOA at 7.2 and PFOS at 5.6 parts per trillion here, from a test in March 2021. That is an old test, not today's water. The state's limit of 4 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFOA en 7.2 y PFOS en 5.6 partes por billón, de una prueba de marzo de 2021. Es una prueba vieja, no el agua de hoy. El límite del estado, 4, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1190150"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFHxS at 13 parts per trillion here, from a test in April 2022. That is an old test, not today's water. The state's limit of 10 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFHxS en 13 partes por billón, de una prueba de abril de 2022. Es una prueba vieja, no el agua de hoy. El límite del estado, 10, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL2015500"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFHxS at 15 parts per trillion here, from a test in August 2023. The state's limit of 10 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFHxS en 15 partes por billón, de una prueba de agosto de 2023. El límite del estado, 10, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1435470"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFHxS at 14 parts per trillion here, from a test in October 2024. The state's limit of 10 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFHxS en 14 partes por billón, de una prueba de octubre de 2024. El límite del estado, 10, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL2010350"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's 2025 list of PFAS (forever chemicals) shows PFHxS at 12 parts per trillion here, from a test in February 2025. The state's limit of 10 starts in April 2029. Ask for the newest result. A filter certified to reduce PFAS can lower it.",
+      "es": "La lista de PFAS (químicos eternos) del estado de 2025 muestra aquí PFHxS en 12 partes por billón, de una prueba de febrero de 2025. El límite del estado, 10, empieza en abril de 2029. Pida el resultado más nuevo. Un filtro certificado para reducir PFAS puede bajarlo.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+      "link": {
+        "en": "Open the state's PFAS list (PDF)",
+        "es": "Abrir la lista de PFAS del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "en": "The state tested 1,749 community water systems for PFAS (forever chemicals) in 2020 and 2021. This report uses newer tests: EPA's, from 2023 to 2025, and the state's 2025 list, with the date of each test on it. In 2026 Illinois set its own limits: 4 parts per trillion for PFOA and PFOS, and 10 for some others. Water systems must meet them from April 26, 2029. No result here doesn't mean there is none.",
+      "es": "El estado buscó PFAS (químicos eternos) en 1,749 sistemas comunitarios de agua en 2020 y 2021. Este informe usa pruebas más nuevas: las de la EPA, de 2023 a 2025, y la lista del estado de 2025, con la fecha de cada prueba de esa lista. En 2026 Illinois puso sus propios límites: 4 partes por billón para el PFOA y el PFOS, y 10 para otros. Los sistemas deben cumplirlos desde el 26 de abril de 2029. Si aquí no hay resultado, no quiere decir que no haya PFAS.",
+      "url": "https://epa.illinois.gov/topics/water-quality/pfas.html",
+      "link": {
+        "en": "Read the state's page on PFAS",
+        "es": "Leer la página del estado sobre los PFAS (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60502",
+        "60503",
+        "60504",
+        "60505",
+        "60506",
+        "60510",
+        "60519",
+        "60538",
+        "60540",
+        "60542",
+        "60555",
+        "60563",
+        "60564",
+        "60585"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of Aurora, in Kane County",
+        "es": "Consejo sobre el agua para la ciudad de Aurora, en el condado de Kane"
+      },
+      "en": "Is your water from the city of Aurora? In its newest lead test on the state's site, from January through June 2026, 1 in 10 taps had 25.7 parts per billion (ppb) or more. The city lists a certified filter as one way to cut it. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de la ciudad de Aurora? En su prueba de plomo más nueva en la página del estado, de enero a junio de 2026, 1 de cada 10 llaves tenía 25.7 partes por mil millones (ppb) o más. La ciudad menciona un filtro certificado como una forma de bajarlo. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the city of Aurora: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 630-256-3254, or the state: 217-785-0561.",
+        "es": "Si su agua viene de la ciudad de Aurora: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 630-256-3254, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0894070"
+        ]
+      },
+      "url": "https://yourvoice.aurora.il.us/leadnotice",
+      "link": {
+        "en": "Read the city's own advice",
+        "es": "Leer el consejo de la ciudad (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0894070"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2024 report to the state lists 16,463 lead service lines and 913 of unknown material, out of 49,624. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2024 muestra 16,463 tuberías de servicio de plomo y 913 de material desconocido, de 49,624. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60035",
+        "60040"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of Highwood, in Lake County",
+        "es": "Consejo sobre el agua para la ciudad de Highwood, en el condado de Lake"
+      },
+      "en": "Is your water from the city of Highwood? In its newest lead test on the state's site, from June through September 2024, 1 in 10 taps had 76 parts per billion (ppb) or more. Nothing newer was there on December 30. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de la ciudad de Highwood? En su prueba de plomo más nueva en la página del estado, de junio a septiembre de 2024, 1 de cada 10 llaves tenía 76 partes por mil millones (ppb) o más. No había nada más nuevo el 30 de diciembre. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the city of Highwood: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2024, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 847-432-1924, or the state: 217-785-0561.",
+        "es": "Si su agua viene de la ciudad de Highwood: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2024, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 847-432-1924, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0970550"
+        ]
+      },
+      "url": "https://cityofhighwood.com/357/Lead-Service-Lines-and-Lead-Testing",
+      "link": {
+        "en": "Read the city's own advice",
+        "es": "Leer el consejo de la ciudad (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0970550"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 60 lead service lines and 1 of unknown material, out of 1,130. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 60 tuberías de servicio de plomo y 1 de material desconocido, de 1,130. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61330"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of LaMoille, in Bureau County",
+        "es": "Consejo sobre el agua para el pueblo de LaMoille, en el condado de Bureau"
+      },
+      "en": "Is your water from the village of LaMoille? In its newest lead test on the state's site, for the period ending in June 2026, 1 in 10 taps had 22.3 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de LaMoille? En su prueba de plomo más nueva en la página del estado, del periodo que terminó en junio de 2026, 1 de cada 10 llaves tenía 22.3 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of LaMoille: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 815-638-2965, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de LaMoille: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 815-638-2965, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0110500"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0110500"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 3 lead service lines and 273 of unknown material, out of 365. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 3 tuberías de servicio de plomo y 273 de material desconocido, de 365. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60062",
+        "60093"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Northfield, in Cook County",
+        "es": "Consejo sobre el agua para el pueblo de Northfield, en el condado de Cook"
+      },
+      "en": "Is your water from the village of Northfield? In its newest lead test on the state's site, from July through December 2026, 1 in 10 taps had 21 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de Northfield? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 21 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of Northfield: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 847-784-3581, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Northfield: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 847-784-3581, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0312100"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312100"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 91 lead service lines and 0 of unknown material, out of 2,061. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 91 tuberías de servicio de plomo y 0 de material desconocido, de 2,061. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60045"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of Lake Forest, in Lake County",
+        "es": "Consejo sobre el agua para la ciudad de Lake Forest, en el condado de Lake"
+      },
+      "en": "Is your water from the city of Lake Forest? In its newest lead test on the state's site, from July through December 2026, 1 in 10 taps had 36 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de la ciudad de Lake Forest? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 36 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the city of Lake Forest: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 847-810-4651, or the state: 217-785-0561.",
+        "es": "Si su agua viene de la ciudad de Lake Forest: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 847-810-4651, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0970800"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0970800"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 288 lead service lines and 66 of unknown material, out of 6,888. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 288 tuberías de servicio de plomo y 66 de material desconocido, de 6,888. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61379"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Wyanet, in Bureau County",
+        "es": "Consejo sobre el agua para el pueblo de Wyanet, en el condado de Bureau"
+      },
+      "en": "Is your water from the village of Wyanet? In its newest lead test on the state's site, for the period ending in June 2026, 1 in 10 taps had 19.5 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de Wyanet? En su prueba de plomo más nueva en la página del estado, del periodo que terminó en junio de 2026, 1 de cada 10 llaves tenía 19.5 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of Wyanet: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 815-699-2631, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Wyanet: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 815-699-2631, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0111150"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0111150"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 256 lead service lines and 0 of unknown material, out of 426. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 256 tuberías de servicio de plomo y 0 de material desconocido, de 426. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60103",
+        "60118",
+        "60120",
+        "60123",
+        "60124",
+        "60175",
+        "60177",
+        "60192"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of Elgin, in Kane County",
+        "es": "Consejo sobre el agua para la ciudad de Elgin, en el condado de Kane"
+      },
+      "en": "Is your water from the city of Elgin? In its newest lead test on the state's site, from July through December 2026, 1 in 10 taps had 15.2 parts per billion (ppb) or more. The city has a filter program: call 311. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de la ciudad de Elgin? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 15.2 partes por mil millones (ppb) o más. La ciudad tiene un programa de filtros: llame al 311. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the city of Elgin: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 847-931-6744, or the state: 217-785-0561.",
+        "es": "Si su agua viene de la ciudad de Elgin: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 847-931-6744, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0894380"
+        ]
+      },
+      "url": "https://elginil.gov/1975/Lead-Information",
+      "link": {
+        "en": "Read the city's own advice",
+        "es": "Leer el consejo de la ciudad (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0894380"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2024 report to the state lists 10,206 lead service lines and 1,553 of unknown material, out of 34,194. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2024 muestra 10,206 tuberías de servicio de plomo y 1,553 de material desconocido, de 34,194. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60053"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Morton Grove, in Cook County",
+        "es": "Consejo sobre el agua para el pueblo de Morton Grove, en el condado de Cook"
+      },
+      "en": "Is your water from the village of Morton Grove? In its newest lead test on the state's site, for the period ending in June 2026, 1 in 10 taps had 17.4 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de Morton Grove? En su prueba de plomo más nueva en la página del estado, del periodo que terminó en junio de 2026, 1 de cada 10 llaves tenía 17.4 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of Morton Grove: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 847-470-5235, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Morton Grove: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 847-470-5235, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0311950"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311950"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 2,153 lead service lines and 1,754 of unknown material, out of 8,274. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 2,153 tuberías de servicio de plomo y 1,754 de material desconocido, de 8,274. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61236",
+        "61244",
+        "61265",
+        "61282"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the city of East Moline, in Rock Island County",
+        "es": "Consejo sobre el agua para la ciudad de East Moline, en el condado de Rock Island"
+      },
+      "en": "Is your water from the city of East Moline? In its newest lead test on the state's site, from July through December 2026, 1 in 10 taps had 25 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de la ciudad de East Moline? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 25 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the city of East Moline: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 309-752-1520, or the state: 217-785-0561.",
+        "es": "Si su agua viene de la ciudad de East Moline: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 309-752-1520, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL1610250"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1610250"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2024 report to the state lists 1,581 lead service lines and 4,186 of unknown material, out of 7,172. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2024 muestra 1,581 tuberías de servicio de plomo y 4,186 de material desconocido, de 7,172. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60439",
+        "60441",
+        "60464",
+        "60491"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Lemont, in Cook County",
+        "es": "Consejo sobre el agua para el pueblo de Lemont, en el condado de Cook"
+      },
+      "en": "Is your water from the village of Lemont? In its newest lead test on the state's site, for the period ending in June 2026, 1 in 10 taps had 25 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de Lemont? En su prueba de plomo más nueva en la página del estado, del periodo que terminó en junio de 2026, 1 de cada 10 llaves tenía 25 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of Lemont: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 630-257-1550, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Lemont: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 630-257-1550, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0311620"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311620"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2022 report to the state lists 3 lead service lines and 2,132 of unknown material, out of 6,396. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2022 muestra 3 tuberías de servicio de plomo y 2,132 de material desconocido, de 6,396. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60118"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of East Dundee, in Kane County",
+        "es": "Consejo sobre el agua para el pueblo de East Dundee, en el condado de Kane"
+      },
+      "en": "Is your water from the village of East Dundee? In its newest lead test on the state's site, from July through December 2026, 1 in 10 taps had 17 parts per billion (ppb) or more. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene del pueblo de East Dundee? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 17 partes por mil millones (ppb) o más. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from the village of East Dundee: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2026, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 224-293-7114, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de East Dundee: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2026, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 224-293-7114, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0890250"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0890250"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2024 report to the state lists 222 lead service lines and 332 of unknown material, out of 1,491. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2024 muestra 222 tuberías de servicio de plomo y 332 de material desconocido, de 1,491. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "62450"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Acorn Acres Mobile Home Park, in Richland County",
+        "es": "Consejo sobre el agua para Acorn Acres Mobile Home Park, en el condado de Richland"
+      },
+      "en": "Is your water from Acorn Acres Mobile Home Park? In its newest lead test on the state's site, for the period ending in June 2019, 1 in 10 taps had 152.8 parts per billion (ppb) or more. That is old, but we found nothing newer. The action level is 15. Tests are mostly at homes likely to have lead pipes. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de Acorn Acres Mobile Home Park? En su prueba de plomo más nueva en la página del estado, del periodo que terminó en junio de 2019, 1 de cada 10 llaves tenía 152.8 partes por mil millones (ppb) o más. Es vieja, pero no encontramos nada más nuevo. El nivel de acción es 15. Casi siempre se analizan casas con probables tubos de plomo. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from Acorn Acres Mobile Home Park: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site, from 2019, was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Ask the people who run it, or call the state: 217-785-0561.",
+        "es": "Si su agua viene de Acorn Acres Mobile Home Park: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado, de 2019, pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Pregunte a quienes lo manejan, o llame al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL1590220"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1590220"
+      ],
+      "en": "What to do about lead is in the box above. The system's 2019 report to the state lists 0 lead service lines and 0 of unknown material, out of 22. A service line is the pipe from the street to a home.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El informe del sistema al estado de 2019 muestra 0 tuberías de servicio de plomo y 0 de material desconocido, de 22. Esa tubería va de la calle a la casa.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1874000"
+      ],
+      "en": "EPA's file still shows 75.8 parts per billion of lead here. The state's site has a newer test: 5.8. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 75.8 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 5.8. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL2035165"
+      ],
+      "en": "EPA's file still shows 37 parts per billion of lead here. The state's site has a newer test: 0. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 37 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 0. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0990200"
+      ],
+      "en": "EPA's file still shows 31.6 parts per billion of lead here. The state's site has a newer test: 6.6. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 31.6 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 6.6. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0110850"
+      ],
+      "en": "EPA's file still shows 21 parts per billion of lead here. The state's site has a newer test: 14. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 21 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 14. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0750650"
+      ],
+      "en": "EPA's file still shows 21 parts per billion of lead here. The state's site has a newer test: 15. That is right at the action level, 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 21 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 15. Está justo en el nivel de acción, 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0314120"
+      ],
+      "en": "EPA's file still shows 20 parts per billion of lead here. The state's site has a newer test: 1.6. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 20 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 1.6. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1770050"
+      ],
+      "en": "EPA's file still shows 19 parts per billion of lead here. The state's site has a newer test: 0. The action level is 15. Your own tap can differ, so ask how to get it tested.",
+      "es": "El archivo de la EPA todavía muestra aquí 19 partes por mil millones de plomo. La página del estado tiene una prueba más nueva: 0. El nivel de acción es 15. Su propia llave puede ser distinta, así que pregunte cómo analizarla.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0316000"
+      ],
+      "en": "The system's 2024 report to the state lists 150,767 lead service lines and 251,569 of unknown material, out of 487,347. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 150,767 tuberías de servicio de plomo y 251,569 de material desconocido, de 487,347. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310510"
+      ],
+      "en": "The system's 2022 report to the state lists 15,201 lead service lines and 303 of unknown material, out of 15,731. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 15,201 tuberías de servicio de plomo y 303 de material desconocido, de 15,731. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL2010300"
+      ],
+      "en": "The system's 2022 report to the state lists 12,823 lead service lines and 26,961 of unknown material, out of 61,342. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 12,823 tuberías de servicio de plomo y 26,961 de material desconocido, de 61,342. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310630"
+      ],
+      "en": "The system's 2024 report to the state lists 11,542 lead service lines and 0 of unknown material, out of 16,665. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 11,542 tuberías de servicio de plomo y 0 de material desconocido, de 16,665. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310810"
+      ],
+      "en": "The system's 2024 report to the state lists 10,564 lead service lines and 0 of unknown material, out of 14,657. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 10,564 tuberías de servicio de plomo y 0 de material desconocido, de 14,657. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1435030"
+      ],
+      "en": "The system's 2022 report to the state lists 10,322 lead service lines and 19,772 of unknown material, out of 64,419. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 10,322 tuberías de servicio de plomo y 19,772 de material desconocido, de 64,419. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310840"
+      ],
+      "en": "The system's 2024 report to the state lists 6,644 lead service lines and 83 of unknown material, out of 7,066. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 6,644 tuberías de servicio de plomo y 83 de material desconocido, de 7,066. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1130200"
+      ],
+      "en": "The system's 2024 report to the state lists 5,866 lead service lines and 8,933 of unknown material, out of 32,091. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 5,866 tuberías de servicio de plomo y 8,933 de material desconocido, de 32,091. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0010650"
+      ],
+      "en": "The system's 2022 report to the state lists 5,457 lead service lines and 32 of unknown material, out of 18,230. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 5,457 tuberías de servicio de plomo y 32 de material desconocido, de 18,230. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311830"
+      ],
+      "en": "The system's 2020 report to the state lists 5,000 lead service lines and 0 of unknown material, out of 6,237. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2020 muestra 5,000 tuberías de servicio de plomo y 0 de material desconocido, de 6,237. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1610450"
+      ],
+      "en": "The system's 2022 report to the state lists 4,675 lead service lines and 0 of unknown material, out of 17,066. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 4,675 tuberías de servicio de plomo y 0 de material desconocido, de 17,066. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310390"
+      ],
+      "en": "The system's 2020 report to the state lists 4,358 lead service lines and 1,499 of unknown material, out of 9,678. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2020 muestra 4,358 tuberías de servicio de plomo y 1,499 de material desconocido, de 9,678. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0314030"
+      ],
+      "en": "The system's 2024 report to the state lists 3,912 lead service lines and 81 of unknown material, out of 20,539. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 3,912 tuberías de servicio de plomo y 81 de material desconocido, de 20,539. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312250"
+      ],
+      "en": "The system's 2022 report to the state lists 3,777 lead service lines and 5,041 of unknown material, out of 12,611. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 3,777 tuberías de servicio de plomo y 5,041 de material desconocido, de 12,611. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311350"
+      ],
+      "en": "The system's 2024 report to the state lists 3,767 lead service lines and 594 of unknown material, out of 6,839. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 3,767 tuberías de servicio de plomo y 594 de material desconocido, de 6,839. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0313150"
+      ],
+      "en": "The system's 2020 report to the state lists 3,663 lead service lines and 0 of unknown material, out of 7,182. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2020 muestra 3,663 tuberías de servicio de plomo y 0 de material desconocido, de 7,182. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311530"
+      ],
+      "en": "The system's 2022 report to the state lists 3,577 lead service lines and 173 of unknown material, out of 5,189. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 3,577 tuberías de servicio de plomo y 173 de material desconocido, de 5,189. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0894830"
+      ],
+      "en": "The system's 2022 report to the state lists 2,870 lead service lines and 9,219 of unknown material, out of 12,753. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,870 tuberías de servicio de plomo y 9,219 de material desconocido, de 12,753. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311860"
+      ],
+      "en": "The system's 2022 report to the state lists 2,674 lead service lines and 0 of unknown material, out of 5,350. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,674 tuberías de servicio de plomo y 0 de material desconocido, de 5,350. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312460"
+      ],
+      "en": "The system's 2022 report to the state lists 2,598 lead service lines and 0 of unknown material, out of 12,756. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,598 tuberías de servicio de plomo y 0 de material desconocido, de 12,756. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310450"
+      ],
+      "en": "The system's 2024 report to the state lists 2,486 lead service lines and 6,815 of unknown material, out of 9,705. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 2,486 tuberías de servicio de plomo y 6,815 de material desconocido, de 9,705. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311590"
+      ],
+      "en": "The system's 2022 report to the state lists 2,303 lead service lines and 377 of unknown material, out of 9,045. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,303 tuberías de servicio de plomo y 377 de material desconocido, de 9,045. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310420"
+      ],
+      "en": "The system's 2024 report to the state lists 2,241 lead service lines and 117 of unknown material, out of 2,411. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 2,241 tuberías de servicio de plomo y 117 de material desconocido, de 2,411. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311020"
+      ],
+      "en": "The system's 2024 report to the state lists 2,217 lead service lines and 1,983 of unknown material, out of 18,209. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 2,217 tuberías de servicio de plomo y 1,983 de material desconocido, de 18,209. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312220"
+      ],
+      "en": "The system's 2022 report to the state lists 2,214 lead service lines and 75 of unknown material, out of 17,039. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,214 tuberías de servicio de plomo y 75 de material desconocido, de 17,039. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1770200"
+      ],
+      "en": "The system's 2022 report to the state lists 2,213 lead service lines and 750 of unknown material, out of 12,938. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,213 tuberías de servicio de plomo y 750 de material desconocido, de 12,938. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0990850"
+      ],
+      "en": "The system's 2022 report to the state lists 2,134 lead service lines and 0 of unknown material, out of 5,050. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 2,134 tuberías de servicio de plomo y 0 de material desconocido, de 5,050. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1990400"
+      ],
+      "en": "The system's 2022 report to the state lists 1,968 lead service lines and 2,475 of unknown material, out of 6,179. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,968 tuberías de servicio de plomo y 2,475 de material desconocido, de 6,179. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310960"
+      ],
+      "en": "The system's 2024 report to the state lists 1,964 lead service lines and 1,927 of unknown material, out of 5,986. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,964 tuberías de servicio de plomo y 1,927 de material desconocido, de 5,986. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0313000"
+      ],
+      "en": "The system's 2022 report to the state lists 1,825 lead service lines and 0 of unknown material, out of 1,901. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,825 tuberías de servicio de plomo y 0 de material desconocido, de 1,901. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310690"
+      ],
+      "en": "The system's 2024 report to the state lists 1,817 lead service lines and 4,884 of unknown material, out of 7,360. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,817 tuberías de servicio de plomo y 4,884 de material desconocido, de 7,360. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0970500"
+      ],
+      "en": "The system's 2024 report to the state lists 1,754 lead service lines and 0 of unknown material, out of 10,455. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,754 tuberías de servicio de plomo y 0 de material desconocido, de 10,455. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312640"
+      ],
+      "en": "The system's 2022 report to the state lists 1,742 lead service lines and 11 of unknown material, out of 2,643. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,742 tuberías de servicio de plomo y 11 de material desconocido, de 2,643. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310330"
+      ],
+      "en": "The system's 2022 report to the state lists 1,542 lead service lines and 2,425 of unknown material, out of 6,700. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,542 tuberías de servicio de plomo y 2,425 de material desconocido, de 6,700. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312160"
+      ],
+      "en": "The system's 2022 report to the state lists 1,522 lead service lines and 0 of unknown material, out of 2,448. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,522 tuberías de servicio de plomo y 0 de material desconocido, de 2,448. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0430600"
+      ],
+      "en": "The system's 2022 report to the state lists 1,350 lead service lines and 0 of unknown material, out of 15,432. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,350 tuberías de servicio de plomo y 0 de material desconocido, de 15,432. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0630600"
+      ],
+      "en": "The system's 2022 report to the state lists 1,317 lead service lines and 0 of unknown material, out of 5,640. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,317 tuberías de servicio de plomo y 0 de material desconocido, de 5,640. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1110250"
+      ],
+      "en": "The system's 2024 report to the state lists 1,294 lead service lines and 773 of unknown material, out of 2,863. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,294 tuberías de servicio de plomo y 773 de material desconocido, de 2,863. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312010"
+      ],
+      "en": "The system's 2022 report to the state lists 1,291 lead service lines and 5,297 of unknown material, out of 8,580. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,291 tuberías de servicio de plomo y 5,297 de material desconocido, de 8,580. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311170"
+      ],
+      "en": "The system's 2024 report to the state lists 1,283 lead service lines and 0 of unknown material, out of 4,577. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,283 tuberías de servicio de plomo y 0 de material desconocido, de 4,577. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0430350"
+      ],
+      "en": "The system's 2024 report to the state lists 1,247 lead service lines and 0 of unknown material, out of 15,078. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2024 muestra 1,247 tuberías de servicio de plomo y 0 de material desconocido, de 15,078. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0313330"
+      ],
+      "en": "The system's 2022 report to the state lists 1,226 lead service lines and 25 of unknown material, out of 4,488. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,226 tuberías de servicio de plomo y 25 de material desconocido, de 4,488. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310210"
+      ],
+      "en": "The system's 2022 report to the state lists 1,213 lead service lines and 11,172 of unknown material, out of 13,521. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,213 tuberías de servicio de plomo y 11,172 de material desconocido, de 13,521. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0730650"
+      ],
+      "en": "The system's 2022 report to the state lists 1,176 lead service lines and 1,094 of unknown material, out of 5,525. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,176 tuberías de servicio de plomo y 1,094 de material desconocido, de 5,525. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0312520"
+      ],
+      "en": "The system's 2020 report to the state lists 1,160 lead service lines and 0 of unknown material, out of 1,714. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2020 muestra 1,160 tuberías de servicio de plomo y 0 de material desconocido, de 1,714. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0313300"
+      ],
+      "en": "The system's 2022 report to the state lists 1,120 lead service lines and 3,498 of unknown material, out of 9,048. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,120 tuberías de servicio de plomo y 3,498 de material desconocido, de 9,048. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0310900"
+      ],
+      "en": "The system's 2022 report to the state lists 1,089 lead service lines and 0 of unknown material, out of 3,313. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,089 tuberías de servicio de plomo y 0 de material desconocido, de 3,313. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0311650"
+      ],
+      "en": "The system's 2022 report to the state lists 1,088 lead service lines and 698 of unknown material, out of 4,265. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,088 tuberías de servicio de plomo y 698 de material desconocido, de 4,265. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0890600"
+      ],
+      "en": "The system's 2022 report to the state lists 1,046 lead service lines and 172 of unknown material, out of 6,464. A service line is the pipe from the street to a home. Ask in writing if yours is lead, and who pays to replace it.",
+      "es": "El informe del sistema al estado de 2022 muestra 1,046 tuberías de servicio de plomo y 172 de material desconocido, de 6,464. Esa tubería va de la calle a la casa. Pregunte por escrito si la suya es de plomo, y quién paga el cambio.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "en": "Want to know if the pipe to your home is lead? Each system must list its pipes and plan to replace the lead ones. The state posts each system's count. The list shows what the pipes are made of, not what comes out of your tap. Ask your water company about your address.",
+      "es": "¿Quiere saber si el tubo que llega a su casa es de plomo? Cada sistema debe hacer una lista de sus tubos y un plan para cambiar los de plomo. El estado publica la cuenta de cada sistema. La lista dice de qué son los tubos, no lo que sale de su llave. Pregunte a la compañía de agua por su dirección.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html",
+      "link": {
+        "en": "See the state's page on lead lines",
+        "es": "Ver la página del estado sobre tuberías de plomo (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60112"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Cortland Corners Mobile Home Park, in DeKalb County",
+        "es": "Consejo sobre el agua para Cortland Corners Mobile Home Park, en el condado de DeKalb"
+      },
+      "en": "Is your water from Cortland Corners Mobile Home Park? On the state's site, radium was 16.4 picocuries per liter on October 30, 2026. The limit is 5, as a yearly average. Radium is a natural radioactive metal from rock. Use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit. Boiling doesn't take radium out. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Cortland Corners Mobile Home Park? En la página del estado, el radio (Ra) estaba en 16.4 picocuries por litro el 30 de octubre de 2026. El límite es 5, como promedio del año. El radio es un metal radiactivo natural de la roca. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite. Hervir el agua no quita el radio. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Cortland Corners Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit for radium. The state's 2026 tests put it over. Boiling doesn't take radium out. Ask the people who run it, or call the state: 217-785-0561.",
+        "es": "Si su agua viene de Cortland Corners Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite de radio (Ra). Las pruebas del estado de 2026 lo pasan. Hervir el agua no quita el radio. Pregunte a quienes lo manejan, o llame al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0375125"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0375125"
+      ],
+      "en": "What to do about radium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better.",
+      "es": "Lea qué hacer con el radio (Ra) en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61360"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Seneca Mobile Homes, in LaSalle County",
+        "es": "Consejo sobre el agua para Seneca Mobile Homes, en el condado de LaSalle"
+      },
+      "en": "Is your water from Seneca Mobile Homes? On the state's site, radium was 9.9 picocuries per liter on October 13, 2026, and 9.9 or more all year. The limit is 5, as a yearly average. Radium is a natural radioactive metal from rock. Use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit. Boiling doesn't take radium out. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Seneca Mobile Homes? En la página del estado, el radio (Ra) estaba en 9.9 picocuries por litro el 13 de octubre de 2026, y en 9.9 o más todo el año. El límite es 5, como promedio del año. El radio es un metal radiactivo natural de la roca. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite. Hervir el agua no quita el radio. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Seneca Mobile Homes: use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit for radium. The state's 2026 tests put it over. Boiling doesn't take radium out. Ask the people who run it, or call the state: 217-785-0561.",
+        "es": "Si su agua viene de Seneca Mobile Homes: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite de radio (Ra). Las pruebas del estado de 2026 lo pasan. Hervir el agua no quita el radio. Pregunte a quienes lo manejan, o llame al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0995425"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0995425"
+      ],
+      "en": "What to do about radium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better.",
+      "es": "Lea qué hacer con el radio (Ra) en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "61350"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Land and Water Association, in LaSalle County",
+        "es": "Consejo sobre el agua para Land and Water Association, en el condado de LaSalle"
+      },
+      "en": "Is your water from Land and Water Association? On the state's site, radium was 7.1 picocuries per liter on April 10, 2026, the newest test there. The limit is 5, as a yearly average. Radium is a natural radioactive metal from rock. Use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit. Boiling doesn't take radium out. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Land and Water Association? En la página del estado, el radio (Ra) estaba en 7.1 picocuries por litro el 10 de abril de 2026, la prueba más nueva. El límite es 5, como promedio del año. El radio es un metal radiactivo natural de la roca. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite. Hervir el agua no quita el radio. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Land and Water Association: use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit for radium. The state's 2026 tests put it over. Boiling doesn't take radium out. Ask the people who run it, or call the state: 217-785-0561.",
+        "es": "Si su agua viene de Land and Water Association: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite de radio (Ra). Las pruebas del estado de 2026 lo pasan. Hervir el agua no quita el radio. Pregunte a quienes lo manejan, o llame al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0995050"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0995050"
+      ],
+      "en": "What to do about radium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better.",
+      "es": "Lea qué hacer con el radio (Ra) en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60151"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Maple Park, in Kane County",
+        "es": "Consejo sobre el agua para el pueblo de Maple Park, en el condado de Kane"
+      },
+      "en": "Is your water from the village of Maple Park? On the state's site, radium was 3.8 picocuries per liter on October 14, 2026. But the four tests of 2026 average about 7.2, by our math. The limit is 5, as a yearly average. Radium is a natural radioactive metal from rock. Use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit. Boiling doesn't take radium out. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene del pueblo de Maple Park? En la página del estado, el radio (Ra) estaba en 3.8 picocuries por litro el 14 de octubre de 2026. Pero las cuatro pruebas de 2026 dan un promedio de unos 7.2, según nuestra cuenta. El límite es 5, como promedio del año. El radio es un metal radiactivo natural de la roca. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite. Hervir el agua no quita el radio. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from the village of Maple Park: use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit for radium. The state's 2026 tests put it over. Boiling doesn't take radium out. Call 815-827-3309, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Maple Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite de radio (Ra). Las pruebas del estado de 2026 lo pasan. Hervir el agua no quita el radio. Llame al 815-827-3309, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0890500"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0890500"
+      ],
+      "en": "What to do about radium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better.",
+      "es": "Lea qué hacer con el radio (Ra) en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "60911"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for the village of Ashkum, in Iroquois County",
+        "es": "Consejo sobre el agua para el pueblo de Ashkum, en el condado de Iroquois"
+      },
+      "en": "Is your water from the village of Ashkum? On the state's site, arsenic was 10.5, 33.1, 2.8 and 8.2 parts per billion in four tests of 2026, the last on November 23. The newest is under the limit, 10. But the four average about 13.7, by our math, and the limit is a yearly average. Use bottled water to drink, cook and mix baby formula until you see a yearly average under 10. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene del pueblo de Ashkum? En la página del estado, el arsénico estaba en 10.5, 33.1, 2.8 y 8.2 partes por mil millones en cuatro pruebas de 2026, la última el 23 de noviembre. La más nueva está por debajo del límite, 10. Pero el promedio de las cuatro es de unos 13.7, según nuestra cuenta, y el límite es un promedio del año. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año de menos de 10. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from the village of Ashkum: use bottled water to drink, cook and mix baby formula until you see a yearly average under the limit for arsenic. The state's four tests of 2026 average over it. Don't boil the water: that makes arsenic stronger. Call 815-370-4414, or the state: 217-785-0561.",
+        "es": "Si su agua viene del pueblo de Ashkum: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver un promedio del año por debajo del límite de arsénico. Las cuatro pruebas del estado de 2026 dan un promedio más alto. No hierva el agua: eso hace más fuerte el arsénico. Llame al 815-370-4414, o al estado: 217-785-0561.",
+        "priority": -1,
+        "systems": [
+          "IL0750050"
+        ]
+      },
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0750050"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks this violation as archived. That closes the paperwork. It doesn't show that the water got better.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca esta infracción como archivada. Eso cierra el trámite. No muestra que el agua mejoró.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0370150"
+      ],
+      "en": "EPA's file shows radium over the limit here in past years. The newest tests on the state's site are under the limit of 5: 2.8 picocuries per liter. The limit is a yearly average, so ask for the newest one.",
+      "es": "El archivo de la EPA muestra el radio (Ra) por encima del límite aquí en años pasados. Las pruebas más nuevas en la página del estado están por debajo del límite, que es 5: 2.8 picocuries por litro. El límite es un promedio del año, así que pida el más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "radium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0630650"
+      ],
+      "en": "EPA's file shows radium over the limit here in past years. The newest tests on the state's site are under the limit of 5: 2.6 picocuries per liter. The limit is a yearly average, so ask for the newest one.",
+      "es": "El archivo de la EPA muestra el radio (Ra) por encima del límite aquí en años pasados. Las pruebas más nuevas en la página del estado están por debajo del límite, que es 5: 2.6 picocuries por litro. El límite es un promedio del año, así que pida el más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "radium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0850450"
+      ],
+      "en": "EPA's file shows radium over the limit here in past years. The newest tests on the state's site are under the limit of 5: 2.2 picocuries per liter in November 2026, after 14.7 in February. The limit is a yearly average, so ask for the newest one.",
+      "es": "El archivo de la EPA muestra el radio (Ra) por encima del límite aquí en años pasados. Las pruebas más nuevas en la página del estado están por debajo del límite, que es 5: 2.2 picocuries por litro en noviembre de 2026, después de 14.7 en febrero. El límite es un promedio del año, así que pida el más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0855050"
+      ],
+      "en": "EPA's file shows radium over the limit here in past years. The newest tests on the state's site are under the limit of 5: 4.3 picocuries per liter. The limit is a yearly average, so ask for the newest one.",
+      "es": "El archivo de la EPA muestra el radio (Ra) por encima del límite aquí en años pasados. Las pruebas más nuevas en la página del estado están por debajo del límite, que es 5: 4.3 picocuries por litro. El límite es un promedio del año, así que pida el más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "radium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1570650"
+      ],
+      "en": "EPA's file shows radium over the limit here in past years. The newest tests on the state's site are under the limit of 5: 4.3 and 1.4 picocuries per liter. The limit is a yearly average, so ask for the newest one.",
+      "es": "El archivo de la EPA muestra el radio (Ra) por encima del límite aquí en años pasados. Las pruebas más nuevas en la página del estado están por debajo del límite, que es 5: 4.3 y 1.4 picocuries por litro. El límite es un promedio del año, así que pida el más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "radium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0410100"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "Trihalomethanes form when chlorine cleans water. The state's four tests of 2026 here average about 109 parts per billion, by our math. The limit is 80, as a yearly average. The risk builds over years. A filter certified for it can help. Ask for the newest average, and what is being fixed.",
+      "es": "Los trihalometanos se forman cuando el cloro limpia el agua. Las cuatro pruebas del estado de 2026 dan aquí un promedio de unas 109 partes por mil millones, según nuestra cuenta. El límite es 80, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pida el promedio más nuevo, y pregunte qué se está arreglando.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1515050"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "Trihalomethanes form when chlorine cleans water. The state's four tests of 2026 here average about 88 parts per billion, by our math. The limit is 80, as a yearly average. The risk builds over years. A filter certified for it can help. Ask for the newest average, and what is being fixed.",
+      "es": "Los trihalometanos se forman cuando el cloro limpia el agua. Las cuatro pruebas del estado de 2026 dan aquí un promedio de unas 88 partes por mil millones, según nuestra cuenta. El límite es 80, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pida el promedio más nuevo, y pregunte qué se está arreglando.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1675150"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "Trihalomethanes form when chlorine cleans water. The state's four tests of 2026 here average about 85 parts per billion, by our math. The limit is 80, as a yearly average. The risk builds over years. A filter certified for it can help. Ask for the newest average, and what is being fixed.",
+      "es": "Los trihalometanos se forman cuando el cloro limpia el agua. Las cuatro pruebas del estado de 2026 dan aquí un promedio de unas 85 partes por mil millones, según nuestra cuenta. El límite es 80, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pida el promedio más nuevo, y pregunte qué se está arreglando.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0570950"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "Trihalomethanes and haloacetic acids form when chlorine cleans water. The state's 2026 tests here average about 80 and 78 parts per billion, by our math. The limits are 80 and 60, as yearly averages. The risk builds over years. A filter certified for it can help. Ask for the newest averages, and what is being fixed.",
+      "es": "Los trihalometanos y los ácidos haloacéticos se forman cuando el cloro limpia el agua. Las pruebas del estado de 2026 dan aquí promedios de unas 80 y 78 partes por mil millones, según nuestra cuenta. Los límites son 80 y 60, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pida los promedios más nuevos, y pregunte qué se está arreglando.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1510100"
+      ],
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here, and marks that as closed. The state's newest tests average about 78 parts per billion, by our math, under the yearly limit of 80. Ask for the newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite, y lo marca como cerrado. Las pruebas más nuevas del estado dan un promedio de unas 78 partes por mil millones, según nuestra cuenta, por debajo del límite del año, que es 80. Pida el promedio más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0190350"
+      ],
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here, and marks that as closed. The state's newest tests average about 60 parts per billion, by our math, under the yearly limit of 80. Ask for the newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite, y lo marca como cerrado. Las pruebas más nuevas del estado dan un promedio de unas 60 partes por mil millones, según nuestra cuenta, por debajo del límite del año, que es 80. Pida el promedio más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0510010"
+      ],
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here, and marks that as closed. The state's newest tests average about 72 parts per billion, by our math, under the yearly limit of 80. Ask for the newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite, y lo marca como cerrado. Las pruebas más nuevas del estado dan un promedio de unas 72 partes por mil millones, según nuestra cuenta, por debajo del límite del año, que es 80. Pida el promedio más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1195450"
+      ],
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here, and marks that as closed. The state's newest tests average about 49 parts per billion, by our math, under the yearly limit of 80. Ask for the newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite, y lo marca como cerrado. Las pruebas más nuevas del estado dan un promedio de unas 49 partes por mil millones, según nuestra cuenta, por debajo del límite del año, que es 80. Pida el promedio más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1655300"
+      ],
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here, and marks that as closed. The state's newest tests average about 76 parts per billion, by our math, under the yearly limit of 80. Ask for the newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite, y lo marca como cerrado. Las pruebas más nuevas del estado dan un promedio de unas 76 partes por mil millones, según nuestra cuenta, por debajo del límite del año, que es 80. Pida el promedio más nuevo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0890800"
+      ],
+      "en": "One test here found barium at 11,000 parts per billion on March 18, 2026. The limit is 2,000. Five later tests on the state's site were 330 to 970. Barium is a natural metal from rock. Want to be sure? Ask the village what caused it, and for its newest test.",
+      "es": "Una prueba encontró aquí bario en 11,000 partes por mil millones el 18 de marzo de 2026. El límite es 2,000. Cinco pruebas posteriores en la página del estado dieron de 330 a 970. El bario es un metal natural de la roca. ¿Quiere estar seguro? Pregunte al pueblo qué lo causó, y pida su prueba más nueva.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL1795495"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state's site shows E. coli, a germ from human or animal waste, in tests here in April and June 2026. Every E. coli test from July through December 2026 was clear. It doesn't show if people were told to boil water then. Want to be sure? Ask the people who run it for the newest germ test.",
+      "es": "La página del estado muestra E. coli, un germen de los desechos de personas o animales, en pruebas de aquí en abril y junio de 2026. Todas las pruebas de E. coli de julio a diciembre de 2026 salieron limpias. No muestra si entonces se pidió hervir el agua. ¿Quiere estar seguro? Pida a quienes lo manejan la prueba de gérmenes más nueva.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "IL0210250",
+        "IL0230200",
+        "IL0250010",
+        "IL0310360",
+        "IL0311830",
+        "IL0312550",
+        "IL0450200",
+        "IL0735100",
+        "IL0990500",
+        "IL1010150",
+        "IL1130500",
+        "IL1150050",
+        "IL1195250",
+        "IL1610050",
+        "IL1615170",
+        "IL1615750",
+        "IL1730150",
+        "IL1795450",
+        "IL1835050",
+        "IL1950200",
+        "IL2035300"
+      ],
+      "en": "EPA's file shows a lead and copper rule problem still open here. It is about a step the rule asks for, and it doesn't say lead was found. Ask what is missing, and for the newest lead test.",
+      "es": "El archivo de la EPA muestra aquí un problema con la regla de plomo y cobre todavía abierto. Es por un paso que pide la regla, y no dice que se encontró plomo. Pregunte qué falta, y pida la prueba más nueva de plomo.",
+      "url": "https://water.epa.state.il.us/dww/index.jsp",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "well",
+      "en": "The state says to test a home well for germs and nitrate every year, and for metals like arsenic and lead every 3 years. Test after a flood, a repair, or a change in taste too. Most local health departments can help with germs and nitrate. The state explains any result for free: 217-782-5830.",
+      "es": "El estado dice que analice los gérmenes y el nitrato de un pozo de casa cada año, y los metales, como arsénico y plomo, cada 3 años. Analícelo también después de una inundación, una reparación o un cambio de sabor. Casi todos los departamentos de salud locales ayudan con gérmenes y nitrato. El estado explica gratis cualquier resultado: 217-782-5830.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html",
+      "link": {
+        "en": "Read the state's page on well tests",
+        "es": "Leer la página del estado sobre las pruebas de pozo (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "en": "If a town's well is polluted with certain chemicals, like solvents or gasoline, the state must warn people with home wells nearby. The state keeps those notices online by county. See if your county has one.",
+      "es": "Si el pozo de un pueblo está contaminado con ciertos químicos, como solventes o gasolina, el estado debe avisar a quienes tienen pozos de casa cerca. El estado publica esos avisos por condado. Vea si su condado tiene uno.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/private-well-users/notices.html",
+      "link": {
+        "en": "See the notices by county",
+        "es": "Ver los avisos por condado (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Boone",
+        "Bureau",
+        "Carroll",
+        "Cook",
+        "DeKalb",
+        "DuPage",
+        "Grundy",
+        "Henry",
+        "Jo Daviess",
+        "Kane",
+        "Kankakee",
+        "Kendall",
+        "Lake",
+        "LaSalle",
+        "Lee",
+        "McHenry",
+        "Ogle",
+        "Putnam",
+        "Rock Island",
+        "Stephenson",
+        "Whiteside",
+        "Will",
+        "Winnebago"
+      ],
+      "en": "The state says high radium, a natural radioactive metal, is mostly in deep wells in the northern third of Illinois. Most home wells are shallower, but some have had it. Is yours deep? Ask a lab for a radium test.",
+      "es": "El estado dice que el radio (Ra) alto, un metal radiactivo natural, está sobre todo en pozos hondos del tercio norte de Illinois. Casi todos los pozos de casa son menos hondos, pero algunos lo han tenido. ¿El suyo es hondo? Pida a un laboratorio una prueba de radio.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/private-water/fact-sheets/radium-drinking-water.html",
+      "link": {
+        "en": "Read the state's page on radium",
+        "es": "Leer la página del estado sobre el radio (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "This report doesn't list Illinois' state cleanup sites, leaking fuel tanks, sewer overflow points, coal mines or oil and gas wells. The state's cleanup and tank maps didn't work when we tried them on December 30, 2026. If you see none here, that doesn't mean there are none. Search the state's files on more than 26,000 sites, or call 217-524-3300.",
+      "es": "Este informe no muestra los sitios de limpieza del estado, los tanques de combustible con fugas, los puntos de desborde del drenaje, las minas de carbón ni los pozos de petróleo y gas de Illinois. Los mapas estatales de limpiezas y tanques no funcionaron cuando los probamos el 30 de diciembre de 2026. Si aquí no ve ninguno, no quiere decir que no haya. Busque en los archivos del estado de más de 26,000 sitios, o llame al 217-524-3300.",
+      "url": "https://epa.illinois.gov/foia.html",
+      "link": {
+        "en": "Search the state's files",
+        "es": "Buscar en los archivos del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "60031",
+        "60085",
+        "60087"
+      ],
+      "en": "Two plants in Lake County use ethylene oxide, a gas on the federal list of hazardous air pollutants. State permits cap what gets out: 150 pounds a year at Medline in Waukegan, and 110 at Vantage in Gurnee. The state's page has their reports. That doesn't tell you what is in the air at your home.",
+      "es": "Dos plantas del condado de Lake usan óxido de etileno, un gas de la lista federal de contaminantes peligrosos del aire. Los permisos del estado limitan lo que sale: 150 libras al año en Medline, en Waukegan, y 110 en Vantage, en Gurnee. La página del estado tiene sus informes. Eso no dice qué hay en el aire de su casa.",
+      "url": "https://epa.illinois.gov/topics/community-relations/sites/ethylene-oxide.html",
+      "link": {
+        "en": "Read the state's page",
+        "es": "Leer la página del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "60527"
+      ],
+      "en": "A plant in Willowbrook that cleaned medical tools with ethylene oxide, a gas on the federal list of hazardous air pollutants, has not run since a seal order in February 2019. The state says the company closed it for good that September.",
+      "es": "Una planta de Willowbrook que limpiaba equipo médico con óxido de etileno, un gas de la lista federal de contaminantes peligrosos del aire, no funciona desde una orden de cierre de febrero de 2019. El estado dice que la compañía la cerró para siempre en septiembre de ese año.",
+      "url": "https://epa.illinois.gov/topics/community-relations/sites/ethylene-oxide.html",
+      "link": {
+        "en": "Read the state's page",
+        "es": "Leer la página del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Hancock",
+        "Henderson",
+        "Adams",
+        "Schuyler"
+      ],
+      "en": "On November 25, 2026, the Army blew up old explosives with lead in them at its plant in Middletown, Iowa. The state says the dust was modeled to move away from Illinois. Its samples in or near Nauvoo, Warsaw, Plymouth, Augusta, Lima and Basco were at or below normal levels, with one near Augusta still waiting. The state's page has the newest results.",
+      "es": "El 25 de noviembre de 2026, el Ejército hizo estallar explosivos viejos con plomo en su planta de Middletown, Iowa. El estado dice que, según su modelo, el polvo se alejó de Illinois. Sus muestras en Nauvoo, Warsaw, Plymouth, Augusta, Lima y Basco, o cerca, estaban en niveles normales o más bajos, y faltaba una cerca de Augusta. La página del estado tiene los resultados más nuevos.",
+      "url": "https://epa.illinois.gov/iowa-plant-updates.html",
+      "link": {
+        "en": "Read the state's updates",
+        "es": "Leer las noticias del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "Lakes and rivers can grow toxic algae, mostly in summer. It can look like blue or green paint, or thick foam. Stay out, keep dogs out, and never drink the water. The state maps the blooms it confirms, and takes reports. A lake that isn't on the map may still have one.",
+      "es": "En los lagos y ríos pueden crecer algas tóxicas, sobre todo en verano. Pueden parecer pintura azul o verde, o espuma gruesa. No entre, no deje entrar a los perros, y nunca tome esa agua. El estado pone en un mapa las que confirma, y recibe reportes. Un lago que no está en el mapa puede tenerlas.",
+      "url": "https://epa.illinois.gov/topics/water-quality/monitoring/algal-bloom.html",
+      "link": {
+        "en": "See the state's algae page",
+        "es": "Ver la página del estado sobre las algas (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "counties": [
+        "Bond",
+        "Bureau",
+        "Christian",
+        "Clinton",
+        "Douglas",
+        "Franklin",
+        "Fulton",
+        "Gallatin",
+        "Grundy",
+        "Jackson",
+        "Jefferson",
+        "Knox",
+        "LaSalle",
+        "Logan",
+        "Macoupin",
+        "McDonough",
+        "Madison",
+        "Marion",
+        "Marshall",
+        "Menard",
+        "Mercer",
+        "Montgomery",
+        "Peoria",
+        "Perry",
+        "Putnam",
+        "Randolph",
+        "Rock Island",
+        "St. Clair",
+        "Saline",
+        "Sangamon",
+        "Tazewell",
+        "Vermilion",
+        "Washington",
+        "Williamson"
+      ],
+      "en": "Old coal mines can make the ground sink here, even 100 years later. In this county, mine subsidence insurance comes with home policies unless you turned it down in writing. Check that you have it. New cracks, or doors that stick? Call your insurer and the state's abandoned mines office: 618-650-3197.",
+      "es": "Las viejas minas de carbón pueden hacer que el suelo se hunda aquí, hasta 100 años después. En este condado, el seguro por hundimiento de minas viene en las pólizas de casa, a menos que usted lo haya rechazado por escrito. Revise que lo tenga. ¿Grietas nuevas, o puertas que se atoran? Llame a su seguro y a la oficina estatal de minas abandonadas: 618-650-3197.",
+      "url": "https://www.imsif.com/how-to-obtain-mine-subsidence-insurance/",
+      "link": {
+        "en": "Read about the insurance",
+        "es": "Leer sobre el seguro (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "From December 1 to March 31, a power or gas company the state regulates can't shut off your heat for an unpaid bill unless it first offered you a payment plan and you refused it or didn't keep to it. The plan must last at least 4 months, with no more than 10% down. Trouble? Call the state: 1-800-524-0795.",
+      "es": "Del 1 de diciembre al 31 de marzo, una compañía de luz o gas que el estado regula no puede cortarle la calefacción por no pagar, a menos que primero le haya ofrecido un plan de pagos y usted lo haya rechazado o no lo haya cumplido. El plan debe durar al menos 4 meses, con no más del 10% al inicio. ¿Problemas? Llame al estado: 1-800-524-0795.",
+      "url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-83-SS-280.135",
+      "link": {
+        "en": "Read the rule",
+        "es": "Leer la regla (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Already shut off? From November 1 to April 1, a company the state regulates must turn heat back on if you pay a third of what you owe and a third of any deposit. It isn't for two winters in a row, and you must have paid at least a third of what you were billed since last December. Ask for winter reconnection.",
+      "es": "¿Ya le cortaron? Del 1 de noviembre al 1 de abril, una compañía que el estado regula debe reconectar la calefacción si paga un tercio de lo que debe y un tercio de cualquier depósito. No se puede dos inviernos seguidos, y debe haber pagado al menos un tercio de lo que le cobraron desde diciembre pasado. Pida la reconexión de invierno (winter reconnection).",
+      "url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-83-SS-280.180",
+      "link": {
+        "en": "Read the rule",
+        "es": "Leer la regla (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Would losing power or gas be dangerous for someone's health at home? A doctor or the local board of health can tell the company, by phone first and in writing within 7 days. That stops a shutoff for 60 days. You still owe the bill, and must set up a payment plan. This covers companies the state regulates.",
+      "es": "¿Quedarse sin luz o gas sería peligroso para la salud de alguien en casa? Un médico o la junta de salud local puede avisar a la compañía, primero por teléfono y por escrito en 7 días. Eso detiene un corte por 60 días. Usted sigue debiendo la cuenta, y debe hacer un plan de pagos. Es para las compañías que el estado regula.",
+      "url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-83-SS-280.160",
+      "link": {
+        "en": "Read the rule",
+        "es": "Leer la regla (en inglés)"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "St. Clair",
+        "Madison",
+        "DuPage",
+        "Cook",
+        "Will"
+      ],
+      "en": "EPA wrote to Illinois in 2026 that an air monitor in this county may not meet the 9.0 limit for fine particles (soot). It was not final when we checked in December 2026. EPA must decide by February 6, 2027. Check AirNow before you exercise outside.",
+      "es": "La EPA escribió a Illinois en 2026 que un monitor del aire en este condado quizá no cumple el límite de 9.0 para partículas finas (hollín). No era definitivo cuando revisamos en diciembre de 2026. La EPA debe decidir antes del 6 de febrero de 2027. Mire AirNow antes de hacer ejercicio afuera.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/region-5_illinois_120-day-letter_2026.pdf"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Cook",
+        "DuPage",
+        "Grundy",
+        "Kane",
+        "Kendall",
+        "Lake",
+        "McHenry",
+        "Will",
+        "Madison",
+        "Monroe",
+        "St. Clair"
+      ],
+      "en": "All or part of this county is on EPA's list of places over the limit for ozone (smog), as of November 30, 2026. Hot, sunny afternoons are the worst. If you have asthma, check AirNow and go out in the morning.",
+      "es": "Todo este condado, o una parte, está en la lista de la EPA de lugares que pasan el límite de ozono (smog), al 30 de noviembre de 2026. Las tardes de calor y sol son las peores. Si tiene asma, mire AirNow y salga por la mañana.",
+      "url": "https://www3.epa.gov/airquality/greenbook/anayo_il.html"
+    },
+    {
+      "section": "air",
+      "en": "In or within a mile of a town of 1,000 or more, Illinois lets you burn only yard waste, and your town can be stricter. In counties over 400,000 people, ask before you burn even that. No one may burn food waste, furniture, building debris or tires. For smoke or a bad smell, call Illinois EPA: 217-782-7027. A fire out of control? Call 911.",
+      "es": "Dentro de un pueblo de 1,000 personas o más, o a una milla de él, Illinois solo permite quemar desechos del jardín, y su pueblo puede ser más estricto. En condados de más de 400,000 personas, pregunte antes de quemar hasta eso. Nadie puede quemar restos de comida, muebles, escombros ni llantas. Por humo o mal olor, llame a Illinois EPA: 217-782-7027. ¿Un fuego fuera de control? Llame al 911.",
+      "url": "https://epa.illinois.gov/topics/air-quality/open-burning.html",
+      "link": {
+        "en": "Read the state's page",
+        "es": "Leer la página del estado (en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "Buying a home in Illinois? The seller must give you the state's radon booklet and a form with what they know about radon. Renting below the third floor? You can do your own radon test in the first 90 days. If it is too high and the owner won't fix it, you may end the lease. For floods, water and old mines, ask in writing and get your own tests.",
+      "es": "¿Va a comprar casa en Illinois? El vendedor debe darle el folleto estatal del radón y un formulario con lo que sabe del radón. ¿Renta debajo del tercer piso? Puede hacer su propia prueba en los primeros 90 días. Si sale muy alta y el dueño no lo arregla, puede terminar el contrato. Sobre inundaciones, agua y minas viejas, pregunte por escrito y haga sus propias pruebas.",
+      "url": "https://iemaohs.illinois.gov/nrs/radon/lessors-tenants.html",
+      "link": {
+        "en": "Read the state's page for renters",
+        "es": "Leer la página del estado para inquilinos (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "60022",
+        "60035",
+        "60043",
+        "60044",
+        "60045",
+        "60064",
+        "60085",
+        "60087",
+        "60088",
+        "60091",
+        "60093",
+        "60096",
+        "60099",
+        "60201",
+        "60202",
+        "60208",
+        "60601",
+        "60605",
+        "60610",
+        "60611",
+        "60613",
+        "60614",
+        "60615",
+        "60616",
+        "60617",
+        "60626",
+        "60637",
+        "60640",
+        "60649",
+        "60653",
+        "60657",
+        "60660"
+      ],
+      "en": "Do you fish Lake Michigan? The state says no one should eat channel catfish of any size, or lake trout 29 inches or longer. The reason is PCBs, old factory chemicals that build up in fat. Smaller lake trout: one meal a week under 23 inches, one a month from 23 to 29. One a month for brown trout, chinook salmon and common carp. One a week for coho, whitefish, rainbow trout, yellow perch and smelt. We read this on December 30, 2026.",
+      "es": "¿Pesca en el lago Michigan? El estado dice que nadie coma bagre de canal (channel catfish) de ningún tamaño, ni trucha de lago (lake trout) de 29 pulgadas o más. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Trucha de lago más chica: una comida a la semana si mide menos de 23 pulgadas, una al mes de 23 a 29. Una al mes de trucha café (brown trout), salmón chinook y carpa común. Una a la semana de coho, whitefish, trucha arcoíris, perca amarilla y smelt. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "channel catfish, or lake trout 29 inches or longer",
+              "es": "bagre de canal, ni trucha de lago de 29 pulgadas o más"
+            },
+            "from": {
+              "en": "Lake Michigan",
+              "es": "del lago Michigan"
+            },
+            "zips": [
+              "60022",
+              "60035",
+              "60043",
+              "60044",
+              "60045",
+              "60064",
+              "60085",
+              "60087",
+              "60088",
+              "60091",
+              "60093",
+              "60096",
+              "60099",
+              "60201",
+              "60202",
+              "60208",
+              "60601",
+              "60605",
+              "60610",
+              "60611",
+              "60613",
+              "60614",
+              "60615",
+              "60616",
+              "60617",
+              "60626",
+              "60637",
+              "60640",
+              "60649",
+              "60653",
+              "60657",
+              "60660"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "60406",
+        "60409",
+        "60418",
+        "60439",
+        "60463",
+        "60464",
+        "60465",
+        "60472",
+        "60482",
+        "60617",
+        "60628",
+        "60633",
+        "60643",
+        "60649",
+        "60803",
+        "60827"
+      ],
+      "en": "Do you fish the Calumet River, the Cal Sag Channel, or the Little Calumet River between them? The state says no one should eat common carp 12 inches or longer from them. The reason is PCBs, old factory chemicals that build up in fat. Other fish there have limits on how often to eat them. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Calumet, el canal Cal Sag, o el río Little Calumet entre los dos? El estado dice que nadie coma carpa común (common carp) de 12 pulgadas o más de ahí. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Otros peces de ahí tienen límites de cada cuánto comerlos. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp 12 inches or longer",
+              "es": "carpa común de 12 pulgadas o más"
+            },
+            "from": {
+              "en": "the Calumet River system",
+              "es": "del sistema del río Calumet"
+            },
+            "zips": [
+              "60406",
+              "60409",
+              "60418",
+              "60439",
+              "60463",
+              "60464",
+              "60465",
+              "60472",
+              "60482",
+              "60617",
+              "60628",
+              "60633",
+              "60643",
+              "60649",
+              "60803",
+              "60827"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "60053",
+        "60076",
+        "60091",
+        "60201",
+        "60202",
+        "60203",
+        "60402",
+        "60439",
+        "60441",
+        "60446",
+        "60458",
+        "60480",
+        "60501",
+        "60525",
+        "60601",
+        "60605",
+        "60606",
+        "60607",
+        "60608",
+        "60610",
+        "60611",
+        "60614",
+        "60616",
+        "60618",
+        "60623",
+        "60625",
+        "60630",
+        "60632",
+        "60638",
+        "60642",
+        "60646",
+        "60647",
+        "60654",
+        "60659",
+        "60712",
+        "60714",
+        "60804"
+      ],
+      "en": "Do you fish the Chicago River, the North Shore Channel, or the Sanitary and Ship Canal? The state says no one should eat common carp 12 inches or longer from them. The reason is PCBs, old factory chemicals that build up in fat. Other fish there have limits on how often to eat them. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Chicago, el North Shore Channel, o el Sanitary and Ship Canal? El estado dice que nadie coma carpa común (common carp) de 12 pulgadas o más de ahí. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Otros peces de ahí tienen límites de cada cuánto comerlos. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp 12 inches or longer",
+              "es": "carpa común de 12 pulgadas o más"
+            },
+            "from": {
+              "en": "the Chicago River and its canals",
+              "es": "del río Chicago y sus canales"
+            },
+            "zips": [
+              "60053",
+              "60076",
+              "60091",
+              "60201",
+              "60202",
+              "60203",
+              "60402",
+              "60439",
+              "60441",
+              "60446",
+              "60458",
+              "60480",
+              "60501",
+              "60525",
+              "60601",
+              "60605",
+              "60606",
+              "60607",
+              "60608",
+              "60610",
+              "60611",
+              "60614",
+              "60616",
+              "60618",
+              "60623",
+              "60625",
+              "60630",
+              "60632",
+              "60638",
+              "60642",
+              "60646",
+              "60647",
+              "60654",
+              "60659",
+              "60712",
+              "60714",
+              "60804"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "60410",
+        "60421",
+        "60432",
+        "60435",
+        "60436",
+        "60441",
+        "60446",
+        "60481"
+      ],
+      "en": "Do you fish the Des Plaines River in Will County? The state says no one should eat common carp 18 inches or longer from Lockport to the Kankakee River. The reason is PCBs, old factory chemicals that build up in fat. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Des Plaines en el condado de Will? El estado dice que nadie coma carpa común (common carp) de 18 pulgadas o más, de Lockport al río Kankakee. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp 18 inches or longer",
+              "es": "carpa común de 18 pulgadas o más"
+            },
+            "from": {
+              "en": "the Des Plaines River between Lockport and the Kankakee River",
+              "es": "del río Des Plaines entre Lockport y el río Kankakee"
+            },
+            "zips": [
+              "60410",
+              "60421",
+              "60432",
+              "60435",
+              "60436",
+              "60441",
+              "60446",
+              "60481"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "61036",
+        "61075"
+      ],
+      "en": "Do you fish the Galena River? The state says no one should eat common carp 24 inches or longer from it. The reason is PCBs, old factory chemicals that build up in fat. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Galena? El estado dice que nadie coma carpa común (common carp) de 24 pulgadas o más de ahí. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp 24 inches or longer",
+              "es": "carpa común de 24 pulgadas o más"
+            },
+            "from": {
+              "en": "the Galena River",
+              "es": "del río Galena"
+            },
+            "zips": [
+              "61036",
+              "61075"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "61021",
+        "61031"
+      ],
+      "en": "Do you fish Franklin Creek in Franklin Creek State Natural Area? The state says no one should eat black bullhead, bluegill, common carp, creek chub, rock bass, smallmouth bass or white sucker from it, of any size. The reason is PFAS (forever chemicals). Mill Pond isn't part of this advice. We read this on December 30, 2026.",
+      "es": "¿Pesca en Franklin Creek, en Franklin Creek State Natural Area? El estado dice que nadie coma de ahí black bullhead, bluegill, carpa común, creek chub, rock bass, lobina de boca chica (smallmouth bass) ni white sucker, de ningún tamaño. La razón son los PFAS (químicos eternos). Mill Pond no es parte de este consejo. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "bluegill, bass, carp or the four other fish the state lists",
+              "es": "bluegill, lobina, carpa ni los otros cuatro peces de la lista del estado"
+            },
+            "from": {
+              "en": "Franklin Creek in the state natural area",
+              "es": "de Franklin Creek en el área natural del estado"
+            },
+            "zips": [
+              "61021",
+              "61031"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "62901",
+        "62903"
+      ],
+      "en": "Do you fish Campus Lake in Carbondale? The state says no one should eat largemouth bass from it, of any size. The advice was new in 2026. The reason is PFAS (forever chemicals). We read this on December 30, 2026.",
+      "es": "¿Pesca en Campus Lake, en Carbondale? El estado dice que nadie coma lobina de boca grande (largemouth bass) de ahí, de ningún tamaño. El consejo era nuevo en 2026. La razón son los PFAS (químicos eternos). Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "largemouth bass",
+              "es": "lobina de boca grande"
+            },
+            "from": {
+              "en": "Campus Lake in Carbondale",
+              "es": "de Campus Lake, en Carbondale"
+            },
+            "zips": [
+              "62901",
+              "62903"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "62918",
+        "62933",
+        "62948"
+      ],
+      "en": "Do you fish Herrin Lake No. 1? The state says no one should eat common carp from it, of any size. The reason is PCBs, old factory chemicals that build up in fat. We read this on December 30, 2026.",
+      "es": "¿Pesca en Herrin Lake No. 1? El estado dice que nadie coma carpa común (common carp) de ahí, de ningún tamaño. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp",
+              "es": "carpa común"
+            },
+            "from": {
+              "en": "Herrin Lake No. 1",
+              "es": "de Herrin Lake No. 1"
+            },
+            "zips": [
+              "62918",
+              "62933",
+              "62948"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "61322",
+        "61327",
+        "61356"
+      ],
+      "en": "Do you fish Lake DePue? The state says no one should eat channel catfish 24 inches or longer from it. The reason is PCBs, old factory chemicals that build up in fat. We read this on December 30, 2026.",
+      "es": "¿Pesca en Lake DePue? El estado dice que nadie coma bagre de canal (channel catfish) de 24 pulgadas o más de ahí. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "channel catfish 24 inches or longer",
+              "es": "bagre de canal de 24 pulgadas o más"
+            },
+            "from": {
+              "en": "Lake DePue",
+              "es": "de Lake DePue"
+            },
+            "zips": [
+              "61322",
+              "61327",
+              "61356"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "62441"
+      ],
+      "en": "Do you fish Lincoln Trail Lake or Mill Creek Lake in Clark County? The state says no one should eat largemouth bass 14 inches or longer from Lincoln Trail Lake, or 19 inches or longer from Mill Creek Lake. The reason is mercury, a metal that builds up in the meat. We read this on December 30, 2026.",
+      "es": "¿Pesca en Lincoln Trail Lake o Mill Creek Lake, en el condado de Clark? El estado dice que nadie coma lobina de boca grande (largemouth bass) de 14 pulgadas o más de Lincoln Trail Lake, ni de 19 pulgadas o más de Mill Creek Lake. La razón es el mercurio, un metal que se junta en la carne. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "largemouth bass 14 inches or longer",
+              "es": "lobina de boca grande de 14 pulgadas o más"
+            },
+            "from": {
+              "en": "Lincoln Trail Lake",
+              "es": "de Lincoln Trail Lake"
+            },
+            "zips": [
+              "62441"
+            ]
+          },
+          {
+            "what": {
+              "en": "largemouth bass 19 inches or longer",
+              "es": "lobina de boca grande de 19 pulgadas o más"
+            },
+            "from": {
+              "en": "Mill Creek Lake",
+              "es": "de Mill Creek Lake"
+            },
+            "zips": [
+              "62441"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "60449"
+      ],
+      "en": "Do you fish Monee Reservoir? The state says no one should eat largemouth bass from it, of any size. The reason is PFAS (forever chemicals). We read this on December 30, 2026.",
+      "es": "¿Pesca en Monee Reservoir? El estado dice que nadie coma lobina de boca grande (largemouth bass) de ahí, de ningún tamaño. La razón son los PFAS (químicos eternos). Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "largemouth bass",
+              "es": "lobina de boca grande"
+            },
+            "from": {
+              "en": "Monee Reservoir",
+              "es": "de Monee Reservoir"
+            },
+            "zips": [
+              "60449"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "en": "From any water in Illinois, the state says women who are pregnant, nursing or may become pregnant, and children under 15, should eat no more than one meal a week of fish that eat other fish, like bass, walleye and salmon. The reason is mercury. Many waters have stricter advice for them, so look up yours.",
+      "es": "De cualquier agua de Illinois, el estado dice que las mujeres embarazadas, que amamantan o que pueden embarazarse, y los niños menores de 15 años, no coman más de una comida a la semana de peces que comen otros peces, como lobina, walleye y salmón. La razón es el mercurio. Muchas aguas tienen consejos más estrictos para ellos, así que busque la suya.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/fish-advisories.html",
+      "link": {
+        "en": "Look up your water on the state's page",
+        "es": "Buscar su agua en la página del estado (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "On December 30, 2026, we read the state's whole April 2026 list for fish that no one should eat, and matched those waters to ZIP codes ourselves, mostly with a USGS map. A match can miss a place, and many waters were never tested. If your water isn't named here, look it up on the state's list, or call: 217-782-5830.",
+      "es": "El 30 de diciembre de 2026 leímos toda la lista de abril de 2026 del estado para buscar los peces que nadie debe comer, y relacionamos esas aguas con los códigos postales nosotros mismos, casi siempre con un mapa del USGS. Puede faltar un lugar, y muchas aguas nunca se analizaron. Si su agua no se nombra aquí, búsquela en la lista del estado, o llame al 217-782-5830.",
+      "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf",
+      "link": {
+        "en": "Open the state's fish list",
+        "es": "Abrir la lista del estado sobre el pescado (en inglés)"
+      }
+    }
+  ]
+}

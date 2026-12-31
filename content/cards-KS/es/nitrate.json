@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo desde fertilizantes, sistemas sépticos y desechos de animales. Los pozos poco hondos, y los que están cerca de campos, graneros o tanques sépticos, lo tienen más seguido. En los registros públicos que usamos, unos 1,044 de 7,263 pozos de Kansas pasaban de 10 mg/L en su prueba más nueva, o 1 de cada 7. Nosotros hicimos la cuenta. Muchas de las pruebas son viejas, y los pozos no se eligieron al azar. De los químicos naturales o de granja, es el límite que más pasan los pueblos de Kansas. En los últimos cinco años, 31 sistemas comunitarios lo pasaron (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). El archivo de la EPA tiene uno todavía abierto, Axtell.",
+  "most_at_risk": "Los bebés menores de 6 meses que toman fórmula hecha con agua de pozo. Las personas embarazadas quizás también quieran saber su nivel. Las familias con pozos poco profundos en zonas de granjas, cerca de un sistema séptico, o en zonas de piedra caliza, donde el agua se hunde rápido. El agua de la ciudad es distinta: la ley obliga a los sistemas públicos a buscar nitrato, así que revise las infracciones en su informe.",
+  "what_you_can_do": [
+    {
+      "step": "Nunca hierva el agua para quitar el nitrato. Hervirla lo hace más fuerte. Nadie debe tomar ni cocinar con agua que pase de 10 mg/L, ni usarla para fórmula de bebé. Si su laboratorio dice 'as nitrate' (como nitrato), el límite es 45 en vez de 10. Bañarse está bien si nadie traga el agua.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "¿Su pozo pasa de 10 mg/L? Use hoy mismo agua embotellada para tomar, cocinar y preparar fórmula de bebé. ¿Nunca lo ha analizado? Use agua embotellada para el bebé hasta saberlo. Si la piel o los labios de un bebé se ven azulados, busque atención médica de inmediato. Llame al 911 si al bebé le cuesta respirar o no despierta.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Analice el nitrato de su pozo cada año, y antes de que llegue un bebé a la casa. La prueba básica de gérmenes no lo muestra, así que pida nitrato por su nombre. Casi todas las oficinas de extensión del condado tienen un kit. Use un laboratorio certificado por el estado.",
+      "cost": "varía según el laboratorio",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "¿Su pozo pasa el límite, o está cerca de maíz u otros cultivos? Pregunte al laboratorio también por pesticidas y herbicidas. La universidad Kansas State dice que los analice cuando el nitrato pasa el límite. Un buen resultado de nitrato no dice nada de ellos.",
+      "cost": "varía por laboratorio",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "Mantenga lejos del pozo lo que produce nitrato. No guarde estiércol, ni mezcle o guarde fertilizante, cerca de él. Mantenga lejos también los corrales y las líneas sépticas. Un perforador de pozos puede decirle a qué distancia, según las reglas del estado.",
+      "cost": "varía",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "Para tratar el agua, use un sistema de ósmosis inversa certificado para nitrato. NSF no tiene en su lista ninguna jarra ni filtro sencillo de carbón para nitrato. Analice el agua tratada antes de que alguien la tome. Para un bebé menor de 6 meses, lo más prudente sigue siendo el agua embotellada.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Pregunte cómo analizar un pozo de casa, y el precio.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "La oficina de extensión de K-State de su condado",
+      "why": "Pregunte cómo analizar un pozo, por un kit, y qué quiere decir un resultado.",
+      "url": "https://extension.k-state.edu/about/statewide-locations/"
+    },
+    {
+      "name": "Oficina estatal de agua pública (785-296-5514)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://www.kdhe.ks.gov/468/Disruption-in-Water-Service"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque un filtro certificado.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El nitrato puede cambiar con la temporada, la lluvia y los cultivos cercanos, así que una prueba es solo un momento. Los datos de la zona no dicen el nivel de su propio pozo. Ninguna agencia analiza un pozo de casa si el dueño no lo pide.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Old well tests counted in site-data/KS wells-grid.json (squares with 3 or more tested wells; shares are rounded, so counts say about). "
+}

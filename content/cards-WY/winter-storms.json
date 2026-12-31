@@ -1,0 +1,157 @@
+{
+  "id": "winter-storms",
+  "name": "Winter storms and deep cold",
+  "category": "climate",
+  "what_it_is": "A blizzard is strong wind with blowing snow, so thick you can't see the road or even your own barn. In Wyoming a storm can close roads and knock out power for days. The biggest dangers are the cold itself, bad fumes from heaters and generators, and running out of fuel, food or medicine before help can reach you.",
+  "where_it_comes_from": "Cold air from the north, open land and strong wind. Homes far from town, at the end of a long road or heated with propane feel it most, because plows and fuel trucks may not get through. Storms can come late here. On May 18, 2026, snow shut Interstate 80 from Rock Springs to Laramie. Drivers were stuck for hours, and more than 5,600 customers lost power around Rawlins, Sinclair and Wamsutter. The hospital in Rawlins opened to people who needed oxygen or power.",
+  "health": [
+    {
+      "statement": "Getting too cold (hypothermia) is a medical emergency and does kill. Signs in adults are shivering, being very tired, confusion, fumbling hands, memory loss, slurred speech and sleepiness. A baby may have bright red, cold skin and very low energy. A body temperature under 95°F needs medical help right away.",
+      "certainty": "strong",
+      "who_studied": "CDC public health guidance on winter weather, updated in August 2026. A federal count of death certificates from 2006 to 2010 shows that people do die of it.",
+      "sources": [
+        "https://www.cdc.gov/winter-weather/prevention/index.html",
+        "PMID:25073563"
+      ]
+    },
+    {
+      "statement": "Fumes from generators, grills and fuel-burning heaters do kill people after storms. The gas is carbon monoxide. You can't see or smell it. Signs are headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion. It can feel like the flu. People who are asleep can die without waking up.",
+      "certainty": "strong",
+      "who_studied": "CDC, which says more than 400 people in the U.S. die this way each year, not counting fires. A review of 28 papers found 1,888 people poisoned and 75 deaths after U.S. disasters from 1991 to 2009. Generators were behind most of the deaths, and charcoal grills were a major source in winter storms. After a 2009 ice storm in Kentucky, propane and kerosene heaters were sources too.",
+      "sources": [
+        "https://www.cdc.gov/carbon-monoxide/about/index.html",
+        "PMID:22897556",
+        "PMID:21563718"
+      ]
+    },
+    {
+      "statement": "After a very big snowfall, car exhaust is likely a top cause of this poisoning. Snow can block the pipe and push the fumes inside.",
+      "certainty": "moderate",
+      "who_studied": "One study that compared calls to a poison center in Connecticut after a 2013 snowstorm and after a 2011 storm that cut the power. Cars were the most common source after the snow, and generators after the outage. The advice to clear the pipe is from the National Weather Service.",
+      "sources": [
+        "PMID:24745638",
+        "https://www.weather.gov/safety/winter-during"
+      ]
+    },
+    {
+      "statement": "Cold likely kills more people in the U.S. than heat waves, floods and storms do.",
+      "certainty": "moderate",
+      "who_studied": "A federal count of death certificates from 2006 to 2010. Weather was behind about 2,000 deaths a year: 63 percent from cold and 31 percent from heat. Other ways of counting give other answers. It is not a count for Wyoming.",
+      "sources": [
+        "PMID:25073563"
+      ]
+    }
+  ],
+  "most_at_risk": "Older adults without enough food, clothing or heat, babies who sleep in cold rooms, people who work or stay outside for long, and people who drink alcohol or use drugs. For bad fumes: babies, older adults, and people with heart disease, anemia or breathing problems. Also anyone who needs power for oxygen or another machine, and homes that a plow can't reach.",
+  "limits": [
+    {
+      "label": "Body temperature that needs medical help right away",
+      "value": "95",
+      "unit": "°F or lower",
+      "note": "CDC says 'below 95'. Don't wait for a thermometer if the person is confused or very sleepy. Call 911.",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "label": "Least distance from a generator to any window, door or vent",
+      "value": "20",
+      "unit": "feet, outside only",
+      "note": "Never in a house, basement, garage or shed, even with the door open.",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "label": "Extra days before a shutoff, if a health care provider writes that it's a danger",
+      "value": "15",
+      "unit": "days",
+      "note": "This is for companies the state regulates. It is a delay, not a ban. Co-ops, cities and tribes may have their own rules.",
+      "source": "https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before a storm, stock extra fuel, food, water, medicine and baby supplies. We suggest enough for a week or more. Keep blankets, a flashlight and a battery weather radio. Fill the propane tank early. On a ranch, move animals to shelter, with feed and water close by. Ask your tribe or county now how it reaches homes when roads close.",
+      "cost": "varies",
+      "source": "https://www.ready.gov/winter-weather"
+    },
+    {
+      "step": "Never run a generator in a house, basement, garage or shed. Keep it outside, more than 20 feet from windows, doors and vents. Never heat your home with a grill, a camp stove or a gas oven. Use a fuel heater only if it is made for indoors and has fresh air. Put a battery carbon monoxide alarm near where you sleep.",
+      "cost": "free; an alarm costs money",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "step": "The alarm sounds, or people have headaches, feel dizzy or throw up? Get everyone outside to fresh air at once. Then call 911. Don't go back in until the fire crew says you can. Keep snow away from the furnace's outside vent, so the fumes can leave the house. Clear it only when it is safe to go out.",
+      "cost": "free",
+      "source": "https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+    },
+    {
+      "step": "Shivering, confused, clumsy or very sleepy? Call 911. Get the person inside and take off wet clothes. Warm the chest, neck, head and groin first, with dry blankets. Give a warm drink only if they are awake, and no alcohol. Even if they seem dead, start CPR, and keep on until they respond or help comes.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "Red or sore skin can be the first sign of frostbite. Then it turns numb, waxy, white or grayish-yellow. Get medical help. Until then, get into a warm room and put the spot in warm water, not hot. Don't rub it. Don't use a heating pad, heat lamp, stove or fire on it. Don't walk on frozen feet unless you must.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "Stuck in the car? Stay in it. Clear snow from the exhaust pipe first. Run the engine about 10 minutes each hour, with a window open a little. Tie a bright cloth to the car. Move your arms and legs to keep warm. Call 911. Before any trip, check wyoroad.info, and stay home if the road is closed.",
+      "cost": "free",
+      "source": "https://www.weather.gov/safety/winter-during"
+    },
+    {
+      "step": "On oxygen or another machine that needs power? Ask your supplier today for a backup that works without it, and how long it lasts. Tell your power company and your fire department that you depend on it. Write down who to call. If the backup is running low, call 911 before it runs out.",
+      "cost": "free to ask",
+      "source": "https://www.fda.gov/media/80782/download"
+    },
+    {
+      "step": "Medicine in the fridge, and the power off for a day or more? CDC says to throw it out, unless the label says it can stay warm. If your life depends on it, don't stop: use it only until you can get a new supply. Call a pharmacist or your clinic right away and ask.",
+      "cost": "free to ask",
+      "source": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+    },
+    {
+      "step": "Behind on heat, or low on propane? Call the state's energy help, LIEAP, before you run out: 1-800-246-4221. You can apply from October 1, 2026 to April 30, 2027 if your income is low enough. In a crisis, ask for the fast help. On the Wind River Reservation, ask if your tribe has its own program.",
+      "cost": "free if you qualify",
+      "source": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc"
+    },
+    {
+      "step": "Shutoff notice? State rules say a regulated company must give 7 days' notice, and 15 more if a health care provider writes that a cutoff is a danger. It can't cut you off for a late bill from December 24 to January 2. It also protects some homes when the forecast is below 32°F. A fair payment plan stops it. You still owe the bill. Co-op or city power? Call and ask.",
+      "cost": "free from the company; the clinic may charge",
+      "source": "https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is very cold, confused, passed out, trapped, or sick from fumes.",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "name": "Wyoming 2-1-1 (dial 2-1-1, or text your ZIP code to 898211)",
+      "why": "Local help with shelter, food, rent and bills. People answer on weekdays. We didn't find anyone at night.",
+      "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/"
+    },
+    {
+      "name": "WYDOT road conditions (dial 5-1-1, or wyoroad.info)",
+      "why": "Closed roads and travel advice.",
+      "url": "https://www.wyoroad.info/"
+    },
+    {
+      "name": "Poison Center (800-222-1222)",
+      "why": "Fumes from a heater, generator or car, when nobody is in danger right now. If someone is sick, call 911 first.",
+      "url": "https://www.cdc.gov/hurricanes/media/pdfs/338199-A_NCEH_PUB_HurricaneKeyMsgs-English-508.pdf"
+    },
+    {
+      "name": "Wyoming's energy help program, LIEAP (1-800-246-4221)",
+      "why": "Help with heating bills. Apply from October 1, 2026 to April 30, 2027.",
+      "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc"
+    },
+    {
+      "name": "Wyoming Public Service Commission (307-777-7427)",
+      "why": "If a power or gas company it regulates won't follow the shutoff rules. Call the company first.",
+      "url": "https://psc.wyo.gov/about-us/contact-us"
+    }
+  ],
+  "honest_limits": "A forecast is for an area. It can't tell you how cold your house will get, or when your road will be plowed. The shutoff rules cover the companies the state regulates. Co-ops, cities and tribes may have their own, so ask yours. We found no rule for propane dealers. We found no list of warming places for the whole state. We didn't find a phone number for energy help from the Eastern Shoshone or Northern Arapaho tribes, or a direct emergency number for them. Rules, money and phone numbers change, so call before the snow comes. This card is not medical or legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. May 2026 storm: https://cowboystatedaily.com/2026/05/18/snowstorm-shuts-down-southern-wyoming-motorists-stranded-on-i-80-for-hours/ . Shutoff: PSC rules chapter 3 section 9, https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9 . LIEAP: https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc ."
+}

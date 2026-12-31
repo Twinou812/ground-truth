@@ -1,0 +1,120 @@
+{
+  "id": "old-mines",
+  "name": "Minas viejas y desechos de mina",
+  "category": "industry",
+  "what_it_is": "En algunas partes de Idaho el suelo todavía guarda lo que otros dejaron: tiros y tajos abiertos, montones de roca de desecho y tierra con plomo y arsénico. Muchas casas no están cerca. Si la suya sí, unos cuantos hábitos lo protegen a usted y a sus hijos.",
+  "where_it_comes_from": "Idaho tiene más de 8,500 minas viejas, puntos de mineral y reclamos en la lista del departamento ambiental del estado. La limpieza más grande está en Silver Valley. Las minas y los molinos de ahí empezaron a mediados de los años 1880 y dejaron plomo y otros metales en patios, arroyos y orillas de ríos, desde la frontera con Montana hasta Washington. Según la cuenta del programa, se han limpiado más de 3,200 propiedades, y el trabajo sigue.",
+  "health": [
+    {
+      "statement": "Tomar agua con mucho arsénico por muchos años sí aumenta el riesgo de cáncer de piel, de vejiga, de pulmón y de hígado. El arsénico está en la lista de causas conocidas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "Agencias federales de salud (ATSDR, EPA y el U.S. Department of Health and Human Services, el departamento de salud de EE. UU.) y la agencia de cáncer de la World Health Organization (Organización Mundial de la Salud), con base en décadas de estudios de personas que tomaron agua con mucho arsénico.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y un departamento de salud estatal del suroeste. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Entrar en minas y tajos viejos sí mata a personas. Los peligros principales son el agua honda y fría, el aire malo y los derrumbes. Algunas minas viejas también tienen explosivos, o roca que da radiación.",
+      "certainty": "strong",
+      "who_studied": "El Servicio de Parques Nacionales, que dice que ahogarse es la causa de muerte más común en minas abandonadas en todo el país. No encontramos una cuenta de Idaho.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños pequeños que juegan en tierra cerca de desechos de mina o en playas de río con lodo de mina, las personas embarazadas, y las familias con un pozo cerca de minas viejas. También excursionistas, cazadores y niños que podrían entrar en una abertura vieja, y personas que compran una casa sin que les hablen de la tierra.",
+  "limits": [
+    {
+      "label": "Límite de la EPA para el arsénico en el agua potable pública",
+      "value": "10",
+      "unit": "ppb (partes por mil millones)",
+      "note": "No obliga a un pozo de casa. Es una buena medida para el suyo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite de la EPA para el uranio en el agua potable pública",
+      "value": "30",
+      "unit": "ppb (partes por mil millones)",
+      "note": "Lo mismo vale para el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Nunca entre en una mina vieja ni nade en un tajo, ni para ayudar a alguien. ¿El suelo se agrieta o se abre cerca de su casa? Saque a todos, aléjense bastante y llame al 911. Si alguien cae, llame al 911 y no se acerque al borde.",
+      "cost": "gratis",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "¿Vive en Silver Valley o en la cuenca del Coeur d'Alene? Llame al distrito de salud en Kellogg, 208-783-0707. Hay servicios que no cuestan nada: una visita a la casa, una aspiradora prestada, pruebas de tierra, tierra o grava limpia y pruebas de plomo en la sangre para niños. La tierra y la grava casi siempre se entregan de abril a octubre.",
+      "cost": "gratis",
+      "source": "https://cdabasin.idaho.gov/free-services/"
+    },
+    {
+      "step": "¿Va a excavar, construir o mover tierra ahí? Pregunte al 208-783-0707 si primero necesita un permiso. En muchos patios hay tierra limpia encima de desechos de mina, y excavar puede sacarlos.",
+      "cost": "gratis",
+      "source": "https://cdabasin.idaho.gov"
+    },
+    {
+      "step": "Cerca de tierra de mina, no deje que se le pegue ni que entre a la casa. Lávese las manos antes de comer, deje los zapatos en la puerta, lave bien las verduras del huerto y no deje que los niños pequeños coman tierra. No tome agua del arroyo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "No entre a tajos viejos de uranio ni suba a montones de tierra o roca que se ven fuera de lugar. No excave, construya, juegue ni lleve animales a pastar ahí. No se lleve piedras y no tome el agua.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de minas viejas? Pida análisis de plomo, arsénico y uranio, por su nombre. Llame al laboratorio del estado: 208-334-2235. Hasta saber, use agua embotellada para un bebé. Hervir concentra los tres.",
+      "cost": "varía por laboratorio",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "step": "¿Va a comprar terreno o casa? El formulario del vendedor de Idaho pregunta si sabe de materiales peligrosos en la propiedad. Pregunte también por escrito por desechos de mina y limpiezas pasadas, y pida ver la prueba de tierra.",
+      "cost": "gratis",
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH25/SECT55-2508/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "El suelo se abre, o alguien está herido o atrapado.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Distrito de salud Panhandle, Kellogg (208-783-0707)",
+      "why": "Silver Valley y la cuenca del Coeur d'Alene: visitas gratis a la casa, pruebas de tierra, tierra limpia, pruebas de plomo en la sangre y permisos para excavar.",
+      "url": "https://cdabasin.idaho.gov"
+    },
+    {
+      "name": "Programa estatal del plomo (800-445-8647)",
+      "why": "Cómo hacerle la prueba a un niño, y qué significa el número.",
+      "url": "https://healthandwelfare.idaho.gov/lead-poisoning"
+    },
+    {
+      "name": "La oficina regional del departamento ambiental del estado (DEQ)",
+      "why": "Reporte un tiro abierto o desechos de mina, y pregunte qué sabe el estado de un sitio.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "name": "Laboratorio del estado, Idaho Bureau of Laboratories (208-334-2235)",
+      "why": "Pregunte qué pruebas pedir para un pozo, el precio y cómo mandar la muestra.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    }
+  ],
+  "honest_limits": "Su informe no puede mostrar con seguridad si hay una mina vieja debajo o cerca de su terreno. La lista del estado es una tabla por condado sin puntos en un mapa, así que este informe no las ubica. El estado dice que casi todos los sitios que revisó no necesitaban limpieza para el uso actual del terreno. Los hábitos para la casa vienen de la página de la EPA sobre Butte, Montana, otro pueblo minero. Esta tarjeta trata de minas viejas, no de las que trabajan hoy.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 8,500: DEQ's Preliminary Assessment page. 3,200 properties: cdabasin.idaho.gov said 3,236 on Dec 29, 2026. EPA gives a bigger count that we did not open."
+}

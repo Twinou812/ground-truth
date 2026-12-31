@@ -1,0 +1,101 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. Alabama Extension says wells in the Highland Rim, in the north of the state, can have a lot of iron and hydrogen sulfide, the gas behind the smell. Wells in the Pottsville rock of the Cumberland Plateau can have enough iron to stain and taste bad. Another natural metal, manganese, leaves brownish-black stains. Coal mining can add sulfate too, because the rock around coal can hold sulfur. Near the coast, heavy pumping can pull salt water into wells.",
+  "most_at_risk": "Babies on formula mixed with well water, and visitors or new residents not used to high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them. Families near coal mines should take a strong smell indoors more seriously, because the gas can build up in a house too.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days. Stains and taste start lower, at about 0.05 mg/L.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Rotten egg smell in the air or the house, not only in the water? It could be a gas leak. Get everyone out right away, on foot. Don't touch a switch, light a match or use a phone inside. From a safe distance outside, call 911, then your gas company. If only the water smells, go on to the next steps.",
+      "cost": "free",
+      "source": "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do"
+    },
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Switch to bottled water or ready-to-feed formula today, until you have a manganese result. If manganese is over 0.3 mg/L, everyone should find other water for daily drinking. Bathing is fine. Don't boil it. Boiling can make manganese stronger.",
+      "cost": "cost of bottled water",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Did the smell, color or taste start after mining or blasting near you? Call the Alabama Surface Mining Commission at 205-221-4130 and ask for an inspector. Write down the date and take photos. If the smell is strong indoors, go outside and call 911 first.",
+      "cost": "free",
+      "source": "https://surface-mining.alabama.gov/"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. Your county health department does the germ test. Ask a certified lab for nitrate. In coal country, also ask for iron, manganese, sulfate and arsenic by name.",
+      "cost": "varies; ask the lab",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorine in the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911, then your gas company (number on your gas bill)",
+      "why": "A rotten egg smell in the air or the house. Call from outside. Spire customers can call 800-292-4008, day and night.",
+      "url": "https://www.spireenergy.com/contact-us"
+    },
+    {
+      "name": "Your county health department",
+      "why": "Germ tests, and help finding out if sewage is reaching the well.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Labs that test well water (Alabama Extension list, June 2025)",
+      "why": "Ask for sulfate, iron and manganese by name, and ask the price first. Ask how to take a sample for hydrogen sulfide.",
+      "url": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    },
+    {
+      "name": "Alabama Surface Mining Commission (205-221-4130)",
+      "why": "If it started after coal mining or blasting near you.",
+      "url": "https://surface-mining.alabama.gov/"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM), Drinking Water Branch (334-271-7773)",
+      "why": "On a public system: if your town's water is brown or smells and you can't get answers.",
+      "url": "https://adem.alabama.gov/water/drinking-water-branch"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Clear water can hold manganese, a well can smell fine and still have germs, and a smelly well may still test fine. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal limit for manganese, so the violations in this app's report say nothing about it. Alabama Extension names the rock areas but gives no numbers. We found no Alabama map of smelly or high-sulfate wells, and no lab price for metals.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || SULFATE AND SMELL. ALABAMA ROCK AREAS: Extension, https://www.aces.edu/blog/topics/fish-water/common-contaminants-found-in-well-water/ (published June 28, 2021, changed June 26, 2025): Highland Rim 'can contain high iron, carbon dioxide, and hydrogen sulfide concentrations'; 'Water from the Pottsville Formation can exceed the SMCLs for iron'; salt water near the coast. GAS LEAK STEP: the shared words (NTSB, CPSC, PHMSA). SPIRE: 800-292-4008, 'report natural gas leaks or other natural gas emergencies 24/7'. MINE LINE: 205-221-4130, state site, copy of Dec 28, 2026. Mining and sulfate: general, from the checked Kentucky and West Virginia cards. Steps 1, 2, 3, 6 and 7 and the limits: checked Kentucky text. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: Gas step now links PHMSA, which has the switch, match and phone lines. The NTSB page has none of them."
+}

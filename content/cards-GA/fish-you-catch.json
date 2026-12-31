@@ -1,0 +1,94 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in Georgia waters hold chemicals you can't see, smell or taste. The main ones are mercury (a metal that builds up in the meat) and PCBs (old factory chemicals that build up in fat). A few waters have advice because of thallium, another metal.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. PCBs came from old factories and still sit in mud, as in Lake Hartwell and around Brunswick. The state tests fish and puts out a booklet that lists each lake and river it has advice for. The newest booklet we found is from 2023.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Georgia fish. Fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish from a lake or river in the state's booklet",
+      "value": "none",
+      "unit": "",
+      "note": "The booklet gives each kind and size of fish a limit: no restriction, one meal a week, one a month, or do not eat. It is advice, not a law. It is set to protect pregnant women, nursing mothers and children under 6.",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    },
+    {
+      "label": "Clams, mussels and oysters from the Turtle River and Terry Creek area, near Brunswick",
+      "value": "varies",
+      "unit": "",
+      "note": "It goes by the kind of fish and the water: none, one meal a month, one meal a week, or no limit.",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish booklet and look for your river or lake, the kind of fish and its size. Can't open it? Call 404-463-1511 and ask.",
+      "cost": "free",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    },
+    {
+      "step": "Pregnant, may get pregnant or nursing, or feeding a young child? Follow the booklet's limit for that fish closely. Leave king mackerel from the sea alone if it is 33 inches or longer, or keep it to one meal a month. Over 39 inches, no one should eat it.",
+      "cost": "free",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    },
+    {
+      "step": "Lake Hartwell? Because of PCBs, the state says no one should eat striped bass or hybrid bass from the main part of the lake. Around Brunswick, no one should eat clams, mussels or oysters from the Turtle River system or Terry Creek, or some kinds of fish from a few creeks.",
+      "cost": "free",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://epd.georgia.gov/media/121791/download"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State water office, for fish questions (404-463-1511)",
+      "why": "Ask about fish from your lake or river.",
+      "url": "https://epd.georgia.gov/media/121791/download"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://epd.georgia.gov/media/121791/download"
+    }
+  ],
+  "honest_limits": "The state's booklet says no one should eat some kinds of fish from a short list of waters. This report names those waters for the ZIP codes near them. The booklet is from 2023. We read it on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If your lake or river isn't in the booklet or in this report, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store. We didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Georgia card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked SC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State booklet of 2023 read whole, by eye."
+}

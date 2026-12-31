@@ -1,0 +1,128 @@
+{
+  "id": "sewage-and-septic",
+  "name": "Homes with no sewer or a failing septic tank",
+  "category": "water",
+  "what_it_is": "Where there is no city sewer, a home needs its own system. A septic tank holds the solids, and the rest of the water soaks away through buried lines in the soil. If the soil can't take the water, waste comes up in the yard or backs up into the house. A 'straight pipe' carries waste out of the house and onto the ground with no treatment.",
+  "where_it_comes_from": "In the Black Belt, the band of dark farm soil across the middle of Alabama, the cause is the soil and the price, not the people. The clay there swells when it's wet and almost stops water, so an ordinary septic tank has nowhere to send it. Researchers say more than half of the land isn't fit for one. A system that does work there cost at least $28,000 in early 2025. That is more than many families can pay. Surveyors saw straight pipes at 60 percent of 289 homes without sewers in Wilcox County and 6 percent of 411 in Hale County (shown in 2017). Federal investigators said as many as 80 percent of people in Lowndes County lacked a sewage system they could rely on. Town sewers fail too. When Duke University scientists visited 43 Lowndes County homes, signs of human waste turned up in yards at all kinds of homes, even those on town sewers. No kitchen tap there had E. coli.",
+  "health": [
+    {
+      "statement": "Raw sewage does carry germs and parasites that can make people sick, with diarrhea, fever, cramps, vomiting or a liver illness.",
+      "certainty": "strong",
+      "who_studied": "The Alabama Department of Public Health, in its advice for people with sewage in the yard.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/onsite/sewage.html"
+      ]
+    },
+    {
+      "statement": "Hookworm, a tiny gut worm, does spread when people walk barefoot on soil with infected human waste in it. It can cause a rash, belly pain, tiredness and low iron, though many people feel nothing. Medicine clears it, and treatment takes one to three days.",
+      "certainty": "strong",
+      "who_studied": "The U.S. Centers for Disease Control and Prevention (CDC).",
+      "sources": [
+        "https://www.cdc.gov/sth/about/hookworm.html"
+      ]
+    },
+    {
+      "statement": "Hookworm is likely rare now among children in the Black Belt.",
+      "certainty": "moderate",
+      "who_studied": "In 2017, a small study reported hookworm genes in 19 of 55 people in Lowndes County. The amounts were very low, and no eggs were seen. The homes were picked because their sanitation was poor. A bigger team then tested 704 children in Lowndes, Wilcox and Perry counties from 2019 to 2022 and found none. In state Medicaid records from 2010 to 2018, visits for worms were uncommon. We found no newer test of adults.",
+      "sources": [
+        "PMID:29016326",
+        "PMID:37987581",
+        "PMID:35073505"
+      ]
+    },
+    {
+      "statement": "We don't know whether a straight pipe at home makes a child more likely to have stomach germs.",
+      "certainty": "unknown",
+      "who_studied": "University of North Carolina scientists tested stool from 488 children from 2019 to 2021. About 1 in 4 had at least one germ. Children in homes with poor sanitation didn't have them more often than others. The study was too small to rule out a difference, and it didn't ask how dirty each yard was.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "most_at_risk": "Children who play on the ground, babies, older adults, pregnant people, and anyone with a weak immune system. Families with a well close to a failing tank or a straight pipe. People who clean up a backup.",
+  "limits": [
+    {
+      "label": "EPA health goal for E. coli in drinking water",
+      "value": "0",
+      "unit": "",
+      "note": "E. coli points to waste from people or animals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Sewage in a yard",
+      "value": "none",
+      "unit": "",
+      "note": "We found no health limit for a yard and no agency that tests yards. Treat any sewage as something to stay away from.",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep children and pets away from wet or smelly ground. Wear shoes outside, every time. Wash hands with soap after the bathroom and before you eat, and wash garden food well. If anyone has diarrhea, a rash, belly pain or is very tired, tell a doctor or nurse that there is sewage near your home.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    },
+    {
+      "step": "Ask the state's septic office for help: 334-206-5373, weekdays 8 to 5. You can say: 'Is any program putting in septic systems in my county now, and how do I get on the list?' You can ask that before you give your name. Ask what it would cost you each month too.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/onsite/contact.html"
+    },
+    {
+      "step": "Worried about a fine? In 2023 the state agreed to stop sending Lowndes County families who can't afford a system to court. In 2025 it said it still planned to give no fines. We couldn't confirm that for today or for other counties, and state law still calls an unhealthy system a misdemeanor. So ask first: 'Will asking for help get me fined?'",
+      "cost": "free",
+      "source": "https://archive.wbhm.org/2025/alabama-to-honor-wastewater-sanitation-projects-despite-losing-federal-backing/"
+    },
+    {
+      "step": "In the Black Belt, also try the Black Belt Unincorporated Wastewater Program, a nonprofit: 334-548-7800. It puts in systems for low-income families as money comes in. A university page lists the cost as $20 a month for upkeep, with no date. Don't wait for EPA's 2024 grant of $14 million. It was cut short on May 2, 2025.",
+      "cost": "free to ask; about $20 a month if you get a system",
+      "source": "https://www.bbuwp.org/"
+    },
+    {
+      "step": "Own your home? Ask USDA about home repair money for rural areas: 334-279-3400. With a low income, it can be a loan of up to $40,000 at 1 percent. At 62 or older with a very low income, it can be a grant of up to $10,000 in all, paid back if you sell within 3 years. Ask if it covers septic systems and wells.",
+      "cost": "free to apply",
+      "source": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants"
+    },
+    {
+      "step": "Sewage backing up inside? Stop running water. Keep children out, and wear rubber boots and waterproof gloves to clean. Pumping out a tank needs no permit. Many repairs need a 'Permit to Repair' from your county health department, and a full replacement counts as a new system. Ask the price before you agree.",
+      "cost": "varies; no state price list found",
+      "source": "https://www.alabamapublichealth.gov/onsite/repair-procedures.html"
+    },
+    {
+      "step": "On a well near a failing tank or a straight pipe? Have it tested for germs every year through your county health department, and for nitrate at a lab. Until then, use bottled water for a baby. Boiling for 1 minute kills germs, but it makes nitrate stronger.",
+      "cost": "varies",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Department of Public Health (ADPH), septic systems (334-206-5373)",
+      "why": "Programs in your county, permits and rules. Weekdays, 8 to 5.",
+      "url": "https://www.alabamapublichealth.gov/onsite/contact.html"
+    },
+    {
+      "name": "Black Belt Unincorporated Wastewater Program, nonprofit (334-548-7800)",
+      "why": "Ask for an application, and if it is taking new homes now.",
+      "url": "https://www.bbuwp.org/"
+    },
+    {
+      "name": "USDA Rural Development, Alabama (334-279-3400)",
+      "why": "Home repair grants and low-cost loans.",
+      "url": "https://www.rd.usda.gov/al"
+    },
+    {
+      "name": "Your county health department",
+      "why": "Repair permits, well tests, and where to get worm or stomach tests.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "ADEM, city sewer spills (334-271-7700)",
+      "why": "Report a town sewer overflow. Its page has a map of spills and e-mail alerts by county. A spill leaves the map 10 days after it stops.",
+      "url": "https://adem.alabama.gov/water-info"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a yard near you has sewage on it. We found no count of Alabama homes with no working system, only surveys of some counties, and some are old. The federal agreement with the state about Lowndes County ended on April 11, 2025. The state said it would keep putting in systems while the money lasted. We couldn't find how many are in, if its list is still open, or if the EPA grant might come back. The state's own pages on that program no longer open. We found the law, but no lawyer has read this card, and it isn't legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || SEWAGE AND SEPTIC, new card. SOIL: 'dense clay soils that swell when wet and become practically impermeable to water' (American Society of Civil Engineers, Nov 12, 2024, https://www.asce.org/publications-and-news/civil-engineering-source/article/2024/11/12/clay-soil-rampant-poverty-tackling-wastewater-in-alabamas-black-belt ). MORE THAN HALF: University of Alabama slides on EPA's site, March 28, 2017, which cite a 2011 study; same slides for Wilcox (289, 60 percent) and Hale (411, 6 percent; 65 percent no permit on file). PRICE: 'at least $28,000', WBHM, January 2025 (https://wbhm.org/2025/amid-sewage-issues-a-nonprofit-is-helping-alabama-black-belt-residents-find-solutions/ ). 'More than many families can pay' is our plain reading of the ASCE piece ('high cost') and the income rules of the programs. 80 PERCENT: federal investigators, as told by https://eji.org/news/u-s-justice-department-abandons-lowndes-county-residents-suffering-longstanding-sewage-problems/ . DUKE: PMID 40646638, 43 homes, soil markers 68 or 72 percent; 0 of 43 taps with E. coli; only 6 homes on town sewers. HOOKWORM: PMIDs 29016326 (2017; people tested in 2013), 37987581 (704 children tested, 777 enrolled), 35073505 (Medicaid, 'uncommon', a few counties higher); 'likely rare' is our certainty word. HUMAN CHECK by a doctor. UNC: poor sanitation 0.95 (0.55 to 1.7). LAW: Code 22-26-1, 'shall constitute a misdemeanor'; 22-26-3 (building without approved plans) up to $500 fine; neither has an exception for people who can't pay. The $500 is left off so as not to scare. AGREEMENT: https://www.hhs.gov/sites/default/files/adph-doj-hhs-agreement.pdf (2023): 'ADPH will immediately implement a moratorium on referral for prosecution'; Lowndes County only; also no liens. Ended by the Justice Department April 11, 2025. STATE'S WORDS 2025: WBHM page linked in step 3 (WBHM's own older site). CALL 334-206-5373 BEFORE LAUNCH: are families still not fined, is a list open, how many systems are in, does it ask for a name. 'You can ask that before you give your name' is ours. BBUWP: 334-548-7800 is printed on its site, but the tap-to-call link dials 888-743-7667. TEST CALL. '$20.00 per month': https://ruralwastewater.southalabama.edu/current-projects/black-belt-unincorporated-wastewater-program/ (no date). EPA GRANT: 03D25424, $14,443,306 to Texas A&M University, ended May 2, 2025 (highergov.com copy of federal data; Associated Press, Jan 9, 2026). USDA: page changed December 11, 2026; it doesn't name septic systems or wells. PERMITS: ADPH repair page. 'Stop running water' is ours. SPILL MAP: ADEM had an outage notice up on its map page. No names on the card. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: USDA: loans for low OR very low income, grants for very low; grant paid back if sold within 3 years. Repairs: some go by a spoken permit, so 'many', not 'most'. Fine step no longer opens with the law."
+}

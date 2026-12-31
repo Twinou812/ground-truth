@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+ "category": "water",
+ "what_it_is": "Algunos peces de los lagos y ríos de Minnesota tienen químicos que no se ven, no huelen ni tienen sabor. El principal es el mercurio, un metal que se acumula en la carne. Algunas aguas también tienen PFAS (químicos eternos) o PCB, químicos viejos de fábricas que se acumulan en la grasa.",
+ "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. Los PCB vienen de fábricas viejas. Los PFAS vienen de fábricas, de algunas espumas para apagar incendios y de desechos. El estado dice que nadie coma ningún pescado de Raleigh Creek, cerca de Oakdale y Lake Elmo, ni de las lagunas del refugio en Bloomington.",
+ "health": [
+  {
+   "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+   "certainty": "moderate",
+   "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+   "certainty": "moderate",
+   "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en desarrollo y el corazón. No sabemos cuánto de ese riesgo viene del pescado de Minnesota, porque el pescado también tiene grasas buenas para usted.",
+   "certainty": "low",
+   "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos sobre el pescado en 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+ "limits": [
+  {
+   "label": "Raleigh Creek cerca de Oakdale, y las lagunas del refugio en Bloomington: cualquier pescado",
+   "value": "0",
+   "unit": "comidas, para todos",
+   "note": "Consejo del estado, por los PFAS. Unas pocas aguas más tienen uno o dos tipos de pescado que nadie debe comer. Es un consejo, no una ley.",
+   "source": "https://www.health.state.mn.us/communities/environment/fish/docs/eating/rivers.pdf"
+  },
+  {
+   "label": "Walleye, lobina (bass), lucio (northern pike) y bagre (catfish), en casi todo el estado",
+   "value": "1",
+   "unit": "comida a la semana como máximo",
+   "note": "Esto es para adultos que no están embarazados, no amamantan ni planean un bebé. Para quienes sí, y para menores de 15 años, es una vez al mes, y nada de los más grandes.",
+   "source": "https://www.health.state.mn.us/communities/environment/fish/guidelines.html"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Antes de comer lo que pescó, busque el lago por su nombre en LakeFinder, el buscador de lagos del estado. El consejo de cada lago está solo ahí, y no está en este informe. Que no haya un aviso aquí no quiere decir que no exista. ¿Preguntas? Llame al estado entre semana: 800-657-3908.",
+   "cost": "gratis",
+   "source": "https://www.dnr.state.mn.us/lakefind/index.html"
+  },
+  {
+   "step": "¿Está embarazada, amamanta, podría quedar embarazada, o da de comer a un menor de 15 años? El estado dice que nada de algunos pescados de cualquier lago o río de aquí: muskellunge, lucio (northern pike) de 28 pulgadas o más, y walleye de 20 pulgadas o más. En los condados de Cook, Lake y St. Louis, es lucio de 26 pulgadas y walleye de 18.",
+   "cost": "gratis",
+   "source": "https://www.health.state.mn.us/communities/environment/fish/guidelines.html"
+  },
+  {
+   "step": "Cuente sus comidas. Elija peces más pequeños, y panfish como sunfish y crappie, que la mayoría de los adultos pueden comer hasta cuatro veces por semana. Quite la piel y la grasa, y deje escurrir la grasa al cocinar. Eso baja los PCB. No baja el mercurio.",
+   "cost": "gratis",
+   "source": "https://www.health.state.mn.us/communities/environment/fish/guidelines.html"
+  },
+  {
+   "step": "¿Pescó un pez con llagas o bultos? No lo coma. Lávese las manos después de tocarlo.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Línea estatal de consejos sobre el pescado (800-657-3908)",
+   "why": "Pregunte qué pescado es más seguro comer, y cada cuánto.",
+   "url": "https://www.health.state.mn.us/communities/environment/fish/guidelines.html"
+  },
+  {
+   "name": "Su médico o clínica",
+   "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "Leímos la lista de ríos del estado de marzo de 2026 y su tabla de lagos de abril de 2025 el 30 de diciembre de 2026, y nosotros las relacionamos con los códigos postales, así que puede faltar un lugar. No hemos leído LakeFinder, donde está el consejo de cada lago. Si este informe no dice nada de su lago o río, eso no quiere decir que su pescado sea seguro ni que se analizó. Wisconsin y las Dakotas comparten algunas de estas aguas y tienen sus propios consejos, que pueden ser distintos. Cuando no coinciden, nosotros seguiríamos el más estricto. Esta tarjeta es sobre lo que usted pesca, no sobre el pescado de la tienda.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Minnesota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH or DE card. The Spanish is an AI translation and no Spanish speaker has read it. The health department's pages were read in Chrome; no script may ask health.state.mn.us, pca.state.mn.us or LakeFinder for anything. State river list updated March 2026 and lake table of April 2025, all rows read. LakeFinder not read."
+}

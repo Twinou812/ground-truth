@@ -16,6 +16,8 @@ Which are the newest records: a state's files on radium and uranium reach EPA mo
 Texas's nitrate and arsenic through June, and its radium and uranium only through March: not one through June, after 12 systems in March. So the newest
 quarter is found for each of the five in each state by itself: the last one the file has any violation for, if that is the newest quarter in the whole file or
 the one right before it. A system over in that quarter, or with a violation still open, gets an entry. "Not in the newer quarter" is never read as fixed.
+Missouri files each of these under the whole year its average covers, like July 2025 through June 2026, not under the quarter it was worked out in. That counts by the
+quarter it ends in (found December 30, 2026: Clubb Villa's radium was missed before). No other state's results changed.
 
 Late quarters: when a state's newest quarter for uranium, radium or alpha is behind the rest of the file, that quarter can still be coming in. In Texas 8 of the 15
 systems over for radium at the end of 2025 are missing from the first quarter of 2026, most of them after years at the same number (Council Creek Village:
@@ -40,14 +42,17 @@ NOTE = (" over: over a federal limit for nitrate, arsenic, uranium, radium or gr
         "(mg/L, ppb, ppb, pCi/L, pCi/L), end null = still open in EPA's file, late = only in the quarter before the newest one, which can still be coming in.")
 
 
+ODD = 100  # times the limit: more likely a mistake in the units than a test (Vintage on the Ponds, Wisconsin: 7,020 ppb of arsenic)
+
+
 def value(what, measure, unit):
-    """The file's number in the app's unit, or None when it has none, or one that isn't over the limit."""
+    """The file's number in the app's unit, or None when it has none, one that isn't over the limit, or one too high to be true."""
     k = SCALE[what].get((unit or "").strip().upper())
     try:
         v = float(measure)
     except (TypeError, ValueError):
         return None
-    if k is None or not v * k > LIMIT[what]:
+    if k is None or not LIMIT[what] < v * k <= ODD * LIMIT[what]:
         return None
     return float(f"{v * k:.4g}")
 
@@ -72,11 +77,11 @@ def read_epa(path):
 
 
 def quarter(v):
-    """The last day of the one calendar quarter a violation covers, or None."""
+    """The last day of the one calendar quarter a violation covers, or of the four quarters in a row that a yearly average is worked out from, or None."""
     b, e = v["begin"], v["end"]
-    if v["open"] or not b or not e or b.day != 1 or b.month % 3 != 1 or (e.year, e.month) != (b.year, b.month + 2) or (e + dt.timedelta(1)).day != 1:
+    if v["open"] or not b or not e or b.day != 1 or b.month % 3 != 1 or (e + dt.timedelta(1)).day != 1:
         return None
-    return e
+    return e if (e.year - b.year) * 12 + e.month - b.month in (2, 11) else None
 
 
 def before(q):

@@ -1,0 +1,82 @@
+{
+  "where_it_comes_from": "Arsenic is natural in Nevada's rock and soil, and water picks it up underground. Of the metals tested in one study of Nevada home wells, it was the one most often over the limit. The 2022 study tested wells at 174 homes, mostly in the north. About 1 in 5 (22 percent) were over 10 ppb. A 2023 study found higher risk around Fallon, in the Carson Valley (Minden and Gardnerville) and in the Reno area. City water is treated or blended. The city of Fallon takes arsenic out at a plant, and its four tests in 2025 averaged 7.3 ppb. The Las Vegas Valley Water District, which mostly uses Lake Mead, averaged about 1 to 2 ppb. Truckee Meadows (Reno) reported 6.9, and its highest sample was 14.3. The limit is a yearly average.",
+  "most_at_risk": "People who drink untreated water from a private well for many years, above all in northern Nevada and around Fallon. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it. City water has to be tested, but some small systems still go over. On the state's list for the third quarter of 2026, five were over the arsenic limit: a school, two businesses and two small groups of homes. Check the violations in your report.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0. Nevada uses the same limit.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it, starting now. Over 500 ppb, don't bathe or clean with it either, and call the state at 775-687-9521.",
+      "cost": "cost of bottled water",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic gets through skin. Watch that small children don't swallow it.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Never tested your well? Test it now. In southern Nevada, ask the health district about a free well test: 702-759-1000. Its page is from April 2024, so ask if the offer is still open and if it includes arsenic.",
+      "cost": "free",
+      "source": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "step": "Everywhere else, use a lab certified by Nevada. Ask for arsenic by name, and for uranium too, because the usual yearly tests for germs and nitrate don't show them. The university's advice is a broad well test every 5 to 10 years. If you are close to 10 ppb, test more often.",
+      "cost": "varies, ask the lab",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "Live in a mobile home park or a small group of homes with its own well? Ask the owner for the newest arsenic result, and check your report. If the state still lists the system over the limit, use bottled water for drinking, cooking and formula, even if EPA's record says 'returned'. That word closes the paperwork. It doesn't show the water got better.",
+      "cost": "cost of bottled water",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-pws-docs/2026_Q3_PWS_Non-Compliance_Summary.pdf"
+    },
+    {
+      "step": "To treat one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). If yours is higher, stay on bottled water and ask for help. Softeners and plain carbon filters don't take it out. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Help reading a well test, and arsenic results for your water system.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District, well water tests (702-759-1000)",
+      "why": "Ask about a free test for home wells in southern Nevada.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "Find a lab. Ask for arsenic and uranium by name, and the price. The list is a picture, so call the state if you can't read it.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "Truckee Meadows Water Authority, Reno area, water quality (775-834-8118)",
+      "why": "Questions about arsenic in Reno-area city water.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "EPA, not the state, oversees public water systems on tribal lands. Call your tribe's water office first. This page lists EPA's contacts.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock layer it draws from. Only a test of your own well tells you. The 174 homes volunteered, so they don't stand for every well in Nevada. In some of them, water was still over a guideline for some metal after a home filter, so test after you treat. The 2023 study is a computer model that uses 5 ppb, not the legal limit of 10. There is no public map of home well results. Nobody has to test a home well in Nevada but its owner. We found no free test for wells in the north. We didn't check what the law makes a landlord do about a well, so ask a legal aid office if you rent.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || ARSENIC. 2022 STUDY: PMID 36029812, https://doi.org/10.1016/j.scitotenv.2022.158277, abstract read today: 174 households, 22% over 10; treatment lowered metals but 'concentrations above guideline values were still observed'. 'Mostly in the north' is from the source helper's notes, not the abstract. 'Too much' covers any metal, not only arsenic. 2023 MODEL: Desert Research Institute page (https://dri.edu/arsenic-contaminates-private-drinking-water-wells-across-the-western-great-basin), read by the source helper: names Carson Desert (Fallon), Carson Valley, Truckee Meadows; line is 5 ppb; '49 thousand well users' takes in other states, so left out. FALLON: Navy base report, April 2026 (https://media.defense.gov/2026/Apr/30/2003922673/-1/-1/0/2025%20MAIN%20BASE%20CCR%20FINAL.PDF): City of Fallon 6.5, 9.7, 5 and 8, average 7.3. The city's own report was not found. LAS VEGAS: averages 1.3 to 2.1, highest 4.0. RENO: row 'Arsenic (ppb) 0 10 6.9 ND 14.3 2025 No'; 6.9 is read as the reported average, 14.3 as the highest single sample. Ask 775-834-8118. STATE LIST: Amargosa Elementary School 0.013, Lamoille Valley Plaza 0.013, Silver Knolls printed '11' (unit slip, fits ppb), Springwood Equestrian Center 0.033, Sutcliffe Mobile Park 0.013. LEVELS 10, 50 and 500: Washington health department page, from the checked California card. 'Returned' flag: source helper's finding on EPA rows for two systems. PRIVATE WELLS: a county health office in Reno also says it doesn't oversee home well water. || SECOND READER, Dec 27, 2026: the Reno report gives 14.3 as the top of its range, not as a single sample, so the wording changed. State list, well guide and the 10, 50 and 500 ppb advice reopened and agree. The advice page says 10 to 50 is a long-term concern; 'babies, small children and pregnant people should switch today' is ours."
+}

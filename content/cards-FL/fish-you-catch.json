@@ -1,0 +1,94 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in Florida waters hold chemicals you can't see, smell or taste. The main one is mercury, a metal that builds up in the meat. A few waters have advice because of PCBs (old factory chemicals), dioxin or old bug killers. Some puffer fish on the east coast hold saxitoxin, a natural poison that can kill.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. PCBs and dioxin came from old factories and burning, and can sit in mud for years. The state tests fish and puts out a guide that lists each lake, river and bay it has advice for. The guide it uses today is from June 2021.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Florida fish. Fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish from a water in the state's guide",
+      "value": "varies",
+      "unit": "",
+      "note": "The guide gives each kind of fish a limit, like two meals a week, one a month, or do not eat. It has one list for most people and a stricter one for young children and people who are or could be pregnant. It is advice, not a law.",
+      "source": "https://www.floridahealth.gov/wp-content/uploads/2026/05/Big-Book-2021v2Final.pdf"
+    },
+    {
+      "label": "King mackerel of 31 inches or more, and sharks of 43 inches or more, from the sea",
+      "value": "none",
+      "unit": "",
+      "note": "The state says no one should eat them, because of mercury.",
+      "source": "https://www.floridahealth.gov/wp-content/uploads/2026/05/Big-Book-2021v2Final.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish guide and look for your lake, river or bay and the kind of fish. Can't open it? Call your county health department and ask.",
+      "cost": "free",
+      "source": "https://www.floridahealth.gov/wp-content/uploads/2026/05/Big-Book-2021v2Final.pdf"
+    },
+    {
+      "step": "Pregnant, may get pregnant, or feeding a young child? Use the guide's stricter list. It says no shark, swordfish, king mackerel or tilefish at all, and no more than one 6-ounce meal a month of largemouth bass, bowfin or gar from fresh water.",
+      "cost": "free",
+      "source": "https://www.floridahealth.gov/wp-content/uploads/2026/05/Big-Book-2021v2Final.pdf"
+    },
+    {
+      "step": "Never eat puffer fish from the Indian River Lagoon or the sea off Brevard, Indian River, Martin, St. Lucie or Volusia County. The poison in it can kill, cooking doesn't take it out, and it is against the law to keep them there. Tingling lips or trouble breathing after eating fish? Call 911.",
+      "cost": "free",
+      "source": "https://www.floridahealth.gov/wp-content/uploads/2026/05/Big-Book-2021v2Final.pdf"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.floridahealth.gov/individual-family-health/injury-prevention-wellness/fish-consumption/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "It can tell you how to test a home well for germs and nitrate. In most counties it also handles septic permits.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/county-contact-information/"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://www.floridahealth.gov/individual-family-health/injury-prevention-wellness/fish-consumption/"
+    }
+  ],
+  "honest_limits": "The state's guide says no one should eat some kinds of fish from a short list of waters. This report names those waters for the ZIP codes near them. The guide is from June 2021. We read it on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If your water isn't in the guide or in this report, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store. We didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State guide of June 2021 read by script; the do-not-eat rows by eye."
+}

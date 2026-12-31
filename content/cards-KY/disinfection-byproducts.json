@@ -1,0 +1,153 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Disinfection byproducts (TTHM and HAA5)",
+  "category": "water",
+  "what_it_is": "These are chemicals that form when chlorine or similar germ killers meet bits of leaves, soil and other natural matter in the water. Two groups are tested: total trihalomethanes (TTHM) and five haloacetic acids (HAA5). Chlorine is added for a good reason: it kills germs that can make people sick fast.",
+  "where_it_comes_from": "They form at the treatment plant and keep forming in the pipes. TTHM tends to be higher where water has sat longer in the pipes, when the water is warm, and when there is more natural matter in it. That is why results can differ from one part of town to another and from season to season. In Kentucky in 2025, these byproducts were the only chemicals that broke a health limit in public water, the state says. TTHM was over at 12 water systems and HAA5 at 9. Some may be on both lists. The state has 425 systems. In Martin County, University of Kentucky scientists tested tap water in 97 homes from December 2018 to December 2019. TTHM averaged about 65 ppb and HAA5 about 35, both under the limits. But 28 samples were over 80 for TTHM. The highest was 155. TTHM was lowest in winter and highest in fall. HAA5 was highest in summer.",
+  "health": [
+    {
+      "statement": "Disinfecting water does prevent serious illness. Water treated with chlorine is far better than water with no germ control, even with some byproducts in it.",
+      "certainty": "strong",
+      "who_studied": "EPA says illnesses spread by water dropped dramatically across the country after disinfection became routine in the early 1900s. CDC says water systems add it to kill germs and keep people from getting sick. Researchers who study the harms of byproducts say the same.",
+      "sources": [
+        "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf",
+        "https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html",
+        "PMID:40440853"
+      ]
+    },
+    {
+      "statement": "Drinking water high in TTHM for many years may raise the risk of bladder cancer, and perhaps bowel (colorectal) cancer. The increase seen is modest, and it hasn't been proved that TTHM is the cause.",
+      "certainty": "low",
+      "who_studied": "A 2025 review covered 29 reports from North America, Europe and Taiwan. Bladder cancer was about a third more common in people with the most TTHM in their water than in those with the least, and bowel cancer about 15 percent more common. The bladder cancer link showed up above 41 ppb, which is below today's limit. The reviewers called the evidence limited. An older study that pooled 2,806 patients found the link in men but not in women. Another 2025 review said studies that followed people over time have not settled it.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:15097021",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "TTHM and HAA5 during pregnancy may be linked with babies being a little smaller than expected. Studies don't agree, and the difference found is small.",
+      "certainty": "low",
+      "who_studied": "A 2021 review of 16 reports found the odds of a small baby were about 7 percent higher with more TTHM and 12 percent higher with more HAA5. A 2010 review found little or no link with low birth weight or early birth. When a water company in England improved its treatment, birth results did not clearly change overall. But the areas where one byproduct dropped the most had fewer low-weight births.",
+      "sources": [
+        "PMID:33035558",
+        "PMID:20375841",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause birth defects, miscarriage or stillbirth.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of 31 studies found some birth defects were more common where TTHM was high, and called for stricter limits. A 2018 review found that only 12 of 32 studies showed any link with pregnancy problems, though it noted a slightly higher risk of pregnancy loss. The study in England, with 429,599 live births, found no clear drop in stillbirths after byproducts were lowered.",
+      "sources": [
+        "PMID:40440853",
+        "PMID:29676755",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "High levels may also be linked with cancer of the uterus. Only two studies have looked, and they can't prove the cause.",
+      "certainty": "low",
+      "who_studied": "In a study of 10,501 older women in Iowa, this cancer was about twice as common with the most TTHM as with the least. It was also more common in women whose water was over half the U.S. limit for 36 years or more. A study of 53,100 women in California found slightly more with higher TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause other cancers, such as prostate cancer.",
+      "certainty": "unknown",
+      "who_studied": "A U.S. study of 40,403 men found no link with prostate cancer.",
+      "sources": [
+        "PMID:41423865"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limit for many years. The limits are set with a lifetime of drinking in mind, not one glass or one month. EPA says some people who drink water over the TTHM limit for many years may have problems with their liver, kidneys or nervous system. A water system notice posted by EPA suggests that people who are pregnant, have a baby, are older or have a weak immune system ask their doctor about drinking the water.",
+  "limits": [
+    {
+      "label": "EPA legal limit for TTHM (public water)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "A yearly average at each test spot: the last four quarterly tests there, added up and divided by four. The rule calls it 0.080 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for HAA5 (public water)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "Also a yearly average at each test spot. The rule calls it 0.060 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "none",
+      "unit": "",
+      "note": "There is no single goal for either group. Some of the chemicals in each group have their own goals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep using your tap water unless your water system tells you not to. EPA's model notice for these violations says it is not an emergency and that no other water source is needed. If you are pregnant, have a baby or have a health problem, ask your doctor.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2026-06/pn_tthm_haa5_mcl_both.pdf"
+    },
+    {
+      "step": "Call your water company. Ask for the newest TTHM and HAA5 results, which test spot was high, its yearly average, if your home is near it, and what they are doing. No answer from a water district or private company? The Public Service Commission takes complaints: 1-800-772-4636. City water? Go to the city council.",
+      "cost": "free",
+      "source": "https://psc.ky.gov/Home/Complaints"
+    },
+    {
+      "step": "Don't boil water to fix this. Boiling pushes TTHM out of the water and into the air you breathe, and in studies it did little to lower HAA5. But if you get a boil notice, always boil hard for 3 minutes, the time Kentucky gives. Germs can make you sick right away. Open a window while you do.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Let drinking water stand in a clean pitcher in the refrigerator. TTHM slowly leaves the water. In one study, storage alone cut it by about 30 percent within two days. It did nothing for HAA5. Chlorine fades too, so use the water within a day or two.",
+      "cost": "free",
+      "source": "PMID:16889815"
+    },
+    {
+      "step": "Air out the bathroom. Some TTHM gets into the air in a hot shower. Open a window or run the fan, and keep showers shorter.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "For drinking water, a carbon filter works better. Look for one certified to NSF/ANSI 53 for TTHM reduction, and change it on schedule. In one study a filter pitcher, plus time in the refrigerator, cut TTHM by about 92 percent and haloacetic acids by about 66 percent.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for results by test spot, the yearly average at each one, and the plan to bring them down.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Kentucky Division of Water (DOW), main office (502-564-3410)",
+      "why": "State office that oversees public water systems. Its lookup page, Drinking Water Watch, shows test results and violations. Search by your system's name or county.",
+      "url": "https://dep.gateway.ky.gov/DWW/"
+    },
+    {
+      "name": "Kentucky Public Service Commission, complaints (1-800-772-4636)",
+      "why": "Problems with a water district, water association or private water company that won't answer. Weekdays, 8 to 5. It does not cover city water systems.",
+      "url": "https://psc.ky.gov/Home/Complaints"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce TTHM.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "One high quarter means levels were high at that test spot on that day. By itself it is usually not a violation, because the limit is an average of four quarters. It can still pull the average up for the next year, and one very high result can put the average over the limit early. A violation means the yearly average was over at one or more test spots. It does not mean every home had that level. Yours could be lower or higher. Some systems test only once a year or less. If one of their results is over the limit, they must start testing every quarter. The studies had to guess how much people drank over decades, and fewer looked at HAA5 than at TTHM. There are also other byproducts that these two tests don't measure. The state's 2025 report counts systems but does not name them. The Martin County tests are from 2018 and 2019, and most homes were tested once, so they can't tell you about that water today. Look at the newest yearly report from your water company.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED: 502-564-3410 is the Division of Water's main line (Water Referral Directory, 'REVISED MAR 2026'). 1-800-928-2380: the state's algae page calls it a 24-hour hotline for after hours and weekends. State lab list: revised April 28, 2025; it doesn't clearly say which lab does what, so none is named, and no Kentucky price for metals was found. EPA's Safe Drinking Water Hotline number is left off because EPA's own page no longer shows it. || BYPRODUCTS. Whole card, from the checked Oregon copy. Health statements are the newer shared text of December 26 (states/shared-cards), where cancer of the uterus is its own 'low' item and prostate its own 'unknown' one; Oregon's and California's cards still join them as 'unknown'. HUMAN CHECK: pick one for all states. Local: end of where_it_comes_from, steps 2 and 3, contacts 2 and 3, end of honest_limits. 2025 COUNTS: state compliance report by chemical, https://eec.ky.gov/Environmental-Protection/Water/Drinking/DWProfessionals/DocsACR/2025-ComplianceReportByChemicalContaminant.pdf : TTHM 27 violations at 12 systems, HAA5 15 at 9, 42 of 42 over-the-limit violations. 'The only chemicals': 17 more health violations in 2025 were missed treatment steps, not chemicals over a limit. 425 systems: the same report set. Read by the source writer, not reopened. MARTIN COUNTY: PMID 39175793 (studies row 1): 97 homes; TTHM mean 0.065 mg/L, HAA5 0.035; 28 samples over 0.080, 10 over 0.060; highest 0.155 and 0.073; more tests in summer and fall. Winter 30 ppb and fall 99 for TTHM. Not a violation count: the legal limit is a yearly average per spot. The district's 52.08 percent water loss in 2025 and its open cases are left off this card. BOIL 3 minutes: state consumer page. COMMISSION: 1-800-772-4636, 'between the hours of 8 AM and 5 PM, Monday through Friday' (psc.ky.gov/Home/Complaints); covers water districts and associations; city systems are left out by KRS 278.010(3). It says to call the company first. Whether it acts on water quality, and not only bills and service: not read. HUMAN CHECK. Step 2's link is the Commission's page; the questions to ask come from EPA's slides (https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf). DRINKING WATER WATCH: search page only, there is no link per system. || SHARED CARD NOTES: Shared card written 2026-12-25 for any state. It is a WHOLE card with no base card behind it. All pages were read 2026-12-25 through a fetch tool that summarizes and often returns a stored copy, so a person should open each link once. LIMITS: EPA table (last updated Aug 31, 2026): TTHM 0.080 mg/L, HAA5 0.060 mg/L, no collective goal; health effects listed for TTHM are liver, kidney or nervous system problems and increased cancer risk, for HAA5 increased cancer risk. AVERAGE RULE: 40 CFR 141.620 read at Cornell LII (stored copy Dec 15, 2026; the eCFR page itself was not read, fetch budget ran out). Quarterly systems use a locational running annual average; a violation can be called before four quarters if the total would be over whatever comes next (c)(7). Systems that test yearly or less compare each sample with the limit; if one is over they must move to quarterly tests at all spots (141.625, read at Cornell LII, stored copy Oct 23, 2026), which is why the card says 'usually' and 'must start testing every quarter'. EPA's DBPR 101 slides (April 2024) give the causes: water age, organic matter, temperature. HAA5 can break down in biologically active areas, so the farthest spot isn't always highest for HAA5; that's why the pipe sentence speaks only of TTHM. NOTICES: EPA model notice of June 2026 (no alternative source needed, not an emergency, notice within 30 days). The at-risk doctor advice comes from a filled-in 2025 notice for one small system, https://www.epa.gov/system/files/documents/2025-01/stage-2-dbpr-tthms-mcl-violation-pn-2025-01.pdf , posted by EPA but written by or for that system. HOME STEPS: EPA answers for the same small system (Nov 2024 PDF, and https://www.epa.gov/ca/hwc , last updated Nov 23, 2026): tap carbon filters 'highly effective', water left out lets TTHM evaporate, ventilate, shorter showers, 'boiling water does not address TTHMs and instead releases TTHMs' into the air. BOILING NUANCE (the step's link supports the TTHM and boil notice parts; the HAA5 part is from the studies): studies show boiling removes most TTHM from the water itself (PMID 15743631: 64 to 98%; 16889815: 87% with storage; 38143003: 90.5%) but leaves total HAA about the same (16889815) or down only 15% (38143003), and some haloacetic acids rose. So the card says it moves TTHM into the air and doesn't fix HAA5, and never that boiling fails to lower TTHM. PITCHER STEP: PMID 16889815, Quebec City tap water, storage up to 48 hours; 30% average drop by storage, 92% TTHM and 66% HAA with filter pitcher plus storage. 'Use within a day or two' is our wording from the 48 hours tested and CDC's note that chlorine leaves standing water; it is not an agency rule. FILTER: NSF's guide links TTHM claims to product code 053; it lists no claim for haloacetic acids, so we don't tell people to look for an HAA5 certification. EPA's answer names no standard number. HEALTH LABELS: bladder cancer is 'low' because the 2025 review (PMID 39837568, abstract and parts of the full text read) grades it 'limited-suggestive' (RR 1.33, 1.04 to 1.71; colorectal 1.15, 1.07 to 1.24) and PMID 40043398 says cohort studies are insufficient to show cause. Others call the link consistent (PMID 31939704), and a reviewer may argue for 'moderate'. Pooled analysis PMID 15097021: men above 1 ppb OR 1.24, above 50 ppb OR 1.44; women 0.95. One Spanish study (PMID 18007986) found no interaction between water intake and TTHM. Pregnancy: PMID 33035558 (an EPA scientist is senior author; online 2020, print 2021), OR 1.07 for four trihalomethanes and 1.12 for HAA5; PMID 20375841 found little or no evidence except possibly for small babies; PMID 25244706 England, no significant change overall, low birth weight down 9% where chloroform fell most. PMID 40440853 found defects rising above 60 ppb and term low birth weight above 30 ppb. Percentages of odds are written as 'odds'. PMID 42485040: HR 1.18 (1.02 to 1.38). PMID 35622390: HR 2.19 at 93 ppb or more. PMID 41423865 included private well users, so fewer than 40,403 men had byproduct data. State names are left out on purpose. LEFT OUT: the famous estimate that clean water caused nearly half of the early 1900s drop in city deaths (PMID 15782893), because a later re-analysis by other economists (NBER 25027, found but not read) revisits it. HUMAN CHECK: a clinician or toxicologist should read the health section. 2026-12-26: took out the phone number of EPA's Safe Drinking Water Hotline. The page that EPA's own hotline address opens (epa.gov/safewaterhotline) and its drinking water page, both updated Dec 16, 2026, list no phone, only an online form, which asks for an email address to reply. EPA's lead page still printed the old number. Nobody has called it. 2026-12-26: uterus item written again from the abstracts of PMID 35622390 (highest 5% of average TTHM against the lowest quarter: hazard ratio 2.19; 36 years or more above half the limit against none: 1.61) and PMID 42485040 (1.18, trend not clear, p .06; it calls the Iowa study 'the only prior study'). Prostate cancer has its own item now. Pregnancy loss added from the abstract of PMID 29676755 ('slightly increased risk'). Same words as Oklahoma's card. || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): '19 systems in all' was wrong and is gone. Column headings: 'Number of Violations | Number of Resolved Violations | Number of Public Water Systems in Violation'. TTHM 27, 11, 12; HAA5 15, 8, 9. The 19 is 11 + 8, resolved violations. No combined system count is given (it is between 12 and 21). Uterine cancer text is word for word the live Oklahoma and Arizona text, and matches the abstracts. The EPA file cited for boiling says nothing on HAA5; that part comes from PMID 16889815 (step 4)."
+}

@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un sello malo. Las reglas del estado dicen cómo se construye un pozo nuevo y qué tan lejos debe estar de un tanque séptico. Después, nadie lo analiza si el dueño no lo pide. El agua de la ciudad se trata, pero las tuberías rotas, las inundaciones y las tormentas pueden traer avisos de hervir el agua.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En Carolina del Norte, los gérmenes en pozos privados probablemente causaron casi todas las visitas a emergencias por enfermedades del estómago ligadas al agua, aunque solo cerca de un tercio de la gente usaba pozos. El cálculo es de unas 29,400 visitas al año.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios, de 2007 a 2013. Es un cálculo hecho con un modelo, no una cuenta de pacientes.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "El estado no regula el agua de los pozos privados, y la EPA tampoco. Solo el dueño la analiza.",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo). Pregunte de qué tipo es: 'hervir' o 'no tomar'. Los pasos son distintos. No encontramos una lista de avisos para todo el estado. ¿Nadie contesta? Llame al estado entre semana: 404-463-1511.",
+      "cost": "gratis",
+      "source": "https://epd.georgia.gov/watershed-protection-branch/drinking-water"
+    },
+    {
+      "step": "Aviso de hervir ('boil water'): hierva el agua a borbotones por 1 minuto (3 también está bien) y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Usa un pozo? El estado dice que analice los gérmenes cada año. Hágalo también después de una inundación, una reparación, o un cambio de color, sabor u olor. Pregunte en el departamento de salud de su condado si hace la prueba. Si no, pregunte en la oficina de Extension. Pregunte antes el precio.",
+      "cost": "varía; pregunte antes el precio",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    },
+    {
+      "step": "Luego busque por dónde entran los gérmenes, como una tapa rota o un tanque séptico cercano. La página del estado tiene los pasos para desinfectar un pozo con cloro. Si el pozo está dañado o tiene dudas, contrate a un perforador con licencia. Analice otra vez de 7 a 10 días después, y una vez más unos meses después, porque los gérmenes pueden volver.",
+      "cost": "varía",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    },
+    {
+      "step": "Después de una inundación, aléjese de la bomba del pozo y no la encienda. Puede darle una descarga, aun con botas y guantes de hule. Use agua embotellada para tomar y cocinar. Haga desinfectar y analizar el pozo antes de usarlo. Hervir mata los gérmenes, pero no quita químicos del campo ni combustible.",
+      "cost": "varía",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte si hay un aviso de hervir, y cuándo termina.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Oficina estatal de agua potable (404-463-1511)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://epd.georgia.gov/watershed-protection-branch/drinking-water"
+    },
+    {
+      "name": "El departamento de salud de su condado o distrito",
+      "why": "Se encarga de los permisos sépticos. Algunas oficinas de condado analizan los gérmenes de los pozos.",
+      "url": "https://dph.georgia.gov/public-health-districts"
+    },
+    {
+      "name": "La oficina de Extension de su condado (Universidad de Georgia)",
+      "why": "Pregunte cómo mandar una prueba del agua de pozo, cuánto cuesta y qué tratamiento sirve.",
+      "url": "https://extension.uga.edu/county-offices.html"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una buena prueba no quiere decir que el pozo siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. No encontramos una lista pública de los avisos de hervir de hoy para todo el estado, así que esta app no puede mostrarlos.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Georgia card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked SC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. QUESTION FOR EPD (404-463-1511): is there one public list of boil notices?"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "coal-ash",
+  "name": "Ceniza de carbón",
+  "category": "industry",
+  "what_it_is": "La ceniza de carbón es lo que queda cuando una planta de luz quema carbón. Tiene cantidades pequeñas de metales como arsénico, plomo, boro y cromo. Por muchos años las plantas la mezclaban con agua y la guardaban en estanques. Una parte también se usó como relleno bajo caminos, estacionamientos y edificios.",
+  "where_it_comes_from": "En 2014, Carolina del Norte aprobó una ley sobre los estanques de ceniza. Por una orden de un tribunal de 2020, se están sacando más de 80 millones de toneladas para llevarlas a rellenos con forro en seis plantas de luz: Allen, Belews Creek, Cliffside, Marshall, Mayo y Roxboro. El estado también tiene una lista de lugares donde se usó ceniza como relleno. Contamos 70 en su lista. Antes de 1994 nadie tenía que reportar un relleno, así que pueden faltar los más viejos.",
+  "health": [
+    {
+      "statement": "Las personas que viven cerca de plantas de carbón probablemente tienen más enfermedades de los pulmones y del corazón. La mayor parte viene de lo que las plantas echan al aire. Sabemos mucho menos de la ceniza en el suelo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 113 estudios en el North Carolina Medical Journal en 2018. Los autores dijeron que Carolina del Norte necesita más estudios propios.",
+      "sources": [
+        "PMID:30228133"
+      ]
+    },
+    {
+      "statement": "Tomar por muchos años agua con mucho arsénico, uno de los metales de la ceniza, sí causa cáncer.",
+      "certainty": "strong",
+      "who_studied": "El departamento de salud del estado y la EPA. Esto es sobre el arsénico de cualquier fuente. Vea la tarjeta del arsénico.",
+      "sources": [
+        "https://epi.dph.ncdhhs.gov/oee/docs/ProtectYourselfArsenicWellWater.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias con un pozo cerca de un estanque o relleno de ceniza, los niños que juegan en tierra que puede tener ceniza, y los trabajadores que excavan o cargan ceniza.",
+  "limits": [
+    {
+      "label": "Casas con pozo cerca de un estanque de ceniza",
+      "value": "media milla",
+      "unit": "",
+      "note": "La ley del estado obligó a la compañía de luz a dar otra fuente de agua permanente, a más tardar en octubre de 2018, a las casas con pozo a esta distancia, con algunas excepciones. Cubre los estanques, no los rellenos.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.211.html"
+    },
+    {
+      "label": "Límite de la EPA para el arsénico en el agua pública",
+      "value": "10",
+      "unit": "ppb",
+      "note": "Úselo como referencia para un pozo de casa.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Tiene un pozo cerca de una planta o un relleno? Pida al departamento de salud de su condado la prueba de metales, y pregunte si incluye arsénico, plomo, cromo y boro. Si un resultado pasa un límite, use agua embotellada para tomar, cocinar y preparar fórmula de bebé, y llame al 919-707-5900. No la hierva. Eso hace más fuertes los metales.",
+      "cost": "varía por condado; muchas veces cobran",
+      "source": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "step": "¿Vive a media milla o menos de un estanque viejo de ceniza y todavía usa un pozo? Pregunte a la oficina ambiental del estado de su zona si a su casa le tocaba otra fuente de agua o un filtro.",
+      "cost": "gratis",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.211.html"
+    },
+    {
+      "step": "¿Encontró tierra gris como polvo? No excave ahí ni deje jugar a los niños. Lávense las manos y dejen los zapatos en la puerta. Diga al estado dónde está, para que alguien la revise.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-structural-fills"
+    },
+    {
+      "step": "Busque los rellenos cercanos en el mapa del estado. ¿Va a comprar terreno o casa? Pregunte por escrito al vendedor si alguna vez se usó ceniza como relleno.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-structural-fills"
+    },
+    {
+      "step": "Siga la limpieza. La página del estado tiene los planes y permisos de cada planta de luz, y dice cuándo puede comentar la gente.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-excavation"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento ambiental del estado, oficinas regionales",
+      "why": "Pregunte por un estanque o relleno de ceniza cercano. La página tiene el teléfono de cada una de las siete oficinas.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "Departamento de salud del estado, pozos y salud (919-707-5900)",
+      "why": "Pregunte qué significa una prueba de pozo, qué puede hacerle un químico a su salud y qué tratamiento sirve.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Puede ir a analizar su pozo, por un precio que cambia según el condado. También se encarga de los sistemas sépticos.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "name": "Línea del estado para derrames, de noche y fines de semana (1-800-858-0368)",
+      "why": "Si alguien está en peligro, llame primero al 911. Entre semana, llame a la oficina regional.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    }
+  ],
+  "honest_limits": "Un relleno o una planta cerca no le dice si la ceniza llega a su patio, su aire o su agua. Los metales como el arsénico también vienen aquí de la roca natural, así que una prueba alta de un pozo no demuestra que fue la ceniza. En un estudio de 39 casas del condado de Stokes, cuatro pasaron el límite de arsénico, y los investigadores pensaron que era poco probable que viniera de la ceniza. No tenemos resultados de pruebas de los rellenos de la lista del estado.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "North Carolina card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. New card, no other state has it. State coal ash pages; G.S. 130A-309.211(c1) (effective text; the law has an editor's note on how it applies). Stokes County study: PMID 31419714. The step about gray dirt is ordinary care with soil, not a state page's words."
+}

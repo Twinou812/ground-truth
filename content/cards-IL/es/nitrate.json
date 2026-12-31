@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo por el fertilizante de los campos, los sistemas sépticos y los desechos de animales. Los pozos poco profundos, y los que están cerca de campos, establos o tanques sépticos, tienen más probabilidad de tenerlo. En los registros públicos que usamos, 48 de 2,812 pozos de Illinois pasaban de 10 mg/L, cerca de 2 de cada 100. Lo contamos nosotros. Muchas pruebas son viejas, y los pozos no se eligieron al azar. En los últimos cinco años, un sistema comunitario de Illinois pasó el límite de nitrato: Blue Mound, a fines de 2024 (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+  "most_at_risk": "Los bebés menores de 6 meses que toman fórmula hecha con agua de pozo. Las personas embarazadas quizás también quieran saber su nivel. Las familias con pozos poco profundos en zonas de granjas, cerca de un sistema séptico, o en zonas de piedra caliza, donde el agua se hunde rápido. El agua de la ciudad es distinta: la ley obliga a los sistemas públicos a buscar nitrato, así que revise las infracciones en su informe.",
+  "what_you_can_do": [
+    {
+      "step": "Nunca hierva el agua para quitar el nitrato. Hervirla lo hace más fuerte. Nadie debe tomar ni cocinar con agua que pase de 10 mg/L, ni usarla para fórmula de bebé. Si su laboratorio dice 'as nitrate' (como nitrato), el límite es 45 en vez de 10. Bañarse está bien si nadie traga el agua.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "¿Su pozo pasa de 10 mg/L? Use hoy mismo agua embotellada para tomar, cocinar y preparar fórmula de bebé. ¿Nunca lo ha analizado? Use agua embotellada para el bebé hasta saberlo. Si la piel o los labios de un bebé se ven azulados, busque atención médica de inmediato. Llame al 911 si al bebé le cuesta respirar o no despierta.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Analice el nitrato de su pozo cada año, y antes de que llegue un bebé a casa. La prueba básica de gérmenes no lo muestra, así que pida nitrato por su nombre. El estado dice que casi todos los departamentos de salud locales pueden ayudar con esta prueba. Pregunte el precio.",
+      "cost": "varía por laboratorio",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "step": "Cerca de maíz u otros cultivos, pregunte al laboratorio también por los herbicidas. Un buen resultado de nitrato no dice nada de ellos.",
+      "cost": "varía por laboratorio",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "step": "Aleje del pozo lo que produce nitrato. El estado dice que vacíe el tanque séptico cada dos o tres años, o más seguido. No guarde estiércol, ni mezcle o guarde fertilizante, cerca del pozo.",
+      "cost": "varía",
+      "source": "https://epa.illinois.gov/topics/drinking-water/private-well-users/septic-system-maintenance.html"
+    },
+    {
+      "step": "Para tratar el agua, use un sistema de ósmosis inversa certificado para nitrato. NSF no tiene en su lista ninguna jarra ni filtro sencillo de carbón para nitrato. Analice el agua tratada antes de que alguien la tome. Para un bebé menor de 6 meses, lo más prudente sigue siendo el agua embotellada.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su departamento de salud local",
+      "why": "Pregunte cómo analizar un pozo de casa, y el precio.",
+      "url": "https://dph.illinois.gov/contact-us/regional-health-departments.html"
+    },
+    {
+      "name": "Oficina estatal de salud ambiental (217-782-5830)",
+      "why": "Pregunte qué significa una prueba de pozo y qué hacer después.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "name": "Oficina estatal de agua potable (217-785-0561)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque un filtro certificado.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El nitrato puede cambiar con las temporadas, la lluvia y las granjas cercanas, así que una prueba es solo una foto del momento. Los datos de la zona no dicen el nivel de su pozo. No encontramos una prueba de nitrato gratis para pozos en todo el estado. El estado dice que no puede obligarle a analizar su pozo, así que las pruebas dependen de usted.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Illinois card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked OH card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Counts from public/data/IL/wells-grid.json (48 of 2,812) and water-systems.json (Blue Mound IL1150100, October to December 2024)."
+}

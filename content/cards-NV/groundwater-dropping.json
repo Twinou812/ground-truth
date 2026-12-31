@@ -1,0 +1,110 @@
+{
+  "id": "groundwater-dropping",
+  "name": "Falling groundwater and dry wells",
+  "category": "well",
+  "what_it_is": "Groundwater is the water under the ground that wells pull from. In parts of Nevada, more is pumped than nature puts back, so the water level falls. Wells can go dry, and in some places the land can sink or crack.",
+  "where_it_comes_from": "Pumping for farms, towns and homes, over many years, in the driest of places. A study led by The Nature Conservancy looked at about 6,500 Nevada wells over about 30 years. Water levels fell a lot in about 40 in 100 of them, and rose in about 15 in 100. A news story says the state water office thinks about 1 in 5 groundwater basins (areas that share groundwater) is pumped too much. In 2020 the state listed Las Vegas Valley, Pahrump Valley and Diamond Valley as 'over-appropriated.' That means the state gave out rights, on paper, to more water than comes back each year. It doesn't say how much is really pumped.",
+  "health": [
+    {
+      "statement": "When the water level gets close to the bottom of a well, the pump may pull in air and grit, and the home can lose its water.",
+      "certainty": "moderate",
+      "who_studied": "University of Arizona Water Resources Research Center, in a 2026 fact sheet for well owners. We found no Nevada sheet like it.",
+      "sources": [
+        "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+      ]
+    },
+    {
+      "statement": "Pumping groundwater did make land sink in Las Vegas Valley, in some spots by as much as 6 feet since the 1930s. We don't know how fast it is sinking today.",
+      "certainty": "strong",
+      "who_studied": "The state geological survey, the Nevada Bureau of Mines and Geology. Its page has no date and the text is old.",
+      "sources": [
+        "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+      ]
+    },
+    {
+      "statement": "Long cracks in the ground can badly damage buildings. In the Windsor Park neighborhood of North Las Vegas, the ground sank under homes. New homes are being built for the families. By December 11, 2026, 38 of 93 new homes were finished.",
+      "certainty": "strong",
+      "who_studied": "The state geological survey, and a December 2026 news report on Windsor Park.",
+      "sources": [
+        "https://nbmg.unr.edu/Geohazards/Subsidence.html",
+        "https://www.ktnv.com/neighborhoods/north-las-vegas/a-new-beginning-windsor-park-families-prepare-to-leave-sinking-homes-behind"
+      ]
+    },
+    {
+      "statement": "Heavy pumping may raise arsenic in well water in some places. We don't know whether this happens in Nevada.",
+      "certainty": "low",
+      "who_studied": "One 2018 Stanford study in California's San Joaquin Valley. It found more arsenic where recent pumping had made the land sink. We did not find a study like it for Nevada.",
+      "sources": [
+        "PMID:29872050"
+      ]
+    }
+  ],
+  "most_at_risk": "Families with shallow home wells near large farms or other heavy pumping, and families who can't pay to drill deeper. Homes on city water from Lake Mead don't depend on a well. In Las Vegas Valley, homes near old cracks or faults should watch for damage.",
+  "limits": [
+    {
+      "label": "Water a home well may use in Nevada",
+      "value": "2",
+      "unit": "acre-feet a year",
+      "note": "About 650,000 gallons. It is a state limit on pumping for one home well, not a promise that the water will be there.",
+      "source": "https://water.nv.gov/uploads/bulletin-board-docs/Basin_Status_Maps_2023.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Find out how deep your well is, and how deep the water was when it was drilled. Nevada keeps the drillers' reports and has a free search. No report? Ask the company that drilled or serviced your well.",
+      "cost": "free",
+      "source": "https://tools.water.nv.gov/WellLogQuery.aspx"
+    },
+    {
+      "step": "Watch for the signs: the pump runs longer or turns on and off, water sputters, or there is sand or grit in it. Have a licensed well driller measure the water level. Do it at the same time each year and write it down. Ask the price first.",
+      "cost": "varies",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "Use less and fix leaks. If the pump keeps turning on and off, or there are wet spots in the yard, you may have a leak. Saving water also helps your neighbors' wells.",
+      "cost": "free",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "Water changed taste, color or grit? Test it, and ask for arsenic by name. Boiling won't take arsenic out. It makes it stronger. The state's page tells how to find a certified lab.",
+      "cost": "varies, ask the lab",
+      "source": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "step": "Well going dry? Don't haul drinking water in a tank that held anything else. Ask your county emergency office and neighbors about a hauler for drinking water. RCAC, a nonprofit, makes low-cost loans to rural homeowners to fix or replace a well: 1-855-979-7322.",
+      "cost": "free to ask; loans must be paid back",
+      "source": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "step": "In Las Vegas Valley? A county map marks areas near faults and sinking ground for extra soil checks before building. Being in one doesn't mean your home is sinking. New long cracks in walls, floors or the yard? Call the city or county building office, or hire a ground engineer (geotechnical).",
+      "cost": "free to call; an engineer costs more",
+      "source": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Water Resources, the state water office (Carson City 775-684-2800, Las Vegas 702-486-2770)",
+      "why": "Drillers' reports, and the rules for home wells, for making one deeper or for a new one.",
+      "url": "https://water.nv.gov/need-help"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Help reading a well test. The state doesn't regulate the water in home wells.",
+      "url": "https://ndep.nv.gov/water/drinking-water/information-for-consumers/private-wells"
+    },
+    {
+      "name": "RCAC household well loans (1-855-979-7322)",
+      "why": "Loans for rural homeowners with low incomes, to fix or replace a well. The flyer is from 2023, so ask about today's limits.",
+      "url": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "name": "Nevada Bureau of Mines and Geology (775-784-6691)",
+      "why": "Questions about sinking land and cracks in the ground.",
+      "url": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "honest_limits": "This app can't tell you how deep your well is, how much water is left, or when a well might go dry. We found no public count of home wells that have gone dry in Nevada, and no place to report one. That doesn't mean there are none. Your report may say the state has 'designated' your basin. That means the state watches pumping more closely there. It doesn't mean the water is running out. The well study comes from a news story with no date, and we didn't read the study itself. The state's 2023 maps show levels up to 2021, but we couldn't read them as numbers.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. FALLING GROUNDWATER, complete card (pattern: Arizona; pump and leak text and the arsenic study from its second-read card). NO WEB READS were left for this card: all Nevada facts are from the source helper's notes, so a person should open each link. STUDY: about 6,500 wells, 'about 40% had significant declines', 'Only about 15% ... increasing', and 'about 20% of Nevada's groundwater basins are also being overpumped', https://www.aol.com/articles/almost-40-nevada-groundwater-wells-120047741.html (reprinted news, no date). OVER-APPROPRIATED: State Engineer's slides, May 29, 2020, https://leg.state.nv.us/App/InterimCommittee/REL/Document/15480 ; meaning, legislature's research staff, 2019, https://www.leg.state.nv.us/Division/Research/Documents/water-overview-2019.pdf . HOME WELL LIMIT: two acre-feet, NRS 534.180, retold from the state's 2023 atlas; gallons are our arithmetic (2 x 325,851). SINKING: 'locally as much as 6 feet since the 1930s'; cracks 'can cause considerable damage to buildings'. 'Pumping did make it sink': the page is about groundwater pumping in the notes only in general words: HUMAN CHECK. WINDSOR PARK: KTNV, December 11, 2026, retold; 'the state is paying' rests on the 2023 law (SB 450), not read. Check in January if the first 22 families moved. COUNTY MAP: https://maps.clarkcountynv.gov/arcgis/rest/services/GISMO/SoilsGuideline/MapServer . WELL SEARCH https://tools.water.nv.gov/WellLogQuery.aspx was seen in a search and NEVER OPENED: check it works. NO PHONE for the Division of Water Resources was read in this job, so none is printed: FIND IT. RCAC: flyer of November 2023, 13 western states; phone from the Arizona card; does it lend in Nevada today? CALL 1-855-979-7322. The hauling step, 'write it down' and the building office step are ours. Some Nevada basins have special rules for home wells (Pahrump): not read. SECOND READER, Dec 27, 2026: Survey page read: sinking comes from 'the large removal of groundwater', up to 6 feet 'since the 1930s'. News story of December 11, 2026 read: 38 of 93 right, but it doesn't say who pays, so 'The state is paying' is gone. State water office phones found (its Need Help page). The well search link and the loan flyer were not opened."
+}

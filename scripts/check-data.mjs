@@ -9,6 +9,10 @@ const differences = JSON.parse(readFileSync("pipeline/status-differences.json", 
 /** What every state's report is made of. */
 const CORE = ["zcta.json", "zcta-shapes.json", "counties.json", "towns.json", "water-systems.json", "zcta-water.json", "water-boundaries.json", "wells-grid.json", "facilities.json", "zcta-hazards.json", "water-limits.json", "pfas.json", "flood-claims.json"];
 const notes = [];
+// States that don't say yet what to drink where a system is over a limit (pipeline/limits.py). Each is named in every release check until it does.
+const later = existsSync("content/limit-advice-later.json") ? JSON.parse(readFileSync("content/limit-advice-later.json", "utf8")).states : [];
+const RULES = JSON.parse(readFileSync("content/water-names.json", "utf8")).rules.map((r) => ({ ...r, from: new RegExp(r.from) }));
+const used = new Set();
 const TERRITORIES = ["AS", "GU", "MP", "PR", "VI"];
 /** Files a place can honestly have nothing in: a small territory with no tested wells or no flood claims, or any state whose
  * file says why in meta.none. The water-limits list can be empty in a wet year. */
@@ -69,6 +73,9 @@ for (const st of offered) {
   }
   checkWords(st);
 }
+RULES.forEach((x, i) => {
+  if (!used.has(i) && x.states.every((s) => offered.includes(s))) notes.push(`content/water-names.json: no system has a name for the line "${x.from.source}" (${x.states.join(", ")})`);
+});
 /** A state is ready when its cards give its own steps. A shared card that names Texas would send people to the wrong office. */
 function checkWords(st) {
   if (st === "TX") return;
@@ -111,6 +118,16 @@ if (shapes && zips.size) {
   const missing = geoms.map((g) => String(g.properties?.zcta)).filter((z) => !zips.has(z));
   if (missing.length) problems.push(`${st}/zcta-shapes.json: ${missing.length} outlines have no row in zcta.json (e.g. ${missing.slice(0, 5).join(", ")})`);
 }
+// The same letters can be another owner in another state: SCWA is Sacramento County's in California, Saratoga County's in New York (content/water-names.json).
+for (const r of [...(read("water-systems.json")?.rows ?? []), ...(read("neighbors.json")?.systems ?? [])]) {
+  const n = String(r.name ?? "").trim().replace(/\s+/g, " ").replace(/ \(PUC\)$/, "");
+  if (/[a-z]/.test(n)) continue;
+  RULES.forEach((x, i) => {
+    if (!x.from.test(n)) return;
+    if (x.states.includes(r.state ?? st)) used.add(i);
+    else problems.push(`${st}: ${r.pwsid} "${n}" would be renamed by the line "${x.from.source}" in content/water-names.json, which is only for ${x.states.join(", ")}`);
+  });
+}
 const systems = new Set((read("water-systems.json")?.rows ?? []).map((r) => r.pwsid));
 for (const r of read("water-systems.json")?.rows ?? []) {
   for (const v of r.violations_5y ?? []) if (typeof v.contaminant !== "string") { problems.push(`${st}/water-systems.json: ${r.pwsid} has a violation with no contaminant name`); break; }
@@ -122,7 +139,7 @@ for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "sys
   if (f === "water-systems.json") for (const d of differences[st]?.differs ?? []) {
     const said = j.rows.find((r) => r.pwsid === d.pwsid)?.differs?.some((x) => x.kind === d.kind && x.contaminant === d.contaminant && x.begin === d.begin && x.says === d.says && x.letter === d.letter);
     if (!said) problems.push(`${st}/${f}: ${d.pwsid} ${d.contaminant}: EPA's two files differ on it (pipeline/status-differences.json), and its record doesn't say so`);
-    if (said && d.kind === "status" && !(["Addressed", "Unaddressed"].includes(d.says) && d.letter === "K")) problems.push(`${st}/${f}: ${d.pwsid}: the report's line on EPA's two files is written for Addressed or Unaddressed and K, not for ${d.says} and ${d.letter}`);
+    if (said && d.kind === "status" && !(["Addressed", "Unaddressed", "Resolved"].includes(d.says) && d.letter === "K")) problems.push(`${st}/${f}: ${d.pwsid}: the report's line on EPA's two files is written for Addressed, Unaddressed or Resolved and K, not for ${d.says} and ${d.letter}`);
   }
   if (!j.meta?.rule500) problems.push(`${st}/${f}: the violations that EPA's download leaves out aren't in: run pipeline/rule500.py release/public/data ${st} --write, after older.py`);
   if (!j.meta?.lead) problems.push(`${st}/${f}: the newest lead tests aren't picked: run pipeline/lead.py release/public/data ${st} --write`);
@@ -135,7 +152,8 @@ for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "sys
     if (wrong.length) problems.push(`${st}/${f}: ${wrong.length} lead results that weren't picked by pipeline/lead.py (${wrong.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
   }
   // A system over a federal limit now must have "over": the box that says what to drink is made from it (src/lib/limits.ts, tests/limits.test.ts).
-  if (!j.meta?.over?.since) problems.push(`${st}/${f}: the systems over a limit for nitrate, arsenic, uranium, radium or gross alpha aren't picked, so nobody is told what to drink: run pipeline/limits.py release/public/data ${st} --write`);
+  if (later.includes(st)) { if (j.meta?.over) problems.push(`content/limit-advice-later.json: ${st} has its limits picked: take it off the list`); }
+  else if (!j.meta?.over?.since) problems.push(`${st}/${f}: the systems over a limit for nitrate, arsenic, uranium, radium or gross alpha aren't picked, so nobody is told what to drink: run pipeline/limits.py release/public/data ${st} --write`);
   else {
     const FOUR = { nitrate: /nitrate|nitrite/i, arsenic: /arsenic/i, uranium: /uranium/i, radium: /radium/i, alpha: /gross alpha/i };
     const quiet = (j[rows] ?? []).flatMap((r) => Object.entries(FOUR).filter(([what, re]) => !r.over?.some((o) => o.what === what) && (
@@ -160,6 +178,7 @@ for (const [id, zip] of must.towns ?? []) {
   if (!links.length) problems.push(`${st}/zcta-water.json: ${id} isn't tied to a ZIP code (it was ${zip})`);
 }
 // Systems placed by hand from their sources (pipeline-us/places/by_hand.csv). A data refresh would put EPA's map back.
+const offMap = new Set();
 {
   const f = "pipeline-us/places/by_hand.csv";
   const links = read("zcta-water.json")?.rows ?? [];
@@ -168,8 +187,9 @@ for (const [id, zip] of must.towns ?? []) {
     const [s, id, what, zip] = l.split(",");
     if (s !== st) continue;
     if (what === "cut") continue;       // one piece of an outline: its untie rows say which ZIP codes it left
+    if (what === "unmap" || what === "give") offMap.add(id);
     const at = links.filter((r) => (!zip || r.zcta === zip) && r.systems.some((x) => x.pwsid === id && (what === "tie" || x.match === "overlap")));
-    const drawn = what === "unmap" && read("water-boundaries.json")?.objects?.water?.geometries?.some((g) => g.properties?.pwsid === id);
+    const drawn = (what === "unmap" || what === "give") && read("water-boundaries.json")?.objects?.water?.geometries?.some((g) => g.properties?.pwsid === id);
     if (what === "tie" ? !at.length : at.length || drawn) problems.push(`${st}: ${id} ${what} ${zip} isn't in the data as by_hand.csv says: run pipeline-us/by_hand.py public/data ${st} --write`);
   }
 }
@@ -230,7 +250,19 @@ for (const g of read("local-sites.json")?.groups ?? []) {
 for (const f of read("local-facts.json")?.facts ?? []) {
   if (!f.key || !SECTIONS.includes(f.section)) problems.push(`${st}/local-facts.json: ${f.key ?? "a fact"} needs a key and a section`);
   for (const l of ["en", "es"]) for (const k of ["one", "many", "source"]) if (!f[l]?.[k]) problems.push(`${st}/local-facts.json: ${f.key} has no ${l} ${k}`);
-  if (!Object.keys(f.zips ?? {}).length || Object.keys(f.zips).some((z) => !zips.has(z))) problems.push(`${st}/local-facts.json: ${f.key} has no ZIP codes, or one that isn't in zcta.json`);
+  // A note on one water system (failing_CA1000009) also stands beside that system's name, so it can be in no ZIP code when nobody knows which one is right.
+  const about = /^(?:boil|failing|over|pfas|fault)_([A-Z]{2}\d{7}|\d{9})$/.exec(f.key ?? "")?.[1];
+  if (about) {
+    const ties = zw.filter((r) => (r.systems ?? []).some((s) => s.pwsid === about)).map((r) => String(r.zcta));
+    // One that no ZIP code names was placed by the state's own point, unless by_hand.csv took it off the map there.
+    const stray = Object.keys(f.zips ?? {}).filter((z) => (ties.length ? !ties.includes(z) : offMap.has(about)));
+    const missing = ties.filter((z) => !(z in (f.zips ?? {})));
+    if (missing.length) problems.push(`${st}/local-facts.json: ${f.key} isn't in ${missing.join(", ")}, which that system serves`);
+    if (stray.length) problems.push(`${st}/local-facts.json: ${f.key} is in ${stray.join(", ")}, and that system ${ties.length ? `serves ${ties.join(", ")}` : "was taken off the map there (by_hand.csv)"}`);
+  }
+  // The app shows these four beside a system's name (src/lib/headlines.ts). Any other note needs a ZIP code, and so does one on a system that is tied to some.
+  const beside = /^(?:boil|failing|over|pfas)_/.test(f.key ?? "") && about && !zw.some((r) => (r.systems ?? []).some((s) => s.pwsid === about));
+  if ((!beside && !Object.keys(f.zips ?? {}).length) || Object.keys(f.zips ?? {}).some((z) => !zips.has(z))) problems.push(`${st}/local-facts.json: ${f.key} has no ZIP codes, or one that isn't in zcta.json`);
   if (f.part?.length && (!f.en?.part_many || !f.es?.part_many || !f.en?.part_one || !f.es?.part_one || f.part.some((z) => !(z in f.zips)))) problems.push(`${st}/local-facts.json: ${f.key} counts only a part of some ZIP codes, and has no line that says so, or names one without a number`);
 }
 // Systems from across a state line: each says which state it's in, and each ZIP code's list finds them.
@@ -258,5 +290,6 @@ if (problems.length) {
   console.error("Not shipping:\n" + problems.join("\n"));
   process.exit(1);
 }
+if (later.some((s) => offered.includes(s))) notes.push(`not ready to go live, no advice yet for systems over a limit (content/limit-advice-later.json): ${later.filter((s) => offered.includes(s)).join(", ")}`);
 for (const n of notes) console.log(`note: ${n}`);
 console.log(`public/data looks ready to ship: ${offered.join(", ")}`);

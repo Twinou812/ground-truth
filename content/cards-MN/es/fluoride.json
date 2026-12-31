@@ -1,0 +1,50 @@
+{
+ "where_it_comes_from": "El fluoruro llega al agua subterránea desde los minerales de la roca, así que unos pozos tienen más que otros. En las pruebas federales y estatales de todos los años, unos 35 de 7,395 pozos de Minnesota tenían más de 2 mg/L, y unos 10 más de 4. Nosotros hicimos la cuenta el 30 de diciembre de 2026. Los pozos no se eligieron al azar, y muchas pruebas son viejas. El agua de la ciudad es distinta. El límite de la EPA ahí es 4 mg/L. Algunos sistemas agregan fluoruro para los dientes. En el archivo de la EPA, ningún sistema comunitario de aquí ha tenido una infracción por fluoruro desde diciembre de 2021 (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+ "what_you_can_do": [
+  {
+   "step": "¿Su agua pasa de 2 mg/L? Dé a los niños de 8 años o menos otra agua para tomar. El agua embotellada que dice 'purified', 'distilled', 'de-ionized' o 'demineralized' (purificada, destilada, desionizada o desmineralizada) tiene poco o nada de fluoruro, a menos que la etiqueta diga que se agregó. Para un bebé, use fórmula lista para tomar, o mezcle el polvo con esa agua. Con 4 mg/L o más, los adultos también deben usar otra agua, o un filtro que quite el fluoruro.",
+   "cost": "lo que cueste el agua embotellada",
+   "source": "https://www.cdc.gov/fluoridation/faq"
+  },
+  {
+   "step": "Si tiene agua de la ciudad, pregunte a su compañía de agua cuánto fluoruro tiene, o mire en su informe anual. El límite de la EPA es 4 mg/L. Con más de 2 mg/L, el sistema debe avisar a sus clientes.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/dwreginfo/public-notification-rule"
+  },
+  {
+   "step": "Si tiene pozo, analice el fluoruro, sobre todo si tiene un niño de 8 años o menos. No está en la lista principal de pruebas del estado, así que pídalo por su nombre a un laboratorio acreditado. ¿Preguntas? Llame a la oficina estatal de pozos: 800-383-9808.",
+   "cost": "pregunte primero al laboratorio",
+   "source": "https://www.health.state.mn.us/communities/environment/water/wells/waterquality/tips.html"
+  },
+  {
+   "step": "Diga al dentista de su hijo el nivel de fluoruro de su agua, alto o bajo, para que le aconseje sobre la pasta de dientes y otros productos con fluoruro. Si toma agua de pozo, dígaselo.",
+   "cost": "gratis",
+   "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+  },
+  {
+   "step": "Hervir el agua no sirve para esto. No quita el fluoruro.",
+   "cost": "gratis",
+   "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+  },
+  {
+   "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el fluoruro es el tipo que NSF tiene en su lista para el fluoruro. Repita la prueba después de instalarlo.",
+   "cost": "varía",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Su sistema de agua (el número está en su recibo de agua)",
+   "why": "Pregunte su nivel de fluoruro.",
+   "url": "https://www.epa.gov/ccr"
+  },
+  {
+   "name": "El dentista de su hijo",
+   "why": "Lleve el número de fluoruro de su agua, y diga si usa pozo.",
+   "url": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+  }
+ ],
+ "honest_limits": "Esta tarjeta es sobre el fluoruro que está alto de forma natural en el agua de pozo. Si las ciudades deben agregar fluoruro es otro debate, y esta tarjeta no toma partido. Los pozos se escogieron para estudios y muchas pruebas tienen décadas, así que no son una muestra pareja de todos los pozos. El fluoruro también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, así que unos dientes manchados o picados no significan por sí solos que la culpa sea del agua.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Minnesota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH or DE card. The Spanish is an AI translation and no Spanish speaker has read it. The health department's pages were read in Chrome; no script may ask health.state.mn.us, pca.state.mn.us or LakeFinder for anything. Old well tests counted in public/data/MN wells-grid.json (squares with 3 or more tested wells; counts are close, not exact)."
+}

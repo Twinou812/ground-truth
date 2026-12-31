@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise thousands of animals in one place, like chickens, hogs or cows. Manure and used bedding are kept in ponds or piles and then spread on fields. They hold germs and nitrogen, and give off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "The state gives permits to farms that keep large numbers of cattle, hogs or birds penned. Its list has 527 permits, and we matched them to 204 ZIP code areas. We read the list on December 30, 2026. Smaller farms aren't on it.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "Smell or gas at a neighbor's home",
+      "value": "none found",
+      "unit": "",
+      "note": "We found no number for how much smell or gas is allowed at a home near a farm.",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Manure in a creek, a pond that is spilling, or spraying in the rain? Stay out of the water. Write down the place and time and take a photo from the road or your own land. Then call the state's spill line, day or night: 573-634-2436.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "step": "On a well? Test for germs and nitrate every year, and both after a flood. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger. Questions? Call the state's health line: 866-628-9891.",
+      "cost": "varies; ask the price first",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    },
+    {
+      "step": "Want to know the rules for a farm near you? The state's page on large animal farms explains who needs a permit. To ask about a farm's permit, call the state's Water Protection Program: 573-751-1300.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment department (573-751-3443)",
+      "why": "Report a problem that isn't an emergency. Ask for the office that covers your county.",
+      "url": "https://dnr.mo.gov/"
+    },
+    {
+      "name": "State spill line, day and night (573-634-2436)",
+      "why": "If anyone is in danger, call 911 first.",
+      "url": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "name": "State health department, Environmental Epidemiology (866-628-9891)",
+      "why": "Questions about a home well, chemicals or your health.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    }
+  ],
+  "honest_limits": "This report counts farms with a state permit in your ZIP code area. It doesn't show smaller farms, or say how close one is to your home. A farm with a permit hasn't broken a rule just by having one. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. The studies here are about hog farms in North Carolina, not farms in Missouri. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked TN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

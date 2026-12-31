@@ -1,0 +1,119 @@
+{
+  "id": "oil-and-gas-wells",
+  "name": "Oil and gas wells",
+  "category": "water",
+  "what_it_is": "Oil and gas come up through wells drilled deep into rock. Some wells work now, and many old ones were left behind. The main worry for home water is methane, a gas that can burn or explode if it builds up indoors. Salt and metals like barium can also get into water. Trucks, engines and leaks can add to air pollution.",
+  "where_it_comes_from": "Drilling started in Pennsylvania in 1859, long before anyone kept good records. The state has listed more than 27,000 old wells that no one takes care of, and estimates say there could be hundreds of thousands more. A second wave of deep wells, drilled into shale and fractured with water, began around 2005. Problems for home water can come from gas moving up along a badly sealed well, spills at the surface, salty wastewater, or an old well nobody knew was there. Methane also gets into some wells from natural rock and coal, with no drilling near.",
+  "health": [
+    {
+      "statement": "Methane in well water does carry a risk of fire or explosion if it builds up in a closed space. It isn't known to be poisonous to drink.",
+      "certainty": "strong",
+      "who_studied": "Penn State's guide for well owners. In its 2011 study of 233 home wells near shale drilling, 24 of every 100 had some methane before any drilling, and fewer than 1 in 100 was over 28 mg/L, the level where it says to act right away.",
+      "sources": [
+        "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+      ]
+    },
+    {
+      "statement": "Asthma attacks may be more common in people who live near many active shale gas wells.",
+      "certainty": "low",
+      "who_studied": "Johns Hopkins scientists looked at 35,508 asthma patients of one Pennsylvania health system from 2005 to 2012. Those near the most well activity had more attacks. The scientists said it wasn't settled that the wells were the cause.",
+      "sources": [
+        "PMID:27428612"
+      ]
+    },
+    {
+      "statement": "Babies may be born early a little more often when the mother lives near the most shale gas activity.",
+      "certainty": "low",
+      "who_studied": "A study of 10,946 Pennsylvania births from 2009 to 2013. The odds of an early birth were about 40 percent higher near the most activity, but the true number could be close to no difference. It found no clear link with birth weight.",
+      "sources": [
+        "PMID:26426945"
+      ]
+    },
+    {
+      "statement": "People with heart failure may go to the hospital more often when they live near shale gas activity.",
+      "certainty": "low",
+      "who_studied": "A study of 9,054 Pennsylvania patients from 2008 to 2015. The link showed up for three of the four stages of well work, but not for drilling itself.",
+      "sources": [
+        "PMID:33303076"
+      ]
+    },
+    {
+      "statement": "We don't know how often shale gas wells harm home water. A 2026 study in the southwest found few samples over a drinking water limit.",
+      "certainty": "unknown",
+      "who_studied": "Scientists at Penn State and Syracuse tested 97 wells, springs and streams in the southwest, chosen near trouble spots. None was over EPA's limits for lead, arsenic or uranium. Four had too much methane. Some salts and methane were higher close to spill sites, but the tests could not show where they came from.",
+      "sources": [
+        "PMID:43095924"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on private wells or springs close to drilling or to old wells, since no one tests that water for them. People with asthma or heart failure, and pregnant people, who live near many active wells. Anyone whose well is in a closed space, like a pit or a basement, where gas can build up.",
+  "limits": [
+    {
+      "label": "Methane in well water, level to act on right away",
+      "value": "28",
+      "unit": "mg/L",
+      "note": "Advice from Penn State, not a legal limit. There is no drinking water limit for methane.",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    },
+    {
+      "label": "How close a shale gas well must be for the law to presume it harmed your water",
+      "value": "2,500",
+      "unit": "feet",
+      "note": "And within one year of the drilling or fracturing work. The company can try to prove it wasn't the cause.",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/related-topics/act-13/act-13-faq"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Gas hissing, a rotten egg smell indoors, or water that spits or can be lit? Put out flames, don't touch switches, get everyone outside and call 911. Then call the state's emergency line, day or night: 1-800-541-2050.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "Did your well change after drilling near you? Write down the date. Tell the company, and report it to the state at 866-255-5158, weekdays 8 to 4. If the law presumes the gas well did it, the company must give you other water while it is looked into. Use bottled water until you have a result.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/related-topics/act-13/act-13-faq"
+    },
+    {
+      "step": "Will someone drill near you? Test your well before they start, and keep the paper. If the company offers a test, say yes and ask for the full results. Refusing can hurt your case later. Penn State's gas area package (WD06, $75) checks germs, barium, chloride and more. Ask about methane too.",
+      "cost": "free from the company; $75 for your own",
+      "source": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "step": "Methane in your water? Between 10 and 28 mg/L, keep an eye on it and ask a well professional. Over 28, act right away. A vented well cap often costs less than $100. A system that airs out the water costs about $1,500 to $5,000. Never close off a well in a pit or basement.",
+      "cost": "from under $100 to $5,000",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    },
+    {
+      "step": "Found an old pipe in the ground, a wet or oily spot, or bubbling water? It could be an old well. Don't light anything, don't dig, and keep children away. Tell the state at 866-255-5158 or on its 'Abandoned Well Reporting Form.'",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/oil-and-gas/legacy-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment department complaints (866-255-5158)",
+      "why": "A spill, a bad smell, or dirty water or air. If it can't wait, the emergency line answers day and night: 1-800-541-2050. If anyone is in danger, call 911 first.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Penn State's farm services lab, which tests home wells",
+      "why": "Mail-in water tests for home wells. Prices and kits are on its page.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "name": "State health department, environmental health (717-787-3350)",
+      "why": "Questions about a health risk where you live.",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health"
+    },
+    {
+      "name": "Children's environmental health center for this region (833-362-2243)",
+      "why": "Doctors and nurses who answer questions about children, pregnancy and chemicals.",
+      "url": "https://www.epa.gov/children/region-3-childrens-environmental-health-mid-atlantic-states"
+    }
+  ],
+  "honest_limits": "The well counts in this app come from the state's lists. A dot on a map doesn't mean a well leaks, and many old wells are on no list. Distance alone doesn't mean harm. The health studies compare groups of people, so they show links, not causes, and can't say what will happen to you. Some of the newest ones found few problems in the water itself. A bad water test doesn't prove a gas well did it. A test from before the drilling is what shows a change. This card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. A whole new card, written for Pennsylvania. Studies are from PubMed abstracts: PMID 27428612, 26426945, 33303076, 43095924. The presumption distances come from search text of the state's Act 13 page; RECHECK on the page. The state's 45-day answer rule was seen in search text only and isn't used. Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

@@ -1,0 +1,110 @@
+{
+  "id": "groundwater-dropping",
+  "name": "Agua subterránea que baja y pozos secos",
+  "category": "well",
+  "what_it_is": "El agua subterránea es el agua bajo la tierra de donde sacan los pozos. En partes de Nevada se bombea más de lo que la naturaleza repone, así que el nivel del agua baja. Los pozos se pueden secar, y en algunos lugares el terreno se puede hundir o agrietar.",
+  "where_it_comes_from": "El bombeo para el campo, los pueblos y las casas, por muchos años, en lugares muy secos. Un estudio dirigido por The Nature Conservancy miró unos 6,500 pozos de Nevada durante unos 30 años. El nivel del agua bajó mucho en cerca de 40 de cada 100, y subió en cerca de 15 de cada 100. Una noticia dice que la oficina de agua del estado cree que en cerca de 1 de cada 5 cuencas de agua subterránea (zonas que comparten la misma agua) se bombea demasiado. En 2020 el estado puso en su lista de cuencas 'over-appropriated' (con más derechos que agua) a Las Vegas Valley, Pahrump Valley y Diamond Valley. Eso quiere decir que el estado dio derechos, en papel, a más agua de la que vuelve cada año. No dice cuánta se bombea en realidad.",
+  "health": [
+    {
+      "statement": "Cuando el nivel del agua llega cerca del fondo de un pozo, la bomba puede jalar aire y arena, y la casa se puede quedar sin agua.",
+      "certainty": "moderate",
+      "who_studied": "El centro de investigación del agua de la Universidad de Arizona (Water Resources Research Center), en una hoja informativa de 2026 para dueños de pozos. No encontramos una hoja parecida de Nevada.",
+      "sources": [
+        "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+      ]
+    },
+    {
+      "statement": "Bombear agua subterránea sí hundió el terreno en el valle de Las Vegas, en algunos puntos hasta 6 pies desde los años 1930. No se sabe qué tan rápido se hunde hoy.",
+      "certainty": "strong",
+      "who_studied": "El servicio geológico del estado, Nevada Bureau of Mines and Geology. Su página no tiene fecha y el texto es viejo.",
+      "sources": [
+        "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+      ]
+    },
+    {
+      "statement": "Las grietas largas en la tierra pueden dañar mucho los edificios. En el barrio Windsor Park, en North Las Vegas, el terreno se hundió debajo de las casas. Se están construyendo casas nuevas para las familias. Al 11 de diciembre de 2026, estaban terminadas 38 de 93 casas nuevas.",
+      "certainty": "strong",
+      "who_studied": "El servicio geológico del estado, y una noticia de diciembre de 2026 sobre Windsor Park.",
+      "sources": [
+        "https://nbmg.unr.edu/Geohazards/Subsidence.html",
+        "https://www.ktnv.com/neighborhoods/north-las-vegas/a-new-beginning-windsor-park-families-prepare-to-leave-sinking-homes-behind"
+      ]
+    },
+    {
+      "statement": "El bombeo fuerte puede subir el arsénico en el agua de pozo en algunos lugares. No sabemos si esto pasa en Nevada.",
+      "certainty": "low",
+      "who_studied": "Un estudio de Stanford de 2018 en el valle de San Joaquín, en California. Encontró más arsénico donde el bombeo reciente había hundido el terreno. No encontramos un estudio parecido para Nevada.",
+      "sources": [
+        "PMID:29872050"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias con pozos de casa poco profundos cerca de campos grandes u otro bombeo fuerte, y las familias que no pueden pagar para perforar más hondo. Las casas con agua de la ciudad que viene de Lake Mead no dependen de un pozo. En el valle de Las Vegas, las casas cerca de grietas viejas o fallas deben estar atentas a los daños.",
+  "limits": [
+    {
+      "label": "Agua que puede usar un pozo de casa en Nevada",
+      "value": "2",
+      "unit": "acres-pie al año",
+      "note": "Unos 650,000 galones. Es un límite del estado para el bombeo de un pozo de casa, no una promesa de que habrá agua.",
+      "source": "https://water.nv.gov/uploads/bulletin-board-docs/Basin_Status_Maps_2023.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Averigüe qué tan hondo es su pozo, y a qué profundidad estaba el agua cuando lo perforaron. Nevada guarda los reportes de los perforadores y tiene una búsqueda gratis. ¿No hay reporte? Pregunte a la compañía que perforó o dio servicio a su pozo.",
+      "cost": "gratis",
+      "source": "https://tools.water.nv.gov/WellLogQuery.aspx"
+    },
+    {
+      "step": "Fíjese en las señales: la bomba trabaja más tiempo o se prende y se apaga, el agua sale a chorros con aire, o trae arena. Pida a un perforador de pozos con licencia que mida el nivel del agua. Hágalo en la misma época cada año y anótelo. Pregunte antes el precio.",
+      "cost": "varía",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "Use menos agua y arregle las fugas. Si la bomba se prende y se apaga a cada rato, o hay manchas mojadas en el patio, puede tener una fuga. Ahorrar agua también ayuda a los pozos de sus vecinos.",
+      "cost": "gratis",
+      "source": "https://www.wrrc.arizona.edu/sites/default/files/2026-06/Domestic_Well_Users_6.28.26.pdf"
+    },
+    {
+      "step": "¿Cambió el sabor o el color del agua, o trae arena? Analícela, y pida arsénico por su nombre. Hervir no quita el arsénico. Lo concentra más. La página del estado dice cómo encontrar un laboratorio certificado.",
+      "cost": "varía, pregunte al laboratorio",
+      "source": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "step": "¿Se está secando su pozo? No acarree agua para tomar en un tanque que tuvo otra cosa. Pregunte a la oficina de emergencias de su condado y a sus vecinos por alguien que lleve agua potable. RCAC, una organización sin fines de lucro, da préstamos de bajo costo a dueños de casa en zonas rurales para arreglar o cambiar un pozo: 1-855-979-7322.",
+      "cost": "preguntar es gratis; los préstamos se pagan",
+      "source": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "step": "¿Vive en el valle de Las Vegas? Un mapa del condado marca zonas cerca de fallas y de terreno que se hunde, donde se revisa más el suelo antes de construir. Estar en una no quiere decir que su casa se esté hundiendo. ¿Hay grietas largas y nuevas en paredes, pisos o el patio? Llame a la oficina de construcción de la ciudad o del condado, o contrate a un ingeniero de suelos (geotécnico).",
+      "cost": "llamar es gratis; un ingeniero cuesta más",
+      "source": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Water Resources: división de recursos hídricos, la oficina de agua del estado (Carson City 775-684-2800, Las Vegas 702-486-2770)",
+      "why": "Reportes de los perforadores, y las reglas para pozos de casa, para hacerlos más hondos o para uno nuevo.",
+      "url": "https://water.nv.gov/need-help"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water: oficina estatal de agua potable (775-687-9521)",
+      "why": "Ayuda para entender una prueba de pozo. El estado no regula el agua de los pozos de casa.",
+      "url": "https://ndep.nv.gov/water/drinking-water/information-for-consumers/private-wells"
+    },
+    {
+      "name": "RCAC: préstamos para pozos de casa (1-855-979-7322)",
+      "why": "Préstamos para dueños de casa con ingresos bajos en zonas rurales, para arreglar o cambiar un pozo. El folleto es de 2023, así que pregunte por los límites de hoy.",
+      "url": "https://www.rcac.org/wp-content/uploads/2023/11/Household-Water-Well-and-Septic-System-Program-Flyer-11-17-23-1.pdf"
+    },
+    {
+      "name": "Nevada Bureau of Mines and Geology: servicio geológico del estado (775-784-6691)",
+      "why": "Preguntas sobre terreno que se hunde y grietas en la tierra.",
+      "url": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "honest_limits": "Esta aplicación no puede decirle qué tan hondo es su pozo, cuánta agua queda ni cuándo se podría secar. No encontramos una cuenta pública de los pozos de casa que se han secado en Nevada, ni un lugar para reportar uno. Eso no quiere decir que no haya ninguno. Su reporte puede decir que el estado 'designó' su cuenca. Eso quiere decir que el estado vigila más de cerca el bombeo ahí. No quiere decir que se esté acabando el agua. El estudio de los pozos viene de una noticia sin fecha, y no leímos el estudio mismo. Los mapas del estado de 2023 muestran niveles hasta 2021, pero no los pudimos leer como números.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/groundwater-dropping.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "fish-you-catch",
+  "name": "Pescado que usted pesca (mercurio, plomo y arsénico)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Idaho tienen químicos que no se ven, no huelen y no tienen sabor. El principal es el mercurio, un metal que se acumula en la carne. En la cuenca del Coeur d'Alene, las viejas minas también dejaron plomo, arsénico y cadmio, y algo llega a los peces.",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y algo viene de la roca y de minas viejas. Unos seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. El estado dice que la lobina (bass) de todo Idaho muchas veces tiene más. También da límites de comidas para ciertos peces de unos 20 lagos, embalses y ríos. El plomo está en el lodo del río y el lago Coeur d'Alene. El bagre cabeza de toro (bullhead) vive en el fondo, así que los límites del estado son más estrictos si se come entero que en filetes.",
+  "health": [
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El plomo daña el cerebro en crecimiento de un niño, y no se conoce un nivel seguro.",
+      "certainty": "strong",
+      "who_studied": "El departamento de salud del estado y los CDC. No trata del pescado: el pescado es una de varias maneras de recibir plomo, junto con la pintura, la tierra y el agua.",
+      "sources": [
+        "https://healthandwelfare.idaho.gov/lead-poisoning",
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños menores de 15 años (la edad que usa el estado), y quien esté embarazada, dando pecho o planeando un bebé. También las personas que pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Lobina (bass), si está embarazada, da pecho o planea un bebé, y para niños menores de 15 años",
+      "value": "2",
+      "unit": "comidas al mes como máximo",
+      "note": "Es un consejo, no una ley. Una comida son 8 onzas de pescado crudo para un adulto y 2 1/4 onzas para un niño.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "label": "Lobina (bass), para todos los demás",
+      "value": "8",
+      "unit": "comidas al mes como máximo",
+      "note": "Algunas aguas tienen un límite más bajo, así que revise el mapa del estado.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la página del estado sobre el pescado y busque su lago o río en el mapa. ¿No puede abrirla? Llame al 800-445-8647 y pregunte.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "¿Está embarazada, da pecho, planea un bebé, o alimenta a un niño menor de 15 años? El estado dice 2 comidas de lobina (bass) al mes como máximo, de cualquier agua de Idaho. De Salmon Falls Creek Reservoir, dice que no coma walleye ni lobina.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "Todos los demás: el estado dice 8 comidas de lobina (bass) al mes como máximo. En algunas aguas es menos, como 4 al mes de la parte norte del lago Coeur d'Alene, y 2 de la parte del medio.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/news/fish-advisory-coeur-dalene-basin-revised-after-high-levels-mercury-found-some-species"
+    },
+    {
+      "step": "¿Pesca en el lago o el río Coeur d'Alene, o en su cadena de lagos? Coma filetes, no pescado entero. El estado dice que los niños pequeños no deben comer bullhead entero de la parte del medio del lago. Tire la piel, la grasa y las tripas, y escoja peces más pequeños y jóvenes.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/news/fish-advisory-coeur-dalene-basin-revised-after-high-levels-mercury-found-some-species"
+    },
+    {
+      "step": "¿Hay plomo en la sangre de su hijo, o en la tierra de su patio? La hoja del estado dice que coma todavía menos bullhead entero que sus límites. Si vive en la cuenca del Coeur d'Alene, pregunte al 208-783-0707 por una prueba de sangre gratis.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina estatal de salud ambiental (800-445-8647)",
+      "why": "Pregunte por el pescado de su lago o río, y por su salud.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "name": "Distrito de salud Panhandle, Kellogg (208-783-0707)",
+      "why": "Silver Valley y la cuenca del Coeur d'Alene: visitas gratis a la casa, pruebas de tierra, tierra limpia, pruebas de plomo en la sangre y permisos para excavar.",
+      "url": "https://cdabasin.idaho.gov"
+    }
+  ],
+  "honest_limits": "Los límites vienen de la página del estado, leída el 29 de diciembre de 2026, y de sus hojas de 2020 y 2021, así que pregunte si hay otras más nuevas. No encontramos ningún lugar de Idaho con un 'no comer' para todos. Este informe nombra algunas aguas para los condados donde están. Los relacionamos nosotros, así que puede faltar un lugar. Si este informe no dice nada de su lago o río, eso no significa que sus peces sean seguros ni que se hayan analizado. Esta tarjeta trata del pescado que usted pesca, no del de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Limits: DHW's fish page (updated Nov 2, 2026), its August 2021 pictures (all 18 read), and the June 18, 2020 Coeur d'Alene Basin advisory. The two Coeur d'Alene sources use different child ages (under 15 and under 6). ASK DHW which is current."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "old-mines",
+  "name": "Old mines and mine waste",
+  "category": "industry",
+  "what_it_is": "Some ground in Montana still holds what people left behind: open shafts and pits, piles of waste rock, and dirt with lead and arsenic in it. Many homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Copper, silver, gold, lead and zinc mines ran in Montana for more than a century, with mills and smelters beside them. Most of the state's sites on EPA's Superfund list come from that time. The biggest are around Butte and Anaconda. Others are at East Helena, Black Eagle, Basin, Rimini, Superior, and near Neihart and Monarch. In Butte, cleanup of yards and homes still goes on. Libby's old mine left asbestos, which has its own card.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We found no count for Montana.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt near old mine waste, pregnant people, and families with a home well near old mine ground. Also hikers, hunters and children who might go into an old opening, and people who buy a home without being told about the dirt.",
+  "limits": [
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Live in Butte? The county's program tests yards and indoor dust for lead and arsenic for free, EPA says: 406-497-5040. A blood lead test there is free too: 406-497-5003. In Anaconda or East Helena, call EPA at 1-800-227-8917 and ask what your yard needs. Ask about a permit before you dig.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/factsheet-what-know-about-epas-proposed-plan-addressing-lead-residential-soils-0"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off old uranium pits and piles of dirt or rock that look out of place. Don't dig, build, play or graze animals there. Don't take rocks home, and don't drink the water.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "Home well near old mines? Test it for lead, arsenic and uranium. The state lab's metals screen covers all three: 1-800-821-7284. Until you know, use bottled water for a baby. Boiling makes all three stronger.",
+      "cost": "$135 at the state lab (July 2025 price)",
+      "source": "https://dphhs.mt.gov/assets/publichealth/Lab/EnvironmentalLabtesting/PrivateWellScreenBlueSheet1.pdf"
+    },
+    {
+      "step": "Buying land with a home? The seller must tell you in writing what they know about hazardous materials there or close by, and about tests or cleanup of soil and water. Ask about mine waste by name, and ask to see the soil test.",
+      "cost": "free",
+      "source": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0200/part_0050/section_0020/0700-0200-0050-0020.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Butte's yard and dust testing program (406-497-5040)",
+      "why": "Butte homes: free tests of yards and indoor dust for lead and arsenic.",
+      "url": "https://www.epa.gov/butte/factsheet-what-know-about-epas-proposed-plan-addressing-lead-residential-soils-0"
+    },
+    {
+      "name": "EPA's office for Montana (1-800-227-8917)",
+      "why": "Ask for the person who works on your cleanup site.",
+      "url": "https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0800416"
+    },
+    {
+      "name": "State lead program (406-444-0057)",
+      "why": "How to get a child tested, and what the number means.",
+      "url": "https://dphhs.mt.gov/publichealth/Epidemiology/TEPH/CLPPP/"
+    },
+    {
+      "name": "State environment department, DEQ (406-444-2544)",
+      "why": "Report an open shaft or mine waste, and ask what the state knows about a site.",
+      "url": "https://deq.mt.gov/"
+    },
+    {
+      "name": "Montana Environmental Laboratory (1-800-821-7284)",
+      "why": "Ask which tests to order for a home well, the price, and how to send the sample.",
+      "url": "https://dphhs.mt.gov/assets/publichealth/Lab/EnvironmentalLabtesting/PrivateWellScreenBlueSheet1.pdf"
+    }
+  ],
+  "honest_limits": "Your report can't show for sure whether there is an old mine under or near your land. We didn't find a state map of every old mine that we could use, so this report shows only the big cleanup sites. The house habits come from EPA's page for Butte. This card is about old mines, not the ones running today.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Sites: EPA's status file (npl_sites_status). Butte cleanup ongoing: EPA's Butte page, updated Dec 7, 2026."
+}

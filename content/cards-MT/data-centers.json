@@ -1,0 +1,108 @@
+{
+  "where_it_comes_from": "Montana has a few small data centers, and companies want to build much bigger ones. The one in the news most is planned near Broadview, in Yellowstone County. Another is planned in Butte. On July 9, 2026 Missoula County put a one-year pause on new ones outside the city, and in December the city of Missoula voted for a two-year pause. Yellowstone County's leaders say a 2025 state law on the 'right to compute' makes it hard for a county to do the same. People in Butte have been working to get a local vote on data centers. Plans change fast, and some may never be built.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup engines at Montana data centers, and no health study of people living near them.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise tests at Montana sites, and no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Some data centers use a lot of water for cooling, and some use little. We found no public number for how much any data center in Montana uses.",
+      "certainty": "unknown",
+      "who_studied": "Nobody we found has published it for Montana.",
+      "sources": [
+        "https://www.mtpr.org/montana-news/2026-07-10/missoula-county-approves-one-year-pause-in-data-center-development"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of household bills in Montana.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site.",
+      "certainty": "contested",
+      "who_studied": "News reports from 2026. We found no state count of the jobs created or the tax paid.",
+      "sources": [
+        "https://dailymontanan.com/2026/07/10/counties-take-different-approaches-to-data-center-regulation/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Missoula County's pause on new data centers",
+      "value": "1",
+      "unit": "year",
+      "note": "From July 9, 2026. It doesn't cover land inside the city of Missoula.",
+      "source": "https://www.mtpr.org/montana-news/2026-07-10/missoula-county-approves-one-year-pause-in-data-center-development"
+    },
+    {
+      "label": "The city of Missoula's pause",
+      "value": "2",
+      "unit": "years",
+      "note": "Voted on December 14, 2026, a news report says. We found no state limit on noise or cooling water made for data centers.",
+      "source": "https://www.lawcommentary.com/articles/missoula-approves-two-year-pause-on-data-center-development-amid-lawsuit"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city council, county commission and planning meetings, or send a written comment. Cities and counties decide how land is used, so these votes count. Check the date before you go.",
+      "cost": "free",
+      "source": "https://dailymontanan.com/2026/07/10/counties-take-different-approaches-to-data-center-regulation/"
+    },
+    {
+      "step": "Ask your city or water system how much water each data center uses in a year, and where it comes from. If one is planned near your well, ask the county what water right it would need.",
+      "cost": "free",
+      "source": "https://www.mtpr.org/montana-news/2026-07-10/missoula-county-approves-one-year-pause-in-data-center-development"
+    },
+    {
+      "step": "Ask the developer and your county, in writing: How much water, and from where? How loud at the nearest home? How often will the generators run? Who pays for new power lines? What happens to the land if you leave?",
+      "cost": "free",
+      "source": "https://dailymontanan.com/2026/07/10/counties-take-different-approaches-to-data-center-regulation/"
+    },
+    {
+      "step": "Worried about your power bill? The Public Service Commission rules on rates for the companies it regulates. Call 1-800-646-6150 and ask how to comment on a big power contract. Do you get power from a co-op? Ask its board.",
+      "cost": "free",
+      "source": "https://montanalawhelp.org/resource/special-winter-rules-utility-shutoffs"
+    },
+    {
+      "step": "Noise, smoke, dust or bright lights? Keep a log with the date, the time and what you noticed. For noise and lights, call your city or county. For smoke, dust or a fuel spill, call the state environment department: 406-444-2544.",
+      "cost": "free",
+      "source": "https://deq.mt.gov/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city council or county commission",
+      "why": "They decide where a data center can go and what it must do.",
+      "url": "https://dailymontanan.com/2026/07/10/counties-take-different-approaches-to-data-center-regulation/"
+    },
+    {
+      "name": "Public Service Commission (1-800-646-6150)",
+      "why": "Comment on power rates and big power contracts.",
+      "url": "https://montanalawhelp.org/resource/special-winter-rules-utility-shutoffs"
+    },
+    {
+      "name": "State environment department, DEQ (406-444-2544)",
+      "why": "Report smoke, dust, a strong smell or a spill, and ask who handles it.",
+      "url": "https://deq.mt.gov/"
+    }
+  ],
+  "honest_limits": "Much about data centers in Montana is not public or keeps changing. Our map comes from a public list with only three dots, and it can miss some. Company promises are not measurements, and nobody can measure a place that isn't running. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written with help from Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Amazon, Google, Microsoft and others. News reports say Amazon and Google have each put billions of dollars into Anthropic. Microsoft has agreed to put in money too. We found no public record that ties Anthropic to a data center in Montana, as of December 30, 2026. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Missoula County: MTPR, July 10, 2026. City of Missoula: news report of the Dec 14, 2026 vote, no city page opened. Yellowstone County and the 2025 law: news reports. A web search on Dec 30, 2026 found nothing that ties Anthropic to a Montana data center."
+}

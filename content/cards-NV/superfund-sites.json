@@ -1,0 +1,88 @@
+{
+  "where_it_comes_from": "Old factories, mines, landfills, waste dumps, military bases and similar places, often from decades ago. Nevada's best known site is Carson River Mercury, on the list since August 1990. In the 1800s, Comstock mills used mercury to get silver and gold out of rock. Some is still in soil near old mills, along the river and in fish. Two big places are not on the national list, because the state runs the cleanup. One is the closed Anaconda copper mine at Yerington. A final cleanup decision there is planned for February 2027. The other is the old industrial complex in Henderson, which left rocket fuel salt and other chemicals in the ground.",
+  "limits": [
+    {
+      "label": "Mercury in home soil near the Carson River",
+      "value": "80",
+      "unit": "parts per million",
+      "note": "From the state's 2018 plan for the Carson River Mercury site, for the top two feet of soil at homes. EPA has since lowered its own advice for lead in home soil. We didn't check if Nevada followed.",
+      "source": "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+    },
+    {
+      "label": "Arsenic in home soil, same area",
+      "value": "32",
+      "unit": "parts per million",
+      "note": "Same 2018 plan, same top two feet.",
+      "source": "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+    },
+    {
+      "label": "Lead in home soil, same area",
+      "value": "400",
+      "unit": "parts per million",
+      "note": "Same 2018 plan, same top two feet. Lead harms children even at low levels, so lower is better.",
+      "source": "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Live in or near Dayton, Silver City or Virginia City, or close to the Carson River below them? Ask the state before you dig, build, start a garden or move dirt: 775-687-4670, or CRMS@ndep.nv.gov. Its rules start at 3 cubic yards of soil, about a 9 by 9 foot patch dug 1 foot deep. For old mill waste, any amount counts.",
+      "cost": "free",
+      "source": "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+    },
+    {
+      "step": "In that same area, ask for a free yard test for mercury, arsenic and lead. The state offered it to homeowners in Storey and Lyon counties and Carson City in April 2023, families with children first. Renters needed the owner's okay. We don't know if it is still open.",
+      "cost": "free",
+      "source": "https://dcnr.nv.gov/news/ndep-offering-free-voluntary-soil-testing-for-homeowners-in-the-carson-river-superfund-site"
+    },
+    {
+      "step": "Until you know what is in the soil, keep it out of mouths and off floors. Wipe shoes on a doormat, wet-mop, wash children's hands and toys, wash garden vegetables, and keep children off old waste piles.",
+      "cost": "free",
+      "source": "https://atsdr.cdc.gov/HAC/pha/AsarcoHaydenSmelterSite/Asarco_EI_Summary_of_Findings_2019_FS_508.pdf"
+    },
+    {
+      "step": "On a home well near the Anaconda mine at Yerington? Call the state at 775-687-4670 and ask if your well is in the polluted area. Test it for arsenic and uranium. Until you know, use bottled water for drinking and baby formula. Don't boil the water to fix it, because that makes both stronger.",
+      "cost": "free to call; the test varies",
+      "source": "https://ndep.nv.gov/land/abandoned-mine-lands/anaconda-home/anaconda-whats-new"
+    },
+    {
+      "step": "Near the old industrial complex in Henderson? The state says the city's tap water comes from Lake Mead, not from under the site. For questions about a home well, a yard or indoor air, call its Las Vegas office at 702-668-3900.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/just-for-residents"
+    },
+    {
+      "step": "Look up the site on EPA's 'Search for Superfund Sites Where You Live' page (pick Nevada, then the site). Its page shows the cleanup stage, documents and contacts.",
+      "cost": "free",
+      "source": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live"
+    },
+    {
+      "step": "Call EPA Region 9 (covers Nevada) toll-free at 866-372-9378 and ask for the Superfund community involvement program. Ask: what is in the soil and water, does it reach homes or wells, and are there use limits (like no digging or no fishing)?",
+      "cost": "free",
+      "source": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection, NDEP (Carson City 775-687-4670)",
+      "why": "The Carson River site, soil tests, and the Anaconda mine.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site"
+    },
+    {
+      "name": "NDEP, Las Vegas office (702-668-3900)",
+      "why": "The Henderson cleanup.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/just-for-residents"
+    },
+    {
+      "name": "EPA Region 9 Superfund community involvement (866-372-9378)",
+      "why": "Questions about a Superfund site in Nevada. The toll-free number may only work from inside the region.",
+      "url": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "name": "ATSDR public health assessments",
+      "why": "Health reviews of what people near a site may be exposed to.",
+      "url": "https://wwwn.cdc.gov/TSP/PHA/PHALanding.aspx"
+    }
+  ],
+  "honest_limits": "Being near a Superfund site doesn't tell you whether pollution reaches your home, yard, air or water. That depends on the chemicals, the ground, groundwater flow and the cleanup stage. Only the site's own documents and testing can answer that. This card names only a few places. State cleanup sites, leaking tanks and most old mines are not on the national list. In Owyhee, on the Duck Valley reservation, about 8,000 gallons of heating oil leaked at a federal shop in 1985, the Associated Press reported in 2024. The federal Bureau of Indian Affairs says it has studied the ground since 1999 and cleaned up wells used for drinking water. We read no test result for the tap water there, good or bad. Ask the tribe's water office.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper (batch C). Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SUPERFUND SITES. Overlay. Health and most_at_risk unchanged (no other state's text). limits: base is empty; Nevada's three soil numbers added. CARSON RIVER: list date August 1990, https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site ; 2018 plan, https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf (mercury 80, arsenic 32, lead 400 mg/kg, 'top two feet of soil located on residential property'; 'more than three cubic yards of soil or sediment, or any amount of historic tailings material'; applies within 250 feet of an old mill or tailings pile, with checks to 450 feet, along the river and old canals, and in the 100-year floodplain). The 9 by 9 foot patch is arithmetic (81 cubic feet). Pages read by the source helper, not reopened. 'In the 1800s' and 'to get silver and gold out of rock' are general knowledge. Free test: April 21, 2023, https://dcnr.nv.gov/news/ndep-offering-free-voluntary-soil-testing-for-homeowners-in-the-carson-river-superfund-site ; its phone is 775-687-9368, which may be one person's line, so the main line is printed. CALL: is it still open? ANACONDA: page gives plan June 2026, draft decision August 2026, final February 2027, and warns dates may move; whether the 2026 dates were met is not known. EPA put off listing it in 2018. HENDERSON: status page https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/just-for-residents; the state also tested homes in the Pittman neighborhood for chloroform in the air. Those pages were NOT READ, so they are not on the card: A PERSON SHOULD READ https://www.ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/nevada-environmental-response-trust-nert/chloroform-testing-pittman and decide. DUCK VALLEY: AP carried by ABC News, https://abcnews.go.com/US/wireStory/takeaways-aps-report-duck-valley-indian-reservations-water-113507348 (September 9, 2024 by other copies); BIA's own words: 'has extensively studied the soil and groundwater on the reservation since 1999 and cleaned up wells used for drinking water'. EPA rows showed no health-based violation at Newtown; the Owyhee list was cut. Don't say the water is polluted or that it made anyone ill. EPA Region 9 phone: from the checked neighbor-state cards, not reopened. Full list of Nevada sites: the app's EPA data should give it. SECOND READER, Dec 27, 2026: Anaconda page read again: February 2027 right; it says nothing about home wells, so bottled water until tested is ours, in line with the uranium card. Henderson: tap water line right. PITTMAN (Henderson) home air tests are still not on the card: a person should read that page. Soil numbers and the free yard test were not reopened."
+}

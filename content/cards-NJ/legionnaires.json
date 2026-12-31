@@ -1,0 +1,121 @@
+{
+  "id": "legionnaires",
+  "name": "Legionnaires' disease (a germ in water mist)",
+  "category": "water",
+  "what_it_is": "Legionnaires' disease is a serious kind of pneumonia. It comes from Legionella, a germ that grows in warm water. People get sick when they breathe in tiny drops of water that carry it.",
+  "where_it_comes_from": "Legionella grows in warm water that sits: hot tubs, hot water tanks, fountains, the pipes of big buildings, and cooling towers. A cooling tower is a machine that cools a large building and sends mist into the air. The state says 309 people in New Jersey were reported with the disease in 2025, about 3.3 of every 100,000. It says the true number is likely higher.",
+  "health": [
+    {
+      "statement": "Breathing in mist that carries Legionella germs does cause Legionnaires' disease, a serious lung infection. About 1 in 10 people who get sick with it die. Antibiotics work, and early care helps.",
+      "certainty": "strong",
+      "who_studied": "CDC, and the New York City health department, which tracks each case.",
+      "sources": [
+        "https://www.cdc.gov/legionella/about/index.html",
+        "https://www.nyc.gov/health/legionnaires"
+      ]
+    },
+    {
+      "statement": "One dirty cooling tower does sometimes make many people sick, even people who only live or walk nearby.",
+      "certainty": "strong",
+      "who_studied": "City and state scientists matched the germ's genes in patients and in towers. In the South Bronx in 2015, 138 people got sick and 16 died, and one tower was the source. In Central Harlem in 2025, 118 got sick and 7 died, and the germ matched two towers on one block.",
+      "sources": [
+        "PMID:28141970",
+        "PMID:42334300"
+      ]
+    },
+    {
+      "statement": "People who are 50 or older, who smoke or vape, or who have a long-term illness or a weak immune system do get it much more often. Most healthy people who breathe it in don't get sick.",
+      "certainty": "strong",
+      "who_studied": "The city looked at all the cases it found from 2019 to 2022. More than 9 in 10 people had at least one long-term illness. Diabetes was the most common, at 31%. More than half had smoked. CDC lists the same groups.",
+      "sources": [
+        "https://www.nyc.gov/assets/doh/downloads/pdf/cd/legionnaires-surveillance-report.pdf",
+        "https://www.cdc.gov/legionella/about/index.html",
+        "https://www.nyc.gov/health/legionnaires"
+      ]
+    },
+    {
+      "statement": "Living in a poorer neighborhood may raise the chance of getting it. The studies can't say why.",
+      "certainty": "low",
+      "who_studied": "City scientists went over 1,449 cases in New York City from 2002 to 2011. The rate was highest in the areas with the most poverty. Cleaners, drivers, and repair, building and security workers also showed up more than expected. They said more study is needed.",
+      "sources": [
+        "PMID:25513657"
+      ]
+    },
+    {
+      "statement": "The germ is often found in home showers. We don't know how many people get sick from their own shower.",
+      "certainty": "unknown",
+      "who_studied": "A 2019 study tested 68 home showers in Adelaide, Australia. About 6 in 10 had the kind of Legionella that most often makes people sick. Showers used every week had less of the wider Legionella family. It didn't look at who got sick. We found no study like it for New Jersey.",
+      "sources": [
+        "PMID:30813532"
+      ]
+    }
+  ],
+  "most_at_risk": "People 50 or older, people who smoke, used to smoke or vape, people with diabetes or long-term heart, lung, kidney or liver disease, and people whose immune system is weak from an illness or a medicine. Patients in hospitals and nursing homes face more danger if they get it.",
+  "limits": [
+    {
+      "label": "New Jersey rule for cooling towers",
+      "value": "none found",
+      "unit": "",
+      "note": "We didn't read all of the state's laws. Hospitals and nursing homes have federal duties of their own.",
+      "source": "https://www.nj.gov/health/legionnaires/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Fever, chills, cough, muscle aches or trouble breathing? If you are 50 or older, smoke, or have a long-term illness, see a doctor the same day. Say: \"I'm worried about Legionnaires' disease.\" Call 911 if it's hard to breathe or someone is confused.",
+      "cost": "free to call; ask about the visit",
+      "source": "https://www.cdc.gov/legionella/about/index.html"
+    },
+    {
+      "step": "Know what is fine, anywhere in the state. You can't catch it from another person, from drinking or cooking with tap water, or from your home air conditioner. So don't turn off your A/C on a hot day because of it. The danger is mist you breathe in.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/legionella/causes/index.html"
+    },
+    {
+      "step": "Been away a week or more, or is there a shower or faucet nobody uses? Before you use it, turn the cold water on fully for 2 minutes. Then run the hot water until it feels warm. Clean shower heads and faucet screens when you see buildup. This is good for any home in the state.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    },
+    {
+      "step": "Use a CPAP, a humidifier or a nose rinse? Don't put water straight from the tap in it. Use distilled water, or water you boiled and let cool. For a CPAP, most makers say distilled. Empty a humidifier every day and let it dry. Clean the mask, tube and tank the way the maker says. If your doctor said sterile water, use that.",
+      "cost": "free if you boil it; distilled water costs a little",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    },
+    {
+      "step": "Live in a big building, or going into a hospital or nursing home? Ask the owner or the staff if there is a water plan for Legionella, and when the water was last tested. If you smoke, are 50 or older, or have weak defenses, ask your doctor if you should skip hot tubs.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/control-legionella/php/wmp/index.html"
+    },
+    {
+      "step": "Have your own water heater, anywhere in the state? CDC says 130 to 140°F kills the germ. But water that hot can burn skin fast. With children or older people at home, first have a plumber put in mixing valves. Drain the tank as its maker says. Renters: ask the landlord. Don't change it yourself.",
+      "cost": "free to turn up; valves cost more",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Trouble breathing, or someone is confused.",
+      "url": "https://www.cdc.gov/legionella/about/index.html"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "Ask for a test for Legionnaires' disease if you have these signs.",
+      "url": "https://www.nj.gov/health/legionnaires/"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Ask about cases near you, or a building that worries you.",
+      "url": "https://www.nj.gov/health/lh/community/"
+    },
+    {
+      "name": "CDC-INFO (1-800-232-4636)",
+      "why": "General questions about the disease, in English or Spanish.",
+      "url": "https://www.cdc.gov/legionella/about/index.html"
+    }
+  ],
+  "honest_limits": "This report can't tell you if the germ is in your building's pipes or in a tower near you. A tower that passed a test last month can have the germ today. We have no count of cases by town. We didn't find a New Jersey rule that makes owners list or test cooling towers, but we didn't read all of the state's laws, so there may be one.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 309 cases in 2025 from nj.gov/health/legionnaires. A 2024 state law asks for rules on germs in water pipes; the rules were not found, so it isn't stated."
+}

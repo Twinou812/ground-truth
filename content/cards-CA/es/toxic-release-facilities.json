@@ -1,0 +1,107 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de electricidad y plantas de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En California también importan los pozos de petróleo y gas, y la mayoría no reporta al TRI. La lista del estado mostraba 53,547 pozos activos el 26 de diciembre de 2026. Decenas de miles más están parados (idle), y 147,750 están sellados. 'Activo' no quiere decir que el pozo esté bombeando hoy. En agosto de 2026, el estado contó 3,254 pozos abandonados (deserted), sin un dueño que se haga cargo de ellos. Una ley de 2022 pone una zona de 3,200 pies (unas 0.6 millas) alrededor de casas, escuelas, parques y clínicas. El estado no puede aprobar ahí la mayoría de los pozos nuevos. Los pozos viejos de la zona pueden seguir funcionando, pero deben tener alarmas de fugas para 2030 o parar. El gobierno federal demandó para acabar con la ley; el 25 de noviembre de 2026, una corte se negó a suspenderla. La ciudad de Los Ángeles prohibió los pozos nuevos en octubre de 2026 y va a cerrar los viejos en un plazo de 20 años. Algunas plantas usan óxido de etileno, un gas que sirve para limpiar instrumentos médicos. Respirarlo por años aumenta el riesgo de algunos cánceres. El distrito del aire de South Coast tiene en su lista tres de esas plantas que está investigando, en Vernon, Ontario y Carson. Eso no quiere decir que no se cumplió una regla. Vea aqmd.gov/home/eto.",
+  "health": [
+    {
+      "statement": "Un número grande de emisiones no quiere decir, por sí solo, que usted esté respirando o tomando ese químico. Que las personas sufran daño depende de qué tan tóxico es, a dónde va después de soltarse y cuánto llega a las personas.",
+      "certainty": "strong",
+      "who_studied": "La propia guía de la EPA sobre cómo leer los datos del TRI.",
+      "sources": [
+        "https://epa.gov/toxics-release-inventory-tri-program/tri-and-estimating-potential-risk",
+        "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+      ]
+    },
+    {
+      "statement": "Vivir a menos de unas 3 millas (5 km) de una refinería o planta química puede aumentar el riesgo de leucemia. Para los cánceres de la sangre más raros, no se sabe.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2020 que combinó 16 estudios de unas 187,000 personas que vivían cerca de plantas petroquímicas en varios países. Encontró un riesgo de leucemia cerca de 30% más alto que en zonas sin esas plantas. Estos estudios comparan lugares, no la exposición real de cada persona.",
+      "sources": [
+        "PMID:32430062"
+      ]
+    },
+    {
+      "statement": "Vivir cerca de sitios industriales contaminados puede estar relacionado con bajo peso al nacer y defectos de nacimiento, pero los estudios tienen fallas y no pueden comprobar la causa.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2017 de 41 estudios en países ricos sobre personas que vivían cerca de plantas industriales, rellenos sanitarios y sitios de desechos peligrosos. No encontró un aumento claro de muertes de bebés.",
+      "sources": [
+        "PMID:28558782"
+      ]
+    },
+    {
+      "statement": "Vivir muy cerca de pozos de petróleo y gas en operación durante el embarazo puede aumentar la posibilidad de que el bebé nazca pequeño o antes de tiempo. No todos los estudios están de acuerdo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 2.9 millones de nacimientos en California de 2006 a 2015 encontró posibilidades cerca de 40% más altas de bajo peso al nacer en el campo cerca de los pozos con más producción, pero casi ninguna diferencia en las ciudades. Un estudio del Valle de San Joaquín de 27,913 nacimientos antes de tiempo encontró posibilidades de 8% a 14% más altas de un nacimiento muy temprano cerca de muchos pozos. Un estudio de 2026 sobre defectos de nacimiento encontró algunas relaciones, pero sus autores dijeron que pueden deberse a la casualidad.",
+      "sources": [
+        "PMID:32490702",
+        "PMID:32832838",
+        "PMID:41540200"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Un pozo tiene una fuga, o hay un incendio, una explosión o un olor fuerte a químicos o a gas? Aléjese primero y luego llame al 911. El estado dice que lo haga por cualquier pozo de petróleo o gas que tenga una fuga o sea peligroso. No fume, no prenda nada ni encienda un carro junto al pozo. Si las autoridades dicen que se quede adentro, entre y cierre las ventanas y las puertas.",
+      "cost": "gratis",
+      "source": "https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx"
+    },
+    {
+      "step": "Si hay un olor, humo o polvo y no es una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame a su distrito local del aire mientras todavía está pasando, para que un inspector lo pueda encontrar. Zona de Los Ángeles: 1-800-288-7664. Área de la Bahía: 1-800-334-6367. Valle de San Joaquín: vea los números de abajo. Pida un número de queja.",
+      "cost": "gratis",
+      "source": "https://www.aqmd.gov/Complaints"
+    },
+    {
+      "step": "¿Vive cerca de una refinería? La ley del estado obliga a las refinerías grandes a medir el aire en su cerca y a publicarlo en internet. La página del estado tiene los enlaces, desde Richmond y Martinez hasta Torrance, Wilmington y Bakersfield. Las propias compañías manejan la mayoría de esos sitios. Dos plantas ya dejaron de refinar: Phillips 66 en Los Ángeles a finales de 2025, y Valero en Benicia a principios de 2026. Sus mediciones pueden terminar.",
+      "cost": "gratis",
+      "source": "https://ww2.arb.ca.gov/our-work/programs/incident-air-monitoring/refinery-air-monitoring/refinery-real-time-community-and"
+    },
+    {
+      "step": "¿Recibió una carta que dice que una compañía piensa perforar a menos de 3,200 pies de su casa? Los dueños y los inquilinos pueden pedir que se analice el agua de su pozo, estanque o arroyo, antes y después. La compañía paga. Usted tiene solo 20 días desde el aviso. Pídalo por escrito el mismo día, con prueba de entrega, como el correo certificado. Luego déjelos entrar: sin acceso, no están obligados a hacer la prueba.",
+      "cost": "gratis",
+      "source": "https://california.public.law/codes/public_resources_code_section_3284"
+    },
+    {
+      "step": "Vea si hay un pozo cerca de usted en el mapa del estado de las zonas de 3,200 pies: maps.conservation.ca.gov/calgem/HPZ. El estado todavía está revisando algunos lugares del mapa. Un punto es un pozo, no una fuga. ¿Va a comprar una casa o a excavar para unos cimientos? Pregunte a la oficina de petróleo y gas del estado si hay pozos viejos sellados en el terreno.",
+      "cost": "gratis",
+      "source": "https://conservation.ca.gov/calgem/Documents/Basics%20to%20Using%20the%20HPZ%20Public%20App.pdf"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Coast Air Quality Management District: distrito del aire de Los Ángeles y alrededores (1-800-288-7664, 1-800-CUT-SMOG)",
+      "why": "Olores, humo y polvo en el condado de Orange y en la mayor parte de los condados de Los Ángeles, Riverside y San Bernardino.",
+      "url": "https://www.aqmd.gov/Complaints"
+    },
+    {
+      "name": "Bay Area Air District: distrito del aire del Área de la Bahía, 24 horas (1-800-334-6367, 1-800-334-ODOR)",
+      "why": "Olores, humo y polvo, también de refinerías. Intérpretes en más de 150 idiomas.",
+      "url": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "name": "San Joaquin Valley Air Pollution Control District: distrito del aire del Valle de San Joaquín, 24 horas",
+      "why": "San Joaquin, Stanislaus y Merced: 800-281-7003. Madera, Fresno y Kings: 800-870-1037. Tulare y la parte de Kern que está en el valle: 800-926-5550. Hay intérpretes.",
+      "url": "https://valleyair.org/complaints"
+    },
+    {
+      "name": "¿Otro lugar, o no está seguro? California Air Resources Board: agencia del aire del estado (1-800-952-5588)",
+      "why": "Le puede decir cuál es su distrito local del aire. Condado de San Diego: 858-586-2650. Condado de Imperial: 442-265-1800. Condado de Sacramento: 279-207-1122.",
+      "url": "https://ww2.arb.ca.gov/california-air-districts"
+    },
+    {
+      "name": "CalGEM: oficina de petróleo y gas de California",
+      "why": "Preguntas o preocupaciones sobre un pozo que no es una emergencia. Long Beach: 562-637-4400. Bakersfield: 661-322-4031. Ventura y Orcutt: 805-937-7246. Sacramento: 916-322-1110. Correo electrónico: CommunityConcern@conservation.ca.gov.",
+      "url": "https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI también deja fuera los negocios pequeños, el tráfico y muchos químicos, así que un lugar sin instalaciones del TRI todavía puede tener contaminación. La lista de pozos del estado también tiene límites. Algunos pozos viejos nunca se registraron o están en el lugar equivocado. El estado puede no exigir la prueba del agua antes de perforar en una emergencia, o donde el agua no sirve para usarse. Ninguna lista muestra qué pozos tienen fugas. Los planes contra fugas de la nueva ley no se tienen que entregar hasta el 1 de julio de 2028. Las mediciones en la cerca de una refinería las hace la compañía. Muestran el aire en la cerca, no en la puerta de su casa.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the California English card (cards-CA/toxic-release-facilities.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

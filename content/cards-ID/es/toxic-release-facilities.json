@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, minas, plantas de alimentos y de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de cierta cantidad de un químico de la lista. Casi todos los números son cálculos anuales de las mismas compañías. En 2025, 131 instalaciones de Idaho reportaron unos 58.0 millones de libras liberadas en sus propios terrenos. Lo sumamos del archivo de la EPA. Casi la mitad, 27.3 millones, vino de una mina cerca de Mullan, sobre todo manganeso, plomo y zinc. Las minas tienen que contar los metales de la roca que sacan y dejan en el lugar. Una planta química en Soda Springs reportó 5.9 millones, y una planta de alimentos en Burley reportó 4.4 millones, casi todo compuestos de nitrato.",
+  "what_you_can_do": [
+    {
+      "step": "¿Un incendio, una explosión, un olor fuerte a químicos o alguien herido? Primero aléjese, luego llame al 911. Para un derrame de petróleo o químicos, la línea nacional atiende a cualquier hora: 800-424-8802.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/emergency-response/national-response-center"
+    },
+    {
+      "step": "Para olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame a la oficina ambiental del estado de su región. La de Boise es 208-373-0550, y la página del estado tiene las demás. Pida un número de queja o un nombre, para poder volver a llamar.",
+      "cost": "gratis",
+      "source": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "step": "¿Peces muertos, una capa de aceite en el agua o un color raro en un arroyo o río? No deje entrar a niños, perros ni ganado. Tome una foto desde la orilla. Repórtelo a la oficina ambiental del estado de su región.",
+      "cost": "gratis",
+      "source": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "step": "¿Le preocupa un niño, un embarazo o un químico cerca de usted? Hable con su médico o clínica, y pregunte a la oficina de salud ambiental del estado qué se sabe: 800-445-8647. Si alguien no puede respirar, llame al 911.",
+      "cost": "gratis",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina regional del departamento ambiental del estado (DEQ)",
+      "why": "Reporte humo, polvo, un olor fuerte o un derrame. La de Boise es 208-373-0550. La página tiene las demás.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "name": "Oficina estatal de salud ambiental (800-445-8647)",
+      "why": "Pregunte sobre la contaminación, los consejos sobre el pescado y su salud.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que hacen las propias compañías. No muestran cuándo ocurrieron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas, y algunas van a basureros o pozos hondos en el terreno de la planta. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico, escurrimiento agrícola, la mayoría de los pozos de petróleo y gas ni muchos químicos, así que un lugar sin instalaciones del TRI también puede tener contaminación. Las libras no miden el peligro: una libra de un químico puede importar mucho más que una libra de otro.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 131 facilities, 57,951,019 pounds on site, reporting year 2025, summed from public/data/ID/facilities.json."
+}

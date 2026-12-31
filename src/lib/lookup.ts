@@ -4,7 +4,7 @@ import { fishHere, type FishHere } from "./fish";
 import { featureContains } from "./inside";
 import { newestQuarterEnd } from "./violations";
 import { needsLook } from "./actions";
-import { systemNotices, type SystemNotice } from "./headlines";
+import { advisedSystems, namedIn, systemNotices, type SystemNotice } from "./headlines";
 import { numberCounty, tribalOverseer } from "./states";
 import { sellsOn } from "./wholesalers";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
@@ -95,7 +95,7 @@ export interface Report {
   /** Where each data layer came from (sources, dates), for the source lines. */
   meta: Record<string, import("./types").Meta>;
   countyName: string | null;
-  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county" | "community"; share?: number; atSpot?: boolean; places?: string[]; places_es?: string[]; people?: number }[];
+  water: { system: WaterSystem; how: "pin" | "overlap" | "zip_listed" | "county" | "community"; share?: number; atSpot?: boolean; places?: string[]; places_es?: string[]; people?: number; inside?: number; rank?: number; open?: boolean }[];
   /** What the water list covers: the spot itself, the ZIP, the ZIP when the
    * spot is outside every mapped service area, or the county when the ZIP
    * has none on record. Null when the list is empty. */
@@ -131,13 +131,15 @@ export interface Report {
   /** Numbers from the state's own records for this ZIP code area. */
   /** What the state's own list has open on a water system (a boil water notice, a limit it is over), by its number. */
   notices: Record<string, SystemNotice>;
+  /** The systems the state's own notes give advice on, by number. */
+  advice: ReturnType<typeof advisedSystems>;
   facts: (Omit<LocalFact, "zips" | "part"> & { n: number; partOnly?: boolean })[];
   /** The Navajo Nation chapter the pin is in. */
   chapter: string | null;
 }
 
 /** A system the report only names, with its violations so they can be read there too. */
-export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "older" | "envirofacts" | "differs" | "state" | "over">;
+export type NamedSystem = Pick<WaterSystem, "pwsid" | "name" | "violations_5y" | "older" | "envirofacts" | "differs" | "state" | "over" | "state_reports">;
 
 /** The Census Bureau has areas two or more nations share, named for all of them ("Miami Tribe of Oklahoma and Peoria Tribe
  * of Indians of Oklahoma"). Beside each nation's own area, that says every name twice. Here every nation is named once: an
@@ -232,7 +234,7 @@ function toShow(water: Report["water"], look: (s: WaterSystem) => boolean) {
   return water.filter((w) => fits(w) || look(w.system));
 }
 
-const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, older, envirofacts, differs, state, over }) => ({ pwsid, name, violations_5y, ...(older ? { older } : {}), ...(envirofacts ? { envirofacts } : {}), ...(differs ? { differs } : {}), ...(state ? { state } : {}), ...(over?.length ? { over } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
+const byName = (list: WaterSystem[]): NamedSystem[] => list.map(({ pwsid, name, violations_5y, older, envirofacts, differs, state, over, state_reports }) => ({ pwsid, name, violations_5y, ...(older ? { older } : {}), ...(envirofacts ? { envirofacts } : {}), ...(differs ? { differs } : {}), ...(state ? { state } : {}), ...(over?.length ? { over } : {}), ...(state_reports ? { state_reports } : {}) })).sort((a, b) => a.name.localeCompare(b.name));
 
 /** Systems that serve people and are in no ZIP area's list, where they could be: this county's, by their number (Texas and
  * Louisiana) or by the county in EPA's record, or on Navajo Nation land when EPA gives none. `nowhere` has the ones no record
@@ -335,7 +337,8 @@ export function buildReport(
   const limitOf = new Set((bundle.limits ?? []).map((l) => l.pwsid));
   const pfasOf = new Map((bundle.pfas ?? []).map((p) => [p.pwsid, p]));
   const notices = systemNotices(bundle.facts ?? []);
-  const look = (s: WaterSystem) => limitOf.has(s.pwsid) || needsLook(s, newestQuarter, null, pfasOf.get(s.pwsid), notices[s.pwsid]);
+  const advice = advisedSystems(bundle.local?.notes ?? []);
+  const look = (s: WaterSystem) => limitOf.has(s.pwsid) || needsLook(s, newestQuarter, null, pfasOf.get(s.pwsid), notices[s.pwsid], advice[s.pwsid]);
 
   const water: Report["water"] = [];
   const pinWithAreas = place.kind === "pin" && !!opts.boundaries;
@@ -372,12 +375,15 @@ export function buildReport(
       const sys = byId.get(s.pwsid);
       if (!sys) continue;
       if (s.match === "community") water.push({ system: sys, how: "community", places: s.places, places_es: s.places_es });
-      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share, ...(s.places ? { places: s.places, places_es: s.places_es } : {}), ...(s.people ? { people: s.people } : {}) });
+      else water.push({ system: sys, how: s.match === "zip_listed" ? "zip_listed" : "overlap", share: s.share, ...(s.places ? { places: s.places, places_es: s.places_es } : {}), ...(s.people ? { people: s.people } : {}), ...(s.inside !== undefined ? { inside: s.inside } : {}), ...(s.rank !== undefined ? { rank: s.rank } : {}), ...(s.open ? { open: true } : {}) });
     }
     if (water.length || !edge) water.push(...across);
-    // A town's own system that EPA's map leaves out has no share of the land, so it goes by the share of the ZIP area's people who live in the town.
-    const part = (w: Report["water"][number]) => w.share ?? w.people ?? 0;
-    water.sort((a, b) => part(b) - part(a));
+    // A town covers little of a ZIP area's land and can hold many of its people. So its own system goes by the share of the people who live in the town, where that says more.
+    // Where most of the area's people live in the town, it goes first: a rural system's district can cover all the farmland around the town, and few of the homes.
+    // Where the people inside each mapped area were counted, that count decides alone: land says little about homes.
+    // Where one mapped area lies inside another, each person counts once for that order, for the smaller area (rank).
+    const part = (w: Report["water"][number]) => w.rank ?? w.inside ?? ((w.people ?? 0) >= 0.5 ? 1 + w.people! : Math.max(w.share ?? 0, w.people ?? 0));
+    water.sort((a, b) => part(b) - part(a) || (b.people ?? 0) - (a.people ?? 0));
     // Systems EPA's map leaves out are matched by community. Where most of the ZIP area is Navajo Nation land,
     // or the pin is on it, they go first: the ones for the pin's own chapter, then the ones serving most people.
     const mostly = place.kind === "pin" && opts.landShapes ? pinLand === "Navajo Nation" : (zipLands.find((l) => l.name === "Navajo Nation")?.share ?? 0) >= 0.5;
@@ -397,9 +403,9 @@ export function buildReport(
     // One that mostly sells its water to other systems, or serves nobody itself by EPA's count, comes after the ones that serve homes here, however much land the map gives it. (A map
     // pick that only its area holds still starts with it.)
     water.sort((a, b) => Number(sellsOn(a.system)) - Number(sellsOn(b.system)));
-    // Slivers (under 1% of the ZIP) aren't shown in full when a bigger system is there, except a town's own and any with something to look at; they are named under the list.
+    // Slivers (under 1% of the ZIP, by land and by the people who live in a town) aren't shown in full when a bigger system is there, except a town's own and any with something to look at; they are named under the list.
     if (water.some((w) => !sellsOn(w.system) && part(w) >= 0.01)) {
-      for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && (water[i].share ?? 0) < 0.01 && !atSpot.includes(water[i].system) && !isTown(water[i].system.name) && !look(water[i].system)) slivers.push(...water.splice(i, 1).map((w) => w.system));
+      for (let i = water.length - 1; i >= 0; i--) if (water[i].how === "overlap" && part(water[i]) < 0.01 && !atSpot.includes(water[i].system) && !isTown(water[i].system.name) && !look(water[i].system)) slivers.push(...water.splice(i, 1).map((w) => w.system));
     }
   }
   atSpot.sort((a, b) => Number(sellsOn(a)) - Number(sellsOn(b)));
@@ -516,10 +522,14 @@ export function buildReport(
   const kindOf = (name: string): LandKind => bundle.lands?.flatMap((l) => l.lands).find((l) => l.name === name)?.kind ?? "land";
   const zip = zcta?.zcta ?? "";
   const here = countyKey(opts.countyName ?? zcta?.county_name);
-  const notes = (bundle.local?.notes ?? []).filter(
-    (n) =>
-      !n.not_counties?.some((c) => countyKey(c) === here) &&
-      ((!n.zips?.length && !n.counties?.length) || !!n.zips?.includes(zip) || !!n.counties?.some((c) => countyKey(c) === here)),
+  const noPlace = bundle.missing?.includes("water") ? { unplaced: [], nowhere: [] } : noZip(bundle, zcta);
+  // A note on one water system goes with that system, in whichever list it stands.
+  const listed = new Set([...water.map((w) => w.system.pwsid), ...[...others, ...noPlace.unplaced, ...noPlace.nowhere].map((x) => x.pwsid)]);
+  const notes = (bundle.local?.notes ?? []).filter((n) => n.systems
+    ? n.systems.some((p) => listed.has(p))
+    // A box stands wherever a system it names is listed: that system's record sends the reader to it.
+    : namedIn(n).some((p) => listed.has(p)) || (!n.next_door && !n.not_counties?.some((c) => countyKey(c) === here) &&
+      ((!n.zips?.length && !n.counties?.length) || !!n.zips?.includes(zip) || !!n.counties?.some((c) => countyKey(c) === here))),
   );
   const sites = (bundle.sites ?? []).flatMap(({ sites: all, ...g }) => {
     const near = all
@@ -546,6 +556,7 @@ export function buildReport(
     sites,
     fish: fishHere(notes, bundle.sites, zip, (lat, lon) => milesBetween(place.lat, place.lon, lat, lon)),
     notices,
+    advice,
     facts,
     mines,
     hasMines: (bundle.mines ?? []).length > 0,
@@ -565,7 +576,7 @@ export function buildReport(
     waterMore: others.length,
     waterOthers: others,
     nearestMill: within((bundle.mines ?? []).filter((m) => m.kind === "mill" && m.name), place.lat, place.lon, MILES_DATA_CENTERS, inZip).map((m) => ({ name: m.name!, miles: m.miles }))[0] ?? null,
-    ...(bundle.missing?.includes("water") ? { unplaced: [], nowhere: [] } : noZip(bundle, zcta)),
+    ...noPlace,
     newestQuarter,
     missing: bundle.missing ?? [],
     saved: bundle.saved ?? null,

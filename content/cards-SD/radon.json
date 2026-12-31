@@ -1,0 +1,117 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. In South Dakota it is a real concern: EPA's map puts the eastern part of the state in Zone 1, the highest, and the rest in Zone 2. No county is in the lowest zone. A 2016 study found home test averages on record for only 9 of the state's 66 counties. In eight of the nine, the average was above the U.S. average. Yankton County was highest, at about 5.3. Around 1995, the Rosebud Sioux Tribe tested 60 homes in Todd and Mellette counties. Results ran from under 2 to 24. Homes over a dark clay rock called Pierre Shale averaged 6.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Order a free test kit from the state now, while they last. In late 2026 it was giving out 500 to South Dakota residents. Order online at states.aelabs.com/#/sd. No internet, or none left? Call the state's radon line at 1-800-438-3367. On a reservation, ask if the kits are for you too: the page doesn't say.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Environment/AirQuality/Radon/default.aspx"
+    },
+    {
+      "step": "No free kit left? Buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed. Between 2 and 4, think about fixing it.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that send the radon outside. Ask them to check that gas, oil or wood heaters still vent outside. Get more than one price. Test again after. Opening windows isn't enough: radon is usually back about 12 hours after they close. Sealing cracks alone hasn't been shown to work well.",
+      "cost": "varies; EPA says about as much as other common home repairs",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check the contractor before you pay. A 2022 fact sheet says South Dakota doesn't license radon workers, so check them yourself. Ask to see a certificate from NRPP or NRSB, the two national programs the state points to. For help, call 1-800-644-6999.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Environment/AirQuality/Radon/default.aspx"
+    },
+    {
+      "step": "Buying a home? The state's seller form asks about radon in the house and in the well, but only what the seller knows. Ask for the test result, or test before you buy. Renting? Test it yourself, and give the landlord the result in writing. We found no state rule that makes a landlord fix radon.",
+      "cost": "varies",
+      "source": "https://sdlegislature.gov/api/Statutes/43-4-44.html"
+    },
+    {
+      "step": "Don't smoke inside. Radon and smoking together are much worse than either one alone. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota radon line, DANR (1-800-438-3367)",
+      "why": "Free kits, and what your result means.",
+      "url": "https://danr.sd.gov/Environment/AirQuality/Radon/default.aspx"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "EPA Region 8 (800-227-8917)",
+      "why": "If you live on a reservation and don't know who to ask about radon. Ask for the radon program.",
+      "url": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. We found no figure for the share of South Dakota homes with high radon. The county averages come from people who chose to test, and the Rosebud tests are about 30 years old.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota complete card written 2026-12-28 by an AI helper. General text (what it is, health, most at risk, limits, testing and fixing steps, quit lines) copied from the checked Kentucky card. Nobody has called any number. FREE KITS: DANR's radon page, read again today: 'will provide 500 free Radon test kits to South Dakota Residents', ordered at states.aelabs.com/#/sd (the order page itself was not opened). They can run out. 1-800-438-3367 is on that page as the Radon Information Line, and on two other state pages. MAP: 'The eastern portion of the state is Zone 1 with the balance being Zone 2'. STUDIES: PMID 26472478 (open copy PMC4708909): averages for only 9 of 66 counties, Yankton about 5.3; Rosebud tribe's test of 60 homes in Todd and Mellette counties, about 1995 (https://www.osti.gov/biblio/126031): under 2 to 24, Pierre Shale 6, Ogallala 2.45. Both through studies-SD.json, summaries or web tool. LICENSING: a 2022 South Dakota radon fact sheet (https://sosradon.org/files/sosradon/SD%20Radon%20Facts_2022.pdf, opened today) says there is no state authority over radon workers; whether that changed since is unknown. LEFT OUT: share of South Dakota homes over 4 (none found); any landlord rule (none found). The Spanish quit line and its source differ from the English on purpose. SECOND READER (AI, 2026-12-28): Read again: the state's page (500 free kits, 1-800-438-3367, Zone 1 in the east, no Zone 3) matches. STUDY: Yankton 197 Bq per cubic meter (about 5.3 pCi/L); eight of nine counties over 48 (about 1.3), Todd County the exception. The paper says 'above', and gives the other counties only in a picture, so 'well above' was cut. The Rosebud report (OSTI) and the 2022 fact sheet were not reopened by this reader."
+}

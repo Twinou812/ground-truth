@@ -1,0 +1,176 @@
+{
+  "id": "uranium",
+  "name": "Uranio, radio y alfa total (gross alpha)",
+  "category": "well",
+  "what_it_is": "El uranio y el radio son metales naturales que se encuentran en la roca, la tierra y el agua. Los dos emiten radiación. Con el uranio en el agua potable, lo que más preocupa son los riñones. Con el radio, es el cáncer. 'Gross alpha' (alfa total) es una prueba que cuenta un tipo de radiación de varios metales a la vez, así que un número alto le dice que hay que mirar más. Solo una prueba de laboratorio le puede decir si están en su agua.",
+  "where_it_comes_from": "Vienen sobre todo de la roca natural. En el agua pública de Dakota del Sur, el informe del estado de 2025 no muestra ningún sistema por encima del límite de uranio. Cuenta 3 sistemas por encima en alfa total y 2 en radio. Algunos pueden estar en las dos listas. En pruebas viejas alrededor de las Black Hills (1930 a 1998), el radio pasaba el límite en 6 de 34 muestras de una capa llamada Inyan Kara. En la grava de arroyos del sur de los cerros, el uranio lo pasaba en 5 de 29. En un estudio de 441 pozos de casa en tierras tribales de las Dakotas, 7 de cada 100 pasaban el límite de uranio. Las minas viejas de uranio agregan más cerca de Edgemont y en las Cave Hills del condado de Harding, donde se ha limpiado cerca de un tercio de una zona grande de minas, Riley Pass. Los desechos del viejo molino de Edgemont quedaron enterrados para 1989. Una empresa quiere sacar uranio con pozos cerca de Edgemont (Dewey-Burdock). No está funcionando. Tiene permisos federales, y todavía necesita los del estado. La audiencia estatal del 2 de diciembre de 2026 sobre su agua se aplazó, y no había fecha nueva cuando lo revisamos.",
+  "health": [
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y el departamento de salud de Nuevo México. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de radio sí aumentan el riesgo de cáncer de hueso, de hígado y de seno. No sabemos cuánto agregan los niveles más bajos que se encuentran en el agua potable.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), sobre niveles altos. La EPA cuenta cualquier cantidad de radio en el agua como algún riesgo de cáncer, y fija su meta de salud en cero. La revisión de 2025 de más abajo también miró el radio en el agua potable, y dijo que la evidencia es demasiado débil para confirmar o descartar un riesgo mayor.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "PMID:39983494"
+      ]
+    },
+    {
+      "statement": "Tomar agua de pozo con mucho uranio por años puede causar pequeños cambios en el trabajo de los riñones. Los estudios no están de acuerdo, y no está claro que los cambios lleven a una enfermedad. El departamento de salud de Nuevo México dice que parecen desaparecer cuando la gente deja de tomar el agua.",
+      "certainty": "low",
+      "who_studied": "Tres estudios de personas que tomaban agua de pozos perforados. Uno de 325 personas encontró pequeños cambios. Uno de 193 personas y otro de 301 personas no encontraron un daño claro en los riñones. Algunos de esos pozos estaban muy por encima del límite de EE. UU.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium"
+      ]
+    },
+    {
+      "statement": "Los niveles más bajos, aun por debajo del límite legal, pueden estar relacionados con enfermedad de los riñones y presión arterial alta. Esto no está resuelto, y estos estudios no pueden probar que el uranio fue la causa.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 88,185 mujeres en California encontró más enfermedad de los riñones donde el agua de la llave tenía más uranio, desde cerca de un tercio del límite federal. Un estudio de 1,453 personas indígenas americanas en varios estados encontró más presión alta en las que tenían más uranio en la orina. Midió la orina, no el agua.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "No se sabe si el uranio en el agua potable causa cáncer. La EPA menciona un mayor riesgo de cáncer como una de las razones de su límite, y fija su meta de salud en cero.",
+      "certainty": "unknown",
+      "who_studied": "Una revisión de 2025 de los estudios que encontró sobre elementos radiactivos naturales en el agua potable. Dijo que la evidencia es demasiado débil para confirmar o descartar un riesgo mayor. Dos estudios de 2026 siguieron a maestras de California. En uno, de unas 56,000 mujeres, más uranio en el agua de la llave coincidió con un poco más de cáncer de ovario, pero la relación fue débil y pudo ser casualidad. En el otro, de 53,100 mujeres, no coincidió con cáncer de útero.",
+      "sources": [
+        "PMID:39983494",
+        "PMID:42564971",
+        "PMID:42485040",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "No se sabe si el uranio en el agua daña a los bebés antes de nacer. En familias diné (navajo), los partos antes de tiempo fueron más comunes entre las madres con niveles altos de varios metales juntos. El estudio no pudo separar lo que hizo el uranio por sí solo.",
+      "certainty": "unknown",
+      "who_studied": "El Navajo Birth Cohort Study (estudio de nacimientos navajo), que empezó en 2010 por las preocupaciones de la comunidad. El estudio de partos antes de tiempo miró a 417 madres. Otra parte encontró que los niveles de uranio de las madres eran más del doble del nivel medio en EE. UU. ATSDR también dice que no se sabe si el uranio causa defectos de nacimiento en las personas.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por años agua de pozo sin tratar con mucho de estos metales, y los bebés que toman fórmula preparada con esa agua. Las personas con enfermedad de los riñones deben preguntar a su médico qué nivel está bien para ellas. Los pozos del sur de las Black Hills (condados de Custer y Fall River), del condado de Harding y del suroeste tienen más razón para analizarse. La prueba del estado para pozos nuevos no incluye uranio, radio ni alfa total. Si el informe de un pueblo pequeño o de un sistema rural muestra una infracción de radio o de alfa total, todas las personas que toman esa agua deben saberlo.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA para el uranio (agua pública)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante; 30 µg/L, lo mismo que 0.03 mg/L), obligatorio para los sistemas de agua pública desde diciembre de 2003. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para el radio-226 y el radio-228 juntos (agua pública)",
+      "value": "5",
+      "unit": "pCi/L",
+      "note": "pCi/L quiere decir picocuries por litro, una medida de radiación. En los registros de la EPA desde 2024, el más alto en Dakota del Sur fue 13.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para alfa total (agua pública)",
+      "value": "15",
+      "unit": "pCi/L",
+      "note": "Cuenta el radio-226, pero no el radón ni el uranio. El número de laboratorio de un pozo de casa todavía puede incluir uranio, así que pregunte al laboratorio. En los registros de la EPA desde 2024, el más alto en Dakota del Sur fue 25.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de la EPA para los tres",
+      "value": "0",
+      "unit": "",
+      "note": "Meta (MCLG), no obligatoria. La EPA menciona un mayor riesgo de cáncer como la razón, y el daño a los riñones por el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use los límites públicos como referencia. Algunos laboratorios usan microgramos por litro (µg/L) para el uranio. Es lo mismo que ppb.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Su pozo, o su sistema de agua, pasa de 30 ppb de uranio, 5 pCi/L de radio o 15 de alfa total? Use agua embotellada o tratada para tomar, cocinar, preparar la fórmula del bebé y hacer hielo. Esto es para todos en la casa. Es un riesgo que se acumula con los años, no una emergencia de hoy. Para un bebé, cambie ahora.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "No hierva el agua para quitar el uranio o el radio. Hervirla los hace más fuertes. Bañarse y ducharse normalmente no es un problema de salud, dicen los departamentos de salud de Connecticut e Illinois, porque estos metales entran al cuerpo sobre todo al tragarlos.",
+      "cost": "gratis",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Si tiene pozo, pida al laboratorio del estado uranio y alfa total ('gross alpha') por su nombre: 605-773-3368. Si el alfa total pasa de 5 pCi/L, pregunte también por el radio. Un alfa total bajo no descarta un tipo, el radio-228, así que pregunte si necesita esa prueba. Precios de septiembre de 2026: uranio $26, alfa total $55, radio-226 $85, radio-228 $170.",
+      "cost": "$81 por uranio y alfa total",
+      "source": "https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/"
+    },
+    {
+      "step": "Sepa qué quita su filtro. Un suavizador de agua puede quitar el radio, pero no el uranio. Un sistema de ósmosis inversa en la cocina puede bajar los dos. Un filtro hecho solo para arsénico quizá no quite el uranio. Busque NSF/ANSI 58, y analice el agua tratada antes de tomarla, y después cada año. Los suavizadores agregan sodio (sal).",
+      "cost": "varía",
+      "source": "https://www.healthvermont.gov/node/354"
+    },
+    {
+      "step": "¿Su agua del pueblo o del sistema rural tiene una infracción de radio o alfa total? Pregunte al sistema el número más nuevo, cuándo pasó el límite por última vez y qué piensa hacer, como un pozo nuevo, un tratamiento o unirse a un sistema más grande. El estado publica el informe anual de cada sistema. En un sistema tribal, llame a la EPA: 1-800-227-8917.",
+      "cost": "gratis",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/AnnualDWReport.aspx"
+    },
+    {
+      "step": "¿Está cerca de minas viejas de uranio, como Riley Pass en las Cave Hills o alrededor de Edgemont? No tome agua de arroyos ni manantiales, no se lleve rocas ni tierra a casa, y no deje que los niños entren a los montones de desechos sin plantas. Pregunte al Servicio Forestal por Riley Pass: 605-797-4432. Su página no da consejos de seguridad, así que estas palabras son nuestras.",
+      "cost": "gratis",
+      "source": "https://www.fs.usda.gov/r01/custergallatin/natural-resources/geology/riley-pass-uranium-mine"
+    },
+    {
+      "step": "Analice también el radón en el aire de su casa. El radio del suelo se convierte en gas radón, que se puede acumular en una casa. El departamento de salud de Vermont dice que los lugares con estos metales en el agua pueden tener más.",
+      "cost": "varía",
+      "source": "https://www.healthvermont.gov/node/354"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota Public Health Laboratory (laboratorio de salud pública del estado; 605-773-3368, o 1-800-738-2301 dentro de Dakota del Sur)",
+      "why": "Pruebas para pozos de casa: uranio, alfa total, radio, arsénico. Pregunte cuál hacer primero, y por el envío. Las oficinas de Extension del condado también tienen botellas.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR, agencia estatal de agricultura y recursos naturales), Drinking Water Program (programa de agua potable; 605-773-3754)",
+      "why": "Resultados de radio, alfa total y uranio de un sistema de agua que supervisa el estado.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), sistemas de agua en tierras tribales (1-800-227-8917)",
+      "why": "La EPA, no el estado, supervisa la mayoría de los sistemas de agua tribales. Llame primero a la oficina de agua de su tribu, y luego pida el programa de agua potable en la EPA. No encontramos un número para fuera de horario.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "DANR, Water Rights Program (programa de derechos de agua; 605-773-3352)",
+      "why": "El registro de qué tan profundo es su pozo, y la fecha nueva de la audiencia del agua de Dewey-Burdock.",
+      "url": "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrilling.aspx"
+    },
+    {
+      "name": "Servicio Forestal, Sioux Ranger District (605-797-4432)",
+      "why": "Minas viejas de uranio en las Cave Hills del condado de Harding. La oficina está en Camp Crook. De lunes a viernes, de 8 a 4:30, hora de la montaña.",
+      "url": "https://www.fs.usda.gov/r01/custergallatin/offices/sioux-ranger-district"
+    }
+  ],
+  "honest_limits": "Estos metales pueden estar altos en un pozo y bajos en el de al lado, así que solo una prueba de su propio pozo se lo puede decir. Las muestras de las Black Hills son pocas y viejas, algunas de los años 1930. En el estudio de 441 pozos, los pozos eran de casas que entraron a un programa para encontrar quién necesitaba filtros de arsénico, así que no representan a todos los pozos. No encontramos un conteo estatal de pozos de casa por encima de estos límites, ni un conteo o mapa oficial de minas viejas de uranio. El informe del estado de 2025 no nombra los sistemas que pasaron el límite. Cuando el registro de la EPA dice que una infracción está 'returned' (regresó a cumplir), el papeleo está cerrado. No muestra que el agua mejoró. Hay pocos estudios del uranio en personas y no coinciden. No han mostrado un nivel claro donde empieza el daño, y la mayoría miró solo a adultos. La página del estado no dice cómo su laboratorio cuenta el uranio en el alfa total. Esta tarjeta trata del agua potable. No cubre a los trabajadores del uranio, el polvo de las minas ni el gas radón en el aire. Lo de Dewey-Burdock puede cambiar rápido. Lo que decimos se revisó el 28 de diciembre de 2026.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

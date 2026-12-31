@@ -1,0 +1,105 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Tennessee tienen químicos que no se ven, no huelen y no saben a nada. Los principales son los PCB (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "Los PCB vinieron de fábricas viejas y siguen en el lodo de los ríos. El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Los PFAS vienen de fábricas, de algunas espumas contra incendios y de otros usos. Tennessee publica las aguas donde hay que comer menos, o nada. Sus razones son sobre todo los PCB, el mercurio y el clordano, un insecticida viejo. Leímos la lista de agosto de 2026 el 30 de diciembre de 2026.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "El departamento de salud de Nueva York hizo pruebas a 409 adultos con licencia de pesca y 206 refugiados de Birmania en el oeste de Nueva York, de 2010 a 2015. La relación se vio en el grupo con licencias. El estudio midió la sangre, no enfermedades.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Tennessee, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. Tennessee hace su propia lista.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Lo máximo que aconseja el estado de los peces de su lista de precaución, para quien no es niño, no está embarazada ni amamanta",
+      "value": "1",
+      "unit": "comida al mes",
+      "note": "Unas 45 aguas están en esta lista. Los niños, y quienes están embarazadas o amamantan, no deben comer nada de esos peces. Para otros 18 lugares, el estado dice que nadie coma algunos o todos los peces. Es un consejo, no una ley.",
+      "source": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su lago o río antes de comer lo que pescó. La lista del estado tiene dos tipos de consejo. 'Do not eat' (no comer) es para todos. 'Precautionary' (precaución) quiere decir nada para los niños y quienes están embarazadas o amamantan, y máximo una comida al mes para los demás.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    },
+    {
+      "step": "Memphis: el estado dice que nadie coma ningún pescado del lago McKellar, de Cypress Creek ni de la parte baja del río Wolf, el río Loosahatchie y Nonconnah Creek. Del río Mississippi ahí, no coma ningún pescado, salvo silver carp y bighead carp.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    },
+    {
+      "step": "Este de Tennessee: nadie debe comer bagre de los lagos Fort Loudoun, Melton Hill o Watts Bar, ni ningún pescado de East Fork Poplar Creek, Bear Creek, Chattanooga Creek o el río North Fork Holston. Algunas lobinas (bass) de estos lagos también están en la lista.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    },
+    {
+      "step": "Hay más, como Beech Creek en el condado de Wayne y la carpa de Beaver Creek en el condado de Sullivan. Era el consejo del estado en agosto de 2026. También dice que limite las tortugas, los cangrejos de río y los mejillones de cualquier agua de la lista.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "División de Recursos Hídricos del estado, consejos sobre el pescado (615-532-0703)",
+      "why": "Pregunte por el pescado de su lago o río.",
+      "url": "https://www.tn.gov/content/dam/tn/environment/water/watershed-planning/wr_wq_fish-advisories.pdf"
+    },
+    {
+      "name": "Centro de Control de Envenenamientos (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://www.poison.org/"
+    },
+    {
+      "name": "Su departamento de salud local",
+      "why": "Pregunte por los letreros de un lago o río cercano.",
+      "url": "https://www.tn.gov/health/contact.html"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en un tramo de agua. No puede decirle qué hay en el pez que tiene en la mano. En muchos lagos y arroyos pequeños nunca se han analizado los peces, así que si no hay aviso no quiere decir que los revisaron. Esta tarjeta nombra solo algunas de las aguas, y la lista puede cambiar. Es sobre peces que usted pesca, no de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Tennessee card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. The state's list was read by an earlier helper on December 30, 2026. The file would not open again, so no row was checked a second time."
+}

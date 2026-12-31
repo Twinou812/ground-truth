@@ -1,0 +1,93 @@
+{
+  "where_it_comes_from": "Nuestro mapa muestra 18 centros de datos en Florida. Viene de OpenStreetMap, que hacen voluntarios, así que puede faltar alguno o aparecer uno que no funciona. Pueden venir más. Una ley estatal firmada en mayo de 2026 tiene reglas para los muy grandes. Mantiene el poder de las ciudades y los condados para decidir el uso del terreno. También crea un permiso de agua propio para ellos, y busca que su costo de luz no pase a los recibos de los demás.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como causa conocida de cáncer en 2012, sobre todo por estudios de trabajadores muy expuestos, como los mineros. No encontramos ningún estudio de vecinos de centros de datos de Florida.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usarán los centros de datos en Florida, ni el efecto en el agua de un pueblo. No encontramos un número para todo el estado, y los planes siguen cambiando.",
+      "certainty": "unknown",
+      "who_studied": "La ley estatal de 2026 ordena un estudio de los efectos de los centros de datos grandes en el terreno, el agua, la luz y la salud. Todavía no ha salido. Mientras tanto, pregunte a su ciudad o a su distrito de manejo del agua.",
+      "sources": [
+        "https://www.flsenate.gov/Committees/BillSummaries/2026/html/484"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de estudios de Estados Unidos de la Universidad de Columbia, de junio de 2026, encontró resultados que no coinciden y dijo que el aumento de la demanda no era la causa principal de las alzas recientes. No encontramos ningún estudio de centros de datos y recibos de las casas en Florida.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Aviso de una reunión pública",
+      "value": "razonable",
+      "unit": "",
+      "note": "Ley estatal de reuniones abiertas. Pide un aviso razonable y no da un número de horas. No es un límite de salud.",
+      "source": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0286/Sections/0286.011.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones de su ciudad o condado, y a las de planeación y zonificación. Ahí se decide el uso del terreno. La ley estatal dice que son abiertas al público y que deben avisarse con tiempo razonable. Pida la agenda.",
+      "cost": "gratis",
+      "source": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0286/Sections/0286.011.html"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su ciudad o condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0286/Sections/0286.011.html"
+    },
+    {
+      "step": "Pida los papeles. La ley estatal deja que cualquiera vea y copie los registros públicos. Una oficina debe contestar pronto y de buena fe, pero la ley que leímos no fija un número de días. Si dice que un registro está cerrado, pida la razón por escrito. Las copias pueden costar.",
+      "cost": "preguntar es gratis; las copias pueden costar",
+      "source": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0119/Sections/0119.07.html"
+    },
+    {
+      "step": "¿Le preocupa el agua? Pregunte en la oficina de agua de la ciudad si el proyecto usará agua de la ciudad, y cuánta en un día de calor. Pregunte a su distrito de manejo del agua si el proyecto pidió un permiso de agua. Si su pozo baja o cambia, anote la fecha, tome una foto y llame al estado: 850-245-2118.",
+      "cost": "gratis",
+      "source": "https://www.flsenate.gov/Committees/BillSummaries/2026/html/484"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? Llame a la comisión estatal de servicios públicos, PSC, y pregunte cómo opinar sobre las tarifas de los que usan muchísima luz: 1-800-342-3552. Por humo, polvo o un olor fuerte, llame a la oficina estatal del aire: 850-717-9000.",
+      "cost": "gratis",
+      "source": "https://www.floridapsc.com/contact-information"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de planificación de su ciudad o condado",
+      "why": "Zonificación, reuniones y qué se planea cerca de usted.",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0286/Sections/0286.011.html"
+    },
+    {
+      "name": "Comisión estatal de servicios públicos, PSC, ayuda al consumidor (1-800-342-3552)",
+      "why": "Si una compañía privada de luz, gas o agua no sigue las reglas. La luz de una ciudad o cooperativa tiene su propia junta.",
+      "url": "https://www.floridapsc.com/contact-information"
+    },
+    {
+      "name": "Agencia ambiental del estado, DEP (850-245-2118)",
+      "why": "Reporte agua sucia, aire malo o un olor fuerte. Su página tiene la oficina de su zona.",
+      "url": "https://floridadep.gov/comm/comm/content/districts"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA de la compañía Anthropic. Compañías como Anthropic usan centros de datos. Ground Truth no toma partido a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 18 mapped data centers: OpenStreetMap. SB 484 of 2026: Senate summary read; the full law was not. Meeting and record laws: 2026 statutes read."
+}

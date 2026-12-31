@@ -1,0 +1,93 @@
+{
+  "where_it_comes_from": "Our map file shows 15 data centers in South Carolina. It comes from OpenStreetMap, which volunteers build, so it can miss some or show one that isn't running. More are coming. In September 2026 the state gave an air permit to one being built in Spartanburg. Some counties have put new ones on hold while they write rules. FOX Carolina reported in December 2026 that these include Anderson, Greenwood, Spartanburg and parts of Laurens. Each hold has its own end date and exceptions, so ask your county.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of South Carolina data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers will use in South Carolina, or the effect on any one town's supply, because we found no statewide number and plans are still changing.",
+      "certainty": "unknown",
+      "who_studied": "State law makes anyone who takes more than 3 million gallons in any month from a river or lake report it to the state. A data center that buys city water doesn't show up there. Ask the city.",
+      "sources": [
+        "https://www.scstatehouse.gov/code/t49c004.php"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in South Carolina.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "River or lake water use that must be reported to the state",
+      "value": "3,000,000",
+      "unit": "gallons in any month",
+      "note": "The rule covers anyone who takes more than this in a month. It is not a health limit.",
+      "source": "https://www.scstatehouse.gov/code/t49c004.php"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city or county meetings, and the planning and zoning ones. Land use is decided there. State law says the agenda must be posted at least 24 hours before a meeting.",
+      "cost": "free",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "Ask the developer and your city or county, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "Ask for the papers. State law lets people see public records of a state, city or county office. Ask in writing. The office must tell you its decision within 10 business days, or 20 if the record is more than two years old. Some records can stay closed.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "Worried about water? Ask the city water office if the project will use city water, and how much on a hot day. If your well drops or changes, write down the date, take a photo, and call the state's environment office for your area.",
+      "cost": "free",
+      "source": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "step": "Power costs worry you? Call the state consumer office, ORS, and ask how to comment when rates are set: 1-800-922-1531. For smoke, dust or a strong smell, call the state environment department: 803-898-3432.",
+      "cost": "free",
+      "source": "https://ors.sc.gov/consumers/electric-natural-gas"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city or county planning office",
+      "why": "Zoning, meetings and what is planned near you.",
+      "url": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "name": "State consumer office for power and gas, ORS (1-800-922-1531)",
+      "why": "If a private power, gas or water company won't follow the rules. It doesn't cover city systems.",
+      "url": "https://ors.sc.gov/consumers/electric-natural-gas"
+    },
+    {
+      "name": "State environment department (SCDES), local offices",
+      "why": "Report dirty water, bad air, a smell or a fish kill. The page has the phone number for your county's office.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. Companies like Anthropic use data centers. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 15 mapped data centers: OpenStreetMap. Valara permit: https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center . Holds: https://www.foxcarolina.com/2026/12/30/data-centers-were-flashpoint-upstate-2026-heres-where-things-stand/ . Greenville and Pickens counties were still voting. S.C. Code 30-4-30, 30-4-80 and 49-4 read."
+}

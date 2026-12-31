@@ -1,0 +1,147 @@
+{
+  "id": "uranium",
+  "name": "Uranium",
+  "category": "well",
+  "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water.",
+  "where_it_comes_from": "Uranium in Nevada well water comes mostly from natural rock and soil. In a 2022 study of 174 Nevada homes with wells, about 8 in 100 were over a guideline for uranium. Around Fallon, the U.S. Geological Survey tested 100 wells in the Lahontan Valley. Of the 63 deeper than 50 feet, 11 had more radioactivity than the federal drinking water standards allow. Near Yerington, the closed Anaconda copper mine added uranium to groundwater, and some is also natural there. City water has much less. In 2025 the Las Vegas Valley Water District averaged under 4 ppb, and the highest in the Reno area was 4.3. On the state's list for the third quarter of 2026, one small group of homes in Washoe County was over the limit, at about 65 ppb.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. That state health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium, starting at about a third of the federal limit. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk. Two 2026 studies followed California teachers. In one, of about 56,000 women, more uranium in tap water went with slightly more ovarian cancer, but the link was weak and could be chance. In the other, of 53,100 women, it did not go with cancer of the uterus.",
+      "sources": [
+        "PMID:39983494",
+        "PMID:42564971",
+        "PMID:42485040",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in uranium for years, and babies fed formula mixed with that water. People with kidney disease should ask their doctor what level is fine for them. Homes with deeper wells around Fallon, and homes with wells near the Anaconda mine at Yerington, have more reason to test. No one tests a home well unless the owner does. City water has to be tested, but check the violations in your report.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003. Nevada uses the same limit.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer and kidney harm as the reasons for its uranium rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use 30 ppb as a yardstick. Some labs report micrograms per liter (µg/L). That is the same as ppb.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is your well, or your water system, over 30 ppb? Use bottled water or treated water for drinking, cooking, baby formula and ice. This goes for everyone in the home, not only children. If you are just under 30, bottled water for babies is the careful choice.",
+      "cost": "cost of bottled water",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Don't boil water to get rid of uranium. Boiling makes it stronger.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Bathing and showering in water with uranium is usually not a health concern, Connecticut's health department says. Uranium gets into the body mostly by swallowing.",
+      "cost": "free",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    },
+    {
+      "step": "Test your well for uranium by name, at a lab certified by Nevada. The usual yearly tests for germs and nitrate don't show it. Ask for arsenic too. In southern Nevada, ask the health district about a free test, and if it includes uranium: 702-759-1000.",
+      "cost": "varies, ask the lab",
+      "source": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "step": "On a well near the Anaconda mine at Yerington? Call the state at 775-687-4670. Ask if your well is in the polluted area, and what help there is today. Some homes got free bottled water, but in 2019 the state said that would likely end for homes outside that area. Over 30 ppb? Don't wait. Use bottled water now.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/uploads/land-aml-anaconda-docs/20190917_Bottled_Water_Program_FS.pdf"
+    },
+    {
+      "step": "A reverse osmosis unit at the kitchen sink can take out up to about 90 percent of uranium if it is kept up. A very high well could still be over the limit, so test the treated water before you drink it, then every year. Buy an NSF-certified unit, and ask the seller for proof that it reduces uranium.",
+      "cost": "varies",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Help reading a well test, and uranium results for your water system.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "NDEP main office, Carson City (775-687-4670)",
+      "why": "Wells near the Anaconda mine at Yerington. Ask for the Anaconda mine project.",
+      "url": "https://ndep.nv.gov/land/abandoned-mine-lands/anaconda-home/anaconda-whats-new"
+    },
+    {
+      "name": "Southern Nevada Health District, well water tests (702-759-1000)",
+      "why": "Ask about a free test for home wells in southern Nevada, and if it includes uranium.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "Ask for uranium by name, the price, and which unit the report uses. The list is a picture, so call the state if you can't read it.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "EPA, not the state, oversees public water systems on tribal lands. Call your tribe's water office first. This page lists EPA's contacts.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Uranium can be high in one well and low in the next, so only a test of your own well tells you. The 174 homes volunteered, so they don't stand for every well in Nevada. The Lahontan Valley tests were reported in 2011 and measured radioactivity, which can come from more than uranium. The state's list prints the 65 with the wrong unit, and we read it as ppb because EPA's records for that system do. In EPA's records most of those violations are marked 'returned', but the state still lists it. That word closes the paperwork. It doesn't show the water got better. Studies in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover uranium workers, nuclear tests, mine dust, or radon gas in the air.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || URANIUM. Complete card (not in the base set). Health statements, bathing, boiling and treatment steps: word for word from the second-read California card; the 30 ppb line replaces California's own limit. 2022 STUDY: PMID 36029812: 'federal, state, or health-based guidelines were exceeded for 8 % of the households for uranium'; the abstract doesn't say which number was used. LAHONTAN: University of Nevada Extension FS-11-39, 2011 (https://extension.unr.edu/small-business-education/pub.aspx?PubID=2989), quoted by the source helper: 'Eleven of 63 wells deeper than 50 feet had radioactivity that exceeded the federal standards'. YERINGTON: state sheet, September 17, 2019 (uranium also natural in that part of Mason Valley), and a 2019 news story; pages read by the source helper, not reopened. Bottled water was paid for by the mine's owner (news, 2019). HUMAN CHECK 775-687-4670: is bottled water still offered, and to whom? STATE LIST: Rosemount Water Co, 54 people, printed '65' under a mg/L heading; EPA rows for 2022 and 2023 are 31 to 64 ug/L. Not named because it is under 500 people. HUMAN CHECK 775-687-9521: is it 65 ppb? LAS VEGAS: averages 3.5 to 3.8, highest 4.1. RENO: 'Combined Uranium 4.3 ND 4.3 2025'. Churchill County 2002 range up to 290 ug/L left out: one home, old, before the city's plant. 'Nevada uses the same limit': from the state list's heading. Bottled water for babies just under 30 is ours. || SECOND READER, Dec 27, 2026: the 2019 state sheet says the free bottled water 'will most likely be phased out' for homes outside the mine's plume, and that wells there can still have high natural uranium. The card left that out. Step 1 now also covers people on a system over the limit. Lahontan Valley numbers and the state list reopened and agree. Health text checked word for word against the California card."
+}

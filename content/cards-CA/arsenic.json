@@ -1,0 +1,106 @@
+{
+  "where_it_comes_from": "In California, most arsenic in groundwater is natural. It dissolves out of rock and soil. It is a known problem in the San Joaquin Valley, the Mojave Desert and the Coachella Valley. The U.S. Geological Survey (USGS) tested home wells in these places. It estimates that about 27 percent of the groundwater homes use in the Coachella Valley is over the legal limit (37 wells, 2020). In Kern County's valley area it is about 14 percent (33 wells, 2022), and around Stockton about 9 percent (46 areas, 2019). In the Mojave River area, in 2018, it also found arsenic over the limit.",
+  "most_at_risk": "People who drink untreated water from a private well, or from a very small shared system, for many years in areas with high arsenic. That includes mobile home parks with their own well, as in the Eastern Coachella Valley. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it. City water has to be tested. Still, the state says 55 public water systems went over the arsenic limit in 2025, so check the violations in your report.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0. The violations in this app follow this limit.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "California legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "The same as EPA's, in effect in California since November 2008.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "California health goal",
+      "value": "0.004",
+      "unit": "ppb",
+      "note": "Not a legal limit, and no one is fined for missing it. It is the level the state's scientists link with a very small cancer risk. The legal limit is 2,500 times higher, partly because lower levels are hard and costly to reach.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic gets through skin. Watch that small children don't swallow it.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it, starting now. Over 500 ppb, don't bathe or clean with it either, and call your county's environmental health office.",
+      "cost": "cost of bottled water",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Live in a mobile home park or a group of homes with its own well? Ask the owner for the newest arsenic result. For 5 to 14 homes, your county's environmental health office oversees the water, so ask there too.",
+      "cost": "free",
+      "source": "https://www.law.cornell.edu/regulations/california/22-CCR-64211"
+    },
+    {
+      "step": "Renting a home on a well that serves up to four homes? Where a free, state-backed test program has room, the owner must use it and share the results within 10 days. They can't charge you or raise your rent for it. Ask at 916-445-5615.",
+      "cost": "free",
+      "source": "https://oag.ca.gov/system/files/attachments/press-docs/AB%202454%20Enforcement%20Advisory%203-12-26%20final.pdf"
+    },
+    {
+      "step": "Ask for a free test that includes arsenic. Around Modesto, Turlock, Merced, Madera, Stockton and Yolo County, call 209-750-3867. On the Central Coast, call 1-844-613-5152. Say the word arsenic, because many free programs test only for nitrate.",
+      "cost": "free",
+      "source": "https://valleywaterc.org/"
+    },
+    {
+      "step": "Anywhere else, pay for a lab test if your well has never had one. The state lists arsenic at about $50 to $70. Levels can change with the seasons, so if it's close to 10, test again at another time of year.",
+      "cost": "about $50-$70",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "To treat one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). If yours is higher, stay on bottled water and ask for help. Softeners and plain carbon filters don't take it out. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Valley Water Collaborative (209-750-3867)",
+      "why": "Free well tests that include arsenic, from Merced and Madera north to Yolo County. If your home is lower-income or in a lower-income community, ask for help with arsenic too.",
+      "url": "https://valleywaterc.org/"
+    },
+    {
+      "name": "Self-Help Enterprises (well tests 559-802-1285; bottled water 559-802-1284)",
+      "why": "Lower-income homes on wells in Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus and Tulare counties. Tests are free if your income qualifies. For free bottled water, you need a test from the last year. Leave a message with your name and number.",
+      "url": "https://communitywatercenter.org/sjv-safe-water-resources"
+    },
+    {
+      "name": "Pueblo Unido Community Development Corporation (760-777-7550)",
+      "why": "Eastern Coachella Valley: ask about water filters for homes and mobile home parks with arsenic in the well.",
+      "url": "https://pucdc.org/"
+    },
+    {
+      "name": "Central Coast free well testing (1-844-613-5152)",
+      "why": "Free tests for home wells in Monterey, Santa Cruz, San Benito, San Luis Obispo and Santa Barbara counties and southern Santa Clara County.",
+      "url": "https://sites.google.com/view/ccgroundwater"
+    },
+    {
+      "name": "State Water Board, SAFER program (916-445-5615)",
+      "why": "No safe water at home today? Ask for help here. It may not answer at night or on weekends. Also ask about free well tests where you live, and what renters can ask for. Tribal homes can call too.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Map of state-accredited labs",
+      "why": "Find a lab near you. Ask for arsenic by name, ask the price, and ask if it tests water from home wells.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock layer it draws from. The USGS numbers are estimates for a whole area from a small number of wells, so they show risk, not your water. The state's map of risky areas is a reason to test, not a test. Only a test of your own well tells you. Systems on tribal land answer to EPA, not the state, so they aren't on the state's list of failing systems. In the Mojave, we found no free arsenic test for home wells.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) SAFER line 916-445-5615 and SAFER@waterboards.ca.gov: State Water Board rental well page (updated June 30, 2026) and its list of help for home wells (updated March 25, 2026). (b) Test advice and prices: State Water Board well owner guide, June 2025 (https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf): once a year for total coliform, nitrate and electrical conductivity; coliform $30 to $70, nitrate $25 to $60, arsenic $50 to $70, fluoride $50 to $70; 'please contact your local environmental health agency'. (c) Self-Help Enterprises 559-802-1285 (tests), 559-802-1284 (bottled water, needs a test from the last year), 559-802-1685 (dry wells): Community Water Center page and the state list. The nine counties are on the state list. (d) Labs: https://www.waterboards.ca.gov/drinking_water/certlic/labs/ links the ELAP map; it doesn't say if home-well owners can use the labs. (e) Central Coast free tests: https://sites.google.com/view/ccgroundwater and its FAQ, 1-844-613-5152; the site names no operator and no end date. HUMAN CHECK. (f) Valley Water Collaborative, own site: nitrate, arsenic, uranium, chromium, 1,2,3-TCP, DBCP, EDB; help for arsenic and uranium only for low-income homes or disadvantaged communities. (g) Kaweah: state list says 'Expanded Constituent Well Sampling' for the Kaweah Basin (north Tulare County), 559-325-4463; its own site gave no text. (h) Rental wells: see nitrate.json notes. || ARSENIC. BOIL: Minnesota health department ('boiling the water will only concentrate the arsenic'); washing dishes and clothes, brushing teeth and bathing fine. BATHING 500 and LEVELS: Washington State health department page: 'okay to bathe and clean with water unless it contains more than 500 ppb'; 10 to 50 'We recommend you not drink water containing these levels or use it for food preparation over the long term'; above 50 stop at once. That page is step 2's source; step 1 rests on the Minnesota page. California's own fact sheet has no advice for well owners. The formula word, and 'switch today' for babies and pregnant people over 10, are ours (stricter than any page read; another state's sheet says 35 ppb for children). 'Watch small children' is ours. LIMITS: state table, updated September 2025: California limit 10 (November 28, 2008), goal 0.004 (2004). 10 divided by 0.004 is 2,500. 'Partly because lower levels are hard and costly to reach' is our plain reading of how limits are set in California (cost and feasibility); HUMAN CHECK. 'Very small cancer risk' follows the state's meaning of a public health goal; the page itself wasn't quoted. USGS: Coachella https://pubs.usgs.gov/publication/ofr20221122/full (37 wells, January to July 2020, 27% over the limit; high and moderate values in the Desert Hot Springs and Mission Creek subbasins and the SOUTHERN Indio subbasin, so the west and north of the valley too, not only the east); Kern https://pubs.usgs.gov/publication/sir20265012/full (33 sites, 2022, 14%); Stockton area https://pubs.usgs.gov/fs/2021/3040/fs20213040.pdf (46 cells, 2019, 9%); Mojave https://www.usgs.gov/publications/status-and-understanding-groundwater-quality-mojave-basin-domestic-supply-aquifer (48 domestic wells, January to May 2018; arsenic high in both parts; no separate percent on that page). STATE 2025 REPORT: 'In 2025, 55 public water systems incurred 179 arsenic MCL violations' (https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/acr-2025_final.pdf). OASIS MOBILE HOME PARK (Thermal, Torres Martinez land): EPA page updated November 6, 2026: EPA 'intends to lift the Order's bottled water requirement shortly'; last state-paid delivery mid October 2026. No page says a final decision came. Not named on the card. HUMAN CHECK before launch. PUEBLO UNIDO: 760-777-7550 on its own site; it speaks of filters for well water with natural arsenic, but gives no program terms. The state list still says 'launching in 2022'. HUMAN CHECK. TESTS: arsenic $50 to $70 in the state guide, June 2025. Season change: Washington page (late summer and early spring). NSF 50 ppb and 'pentavalent' are from the base card. Softeners and carbon: Minnesota page. PHONES NOBODY HAS CALLED: 209-750-3867, 559-802-1285, 559-802-1284, 760-777-7550, 1-844-613-5152, 916-445-5615. SECOND READER'S LOG (what changed after these notes were written): ../CHECK-CA-CARDS-1.md."
+}

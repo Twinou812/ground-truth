@@ -1,0 +1,92 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (lead, PCBs and mercury)",
+  "category": "water",
+  "what_it_is": "Some fish in Washington waters hold chemicals you can't see, smell or taste. The main ones are mercury (a metal that builds up in the meat) and PCBs (old factory chemicals that build up in fat). One newer state sheet, for Elton Pond near Selah, is about PFOS, a forever chemical.",
+  "where_it_comes_from": "PCBs came from old factories and equipment, and were banned in 1977. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. The state's fact sheets run from 2007 to May 2026. We read them on December 30, 2026. The state's newer table of advice for each water isn't copied here, because its host's terms don't allow it.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "People who eat more fish they catch in the Great Lakes area likely have more PCBs, mercury and lead in their blood.",
+      "certainty": "moderate",
+      "who_studied": "New York's health department tested 409 adults with fishing licences and 206 Burmese refugees in western New York from 2010 to 2015. The link was seen in the group with licences. The study measured blood, not illness.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children, and anyone who is pregnant, nursing or could get pregnant. The state has stricter advice for them. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Most the state advises of largemouth or smallmouth bass, for children and for people who are or could get pregnant or are nursing",
+      "value": "2",
+      "unit": "meals a month",
+      "note": "For every lake and river in Washington, because of mercury. The state says this group should not eat northern pikeminnow at all. This is advice, not a law.",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/mercury-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your water on the state's page before you eat the catch. It has advice for each lake and river. This report shows only the waters where the state's fact sheets tell everyone not to eat some kind of fish.",
+      "cost": "free",
+      "source": "https://doh.wa.gov/DataandStatisticalReports/WashingtonTrackingNetworkWTN/FishAdvisories/Dashboard"
+    },
+    {
+      "step": "No one should eat any fish from the Spokane River between Upriver Dam and the Idaho line. No one should eat fish that live year round in the Lower Duwamish River, or its shellfish or crab. Salmon there is the exception.",
+      "cost": "free",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "step": "No one should eat northern pikeminnow from Lake Washington, Lake Ozette, Lake Roosevelt, the Pend Oreille River, or the Columbia River from Ruckel Creek to Vantage. No one should eat mountain whitefish from the Wenatchee River, or carp from Lake Washington.",
+      "cost": "free",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "step": "Crab or spot prawns from Puget Sound? Take out the crab's insides and the prawn's head before you cook. The state says those parts hold more pollution, and are safe in only a few areas and small amounts.",
+      "cost": "free",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/crab-advice"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat, so don't count on it for lead either.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State fish line (877-485-7316)",
+      "why": "Ask about a fish or a water that isn't on the list.",
+      "url": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. We haven't checked the state's full table, so a water that isn't named here may still have advice. Many small lakes and streams have never had their fish tested. Where a river is a border, the other state may have its own advice. Some of these sheets are more than ten years old, but the state still has them up. It is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. State fact sheets 334-164, 334-139, 333-084, 334-263, 334-131, 334-410, 334-338, 334-305, 334-306, 334-373 and 334613, read as PDFs."
+}

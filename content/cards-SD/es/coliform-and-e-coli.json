@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundaciones o agua de la superficie que se filtra por una tapa agrietada, un revestimiento (casing) dañado o un mal sello. Las inundaciones y las reparaciones del pozo son momentos comunes para esto. En 1994, un año después de una gran inundación, un estudio federal analizó 583 pozos de casa de Dakota del Sur. Encontró coliformes en 40 de cada 100, y E. coli en unos 8. El agua del pueblo se trata, pero los gérmenes todavía pueden entrar cuando se rompe una tubería o baja la presión. El estado cuenta cuatro sistemas públicos de agua por encima del límite de E. coli en 2025.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Dakota del Sur.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "El estado llama insegura a una muestra con coliformes, y dice que hierva el agua antes de tomarla hasta que una prueba nueva salga bien. Para un bebé es mejor el agua embotellada.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Después de la prueba del estado a un pozo nuevo, el dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Pregunte de qué tipo es, porque el paso equivocado le puede hacer daño. Llame a su sistema de agua (el número está en su recibo), y luego al estado al 605-773-3754, entre semana de 8 a 5, hora del centro. En un sistema tribal, llame a su tribu y luego a la EPA: 1-800-227-8917. No encontramos una lista estatal de avisos, y esta aplicación no puede mostrar avisos al momento.",
+      "cost": "gratis",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/publicnotification.aspx"
+    },
+    {
+      "step": "¿'Hervir el agua' (boil water)? Déjela hervir a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura, en lo más alto de las Black Hills. Úsela para tomar, cocinar, hacer hielo, cepillarse los dientes y lavar alimentos, aunque tenga filtro. Para un bebé, lo mejor es fórmula lista para tomar. Si no tiene, use agua embotellada, o hervida si no hay otra. A los niños pequeños, báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato, el arsénico y el uranio, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si tiene pozo, analice los coliformes cada año, y después de lluvia fuerte, deshielo, una inundación, una reparación o un cambio de color, sabor u olor. Pida una botella limpia al laboratorio del estado: 605-773-3368. No la enjuague, mantenga fría la muestra y mándela de inmediato. Pregunte en cuánto tiempo debe llegar.",
+      "cost": "$20 por coliformes, $22 por E. coli (septiembre de 2026)",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua por 1 minuto (3 a más de 6,500 pies). No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato, el arsénico y el uranio están bajos. Hervir hace más fuertes los tres.",
+      "cost": "varía",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa agrietada o un sistema séptico cercano. Pida a un perforador de pozos o a un contratista de bombas que desinfecte el pozo. Primero hay que cortar la electricidad, y nadie debe usar el agua hasta sacar todo el cloro, lejos del tanque séptico. Vuelva a analizar antes de tomarla.",
+      "cost": "varía",
+      "source": "https://extension.sdstate.edu/restoring-and-sampling-private-wells-south-dakota"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Si las partes eléctricas estuvieron bajo el agua, llame a un profesional. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan el combustible o los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR, agencia estatal de agricultura y recursos naturales), Drinking Water Program (programa de agua potable; 605-773-3754)",
+      "why": "Pregunte por un aviso en un sistema de agua que supervisa el estado, o cómo entender una prueba de pozo. Entre semana, de 8 a 5, hora del centro.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), sistemas de agua en tierras tribales (1-800-227-8917)",
+      "why": "La EPA, no el estado, supervisa la mayoría de los sistemas de agua tribales. Llame primero a la oficina de agua de su tribu, y luego pida el programa de agua potable en la EPA. No encontramos un número para fuera de horario.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "South Dakota Public Health Laboratory (laboratorio de salud pública del estado; 605-773-3368, o 1-800-738-2301 dentro de Dakota del Sur)",
+      "why": "Botellas y pruebas de gérmenes para pozos de casa. Las oficinas de Extension del condado también tienen botellas.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    },
+    {
+      "name": "DANR, Water Rights Program (programa de derechos de agua; 605-773-3352)",
+      "why": "Encuentre un perforador de pozos con licencia, o el registro de cómo se hizo su pozo.",
+      "url": "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrilling.aspx"
+    },
+    {
+      "name": "SDSU Extension (extensión de la universidad estatal), pasos para limpiar un pozo (605-688-4792)",
+      "why": "En inglés. Cómo enjuagar, desinfectar y analizar un pozo inundado. Use cloro simple, sin aroma, y nunca con amoníaco.",
+      "url": "https://extension.sdstate.edu/restoring-and-sampling-private-wells-south-dakota"
+    },
+    {
+      "name": "Derrames y fugas, línea del estado (605-773-3296 entre semana; 605-773-3231 noches y fines de semana)",
+      "why": "Si combustible, estiércol o aguas negras pueden estar llegando al agua potable. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://danr.sd.gov/Agriculture/Inspection/Spills/default.aspx"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una prueba limpia no quiere decir que el pozo siga limpio. Una prueba común de E. coli no le dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo hace. Los números de pozos de casa son de 1994. No encontramos un conteo más nuevo. No encontramos una lista pública de avisos vigentes de hervir o de no tomar el agua, ni del estado ni de ninguna tribu. Si esta aplicación no muestra un aviso, eso no quiere decir que no haya ninguno. Cuando el registro de la EPA dice que una infracción está 'returned' (regresó a cumplir), el papeleo está cerrado. No muestra que el agua mejoró.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

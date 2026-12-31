@@ -1,0 +1,397 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      900,
+      961
+    ]
+  ],
+  "water_lookup": "https://sdwis.waterboards.ca.gov/PDWW/",
+  "water_office": {
+    "phone": "9164495577",
+    "en": "California's Division of Drinking Water",
+    "es": "a la División de Agua Potable de California"
+  },
+  "links": {
+    "radon": "https://www.cdph.ca.gov/ceh/drsem/emb/radon/radon/",
+    "pfas": "https://www.waterboards.ca.gov/pfas/drinking_water.html"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "zips": ["95554"],
+      "en": "Is 95554 your ZIP code in the village of Myers Flat? The Census map puts the village in 95553. It has its own water system, Myers Flat Mutual Water System. Look up 95553 to see its record.",
+      "es": "¿Es el 95554 su código postal en el pueblo de Myers Flat? El mapa del Censo pone el pueblo en el 95553. Tiene su propio sistema de agua, Myers Flat Mutual Water System. Busque el 95553 para ver su historial."
+    },
+    {
+      "section": "water",
+      "en": "California has its own limits for some chemicals, like 1,2,3-TCP and chromium-6, that EPA doesn't have. EPA's list, which the violations here come from, often doesn't show when a system breaks them. The state's own list of Failing systems does, and the ones on it that serve homes are named here. Water systems run by tribes answer to EPA, not the state, so they aren't on that list.",
+      "es": "California tiene sus propios límites para algunas sustancias, como el 1,2,3-TCP y el cromo 6, que la EPA no tiene. La lista de la EPA, de donde salen las violaciones de este informe, muchas veces no muestra cuando un sistema los incumple. La lista estatal de sistemas que fallan (Failing) sí, y aquí se nombran los que dan agua a casas. Los sistemas de agua de las tribus responden a la EPA, no al estado, así que no están en esa lista.",
+      "url": "https://data.ca.gov/dataset/safer-failing-and-at-risk-drinking-water-systems",
+      "link": {
+        "en": "See the state's Failing list",
+        "es": "Ver la lista de sistemas que fallan"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "92274",
+        "92254",
+        "92236"
+      ],
+      "heading": {
+        "en": "Water advice for mobile home parks near Thermal, Mecca and Oasis",
+        "es": "Consejo sobre el agua para parques de casas móviles cerca de Thermal, Mecca y Oasis"
+      },
+      "about": [
+        "090605129"
+      ],
+      "en": "Do you live in a mobile home park near Thermal, Mecca or Oasis? Some parks on Torres Martinez tribal land had too much arsenic in their water, and EPA ordered them to give out safe water. Some of those orders have ended, and in December 2026 EPA said it plans to end the bottled water at Oasis park soon. Ask your park for its newest arsenic test. If it's over 10 ppb, use bottled water to drink and cook. Don't boil the water: that makes arsenic stronger.",
+      "es": "¿Vive en un parque de casas móviles cerca de Thermal, Mecca u Oasis? Algunos parques en tierra de la tribu Torres Martinez tenían demasiado arsénico en el agua, y la EPA les ordenó dar agua segura. Algunas de esas órdenes ya terminaron, y en diciembre de 2026 la EPA dijo que piensa terminar pronto la entrega de agua embotellada en el parque Oasis. Pida a su parque el análisis de arsénico más nuevo. Si pasa de 10 ppb (partes por mil millones), use agua embotellada para tomar y cocinar. No hierva el agua: así el arsénico se concentra más.",
+      "url": "https://epa.gov/pacific-southwest-media-center/oasis-mobile-home-park",
+      "link": {
+        "en": "Read EPA's page on Oasis park",
+        "es": "Leer la página de la EPA sobre el parque Oasis"
+      }
+    },
+    {
+      "section": "well",
+      "en": "Home on a private well? Some parts of California have free well tests, and free water if the well is bad. Ask the state at 916-445-5615 if there's a program where you live. If you rent inside one of those areas, your landlord must use the free test and share the results, and can't charge you for it.",
+      "es": "¿Su casa usa un pozo privado? En algunas partes de California hay análisis de pozos gratis, y agua gratis si el pozo sale mal. Pregunte al estado, al 916-445-5615, si hay un programa donde vive. Si usted renta dentro de una de esas zonas, el dueño debe usar el análisis gratis y darle los resultados, y no puede cobrarle por eso.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Fresno",
+        "Kern",
+        "Kings",
+        "Madera",
+        "Merced",
+        "San Joaquin",
+        "Stanislaus",
+        "Tulare",
+        "Mariposa"
+      ],
+      "en": "In much of the San Joaquin Valley you can get a free nitrate test for a home well, and free drinking water if it's over the limit. For lower-income homes, Self-Help Enterprises tests wells at 559-802-1285 and brings bottled water at 559-802-1284. Many free tests look for nitrate only. Ask if they also test for arsenic, uranium and 1,2,3-TCP.",
+      "es": "En gran parte del valle de San Joaquín puede pedir un análisis gratis de nitrato para el pozo de su casa, y agua gratis para tomar si pasa del límite. Para hogares de bajos ingresos, Self-Help Enterprises analiza pozos en el 559-802-1285 y lleva agua embotellada en el 559-802-1284. Muchos análisis gratis solo buscan nitrato. Pregunte si también buscan arsénico, uranio y 1,2,3-TCP.",
+      "url": "https://communitywatercenter.org/sjv-safe-water-resources",
+      "action": {
+        "en": "If you use a home well, ask for a free test: 559-802-1285. If the water is bad, ask for free bottled water: 559-802-1284. It's for lower-income homes, so ask if you qualify.",
+        "es": "Si usa el pozo de su casa, pida un análisis gratis: 559-802-1285. Si el agua sale mal, pida agua embotellada gratis: 559-802-1284. Es para hogares de bajos ingresos, así que pregunte si califica.",
+        "priority": 3
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Monterey",
+        "San Benito",
+        "Santa Cruz"
+      ],
+      "en": "On the Central Coast, homes on a well can ask Community Water Center if they qualify for a free well test. Lower-income homes can also ask about free bottled water: 831-288-0450.",
+      "es": "En la Costa Central, los hogares que usan un pozo pueden preguntar a Community Water Center si califican para un análisis gratis. Los hogares de bajos ingresos también pueden preguntar por agua embotellada gratis: 831-288-0450.",
+      "url": "https://www.communitywatercenter.org/cc-safe-water-resources"
+    },
+    {
+      "section": "nearby",
+      "en": "This report counts open cases from the state water board, but not the state's other list, EnviroStor, for toxic waste cleanups. The two overlap. You can look up both by address. On both maps, a crossed-out dot is a closed case.",
+      "es": "Este informe cuenta los casos abiertos de la junta estatal del agua, pero no la otra lista del estado, EnviroStor, de limpiezas de desechos tóxicos. Las dos se repiten en parte. Puede buscar en ambas por dirección. En los dos mapas, un punto tachado es un caso cerrado.",
+      "url": "https://www.envirostor.dtsc.ca.gov/public/",
+      "link": {
+        "en": "Open EnviroStor",
+        "es": "Abrir EnviroStor"
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "For an oil or gas well that leaks, smells or looks dangerous, get away, don't light anything, and call 911. The state's list may miss old wells, and a dot on a map doesn't mean a leak.",
+      "es": "Si un pozo de petróleo o gas tiene fugas, huele mal o parece peligroso, aléjese, no encienda nada y llame al 911. A la lista del estado le pueden faltar pozos viejos, y un punto en un mapa no quiere decir que haya una fuga.",
+      "url": "https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx"
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "90023",
+        "90058",
+        "90040",
+        "90255",
+        "90270",
+        "90201",
+        "90022",
+        "90063"
+      ],
+      "en": "The Exide battery plant in Vernon dropped lead dust on homes for decades. The state tests and cleans yards within 1.7 miles of it for free. By March 2026 it had cleaned 6,118 homes. It expected about 3,100 more homes with too much lead to be left after December 2026. University tests found lead left in many cleaned yards, so you can ask for a new test. Call 844-225-3887. A renter or an owner can sign.",
+      "es": "La planta de baterías Exide, en Vernon, soltó polvo de plomo sobre las casas por décadas. El estado analiza y limpia gratis los patios a 1.7 millas o menos de ella. Para marzo de 2026 había limpiado 6,118 casas. Calculaba que después de diciembre de 2026 quedarían unas 3,100 casas más con demasiado plomo. Análisis de una universidad encontraron plomo en muchos patios ya limpiados, así que puede pedir otro análisis. Llame al 844-225-3887. Puede firmar el inquilino o el dueño.",
+      "url": "https://dtsc.ca.gov/exide-office-hours",
+      "action": {
+        "en": "Ask the state to test your yard for lead, for free, if you live near the old Exide plant in Vernon: 844-225-3887.",
+        "es": "Si vive cerca de la vieja planta Exide en Vernon, pida al estado que analice gratis el plomo de su patio: 844-225-3887.",
+        "priority": 2
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "91001",
+        "91103",
+        "91104",
+        "91107",
+        "91024"
+      ],
+      "en": "After the January 2025 Eaton fire, the county tested soil around homes that still stood. In 10 of the 23 areas it tested, the average lead was over the state's level for homes. People in Los Angeles County can get a free soil lead test from USC's CLEAN program. People in the burned areas can get a free blood lead test: 1-800-524-5323. It matters most for children. Wash hands and toys, take shoes off at the door, and cover bare soil.",
+      "es": "Después del incendio Eaton de enero de 2025, el condado analizó la tierra alrededor de las casas que quedaron en pie. En 10 de las 23 áreas que analizó, el promedio de plomo pasaba del nivel del estado para casas. La gente del condado de Los Ángeles puede pedir un análisis gratis de plomo en la tierra al programa CLEAN de USC. La gente de las zonas quemadas puede pedir una prueba gratis de plomo en la sangre: 1-800-524-5323. Es más importante para los niños. Lave manos y juguetes, quítese los zapatos en la puerta y cubra la tierra descubierta.",
+      "url": "https://publichealth.lacounty.gov/media/eaton-soil-testing/"
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "90272",
+        "90290",
+        "90265"
+      ],
+      "en": "After the January 2025 Palisades fire, county tests found no widespread lead or other fire pollution in the soil around homes that still stood, but two spots were high in other metals or chemicals. People in Los Angeles County can get a free soil lead test from USC's CLEAN program. People in the burned areas can get a free blood lead test: 1-800-524-5323. Don't breathe or touch old ash.",
+      "es": "Después del incendio Palisades de enero de 2025, el condado no encontró plomo ni otra contaminación extendida del incendio en la tierra alrededor de las casas que quedaron en pie, pero dos puntos salieron altos en otros metales o químicos. La gente del condado de Los Ángeles puede pedir un análisis gratis de plomo en la tierra al programa CLEAN de USC. La gente de las zonas quemadas puede pedir una prueba gratis de plomo en la sangre: 1-800-524-5323. No respire ni toque ceniza vieja.",
+      "url": "https://public-exchange.org/usc/project/soil-testing/"
+    },
+    {
+      "section": "air",
+      "zips": [
+        "91932",
+        "92154",
+        "92173",
+        "91911",
+        "92118"
+      ],
+      "en": "Sewage in the Tijuana River gives off hydrogen sulfide, the rotten egg gas. In September 2026 the federal health agency said that short spikes near the river reached a level that could harm health. Look at today's reading. At 30 or more, shut doors and windows, spend less time outside, and run an air filter if you have one. Open up again when the smell is gone. If you feel sick, get medical care. Smells: call the air district at 858-586-2650. Water agencies say tap water isn't affected.",
+      "es": "Las aguas negras del río Tijuana sueltan sulfuro de hidrógeno, el gas con olor a huevo podrido. En septiembre de 2026 la agencia federal de salud dijo que hubo momentos cortos cerca del río con un nivel que podía dañar la salud. Mire la lectura de hoy. Con 30 o más, cierre puertas y ventanas, pase menos tiempo afuera y use un filtro de aire si tiene. Abra otra vez cuando se vaya el olor. Si se siente mal, busque atención médica. Por olores, llame al distrito del aire al 858-586-2650. Las agencias del agua dicen que el agua de la llave no está afectada.",
+      "url": "https://www.sdapcd.org/H2S-Monitoring.html",
+      "link": {
+        "en": "See today's readings",
+        "es": "Ver las lecturas de hoy"
+      }
+    },
+    {
+      "section": "air",
+      "zips": [
+        "92274",
+        "92254",
+        "92236",
+        "92257",
+        "92233",
+        "92281",
+        "92227",
+        "92243",
+        "92231",
+        "92251",
+        "92249",
+        "92250",
+        "92259",
+        "92273",
+        "92275"
+      ],
+      "en": "Dust from the drying Salton Sea is a health worry here. A study of 369 children in the Imperial Valley, published in 2026, found slower lung growth in those who lived within about 7 miles of the lake. In the whole group, more hours of heavy dust went with slower growth, most of all near the lake. On windy, dusty days keep children inside with the windows shut. To report dust in Imperial County, call 442-265-1800. In Riverside County, call 1-800-288-7664.",
+      "es": "El polvo del Salton Sea, que se está secando, es una preocupación de salud aquí. Un estudio de 369 niños del Valle Imperial, publicado en 2026, encontró que los pulmones crecían más despacio en los que vivían a unas 7 millas o menos del lago. En todo el grupo, a más horas de polvo fuerte, más lento fue el crecimiento, sobre todo cerca del lago. En días de viento y polvo, tenga a los niños adentro con las ventanas cerradas. Para reportar polvo en el condado de Imperial, llame al 442-265-1800. En el condado de Riverside, llame al 1-800-288-7664.",
+      "url": "https://keck.usc.edu/news/children-living-near-the-salton-sea-in-southern-california-show-slower-lung-function-growth/"
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "91326",
+        "91344",
+        "91311",
+        "91325",
+        "91324"
+      ],
+      "en": "The Aliso Canyon gas field, above Porter Ranch, blew out in 2015 and still stores gas. If you smell gas, leave first, then call 911 or the gas company from outside. UCLA runs a health study about the blowout. You can write to its team with questions.",
+      "es": "El campo de gas Aliso Canyon, arriba de Porter Ranch, tuvo una gran fuga en 2015 y todavía guarda gas. Si huele a gas, salga primero y después llame al 911 o a la compañía de gas desde afuera. La universidad UCLA hace un estudio de salud sobre la fuga. Puede escribir a su equipo si tiene preguntas.",
+      "url": "https://alisostudy.ucla.edu/contact/",
+      "link": {
+        "en": "Contact the health study",
+        "es": "Comunicarse con el estudio de salud"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "93063",
+        "93065",
+        "91307",
+        "91304",
+        "91311"
+      ],
+      "en": "The Santa Susana Field Laboratory, in the hills between Simi Valley and the San Fernando Valley, tested rocket engines and did nuclear research. The main soil cleanup hadn't begun in summer 2026, NASA said. The state says small areas of pollution reach past the edge of the site, and that people are kept out of them.",
+      "es": "El Santa Susana Field Laboratory, en los cerros entre Simi Valley y el valle de San Fernando, probaba motores de cohetes y hacía investigación nuclear. La limpieza principal del suelo no había empezado en el verano de 2026, según la NASA. El estado dice que hay zonas pequeñas con contaminación fuera del terreno, y que no se deja entrar a la gente ahí.",
+      "url": "https://dtsc.ca.gov/santa_susana_field_lab/santasusanafieldlabfaq"
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "95039",
+        "95012",
+        "95076"
+      ],
+      "en": "The battery plant at Moss Landing burned in January 2025, and part of it burned again on September 18, 2026. EPA said fine dust in the air stayed under the health limit in the second fire. Results for metals weren't out when we read its page, and batteries were still being taken away. EPA sends updates by e-mail, also in Spanish.",
+      "es": "La planta de baterías de Moss Landing se quemó en enero de 2025, y una parte se quemó otra vez el 18 de septiembre de 2026. La EPA dijo que el polvo fino en el aire se mantuvo por debajo del límite de salud en el segundo incendio. Los resultados de metales no habían salido cuando leímos su página, y todavía estaban sacando baterías. La EPA manda noticias por correo electrónico, también en español.",
+      "url": "https://www.epa.gov/ca/september-2026-fire"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "El Dorado",
+        "Placer",
+        "Sacramento"
+      ],
+      "en": "The state has mapped rock that can hold natural asbestos in parts of this county. Breathing its dust can cause cancer. Before you dig, garden or grade, soak the soil, and don't work it dry. Keep children from playing in bare, greenish-gray rock or gravel. Take shoes off at the door.",
+      "es": "El estado tiene en sus mapas rocas que pueden tener asbesto natural en partes de este condado. Respirar su polvo puede causar cáncer. Antes de excavar, sembrar o nivelar, moje bien la tierra, y no la trabaje seca. No deje que los niños jueguen en roca o grava descubierta de color gris verdoso. Quítese los zapatos en la puerta.",
+      "url": "https://www.conservation.ca.gov/cgs/minerals/mineral-hazards/asbestos"
+    },
+    {
+      "section": "air",
+      "zips": [
+        "94801",
+        "94804",
+        "94572",
+        "94510",
+        "94553",
+        "90245",
+        "90501",
+        "90503",
+        "90504",
+        "90744",
+        "90745",
+        "90810",
+        "93307",
+        "93308"
+      ],
+      "en": "California makes oil refineries measure the air at their fence and post it. The refineries run these sites themselves. Some plants have closed or may close.",
+      "es": "California obliga a las refinerías de petróleo a medir el aire en su cerca y publicarlo. Las propias refinerías manejan esos sitios. Algunas plantas han cerrado o pueden cerrar.",
+      "url": "https://ww2.arb.ca.gov/our-work/programs/incident-air-monitoring/refinery-air-monitoring/refinery-real-time-community-and",
+      "link": {
+        "en": "Find your refinery's readings",
+        "es": "Buscar las lecturas de su refinería"
+      }
+    },
+    {
+      "section": "home",
+      "en": "The state has mapped radon in only 14 areas. If no radon line shows below, the state hasn't mapped this place, or had too few tests to rate it. It doesn't mean radon is low. The state also has a list of home test results by ZIP code, from 2016. This report doesn't show it.",
+      "es": "El estado solo tiene mapas de radón de 14 zonas. Si abajo no aparece una línea sobre el radón, el estado no ha hecho el mapa de este lugar, o tuvo muy pocas pruebas para calificarlo. No quiere decir que haya poco radón. El estado también tiene una lista de resultados de pruebas de casas por código postal, de 2016. Este informe no la muestra.",
+      "url": "https://www.cdph.ca.gov/ceh/drsem/emb/radon/radon-test-results/",
+      "link": {
+        "en": "See the state's 2016 list",
+        "es": "Ver la lista del estado de 2016"
+      }
+    },
+    {
+      "section": "climate",
+      "en": "Look up your exact address for earthquake faults, ground that can turn soft, and landslides in an earthquake. The map asks you to agree to its terms first. If it is blank at your home, the state may not have looked there yet.",
+      "es": "Busque su dirección exacta para ver fallas de terremoto, suelo que se puede ablandar y derrumbes por terremoto. El mapa, en inglés, primero le pide que acepte sus condiciones. Si está en blanco en su casa, puede que el estado todavía no haya revisado ahí.",
+      "url": "https://maps.conservation.ca.gov/cgs/informationwarehouse/eqzapp/",
+      "link": {
+        "en": "Open the state's earthquake zone map",
+        "es": "Abrir el mapa de zonas de terremoto del estado"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Fresno",
+        "Kern",
+        "Kings",
+        "Madera",
+        "Merced",
+        "Monterey",
+        "San Joaquin",
+        "San Luis Obispo",
+        "Santa Barbara",
+        "Stanislaus",
+        "Tulare",
+        "Ventura"
+      ],
+      "en": "This county is one of the top ones in California for Valley fever. You get it by breathing dust with a soil fungus in it. If you have a cough, fever or tiredness for more than 7 to 10 days after being around dust, ask your doctor for a Valley fever blood test. It's often mistaken for the flu or COVID-19.",
+      "es": "Este condado es uno de los que tienen más fiebre del valle en California. Se contrae al respirar polvo con un hongo del suelo. Si tiene tos, fiebre o cansancio por más de 7 a 10 días después de estar entre polvo, pida a su médico un análisis de sangre para la fiebre del valle. Muchas veces se confunde con la gripe o el COVID-19.",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Los Angeles",
+        "Orange",
+        "Riverside",
+        "San Bernardino"
+      ],
+      "en": "Smells, smoke or dust from a business? Call the South Coast air district: 1-800-288-7664. The high desert has its own air districts. Antelope Valley: 661-723-8070. Victor Valley, Barstow and the Blythe area: 760-245-1661.",
+      "es": "¿Olores, humo o polvo de un negocio? Llame al distrito del aire South Coast: 1-800-288-7664. El desierto alto tiene sus propios distritos del aire. Antelope Valley: 661-723-8070. Victor Valley, Barstow y la zona de Blythe: 760-245-1661.",
+      "url": "https://www.aqmd.gov/Complaints"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Alameda",
+        "Contra Costa",
+        "Marin",
+        "Napa",
+        "San Francisco",
+        "San Mateo",
+        "Santa Clara",
+        "Solano",
+        "Sonoma"
+      ],
+      "en": "Smells, smoke or dust from a business? Call the Bay Area air district, day or night: 1-800-334-6367. Two areas have their own district. Northern Sonoma: 707-433-5911. Eastern Solano: 530-757-3650.",
+      "es": "¿Olores, humo o polvo de un negocio? Llame al distrito del aire del Área de la Bahía, de día o de noche: 1-800-334-6367. Dos zonas tienen su propio distrito. Norte de Sonoma: 707-433-5911. Este de Solano: 530-757-3650.",
+      "url": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Fresno",
+        "Kern",
+        "Kings",
+        "Madera",
+        "Merced",
+        "San Joaquin",
+        "Stanislaus",
+        "Tulare"
+      ],
+      "en": "Smells, smoke or dust from a business or farm? Call the San Joaquin Valley air district, day or night, in English or Spanish. San Joaquin, Stanislaus and Merced: 800-281-7003. Madera, Fresno and Kings: 800-870-1037. Tulare and the valley part of Kern: 800-926-5550. Eastern Kern has its own district: 661-862-5250. The valley district also gives free air purifiers to some homes. Ask if you qualify.",
+      "es": "¿Olores, humo o polvo de un negocio o una granja? Llame al distrito del aire del valle de San Joaquín, de día o de noche, en inglés o español. San Joaquin, Stanislaus y Merced: 800-281-7003. Madera, Fresno y Kings: 800-870-1037. Tulare y la parte de Kern que está en el valle: 800-926-5550. El este de Kern tiene su propio distrito: 661-862-5250. El distrito del valle también da purificadores de aire gratis a algunos hogares. Pregunte si califica.",
+      "url": "https://valleyair.org/complaints"
+    },
+    {
+      "section": "moving",
+      "en": "Buying? In most sales the seller must give you a form that says if the home is in any of six kinds of danger zone: flood, dam flood, high fire, wildland fire, earthquake fault, and ground that can slide or turn soft in an earthquake. It says nothing about old oil wells, lead in the soil, radon or tsunamis. Renting? The landlord must tell you about a flood zone only if they know of it.",
+      "es": "¿Va a comprar? En la mayoría de las ventas, el vendedor debe darle un formulario que dice si la casa está en alguna de seis zonas de peligro: inundación, inundación por presa, alto peligro de incendio, incendio forestal, falla de terremoto, y suelo que se puede deslizar o ablandar en un terremoto. No dice nada de pozos viejos de petróleo, plomo en la tierra, radón ni tsunamis. ¿Va a rentar? El dueño solo debe decirle si es zona de inundación cuando lo sabe.",
+      "url": "https://california.public.law/codes/ca_civ_code_section_1103.2"
+    }
+  ],
+  "fish_list": {"url": "https://oehha.ca.gov/fish/advisories"},
+  "must_have": {
+    "tribal": [
+      "090600058",
+      "090600154",
+      "090600158",
+      "090605012",
+      "090600156",
+      "090605125",
+      "090600237",
+      "090600118",
+      "090600260",
+      "090600362",
+      "090600159",
+      "090605060",
+      "090600126",
+      "090605077",
+      "090605150",
+      "090605062",
+      "090605041",
+      "090605169"
+    ],
+    "files": [
+      "oil-gas.json",
+      "oil-gas-points.json",
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  }
+}

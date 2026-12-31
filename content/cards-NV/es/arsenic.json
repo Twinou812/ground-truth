@@ -1,0 +1,82 @@
+{
+  "where_it_comes_from": "El arsénico es natural en la roca y el suelo de Nevada, y el agua lo recoge bajo tierra. De los metales analizados en un estudio de pozos de casa de Nevada, fue el que más veces pasó el límite. El estudio, de 2022, analizó los pozos de 174 casas, la mayoría en el norte. Cerca de 1 de cada 5 (22 por ciento) pasaba de 10 ppb. Un estudio de 2023 encontró más riesgo cerca de Fallon, en el valle de Carson (Minden y Gardnerville) y en la zona de Reno. El agua de la ciudad se trata o se mezcla. La ciudad de Fallon quita el arsénico en una planta, y sus cuatro pruebas de 2025 dieron un promedio de 7.3 ppb. El Las Vegas Valley Water District, que usa sobre todo el lago Mead, tuvo promedios de cerca de 1 a 2 ppb. Truckee Meadows (Reno) reportó 6.9, y su muestra más alta fue de 14.3. El límite es un promedio de un año.",
+  "most_at_risk": "Las personas que toman por muchos años agua sin tratar de un pozo privado, sobre todo en el norte de Nevada y cerca de Fallon. Hay algunas pruebas de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto. El agua de la ciudad se tiene que analizar, pero algunos sistemas pequeños todavía pasan el límite. En la lista del estado del tercer trimestre de 2026, cinco pasaban el límite de arsénico: una escuela, dos negocios y dos grupos pequeños de casas. Revise las infracciones en su reporte.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante, 0.010 mg/L), obligatorio para los sistemas de agua pública desde 2006. La meta de salud (MCLG) es 0. \"ppb\" quiere decir partes por mil millones. Nevada usa el mismo límite.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El límite público de 10 ppb es una buena referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Pasa de 10 ppb? Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta tratar el agua. Los bebés, los niños pequeños y las personas embarazadas deben cambiar hoy. Si pasa de 50 ppb, nadie debe tomarla ni cocinar con ella desde ahora. Si pasa de 500 ppb, tampoco se bañe ni limpie con ella, y llame al estado al 775-687-9521.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no la traguen.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Nunca ha analizado su pozo? Hágalo ahora. En el sur de Nevada, pregunte al distrito de salud por una prueba de pozo gratis: 702-759-1000. Su página es de abril de 2024, así que pregunte si todavía la ofrecen y si incluye arsénico.",
+      "cost": "gratis",
+      "source": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "step": "En cualquier otro lugar, use un laboratorio certificado por Nevada. Pida arsénico por su nombre, y también uranio, porque las pruebas comunes de cada año, de gérmenes y nitrato, no los muestran. El consejo de la universidad es una prueba amplia del pozo cada 5 a 10 años. Si está cerca de 10 ppb, analice más seguido.",
+      "cost": "varía, pregunte al laboratorio",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "¿Vive en un parque de casas móviles o en un grupo pequeño de casas con su propio pozo? Pida al dueño el resultado más nuevo de arsénico y revise su reporte. Si el estado todavía tiene el sistema en su lista, use agua embotellada para tomar, cocinar y preparar fórmula, aunque el registro de la EPA diga 'returned' (regresó a cumplir). Esa palabra cierra el papeleo. No muestra que el agua mejoró.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-pws-docs/2026_Q3_PWS_Non-Compliance_Summary.pdf"
+    },
+    {
+      "step": "Para tratar una sola llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Si el suyo es más alto, siga con agua embotellada y pida ayuda. Los suavizadores y los filtros sencillos de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP, división de protección ambiental de Nevada), Bureau of Safe Drinking Water (oficina estatal de agua potable; 775-687-9521)",
+      "why": "Ayuda para entender una prueba de pozo, y resultados de arsénico de su sistema de agua.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District (distrito de salud del sur de Nevada), pruebas de agua de pozo (702-759-1000)",
+      "why": "Pregunte por una prueba gratis para pozos de casa en el sur de Nevada.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Laboratorios certificados por Nevada para agua potable",
+      "why": "Encuentre un laboratorio. Pida arsénico y uranio por su nombre, y el precio. La lista es una imagen, así que llame al estado si no la puede leer.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "Truckee Meadows Water Authority (compañía de agua de la zona de Reno), calidad del agua (775-834-8118)",
+      "why": "Preguntas sobre el arsénico en el agua de la ciudad en la zona de Reno.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "La EPA, no el estado, supervisa los sistemas públicos de agua en tierras tribales. Llame primero a la oficina de agua de su tribu. Esta página tiene los contactos de la EPA.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "El arsénico puede estar alto en un pozo y bajo en otro pozo a poca distancia, porque depende de qué tan profundo es el pozo y de qué capa de roca saca el agua. Solo una prueba de su propio pozo se lo puede decir. Las 174 casas fueron voluntarias, así que no representan a todos los pozos de Nevada. En algunas, el agua todavía pasaba el nivel recomendado de algún metal después de un filtro de casa, así que analice el agua ya tratada. El estudio de 2023 es un modelo de computadora que usa 5 ppb, no el límite legal de 10. No hay un mapa público de resultados de pozos de casa. En Nevada nadie tiene que analizar un pozo de casa más que su dueño. No encontramos una prueba gratis para pozos en el norte. No revisamos qué obliga la ley a hacer a un arrendador con un pozo, así que pregunte en una oficina de ayuda legal si usted alquila.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/arsenic.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,159 @@
+{
+  "id": "chromium-6",
+  "name": "Chromium-6 (hexavalent chromium)",
+  "category": "water",
+  "what_it_is": "Chromium is a metal. It comes in two main forms. Chromium-3 is common and much less harmful. Chromium-6 is the harmful one. It has no smell, and at the levels usually found in tap water you can't see or taste it. California has a limit just for chromium-6. EPA does not.",
+  "where_it_comes_from": "In California, most of it comes from natural rock. The metal in the rock slowly turns into chromium-6 and washes into groundwater. Industry adds more in some places: chrome plating, dyes, wood treatment and leather tanning. Scientists found that industry causes the worst spots, but natural chromium-6 reaches more wells and more people. The state looked at 8,776 public wells tested from 2015 to 2025. 693 of them (about 8%) were over 10 ppb. That is well water before any treatment. In 2025 the state counted 6 violations of this limit, at 6 systems, but the first dates to meet it came later (see the limits below). The state says San Bernardino, Los Angeles and Fresno counties have the most places over the limit. In the Coachella Valley, five of six water providers still had work to do in July 2026.",
+  "health": [
+    {
+      "statement": "Breathing in chromium-6 at work for years does cause lung cancer.",
+      "certainty": "strong",
+      "who_studied": "EPA, OSHA and other science groups agree on this. It comes from studies of workers in chromium plants. The jobs with the most contact are chrome plating, welding stainless steel, and spraying some paints. This is about dust and fumes at work, not tap water.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "PMID:25231674",
+        "https://www.osha.gov/hexavalent-chromium"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about how much cancer risk comes from drinking chromium-6 at the levels in most tap water.",
+      "certainty": "contested",
+      "who_studied": "EPA said in 2024 that swallowing it is \"likely\" to cause cancer of the mouth, stomach or gut in people. That rests mostly on government tests in which rats and mice drank very high amounts for two years. Other scientists, several of them at consulting firms, say the stomach turns small amounts into the less harmful form. Studies of people are few. In villages in China with badly polluted wells, scientists from California's environmental health agency found more stomach cancer deaths. Another team, with consultants, found no clear link in the same records. An earlier paper on those villages was withdrawn because it did not disclose money and input from outside parties linked to the industry. In one part of Greece, liver cancer deaths were higher, but the study rested on small numbers.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "PMID:19479012",
+        "PMID:18091413",
+        "PMID:19184749",
+        "PMID:18091414",
+        "PMID:21609468",
+        "PMID:12851114"
+      ]
+    },
+    {
+      "statement": "Enough chromium-6 in drinking water over a long time likely harms the gut and the liver.",
+      "certainty": "moderate",
+      "who_studied": "EPA reached this in its 2024 review. It also rated harm to a baby's development before birth as \"likely\". In February 2026, California's health scientists set 5 ppb as the level meant to protect the liver over a lifetime. Both rest mostly on studies of rats and mice given far more than people get from tap water.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "https://oehha.ca.gov/sites/default/files/media/2026-02/Cr6%20noncancernotice020926_1.pdf",
+        "PMID:19479012"
+      ]
+    },
+    {
+      "statement": "Chromium-6 in tap water may be linked with slightly more high blood pressure in pregnancy.",
+      "certainty": "low",
+      "who_studied": "One study matched California birth records from 2007 to 2012 with water data for the mother's area. The link was small, the study could not measure what each person drank, and it can't show the cause.",
+      "sources": [
+        "PMID:33870020"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limit for many years, and people on private wells in areas where it is common, since no one has to test a home well for you. For breathing it in: people who do chrome plating, stainless steel welding or spray painting.",
+  "limits": [
+    {
+      "label": "California legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "In force since October 1, 2024, but the date to meet it depends on size. Systems with 10,000 or more connections: October 1, 2026. From 1,000 to 9,999: October 1, 2027. Under 1,000: October 1, 2028. So a small system can be over 10 today and not yet be breaking the rule.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/SWRCBDDW-21-003_hexavalent_chromium.html"
+    },
+    {
+      "label": "What 10 ppb means",
+      "value": "1 in 2,000",
+      "unit": "",
+      "note": "The state's estimate of the chance of getting cancer from drinking 2 liters a day at 10 ppb for 70 years. The limit is a balance between health and cost, not a no-risk level.",
+      "source": "https://www.waterboards.ca.gov/press_room/press_releases/2024/pr-cr6-mcl-adoption.html"
+    },
+    {
+      "label": "California health level for the liver",
+      "value": "5",
+      "unit": "ppb",
+      "note": "Set by the state's health scientists in February 2026. It is advice, not a rule, and it is lower than the legal limit. So water can meet the limit and still be over this level.",
+      "source": "https://oehha.ca.gov/sites/default/files/media/2026-02/Cr6%20noncancernotice020926_1.pdf"
+    },
+    {
+      "label": "California health goal for cancer",
+      "value": "0.02",
+      "unit": "ppb",
+      "note": "Set in 2011 for very small risk. It is a goal, not a rule. Tests used by the state only have to see down to 0.1 ppb. The state is working on a new number.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Total chromium (all forms), California limit",
+      "value": "50",
+      "unit": "ppb",
+      "note": "This older limit still applies everywhere in the state. EPA's limit for total chromium is 100 ppb. EPA has no limit for chromium-6 alone, so the violations in this app, which come from EPA's list, almost never show it.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No limit applies to a home well. Use 10 ppb as a yardstick.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your water system: \"What is our chromium-6 level? Is it over 10 ppb? How many connections do we have, and what is our date to meet the limit?\" The number is also in the yearly water report. A system over the limit must give the state a plan.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "You can lower it at home for drinking and cooking. Look for a filter certified by NSF or another lab to reduce \"hexavalent chromium\". Reverse osmosis is one type that works. Not every carbon filter does, so check the label for those words, and change parts on time. This matters most if your water is over 10 ppb and you have no date for a fix.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "Don't boil water to fix this. Boiling doesn't take out metals. As water steams off, what stays behind gets stronger. If you get a boil notice for germs, do boil.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "Don't switch to bottled water just for this. The state doesn't advise it, because bottled water isn't tested for chromium-6. But do use bottled water if you are told to, or if your water also has too much nitrate, arsenic or lead.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/cr6-mcl-public-faq.pdf"
+    },
+    {
+      "step": "On a private well? First call the state's line and ask if a free test covers your address, and if it includes chromium-6. Most test for other things. If you pay a state-accredited lab, ask for \"hexavalent chromium\" by name. A total chromium test can't tell the two forms apart. Over 10 ppb? Use a certified filter (step 2) for drinking and cooking.",
+      "cost": "free in some areas; prices vary",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "step": "Do you plate chrome, weld stainless steel or spray paint for work? The harm from breathing it is the best proven. Ask your employer for the air test results. Call Cal/OSHA with questions about your rights and safety.",
+      "cost": "free",
+      "source": "https://www.osha.gov/hexavalent-chromium"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for its chromium-6 results, its date to meet the limit, and its plan.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State Water Board SAFER program (916-445-5615)",
+      "why": "Ask about free well tests near you, and where to get help if you have no safe water at home. Email: SAFER@waterboards.ca.gov.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "name": "Drinking Water Watch, State Water Board (website)",
+      "why": "Look up your water system's test results, and the state district office that watches over it.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters certified to reduce hexavalent chromium.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "name": "Cal/OSHA (833-579-0927)",
+      "why": "Questions about chromium-6 in the air at work. Open 9 am to 7 pm, with help in Spanish. Its website explains how to file a complaint.",
+      "url": "https://www.dir.ca.gov/dosh/contactus.html"
+    }
+  ],
+  "honest_limits": "This card can't tell you how much chromium-6 is in your tap. A well test is not a tap test, because water may be treated or mixed first. This app shows violations from EPA's list, and EPA has no chromium-6 limit, so \"none\" there tells you nothing about it. A cancer estimate for a lifetime of drinking is worked out from animals, and the true risk could be lower or higher. The rule could also change: some water agencies and other groups went to court to end it. They lost the first round in Fresno, and their appeal was still open in July 2026. We found nothing newer. We could not find a list of which large systems met the October 2026 date.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW card for California, written 2026-12-26 by an AI helper. No base card behind it. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. LIMITS: state table (stored copy Nov 12, 2026): chromium-6 MCL 10 ug/L, effective 2024-10-01; PHG 0.02 (2011), detection limit for reporting 0.1; total chromium 50 (1977). DATES: state rule page, updated Sept 1, 2026. The state's November 2024 questions sheet says 'more than 10,000', the rule table says '10,000 or greater'; the table is used. EPA total chromium 100 ppb and no federal chromium-6 limit: the state's comparison table, https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/ccr/mcls_epa_vs_dwp.pdf . 'Not every carbon filter does': our reading of the NSF guide; check. YEARLY REPORTS: the state posts them at https://ear.waterboards.ca.gov/Home/ViewCCR?PwsID=CA1910001&Year=2025&isCert=false (swap the system number; Alhambra's opened and showed chromium-6 results). The app could link it for each system. LIVER LEVEL: OEHHA notice, February 9, 2026: 'health-protective concentration (HPC) for noncancer effects' of 5 ppb, from 'chronic liver inflammation in female rats'; a cancer number will follow. It is a step toward a new PHG, not the PHG itself. EPA ROWS: 0 health-based rows for code 1080, 14 for missed tests (same notes). 1 IN 2,000: state press release, April 18, 2024, and the November 2024 sheet. 'A balance between health and cost': the release says costs could severely strain small systems; the sheet describes an economic analysis; wording ours. WELLS: GAMA fact sheet, revised April 2025: 'Number of public water wells with Cr6 concentrations above 10 ug/L': 693 of 8,776, 2015 to 2025. CONFLICT: that sheet names different top counties in two places (Los Angeles, San Bernardino, Fresno; and Los Angeles 83, Riverside 83, Yolo 69), so only the November 2024 sheet's three counties are printed. NATURAL OR INDUSTRY: PMID 29949365. COACHELLA VALLEY: Coachella Valley Independent, July 22, 2026: five of six providers 'must comply', about $525 million together; Desert Water Agency already complies; the court case: Indio Water Authority joined; denied in Fresno Superior Court; 'filed an appeal, which is pending as of this writing'. https://cvindependent.com/2026/07/the-cost-of-chromium-6-new-state-standards-will-require-local-water-agencies-to-spend-more-than-525-million-according-to-estimates/ . HUMAN CHECK: the appeal's status, and which large systems are late. An earlier 2014 limit was struck down in 2017. Vacaville's and Water Online's pages were not read (page budget). HEALTH: EPA IRIS summary, August 2024: 'likely to be carcinogenic to the human GI tract' by mouth; 'carcinogenic to humans by the inhalation route'; 'likely to cause gastrointestinal (GI) tract toxicity'; hepatic and developmental toxicity also 'likely'. NTP: PMID 19479012, tumors of the mouth in rats and small intestine in mice. China: PMID 18091413 (California state scientists; stomach cancer rate ratio 1.82, 1.11 to 2.91, against nearby villages; 'these data are limited'), PMID 19184749 (Kerger, Paustenbach; same records, no pattern), PMID 18091414 (editorial: the 2006 retraction for 'failure to disclose financial and intellectual input'). Greece: PMID 21609468 (474 deaths in all; liver cancer about 11 times expected, 4 to 24; area study). Stomach turning it into chromium-3: PMID 12851114 (consulting firm, up to 10 mg/L), 27404458 (mixed, some authors at a consulting firm). 'Many paid by industry': from affiliations and the editorial; each paper's own funding line was not read. HUMAN CHECK that phrase. Workers: PMID 25231674 also found stomach cancer 27% more common in exposed jobs. EPA's 'likely' on development is not a separate statement here; the pregnancy line is PMID 33870020 (odds 1.01 to 1.08 across several chemicals, area water data). A toxicologist may prefer 'moderate' for drinking and cancer, as EPA's word is 'likely'. 'No smell or taste, can't see it': yellow only at about 1 to 2 mg/L (PMID 12851114); no smell or taste is common knowledge, not quoted. BOTTLED WATER: state sheet, 'bottled water is not tested for hexavalent chromium'. BOILING: state well guide, June 2025: 'boiling water does not remove many commonly found toxic constituents'; it doesn't name chromium. 'Gets stronger' is ours. SHOWERS: left out of the steps; the only source is PMID 12851114, by consultants, which found the dose from showering tiny. FILTERS: NSF guide lists hexavalent chromium under codes 053 and 058. The state also keeps a list of certified home devices; its address was not found. CAL/OSHA: contact page, live line 9 am to 7 pm for questions; complaints go to district offices or a web form. PHONES NOBODY HAS CALLED: 916-445-5615, 833-579-0927. HUMAN CHECK: a clinician or toxicologist should read the health section. || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): Reread: rule page (dates, 10 ug/L, 0.1 ug/L reporting level, plan within 90 days), state sheet of November 2024, liver notice of February 9, 2026, and all PubMed abstracts. 'Many paid by industry' is out: no funding line was read. 'Hid' became 'did not disclose', the editorial's word (PMID 18091414). The Spanish line 'el peligro más seguro' read as 'the safest danger'. Bottled water for nitrate, arsenic or lead, and the filter line for wells, are ours, so this card doesn't pull against those cards. || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): 2025 count: state yearly report, section 3.2: 'Six (6) state MCL violations for hexavalent chromium were incurred by six (6) public water systems in 2025.'"
+}

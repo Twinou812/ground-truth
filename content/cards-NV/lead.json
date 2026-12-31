@@ -1,0 +1,93 @@
+{
+  "where_it_comes_from": "Lead usually gets into water from pipes, faucets, solder and brass parts in the home, not from the lake or aquifer. Homes built before 1986 are more likely to have lead plumbing. Nevada says some buildings put up after 1982 and before the state's 1989 lead ban could have lead solder, and faucets and pipes made before 2014 were allowed to have more lead. The main water companies in Las Vegas and Reno both say they have no lead pipes in the street. We couldn't find a count for the whole state. In 2025, 9 of 10 homes tested by the Las Vegas Valley Water District were at 2.1 ppb or less, and the highest was 11. On the state's list for the third quarter of 2026, four water systems were over the lead action level: the town of McGill in White Pine County (21 ppb), one mobile home park (42 ppb) and two workplaces.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA set it at zero because lead can harm health even at low levels.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "EPA action level (public water)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Action level, not a safe level. If more than 1 in 10 home samples in a water system are above it, the system must act. Drops to 10 ppb on November 1, 2027 under the Lead and Copper Rule Improvements, unless a pending court case changes that.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The well owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use only cold tap water for drinking, cooking and baby formula. Boiling does not remove lead. If the water has sat for hours, run the tap until it is as cold as it gets. Clean the little screen (aerator) on the faucet every few months.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pregnant, or mixing formula for a baby? Running the tap may not be enough. Until a test shows your tap is low, use a filter certified to reduce lead (NSF/ANSI 53). Change it on time, and never run hot water through it. On a well, use bottled water for formula until you test for nitrate. A lead filter may not take that out.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Live in McGill, or does your report show your water system over the lead action level? Use bottled water, or a filter certified for lead, for drinking, cooking and formula until a new test is low. Then call your water office and ask for the newest result and the repair plan. You can also call the state at 775-687-9521.",
+      "cost": "varies",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-pws-docs/2026_Q3_PWS_Non-Compliance_Summary.pdf"
+    },
+    {
+      "step": "Test your own tap. The state says a lead test from a lab costs about $30 to $50. Ask, 'Are you certified by Nevada for drinking water?' and how to take the sample. If lead is found, use a certified filter and ask a plumber which parts to change.",
+      "cost": "about $30-$50",
+      "source": "https://ndep.nv.gov/water/drinking-water/information-for-consumers/lead-faq"
+    },
+    {
+      "step": "Ask your child's doctor for a blood lead test. Children on Nevada Medicaid or Nevada Check Up must get one at 12 and 24 months, or at least once before age 6 if it was missed. A list of questions doesn't count as the test. For other children, the law only encourages it, so you may have to ask.",
+      "cost": "varies",
+      "source": "https://www.nnph.org/files/phd/epi-news/2023/Vol%2043%20No%2022%2010-13-2023%20Childhood%20Lead.pdf"
+    },
+    {
+      "step": "Ask your child's school or child care for its state lead test. In a program that ended in 2025, Nevada checked water at over 480 public schools, 26 charter schools and over 250 child care centers. Child care results are posted by county on the state's page. Ask what was over the limit, and what was replaced and tested again.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/lead/lead-childcare/testing-results/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Ask for lead results for your water system, and for help reading your own test.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Nevada Childhood Lead Poisoning Prevention Program (702-895-5067)",
+      "why": "Questions about lead and children anywhere in Nevada. Monday to Friday, 8 to 5.",
+      "url": "https://nvclppp.org/"
+    },
+    {
+      "name": "State lead testing helpline for schools and child care (775-365-9337)",
+      "why": "Call or text about lead tests in a school or child care center. Monday to Friday, 6:30 a.m. to 5 p.m.",
+      "url": "https://ndep.nv.gov/lead"
+    },
+    {
+      "name": "Las Vegas Valley Water District, water quality (702-258-3215)",
+      "why": "Questions about lead in the district's water. Henderson, North Las Vegas and Boulder City have their own water offices.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Truckee Meadows Water Authority, Reno area, water quality (775-834-8118)",
+      "why": "Questions about lead in Reno-area water.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "The list is a picture, so call the state if you can't read it. Ask the lab for the price and how to take the sample.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    }
+  ],
+  "honest_limits": "Lead almost always comes from the pipes in a building, so a water system's report or a map of your area can't tell you what comes out of your own tap. Only a test of your tap can. One test can also miss lead that comes and goes. The numbers for Las Vegas (2.1), McGill and the mobile home park are the level that 9 in 10 tested taps were at or below, not the highest tap. The action level is not a line between harmless and harmful. We found no page that says why McGill's lead is high. The state's news on school tests doesn't say how many schools had a tap over the limit. In EPA's records, many of Nevada's lead violations are about a late list of pipes, not a water test.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || LEAD. State FAQ page (undated), quotes: 'some buildings constructed after 1982 but before the Nevada lead ban in 1989 could have lead solder'; before 2014 lead content capped at 8%; lead analysis 'about $30 - $50'. 'Before 1986' is the base card's. LAS VEGAS: report 'does NOT contain lead service lines'; 55 samples June to September 2025, 90th percentile 2.1 ppb, highest 11. RENO: report says 'non-lead system'; a news story quotes 'no lead pipes in the system'; highest customer tap 3.9 ppb in 2025 (left off the card). STATE LIST: McGill 0.021 mg/L (1,200 people), Cottonwood MHP 0.042, Mt Rose Ski Tahoe 0.037, Kennametal 1.2 (may be a unit slip, so no value printed and no name). HUMAN CHECK: why is McGill high, and what is the plan? Bottled water or a filter for anyone in a system over the action level is our reading; EPA's page advises a certified filter. CHILDREN: Northern Nevada Public Health, October 13, 2023, 'required to receive a blood test at 12 months and 24 months ... or at least once before age 6 if not previously tested'. NRS 442.700 (SB 90 of 2019) says providers shall be encouraged, no duty (read by the source helper). SCHOOLS: NDEP news October 22, 2025; 'Where needed ... replacement and re-testing'. Child care results page lists 13 counties; county pages not opened. 'Ended in 2025': the news title says 'wraps up'. 702-895-5067 is on the UNLV-based program's home page. 'Many of the lead violations': the source helper counted 36 late pipe list rows and no count of other lead rows was made, so check. || SECOND READER, Dec 27, 2026: added the mobile home park's 42 ppb, because giving only McGill's 21 hid the higher one. State list, lead FAQ, school news, helpline, Medicaid rule and both city reports reopened and agree. NOT reopened: nvclppp.org refuses the tool, so 702-895-5067 needs a call. 'The law only encourages it' rests on NRS 442.700, not on the page cited in that step."
+}

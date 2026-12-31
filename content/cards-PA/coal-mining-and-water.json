@@ -1,0 +1,184 @@
+{
+  "id": "coal-mining-and-water",
+  "name": "Coal mining and your water",
+  "category": "water",
+  "what_it_is": "Coal mining breaks up rock that was sealed underground. When air and water reach that rock, minerals and metals can wash out into streams and groundwater. Mining and blasting can also change how much water a well has.",
+  "where_it_comes_from": "It can come from working mines, but in Pennsylvania much of it comes from old ones. Coal was dug here for more than 200 years. When a mine was left, it often filled with water and drained into streams. The state's own list shows about 5,493 miles of streams harmed by water from abandoned mines (Ground Truth added up the list on December 29, 2026). This water can carry iron, manganese, aluminum and sulfate, and it can be acidic. Orange rocks in a creek are the usual sign. The state also watches old coal fires that still burn underground, like the one at Centralia. But iron and manganese come from natural rock too.",
+  "health": [
+    {
+      "statement": "Water with a lot of manganese may affect children's learning and attention. The studies don't all agree. Babies are the main worry, so EPA gives a special caution for them.",
+      "certainty": "low",
+      "who_studied": "A study of 362 children in Canada found lower IQ scores as manganese in tap water went up. A second Canadian study of 259 children, at lower levels, found no clear link. A review of 55 studies found that manganese in hair went with lower IQ, but found no clear effect when it combined the studies of water. A study of 643,401 children in Denmark linked water over 100 ppb with more of one type of ADHD. These studies can show a link, not prove a cause.",
+      "sources": [
+        "PMID:20855239",
+        "PMID:28716743",
+        "PMID:33008482",
+        "PMID:32955354",
+        "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+      ]
+    },
+    {
+      "statement": "People in Appalachian coal mining counties die at higher rates than people in other places, even after allowing for age. Scientists disagree about how much of that comes from the mining itself and how much from poverty, smoking and other causes.",
+      "certainty": "contested",
+      "who_studied": "Studies led by a West Virginia University researcher compared death records by county. They found more deaths in the heaviest mining counties, even after counting poverty and smoking. The university paid for two of them. A Yale team used similar records and found mining did not explain it on its own. The National Mining Association, a coal industry group, paid for that study. A University of Pittsburgh team found no link with total deaths, but 4% to 6% more cancer deaths in the counties that mined the most. Its money came from a research group funded by coal companies. All of these compared counties, not people, and none measured anyone's water. A 2026 review led by the American Cancer Society found that all 18 studies of people living near coal work, of any kind, saw more cancer deaths. Studies that counted new cancer cases were mixed.",
+      "sources": [
+        "PMID:19618791",
+        "PMID:18461350",
+        "PMID:22258162",
+        "PMID:25376412",
+        "PMID:42151008",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether living near mountaintop mining raises the risk of birth defects.",
+      "certainty": "contested",
+      "who_studied": "A study of 1.9 million births in four states found 26% more birth defects reported in mountaintop mining counties. A later study of West Virginia births found the gap almost disappeared once it counted which hospital reported the birth. A consulting firm did that study, with money from a research group funded by coal companies. A 2022 study looked at 95,581 births in eastern Kentucky, using distance from the mother's home. It found about twice as many stomach and bowel defects near mines (within about 3 miles), but that rested on 46 babies there. It found no clear rise in other defects. It did not count which hospital reported the birth.",
+      "sources": [
+        "PMID:21689813",
+        "PMID:25388330",
+        "PMID:35951600",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Living close to active surface mining during pregnancy may slightly raise the chance of a baby being born early or small. The clues so far point more to dust in the air than to water.",
+      "certainty": "low",
+      "who_studied": "Virginia Tech scientists matched 194,084 birth records from West Virginia, Kentucky, Virginia and Tennessee to satellite pictures of mines within about 3 miles of the mother's home. The odds of an early birth were about 9% higher with more mining nearby, and of a small baby about 6% higher. When they looked at air and water separately, the link held for air and was weaker for water. In the team's next paper, which looked at wind, 87% of the births were in Kentucky, and it found a small link too. An older study by a consulting firm, paid for by a research group that coal, oil and gas companies fund, compared counties. It said smoking and other causes explained most of the difference in small babies.",
+      "sources": [
+        "PMID:35702501",
+        "PMID:33778360",
+        "PMID:36284528",
+        "PMID:28953269"
+      ]
+    },
+    {
+      "statement": "We don't know whether mountaintop mining makes people living nearby sick through their water. The best review so far said the studies were too weak to decide either way. That is not the same as finding it harmless.",
+      "certainty": "unknown",
+      "who_studied": "A 2017 review by scientists at the National Institutes of Health looked at 33 studies of people. It found serious weak points in all of them. It also noted who paid: 16 of the studies did not say, 5 had money from outside the mining industry, and 7 had money from energy companies, which said they had no role in the work. The only papers that found no harm had energy company money. In August 2017 the U.S. Interior Department told the National Academies to stop a new study of this question. It was never restarted, and no report came out.",
+      "sources": [
+        "PMID:28738262",
+        "https://www.nationalacademies.org/projects/DELS-BESR-16-03/past-events"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on private wells or springs near working or old mines, since no one tests that water for them. Babies on formula made with high-manganese water. People whose homes sit over old mines, because the ground can sink.",
+  "limits": [
+    {
+      "label": "EPA guide level for manganese (taste and stains)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "Secondary level, not enforceable and not based on health.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA health advisory for manganese",
+      "value": "0.3",
+      "unit": "mg/L (300 ppb)",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA guide level for iron",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Secondary level for taste, color and stains. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA guide level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary level for taste. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA legal limit for selenium (public water)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "MCL, enforceable for public water systems.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for arsenic (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL. See the arsenic card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for barium (public water)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "MCL. EPA lists higher blood pressure as the risk of drinking more than this for many years.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No agency sets limits for private wells. Use the levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Did your water turn black, orange or cloudy, or dry up, near a working mine? Don't drink it, and don't boil it. Boiling doesn't take out metals. Use bottled water, above all for a baby. Tell the mine company, then report it to the state: 866-255-5158. At night, call 1-800-541-2050.",
+      "cost": "free to call; cost of bottled water",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "If an underground soft coal mine harms your water, the law says the company must restore or replace it within three years, and give you other water while you wait. Close to the mine, that means within 24 hours of being told. Report it to the company or the state within two years, or you may lose the right. Put it in writing and keep a copy.",
+      "cost": "free",
+      "source": "https://crawler.dep.state.pa.us/Mining/District%20Mining/lib/distminingops/california/ssa/fs2267.pdf"
+    },
+    {
+      "step": "Will a mine open near you? The company should ask to test your well first. Say yes, and ask for the results. The state says that if you refuse, you can lose important protections. You can pay for your own test too. Penn State's coal area package (WD05, $80) checks germs, pH, iron, manganese, aluminum and sulfate.",
+      "cost": "free from the company; $80 for your own",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mining-programs/water-supply-replacement-and-compliance"
+    },
+    {
+      "step": "Ground sinking, a hole opening, or smoke or steam from the ground near an old mine? Get away, keep others back, and call 911 if anyone is in danger. Then call the state's old mine office: 814-472-1800 in the west, 570-826-2371 in the east, weekdays 8 to 4. Any other time, call 1-800-541-2050.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/report-an-aml-emergency"
+    },
+    {
+      "step": "Own a home over old mines? Regular home insurance usually leaves out mine damage. The state sells coverage for old coal and clay mines. $150,000 for a home costs $41.25 a year. Its map shows if your home is near a mine. Call 888-357-2674.",
+      "cost": "$41.25 a year for $150,000",
+      "source": "https://dep.pa.gov/msi"
+    },
+    {
+      "step": "Does your well water fizz, spit or bubble? It may hold methane, a gas that can burn or explode. Keep flames and sparks away from the well. Have it tested. Penn State says to act right away over 28 mg/L. A well driller can put in a vented cap. Hear gas hissing indoors? Go outside and call 911.",
+      "cost": "a vented cap is often under $100",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State office for old mines (814-472-1800 west, 570-826-2371 east)",
+      "why": "Sinking ground, open shafts or mine fires. Weekdays 8 to 4.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/report-an-aml-emergency"
+    },
+    {
+      "name": "State environment department complaints (866-255-5158)",
+      "why": "A spill, a bad smell, or dirty water or air. If it can't wait, the emergency line answers day and night: 1-800-541-2050. If anyone is in danger, call 911 first.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "State mine insurance (888-357-2674)",
+      "why": "Coverage for damage from old coal and clay mines, and a map to check your address.",
+      "url": "https://dep.pa.gov/msi"
+    },
+    {
+      "name": "Penn State's farm services lab, which tests home wells",
+      "why": "Mail-in water tests for home wells. Prices and kits are on its page.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a mine changed your water. Manganese and iron also come from natural rock, so a bad test alone doesn't prove it. A test from before the mining is what shows a change. The water rules in step 2 are from the state's fact sheet on underground soft coal (bituminous) mines. Hard coal (anthracite) and surface mines have rules of their own, so ask. The stream miles come from a list the state keeps, and not every stream has been checked. We can't tell you if an illness came from mining. This card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. The state's fact sheet 5600-FS-DEP2267 has an old phone (800-922-1678), so the page's 888-357-2674 is used. Stream miles are counted in pipeline-pa. The mine fire list is dated December 2026. The old mine program covers coal mining abandoned before August 1977. QUESTION FOR DEP: which office takes calls about water lost to an active mine, and the hours? Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

@@ -1,0 +1,108 @@
+{
+  "where_it_comes_from": "Our map file shows 22 data centers in Utah. In 2026 people argued over very big new ones, like the Stratos project in Box Elder County. A news report from October 9, 2026 says Box Elder and Iron counties had each paused new ones for 180 days, the longest Utah law allows. Logan and Clearfield had pauses too. In December, Utah County passed rules that let them in with limits, another report says. Plans change fast, and some may never be built.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup engines at Utah data centers, and no health study of people living near them.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise tests at Utah sites, and no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Some data centers use a lot of water for cooling, and some use little. We found no public number for how much any one data center in Utah uses.",
+      "certainty": "unknown",
+      "who_studied": "Nobody we found has published it for Utah.",
+      "sources": [
+        "https://waterrights.utah.gov/data-centers/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of household bills in Utah.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site.",
+      "certainty": "contested",
+      "who_studied": "News reports from 2026. We found no state count of the jobs created or the tax paid.",
+      "sources": [
+        "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Longest pause a Utah county or city can put on new data centers",
+      "value": "180",
+      "unit": "days",
+      "note": "From a news report of October 9, 2026. Box Elder and Iron counties each had one. Ask yours if it is still on.",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "label": "Water use that makes a big new data center report it to the state",
+      "value": "75",
+      "unit": "acre-feet a year",
+      "note": "About 24 million gallons. It is for new ones over 10,000 square feet, from July 1, 2026. It is a rule to report, not a limit on use.",
+      "source": "https://waterrights.utah.gov/data-centers/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city council, county commission and planning meetings, or send a written comment. Cities and counties decide how land is used, so these votes count. Check the date before you go.",
+      "cost": "free",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "step": "Ask how much water one near you would use. Under a 2026 law, big new data centers must tell the state before they build, and each year after. The state says it will post the yearly reports by September 1. Ask your city or water system about older ones.",
+      "cost": "free",
+      "source": "https://waterrights.utah.gov/data-centers/"
+    },
+    {
+      "step": "Ask the developer and your county, in writing: How much water, and from where? How loud at the nearest home? How often will the generators run? Who pays for new power lines? What happens to the land if you leave?",
+      "cost": "free",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "step": "Worried about your power bill? The state's Division of Public Utilities takes complaints about the power companies the state regulates, and can tell you how to comment on rates: 801-530-7622 or 800-874-0904. Do you get power from a co-op or a city? Ask its board or council.",
+      "cost": "free",
+      "source": "https://commerce.utah.gov/dpu/customer-service/faqs/utility-complaint-procedure/"
+    },
+    {
+      "step": "Noise, smoke, dust or bright lights? Keep a log with the date, the time and what you noticed. For noise and lights, call your city or county. For smoke or dust, call the state: 801-536-4000. For a fuel spill, call 801-536-4123.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city council or county commission",
+      "why": "They decide where a data center can go and what it must do.",
+      "url": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "name": "Utah Division of Public Utilities (801-530-7622 or 800-874-0904)",
+      "why": "Comment on power rates and big power contracts.",
+      "url": "https://commerce.utah.gov/dpu/customer-service/faqs/utility-complaint-procedure/"
+    },
+    {
+      "name": "Utah Division of Air Quality (801-536-4000)",
+      "why": "Report smoke, dust or a strong smell.",
+      "url": "https://deq.utah.gov/daq/no-burn-days"
+    }
+  ],
+  "honest_limits": "Much about data centers in Utah is not public or keeps changing. Our map comes from OpenStreetMap, which volunteers build, and it can miss some. Company promises are not measurements, and nobody can measure a place that isn't running. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written with help from Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Amazon, Google, Microsoft and others. News reports say Amazon and Google have each put billions of dollars into Anthropic. Microsoft has agreed to put in money too. They also say that in August 2026 it joined a partnership to build its own data centers in the United States. We found no public record that ties Anthropic to a data center in Utah, as of December 30, 2026. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. 22 mapped data centers: OpenStreetMap. Pauses: KUER, October 9, 2026. Utah County rules: Daily Herald, December 9, 2026. 75 acre-feet is about 24.4 million gallons. Theseus partnership: HPCwire, August 2026."
+}

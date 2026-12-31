@@ -1,0 +1,100 @@
+{
+  "id": "fish-you-catch",
+  "name": "Pescado que usted pesca (plomo, PCB y mercurio)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Missouri tienen químicos que no se ven, no huelen y no tienen sabor. Los principales son el plomo de minas viejas, los PCB (químicos viejos de fábricas que se acumulan en la grasa) y el mercurio (un metal que se acumula en la carne).",
+  "where_it_comes_from": "El plomo vino de minas viejas del sureste de Missouri y todavía está en el lodo de algunos ríos. Los PCB vinieron de fábricas viejas. El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se acumula en los peces. El clordano, un insecticida viejo, también es la razón de algunos consejos. La lista del estado se cambió por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026. El estado dice que no tiene fechas fijas para cambiarla.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "El departamento de salud de Nueva York hizo pruebas a 409 adultos con licencia de pesca y 206 refugiados de Birmania en el oeste de Nueva York, de 2010 a 2015. La relación se vio en el grupo con licencias. El estudio midió la sangre, no enfermedades.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "Algunos peces del río Big probablemente todavía tienen más plomo de lo que permite el consejo del estado. Se analizaron longear sunfish y redhorse.",
+      "certainty": "moderate",
+      "who_studied": "El Servicio Geológico de EE. UU. y el Departamento de Conservación de Missouri, con peces de 2005 a 2012. El plomo era menor que antes. El estudio midió peces, no personas.",
+      "sources": [
+        "https://doi.org/10.1007/s00128-016-1850-3"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños menores de 13 años, y quien está embarazada, da pecho o podría embarazarse. El estado tiene consejos más estrictos para ellos. También las personas que pescan para dar de comer a su familia, porque comen los mismos peces más seguido.",
+  "limits": [
+    {
+      "label": "Lo más que aconseja el estado de walleye o lobina (bass) de más de 12 pulgadas, para quien está o podría estar embarazada, da pecho, o tiene menos de 13 años",
+      "value": "1",
+      "unit": "comida al mes",
+      "note": "Para todas las aguas de Missouri, por el mercurio. Una comida son 8 onzas antes de cocinar, para un adulto de 150 libras. Es un consejo, no una ley.",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su lago o río antes de comer lo que pesque. La lista del estado nombra cada río o lago, el pez y qué tan seguido puede comerlo. Algunas líneas dicen 'do not eat' (no comer), para todos.",
+      "cost": "gratis",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Zona de minas viejas: por el plomo, nadie debe comer carpa, sunfish, redhorse ni otros suckers del río Big ni del bajo río Flat. Tampoco sunfish de Big Creek cerca de Glover, ni peces del fondo de los arroyos Adair, Sweetwater y Logan, en el condado de Reynolds.",
+      "cost": "gratis",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Nadie debe comer lobina de boca grande ni de boca chica (largemouth y smallmouth bass) del lago Buteo, en el parque estatal Knob Noster, por el mercurio. Nadie debe comer huevas de esturión del río Missouri ni del Mississippi, por los PCB. El estado también dice que no se coman huevas de pescado en general.",
+      "cost": "gratis",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Hay más límites, como una comida al mes de esturión (shovelnose sturgeon) o buffalo de los ríos grandes. En el condado de Madison, el estado tiene un aviso especial por el plomo en los suckers, la carpa y otros peces del fondo. Lea primero cómo cortarlos y cocinarlos.",
+      "cost": "gratis",
+      "source": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Áselo u hornéelo en una rejilla para que la grasa escurra, y no use esa grasa. Eso baja los PCB más o menos a la mitad. No hace nada con el mercurio, que está en la carne, así que tampoco cuente con eso para el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de salud del estado, consejos sobre el pescado (866-628-9891)",
+      "why": "Pregunte por el pescado de su lago o río.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory"
+    },
+    {
+      "name": "Centro de Control de Envenenamientos (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en un tramo de agua. No puede decirle qué tiene el pez que lleva en la mano. En muchos lagos y arroyos pequeños nunca se han analizado los peces, así que sin aviso no quiere decir que se revisaron. Esta tarjeta nombra solo algunas de las aguas. Donde un río es la frontera, el otro estado puede tener sus propios consejos. Trata del pescado que usted pesca, no del de una tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked TN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

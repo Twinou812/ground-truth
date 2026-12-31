@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "Fish you catch (mercury, PCBs and PFAS)",
+ "category": "water",
+ "what_it_is": "Some fish in North Dakota lakes and rivers hold chemicals you can't see, smell or taste. The one in the state's advice is mercury, a metal that builds up in the meat. Big fish hold the most. A state study in 2023 also found some PFAS (forever chemicals) in every fish it tested from Lake Sakakawea.",
+ "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Some of it is natural, and some comes from burning coal and other fuels. PCBs came from old factories. PFAS come from factories, some firefighting foams, and waste. The state's guide covers mercury only.",
+ "health": [
+  {
+   "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+   "certainty": "moderate",
+   "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+   "certainty": "moderate",
+   "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from North Dakota fish, because fish also has fats that are good for you.",
+   "certainty": "low",
+   "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+ "limits": [
+  {
+   "label": "White bass over 21 inches, or yellow perch over 14, from any water",
+   "value": "0",
+   "unit": "meals, for everyone",
+   "note": "State advice from July 2003, because of mercury. The same goes for walleye over 26 inches from Devils Lake and over 33 from the Red River. It is advice, not a law.",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "label": "Walleye over 23 inches, in most of the state",
+   "value": "1",
+   "unit": "meal a month at most",
+   "note": "This is for most adults, from the July 2003 guide. Children 15 and younger should eat none over 19 inches. Anyone who is or may become pregnant, or is breastfeeding, should eat none over 23.",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Before you eat your catch, measure it and look it up in the state's chart. The chart is from July 2003, and we found nothing newer. It names Devils Lake, the Red River, Lake Oahe with the Missouri River, and Lake Sakakawea, and puts every other water together. Questions? Call the state on a weekday: 701-328-5210.",
+   "cost": "free",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "Pregnant, breastfeeding, may become pregnant, or feeding a child of 15 or younger? The state's 2003 guide says to avoid big fish altogether. In most waters here, that means no walleye over 19 inches for a child, or over 23 for you, and no northern pike over 28 inches for a child, or over 34 for you.",
+   "cost": "free",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "Count your meals. Keep the smaller fish and let the big ones go, as the state says. Don't add up the limits for two kinds of fish in one month. Cutting off skin and fat lowers PCBs, but it doesn't lower mercury.",
+   "cost": "free",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "Caught a fish with sores or lumps? Don't eat it. Wash your hands after you touch it.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State water quality office (701-328-5210)",
+   "why": "It keeps the fish guide. Ask if there is newer advice for your lake.",
+   "url": "https://deq.nd.gov/wq/WQ_FishAdvisory.aspx"
+  },
+  {
+   "name": "Your doctor or clinic",
+   "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "We read the state's whole guide on December 30, 2026, and matched the waters to ZIP codes ourselves, from Census maps, so a match can miss a place. The guide is from July 2003, and fish may have changed since. It covers mercury only. If your lake isn't named, that does not mean its fish are safe or were tested. Minnesota shares the Red River, and its newer advice is stricter. South Dakota shares Lake Oahe. When two states differ, we'd follow the stricter one. This card is about fish you catch, not fish from a store.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "North Dakota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE or MN card. The Spanish is an AI translation and no Spanish speaker has read it. State guide of July 2003, whole chart read by eye. The Game and Fish department's FAQ gives 2003 as its last update."
+}

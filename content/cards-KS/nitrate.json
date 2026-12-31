@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "Nitrate gets into groundwater mostly from farm fertilizer, septic systems and animal waste. Shallow wells, and wells near fields, barns or septic tanks, are more likely to have it. In the public records we use, about 1,044 of 7,263 Kansas wells were over 10 mg/L in their newest test, or 1 in 7. We counted that ourselves. Many of the tests are old, and the wells weren't picked at random. It is the limit for a natural or farm chemical that Kansas towns break most. In the last five years, 31 community systems were over it (Ground Truth counted them in EPA's file on December 30, 2026). EPA's file has one still open, Axtell.",
+  "most_at_risk": "Babies under 6 months who drink formula made with well water. Pregnant people may also want to know their level. Families on shallow wells in farm country, near a septic system, or in limestone country, where water sinks into the ground fast. City water is different: the law makes public water systems test for nitrate, so check the violations in your report.",
+  "what_you_can_do": [
+    {
+      "step": "Never boil water to get rid of nitrate. Boiling makes it stronger. No one should drink or cook with water over 10 mg/L, or use it for baby formula. If your lab says 'as nitrate,' the line is 45 instead of 10. Bathing is fine if no one swallows the water.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Is your well over 10 mg/L? Use bottled water for drinking, cooking and baby formula today. Never tested? Use bottled water for a baby until you know. If a baby's skin or lips look bluish, get medical help right away. Call 911 if the baby has trouble breathing or won't wake up.",
+      "cost": "cost of bottled water",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Test your well for nitrate every year, and before a baby comes home. The basic germ test doesn't show it, so ask for nitrate by name. Most county extension offices have a test kit. Use a lab the state has certified.",
+      "cost": "varies by lab",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "Is your well over the limit, or near corn or other crops? Ask the lab about pesticides and weed killers too. Kansas State University says to test for them when nitrate is over the limit. A good nitrate result says nothing about them.",
+      "cost": "varies by lab",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "Keep what makes nitrate away from the well. Don't store manure, or mix or store fertilizer, near it. Keep animal pens and septic lines well back too. A well driller can tell you how far the state's rules say.",
+      "cost": "varies",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "To treat the water, get a reverse osmosis system certified for nitrate. NSF lists no pitcher or simple carbon filter for nitrate. Test the treated water before anyone drinks it. For a baby under 6 months, bottled water is still the careful choice.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Ask how to get a home well tested, and the price.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Your county's K-State extension office",
+      "why": "Ask how to test a home well, for a test kit, and what a result means.",
+      "url": "https://extension.k-state.edu/about/statewide-locations/"
+    },
+    {
+      "name": "State Public Water Supply office (785-296-5514)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://www.kdhe.ks.gov/468/Disruption-in-Water-Service"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up a certified filter.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Nitrate can change with seasons, rain and nearby farming, so one test is a snapshot. Area data can't tell you your own well's level. No agency tests a home well unless the owner asks.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Old well tests counted in site-data/KS wells-grid.json (squares with 3 or more tested wells; shares are rounded, so counts say about). "
+}

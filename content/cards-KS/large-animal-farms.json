@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise thousands of animals in one place, like chickens, hogs or cows. Manure and used bedding are kept in ponds or piles and then spread on fields. They hold germs and nitrogen, and give off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "Kansas has many big cattle feedlots, and large hog and dairy farms too. State law says a new place that can hold 300 animal units or more must first sign up with the state. We didn't find a list we may use, so this report doesn't count them or map them.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "Distance from a new cattle feedlot of 1,000 animal units or more to a home",
+      "value": "4,000",
+      "unit": "feet",
+      "note": "It is 1,320 feet for 300 to 999 units. The biggest hog farms must be 5,000 feet away. Older farms are let off, and a neighbor can agree in writing to less. We found no number for how much smell is allowed.",
+      "source": "https://www.ksrevisor.gov/statutes/chapters/ch65/065_001_0071d.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Manure in a creek, a pond that is spilling, or spraying in the rain? Stay out of the water. Write down the place and time and take a photo from the road or your own land. Then call the state's spill line, day or night: 785-291-3333.",
+      "cost": "free",
+      "source": "https://www.epa.gov/epcra/state-contact-information-epcra-section-304-emergency-release-notification"
+    },
+    {
+      "step": "On a well? Test for germs and nitrate every year, and both after a flood. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger. Most county extension offices have a test kit.",
+      "cost": "varies by lab",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Want to know the rules for a farm near you? State law sets how far a new one must be from a home. To ask about one farm, write to the state's health and environment department and ask to see its permit file.",
+      "cost": "free",
+      "source": "https://www.ksrevisor.gov/statutes/chapters/ch65/065_001_0071d.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health and environment department",
+      "why": "Ask how to see a permit file.",
+      "url": "https://www.kdhe.ks.gov/"
+    },
+    {
+      "name": "State spill line, day and night (785-291-3333)",
+      "why": "If anyone is in danger, call 911 first.",
+      "url": "https://www.epa.gov/epcra/state-contact-information-epcra-section-304-emergency-release-notification"
+    },
+    {
+      "name": "Your county's K-State extension office",
+      "why": "Ask how to test a home well, for a test kit, and what a result means.",
+      "url": "https://extension.k-state.edu/about/statewide-locations/"
+    }
+  ],
+  "honest_limits": "This report doesn't count these farms in Kansas, or say how close one is to your home. No farm shown doesn't mean there is none. A farm with a permit hasn't broken a rule just by having one. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. The studies here are about hog farms in North Carolina, not farms in Kansas. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Distances: K.S.A. 65-171d. No count of farms was found that we may use."
+}

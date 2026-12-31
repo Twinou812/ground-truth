@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, acereras, refinerías, plantas de luz y de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de cierta cantidad de un químico de la lista. Los números son casi siempre cálculos anuales de las propias compañías. En Nueva Jersey hay 322 instalaciones en el archivo de la EPA para 2025 (Ground Truth las contó el 29 de diciembre de 2026).",
+  "what_you_can_do": [
+    {
+      "step": "¿Un incendio, una explosión, un olor fuerte a químicos o alguien herido? Primero aléjese, luego llame al 911. Después reporte el derrame o la fuga a la línea del estado: 877-927-6337.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/warndep/"
+    },
+    {
+      "step": "Para olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame a la misma línea: 877-927-6337. Reporte cada vez. Un registro de fechas y horas ayuda al inspector.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/warndep/"
+    },
+    {
+      "step": "¿Le preocupa un niño, un embarazo o un químico cercano? Llame al programa estatal de salud ambiental: 609-826-4984. Diga el nombre del químico o de la planta, si lo sabe, y lo que ha notado.",
+      "cost": "gratis",
+      "source": "https://www.nj.gov/health/ceohs/environmental-occupational/key-contacts/"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "¿Vive cerca de una planta grande? Mire AirNow en los días malos, cierre las ventanas cuando huela humo o químicos, y pida a la planta su teléfono de emergencia y cómo avisa a los vecinos.",
+      "cost": "gratis",
+      "source": "https://www.airnow.gov/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea ambiental del estado, WARN DEP (877-927-6337)",
+      "why": "Reporte un derrame, un olor fuerte, humo o basura tirada. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://dep.nj.gov/warndep/"
+    },
+    {
+      "name": "Programa estatal de salud ambiental (609-826-4984)",
+      "why": "Pregunte sobre la contaminación y su salud.",
+      "url": "https://www.nj.gov/health/ceohs/environmental-occupational/key-contacts/"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no dicen qué llegó a su casa. Muchas emisiones están permitidas. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico y muchos químicos, así que un lugar sin instalaciones del TRI igual puede tener contaminación.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 322 = tri in public/data/NJ/facilities.json (report year 2025)."
+}

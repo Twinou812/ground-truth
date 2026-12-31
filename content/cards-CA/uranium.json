@@ -1,0 +1,161 @@
+{
+  "id": "uranium",
+  "name": "Uranium",
+  "category": "well",
+  "what_it_is": "Uranium is a natural metal found in rock, soil and water. It is weakly radioactive, but in drinking water the main worry is its effect on the kidneys. Only a lab test can tell you if it is in your water.",
+  "where_it_comes_from": "Uranium in California well water comes naturally from rock, mostly granite and the sand and clay washed down from it. The San Joaquin Valley and the Sierra Nevada foothills are the best-known areas. In the east side of the San Joaquin Valley, U.S. Geological Survey (USGS) scientists found about 25 percent of the home wells they looked at (30 of 122) over the federal limit, in a 2010 study. They say farm watering and heavy pumping have pulled more uranium out of the soil and deeper into the ground. In Kern County's valley area, about 14 percent of the groundwater homes use is over the limit (33 wells, 2022). It shows up in other places too. In 2008 and 2009, 16 of 54 home wells the state tested for it in San Diego County were over the state limit.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. That state health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium, starting at about a third of the federal limit. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk. Two 2026 studies followed California teachers. In one, of about 56,000 women, more uranium in tap water went with slightly more ovarian cancer, but the link was weak and could be chance. In the other, of 53,100 women, it did not go with cancer of the uterus.",
+      "sources": [
+        "PMID:39983494",
+        "PMID:42564971",
+        "PMID:42485040",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in uranium for years, and babies fed formula mixed with that water. People with kidney disease should ask their doctor what level is fine for them. Home wells and very small shared systems are not tested by anyone unless the owner or the county does it. City water has to be tested, but the state says 26 public water systems went over the uranium limit in 2025, so check the violations in your report.",
+  "limits": [
+    {
+      "label": "California legal limit (public water)",
+      "value": "20",
+      "unit": "pCi/L",
+      "note": "This measures radioactivity, not weight. It is about 25 ppb in typical California water and 30 ppb by the textbook conversion, and some wells fall outside that. So it can be stricter than EPA's limit. Check which unit your lab report uses. In force since June 2006.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003. The violations in this app come from EPA's records.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "California health goal",
+      "value": "0.43",
+      "unit": "pCi/L",
+      "note": "About 0.5 ppb. Not a legal limit. The state's scientists set it at a one in a million risk of cancer over a lifetime. Many California wells are over it.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer and kidney harm as the reasons for its uranium rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use California's 20 pCi/L as a yardstick. If your lab reports in ppb, 25 is a careful line. If your result is close to it, ask the lab to measure pCi/L too.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of uranium. Boiling makes it stronger.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Is your well over 20 pCi/L, or over about 25 ppb? Use bottled water or treated water for drinking, cooking, baby formula and ice. This goes for everyone in the home, not only children.",
+      "cost": "cost of bottled water",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Bathing and showering in water with uranium is usually not a health concern, Connecticut's health department says. Uranium gets into the body mostly by swallowing.",
+      "cost": "free",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    },
+    {
+      "step": "Ask for a free test that includes uranium. Around Modesto, Turlock, Merced, Madera, Stockton and Yolo County, call 209-750-3867. In north Tulare County, call 559-325-4463. Most other free programs test only for nitrate, so say the word uranium.",
+      "cost": "free",
+      "source": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "step": "Anywhere else, ask a state-accredited lab for uranium by name. The usual yearly tests for germs and nitrate don't show it. If any uranium is found, Connecticut's advice is to test again about every five years.",
+      "cost": "varies, ask the lab",
+      "source": "https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf"
+    },
+    {
+      "step": "A reverse osmosis unit at the kitchen sink can take out up to about 90 percent of uranium if it is kept up. A very high well could still be over the limit, so test the treated water before you drink it, then every year. Buy an NSF-certified unit, and ask the seller for proof that it reduces uranium.",
+      "cost": "varies",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Valley Water Collaborative (209-750-3867)",
+      "why": "Free well tests that include uranium, from Merced and Madera north to Yolo County. If your home is lower-income or in a lower-income community, ask for help with uranium too.",
+      "url": "https://valleywaterc.org/"
+    },
+    {
+      "name": "Kaweah Water Foundation (559-325-4463)",
+      "why": "Free well tests in north Tulare County. The state lists it as testing for more than nitrate. Ask if uranium is included.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Self-Help Enterprises (well tests 559-802-1285; bottled water 559-802-1284)",
+      "why": "Lower-income homes on wells in Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus and Tulare counties. Tests are free if your income qualifies. For free bottled water, you need a test from the last year. Leave a message with your name and number.",
+      "url": "https://communitywatercenter.org/sjv-safe-water-resources"
+    },
+    {
+      "name": "State Water Board, SAFER program (916-445-5615)",
+      "why": "No safe water at home today? Ask for help here. It may not answer at night or on weekends. Also ask about free well tests where you live, and what renters can ask for. Tribal homes can call too.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Map of state-accredited labs",
+      "why": "Find a lab near you. Ask for uranium by name, the price, and which unit the report uses.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "Uranium can be high in one well and low in the next, so only a test of your own well tells you. The numbers here come from different years and from a small number of wells, and they describe areas, not your water. The state tested home wells for uranium in only three counties. We found no free uranium test for home wells in the Sierra foothills, the desert or San Diego County. Studies in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover uranium workers, mine waste and dust, or radon gas in the air.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) SAFER line 916-445-5615 and SAFER@waterboards.ca.gov: State Water Board rental well page (updated June 30, 2026) and its list of help for home wells (updated March 25, 2026). (b) Test advice and prices: State Water Board well owner guide, June 2025 (https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf): once a year for total coliform, nitrate and electrical conductivity; coliform $30 to $70, nitrate $25 to $60, arsenic $50 to $70, fluoride $50 to $70; 'please contact your local environmental health agency'. (c) Self-Help Enterprises 559-802-1285 (tests), 559-802-1284 (bottled water, needs a test from the last year), 559-802-1685 (dry wells): Community Water Center page and the state list. The nine counties are on the state list. (d) Labs: https://www.waterboards.ca.gov/drinking_water/certlic/labs/ links the ELAP map; it doesn't say if home-well owners can use the labs. (e) Central Coast free tests: https://sites.google.com/view/ccgroundwater and its FAQ, 1-844-613-5152; the site names no operator and no end date. HUMAN CHECK. (f) Valley Water Collaborative, own site: nitrate, arsenic, uranium, chromium, 1,2,3-TCP, DBCP, EDB; help for arsenic and uranium only for low-income homes or disadvantaged communities. (g) Kaweah: state list says 'Expanded Constituent Well Sampling' for the Kaweah Basin (north Tulare County), 559-325-4463; its own site gave no text. (h) Rental wells: see nitrate.json notes. || URANIUM. A FULL card (there is no base uranium card), built on the Oklahoma card, whose notes explain the older studies. Changed in health: another state's name was taken out ('a state health department in the Southwest' is New Mexico's, linked in the sources); two 2026 California studies were added to the cancer item. The label stays 'unknown'. ABSTRACTS READ TODAY ON PUBMED: 40381930 (https://doi.org/10.1053/j.ajkd.2025.04.008): 88,185 California Teachers Study women, hazard ratio 1.33 at 10 to under 15 ug/L against under 2; 10 is a third of 30. 42564971 (https://doi.org/10.1021/EHP.6c00169): ovarian cancer, 56,314 women with uranium data, 1.07 for each doubling (1.00 to 1.15), so borderline. 42485040 (https://doi.org/10.1001/jamanetworkopen.2026.24391): uterine cancer, 53,100 women, no link with uranium. 39983494 (https://doi.org/10.1016/j.scitotenv.2025.178849). 40272946 (https://doi.org/10.5888/pcd22.240122). LIMITS: state table, September 2025: 20 pCi/L (June 11, 2006), goal 0.43 pCi/L (2001); EPA 30 ug/L (December 8, 2003). An old OEHHA summary page still shows a 1998 goal of 2 pCi/L that was withdrawn: don't use it. UNITS: OEHHA's 2001 goal document (https://oehha.ca.gov/media/downloads/water/chemicals/phg/uranium801.pdf) uses 0.79 pCi per microgram for California water, so 20 pCi/L is about 25 ug/L; at the textbook 0.67 it is about 30. Massachusetts' guideline gives a range of 0.67 to 1.5. SECOND READER, SETTLED: the state's own limits table says EPA's 30 ug/L 'is equivalent to 20.1 pCi/L' at 0.67 pCi per ug, and OEHHA's 2001 document gives an average of 0.79 (standard deviation 0.10) for California water, so 20 pCi/L is 30 ppb or 25 ppb. The same document says single waters can run from 0.33 to 7, so near the line only a pCi/L result settles it. It also gives the goal as '0.5 ppb (0.43 pCi/L)'. The goal is set at a one in a million lifetime cancer risk (same document).\n 'Many California wells are over it' follows from USGS medians of about 5 pCi/L in the public wells of the eastern San Joaquin Valley. WHERE: USGS 2010 paper, https://ca.water.usgs.gov/pubs/2010/JurgensEtAl2010.pdf : 25% of domestic wells and 19% of all 350 wells over 30 ug/L; irrigation and pumping as causes; public wells over 20 pCi/L at least once: 103 of 941. Second reader: Table 1 read as 30 of 122 home wells (24.6%). Kern: https://pubs.usgs.gov/publication/sir20265012/full , 14%, 2022. San Diego: state table https://www.waterboards.ca.gov/water_issues/programs/gama/docs/dwprjct_tstng_smmry.pdf , 16 of 54 over 20 pCi/L; all three counties tested (Tulare, San Diego, Monterey) 18 of 146. SIERRA FOOTHILLS: USGS fact sheet 2012-3010 (https://pubs.usgs.gov/fs/2012/3010): Coarsegold and Wishon areas, about 31% of the main aquifer high in radioactive constituents as a group, data of 2003 to 2006, no uranium-only figure, so no number is printed. Kings area 37% and Madera-Chowchilla 9% high in one or more radioactive constituents, 77 and 27 wells, 2009 to 2015 (https://pubs.usgs.gov/of/2017/1162/ofr20171162.pdf). PUBLIC WELLS: 276 of 4,423 over 20 pCi/L at least once, 2007 to 2017; San Bernardino 57, Fresno 37, Madera 30 (https://www.waterboards.ca.gov/gama/docs/coc_radionuclides.pdf). 'Granite and the sand and clay washed down from it' is our plain wording for USGS's description; CHECK. 2025: Table 13 'Combined Uranium MCL 84 26' (state 2025 report), read as 84 violations at 26 systems. KIDNEY DISEASE LINE in most_at_risk is ours (kidneys are the target organ). TREATMENT, FORMULA, BOIL: New Mexico health department treatment page (reopened today: boiling 'will increase, not decrease, metals concentration'; 'up to about 90 percent'). BATHING and RETEST: Connecticut health department sheet, reopened today: retest about every five years if detected, treated water every year. NSF's public claims guide does not list uranium, so certified units may be hard to find. HUMAN CHECK: a clinician or toxicologist should read the health section. PHONES NOBODY HAS CALLED: 209-750-3867, 559-325-4463, 559-802-1285, 559-802-1284, 916-445-5615. SECOND READER'S LOG (what changed after these notes were written): ../CHECK-CA-CARDS-1.md."
+}

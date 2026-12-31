@@ -1,0 +1,134 @@
+{
+  "id": "perchlorate",
+  "name": "Perclorato",
+  "category": "water",
+  "what_it_is": "El perclorato es una sal que se disuelve fácilmente en el agua. Se usa en combustible para cohetes, fuegos artificiales y explosivos, y un poco se forma en la naturaleza. No tiene color ni olor, así que solo una prueba de laboratorio lo puede encontrar.",
+  "where_it_comes_from": "Dos plantas viejas de Henderson fabricaron perclorato, una de 1945 a 1998 y otra de 1958 a 1988. Llegó al agua subterránea y luego al Las Vegas Wash, un arroyo que desemboca en el lago Mead. En 1997 se encontró en la parte baja del río Colorado. La limpieza lo ha bajado mucho. En el Wash bajó de 1,200 ppb en octubre de 1998 a 53 ppb en abril de 2019. En el río, en Willow Beach, aguas abajo del lago, bajó de 9.7 a 1.0 ppb. En el sitio principal se habían sacado unos 13.3 millones de libras para fines de 2025. El estado dice que el agua de la llave del Las Vegas Valley Water District tuvo un promedio de 0.5 ppb en 2020. No encontramos un número más nuevo.",
+  "health": [
+    {
+      "statement": "El perclorato sí impide que el yodo entre en la tiroides, una glándula pequeña del cuello. En dosis altas, eso baja las hormonas de la tiroides que el cuerpo necesita para crecer y funcionar.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR) y la EPA, con base en estudios de personas y animales. ATSDR dice que voluntarios sanos que tomaron cantidades moderadas por poco tiempo no tuvieron problemas de la tiroides.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181",
+        "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+      ]
+    },
+    {
+      "statement": "Los niveles bajos pueden bajar un poco las hormonas de la tiroides en algunas mujeres, sobre todo si están embarazadas o consumen poco yodo. No todos los estudios están de acuerdo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 1,880 mujeres embarazadas del sur de California, donde una planta había contaminado el agua a niveles cercanos a 6 ppb, encontró hormonas más bajas en las que tenían más perclorato. Un estudio nacional de 2,299 personas encontró una relación en las mujeres, pero no en los hombres. Un estudio de 430 mujeres embarazadas en China no encontró una relación clara.",
+      "sources": [
+        "PMID:26485730",
+        "PMID:17185277",
+        "PMID:39236867"
+      ]
+    },
+    {
+      "statement": "En madres que ya tienen la tiroides baja en el embarazo, los niveles altos pueden estar relacionados con puntajes más bajos en las pruebas de sus hijos. Un solo estudio no puede resolver esto.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 487 madres con hormonas de la tiroides bajas, en Gales e Italia, y de sus hijos a los 3 años. Los hijos de las madres con más perclorato estaban más seguido en el diez por ciento más bajo de IQ (coeficiente intelectual). Los autores dijeron que hay que repetirlo. La mayoría de estas mujeres también consumía poco yodo.",
+      "sources": [
+        "PMID:25057878"
+      ]
+    },
+    {
+      "statement": "No se sabe si las cantidades que hubo antes en el agua de la llave de Las Vegas afectaron a los bebés. El único estudio que encontramos no vio ninguna diferencia.",
+      "certainty": "unknown",
+      "who_studied": "Un estudio comparó un análisis de sangre de la tiroides de recién nacidos de Las Vegas, donde el agua tenía entonces hasta 15 ppb, con recién nacidos de Reno, donde no se encontró nada. Abarcó de diciembre de 1998 a octubre de 1999. Miró una sola hormona, no cómo crecieron los niños. Lo hizo una compañía de consultoría, y el resumen no dice quién lo pagó.",
+      "sources": [
+        "PMID:11091365"
+      ]
+    },
+    {
+      "statement": "No se sabe si el perclorato causa cáncer en las personas. ATSDR no encontró estudios en personas. Ratas y ratones que lo recibieron por mucho tiempo tuvieron cáncer de tiroides.",
+      "certainty": "unknown",
+      "who_studied": "La hoja informativa de ATSDR, revisada por última vez en marzo de 2014. Dice que la Academia Nacional de Ciencias consideró poco probable que cause cáncer de tiroides en las personas.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, sobre todo si la madre tiene la tiroides baja o consume poco yodo. Los bebés y los niños pequeños, porque necesitan las hormonas de la tiroides para crecer. Las personas que toman agua de un pozo de casa cerca de las plantas viejas de Henderson tienen más razón para pedir una prueba.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "todavía no hay",
+      "unit": "",
+      "note": "En enero de 2026 la EPA propuso tres opciones: 20, 40 u 80 ppb. Debe firmar la regla final a más tardar el 21 de mayo de 2027. Mientras no haya un límite vigente, ningún sistema de agua puede tener una infracción por esto.",
+      "source": "https://www.epa.gov/dwstandardsregulations/perchlorate-drinking-water"
+    },
+    {
+      "label": "Meta de salud propuesta por la EPA",
+      "value": "20",
+      "unit": "ppb",
+      "note": "Propuesta, no final. Una meta no es obligatoria.",
+      "source": "https://www.epa.gov/dwstandardsregulations/perchlorate-drinking-water"
+    },
+    {
+      "label": "Nivel de acción provisional de Nevada",
+      "value": "18",
+      "unit": "ppb",
+      "note": "Lo fijó el estado para su trabajo de limpieza. No es una ley de agua potable.",
+      "source": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Tiene agua de la ciudad en el valle de Las Vegas? El último promedio que encontramos, 0.5 ppb en 2020, está muy por debajo de los 18 del estado. Pida a su propia oficina de agua el resultado más nuevo de perclorato y su fecha. Para el Las Vegas Valley Water District, llame al 702-258-3215. Henderson, North Las Vegas y Boulder City tienen sus propias oficinas de agua.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    },
+    {
+      "step": "¿Está embarazada, piensa estarlo, da pecho o tiene un problema de la tiroides? Pregunte a su médico sobre su tiroides y sobre el yodo. Siga tomando las vitaminas que le indicó su médico, pero no agregue pastillas de yodo por su cuenta, porque demasiado también puede alterar la tiroides.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+    },
+    {
+      "step": "¿Tiene un pozo de casa en Henderson o cerca? Llame al estado en Las Vegas al 702-668-3900. Pregunte si su pozo está cerca del agua subterránea contaminada, y qué laboratorio analiza el perclorato por su nombre. Las pruebas de pozo comunes no lo buscan. Hasta saberlo, use agua embotellada si está embarazada, y para la fórmula del bebé.",
+      "cost": "llamar es gratis; la prueba varía",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181"
+    },
+    {
+      "step": "No cuente con hervir el agua. La EPA dice que hervir mata gérmenes, pero no quita químicos. El perclorato es una sal, así que se queda en la olla.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Las duchas y los baños no son la preocupación. Massachusetts, que tiene su propio límite legal de 2 ppb, dice que el perclorato que entra por la piel no es motivo de preocupación. Los niños pequeños no deben tragar agua del baño que lo tenga.",
+      "cost": "gratis",
+      "source": "https://www.mass.gov/guides/perchlorate-frequently-asked-questions"
+    },
+    {
+      "step": "¿Piensa en un filtro? Muchos solo mejoran el sabor. Busque un sistema de ósmosis inversa certificado con la norma NSF/ANSI 58 para reducir el perclorato ('perchlorate reduction' en la etiqueta), y pida al vendedor una prueba por escrito. Cambie el filtro a tiempo, y haga analizar el agua filtrada.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/knowledge-library/nsf-ansi-58-reverse-osmosis-drinking-water-treatment-systems"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP): división de protección ambiental de Nevada, oficina de Las Vegas (702-668-3900)",
+      "why": "La limpieza de Henderson y los pozos de casa cercanos.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    },
+    {
+      "name": "NDEP, Bureau of Safe Drinking Water: oficina estatal de agua potable (775-687-9521)",
+      "why": "Perclorato en un sistema de agua público, y ayuda para entender una prueba.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Las Vegas Valley Water District (distrito de agua del valle de Las Vegas), calidad del agua (702-258-3215)",
+      "why": "Pida el resultado más nuevo de perclorato.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Preguntas sobre su tiroides, el yodo y el embarazo.",
+      "url": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+    }
+  ],
+  "honest_limits": "Los sistemas de agua todavía no tienen que reportar el perclorato, así que puede que no haya un número para su llave. El informe de 2025 del Las Vegas Valley Water District no lo menciona. Los 0.5 ppb son un promedio de un distrito de agua en 2020, dado por el estado. Los números del Wash y del río son de 2019 y no son agua de la llave. No encontramos una lista de pozos de casa analizados. Una hoja de 2025 de la limpieza, en el sitio web del estado, dice que el agua subterránea no es una fuente de agua potable de la ciudad de Henderson. Eso no incluye los pozos de casa.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/perchlorate.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

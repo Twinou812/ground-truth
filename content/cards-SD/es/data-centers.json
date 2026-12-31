@@ -1,0 +1,115 @@
+{
+  "where_it_comes_from": "La mayoría de los centros de datos grandes de Dakota del Sur son todavía solo planes. Una noticia del 24 de diciembre de 2026 nombraba uno grande en funcionamiento: un sitio de 30 megavatios para criptomonedas en el condado de Sully, el más grande del estado. Un proyecto de 500 megavatios en el noreste de Sioux Falls estaba detenido, con una reunión del concejo el 12 de enero de 2027. Uno de 430 megavatios cerca de Toronto, en el condado de Deuel, estaba en pausa. Cerca de Huron se propuso uno de hasta 200 megavatios. El de Leola estaba parado. Mucha gente local se ha opuesto. En junio de 2026, el 78 por ciento de los votantes del condado de Butte apoyó prohibirlos, y en diciembre el condado aprobó una pausa de cinco años. Aberdeen tiene una pausa hasta julio de 2027, y la del condado de Yankton se revisa en enero. Huron tiene una pausa de 62 días desde el 7 de diciembre. Los planes cambian rápido, y puede que algunos nunca se construyan.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los motores de respaldo en los centros de datos de Dakota del Sur, ni un estudio de salud de las personas que viven cerca.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos pruebas públicas de ruido en sitios de Dakota del Sur, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan los centros de datos en Dakota del Sur, ni el efecto en el suministro de un pueblo en particular. Una ley estatal de 2026 debe hacer público ese dato en los más grandes.",
+      "certainty": "unknown",
+      "who_studied": "La ley Senate Bill 135, firmada el 24 de marzo de 2026. Un centro de datos que necesita 10 megavatios o más debe decir a las compañías locales de agua y a la junta estatal de agua cuánta usará, antes de funcionar. No puede usar más de lo que permita la junta, y las casas y los servicios públicos esenciales van primero. Debe informar su uso dos veces al año, y el estado debe hacer públicos los números. Todavía no encontramos los galones de ningún sitio.",
+      "sources": [
+        "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. La ley de Dakota del Sur de 2026 dice que un centro de datos grande debe pagar a las compañías de luz todos los costos que justamente le correspondan, aunque se vaya. No encontramos ningún estudio sobre las facturas de los hogares en Dakota del Sur.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. En 2026 no se aprobaron los proyectos para darles una rebaja del impuesto estatal sobre las ventas.",
+      "certainty": "contested",
+      "who_studied": "Noticias de marzo de 2026. La próxima sesión de la legislatura empieza el 12 de enero de 2027, así que el tema puede volver. No encontramos una cuenta del estado de los empleos creados ni de los impuestos pagados.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/398176",
+        "https://route-fifty.com/infrastructure/2026/03/data-center-restrictions-signed-south-dakota-law-after-push-incentives-failed/412358/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Tamaño que cubre la ley de centros de datos de Dakota del Sur de 2026",
+      "value": "10",
+      "unit": "megavatios o más",
+      "note": "Se cuenta en el momento de mayor uso de luz. La ley cubre los costos de la electricidad, los límites de agua y los informes de agua. No es un límite de salud.",
+      "source": "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+    },
+    {
+      "label": "El centro de datos más grande que funciona en el estado",
+      "value": "30",
+      "unit": "megavatios",
+      "note": "En el condado de Sully, para criptomonedas, según una noticia del 24 de diciembre de 2026. Los más grandes son solo planes.",
+      "source": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del concejo de su ciudad, de la comisión del condado y de planeación, o mande un comentario por escrito. El estado no puede anular las reglas locales sobre centros de datos, así que esos votos cuentan. En Sioux Falls, un comité se reúne el 4 de enero y el concejo el 12 de enero de 2027. Confirme la fecha antes de ir.",
+      "cost": "gratis",
+      "source": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+    },
+    {
+      "step": "Pida los números del agua. Un centro de datos de 10 megavatios o más debe informar cuánta agua usa dos veces al año, y el estado debe hacerlo público. Llame a DANR, la agencia ambiental del estado, al 605-773-5559 y pida los informes de agua de los centros de datos, y cualquier límite que haya puesto la junta estatal de agua.",
+      "cost": "gratis",
+      "source": "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto funcionarán los generadores? ¿Quién paga las líneas eléctricas nuevas? ¿Qué pasa con el terreno si se van?",
+      "cost": "gratis",
+      "source": "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? La Public Utilities Commission (comisión de servicios públicos) revisa los contratos especiales de luz entre los centros de datos y las compañías que regula. Una ley de 2026 le permite cobrar ese trabajo al centro de datos. Llame al 800-332-1782 y pregunte cómo comentar. ¿Su luz es de una cooperativa o una ciudad? Pone sus propias tarifas; pregunte a su junta.",
+      "cost": "gratis",
+      "source": "https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306640.pdf?Year=2026"
+    },
+    {
+      "step": "¿Ruido, humo, polvo o luces fuertes? Lleve un registro con la fecha, la hora y lo que notó. Por ruido y luces, llame a su ciudad o condado. Por humo o polvo, llame al programa de aire del estado, 605-773-3151. Por un derrame de combustible, llame al 605-773-3296, o al 605-773-3231 de noche.",
+      "cost": "gratis",
+      "source": "https://danr.sd.gov/Agriculture/Inspection/Spills/default.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El concejo de su ciudad o la comisión de su condado",
+      "why": "Aquí se deciden el uso del terreno, las reglas de ruido, las pausas y las prohibiciones.",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+    },
+    {
+      "name": "South Dakota Public Utilities Commission, PUC: comisión de servicios públicos (605-773-3201 o 800-332-1782)",
+      "why": "Contratos y tarifas de luz de las compañías que regula el estado. No atiende la luz de cooperativas, ciudades ni tribus.",
+      "url": "https://puc.sd.gov/consumer/consumercomplaints.aspx"
+    },
+    {
+      "name": "DANR, agencia ambiental del estado, línea principal (605-773-5559)",
+      "why": "Informes de agua de los centros de datos, derechos de agua y permisos. Pida el Water Rights Program (programa de derechos de agua).",
+      "url": "https://danr.sd.gov/Agriculture/Inspection/Spills/default.aspx"
+    },
+    {
+      "name": "Línea estatal de derrames (605-773-3296 entre semana de 8 a 5, hora central; 605-773-3231 de noche y en fin de semana)",
+      "why": "Un derrame de combustible o químicos. Llame primero al 911 si alguien está en peligro.",
+      "url": "https://danr.sd.gov/Agriculture/Inspection/Spills/default.aspx"
+    }
+  ],
+  "honest_limits": "Mucho de lo que pasa con los centros de datos en Dakota del Sur no es público o sigue cambiando. Para la lista de sitios usamos noticias, no una lista del estado, y puede faltar alguno pequeño. Lo que leímos no nombra a la compañía que usaría el sitio de Sioux Falls. Las promesas de las compañías no son mediciones, y nadie puede medir un lugar que no está funcionando. La nueva ley del estado tiene menos de un año, no vimos que ponga un castigo, y no hemos visto un primer informe de agua. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta se escribió con ayuda de Claude, una inteligencia artificial de la empresa Anthropic. Anthropic le compra mucha capacidad de cómputo a Amazon, Google, Microsoft y otras compañías. Según las noticias, Amazon y Google han puesto, cada una, miles de millones de dólares en Anthropic. Microsoft también acordó poner dinero. No encontramos ningún registro público que relacione a Anthropic con un centro de datos en Dakota del Sur, al 28 de diciembre de 2026. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

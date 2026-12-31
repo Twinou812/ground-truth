@@ -1,0 +1,927 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      60,
+      69
+    ]
+  ],
+  "water_lookup": "https://maps.dph.ct.gov/arcgis/apps/experiencebuilder/experience?id=b8f5c344dfa54cd29b65d11c113bbf1e",
+  "water_office": {
+    "phone": "8605097333",
+    "en": "the state's Drinking Water Section",
+    "es": "a la oficina estatal de agua potable (Drinking Water Section)"
+  },
+  "links": {
+    "boil": "https://portal.ct.gov/dph/communications/crisis-and-emergency-risk-communication/boil-water-notices-and-advisories",
+    "radon": "https://portal.ct.gov/dph/environmental-health/radon/radon-program",
+    "pfas": "https://portal.ct.gov/dph/environmental-health/pfas-information/pfas-general-information"
+  },
+  "fish_list": {
+    "url": "https://portal.ct.gov/fish",
+    "read": "2026-12-29"
+  },
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "zips": [
+        "06033",
+        "06040",
+        "06042",
+        "06066",
+        "06074"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the town of Manchester, in Hartford County",
+        "es": "Consejo sobre el agua para el pueblo de Manchester, en el condado de Hartford"
+      },
+      "en": "Is your water from the town of Manchester? In EPA's tests, PFOS, a forever chemical, was 16 parts per trillion (ppt) at one group of wells in October 2023 and April 2024. The state's advice level is 10. Over it, the state says to use other water for baby formula, and for children and anyone pregnant or nursing. The town mixes water from many sources, so ask if your area gets well water, and for the newest test. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del pueblo de Manchester? En pruebas de la EPA, el PFOS, un químico eterno, estaba en 16 partes por billón (ppt) en un grupo de pozos en octubre de 2023 y abril de 2024. El nivel que aconseja el estado es 10. Si se pasa, el estado dice que use otra agua para la fórmula, los niños y quien esté embarazada o amamante. El pueblo mezcla agua de varias fuentes: pregunte si a su zona llega agua de pozo, y pida la prueba más nueva. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the town of Manchester: ask if your area gets well water, and for the newest PFAS (forever chemicals) test: 860-647-3131. Until you know, use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), for baby formula, children, and anyone pregnant or nursing. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del pueblo de Manchester: pregunte si a su zona llega agua de pozo, y pida la prueba más nueva de los PFAS (químicos eternos): 860-647-3131. Hasta saberlo, use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para la fórmula del bebé, los niños y quien esté embarazada o amamante. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "CT0770021"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0770021"
+      ],
+      "en": "What to do about PFAS is in the box above. The town's own page says PFOS at its New State Road wells is often over the state's level of 10, and that it is studying how to treat the water.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La página del pueblo dice que el PFOS de sus pozos de New State Road pasa seguido el nivel de 10 del estado, y que estudia cómo tratar el agua.",
+      "url": "https://www.manchesterct.gov/Government/Departments/Water-and-Sewer-Department/Laboratory-Results",
+      "link": {
+        "en": "Read the town's test page",
+        "es": "Leer la página de pruebas del pueblo"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "06470",
+        "06482",
+        "06801"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Aquarion's Newtown system, in Fairfield County",
+        "es": "Consejo sobre el agua para el sistema de Aquarion en Newtown, en el condado de Fairfield"
+      },
+      "en": "Is your water from Aquarion's Newtown system? In EPA's tests, PFOS, a forever chemical, was 11.4 parts per trillion (ppt) at one well in April 2023 and 12.7 in October 2023. The state's advice level is 10. Over it, the state says to use other water for baby formula, and for children and anyone pregnant or nursing. Another point was lower, at 5.3. We couldn't open the company's page to see if the well is in use. Ask. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema de Aquarion en Newtown? En pruebas de la EPA, el PFOS, un químico eterno, estaba en 11.4 partes por billón (ppt) en un pozo en abril de 2023 y en 12.7 en octubre de 2023. El nivel que aconseja el estado es 10. Si se pasa, el estado dice que use otra agua para la fórmula, los niños y quien esté embarazada o amamante. Otro punto salió más bajo, en 5.3. No pudimos abrir la página de la compañía para ver si el pozo se usa. Pregunte. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Aquarion's Newtown system: ask if the Chimney Heights well is in use, and for the newest PFAS (forever chemicals) test: 203-926-4320. Until you know, use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), for baby formula, children, and anyone pregnant or nursing. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema de Aquarion en Newtown: pregunte si se usa el pozo Chimney Heights, y pida la prueba más nueva de los PFAS (químicos eternos): 203-926-4320. Hasta saberlo, use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para la fórmula del bebé, los niños y quien esté embarazada o amamante. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "CT0970011"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0970011"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here are from 2023. They don't show if a filter was added, or a well shut, since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí son de 2023. No muestran si después se puso un filtro o se cerró un pozo.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "06423"
+      ],
+      "heading": {
+        "en": "Water advice for Goodspeed Actor Housing, in Middlesex County",
+        "es": "Consejo sobre el agua para Goodspeed Actor Housing, en el condado de Middlesex"
+      },
+      "en": "Is your water from Goodspeed Actor Housing (The Village)? In its newest lead test in EPA's file, for the period that ended December 31, 2025, 1 in 10 taps tested had 21.6 parts per billion (ppb) or more. The action level is 15. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help.",
+      "es": "¿Su agua viene de Goodspeed Actor Housing (The Village)? En su prueba de plomo más nueva en el archivo de la EPA, del período que terminó el 31 de diciembre de 2025, 1 de cada 10 llaves analizadas tuvo 21.6 partes por mil millones (ppb) o más. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Goodspeed Actor Housing: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. Ask the people who run it for the newest test, or call the state: 860-509-7333.",
+        "es": "Si su agua viene de Goodspeed Actor Housing: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Pida la prueba más nueva a quienes lo manejan, o llame al estado: 860-509-7333.",
+        "priority": -1,
+        "systems": [
+          "CT0419211"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0419211"
+      ],
+      "en": "What to do about lead is in the box above. EPA's file also shows three lead and copper rule violations still open since March and June 2026. Ask what is left to do.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El archivo de la EPA también muestra tres infracciones de la regla de plomo y cobre abiertas desde marzo y junio de 2026. Pregunte qué falta por hacer.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "06281"
+      ],
+      "heading": {
+        "en": "Water advice for Pinecrest Condominiums, in Windham County",
+        "es": "Consejo sobre el agua para Pinecrest Condominiums, en el condado de Windham"
+      },
+      "en": "Is your water from Pinecrest Condominiums? EPA's file shows arsenic over the limit from April 2024 through March 2026. EPA marks that as archived, which closes the paperwork. It doesn't show that the water got better. Ask the people who run it for the newest test. Until you see it under 10 parts per billion (ppb), bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de Pinecrest Condominiums? El archivo de la EPA muestra arsénico por encima del límite de abril de 2024 a marzo de 2026. La EPA lo marca como archivado, lo que cierra el trámite. No muestra que el agua mejoró. Pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo de 10 partes por mil millones (ppb), el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Pinecrest Condominiums: use bottled water to drink, cook and mix baby formula until you see a new test with arsenic under 10 parts per billion. EPA's file shows it over the limit from April 2024 through March 2026. Ask the people who run it. Don't boil it: that makes arsenic stronger.",
+        "es": "Si su agua viene de Pinecrest Condominiums: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva con menos de 10 partes por mil millones de arsénico. El archivo de la EPA la muestra por encima del límite de abril de 2024 a marzo de 2026. Pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el arsénico.",
+        "priority": -1,
+        "systems": [
+          "CT1698041"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1698041"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "06259"
+      ],
+      "heading": {
+        "en": "Water advice for Seely-Brown Village, in Windham County",
+        "es": "Consejo sobre el agua para Seely-Brown Village, en el condado de Windham"
+      },
+      "en": "Is your water from Seely-Brown Village? EPA's file shows arsenic over the limit from October 2025 through March 2026. EPA marks that as archived, which closes the paperwork. It doesn't show that the water got better. Ask the people who run it for the newest test. Until you see it under 10 parts per billion (ppb), bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de Seely-Brown Village? El archivo de la EPA muestra arsénico por encima del límite de octubre de 2025 a marzo de 2026. La EPA lo marca como archivado, lo que cierra el trámite. No muestra que el agua mejoró. Pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo de 10 partes por mil millones (ppb), el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Seely-Brown Village: use bottled water to drink, cook and mix baby formula until you see a new test with arsenic under 10 parts per billion. EPA's file shows it over the limit from October 2025 through March 2026. Ask the people who run it. Don't boil it: that makes arsenic stronger.",
+        "es": "Si su agua viene de Seely-Brown Village: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva con menos de 10 partes por mil millones de arsénico. El archivo de la EPA la muestra por encima del límite de octubre de 2025 a marzo de 2026. Pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el arsénico.",
+        "priority": -1,
+        "systems": [
+          "CT1121131"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1121131"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1040011"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "In EPA's tests, PFOS, a forever chemical, was 14.1 and 16.2 parts per trillion at the Norwich Town well in 2023. The state's advice level is 10. In August 2023 the utility said that well's water had not gone to customers in over four years. Its 2025 report calls the well a reserve. Ask if it has been used since.",
+      "es": "En las pruebas de la EPA, el PFOS, un químico eterno, estaba en 14.1 y 16.2 partes por billón en el pozo Norwich Town en 2023. El nivel que aconseja el estado es 10. En agosto de 2023 la compañía dijo que el agua de ese pozo no llegaba a los clientes desde hacía más de cuatro años. Su informe de 2025 lo llama pozo de reserva. Pregunte si se ha usado desde entonces.",
+      "url": "https://norwichpublicutilities.com/DocumentCenter/View/315/PFAS-Testing-Results",
+      "link": {
+        "en": "Read the utility's PFAS sheet",
+        "es": "Leer la hoja de la compañía sobre los PFAS"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1480011"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "In EPA's tests, PFOS, a forever chemical, was 13.9 parts per trillion at the Oak Street well in July 2025 and 10.6 in February 2026. The state's advice level is 10. The town's 2025 water report says the well is not in use now. Ask the town if that changes.",
+      "es": "En las pruebas de la EPA, el PFOS, un químico eterno, estaba en 13.9 partes por billón en el pozo de Oak Street en julio de 2025 y en 10.6 en febrero de 2026. El nivel que aconseja el estado es 10. El informe del agua del pueblo de 2025 dice que ese pozo no se usa ahora. Pregunte al pueblo si eso cambia.",
+      "url": "https://www.wallingfordct.gov/wwd.wq.ccr.2025",
+      "link": {
+        "en": "Read the town's 2025 water report",
+        "es": "Leer el informe del agua del pueblo de 2025"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1030011"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "In EPA's tests, PFOS, a forever chemical, was 8.9 parts per trillion at the wells in April 2024 and 11.2 in June 2024, or about 10 on average (Ground Truth worked that out). The state's advice level is 10. The utility says wells gave about 11 of every 100 gallons in 2025. Ask if your area gets well water: 203-847-7387. Ask above all if you are pregnant or nursing, or mix baby formula.",
+      "es": "En las pruebas de la EPA, el PFOS, un químico eterno, estaba en 8.9 partes por billón en los pozos en abril de 2024 y en 11.2 en junio de 2024, cerca de 10 en promedio (lo calculó Ground Truth). El nivel que aconseja el estado es 10. La compañía dice que los pozos dieron unos 11 de cada 100 galones en 2025. Pregunte si a su zona llega agua de pozo: 203-847-7387. Pregunte sobre todo si está embarazada, amamanta o prepara fórmula de bebé.",
+      "url": "https://www.firstdistrictwater.org/2025-water-quality-report",
+      "link": {
+        "en": "Read the utility's 2025 water report",
+        "es": "Leer el informe del agua de 2025 de la compañía"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0110051"
+      ],
+      "en": "EPA's file shows two violations of the germ testing rule still open here since June 19, 2026. Our file doesn't say if germs were found or a step was missed. It also shows E. coli, a sign of human or animal waste, in September 2023 and August 2024, both marked resolved. Ask the people who run it if the water is safe to drink now, or call the state: 860-509-7333.",
+      "es": "El archivo de la EPA muestra aquí dos infracciones de la regla de pruebas de gérmenes abiertas desde el 19 de junio de 2026. Nuestro archivo no dice si se encontraron gérmenes o si faltó un paso. También muestra E. coli, señal de desechos de personas o animales, en septiembre de 2023 y agosto de 2024, las dos marcadas como resueltas. Pregunte a quienes lo manejan si el agua es segura para tomar ahora, o llame al estado: 860-509-7333.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0180171"
+      ],
+      "en": "EPA's file has two entries for the germ testing rule here that began on July 28, 2025. One is marked resolved and one is still open, so we show it as open. Our file doesn't say if germs were found or a step was missed. Ask the people who run it for the newest test.",
+      "es": "El archivo de la EPA tiene aquí dos registros de la regla de pruebas de gérmenes que empezaron el 28 de julio de 2025. Uno está marcado como resuelto y otro sigue abierto, así que lo mostramos como abierto. Nuestro archivo no dice si se encontraron gérmenes o si faltó un paso. Pida la prueba más nueva a quienes lo manejan.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1600061"
+      ],
+      "en": "EPA's file shows a groundwater rule violation still open here since March 2, 2026. That rule is about keeping germs out of wells. It doesn't say germs were found. Ask the people who run it, or the state at 860-509-7333, if the water is safe to drink now.",
+      "es": "El archivo de la EPA muestra aquí una infracción de la regla del agua subterránea abierta desde el 2 de marzo de 2026. Esa regla es para mantener los gérmenes fuera de los pozos. No dice que se encontraron gérmenes. Pregunte a quienes lo manejan, o al estado al 860-509-7333, si el agua es segura para tomar ahora.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0860031"
+      ],
+      "en": "In the newest test in EPA's file, for the period that ended June 30, 2026, 1 in 10 taps here had 1.57 mg/L of copper or more. The action level is 1.3. A lead and copper rule violation has also been open since January 18, 2023. Too much copper can upset your stomach. Run the cold tap until it feels colder before you drink, and ask what is being done: 860-464-0232.",
+      "es": "En la prueba más nueva del archivo de la EPA, del período que terminó el 30 de junio de 2026, 1 de cada 10 llaves de aquí tuvo 1.57 mg/L de cobre o más. El nivel de acción es 1.3. También hay una infracción de la regla de plomo y cobre abierta desde el 18 de enero de 2023. Demasiado cobre puede caerle mal al estómago. Deje correr el agua fría hasta que salga más fría antes de tomar, y pregunte qué están haciendo: 860-464-0232.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0580031"
+      ],
+      "basis": {
+        "en": "the lead and copper test in EPA's file",
+        "es": "la prueba de plomo y cobre del archivo de la EPA"
+      },
+      "advice": true,
+      "en": "In the newest test in EPA's file, for the period that ended June 30, 2026, 1 in 10 taps here had 2.68 mg/L of copper or more, about twice the action level of 1.3. Lead was 15 parts per billion, right at its action level. Both come from pipes, so your tap may differ. Use only cold water to drink and cook, ask for a test of your own tap, and for baby formula use a filter certified for lead.",
+      "es": "En la prueba más nueva del archivo de la EPA, del período que terminó el 30 de junio de 2026, 1 de cada 10 llaves de aquí tuvo 2.68 mg/L de cobre o más, cerca del doble del nivel de acción de 1.3. El plomo estaba en 15 partes por mil millones, justo en su nivel de acción. Los dos vienen de los tubos, así que su llave puede ser distinta. Use solo agua fría para tomar y cocinar, pida que analicen su llave, y para la fórmula del bebé use un filtro certificado para plomo.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT1120041"
+      ],
+      "en": "EPA's file shows TTHM, a chemical left by disinfection, over the limit here from April 2024 through March 2026. The newest entries are marked archived, which closes the paperwork. It doesn't show that the water got better. The risk builds over many years. Ask the people who run it for the newest test. The card on disinfection byproducts says what helps at home.",
+      "es": "El archivo de la EPA muestra TTHM, un químico que deja la desinfección, por encima del límite aquí de abril de 2024 a marzo de 2026. Los registros más nuevos están marcados como archivados, lo que cierra el trámite. No muestra que el agua mejoró. El riesgo crece con muchos años. Pida la prueba más nueva a quienes lo manejan. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0570011",
+        "CT1350011",
+        "CT0350011",
+        "CT0900011"
+      ],
+      "en": "EPA's map draws Aquarion's water systems in Greenwich, Stamford, Darien and New Canaan as part of one bigger system. Ground Truth split that area along town lines, so each town's own record shows. The people inside each part come close to the number EPA says it serves. Near a town line, check your bill.",
+      "es": "El mapa de la EPA dibuja los sistemas de agua de Aquarion en Greenwich, Stamford, Darien y New Canaan como parte de uno más grande. Ground Truth dividió esa zona por los límites de los pueblos, para que salga el registro propio de cada uno. Las personas dentro de cada parte son casi las que la EPA dice que atiende. Cerca del límite de un pueblo, revise su recibo.",
+      "url": "https://maps.dph.ct.gov/arcgis/apps/experiencebuilder/experience?id=b8f5c344dfa54cd29b65d11c113bbf1e",
+      "link": {
+        "en": "See the state's own map",
+        "es": "Ver el mapa del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "CT0970011"
+      ],
+      "en": "Newtown has two Aquarion systems, and EPA's map draws them as one. Ground Truth gave the part around the town center, and the part in Bethel, to this system. That is our best reading, not the company's. Check your bill to see which one is yours.",
+      "es": "Newtown tiene dos sistemas de Aquarion, y el mapa de la EPA los dibuja como uno. Ground Truth le dio a este sistema la parte del centro del pueblo y la de Bethel. Es nuestra mejor lectura, no la de la compañía. Mire su recibo para saber cuál es el suyo.",
+      "url": "https://maps.dph.ct.gov/arcgis/apps/experiencebuilder/experience?id=b8f5c344dfa54cd29b65d11c113bbf1e",
+      "link": {
+        "en": "See the state's own map",
+        "es": "Ver el mapa del estado"
+      }
+    },
+    {
+      "section": "water",
+      "en": "We found no state table of PFAS (forever chemicals) results for every water system in Connecticut, so this report has only EPA's tests, and those cover 65 systems. No result here doesn't mean none was found. Ask your water company.",
+      "es": "No encontramos una tabla del estado con los resultados de PFAS (químicos eternos) de cada sistema de agua de Connecticut, así que este informe solo tiene las pruebas de la EPA, y esas cubren 65 sistemas. Que aquí no haya resultado no quiere decir que no se encontró nada. Pregunte a su compañía de agua.",
+      "url": "https://portal.ct.gov/dph/environmental-health/pfas-information/pfas-general-information",
+      "link": {
+        "en": "See the state's PFAS page",
+        "es": "Ver la página del estado sobre los PFAS"
+      }
+    },
+    {
+      "section": "well",
+      "en": "In 2021 the state and the U.S. Geological Survey estimated that about 4 of every 100 private wells in Connecticut are over the arsenic limit for public water, and about 5 of every 100 are over the uranium limit. You can't see, taste or smell either one, and two wells side by side can differ. Test for both by name at least once.",
+      "es": "En 2021 el estado y el Servicio Geológico de EE. UU. calcularon que unos 4 de cada 100 pozos privados de Connecticut pasan el límite de arsénico del agua pública, y unos 5 de cada 100 pasan el de uranio. Ninguno se ve, sabe ni huele, y dos pozos vecinos pueden ser distintos. Pida las dos pruebas por su nombre al menos una vez.",
+      "url": "https://portal.ct.gov/dph/newsroom/press-releases---2021/private-well-owners-urged-to-test-water-quality--new-report-shows-high-arsenic-uranium-in-some-wells",
+      "link": {
+        "en": "Read the state's 2021 release",
+        "es": "Leer el comunicado del estado de 2021"
+      }
+    },
+    {
+      "section": "well",
+      "en": "If a test finds PFAS (forever chemicals) in your home well, a state rule that began March 1, 2026 says to email the lab report to DEEP.PFAS@ct.gov within 3 days. The state says most owners won't have to do more. For what the number means for your health, call 860-509-7356.",
+      "es": "Si una prueba encuentra PFAS (químicos eternos) en el pozo de su casa, una regla estatal que empezó el 1 de marzo de 2026 dice que mande el informe del laboratorio a DEEP.PFAS@ct.gov en 3 días. El estado dice que la mayoría no tendrá que hacer más. Para saber qué significa el número para su salud, llame al 860-509-7356.",
+      "url": "https://portal.ct.gov/dph/environmental-health/pfas-information/pfas-general-information"
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "06103",
+        "06105",
+        "06106",
+        "06112",
+        "06114",
+        "06120",
+        "06360",
+        "06380",
+        "06510",
+        "06511",
+        "06513",
+        "06515",
+        "06519",
+        "06604",
+        "06605",
+        "06606",
+        "06607",
+        "06608",
+        "06610",
+        "06702",
+        "06704",
+        "06705",
+        "06706",
+        "06708",
+        "06710",
+        "06850",
+        "06851",
+        "06853",
+        "06854",
+        "06855"
+      ],
+      "en": "This city has combined sewers: rain and sewage share the same pipes. In heavy rain, sewage can spill into the river or the harbor. The state's page has a live map of spills. Stay out of the water after heavy rain, and keep dogs out.",
+      "es": "Esta ciudad tiene drenajes combinados: la lluvia y las aguas negras van por los mismos tubos. Con lluvia fuerte, las aguas negras se pueden derramar en el río o el puerto. La página del estado tiene un mapa en vivo de los derrames. No entre al agua después de una lluvia fuerte, y no deje entrar a los perros.",
+      "url": "https://portal.ct.gov/deep/municipal-wastewater/combined-sewer-overflows-right-to-know",
+      "link": {
+        "en": "See the state's page and live map",
+        "es": "Ver la página y el mapa en vivo del estado"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "06416"
+      ],
+      "en": "Cromwell passed a six-month pause on new data centers on December 3, 2026, after a company proposed one in town. The town may add six more months. Ask the planning and zoning office when the next meeting is.",
+      "es": "Cromwell aprobó el 3 de diciembre de 2026 una pausa de seis meses para centros de datos nuevos, después de que una compañía propuso uno en el pueblo. El pueblo puede agregar otros seis meses. Pregunte a la oficina de planificación y zonificación cuándo es la próxima reunión.",
+      "url": "https://www.vermontpublic.org/2026-12-04/data-center-moratorium-cromwell-ct",
+      "link": {
+        "en": "Read the news story",
+        "es": "Leer la noticia"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "06611"
+      ],
+      "en": "Trumbull passed a two-year pause on new data centers in September 2026. It doesn't cover planned upgrades at the data center already in town. Ask the town's planning office what is planned.",
+      "es": "Trumbull aprobó en septiembre de 2026 una pausa de dos años para centros de datos nuevos. No cubre los cambios planeados en el centro de datos que ya está en el pueblo. Pregunte a la oficina de planificación del pueblo qué se planea.",
+      "url": "https://ctmirror.org/2026/09/11/trumbull-ai-data-center-moratorium/",
+      "link": {
+        "en": "Read the news story",
+        "es": "Leer la noticia"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat or power? Dial 2-1-1 and ask for the Connecticut Energy Assistance Program. From November 1 to May 1, a regulated company can't shut off your heat if you qualify for hardship, so tell the company right away that you want to apply. If it won't listen, call the state's utility regulator, PURA: 1-800-382-4586.",
+      "es": "¿Está atrasado con la calefacción o la luz? Marque 2-1-1 y pregunte por el programa de ayuda con la energía (Connecticut Energy Assistance Program). Del 1 de noviembre al 1 de mayo, una compañía regulada no puede cortarle la calefacción si califica por dificultad económica (hardship), así que dígale enseguida que quiere solicitarlo. Si no le hacen caso, llame a la autoridad estatal, PURA: 1-800-382-4586.",
+      "url": "https://portal.ct.gov/PURA/Consumer-Services/Customer-Rights--Responsibilities",
+      "link": {
+        "en": "Read the shutoff rules",
+        "es": "Leer las reglas de los cortes"
+      }
+    },
+    {
+      "section": "air",
+      "en": "EPA wrote to Connecticut in September 2026 that no air monitor in the state was over the 9.0 limit for fine particles (soot), going by 2023 to 2025. It was not final when we checked in December 2026. You can still have bad days, from traffic, wood smoke or wildfires. Check AirNow before you exercise outside.",
+      "es": "La EPA escribió a Connecticut en septiembre de 2026 que ningún monitor de aire del estado pasó el límite de 9.0 para las partículas finas (hollín), según los datos de 2023 a 2025. No era definitivo cuando revisamos en diciembre de 2026. Igual puede haber días malos por el tráfico, el humo de leña o los incendios. Mire AirNow antes de hacer ejercicio afuera.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/2024-pm2.5-naaqs-120-day-letters-ct-mas.pdf"
+    },
+    {
+      "section": "air",
+      "en": "At home you may burn only brush, and only with a permit from your town's Open Burning Official. Burning leaves or trash is not allowed. For smoke or a strong smell from a business, call the state: 860-424-3436. A fire out of control? Call 911.",
+      "es": "En casa solo puede quemar ramas, y solo con un permiso del encargado de quemas de su pueblo (Open Burning Official). No se permite quemar hojas ni basura. Por humo o un olor fuerte de un negocio, llame al estado: 860-424-3436. ¿Un fuego fuera de control? Llame al 911.",
+      "url": "https://portal.ct.gov/DEEP/Air/Open-Burning/Open-Burning---Residential"
+    },
+    {
+      "section": "moving",
+      "en": "Connecticut law makes most home sellers fill out a form that asks about flood zones, flood claims, water damage, radon tests and the well. A seller can only tell you what they know. Read it before you sign, keep a copy, and get your own tests.",
+      "es": "La ley de Connecticut obliga a la mayoría de los vendedores de casas a llenar un formulario que pregunta por zonas de inundación, reclamos por inundación, daños por agua, pruebas de radón y el pozo. Un vendedor solo puede decir lo que sabe. Léalo antes de firmar, guarde una copia y haga sus propias pruebas.",
+      "url": "https://www.cga.ct.gov/2026/sup/chap_392.htm",
+      "link": {
+        "en": "Read the law",
+        "es": "Leer la ley"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06018",
+        "06031",
+        "06068",
+        "06069",
+        "06754",
+        "06755",
+        "06757",
+        "06776",
+        "06784",
+        "06796"
+      ],
+      "en": "Do you fish in the Housatonic River? Above Lake Lillinonah, the state says no one should eat trout, catfish, eel, carp or northern pike from it, because of PCBs, old factory chemicals. If you are pregnant, could become pregnant or are nursing, or for a child under 6, that goes for bass and white perch too. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Housatonic? Más arriba del lago Lillinonah, el estado dice que nadie coma trucha, bagre, anguila, carpa ni lucio de ahí, por los PCB, químicos viejos de fábricas. Si está embarazada, puede quedar embarazada o amamanta, o para un niño menor de 6 años, tampoco lobina ni white perch. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "trout, catfish, eel, carp or northern pike",
+              "es": "trucha, bagre, anguila, carpa ni lucio"
+            },
+            "from": {
+              "en": "the Housatonic River above Lake Lillinonah",
+              "es": "del río Housatonic más arriba del lago Lillinonah"
+            },
+            "zips": [
+              "06018",
+              "06031",
+              "06068",
+              "06069",
+              "06754",
+              "06755",
+              "06757",
+              "06776",
+              "06784",
+              "06796"
+            ],
+            "short": {
+              "en": "some kinds of fish",
+              "es": "ciertos peces"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06418",
+        "06468",
+        "06470",
+        "06478",
+        "06482",
+        "06483",
+        "06484",
+        "06488",
+        "06752",
+        "06776",
+        "06783",
+        "06804"
+      ],
+      "en": "Do you fish in Lake Lillinonah, Lake Zoar or Lake Housatonic? The state says no one should eat trout, catfish, eel, carp or northern pike from them, because of PCBs, old factory chemicals. If you are pregnant, could become pregnant or are nursing, or for a child under 6, that goes for bass too. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en los lagos Lillinonah, Zoar o Housatonic? El estado dice que nadie coma trucha, bagre, anguila, carpa ni lucio de ahí, por los PCB, químicos viejos de fábricas. Si está embarazada, puede quedar embarazada o amamanta, o para un niño menor de 6 años, tampoco lobina. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "trout, catfish, eel, carp or northern pike",
+              "es": "trucha, bagre, anguila, carpa ni lucio"
+            },
+            "from": {
+              "en": "Lake Lillinonah",
+              "es": "del lago Lillinonah"
+            },
+            "zips": [
+              "06470",
+              "06482",
+              "06488",
+              "06752",
+              "06776",
+              "06783",
+              "06804"
+            ],
+            "short": {
+              "en": "some kinds of fish",
+              "es": "ciertos peces"
+            }
+          },
+          {
+            "what": {
+              "en": "trout, catfish, eel, carp or northern pike",
+              "es": "trucha, bagre, anguila, carpa ni lucio"
+            },
+            "from": {
+              "en": "Lake Zoar",
+              "es": "del lago Zoar"
+            },
+            "zips": [
+              "06468",
+              "06478",
+              "06482",
+              "06488"
+            ],
+            "short": {
+              "en": "some kinds of fish",
+              "es": "ciertos peces"
+            }
+          },
+          {
+            "what": {
+              "en": "trout, catfish, eel, carp or northern pike",
+              "es": "trucha, bagre, anguila, carpa ni lucio"
+            },
+            "from": {
+              "en": "Lake Housatonic",
+              "es": "del lago Housatonic"
+            },
+            "zips": [
+              "06418",
+              "06468",
+              "06478",
+              "06483",
+              "06484"
+            ],
+            "short": {
+              "en": "some kinds of fish",
+              "es": "ciertos peces"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06330",
+        "06351"
+      ],
+      "en": "Do you fish in Versailles Pond, Papermill Pond or the Little River in Sprague? The state says no one should eat any fish from them, because of mercury and PCBs, old factory chemicals. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Versailles Pond, Papermill Pond o Little River en Sprague? El estado dice que nadie coma ningún pescado de ahí, por el mercurio y los PCB, químicos viejos de fábricas. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Versailles Pond, Papermill Pond and the Little River between them",
+              "es": "de Versailles Pond, Papermill Pond y la parte de Little River que los une"
+            },
+            "zips": [
+              "06330",
+              "06351"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06614"
+      ],
+      "en": "Do you fish in Brewster Pond in Stratford? The state says no one should eat catfish or bullhead from it, because of chlordane, an old bug killer. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Brewster Pond, en Stratford? El estado dice que nadie coma bagre ni bullhead de ahí, por el clordano, un insecticida viejo. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "catfish or bullhead",
+              "es": "bagre ni bullhead"
+            },
+            "from": {
+              "en": "Brewster Pond",
+              "es": "de Brewster Pond"
+            },
+            "zips": [
+              "06614"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06042"
+      ],
+      "en": "Do you fish in Union Pond in Manchester? The state says no one should eat any fish from it, because of PFOS, a forever chemical. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Union Pond, en Manchester? El estado dice que nadie coma ningún pescado de ahí, por el PFOS, un químico eterno. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Union Pond",
+              "es": "de Union Pond"
+            },
+            "zips": [
+              "06042"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06029",
+        "06040",
+        "06042",
+        "06066",
+        "06108",
+        "06118"
+      ],
+      "en": "Do you fish in the Hockanum or Tankerhoosen River? In Vernon and eastern Manchester, the state says no one should eat any fish from them, because of PFOS, a forever chemical. Lower down, in western Manchester and East Hartford, it says no one should eat bass. For Ellington the guide says both, so we show the stricter one. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Hockanum o el Tankerhoosen? En Vernon y el este de Manchester, el estado dice que nadie coma ningún pescado de ahí, por el PFOS, un químico eterno. Más abajo, en el oeste de Manchester y en East Hartford, dice que nadie coma lobina. Para Ellington la guía dice las dos cosas, así que mostramos la más estricta. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the upper Hockanum River",
+              "es": "de la parte alta del río Hockanum"
+            },
+            "zips": [
+              "06029",
+              "06042",
+              "06066"
+            ]
+          },
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the Tankerhoosen River",
+              "es": "del río Tankerhoosen"
+            },
+            "zips": [
+              "06066"
+            ]
+          },
+          {
+            "what": {
+              "en": "bass",
+              "es": "lobina"
+            },
+            "from": {
+              "en": "the lower Hockanum River",
+              "es": "de la parte baja del río Hockanum"
+            },
+            "zips": [
+              "06040",
+              "06042",
+              "06108",
+              "06118"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "06226",
+        "06250",
+        "06256",
+        "06280"
+      ],
+      "en": "Do you fish near Willimantic? The state says no one should eat bass from parts of three rivers in Willimantic and Mansfield, because of PFOS, a forever chemical. They are the Natchaug below the Willimantic Reservoir dam, the Willimantic below the dam at Pine Street, and the first half mile of the Shetucket, down to Plains Road. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca cerca de Willimantic? El estado dice que nadie coma lobina de partes de tres ríos en Willimantic y Mansfield, por el PFOS, un químico eterno. Son el Natchaug más abajo de la represa del embalse Willimantic, el Willimantic más abajo de la represa de Pine Street, y la primera media milla del Shetucket, hasta Plains Road. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "bass",
+              "es": "lobina"
+            },
+            "from": {
+              "en": "the lower Natchaug River",
+              "es": "de la parte baja del río Natchaug"
+            },
+            "zips": [
+              "06226",
+              "06250",
+              "06256",
+              "06280"
+            ]
+          },
+          {
+            "what": {
+              "en": "bass",
+              "es": "lobina"
+            },
+            "from": {
+              "en": "the lower Willimantic River",
+              "es": "de la parte baja del río Willimantic"
+            },
+            "zips": [
+              "06226"
+            ]
+          },
+          {
+            "what": {
+              "en": "bass",
+              "es": "lobina"
+            },
+            "from": {
+              "en": "the first half mile of the Shetucket River",
+              "es": "de la primera media milla del río Shetucket"
+            },
+            "zips": [
+              "06226",
+              "06280"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "en": "For fresh water anywhere in Connecticut, the state says one meal a week at most of most fish, because of mercury. If you are pregnant, could become pregnant or are nursing, or for a child under 6, it says one meal a month. Trout and sunfish have no limit unless the water has its own advice.",
+      "es": "Para el agua dulce de todo Connecticut, el estado dice que como máximo una comida a la semana de la mayoría de los peces, por el mercurio. Si está embarazada, puede quedar embarazada o amamanta, o para un niño menor de 6 años, dice una comida al mes. La trucha y el sunfish no tienen límite, salvo que el agua tenga su propio consejo.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "From Long Island Sound and the rivers that join it, the state says no striped bass, and no bluefish over 25 inches, if you are pregnant, could become pregnant or are nursing, or for a child under 6. It also says not to eat the green part inside a lobster. PCBs, old factory chemicals, build up in these.",
+      "es": "De Long Island Sound y los ríos que llegan a él, el estado dice que no coma striped bass, ni bluefish de más de 25 pulgadas, si está embarazada, puede quedar embarazada o amamanta, o para un niño menor de 6 años. También dice que no se coma la parte verde de adentro de la langosta. Ahí se juntan los PCB, químicos viejos de fábricas.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "Some waters have lower limits of their own, like the Quinnipiac and the Connecticut River. On December 29, 2026, we read the state's 2026 guide for fish that no one should eat, and matched those waters to ZIP codes ourselves. A match can miss a place, and many waters were never tested. If your water isn't named here, still look for it in the guide, or call 877-458-3474.",
+      "es": "Algunas aguas tienen límites propios más bajos, como el Quinnipiac y el río Connecticut. El 29 de diciembre de 2026 leímos la guía del estado de 2026 en busca de pescado que nadie debe comer, y nosotros relacionamos esas aguas con códigos postales. Se nos puede pasar un lugar, y muchas aguas nunca se han analizado. Si su lago o río no aparece aquí, búsquelo de todos modos en la guía, o llame al 877-458-3474.",
+      "url": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    }
+  ]
+}

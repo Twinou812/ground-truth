@@ -1,0 +1,109 @@
+{
+  "where_it_comes_from": "Misisipi se ha vuelto un lugar con mucha construcción de centros de datos. Una noticia de septiembre de 2026 contó siete complejos en construcción, con un valor de más de $55,000 millones. El sitio de Amazon en Canton ya funciona, y Amazon está construyendo o preparando otros en Ridgeland, Vicksburg y Clinton. En Southaven, xAI (ahora parte de SpaceX) opera turbinas de gas que dan electricidad a su centro de datos Colossus 2, justo al otro lado de la frontera estatal, en Memphis. A fines de 2026 estaba terminando dos centros de datos más en Southaven. Compass empezó la construcción en Meridian en 2025. Anunciados pero todavía sin construir: AVAIO en Brandon, un complejo en el condado de Jefferson Davis y CoreWeave en Ellisville. En julio de 2026 la ciudad de Jackson puso una pausa a los centros de datos nuevos.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. En Southaven es distinto: allí las turbinas de gas han sido una fuente principal de electricidad, no un respaldo. Se llevaron hasta 69 turbinas temporales sin permiso de aire. La agencia ambiental del estado (MDEQ) dijo que no lo necesitaban. En octubre de 2026 un tribunal federal no estuvo de acuerdo, en una decisión inicial. MDEQ dice que esa decisión no la obliga, y el caso sigue. La alcaldía dijo que quedaban 45 el 30 de noviembre y que quedarían 12 para fines de diciembre. No pudimos confirmar ese número. Según el calendario del estado, las últimas deben parar a más tardar el 14 de julio de 2027. Una junta del estado aprobó 41 turbinas permanentes en marzo de 2026, de unos 1,200 megavatios en total, y mantuvo ese permiso en noviembre, 6 a 1, después de que varios grupos apelaron. No se encontró ningún estudio de salud de personas que viven cerca de centros de datos en Misisipi, ni por los generadores ni por las turbinas.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/",
+        "https://mississippitoday.org/2026/11/02/federal-judge-southaven-data-center-gas-turbines-must-have-air-permits/",
+        "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/",
+        "https://desotocountynews.com/desoto-county-news/southaven-xai-wall-64-foot",
+        "https://mississippitoday.org/2026/11/06/spacexai-southaven-data-center-fines-mdeq/"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no se encontró un conteo público de estudios de ruido en centros de datos de Misisipi. Algunos residentes de Southaven dicen en una demanda federal que el ruido casi constante de las turbinas les ha hecho daño. La corte no lo ha decidido. No se encontraron estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua van a usar en total los centros de datos de Misisipi, ni el efecto en el suministro de agua de un pueblo en particular, porque la mayoría de los números faltan o son cálculos de las compañías.",
+      "certainty": "unknown",
+      "who_studied": "No se encontró un conteo de todo el estado. Noticias de junio de 2026 dieron estos números para los sitios de Amazon, en galones al año: Canton, unos 83 millones de aguas residuales recicladas, a partir de 2027 (cálculo de una compañía asociada). Ridgeland, hasta unos 93 millones. Vicksburg, 25 millones solicitados. El de Clinton se enfriará con aire y usará muy poca. Son planes, no mediciones.",
+      "sources": [
+        "https://mississippitoday.org/2026/06/09/amazon-data-centers-mississippi/",
+        "https://mississippitoday.org/2026/09/16/data-centers-faq/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. En Misisipi, dos cálculos apuntan en direcciones opuestas. Entergy, la compañía de luz, dice que para 2030 las tarifas serán 16% más bajas de lo que habrían sido de otro modo. Un informe de mayo de 2026, hecho para grupos ambientales, dice que los proyectos ya han agregado hasta $10.60 al mes a las facturas de los hogares de Entergy Mississippi. Una ley del estado de 2024 permitió que el contrato de Entergy con Amazon siguiera adelante sin la aprobación de la Public Service Commission (la comisión de servicios públicos del estado), y los términos son secretos, así que nadie de afuera puede comprobar por completo ninguno de los dos cálculos. La comisión todavía puede revisar los costos después y negarse a ponerlos en las facturas.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://mississippitoday.org/2026/06/09/amazon-data-centers-electric-bills/",
+        "https://mississippitoday.org/2026/09/16/data-centers-faq/",
+        "https://earthjustice.org/press/2026/new-report-data-centers-could-already-be-costing-utility-customers-11-mo-in-one-state"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Los constructores esperan muchos empleos de construcción pero muchos menos empleos duraderos. El estado deja de cobrar impuestos sobre las ventas, los ingresos y el capital de las empresas (franchise tax), y los condados pueden bajar el impuesto a la propiedad, aunque todavía esperan pagos nuevos grandes.",
+      "certainty": "contested",
+      "who_studied": "Para el plan de CoreWeave en Ellisville (diciembre de 2026), las noticias dieron unos 1,100 empleos de construcción en el punto más alto y unos 40 permanentes. Para Amazon, el condado de Madison espera unos $28 millones en pagos en 2027 y más de $1,000 millones en los primeros 10 años, repartidos entre el condado, las escuelas, una ciudad y un colegio universitario. Las compañías con estos acuerdos locales pueden pagar tan poco como un tercio de su impuesto a la propiedad normal. Madison es el único condado que ha publicado los pagos que espera. Son planes y cálculos, no resultados. No se encontró ningún estudio independiente sobre los acuerdos de impuestos de centros de datos en Misisipi.",
+      "sources": [
+        "https://www.wlox.com/2026/12/22/61b-data-center-investment-could-benefit-jones-county-communities-officials-say/?outputType=amp",
+        "https://mississippitoday.org/2026/07/29/data-centers-incentives-mississippi/"
+      ]
+    }
+  ],
+  "limits": [],
+  "honest_limits": "Mucho de lo que pasa con los centros de datos en Misisipi no es público. El contrato de electricidad de Amazon con Entergy es confidencial, hasta cuánto tiempo dura. La mayoría de las compañías no han dicho cuánta agua van a usar. Muchos de los datos de esta tarjeta vienen de noticias, porque no encontramos una lista única del estado de los centros de datos. Los planes cambian rápido, así que fíjese en la fecha de esta tarjeta. Las promesas de las compañías, los pronósticos de la compañía de luz y los informes hechos para una de las partes no son mediciones. Algunas disputas en Southaven siguen abiertas. El estado dice que la construcción empezó allí sin los permisos necesarios para el agua de lluvia que corre, y la compañía dice que está trabajando con el estado para resolverlo. La NAACP, un grupo de derechos civiles, también tiene una demanda por las turbinas temporales, que el estado dejó funcionar sin permiso de aire. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es una señal de daño ni de seguridad. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "what_you_can_do": [
+    {
+      "step": "Revise las agendas de los supervisores de su condado, el concejo municipal y la junta escolar. Sus reuniones deben ser abiertas al público. Las reuniones especiales se pueden convocar con tan solo una hora de aviso, así que pida por escrito que le avisen por correo electrónico. La ley no le garantiza un turno para hablar, así que pregunte antes cómo comentar.",
+      "cost": "gratis",
+      "source": "https://www.ethics.ms.gov/node/39"
+    },
+    {
+      "step": "Pida por escrito a su condado, su ciudad o su sistema de agua los registros sobre el agua, los terrenos o los acuerdos de impuestos de un centro de datos. Cualquier persona puede pedirlos. Deben responder en 7 días hábiles, o explicar por escrito por qué necesitan hasta 14. Algunos registros están exentos. Si se los niegan, puede quejarse ante la Mississippi Ethics Commission (la comisión de ética del estado).",
+      "cost": "gratis pedirlos; las copias y el tiempo del personal pueden costar",
+      "source": "https://www.ethics.ms.gov/node/40"
+    },
+    {
+      "step": "Revise los avisos públicos del Mississippi Department of Environmental Quality (MDEQ, el departamento ambiental del estado) sobre permisos propuestos de aire, agua y pozos. Puede inscribirse para recibir los avisos de permisos por correo electrónico.",
+      "cost": "gratis",
+      "source": "https://www.mdeq.ms.gov/permits/public-notices/"
+    },
+    {
+      "step": "Si le molesta el humo, el polvo, el agua con lodo que corre o un derrame, lleve un registro (fecha, hora, lo que vio) y llame a la línea de quejas de MDEQ al 1-888-786-0661. Fuera del horario de oficina, deje un mensaje grabado. Si un derrame necesita ayuda ahora mismo, llame al 1-800-222-6362, de día o de noche. Por el ruido, llame a su ciudad o condado.",
+      "cost": "gratis",
+      "source": "https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? Si su luz viene de la ciudad o de una cooperativa, llame primero ahí. Si no, llame a la oficina de su comisionado de servicios públicos. Distrito Norte: 800-356-6428. Central: 800-356-6430. Sur: 800-356-6429. Pregunte qué costos de centros de datos hay en sus tarifas y cuándo es la próxima revisión.",
+      "cost": "gratis",
+      "source": "https://www.psc.ms.gov/node/220"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de quejas de MDEQ, el departamento ambiental de Misisipi (1-888-786-0661)",
+      "why": "Reporte humo, polvo, agua sucia que corre o derrames. MDEQ también da los permisos de aire, agua y pozos.",
+      "url": "https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/"
+    },
+    {
+      "name": "Mississippi Public Service Commission, la comisión de servicios públicos (800-356-6428 norte, 800-356-6430 centro, 800-356-6429 sur)",
+      "why": "Revisa los costos y las tarifas de las compañías de luz, y recibe quejas.",
+      "url": "https://www.psc.ms.gov/node/220"
+    },
+    {
+      "name": "Mississippi Ethics Commission (comisión de ética del estado)",
+      "why": "Recibe quejas cuando una oficina pública no entrega registros o cierra una reunión.",
+      "url": "https://www.ethics.ms.gov/node/40"
+    },
+    {
+      "name": "Los supervisores de su condado, el concejo municipal y la junta escolar",
+      "why": "Aquí se deciden los terrenos, la zonificación y los acuerdos de impuestos, en reuniones abiertas al público.",
+      "url": "https://www.ethics.ms.gov/node/39"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Mississippi English overlay (cards-MS/data-centers.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}

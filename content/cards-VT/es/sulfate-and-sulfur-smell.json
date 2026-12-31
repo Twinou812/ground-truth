@@ -1,0 +1,86 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de la roca natural. El olor a huevo podrido casi siempre lo hacen bacterias inofensivas que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador si solo huele el agua caliente. El hierro y el manganeso pueden poner el agua rojiza o negra. En pruebas federales y estatales de todos los años, ninguno de 34 pozos de Vermont pasaba de 250 mg/L de sulfato, el nivel donde empieza a cambiar el sabor (Ground Truth lo calculó el 30 de diciembre de 2026).",
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y las visitas o los residentes nuevos que no están acostumbrados al agua con mucho sulfato. El gas sulfuro de hidrógeno se puede acumular en lugares cerrados como las fosas y casetas de pozo, así que solo deben entrar personas entrenadas.",
+  "limits": [
+    {
+      "label": "Nivel secundario de la EPA para el sulfato",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secundario (guía para el sabor), no es obligatorio y no es un límite de salud.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel de aviso de salud sugerido para el sulfato",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Sugerido en 2003 por un panel de expertos de la EPA y los CDC para prevenir la diarrea en los bebés. No es un límite legal.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Sulfuro de hidrógeno",
+      "value": "none",
+      "unit": "",
+      "note": "No hay una norma federal para el agua potable. La guía de olor de la EPA (3 en el número de umbral de olor) cubre el olor a huevo podrido y otros olores.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel aconsejado de la EPA para el manganeso",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Es un consejo, no un límite legal, para proteger el sistema nervioso durante toda la vida. Para los bebés menores de 6 meses, la EPA dice que se use este nivel aunque sea por 10 días. Las manchas y el sabor empiezan antes, cerca de 0.05 mg/L.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Huele a huevo podrido en el aire o en la casa, y no solo en el agua? Puede ser una fuga de gas. Salga de inmediato y saque a todos. No toque interruptores ni nada eléctrico, no use el teléfono adentro y no encienda un cerillo. Desde afuera, a una distancia segura, llame al 911 y luego a su compañía de gas. Si el olor sale solo del agua, siga con los otros pasos.",
+      "cost": "gratis",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "step": "¿Su agua sale café o negra, o deja manchas oscuras, y prepara fórmula de bebé con ella? Cambie hoy a agua embotellada o a fórmula lista para tomar, hasta tener un resultado de manganeso. Si pasa de 0.3 mg/L, todos deben buscar otra agua para tomar a diario. Bañarse está bien. No la hierva. Hervir puede hacer más fuerte el manganeso.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water"
+    },
+    {
+      "step": "¿Huele a huevo podrido? Después de unas horas fuera de casa, huela el agua fría y luego la caliente. Si solo huele la caliente, la causa probable es el calentador de agua. Un plomero puede cambiar la varilla de metal que tiene adentro.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "¿El olor, el color o el sabor empezó después de explosiones, excavaciones o perforaciones cerca? Apunte la fecha, tome una foto y llame al estado: 802-863-7220. Si el olor es fuerte dentro de la casa, salga y llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "step": "Si huele el agua del pozo, analícela. El estado dice que analice los gérmenes cada año, y los minerales y metales como el manganeso cada cinco años. Los gérmenes y el nitrato pueden ser señal de aguas negras. Pida los kits al laboratorio del estado: 802-338-4736, o 800-660-9997 en Vermont.",
+      "cost": "pregunte antes al laboratorio",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water"
+    },
+    {
+      "step": "Si el sulfato pasa de 500 mg/L, use agua embotellada o fórmula lista para tomar para un bebé. Haga lo mismo con las bebidas de nutrición en polvo para una persona enferma o mayor. Si un bebé tiene diarrea, llame al médico. Los bebés se deshidratan rápido.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo, un filtro de carbón puede servir para niveles bajos. Los niveles más altos necesitan otro tratamiento. Poner cloro en el pozo puede ayudar, pero el olor suele volver. Si su pozo tiene arsénico, el cloro lo puede subir, así que repita la prueba. Nunca baje a una fosa de pozo. El gas es venenoso.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Salud del estado (802-863-7220, o 800-439-8550 en Vermont)",
+      "why": "Pregunte por pozos de casas, PFAS, pescado, algas y qué significa un resultado.",
+      "url": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Si tiene agua de la ciudad, pregunte por qué huele o cambió de color.",
+      "url": "https://www.epa.gov/ccr"
+    }
+  ],
+  "honest_limits": "El olor y el color son pistas, no una prueba. El agua clara puede tener manganeso, un pozo puede oler bien y tener gérmenes, y uno que huele mal puede salir bien. El sulfuro de hidrógeno se escapa rápido del agua, así que la muestra se maneja de forma especial; pregunte al laboratorio cómo. La EPA no tiene un límite legal para el manganeso, así que sus infracciones no dicen nada de él. Casi todas las pruebas de sulfato de nuestra cuenta son viejas.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Vermont card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ME card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/VT wells-grid.json (squares with 3 or more tested wells). "
+}

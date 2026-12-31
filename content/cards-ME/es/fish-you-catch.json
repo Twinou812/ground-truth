@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Maine tienen químicos que no se ven, no se huelen y no saben a nada. Los principales son el mercurio (un metal que se junta en la carne), los PCB y las dioxinas (químicos viejos de fábricas que se juntan en la grasa) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se junta en los peces. Por eso el consejo de Maine cubre todos los lagos y ríos. Los PCB y las dioxinas vinieron de fábricas y molinos viejos. Los PFAS vinieron de la espuma contra incendios de viejas bases aéreas, y de lodos de aguas negras esparcidos en campos.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene de los peces de Maine, porque el pescado también tiene grasas que son buenas para usted.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para su propio consejo sobre el pescado en 2026. Maine tiene su propio consejo por PFAS para algunos arroyos y lagunas.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Pescado de aguas interiores de Maine: mujeres embarazadas, que dan pecho o que pueden quedar embarazadas, y niños menores de 8",
+      "value": "ninguno",
+      "unit": "",
+      "note": "Consejo del estado por el mercurio: no coman nada, menos una comida al mes de trucha brook trout o salmón landlocked salmon. Es un consejo, no una ley.",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    },
+    {
+      "label": "Pescado de aguas interiores de Maine: los demás",
+      "value": "2",
+      "unit": "comidas al mes, como máximo",
+      "note": "Consejo del estado por el mercurio. Para la trucha brook trout y el salmón landlocked salmon es una comida a la semana. Algunos lugares tienen límites más bajos.",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la página del estado sobre el pescado. Nombra ríos, arroyos y lagunas donde nadie debe comer el pescado, como el Kennebec de Augusta a the Chops, y otros con límites más bajos. ¿Preguntas? Llame al estado: 866-292-3474 en Maine.",
+      "cost": "gratis",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    },
+    {
+      "step": "¿Está embarazada, planea un embarazo o da pecho, o le da de comer a un niño menor de 8 años? El estado dice que nada de pescado de agua dulce de las aguas interiores de Maine. Las únicas excepciones son la trucha brook trout y el salmón landlocked salmon, una comida al mes.",
+      "cost": "gratis",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    },
+    {
+      "step": "¿Pescado del mar? El estado tiene límites para lobina rayada (striped bass), bluefish, tiburón, pez espada, king mackerel y tilefish. De la langosta, no coma el tomalley, la parte verde y blanda. El estado no conoce ningún problema de seguridad con la carne.",
+      "cost": "gratis",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    },
+    {
+      "step": "¿Va a sacar almejas o mejillones? El estado cierra partes de la costa cuando los gérmenes o la marea roja hacen peligrosos los mariscos. Mire su lista de zonas cerradas el mismo día que va, o llame al 800-232-4733, porque puede cambiar rápido.",
+      "cost": "gratis",
+      "source": "https://www.maine.gov/dmr/fisheries/shellfish/closures"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de salud y ambiente del CDC de Maine (866-292-3474 en Maine, o 207-287-4311)",
+      "why": "Ayuda gratis entre semana con pruebas de pozo, PFAS, pescado y qué significa un resultado.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/food-safety/fish-and-seafood"
+    }
+  ],
+  "honest_limits": "Leímos la página del estado sobre el pescado el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales, así que puede faltar un lugar. La página no tiene fecha. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que se hayan analizado. Esta tarjeta es sobre el pescado que usted pesca, no el de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Maine card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked RI card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State fish page read whole on December 30, 2026. The state's list of closed shellfish areas was opened too."
+}

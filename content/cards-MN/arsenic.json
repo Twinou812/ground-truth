@@ -1,0 +1,46 @@
+{
+ "where_it_comes_from": "It comes mostly from natural rock and soil, and it can get into well water. In the old federal and state tests we use, about 885 of 4,140 Minnesota wells were over 10 ppb. We counted that ourselves on December 30, 2026. The wells weren't picked at random, and many tests are old. The state puts it at about 1 in 10 private wells. In EPA's file, 11 community water systems here have had an arsenic violation since December 2021, and 2 are still open (Ground Truth counted them in EPA's file on December 30, 2026).",
+ "most_at_risk": "People who drink untreated water from a private well for many years where arsenic is high. One well can be high and the one next door fine. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+ "what_you_can_do": [
+  {
+   "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+   "cost": "free",
+   "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+  },
+  {
+   "step": "Well over 10 ppb (0.01 mg/L), the limit for public water? Use bottled water, or a treatment unit that takes out arsenic, for all the water you drink, cook with and make ice from. Until it is treated, we'd use bottled water, above all for a baby or someone pregnant. Boiling makes it stronger.",
+   "cost": "cost of bottled water",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  },
+  {
+   "step": "Test your well for arsenic. You can't see, taste or smell it. The state says to test each well at least once. An accredited lab sends you the bottles, and some counties help with the cost. Questions? Call the state's well office: 800-383-9808.",
+   "cost": "ask the lab first",
+   "source": "https://www.health.state.mn.us/communities/environment/water/contaminants/arsenic.html"
+  },
+  {
+   "step": "Do you rent a home with a well? Ask your landlord, in writing, for past water tests. If there is no test, get your own, and give the landlord the result in writing. Keep a copy.",
+   "cost": "free to ask",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "step": "To treat the water at one tap, look for a reverse osmosis system certified to NSF/ANSI 58 for arsenic. One form of arsenic is harder to remove and needs an extra step, so ask a water treatment specialist which form you have. Test the treated water, then use it for everything you drink.",
+   "cost": "varies",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State drinking water program (651-201-4700)",
+   "why": "It checks public drinking water. For your own system, call it first.",
+   "url": "https://www.health.state.mn.us/communities/environment/water/com/ccr.html"
+  },
+  {
+   "name": "NSF, an independent group that tests filters",
+   "why": "Look up filters certified for arsenic.",
+   "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "honest_limits": "Arsenic can be high in one well and low in the well next door. Only a test of your own well tells you. We have no list of results for each town. The violations we count come from EPA's file, which can be months behind. EPA marks an ended violation as resolved. That doesn't show if the water got better.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Minnesota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH or DE card. The Spanish is an AI translation and no Spanish speaker has read it. The health department's pages were read in Chrome; no script may ask health.state.mn.us, pca.state.mn.us or LakeFinder for anything. Old well tests counted in public/data/MN wells-grid.json (squares with 3 or more tested wells; counts are close, not exact)."
+}

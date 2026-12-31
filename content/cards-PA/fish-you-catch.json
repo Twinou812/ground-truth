@@ -1,0 +1,107 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in Pennsylvania waters hold chemicals you can't see, smell or taste. The main ones are PCBs (old factory chemicals that build up in fat), mercury (a metal that builds up in the meat) and PFAS ('forever chemicals').",
+  "where_it_comes_from": "PCBs came from old factories and still sit in river mud. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. PFOS, a PFAS chemical, gets into creeks from places that used it, like bases and factories. Pennsylvania tests fish and lists the waters where people should eat less, or none. It added new 'do not eat' waters in February and October 2026.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "People who eat more fish they catch in the Great Lakes area likely have more PCBs, mercury and lead in their blood.",
+      "certainty": "moderate",
+      "who_studied": "New York's health department tested 409 adults with fishing licences and 206 Burmese refugees in western New York from 2010 to 2015. The link was seen in the group with licences. The study measured blood, not illness.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Pennsylvania fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. Pennsylvania makes its own list.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "One meal of fish, as the state counts it",
+      "value": "8",
+      "unit": "ounces",
+      "note": "Half a pound for an adult. Give a small child less.",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "label": "Most the state advises of any fish you catch in Pennsylvania",
+      "value": "1",
+      "unit": "meal a week",
+      "note": "For the whole state. Some waters have stricter advice, down to none. This is advice, not a law.",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your water before you eat the catch. The state's list is on its fish advisory page, or call 717-787-9637. Where a water has no advice of its own, the state says no more than one meal a week. A meal is half a pound.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "step": "Eat no fish at all from these: the Wissahickon Creek basin, the Neshaminy Creek basin, lower Darby Creek, Briar Creek in Columbia County, Middle Spring Creek in Cumberland and Franklin counties, and the Shenango River below its reservoir. This was the state's advice in December 2026.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "step": "In some waters only certain fish are off the list. Don't eat carp or eel from the parts of the Schuylkill River the state names, or carp from the Beaver River or Little Chartiers Creek. Check the list for the exact stretch.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment department, fish advice (717-787-9637)",
+      "why": "Ask about your lake or river. In offices, so call on a weekday.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories"
+    },
+    {
+      "name": "State health department, environmental health (717-787-3350)",
+      "why": "Questions about a health risk where you live.",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. Many small lakes and streams have never had their fish tested, so no warning doesn't mean the fish were checked. This card names only some of the waters on the state's list, and the list can change. This card is about fish you catch, not fish from a store. A swim is a different question from a meal, and we didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Advice read from DEP's fish consumption page: notices of February 27 and October 7, 2026. The cleaning advice came from another state's page (about half the PCBs); the link is EPA's. CHECK that link and the new 2027 list when it comes."
+}

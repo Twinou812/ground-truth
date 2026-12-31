@@ -1,0 +1,65 @@
+{
+  "where_it_comes_from": "Facilities in certain industries (like chemical plants, refineries, power plants and metal plants) with 10 or more full-time workers must report if they use more than set amounts of a listed chemical. The numbers are mostly the companies' own yearly estimates. Oregon also has its own program, called Cleaner Air Oregon. The state calls in factories one by one, starting with those that may pose the highest risk, and makes them work out the health risk to people nearby. If the risk is over a set level, the factory must lower it. It began after high levels of cadmium and arsenic, two toxic metals, were found near a Portland glass factory in October 2015. The state's 2023 report on that site said the air could have harmed people if it had stayed that way for years. The factory cut its emissions in February 2016. The report said air, soil and garden food there since then will not harm health, but that there was not enough information about the time before.",
+  "what_you_can_do": [
+    {
+      "step": "If there is a fire, an explosion, a strong chemical or gas smell, or someone is hurt, get away first, then call 911. For an oil or chemical spill, call the Oregon Emergency Response System at 1-800-452-0311.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/deq/Hazards-and-Cleanup/er/Pages/How-To-Report-A-Spill.aspx"
+    },
+    {
+      "step": "Look up a nearby facility in EPA's ECHO by city, zip code or name. Its Detailed Facility Report shows inspections, violations, enforcement actions, permits and TRI releases for the last 5 to 10 years.",
+      "cost": "free",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "See where a factory stands on the state's Cleaner Air Oregon map. In the August 2026 data, 339 of 422 had not started, 22 were in progress and 61 were done. 'Not started' does not mean bad. It means the state hasn't reviewed the health risk yet. 'Done' does not mean safe. It means the review was finished. The map doesn't show the result, so call 800-452-4011 and ask for it.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/deq/aq/cao/pages/facilities.aspx"
+    },
+    {
+      "step": "For smells, smoke or dust that isn't an emergency, write down the date, time, wind direction and what you notice. Then use the state's online complaint form, or leave a message at 1-888-997-7888. You can complain in Spanish, Russian, Vietnamese and other languages. In Eugene, Springfield and the rest of Lane County, call the local air agency at 541-726-1930.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/deq/Get-Involved/Pages/File-Pollution-Complaint.aspx"
+    },
+    {
+      "step": "Sign up for Cleaner Air Oregon emails. They tell you about public meetings and when you can comment on a factory near you. You don't need to be an expert. Ask: what does it release, how close are homes and schools, and what will it do to lower the risk?",
+      "cost": "free",
+      "source": "https://oregon.gov/deq/aq/cao/pages/community-resource-corner.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Emergency Response System, 24 hours (1-800-452-0311)",
+      "why": "Oil and chemical spills. Call 911 first if people are in danger. The federal line is the National Response Center, 1-800-424-8802.",
+      "url": "https://www.oregon.gov/deq/Hazards-and-Cleanup/er/Pages/How-To-Report-A-Spill.aspx"
+    },
+    {
+      "name": "Oregon Department of Environmental Quality, DEQ, pollution complaints (1-888-997-7888)",
+      "why": "Leave a message about smells, smoke, dust or dumping. You can leave it in Spanish. It isn't an emergency line. For Russian, Vietnamese or another language, call 503-229-5696 on a weekday from 8 to 5, but not from 12 to 1, and ask for an interpreter.",
+      "url": "https://www.oregon.gov/deq/Get-Involved/Pages/File-Pollution-Complaint.aspx"
+    },
+    {
+      "name": "DEQ, Cleaner Air Oregon (800-452-4011, toll-free in Oregon)",
+      "why": "Ask for a factory's health risk result. Email: cleanerair@deq.oregon.gov.",
+      "url": "https://oregon.gov/deq/aq/cao/pages/community-resource-corner.aspx"
+    },
+    {
+      "name": "Lane Regional Air Protection Agency, LRAPA (541-726-1930)",
+      "why": "Air complaints in Lane County.",
+      "url": "https://www.lrapa-or.gov/?p=72"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "See a facility's inspections, violations and enforcement record.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "EPA Toxics Release Inventory program",
+      "why": "Explains what TRI numbers mean and don't mean.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "TRI numbers are yearly estimates the companies report themselves. They don't show when releases happened, they aren't air or water measurements, and they don't tell you what reached your home. Many releases are allowed under permits. Distance alone doesn't mean harm. TRI also leaves out small businesses, traffic and many chemicals, so a place with no TRI facilities can still have pollution. Oregon's reviews have limits too. They look at one factory at a time, not at all the factories, trucks and trains around you added together. They are slow: the state says even a simple one can last 258 days, and harder ones take 570 days on average. By September 2026 the state had approved reviews for 15 factories that were already running, and had 20 more in progress. It said none of those had been made to add pollution controls or cut back. The report gave results for illness other than cancer, but not for cancer.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon overlay written 2026-12-26; pages read that day through a tool that summarizes stored copies. Health, limits and most_at_risk unchanged (no Texas text). 1) CLEANER AIR OREGON: overview https://www.oregon.gov/deq/aq/cao/Pages/CAO-Overview.aspx ; statuses https://www.oregon.gov/deq/aq/cao/pages/facilities.aspx ('highest risk go through CAO first'); the page doesn't define the words, so our definitions of 'not started' and 'done' are plain readings. HUMAN CHECK with DEQ. Counts (339, 22, 61, total 422) are the August 2026 map layer, read live by the notes' author. 2) CONFLICT, small: DEQ's report to the Legislature of September 15, 2026, https://www.oregon.gov/deq/about-us/Documents/CAOLegislativeReport2026.pdf , says 15 existing sources approved, 20 in progress and 'over 70 new facilities' done, while the map shows 61 done of both kinds; the report itself also says 'around a dozen'. The card gives each with its own label. 'No source has been required to install controls or cut production' and 258 / 570 days: same report. Its table for existing sources covers only noncancer results (10 at 1 or lower, 4 at 2, 1 at 3; the tool may have scrambled it), so no risk number is on the card. Action levels in cancers per million were read but are garbled in the tool: left off. 3) GLASS FACTORY: state health page on Bullseye Glass, https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/TRACKINGASSESSMENT/ENVIRONMENTALHEALTHASSESSMENT/Pages/bgfsite.aspx , final report May 15, 2023: 'not high enough to harm the health of people who only breathed it during that one month'; air, soil and garden food since February 2016 'will not harm health'; 'not enough information' on the years before. The company isn't named on the card. A second glass site (Uroboros) was found too low to harm health by its headline. 4) SPILLS: https://www.oregon.gov/deq/Hazards-and-Cleanup/er/Pages/How-To-Report-A-Spill.aspx . 24-hour service: https://www.oregon.gov/oem/emops/Pages/OERS.aspx (it is written for public agencies, but DEQ's page tells anyone reporting a spill to call it). 5) COMPLAINTS: DEQ page, stored copy December 14, 2026. DEQ says noise, wood stove smoke, farm field burning in the Willamette Valley and planned forest burns go to other offices. LRAPA complaint line from its page. 6) No current statewide TRI total for Oregon was read: DEQ's own summaries stop at 2021. The ECHO step and the ECHO and TRI contacts are from the base card. 7) PESTICIDE SPRAY: Oregon Department of Agriculture's line, 503-986-6470, is in the notes; not on this card."
+}

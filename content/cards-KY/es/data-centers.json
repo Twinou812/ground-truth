@@ -1,0 +1,120 @@
+{
+  "where_it_comes_from": "Una lista de noticias de octubre de 2026 nombra tres centros de datos más pequeños que ya funcionan, en los condados de Marshall y McCracken. Puede haber otros. Hay planes para otros mucho más grandes. Uno se está construyendo ahora en Hawesville, en el condado de Hancock, donde antes había una fundición de aluminio. Su estructura de acero se empezó a levantar en noviembre de 2026. Todavía no funciona. Su primera parte debe estar lista en la segunda mitad de 2027. Anthropic, la empresa que hace la inteligencia artificial que escribió esta tarjeta, lo tiene alquilado por 20 años. La misma lista nombra planes en los condados de Barren, Bell, Boyd, Carroll, Christian, Fayette, Greenup, Jefferson, Mason, McCracken, Mercer, Oldham, Pike y Simpson. Los planes cambian rápido, y puede que algunos nunca se construyan.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. En Hawesville, el documento que la empresa presentó al estado en agosto de 2026 decía que aún faltaba su permiso de aire para los generadores de respaldo. No encontramos ningún estudio de vecinos de centros de datos en Kentucky.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la Organización Mundial de la Salud (OMS) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: el estudio de ruido del sitio de Hawesville no estaba terminado en agosto de 2026. La comisión del estado le ordenó a la empresa presentarlo, junto con un estudio del aire, en los 30 días después de terminarlos. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452",
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf",
+        "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua van a usar los centros de datos en Kentucky, ni el efecto en el suministro de un pueblo en particular, porque no encontramos un número para todo el estado y los planes siguen cambiando.",
+      "certainty": "unknown",
+      "who_studied": "El documento que la propia empresa de Hawesville presentó al estado en agosto de 2026. Dice que el enfriamiento funcionará en un circuito cerrado, sin agua del río Ohio ni agua potable del pueblo. Dice que la antigua fundición usaba 550,000 galones al día, y que la cantidad que le permiten es esa o menos. No da un número diario para el centro de datos. No pudimos saber de dónde vendría el agua. Son palabras de la empresa, no mediciones. La lista de noticias de otros sitios planeados no dice cuánta agua usarían.",
+      "sources": [
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf",
+        "https://www.newsfromthestates.com/article/see-where-data-center-developers-are-looking-build-kentucky"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. La Public Service Commission (comisión de servicios públicos) de Kentucky aprobó el contrato de electricidad de Hawesville el 21 de agosto de 2026. La empresa dice que las facturas de los demás no subirán. Eso es lo que afirma la empresa. Una orden del gobernador del 6 de agosto de 2026 dice que las empresas deben mostrar que pueden cubrir sus necesidades sin subir las tarifas de los clientes actuales. No encontramos ningún estudio sobre centros de datos y facturas de los hogares en Kentucky.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115",
+        "https://kaco.org/articles/beshear-issues-executive-order-establishing-framework-for-data-centers/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Kentucky les da a los centros de datos grandes una exención del impuesto estatal sobre las ventas. Desde junio de 2025 pueden pedirla proyectos de cualquier condado.",
+      "certainty": "contested",
+      "who_studied": "Un aviso de junio de 2025 del Kentucky Department of Revenue (departamento de impuestos del estado), y una noticia de abril de 2026 que dice que la exención dura 50 años. No encontramos una cuenta del estado de los empleos creados ni de los impuestos que deja de cobrar.",
+      "sources": [
+        "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202025%20-%20Jun.pdf",
+        "https://www.wvxu.org/2026-04-15/kentucky-data-center-regulations-stripped-from-bill-as-legislative-session-closes"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Centro de datos de Hawesville, electricidad para sus computadoras",
+      "value": "401",
+      "unit": "megavatios como máximo",
+      "note": "En construcción, todavía no funciona. Alquilado a Anthropic por 20 años, anunciado el 6 de julio de 2026. Todo el sitio puede usar hasta 482 megavatios, según el documento que la empresa presentó al estado.",
+      "source": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf/"
+    },
+    {
+      "label": "Lo mínimo que una empresa debe gastar para recibir la exención del impuesto estatal sobre las ventas",
+      "value": "$25 millones",
+      "unit": "o más",
+      "note": "En condados de menos de 50,000 personas. Son $100 millones en condados de 50,000 a 100,000 personas, y $450 millones en los más grandes. Es una regla de impuestos, no un límite de salud.",
+      "source": "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202025%20-%20Jun.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del gobierno del condado (fiscal court), del concejo municipal y de planificación. Ahí se deciden la zonificación y los tratos de terrenos. Tiene derecho a asistir. No están obligados a dejarlo hablar, así que pregunte primero. Una reunión especial solo necesita 24 horas de aviso.",
+      "cost": "gratis",
+      "source": "https://www.ag.ky.gov/Press%20Release%20Attachments/2025%20Open%20Records%20Open%20Meetings%20Guide.pdf"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? La orden del gobernador de agosto de 2026 pide un plan de energía y responder a la gente del lugar. Pregunte cuándo y dónde lo harán.",
+      "cost": "gratis",
+      "source": "https://kaco.org/articles/beshear-issues-executive-order-establishing-framework-for-data-centers/"
+    },
+    {
+      "step": "Pida los documentos. Las personas que viven en Kentucky pueden pedir por escrito registros públicos al estado, al condado o a la ciudad. La oficina debe responder en cinco días hábiles. Verlos es gratis, y las copias suelen costar unos 10 centavos por página. Si le dicen que no, puede apelar ante el Attorney General (fiscal general).",
+      "cost": "pedirlos es gratis; las copias pueden costar",
+      "source": "https://www.ag.ky.gov/Press%20Release%20Attachments/2025%20Open%20Records%20Open%20Meetings%20Guide.pdf"
+    },
+    {
+      "step": "Opine sobre los costos de la luz. La Public Service Commission decide los contratos de las compañías que regula, no de las que son de una ciudad. Llame al 1-800-772-4636 y pregunte cómo comentar en un caso. Los documentos de Hawesville están en internet, caso 2026-00115. Busque ahí los estudios de ruido y de aire cuando estén listos.",
+      "cost": "gratis",
+      "source": "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115"
+    },
+    {
+      "step": "¿Humo, polvo o un olor fuerte? Anote la fecha, la hora y lo que notó. Use el formulario de quejas del estado en internet. No tiene que dar su nombre. Si hay un derrame o una fuga de químicos, llame al 800-928-2380. Si alguien está en peligro, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Kentucky Public Service Commission: comisión de servicios públicos (1-800-772-4636)",
+      "why": "Contratos de electricidad y facturas. Entre semana, de 8 a 5. No regula las compañías de luz de una ciudad ni las de TVA.",
+      "url": "https://psc.ky.gov/Home/Complaints"
+    },
+    {
+      "name": "El gobierno de su condado (fiscal court) y el concejo de su ciudad",
+      "why": "Zonificación, tratos de terrenos y pausas locales. En 2026 el condado de Nelson aprobó una pausa de un año, y el de Mason cambió la zonificación de más de 2,000 acres.",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2026/07/09/kentucky-counties-weigh-data-center-growth-as-moratoriums-spread"
+    },
+    {
+      "name": "Kentucky Division for Air Quality: división de calidad del aire",
+      "why": "Formulario en internet para humo, polvo y olores. Para saber cómo va una queja que ya hizo, llame al 502-782-6592.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    },
+    {
+      "name": "Línea de emergencias ambientales de Kentucky (800-928-2380)",
+      "why": "Un derrame o una fuga de químicos. Llame primero al 911 si alguien está en peligro.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una inteligencia artificial de la empresa Anthropic. Anthropic tiene un contrato de alquiler de 20 años por el centro de datos que se construye en Hawesville, en el condado de Hancock. La empresa que lo construye, TeraWulf, lo anunció el 6 de julio de 2026, y dijo que vale unos $19 mil millones en alquiler. La fuente son noticias de ese día, con enlaces en esta tarjeta. Ground Truth no está a favor ni en contra de los centros de datos. Mucho de lo que pasa con los centros de datos en Kentucky no es público o sigue cambiando. Los datos de agua, ruido y electricidad de aquí son sobre todo palabras de la propia empresa, y nadie puede medir un lugar que no está funcionando. Leímos una lista de sitios planeados hecha por la prensa, no una lista del estado. Un proyecto de ley estatal sobre centros de datos no se aprobó en abril de 2026. No hemos leído la orden del gobernador, así que no podemos decir cuánta fuerza tiene. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

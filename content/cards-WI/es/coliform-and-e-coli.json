@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un mal sello. En partes del este de Wisconsin la roca está agrietada y cerca de la superficie, así que los gérmenes llegan más fácil a los pozos. El agua de la ciudad se trata, pero los tubos rotos, las inundaciones y las tormentas pueden traer avisos de hervir. En los últimos cinco años, 5 sistemas comunitarios tuvieron una infracción por E. coli (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). El archivo de la EPA no tiene ninguna abierta.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en pozos privados probablemente causaron casi todas las visitas a emergencias por enfermedades del estómago ligadas al agua, aunque solo cerca de un tercio de la gente usa pozos. No se sabe si pasa lo mismo en Wisconsin.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El estado dice que analice los gérmenes al menos una vez al año, pero las pruebas dependen del dueño.",
+      "source": "https://www.dhs.wisconsin.gov/water/bacteria.htm"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo). Pregunte de qué tipo es: 'hervir' o 'no tomar'. Los pasos son distintos. ¿No contesta? Llame al estado de 7 a.m. a 10 p.m.: 1-888-936-7463.",
+      "cost": "gratis",
+      "source": "https://dnr.wisconsin.gov/contact/TollFree.html"
+    },
+    {
+      "step": "Aviso de hervir ('boil water'): hierva el agua a borbotones por 1 minuto (3 también está bien) y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Usa un pozo? El estado dice que analice las bacterias al menos una vez al año. Hágalo también después de una inundación, una reparación o un cambio en el agua. Para pedir la prueba, llame al laboratorio estatal (State Laboratory of Hygiene): 1-800-442-4618.",
+      "cost": "varía por laboratorio",
+      "source": "https://www.dhs.wisconsin.gov/water/bacteria.htm"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "step": "Luego busque por dónde entran los gérmenes, como una tapa rota o un tanque séptico cercano. Pida a un perforador de pozos o instalador de bombas con licencia que lo revise y lo desinfecte. Analice otra vez después, y una vez más unos meses más tarde, porque los gérmenes pueden volver.",
+      "cost": "varía",
+      "source": "https://www.dhs.wisconsin.gov/flood/water.htm"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la encienda. Puede darle un choque eléctrico, aun con botas y guantes de hule. Use otra agua hasta que el pozo esté desinfectado y una prueba no encuentre bacterias. El estado dice que puede tardar semanas. Hervir no quita químicos del campo ni combustible.",
+      "cost": "varía",
+      "source": "https://www.dhs.wisconsin.gov/flood/water.htm"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados de sus pruebas más nuevas.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Departamento de Recursos Naturales del estado (1-888-936-7463)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua. Abre de 7 a.m. a 10 p.m. todos los días.",
+      "url": "https://dnr.wisconsin.gov/topic/DrinkingWater"
+    },
+    {
+      "name": "Su departamento de salud local",
+      "why": "Pregunte cómo analizar un pozo de casa, y el precio.",
+      "url": "https://www.dhs.wisconsin.gov/lh-depts/index.htm"
+    },
+    {
+      "name": "Departamento de salud del estado, salud ambiental (608-266-1120)",
+      "why": "Pregunte qué significa una prueba de pozo y qué hacer después.",
+      "url": "https://www.dhs.wisconsin.gov/water/private.htm"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una buena prueba no significa que siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. No encontramos una lista pública de los avisos de hervir de hoy para todo el estado, así que esta aplicación no puede mostrarlos. Cuando el registro de la EPA dice 'archived' (archivado), el papeleo está cerrado. No demuestra que el agua haya mejorado.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Wisconsin card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

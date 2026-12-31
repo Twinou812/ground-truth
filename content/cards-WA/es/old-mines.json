@@ -1,0 +1,110 @@
+{
+  "id": "old-mines",
+  "name": "Minas viejas y desechos de mina",
+  "category": "industry",
+  "what_it_is": "Parte de la tierra de Washington todavía guarda lo que dejaron las minas y fundiciones viejas: túneles y hoyos abiertos, montones de roca de desecho, y tierra con plomo, arsénico o uranio. Muchas casas no están cerca de eso. Si la suya lo está, unos pocos hábitos lo protegen a usted y a sus hijos.",
+  "where_it_comes_from": "La lista Superfund de la EPA tiene la mina Midnite, una vieja mina de uranio en Wellpinit, y la mina Silver Mountain cerca de Loomis. También tiene el alto río Columbia cerca de Kettle Falls. Durante casi 100 años, una fundición de cobre en Tacoma echó arsénico y plomo al aire. El estado dice que cayeron sobre la tierra de más de 1,000 millas cuadradas alrededor de Puget Sound.",
+  "health": [
+    {
+      "statement": "Tomar agua con mucho arsénico por muchos años sí aumenta el riesgo de cáncer de piel, de vejiga, de pulmón y de hígado. El arsénico está en la lista de causas conocidas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "Agencias federales de salud (ATSDR, EPA y el U.S. Department of Health and Human Services, el departamento de salud de EE. UU.) y la agencia de cáncer de la World Health Organization (Organización Mundial de la Salud), con base en décadas de estudios de personas que tomaron agua con mucho arsénico.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y un departamento de salud estatal del suroeste. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Entrar en minas y tajos viejos sí mata a personas. Los peligros principales son el agua honda y fría, el aire malo y los derrumbes. Algunas minas viejas también tienen explosivos, o roca que da radiación.",
+      "certainty": "strong",
+      "who_studied": "El Servicio de Parques Nacionales, que dice que ahogarse es la causa de muerte más común en minas abandonadas en todo el país. No buscamos una cuenta de Washington.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños pequeños que juegan en tierra cerca de desechos de mina, las personas embarazadas, y las familias con un pozo cerca de minas viejas. También excursionistas, cazadores y niños que podrían entrar en una abertura vieja, y personas que compran una casa sin que les hablen de la tierra.",
+  "limits": [
+    {
+      "label": "Límite de la EPA para el arsénico en el agua potable pública",
+      "value": "10",
+      "unit": "ppb (partes por mil millones)",
+      "note": "No obliga a un pozo de casa. Es una buena medida para el suyo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite de la EPA para el uranio en el agua potable pública",
+      "value": "30",
+      "unit": "ppb (partes por mil millones)",
+      "note": "Lo mismo vale para el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Nunca entre en una mina vieja ni nade en un tajo, ni para ayudar a alguien. ¿El suelo se agrieta o se abre cerca de su casa? Saque a todos, aléjense bastante y llame al 911. Si alguien cae, llame al 911 y no se acerque al borde.",
+      "cost": "gratis",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "¿Vive en Tacoma o cerca, o en la isla Vashon? Busque su dirección en el mapa Dirt Alert del estado. Muestra pruebas de la tierra y si su patio puede recibir una prueba o limpieza gratis. Las escuelas, guarderías, parques y campamentos de la zona también pueden recibir pruebas gratis.",
+      "cost": "gratis",
+      "source": "https://ecology.wa.gov/spills-cleanup/contamination-cleanup/cleanup-sites/tacoma-smelter"
+    },
+    {
+      "step": "Cerca de tierra de mina, no deje que se le pegue ni que entre a la casa. Lávese las manos antes de comer, deje los zapatos en la puerta, lave bien las verduras del huerto y no deje que los niños pequeños coman tierra. No tome agua del arroyo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "No suba a los montones de desechos de mina. No excave, construya, juegue ni ande en vehículo ahí. No se lleve la roca a casa para una entrada, un arenero o un jardín, y no tome el agua.",
+      "cost": "gratis",
+      "source": "https://ecology.wa.gov/spills-cleanup/contamination-cleanup/cleanup-sites/tacoma-smelter"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de minas viejas? Pida la prueba de plomo y arsénico por su nombre, y pregunte por cadmio y uranio. Use un laboratorio certificado por el estado. Hasta saberlo, use agua embotellada para un bebé. Hervir el agua concentra los metales.",
+      "cost": "varía; pregunte al laboratorio",
+      "source": "https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water"
+    },
+    {
+      "step": "¿Va a comprar un terreno con casa? En Washington el vendedor debe llenar un formulario que pregunta por tierra y agua contaminadas. Pida ver cualquier prueba de la tierra. Luego busque la dirección en el mapa estatal de lugares de limpieza, llamado What's in My Neighborhood.",
+      "cost": "gratis",
+      "source": "https://ecology.wa.gov/spills-cleanup/contamination-cleanup/cleanup-sites"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "El suelo se abre, o alguien está herido o atrapado.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Oficina de la EPA para Washington (800-424-4372)",
+      "why": "Pida hablar con la persona que trabaja en su sitio de limpieza.",
+      "url": "https://www.epa.gov/aboutepa/epa-region-10-pacific-northwest"
+    },
+    {
+      "name": "Línea estatal del plomo (800-909-9898)",
+      "why": "Preguntas sobre el plomo y los niños.",
+      "url": "https://doh.wa.gov/community-and-environment/contaminants/lead/testing-lead-exposure"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Pregunte cómo analizar un pozo, dónde hay laboratorios y qué quiere decir un resultado.",
+      "url": "https://www.usa.gov/local-governments"
+    }
+  ],
+  "honest_limits": "Su informe no puede mostrar con seguridad si hay una mina vieja debajo o cerca de su terreno. No agregamos un mapa estatal de minas viejas, así que este informe solo muestra los lugares grandes de limpieza. No hemos revisado qué registros de minas tiene el estado, así que pregúntele por su terreno. Los hábitos para la casa vienen de la página de la EPA para Butte, Montana, otro pueblo minero viejo. Esta tarjeta es sobre minas viejas, no las que trabajan hoy.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. "
+}

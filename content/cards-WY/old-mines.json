@@ -1,0 +1,120 @@
+{
+  "id": "old-mines",
+  "name": "Old mines and mine waste",
+  "category": "industry",
+  "what_it_is": "Some ground in Wyoming still holds what people left behind: hollow ground over old coal mines, open shafts and pits, and waste from uranium. Many homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Wyoming has a lot of old mines, most of them for coal and uranium. The state's list that we use has 294 old mine places. Coal towns such as Rock Springs, Superior, Kemmerer and Hanna grew up over or near underground mines, and the ground above can sink. Uranium was dug in the Gas Hills, Shirley Basin and other places. Near Riverton, on the Wind River Reservation, a uranium mill ran from 1958 to 1963. Its waste was moved away in 1988, but the shallow groundwater is still over the limits, a federal fact sheet says. The state has closed many old mine openings, with money from a fee on coal.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We found no count for Wyoming.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt near old mine waste, and families with a home well near old mine ground. Also hikers, hunters and children who might go into an old opening, and people who buy a home without being told what is under it.",
+  "limits": [
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Home over an old coal mine? The state sells insurance for sinking ground. It costs $2 a year for each $1,000 of cover, up to $275,000. A $200,000 home would be about $400 a year. Call 1-800-510-0283 and ask if your address is over a mine.",
+      "cost": "$2 a year for each $1,000",
+      "source": "https://deq.wyoming.gov/aml/subsidence-insurance/"
+    },
+    {
+      "step": "Found an open shaft, a hole or old mine dirt? Keep away, note where it is, and report it to the state's old mine office: 307-777-6145. On the Wind River Reservation, call the tribes' environment office too: 307-332-3164.",
+      "cost": "free",
+      "source": "https://deq.wyoming.gov/aml"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off old uranium pits and piles of dirt or rock that look out of place. Don't dig, build, play or graze animals there. Don't take rocks home, and don't drink the water.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "Home well near old mines? Test it for arsenic and uranium by name. Call the state's farm lab in Laramie: 307-742-2984. Until you know, use bottled water for a baby. Boiling makes both stronger. Southwest of Riverton, near the old mill, don't drink from a shallow well.",
+      "cost": "ask the lab",
+      "source": "https://www.energy.gov/sites/default/files/2023-07/RivertonFactSheet.pdf"
+    },
+    {
+      "step": "Buying land or a home? Ask the seller and the county in writing about old mines, mine waste and sinking ground. We found no Wyoming form that makes a home seller tell you.",
+      "cost": "free",
+      "source": "https://deq.wyoming.gov/aml/subsidence-insurance/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Abandoned Mine Land Division, state environment department (307-777-6145)",
+      "why": "Report an open mine or sinking ground.",
+      "url": "https://deq.wyoming.gov/aml"
+    },
+    {
+      "name": "Old mine insurance (1-800-510-0283)",
+      "why": "Find out if a home is over an old mine, and what cover costs.",
+      "url": "https://deq.wyoming.gov/aml/subsidence-insurance/"
+    },
+    {
+      "name": "Wyoming Department of Agriculture lab, Laramie (307-742-2984)",
+      "why": "Bottles to test a home well for arsenic and uranium.",
+      "url": "https://agriculture.wy.gov/water-testing"
+    },
+    {
+      "name": "Department of Energy, Riverton site (1-877-695-5322)",
+      "why": "The old uranium mill near Riverton.",
+      "url": "https://www.energy.gov/sites/default/files/2023-07/RivertonFactSheet.pdf"
+    }
+  ],
+  "honest_limits": "Your report can't show for sure whether there is an old mine under your land. The state's list isn't complete, and a dot on the map isn't the edge of a mine. The house habits come from EPA's page for Butte, Montana, another mining town. We didn't find a study of the health of people who live near old mines in Wyoming. The state's mine insurance covers sinking ground, not everything, so read what it leaves out. This card is about old mines, not the ones running today.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. 294 places: Wyoming DEQ layer fetched December 29, 2026; it has 44 places within 8 miles of Rock Springs, 10 near Superior, 11 near Kemmerer, 11 near Hanna. Riverton: https://www.energy.gov/sites/default/files/2023-07/RivertonFactSheet.pdf"
+}

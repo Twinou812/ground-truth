@@ -5,6 +5,12 @@
   "agree": 1.0,
   "differs": []
  },
+ "AL": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
  "AR": {
   "envirofacts_read": "2026-12-27",
   "big_file_pulled": "2026-12-22",
@@ -54,8 +60,742 @@
    }
   ]
  },
+ "CA": {
+  "envirofacts_read": "2026-12-28",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "CO": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "CO0106200",
+    "violation_id": "4001057",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145030",
+    "violation_id": "4012756",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145030",
+    "violation_id": "4012757",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145150",
+    "violation_id": "907",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145150",
+    "violation_id": "908",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145180",
+    "violation_id": "3523376",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145450",
+    "violation_id": "3403789",
+    "contaminant": "Uranium",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145480",
+    "violation_id": "1521",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145540",
+    "violation_id": "4006935",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145540",
+    "violation_id": "4006936",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145750",
+    "violation_id": "2918221",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145750",
+    "violation_id": "2918222",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145750",
+    "violation_id": "2918223",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145780",
+    "violation_id": "2915267",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0145810",
+    "violation_id": "1576",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0150100",
+    "violation_id": "4007264",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "CO0150600",
+    "violation_id": "1008705",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   }
+  ]
+ },
+ "CT": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "DE": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "FL": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "GA": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "IA": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "ID": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "IL": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "IL0050100",
+    "violation_id": "7005320",
+    "contaminant": "Haloacetic acids (disinfection byproduct)",
+    "begin": "2022-04-01",
+    "end": "2022-06-30",
+    "says": "Resolved",
+    "letter": "K",
+    "their_begin": "2022-04-01",
+    "their_end": "2022-06-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "IL0050100",
+    "violation_id": "7005321",
+    "contaminant": "Haloacetic acids (disinfection byproduct)",
+    "begin": "2022-07-01",
+    "end": "2022-09-30",
+    "says": "Resolved",
+    "letter": "K",
+    "their_begin": "2022-07-01",
+    "their_end": "2022-09-30",
+    "kind": "status"
+   }
+  ]
+ },
+ "IN": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "KS": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "KS2011711",
+    "violation_id": "1121",
+    "contaminant": "Nitrate",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
+ },
+ "KY": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
  "LA": {
   "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "MA": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "MA4065000",
+    "violation_id": "89",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MA4264000",
+    "violation_id": "125",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   }
+  ]
+ },
+ "MD": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "ME": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "MN": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "MN1180036",
+    "violation_id": "844185",
+    "contaminant": "Arsenic",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MN1400003",
+    "violation_id": "843598",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MN1560030",
+    "violation_id": "846642",
+    "contaminant": "Arsenic",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MN1660022",
+    "violation_id": "846657",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MN1660022",
+    "violation_id": "846658",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
+ },
+ "MO": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "MS": {
+  "envirofacts_read": "2026-12-28",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "MT": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "MT0000007",
+    "violation_id": "1481627",
+    "contaminant": "Haloacetic acids (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MT0000514",
+    "violation_id": "5497053",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "MT0004072",
+    "violation_id": "2565",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   }
+  ]
+ },
+ "NC": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 0.9971,
+  "differs": [
+   {
+    "pwsid": "NC0111127",
+    "violation_id": "4427668",
+    "contaminant": "Lead and copper (rule requirements)",
+    "begin": "2022-12-10",
+    "end": "2024-02-22",
+    "says": "Resolved",
+    "letter": "O",
+    "their_begin": "2022-12-10",
+    "their_end": null,
+    "kind": "real"
+   },
+   {
+    "pwsid": "NC0111127",
+    "violation_id": "4427671",
+    "contaminant": "Lead and copper (rule requirements)",
+    "begin": "2022-06-01",
+    "end": "2024-04-02",
+    "says": "Resolved",
+    "letter": "O",
+    "their_begin": "2022-06-01",
+    "their_end": null,
+    "kind": "real"
+   },
+   {
+    "pwsid": "NC0112055",
+    "violation_id": "2193710",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0113020",
+    "violation_id": "3489565",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0235030",
+    "violation_id": "4512433",
+    "contaminant": "Haloacetic acids (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0276020",
+    "violation_id": "4792563",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0326020",
+    "violation_id": "4460236",
+    "contaminant": "E. coli bacteria (total coliform rule)",
+    "begin": "2026-09-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-09-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0353015",
+    "violation_id": "4741530",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0353101",
+    "violation_id": "4365508",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0392341",
+    "violation_id": "4769840",
+    "contaminant": "Uranium",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0392341",
+    "violation_id": "4769841",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0467041",
+    "violation_id": "3000",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC0471025",
+    "violation_id": "4441022",
+    "contaminant": "Total trihalomethanes (disinfection byproduct)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC3041109",
+    "violation_id": "4",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC4092073",
+    "violation_id": "79",
+    "contaminant": "Uranium",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC4092073",
+    "violation_id": "80",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC4092073",
+    "violation_id": "81",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   },
+   {
+    "pwsid": "NC4392141",
+    "violation_id": "3452072",
+    "contaminant": "Uranium",
+    "begin": "2026-07-01",
+    "end": "2026-09-30",
+    "says": "Addressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-09-30",
+    "kind": "status"
+   }
+  ]
+ },
+ "ND": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "NH": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "NH0583050",
+    "violation_id": "2600054",
+    "contaminant": "Groundwater rule (treatment/source problems)",
+    "begin": "2026-06-01",
+    "end": "2026-07-01",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-06-01",
+    "their_end": "2026-07-01",
+    "kind": "status"
+   }
+  ]
+ },
+ "NJ": {
+  "envirofacts_read": "2026-12-29",
   "big_file_pulled": "2026-12-22",
   "agree": 1.0,
   "differs": []
@@ -79,11 +819,91 @@
    }
   ]
  },
+ "NV": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "NY": {
+  "envirofacts_read": "2026-12-28",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "NY3905708",
+    "violation_id": "106",
+    "contaminant": "Gross alpha radioactivity",
+    "begin": "2024-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2024-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
+ },
+ "OH": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
  "OK": {
   "envirofacts_read": "2026-12-27",
   "big_file_pulled": "2026-12-22",
   "agree": 1.0,
   "differs": []
+ },
+ "OR": {
+  "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "PA": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "RI": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "SC": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "SD": {
+  "envirofacts_read": "2026-12-29",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "TN": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "TN0000596",
+    "violation_id": "29",
+    "contaminant": "Bhc-gamma",
+    "begin": "2026-01-01",
+    "end": "2026-12-31",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-01-01",
+    "their_end": "2026-12-31",
+    "kind": "status"
+   }
+  ]
  },
  "TX": {
   "envirofacts_read": "2026-12-27",
@@ -91,8 +911,51 @@
   "agree": 1.0,
   "differs": []
  },
+ "UT": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "VT": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "WA": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "WI": {
+  "envirofacts_read": "2026-12-30",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": [
+   {
+    "pwsid": "WI2300151",
+    "violation_id": "2600050",
+    "contaminant": "Radium-226 and -228 (radioactive)",
+    "begin": "2026-07-01",
+    "end": "2026-08-27",
+    "says": "Unaddressed",
+    "letter": "K",
+    "their_begin": "2026-07-01",
+    "their_end": "2026-08-27",
+    "kind": "status"
+   }
+  ]
+ },
  "WV": {
   "envirofacts_read": "2026-12-27",
+  "big_file_pulled": "2026-12-22",
+  "agree": 1.0,
+  "differs": []
+ },
+ "WY": {
+  "envirofacts_read": "2026-12-29",
   "big_file_pulled": "2026-12-22",
   "agree": 1.0,
   "differs": []

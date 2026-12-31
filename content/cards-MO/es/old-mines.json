@@ -1,0 +1,115 @@
+{
+  "id": "old-mines",
+  "name": "Minas viejas y desechos de mina",
+  "category": "industry",
+  "what_it_is": "En algunas partes de Missouri el suelo todavía guarda lo que dejaron las minas viejas de plomo: tiros y tajos abiertos, montones grandes de roca molida que se llaman chat, y tierra con plomo. Muchas casas no están cerca. Si la suya sí, unos cuantos hábitos lo protegen a usted y a sus hijos.",
+  "where_it_comes_from": "Hubo minas de plomo y zinc por más de un siglo en el sureste de Missouri y alrededor de Joplin, muchas con molinos y fundiciones al lado. Muchos de los sitios del estado en la lista Superfund de la EPA vienen de esa época. Entre ellos están Big River Mine Tailings en Desloge, Madison County Mines, Washington County Lead District, Southwest Jefferson County Mining, Annapolis Lead Mine y Oronogo-Duenweg Mining Belt.",
+  "health": [
+    {
+      "statement": "Tomar agua con mucho arsénico por muchos años sí aumenta el riesgo de cáncer de piel, de vejiga, de pulmón y de hígado. El arsénico está en la lista de causas conocidas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "Agencias federales de salud (ATSDR, EPA y el U.S. Department of Health and Human Services, el departamento de salud de EE. UU.) y la agencia de cáncer de la World Health Organization (Organización Mundial de la Salud), con base en décadas de estudios de personas que tomaron agua con mucho arsénico.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y un departamento de salud estatal del suroeste. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Entrar en minas y tajos viejos sí mata a personas. Los peligros principales son el agua honda y fría, el aire malo y los derrumbes. Algunas minas viejas también tienen explosivos, o roca que da radiación.",
+      "certainty": "strong",
+      "who_studied": "El Servicio de Parques Nacionales, que dice que ahogarse es la causa de muerte más común en minas abandonadas en todo el país. No buscamos una cuenta de Missouri.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños pequeños que juegan en tierra cerca de desechos de mina, las personas embarazadas, y las familias con un pozo cerca de minas viejas. También excursionistas, cazadores y niños que podrían entrar en una abertura vieja, y personas que compran una casa sin que les hablen de la tierra.",
+  "limits": [
+    {
+      "label": "Límite de la EPA para el arsénico en el agua potable pública",
+      "value": "10",
+      "unit": "ppb (partes por mil millones)",
+      "note": "No obliga a un pozo de casa. Es una buena medida para el suyo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite de la EPA para el uranio en el agua potable pública",
+      "value": "30",
+      "unit": "ppb (partes por mil millones)",
+      "note": "Lo mismo vale para el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Nunca entre en una mina vieja ni nade en un tajo, ni para ayudar a alguien. ¿El suelo se agrieta o se abre cerca de su casa? Saque a todos, aléjense bastante y llame al 911. Si alguien cae, llame al 911 y no se acerque al borde.",
+      "cost": "gratis",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "¿Vive cerca de uno de estos sitios Superfund, como en los condados de St. Francois, Washington o Jasper? Llame a la EPA al 1-800-223-0425. Pregunte si pueden analizar el plomo de su patio, y cuánto cuesta. Pregunte si necesita un permiso antes de excavar.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/aboutepa/forms/contact-epa-region-7"
+    },
+    {
+      "step": "Cerca de tierra de mina, no deje que se le pegue ni que entre a la casa. Lávese las manos antes de comer, deje los zapatos en la puerta, lave bien las verduras del huerto y no deje que los niños pequeños coman tierra. No tome agua del arroyo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "No suba a los montones de chat ni a otros desechos de mina. No excave, construya, juegue ni ande en moto ahí. No lleve chat a su casa para la entrada, un arenero o un jardín, y no tome el agua.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/water/hows-water/pollutants-sources/heavy-metals-cadmium-lead-nickel-zinc"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de minas viejas? Analice el plomo por su nombre, y pregunte por el arsénico. El laboratorio de salud del estado ofrece pruebas químicas para pozos de casa: 866-628-9891. Hasta saber, use agua embotellada para un bebé. Hervir concentra los dos.",
+      "cost": "varía; pregunte al laboratorio",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "¿Va a comprar un terreno con casa? Pregunte por escrito a quien vende sobre minas viejas, desechos de mina, y pruebas o limpieza de la tierra y el agua. Pida ver la prueba de tierra. Para saber qué sabe el estado de una dirección, llame a su oficina de limpieza: 573-751-3176.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/waste-recycling/data-e-services/environmental-site-tracking-research-tool-e-start"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "El suelo se abre, o alguien está herido o atrapado.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Oficina de la EPA para Missouri (1-800-223-0425)",
+      "why": "Pida hablar con la persona que trabaja en su sitio de limpieza.",
+      "url": "https://www.epa.gov/aboutepa/forms/contact-epa-region-7"
+    },
+    {
+      "name": "Línea de salud del estado para el plomo (866-628-9891)",
+      "why": "Cómo hacerle la prueba a un niño, y qué significa el número.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/lead-poisoning"
+    },
+    {
+      "name": "Servicio Geológico de Missouri, Missouri Geological Survey (573-368-2100)",
+      "why": "Avise de un tiro abierto, o de un hundimiento del suelo.",
+      "url": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "name": "Lista estatal de laboratorios de agua certificados",
+      "why": "Busque un laboratorio que analice metales, y pregunte antes el precio.",
+      "url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories"
+    }
+  ],
+  "honest_limits": "Su informe no puede mostrar con seguridad si hay una mina vieja debajo o cerca de su terreno. No agregamos un mapa estatal de minas viejas, así que este informe solo muestra los sitios grandes de limpieza. El estado tiene sus propios registros. Los hábitos para la casa vienen de la página de la EPA sobre Butte, Montana, otro pueblo minero viejo. Esta tarjeta trata de minas viejas, no de las que trabajan hoy.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

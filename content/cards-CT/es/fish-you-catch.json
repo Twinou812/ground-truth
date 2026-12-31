@@ -1,0 +1,104 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Connecticut tienen químicos que no se ven, no huelen y no saben a nada. Los principales son los PCB (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Por eso el estado tiene consejos para las aguas dulces de todo Connecticut. Los PCB vinieron de fábricas viejas y siguen en el lodo de los ríos, como en el río Housatonic. El PFOS, un químico PFAS, llevó a consejos más estrictos para algunas aguas cerca de Vernon, Manchester, East Hartford y Willimantic.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Connecticut, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. La guía de Connecticut de 2026 tiene sus propios consejos por el PFOS para algunos ríos y estanques.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "La mayoría de los peces de agua dulce, si está embarazada, puede quedar embarazada o amamanta, y para niños menores de 6 años",
+      "value": "1",
+      "unit": "comida al mes como máximo",
+      "note": "Consejo del estado en la guía de 2026. Es un consejo, no una ley. La trucha y el sunfish no tienen límite, salvo que el agua tenga su propio consejo.",
+      "source": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9"
+    },
+    {
+      "label": "La mayoría de los peces de agua dulce, para los demás",
+      "value": "1",
+      "unit": "comida a la semana como máximo",
+      "note": "Algunas aguas tienen un límite más bajo o dicen que no se coma nada, así que mire la guía.",
+      "source": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la guía del pescado del estado y busque su río, lago o estanque. De algunas aguas dice que nadie coma ciertos peces, o ninguno. ¿No la puede abrir? Llame al 877-458-3474 y pregunte.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/fish"
+    },
+    {
+      "step": "¿Está embarazada, puede quedar embarazada, amamanta o da de comer a un niño menor de 6 años? El estado dice que como máximo una comida al mes de pescado de agua dulce. La trucha y el sunfish no tienen límite en la mayoría de las aguas. No coma striped bass, ni bluefish de más de 25 pulgadas, de Long Island Sound ni de los ríos que llegan a él.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9"
+    },
+    {
+      "step": "Los demás: el estado dice que como máximo una comida a la semana de pescado de agua dulce. La trucha y el sunfish no tienen límite en la mayoría de las aguas. Algunas aguas tienen consejos más estrictos, como una comida al mes, o ninguna.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9"
+    },
+    {
+      "step": "¿Langosta o cangrejo? El estado dice que no se coma la parte verde de adentro de la langosta (tomalley). También dice que evite esa parte de los cangrejos del río Mill en Fairfield. Ahí se juntan los químicos.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/dph/-/media/dph/ehdw/ificatchit-2026-december-2026.pdf?rev=f0fc3899e9c34a55b79a1fab441ac083&hash=AB704691DEC5C29750788B28BEA87DD9"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://portal.ct.gov/fish"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina estatal de salud ambiental (860-509-7740)",
+      "why": "Pregunte por los peces de su lago o río, y por su salud.",
+      "url": "https://portal.ct.gov/fish"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://portal.ct.gov/fish"
+    },
+    {
+      "name": "Línea estatal de consejos sobre el pescado (877-458-3474)",
+      "why": "Pregunte qué peces son más seguros para comer, y pida la guía gratis.",
+      "url": "https://portal.ct.gov/fish"
+    }
+  ],
+  "honest_limits": "La guía del estado de 2026 dice que nadie coma algunos o todos los tipos de pescado de una lista de ríos, lagos y estanques. Este informe nombra esas aguas para los códigos postales cercanos. Leímos la guía el 29 de diciembre de 2026 y nosotros determinamos los códigos postales, así que se nos puede pasar un lugar. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que los hayan analizado. Esta tarjeta es sobre peces que usted pesca, no de la tienda. Aquí no revisamos si se puede nadar.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Connecticut card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked IN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. State guide 'If I Catch It, Can I Eat It?' 2026 (PDF dated December 2026) read in English. The Spanish guide on the state's page is still the 2025 one. ZIP codes matched from the state's own stretches in EPA's ATTAINS file and USGS names. QUESTION FOR THE STATE (860-509-7740): on the Hockanum River in Ellington, does the no-fish-at-all advice or the bass-only advice apply?"
+}

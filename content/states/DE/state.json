@@ -1,0 +1,771 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   197,
+   199
+  ]
+ ],
+ "water_lookup": "https://drinkingwater.dhss.delaware.gov/",
+ "water_office": {
+  "phone": "3027418630",
+  "en": "the state's Office of Drinking Water",
+  "es": "a la oficina estatal del agua potable (Office of Drinking Water)"
+ },
+ "links": {
+  "boil": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/drinking-water-notices/",
+  "radon": "https://dhss.delaware.gov/dph/hsp/radon.html",
+  "pfas": "https://publichealthalerts.delaware.gov/pfas-in-delaware-public-drinking-water/"
+ },
+ "fish_list": {
+  "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "19947"
+   ],
+   "basis": {
+    "en": "EPA's PFAS tests",
+    "es": "las pruebas de PFAS de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Georgetown Water Department, in Sussex County",
+    "es": "Consejo sobre el agua para Georgetown Water Department, en el condado de Sussex"
+   },
+   "action": {
+    "en": "If your water is from Georgetown Water Department: use a filter certified for PFAS, or bottled water, to drink, cook and mix baby formula until you see newer tests. Boiling doesn't take PFAS out. This advice is ours, not an order from the state. Ask the town for the newest test: 302-381-2248.",
+    "es": "Si su agua viene de Georgetown Water Department: use un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que vea pruebas más nuevas. Hervir el agua no quita los PFAS. Este consejo es nuestro, no una orden del estado. Pida al pueblo la prueba más nueva: 302-381-2248.",
+    "priority": -1,
+    "systems": [
+     "DE0000592"
+    ]
+   },
+   "en": "In EPA's tests of treated water at one place in 2025, PFOA, a PFAS (forever chemical), averaged 18.0 parts per trillion: none found on March 5 and 36 on September 9. At another place PFOS, also a PFAS, averaged 13.5. We worked out the averages. Our line for this box is 12. The town's own report of June 11, 2026 gives about 20 on average for PFOA in 2025. We found news of a town plan for a treatment plant, but no sign that it is running yet. Until you see a newer number, we'd use a filter certified for PFAS, or bottled water, to drink, cook and mix formula. Boiling doesn't help. That is our careful choice, not an order from the state.",
+   "es": "En las pruebas de la EPA del agua tratada en un lugar en 2025, el PFOA, uno de los PFAS (químicos eternos), promedió 18.0 partes por billón: nada el 5 de marzo y 36 el 9 de septiembre. En otro lugar el PFOS, también un PFAS, promedió 13.5. Nosotros calculamos los promedios. Nuestra línea para este recuadro es 12. El informe del propio pueblo, del 11 de junio de 2026, da un promedio de cerca de 20 para el PFOA en 2025. Encontramos noticias de un plan del pueblo para una planta de tratamiento, pero ninguna señal de que ya funcione. Hasta que vea un número más nuevo, nosotros usaríamos un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Es nuestra decisión por cuidado, no una orden del estado.",
+   "url": "https://www.georgetowndel.com/pdfs/Georgetown_2026_CCR.pdf",
+   "link": {
+    "en": "Read the town's report (PDF)",
+    "es": "Leer el informe del pueblo (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "19958",
+    "19971"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Lewes Board of Public Works, in Sussex County",
+    "es": "Consejo sobre el agua para Lewes Board of Public Works, en el condado de Sussex"
+   },
+   "action": {
+    "en": "If your water is from Lewes Board of Public Works: its newest lead test in EPA's file was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask them for a test of your tap: 302-645-6228.",
+    "es": "Si su agua viene de Lewes Board of Public Works: su prueba de plomo más nueva del archivo de la EPA salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pídales una prueba de su llave: 302-645-6228.",
+    "priority": -1,
+    "systems": [
+     "DE0000602"
+    ]
+   },
+   "en": "Is your water from Lewes Board of Public Works? In its newest lead test in EPA's file, from January to June 2026, 1 in 10 taps tested had 21.6 parts per billion (ppb) or more. The action level is 15. Lead comes from pipes, so your tap can differ. In January 2026 the Cape Gazette reported that the utility's president said it hadn't told anyone to stop drinking the water, and that more tests were planned. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Lewes Board of Public Works? En su prueba de plomo más nueva del archivo de la EPA, de enero a junio de 2026, 1 de cada 10 llaves analizadas tenía 21.6 partes por mil millones (ppb) o más. El nivel de acción es 15. El plomo viene de las tuberías, así que su llave puede ser distinta. En enero de 2026 el Cape Gazette publicó que el presidente de la empresa dijo que no le había pedido a nadie que dejara de tomar el agua, y que harían más pruebas. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "19958"
+   ],
+   "en": "Does your child go to Lotus Blossom Learning Center, in Lewes? EPA put out a drinking water warning for its own water on October 8, 2026. In 10% or more of the samples, lead was over the action level of 15 parts per billion (ppb). The warning is only for that place, not for the city's water. It isn't one of the systems listed in this report. EPA's page doesn't say if it has ended, so ask before a child drinks the water there: 302-249-2105.",
+   "es": "¿Su hijo va a Lotus Blossom Learning Center, en Lewes? La EPA publicó una advertencia sobre el agua propia de ese lugar el 8 de octubre de 2026. En 10% o más de las muestras, el plomo pasó el nivel de acción de 15 partes por mil millones (ppb). La advertencia es solo para ese lugar, no para el agua de la ciudad. No es uno de los sistemas que aparecen en este informe. La página de la EPA no dice si ya terminó, así que pregunte antes de que un niño tome el agua de ahí: 302-249-2105.",
+   "url": "https://www.epa.gov/de/drinking-water-warning-lead-exceedance-local-water-system-lotus-blossom-learning-center-lewes-de",
+   "link": {
+    "en": "Read EPA's warning",
+    "es": "Leer la advertencia de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000592"
+   ],
+   "en": "What to do about PFAS is in the box above. EPA's highest single test for PFOA here is 36 parts per trillion, from September 9, 2025. The state's number is 4, on a yearly average. The town's report of June 11, 2026 gives about 20 on average for 2025, so ask what they have found since.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. La prueba más alta de la EPA de PFOA aquí es de 36 partes por billón, del 9 de septiembre de 2025. El número del estado es 4, en promedio del año. El informe del pueblo del 11 de junio de 2026 da un promedio de cerca de 20 para 2025, así que pregunte qué han encontrado desde entonces.",
+   "url": "https://www.georgetowndel.com/pdfs/Georgetown_2026_CCR.pdf",
+   "link": {
+    "en": "Read the town's report (PDF)",
+    "es": "Leer el informe del pueblo (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000602"
+   ],
+   "en": "What to do about lead is in the box above. The high test is from January to June 2026. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. La prueba alta es de enero a junio de 2026. Pregunte si han hecho otra, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000630"
+   ],
+   "en": "The city's June 2026 water report says tests at its South Well Field in 2024 and 2025 found no PFAS (forever chemicals). EPA's tests there in 2023, before a filter was added, found PFOA, a PFAS, at 22.6 parts per trillion on average. We worked that out. At the city's other plant, on White Clay Creek, the report gives PFOA from none found to 5.14, and 4.355 on average. The state's number is 4, on a yearly average. Ask the city for its newest test: 302-366-7000.",
+   "es": "El informe del agua de la ciudad, de junio de 2026, dice que las pruebas en su campo de pozos South Well Field en 2024 y 2025 no encontraron PFAS (químicos eternos). Las pruebas de la EPA ahí en 2023, antes de que pusieran un filtro, encontraron PFOA, uno de los PFAS, en 22.6 partes por billón en promedio. Nosotros lo calculamos. En la otra planta de la ciudad, en White Clay Creek, el informe da PFOA desde nada hasta 5.14, y 4.355 en promedio. El número del estado es 4, en promedio del año. Pida a la ciudad su prueba más nueva: 302-366-7000.",
+   "url": "https://newarkde.gov/DocumentCenter/View/21715/2026-Newark-Water-Quality-Report",
+   "link": {
+    "en": "Read the city's report (PDF)",
+    "es": "Leer el informe de la ciudad (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000552"
+   ],
+   "en": "EPA tested this company's water at 22 places. At one of them PFOA, a PFAS (forever chemical), averaged 22.2 parts per trillion in 2024. We worked that out. The company's own report for 2025 is newer. It gives PFOA from none found to 2.28, and 0.13 on average, below the state's number, 4. But it doesn't say which places were tested. Ask if your home gets water from the place that was high, and what it tests at now: 302-453-6930. Until you know, a filter certified for PFAS is a careful choice. That advice is ours.",
+   "es": "La EPA analizó el agua de esta compañía en 22 lugares. En uno de ellos el PFOA, uno de los PFAS (químicos eternos), promedió 22.2 partes por billón en 2024. Nosotros lo calculamos. El informe de la propia compañía para 2025 es más nuevo. Da PFOA desde nada hasta 2.28, y 0.13 en promedio, menos que el número del estado, 4. Pero no dice qué lugares se analizaron. Pregunte si su casa recibe agua del lugar que salió alto, y cuánto tiene ahora: 302-453-6930. Hasta que lo sepa, un filtro certificado para PFAS es una decisión cuidadosa. Ese consejo es nuestro.",
+   "url": "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf",
+   "link": {
+    "en": "Read the company's report (PDF)",
+    "es": "Leer el informe de la compañía (PDF, en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "EPA's PFAS tests",
+    "es": "las pruebas de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000564"
+   ],
+   "en": "EPA's tests at two places in 2023 found PFOA, a PFAS (forever chemical), at 19.0 and 19.3 parts per trillion on average. We worked that out. The highest was 24.4, on October 26, 2023. WHYY, a public radio station, reported that the company opened a PFAS filter plant at Stanton in June 2025. So the tests are older than the filter. We found no newer number, and we don't know if both places get water from that plant. The state's number is 4, on a yearly average. Ask the company for its newest test: 302-252-3101. Until you see it, a filter certified for PFAS is a careful choice. That advice is ours.",
+   "es": "Las pruebas de la EPA en dos lugares en 2023 encontraron PFOA, uno de los PFAS (químicos eternos), en 19.0 y 19.3 partes por billón en promedio. Nosotros lo calculamos. Lo más alto fue 24.4, el 26 de octubre de 2023. WHYY, una radio pública, publicó que la compañía abrió una planta con filtros para PFAS en Stanton en junio de 2025. Así que las pruebas son de antes del filtro. No encontramos un número más nuevo, y no sabemos si los dos lugares reciben agua de esa planta. El número del estado es 4, en promedio del año. Pida a la compañía su prueba más nueva: 302-252-3101. Hasta que la vea, un filtro certificado para PFAS es una decisión cuidadosa. Ese consejo es nuestro.",
+   "url": "https://whyy.org/articles/veolia-pfas-chemicals-treatment-plant-new-castle-delaware/",
+   "link": {
+    "en": "Read WHYY's story",
+    "es": "Leer la nota de WHYY (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "EPA's PFAS tests",
+    "es": "las pruebas de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000221"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOS, a PFAS (forever chemical), was 6.1 parts per trillion, on April 15, 2025. That is one sample above the state's number, 4. The 2 samples at that place averaged 5.6. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOS, uno de los PFAS (químicos eternos), fue de 6.1 partes por billón, el 15 de abril de 2025. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 5.6. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000602"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOS, a PFAS (forever chemical), was 9.5 parts per trillion, on February 5, 2024. That is one sample above the state's number, 4. The 2 samples at that place averaged 7.2. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOS, uno de los PFAS (químicos eternos), fue de 9.5 partes por billón, el 5 de febrero de 2024. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 7.2. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000657"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 9.8 parts per trillion, on April 9, 2024. That is one sample above the state's number, 4. The 2 samples at that place averaged 9.6. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 9.8 partes por billón, el 9 de abril de 2024. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 9.6. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000663"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 9.9 parts per trillion, on January 31, 2024. That is one sample above the state's number, 4. The 4 samples at that place averaged 7.7. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 9.9 partes por billón, el 31 de enero de 2024. Es una muestra por encima del número del estado, 4. Las 4 muestras de ese lugar promediaron 7.7. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000723"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 14.9 parts per trillion, on August 26, 2024. That is one sample above the state's number, 4. The 2 samples at that place averaged 10.6. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 14.9 partes por billón, el 26 de agosto de 2024. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 10.6. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000825"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 11.0 parts per trillion, on December 9, 2024. That is one sample above the state's number, 4. The 2 samples at that place averaged 9.6. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 11.0 partes por billón, el 9 de diciembre de 2024. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 9.6. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000991"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 4.4 parts per trillion, on April 24, 2024. That is one sample above the state's number, 4. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 4.4 partes por billón, el 24 de abril de 2024. Es una muestra por encima del número del estado, 4. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0020003"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOA, a PFAS (forever chemical), was 5.7 parts per trillion, on March 4, 2025. That is one sample above the state's number, 4. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOA, uno de los PFAS (químicos eternos), fue de 5.7 partes por billón, el 4 de marzo de 2025. Es una muestra por encima del número del estado, 4. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE00A0323"
+   ],
+   "en": "In EPA's tests here, the highest result for PFOS, a PFAS (forever chemical), was 4.7 parts per trillion, on November 6, 2023. That is one sample above the state's number, 4. The 2 samples at that place averaged 4.5. We worked that out. The state goes by its own yearly average, so EPA's samples don't show if the system is over the limit. We don't know what the water has now. Ask for the newest test, or look on the state's site.",
+   "es": "En las pruebas de la EPA aquí, el resultado más alto de PFOS, uno de los PFAS (químicos eternos), fue de 4.7 partes por billón, el 6 de noviembre de 2023. Es una muestra por encima del número del estado, 4. Las 2 muestras de ese lugar promediaron 4.5. Nosotros lo calculamos. El estado usa su propio promedio del año, así que las muestras de la EPA no dicen si el sistema pasa el límite. No sabemos cuánto tiene el agua hoy. Pida la prueba más nueva, o búsquela en el sitio del estado.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up this system on the state's site",
+    "es": "Buscar este sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000590"
+   ],
+   "en": "EPA's file has nitrate here at 10.65 milligrams per liter from April to June 2025, and at 11.85 in the three months before. The limit is 10. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El archivo de la EPA tiene aquí nitrato en 10.65 miligramos por litro de abril a junio de 2025, y en 11.85 en los tres meses anteriores. El límite es 10. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000608"
+   ],
+   "en": "EPA's file has nitrate here at 10.7 milligrams per liter from January to March 2025, and over the limit four times before that. The limit is 10. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El archivo de la EPA tiene aquí nitrato en 10.7 miligramos por litro de enero a marzo de 2025, y por encima del límite cuatro veces antes. El límite es 10. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000885"
+   ],
+   "en": "EPA's file has nitrate here at 11.95 milligrams per liter from April to June 2025. The limit is 10. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El archivo de la EPA tiene aquí nitrato en 11.95 miligramos por litro de abril a junio de 2025. El límite es 10. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE00A0377"
+   ],
+   "en": "EPA's file has nitrate here at 11.6 milligrams per liter from October to December 2024, and over the limit twice in 2023. The limit is 10. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El archivo de la EPA tiene aquí nitrato en 11.6 miligramos por litro de octubre a diciembre de 2024, y por encima del límite dos veces en 2023. El límite es 10. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000841"
+   ],
+   "en": "EPA's file has radium here at 6.4 picocuries per liter for the year that ended in December 2024. The limit is 5. It has nothing newer over the limit. That doesn't show if the water got better, so ask for the newest number. The state's notices page also has a radium notice for this system number from August 24, 2020, under the name Pinnacle Rehabilitation & Healthcare Center. It gave 6.42 and said, \"This is not an emergency.\" It told people who are pregnant, have a baby, are older, or have a weak immune system to ask their doctor about drinking the water. EPA's file, read on December 22, 2026, also gives the levels behind the earlier violations: 6.42 from October 2019 to October 2020, 5.84 for 2021, 6.2 for the year that ended in June 2024, and 6.365 for the year that ended in September 2024.",
+   "es": "El archivo de la EPA tiene aquí radio (Radium) en 6.4 picocurios por litro en el año que terminó en diciembre de 2024. El límite es 5. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró, así que pida el número más nuevo. La página estatal de avisos también tiene un aviso por radio para este número de sistema, del 24 de agosto de 2020, con el nombre Pinnacle Rehabilitation & Healthcare Center. Daba 6.42 y decía que no era una emergencia. Decía que quien está embarazada, tiene un bebé, es mayor o tiene defensas bajas pregunte a su médico si puede tomar el agua. El archivo de la EPA, leído el 22 de diciembre de 2026, también da los niveles de las infracciones anteriores: 6.42 de octubre de 2019 a octubre de 2020, 5.84 en 2021, 6.2 en el año que terminó en junio de 2024, y 6.365 en el año que terminó en septiembre de 2024.",
+   "url": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/drinking-water-notices/",
+   "link": {
+    "en": "Open the state's notices page",
+    "es": "Abrir la página estatal de avisos (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000552"
+   ],
+   "en": "The radium level behind the 2011 violations: 5.9 picocuries per liter from January to March 2011, and 6.4 from April to June 2011. The limit is 5. The levels are from EPA's file, read on December 22, 2026.",
+   "es": "El nivel de radio (Radium) de las infracciones de 2011: 5.9 picocurios por litro de enero a marzo de 2011, y 6.4 de abril a junio de 2011. El límite es 5. Los niveles son del archivo de la EPA, leído el 22 de diciembre de 2026.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000438"
+   ],
+   "en": "The radium level behind the 2010 and 2011 violations: 5.7 picocuries per liter from October to December 2010, and 5.9 from January to March 2011. The limit is 5. The levels are from EPA's file, read on December 22, 2026.",
+   "es": "El nivel de radio (Radium) de las infracciones de 2010 y 2011: 5.7 picocurios por litro de octubre a diciembre de 2010, y 5.9 de enero a marzo de 2011. El límite es 5. Los niveles son del archivo de la EPA, leído el 22 de diciembre de 2026.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000246"
+   ],
+   "en": "The radium level behind the violation from October 2020 to June 2021: 5.6 picocuries per liter. The limit is 5. The level is from EPA's file, read on December 22, 2026.",
+   "es": "El nivel de radio (Radium) de la infracción de octubre de 2020 a junio de 2021: 5.6 picocurios por litro. El límite es 5. El nivel es del archivo de la EPA, leído el 22 de diciembre de 2026.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "DE0000442"
+   ],
+   "en": "EPA's file, read on December 22, 2026, has a number for the radium violation from July 2017 to March 2019, but its unit can't be right for radium. So we can't tell you the level. Ask the system what the tests found.",
+   "es": "El archivo de la EPA, leído el 22 de diciembre de 2026, tiene un número para la infracción de radio (Radium) de julio de 2017 a marzo de 2019, pero su unidad no puede ser correcta para el radio. Por eso no podemos decirle el nivel. Pregunte al sistema qué encontraron las pruebas.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "A ZIP code is a poor way to find your water in Delaware. Many ZIP codes are split between a town and a private water company, and some have over ten systems. We have a water system for 63 of the 68 ZIP code areas. In only 29 do half the people or more live inside one listed system's area, by our count. So a system listed here may not be yours. A pin on the map works better. Do you get a water bill? The name on it is your system. No bill? Ask your landlord, or go to the part about wells.",
+   "es": "Un código postal no sirve mucho para encontrar su agua en Delaware. Muchos se dividen entre un pueblo y una compañía privada, y algunos tienen más de diez sistemas. Tenemos un sistema de agua para 63 de las 68 zonas postales. Solo en 29 la mitad de la gente o más vive dentro del área de un mismo sistema de la lista, según nuestra cuenta. Así que un sistema de aquí puede no ser el suyo. Un punto en el mapa funciona mejor. ¿Recibe un recibo del agua? El nombre que trae es su sistema. ¿Sin recibo? Pregunte al dueño de su casa, o vaya a la parte sobre pozos.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Delaware has 204 systems where people live all year. EPA's map has an outline we can use for 165. Only 24 of those were given to EPA, and it worked out the other 141 by computer, so the edges can be off. We placed 32 more by town or address, so the page says they may serve you. We couldn't place the last 7: Winterthur, Meridian Crossing, White Oak, Maranatha Court, and three at St. Andrews. A report near one of them gives its name. Schools and workplaces with their own well aren't in this report.",
+   "es": "Delaware tiene 204 sistemas donde vive gente todo el año. El mapa de la EPA tiene un contorno que podemos usar para 165. Solo 24 de esos se los dieron a la EPA, y los otros 141 los calculó con computadora, así que los bordes pueden estar mal. Pusimos 32 más por pueblo o dirección, así que la página dice que pueden darle agua. No pudimos ubicar los últimos 7: Winterthur, Meridian Crossing, White Oak, Maranatha Court y tres en St. Andrews. Un informe cercano a uno de ellos da su nombre. Las escuelas y los trabajos con su propio pozo no están en este informe.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up a system on EPA's site",
+    "es": "Buscar un sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The test results and violations here come from EPA's file, which can be months behind. When it says \"returned to compliance\" for a limit, like nitrate or radium, the date is only the last day of that period. We checked all 17 of Delaware's. That doesn't show if the water got better. Ask your system for its yearly report, look it up on the state's site, or call the state on a weekday: 302-741-8630.",
+   "es": "Los resultados y las infracciones de aquí vienen del archivo de la EPA, que puede tener meses de atraso. Cuando dice \"returned to compliance\" sobre un límite, como el de nitrato o radio, la fecha es solo el último día de ese periodo. Revisamos las 17 de Delaware. Eso no muestra si el agua mejoró. Pida a su sistema el informe anual, búsquelo en el sitio del estado, o llame al estado entre semana: 302-741-8630.",
+   "url": "https://drinkingwater.dhss.delaware.gov/",
+   "link": {
+    "en": "Look up your system on the state's site",
+    "es": "Buscar su sistema en el sitio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Delaware's own limits are stricter than the federal ones for some chemicals. For PCE, TCE (both used to clean metal and clothes) and vinyl chloride, the state allows 1 part per billion. It also has limits for the fuel additive MTBE (10 parts per billion) and nickel (100), and allows half as much fluoride (2 milligrams per liter). EPA's file goes by federal limits, so this report can't show a system that is over only the state's. Ask your system for these numbers.",
+   "es": "Los límites de Delaware son más estrictos que los federales para algunos químicos. Para PCE, TCE (los dos se usan para limpiar metal y ropa) y cloruro de vinilo, el estado permite 1 parte por mil millones. También tiene límites para el aditivo de gasolina MTBE (10 partes por mil millones) y el níquel (100), y permite la mitad del fluoruro (2 miligramos por litro). El archivo de la EPA usa los límites federales, así que este informe no puede mostrar un sistema que pasa solo los del estado. Pida estos números a su sistema.",
+   "url": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "EPA's file has PFAS (forever chemical) tests for 34 of the 204 systems here. For the rest we have no result, and that isn't the same as clean. The state posts its own tests by system, and says every system should have one by 2027. A state sheet from March 2022 says it \"is not recommending an overall alternate source of drinking water currently.\" That is older than the state's PFAS law, so ask what it says now. Where this report gives stricter advice on PFAS, that advice is ours, not the state's.",
+   "es": "El archivo de la EPA tiene pruebas de PFAS (químicos eternos) de 34 de los 204 sistemas de aquí. De los demás no tenemos un resultado, y eso no es lo mismo que limpio. El estado publica sus propias pruebas por sistema, y dice que todos deben tener una para 2027. Una hoja del estado de marzo de 2022 dice que por ahora no recomienda en general otra fuente de agua para tomar. Es más vieja que la ley estatal sobre los PFAS, así que pregunte qué dice hoy. Donde este informe da un consejo más estricto sobre los PFAS, el consejo es nuestro, no del estado.",
+   "url": "https://publichealthalerts.delaware.gov/pfas-in-delaware-public-drinking-water/",
+   "link": {
+    "en": "Open the state's page on PFAS",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The pipe to your home may be lead. Each water system must keep a list of its pipes and let you see it. The state's drinking water page links to a public list of lead pipes, called the Lead Service Line Inventory. We haven't read it, so it isn't in this report. The list shows what the pipes are made of, not what comes out of your tap.",
+   "es": "La tubería que llega a su casa puede ser de plomo. Cada sistema debe tener una lista de sus tuberías y dejar que la vea. La página estatal del agua potable tiene un enlace a una lista pública de tuberías de plomo, que se llama Lead Service Line Inventory. No la hemos leído, así que no está en este informe. La lista dice de qué son las tuberías, no qué sale de su llave.",
+   "url": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "On a well? Nobody checks it unless you ask. In the old federal and state tests we use, about 141 of 933 Delaware wells, or 15 in 100, had more nitrate than the limit for public water. Nitrate comes from fertilizer, animal waste and septic tanks, and it can harm a baby within days. You can't see or taste it. The wells weren't picked at random, so yours may differ.",
+   "es": "¿Usa un pozo? Nadie lo revisa si usted no lo pide. En las pruebas viejas federales y estatales que usamos, unos 141 de 933 pozos de Delaware, o 15 de cada 100, tenían más nitrato que el límite para el agua pública. El nitrato viene del fertilizante, los desechos de animales y los tanques sépticos, y puede dañar a un bebé en pocos días. No se ve ni tiene sabor. Los pozos no se eligieron al azar, así que el suyo puede ser distinto.",
+   "url": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "The state gives out free test kits to people with a home well. Pick one up and drop it off Monday to Friday, 8 a.m. to 4:30 p.m., in Newark, Smyrna, Dover or Georgetown. The kit tests for bacteria, nitrate, fluoride, iron and more. It doesn't cover chemicals from a spill, and the state's list for it doesn't name PFAS, arsenic or lead. So ask about those. Don't take the sample on a Friday or a weekend. Questions? Call the Dover office: 302-744-1220.",
+   "es": "El estado da kits de prueba gratis a quienes tienen un pozo en casa. Recójalo y entréguelo de lunes a viernes, de 8 a.m. a 4:30 p.m., en Newark, Smyrna, Dover o Georgetown. El kit busca bacterias, nitrato, fluoruro, hierro y más. No cubre químicos de un derrame, y la lista del estado no nombra PFAS, arsénico ni plomo. Así que pregunte por ellos. No tome la muestra un viernes ni en fin de semana. ¿Preguntas? Llame a la oficina de Dover: 302-744-1220.",
+   "url": "https://dhss.delaware.gov/dph/homepage/about/sections/hsp/licenses-and-permits/odw/",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "PFAS (forever chemicals) need a test of their own. The state environment department says it offers free tests of home wells for a list of chemicals, PFAS too. We haven't confirmed how to sign up, so ask the drinking water office: 302-741-8630. If a test is over 4 parts per trillion for PFOA or PFOS, we'd use bottled water or a certified filter to drink, cook and mix formula. Boiling doesn't take PFAS out.",
+   "es": "Los PFAS (químicos eternos) necesitan su propia prueba. El departamento de medio ambiente del estado dice que ofrece pruebas gratis de pozos de casas para una lista de químicos, también los PFAS. No hemos confirmado cómo pedirla, así que pregunte a la oficina del agua potable: 302-741-8630. Si una prueba sale con más de 4 partes por billón de PFOA o PFOS, nosotros usaríamos agua embotellada o un filtro certificado para tomar, cocinar y preparar fórmula. Hervirla no quita los PFAS.",
+   "url": "https://publichealthalerts.delaware.gov/pfas-in-delaware-public-drinking-water/",
+   "link": {
+    "en": "Open the state's page on PFAS",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state keeps its own records of polluted places, spills and fuel tanks. None of those are in this report, because we haven't read them. The cleanup places here are only the federal ones, from EPA. So an empty map doesn't mean the ground is clean. To ask about an address, start at the state's own site.",
+   "es": "El estado tiene sus propios registros de lugares contaminados, derrames y tanques de combustible. Nada de eso está en este informe, porque no los hemos leído. Los lugares de limpieza de aquí son solo los federales, de la EPA. Así que un mapa vacío no quiere decir que la tierra esté limpia. Para preguntar por una dirección, empiece en el sitio del estado.",
+   "url": "https://dnrec.delaware.gov/",
+   "link": {
+    "en": "Open the state environment department's site",
+    "es": "Abrir el sitio del departamento de medio ambiente del estado (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Oil, gas or a chemical spilled? Trash dumped, or a bad smell in the air? If someone is in danger, call 911 first. The state environment department takes reports day and night: 800-662-8802. For a big spill, you can also call the National Response Center, any hour: 800-424-8802.",
+   "es": "¿Se derramó aceite, gasolina o un químico? ¿Tiraron basura, o huele mal el aire? Si alguien está en peligro, llame primero al 911. El departamento de medio ambiente del estado recibe reportes de día y de noche: 800-662-8802. Por un derrame grande, también puede llamar a cualquier hora al Centro Nacional de Respuesta: 800-424-8802.",
+   "url": "https://dnrec.delaware.gov/health-safety/",
+   "link": {
+    "en": "Open the state's page",
+    "es": "Abrir la página del estado (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Swimming in a pond or a bay? Blue-green algae can make people sick and kill dogs. If the water looks like green paint or pea soup, stay out and keep pets out. Don't drink it or cook with it. Boiling doesn't help. This report doesn't have today's warnings, so look for signs at the beach before you go in.",
+   "es": "¿Va a nadar en una laguna o una bahía? Las algas verdeazules pueden enfermar a la gente y matar a los perros. Si el agua parece pintura verde o sopa de guisantes, no entre ni deje entrar a sus mascotas. No la tome ni cocine con ella. Hervirla no ayuda. Este informe no tiene las advertencias de hoy, así que busque letreros en la playa antes de entrar.",
+   "url": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html",
+   "link": {
+    "en": "Read CDC's page on algae",
+    "es": "Leer la página de los CDC sobre las algas (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "New Castle"
+   ],
+   "en": "New Castle County is on EPA's list of places that don't meet a federal limit for ozone, or smog. It is listed for both the 2008 and the 2015 limit. We read the list, dated November 30, 2026, on December 30, 2026. It goes by averages over years, so it doesn't mean every day is bad. Smog is worst on hot, sunny afternoons. Check AirNow first if you have asthma.",
+   "es": "El condado de New Castle está en la lista de la EPA de lugares que no cumplen un límite federal de ozono, o esmog. Está por el límite de 2008 y por el de 2015. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años, así que no quiere decir que todos los días sean malos. El esmog es peor en las tardes de calor y sol. Mire primero AirNow si tiene asma.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_de.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Sussex"
+   ],
+   "en": "Sussex County is on EPA's list of places that don't meet the 2008 federal limit for ozone, or smog. It isn't listed for the newer 2015 limit. We read the list, dated November 30, 2026, on December 30, 2026. It goes by averages over years, so it doesn't mean every day is bad. Smog is worst on hot, sunny afternoons. Check AirNow first if you have asthma.",
+   "es": "El condado de Sussex está en la lista de la EPA de lugares que no cumplen el límite federal de ozono, o esmog, de 2008. No está en la lista por el límite más nuevo, de 2015. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años, así que no quiere decir que todos los días sean malos. El esmog es peor en las tardes de calor y sol. Mire primero AirNow si tiene asma.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_de.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Kent"
+   ],
+   "en": "EPA doesn't list Kent County as failing a federal air limit now. We read its list, dated November 30, 2026, on December 30, 2026. That goes by averages over years at a few monitors. It doesn't mean every day or every street is clean. Smog and wildfire smoke can blow in from far away. Check AirNow on a hot or smoky day.",
+   "es": "La EPA no tiene hoy al condado de Kent en la lista de lugares que no cumplen un límite federal del aire. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años en unos pocos monitores. No quiere decir que cada día ni cada calle estén limpios. El esmog y el humo de incendios pueden llegar de muy lejos. Mire AirNow en un día de calor o con humo.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_de.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Trouble paying for heat or power, or a shutoff notice? Call the company first, and write down who you talked to and when. Then dial 2-1-1 and ask who can help in Delaware. It's free.",
+   "es": "¿Le cuesta pagar la calefacción o la luz, o le avisaron que le van a cortar el servicio? Llame primero a la compañía, y anote con quién habló y cuándo. Luego marque 2-1-1 y pregunte quién puede ayudar en Delaware. Es gratis.",
+   "url": "https://www.211.org/",
+   "link": {
+    "en": "Open 211's site",
+    "es": "Abrir el sitio del 211 (en inglés)"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying a home here? Ask in writing who supplies the water, or if it has a well and a septic tank. For a well, ask when it was last tested and for what, and get your own test before you sign. We haven't read Delaware's rules on what a seller must tell you, so ask your agent or a lawyer. For a home built before 1978, federal law makes the seller tell you what is known about lead paint.",
+   "es": "¿Va a comprar una casa aquí? Pregunte por escrito quién da el agua, o si tiene pozo y tanque séptico. Si tiene pozo, pregunte cuándo se analizó y qué se buscó, y haga su propia prueba antes de firmar. No hemos leído las reglas de Delaware sobre lo que debe decir un vendedor, así que pregunte a su agente o a un abogado. Si la casa es de antes de 1978, la ley federal obliga al vendedor a decir lo que sabe de la pintura con plomo.",
+   "url": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home",
+   "link": {
+    "en": "Read EPA's page on lead at home",
+    "es": "Leer la página de la EPA sobre el plomo en casa (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19802",
+    "19809"
+   ],
+   "en": "Do you fish in Shellpot Creek, between Governor Printz Boulevard and the Delaware River? The state's limit there is one meal a year of any fish, for everyone. That is the lowest limit in the state. The reason is PCBs, old factory chemicals that stay in fat, and others. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el arroyo Shellpot, entre Governor Printz Boulevard y el río Delaware? El límite del estado ahí es de una comida al año de cualquier pescado, para todos. Es el límite más bajo del estado. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19713",
+    "19804"
+   ],
+   "en": "Do you fish in the tidal part of White Clay Creek, from its mouth to Route 4? The state's limit there is one meal a year of any fish, for everyone. That is the lowest limit in the state. The reason is PCBs, old factory chemicals that stay in fat, and others. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en la parte con marea del arroyo White Clay, de la desembocadura a la Ruta 4? El límite del estado ahí es de una comida al año de cualquier pescado, para todos. Es el límite más bajo del estado. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19720",
+    "19801",
+    "19802",
+    "19804",
+    "19809"
+   ],
+   "en": "Do you fish in the Christina River, from its mouth up to I-95 at the Peterson Wildlife Refuge? The state's limit there is one meal a year of any fish, for everyone. That is the lowest limit in the state. The reason is PCBs, old factory chemicals that stay in fat, and others. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río Christina, de la desembocadura a la I-95 en el Peterson Wildlife Refuge? El límite del estado ahí es de una comida al año de cualquier pescado, para todos. Es el límite más bajo del estado. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19801",
+    "19804",
+    "19805"
+   ],
+   "en": "Do you fish in Little Mill Creek, from its mouth to Kirkwood Highway? The state's limit there is one meal a year of any fish, for everyone. That is the lowest limit in the state. The reason is PCBs, old factory chemicals that stay in fat, and others. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el arroyo Little Mill, de la desembocadura a Kirkwood Highway? El límite del estado ahí es de una comida al año de cualquier pescado, para todos. Es el límite más bajo del estado. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19701",
+    "19702",
+    "19706",
+    "19709",
+    "19720"
+   ],
+   "en": "Do you fish in the C&D Canal? The state's limit there is one meal a year of any fish, for everyone. That is the lowest limit in the state. The reason is PCBs, old factory chemicals that stay in fat, and others. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el canal C&D? El límite del estado ahí es de una comida al año de cualquier pescado, para todos. Es el límite más bajo del estado. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19703",
+    "19706",
+    "19720",
+    "19801",
+    "19809"
+   ],
+   "some_none": true,
+   "en": "Do you fish in the Delaware River, between the Pennsylvania line and the C&D Canal? The state says people who are pregnant, may become pregnant or are breastfeeding, and children, should not eat any fish from there at all. Everyone else: no more than three meals a year. The reason is PCBs, old factory chemicals that stay in fat, and others. Just upstream, Pennsylvania tells everyone not to eat American eel from its part of the river. We'd follow that here too. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río Delaware, entre la frontera con Pensilvania y el canal C&D? El estado dice que quien está embarazada, puede quedar embarazada o da pecho, y los niños, no deben comer ningún pescado de ahí. Los demás: no más de tres comidas al año. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y otros. Un poco más arriba, Pensilvania dice que nadie coma anguila (American eel) de su parte del río. Nosotros haríamos lo mismo aquí. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19709",
+    "19731",
+    "19734",
+    "19901",
+    "19946",
+    "19958",
+    "19963",
+    "19968",
+    "19977"
+   ],
+   "some_none": true,
+   "en": "Do you fish in Delaware Bay, or the Delaware River below the C&D Canal? The state says people who are pregnant, may become pregnant or are breastfeeding, and children, should not eat striped bass, channel catfish, white catfish, American eel, or bluefish over 20 inches from there at all. Everyone else: no more than three meals a year. The reason is PCBs, old factory chemicals that stay in fat, and for big bluefish mercury too. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en la bahía de Delaware, o el río Delaware abajo del canal C&D? El estado dice que quien está embarazada, puede quedar embarazada o da pecho, y los niños, no deben comer striped bass, channel catfish, white catfish, anguila (American eel) ni bluefish de más de 20 pulgadas de ahí. Los demás: no más de tres comidas al año. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y en el bluefish grande también el mercurio. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "19930",
+    "19939",
+    "19944",
+    "19945",
+    "19958",
+    "19966",
+    "19970",
+    "19971",
+    "19975"
+   ],
+   "some_none": true,
+   "en": "Do you fish in the ocean off Delaware, or in the Inland Bays? The state says people who are pregnant, may become pregnant or are breastfeeding, and children, should not eat striped bass, or bluefish over 20 inches, from there at all. Everyone else: no more than three meals a year. The reason is PCBs, old factory chemicals that stay in fat, and for big bluefish mercury too. This is on the state's chart, in a file dated August 27, 2025. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el mar frente a Delaware, o en las bahías interiores (Inland Bays)? El estado dice que quien está embarazada, puede quedar embarazada o da pecho, y los niños, no deben comer striped bass ni bluefish de más de 20 pulgadas de ahí. Los demás: no más de tres comidas al año. La razón es los PCB, químicos viejos de fábricas que se quedan en la grasa, y en el bluefish grande también el mercurio. Está en la tabla del estado, en un archivo del 27 de agosto de 2025. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "The state's chart has more low limits, for everyone. Two meals a year: upper Shellpot Creek, the tidal Brandywine, Red Lion Creek below Route 1 and the tidal Appoquinimink. Three: Red Clay Creek. Four: Army Creek and its pond, the tidal Drawyers Creek, the St. Jones River and Silver Lake in Dover. Six: the Brandywine above the tide, and white perch from Delaware Bay. More waters have 12 or 24 a year.",
+   "es": "La tabla del estado tiene más límites bajos, para todos. Dos comidas al año: la parte alta del arroyo Shellpot, el Brandywine con marea, el arroyo Red Lion abajo de la Ruta 1 y el Appoquinimink con marea. Tres: el arroyo Red Clay. Cuatro: el arroyo Army y su laguna, el arroyo Drawyers con marea, el río St. Jones y Silver Lake en Dover. Seis: el Brandywine arriba de la marea, y white perch de la bahía de Delaware. Más aguas tienen 12 o 24 al año.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "For every other water in Delaware, the state says no more than one meal a week of the fish you catch. A meal is 8 ounces for an adult and 3 for a child. If a water isn't on the chart, that doesn't mean its fish were tested. Cutting off fat and skin lowers PCBs. It doesn't lower mercury or PFAS. Questions? Call the state: 302-739-9939.",
+   "es": "Para todas las demás aguas de Delaware, el estado dice que no más de una comida a la semana de lo que pesca. Una comida son 8 onzas para un adulto y 3 para un niño. Si un lago o río no está en la tabla, eso no quiere decir que su pescado se analizó. Quitar la grasa y la piel baja los PCB. No baja el mercurio ni los PFAS. ¿Preguntas? Llame al estado: 302-739-9939.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/",
+   "link": {
+    "en": "Open the state's fish page",
+    "es": "Abrir la página estatal sobre el pescado (en inglés)"
+   }
+  }
+ ]
+}

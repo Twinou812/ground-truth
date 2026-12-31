@@ -1,0 +1,789 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   500,
+   528
+  ]
+ ],
+ "water_lookup": "https://echo.epa.gov/",
+ "water_office": {
+  "phone": "5157258200",
+  "en": "the state's natural resources department (DNR)",
+  "es": "al departamento estatal de recursos naturales (DNR)"
+ },
+ "links": {
+  "boil": "https://www.iowadnr.gov/topics/advisory",
+  "radon": "https://hhs.iowa.gov/radon",
+  "pfas": "https://iowadnr.gov/Environmental-Protection/PFAS"
+ },
+ "fish_list": {
+  "url": "https://www.iowadnr.gov/fishadvice",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "tribal": [
+   "070000003"
+  ],
+  "towns": [
+   [
+    "IA7727031",
+    "50309"
+   ],
+   [
+    "IA2742076",
+    "50144"
+   ],
+   [
+    "IA7930008",
+    "50112"
+   ],
+   [
+    "IA9778054",
+    "51101"
+   ],
+   [
+    "IA5715093",
+    "52401"
+   ]
+  ],
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "50066"
+   ],
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Dawson, in Dallas County",
+    "es": "Consejo sobre el agua para la ciudad de Dawson, en el condado de Dallas"
+   },
+   "action": {
+    "en": "If your water is from the city of Dawson: use bottled water to drink, cook and mix baby formula until a new test shows nitrate under 10. Never boil it to fix this. Boiling makes nitrate stronger. Ask the city for its newest nitrate test, or call the state on a weekday: 515-725-8200.",
+    "es": "Si su agua viene de la ciudad de Dawson: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta que una prueba nueva muestre el nitrato por debajo de 10. Nunca la hierva para arreglarlo. Hervirla concentra el nitrato. Pida a la ciudad su prueba de nitrato más nueva, o llame al estado entre semana: 515-725-8200.",
+    "priority": -1,
+    "systems": [
+     "IA2525010"
+    ]
+   },
+   "en": "Is your water from the city of Dawson? EPA's file has nitrate over the limit in seven months from October 2025 to June 2026, at 11 to 12 milligrams per liter. The limit is 10. The newest is June 2026, at 11. EPA has filed these away as old. That doesn't show if the water got better. The state says not to boil it, because that only makes nitrate stronger, and to use another source, such as bottled water low in nitrate. A baby under 6 months can get very sick. Pregnant? The state names you as at risk too.",
+   "es": "¿Su agua viene de la ciudad de Dawson? El archivo de la EPA tiene el nitrato por encima del límite en siete meses de octubre de 2025 a junio de 2026, entre 11 y 12 miligramos por litro. El límite es 10. El más nuevo es de junio de 2026, con 11. La EPA los archivó como viejos. Eso no muestra si el agua mejoró. El estado dice que no la hierva, porque eso solo concentra el nitrato, y que use otra fuente, como agua embotellada baja en nitrato. Un bebé de menos de 6 meses puede enfermarse mucho. ¿Está embarazada? El estado dice que también corre riesgo.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "50611"
+   ],
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Bristow, in Butler County",
+    "es": "Consejo sobre el agua para la ciudad de Bristow, en el condado de Butler"
+   },
+   "action": {
+    "en": "If your water is from the city of Bristow: use bottled water to drink, cook and mix baby formula until a new test shows nitrate under 10. Never boil it to fix this. Boiling makes nitrate stronger. Ask the city for its newest nitrate test, or call the state on a weekday: 515-725-8200.",
+    "es": "Si su agua viene de la ciudad de Bristow: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta que una prueba nueva muestre el nitrato por debajo de 10. Nunca la hierva para arreglarlo. Hervirla concentra el nitrato. Pida a la ciudad su prueba de nitrato más nueva, o llame al estado entre semana: 515-725-8200.",
+    "priority": -1,
+    "systems": [
+     "IA1222044"
+    ]
+   },
+   "en": "Is your water from the city of Bristow? EPA's file has nitrate over the limit in April 2026, at 12.4 milligrams per liter. The limit is 10. It was over in July and August 2025 too, at 16.9 and 11.8, and in July 2024. It goes up and down, so an older good test doesn't settle it. The state says not to boil it, because that only makes nitrate stronger, and to use another source, such as bottled water low in nitrate. A baby under 6 months can get very sick. Pregnant? The state names you as at risk too.",
+   "es": "¿Su agua viene de la ciudad de Bristow? El archivo de la EPA tiene el nitrato por encima del límite en abril de 2026, con 12.4 miligramos por litro. El límite es 10. También lo pasó en julio y agosto de 2025, con 16.9 y 11.8, y en julio de 2024. Sube y baja, así que una prueba buena más vieja no lo aclara. El estado dice que no la hierva, porque eso solo concentra el nitrato, y que use otra fuente, como agua embotellada baja en nitrato. Un bebé de menos de 6 meses puede enfermarse mucho. ¿Está embarazada? El estado dice que también corre riesgo.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "51053"
+   ],
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Schaller, in Sac County",
+    "es": "Consejo sobre el agua para la ciudad de Schaller, en el condado de Sac"
+   },
+   "action": {
+    "en": "If your water is from the city of Schaller: use bottled water to drink, cook and mix baby formula until a new test shows nitrite under 1. Never boil it to fix this. Boiling makes nitrite stronger. Ask the city for its newest nitrite test: 712-275-4742.",
+    "es": "Si su agua viene de la ciudad de Schaller: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta que una prueba nueva muestre el nitrito por debajo de 1. Nunca la hierva para arreglarlo. Hervirla concentra el nitrito. Pida a la ciudad su prueba de nitrito más nueva: 712-275-4742.",
+    "priority": -1,
+    "systems": [
+     "IA8156028"
+    ]
+   },
+   "en": "Is your water from the city of Schaller? EPA's file has nitrite over the limit from April to June 2026, at 1.6 milligrams per liter. The limit is 1. Nitrite is a close relative of nitrate and harms babies the same way, at lower amounts. EPA has filed this away as old. That doesn't show if the water got better. The state says not to boil it, because that only makes nitrite stronger, and to use another source, such as bottled water. Pregnant? The state names you as at risk too.",
+   "es": "¿Su agua viene de la ciudad de Schaller? El archivo de la EPA tiene el nitrito por encima del límite de abril a junio de 2026, con 1.6 miligramos por litro. El límite es 1. El nitrito es pariente cercano del nitrato y daña a los bebés de la misma forma, en cantidades menores. La EPA lo archivó como viejo. Eso no muestra si el agua mejoró. El estado dice que no la hierva, porque eso solo concentra el nitrito, y que use otra fuente, como agua embotellada. ¿Está embarazada? El estado dice que también corre riesgo.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "52721"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Bennett, in Cedar County",
+    "es": "Consejo sobre el agua para la ciudad de Bennett, en el condado de Cedar"
+   },
+   "action": {
+    "en": "If your water is from the city of Bennett: its newest lead test was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask who runs it for the newest test, or call the state on a weekday: 515-725-8200.",
+    "es": "Si su agua viene de la ciudad de Bennett: su prueba de plomo más nueva salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida la prueba más nueva a quien lo maneja, o llame al estado entre semana: 515-725-8200.",
+    "priority": -1,
+    "systems": [
+     "IA1603005"
+    ]
+   },
+   "en": "Is your water from the city of Bennett? In its newest lead test in EPA's file, for the test period that runs from 2024 to the end of 2026, 1 in 10 taps tested had 60 parts per billion (ppb) or more. The action level is 15. In 2021 to 2023 it was 6. That period isn't over, so the number can still change. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de la ciudad de Bennett? En su prueba de plomo más nueva del archivo de la EPA, del período de pruebas que va de 2024 al final de 2026, 1 de cada 10 llaves analizadas tenía 60 partes por mil millones (ppb) o más. El nivel de acción es 15. En 2021 a 2023 era de 6. Ese período no ha terminado, así que el número todavía puede cambiar. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "50021"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Greenwood Acres Water Company, in Polk County",
+    "es": "Consejo sobre el agua para Greenwood Acres Water Company, en el condado de Polk"
+   },
+   "action": {
+    "en": "If your water is from Greenwood Acres Water Company: its newest lead test was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask who runs it for the newest test, or call the state on a weekday: 515-725-8200.",
+    "es": "Si su agua viene de Greenwood Acres Water Company: su prueba de plomo más nueva salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida la prueba más nueva a quien lo maneja, o llame al estado entre semana: 515-725-8200.",
+    "priority": -1,
+    "systems": [
+     "IA7709395"
+    ]
+   },
+   "en": "Is your water from Greenwood Acres Water Company? In its newest lead test in EPA's file, for January to June 2026, 1 in 10 taps tested had 25 parts per billion (ppb) or more. The action level is 15. In the six months before it was 12. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Greenwood Acres Water Company? En su prueba de plomo más nueva del archivo de la EPA, de enero a junio de 2026, 1 de cada 10 llaves analizadas tenía 25 partes por mil millones (ppb) o más. El nivel de acción es 15. En los seis meses anteriores era de 12. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "52347"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Victor, in Iowa County",
+    "es": "Consejo sobre el agua para la ciudad de Victor, en el condado de Iowa"
+   },
+   "action": {
+    "en": "If your water is from the city of Victor: its newest lead test was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask for the newest test: 319-231-3577.",
+    "es": "Si su agua viene de la ciudad de Victor: su prueba de plomo más nueva salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida la prueba más nueva: 319-231-3577.",
+    "priority": -1,
+    "systems": [
+     "IA4875050"
+    ]
+   },
+   "en": "Is your water from the city of Victor? In its newest lead test in EPA's file, for 2021 to 2023, 1 in 10 taps tested had 18.2 parts per billion (ppb) or more. The action level is 15. In the period before it was 3.1. We found no newer one. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de la ciudad de Victor? En su prueba de plomo más nueva del archivo de la EPA, de 2021 a 2023, 1 de cada 10 llaves analizadas tenía 18.2 partes por mil millones (ppb) o más. El nivel de acción es 15. En el período anterior era de 3.1. No encontramos una más nueva. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "51462"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Scranton, in Greene County",
+    "es": "Consejo sobre el agua para la ciudad de Scranton, en el condado de Greene"
+   },
+   "action": {
+    "en": "If your water is from the city of Scranton: its newest lead test was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask for the newest test: 712-652-3888.",
+    "es": "Si su agua viene de la ciudad de Scranton: su prueba de plomo más nueva salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida la prueba más nueva: 712-652-3888.",
+    "priority": -1,
+    "systems": [
+     "IA3759031"
+    ]
+   },
+   "en": "Is your water from the city of Scranton? In its newest lead test in EPA's file, for 2021 to 2023, 1 in 10 taps tested had 17 parts per billion (ppb) or more. The action level is 15. In the period before it was 8.4. We found no newer one. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de la ciudad de Scranton? En su prueba de plomo más nueva del archivo de la EPA, de 2021 a 2023, 1 de cada 10 llaves analizadas tenía 17 partes por mil millones (ppb) o más. El nivel de acción es 15. En el período anterior era de 8.4. No encontramos una más nueva. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA1603005"
+   ],
+   "en": "What to do about lead is in the box above. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pregunte si han hecho otra prueba, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA7709395"
+   ],
+   "en": "What to do about lead is in the box above. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pregunte si han hecho otra prueba, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA4875050"
+   ],
+   "en": "What to do about lead is in the box above. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pregunte si han hecho otra prueba, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA3759031"
+   ],
+   "en": "What to do about lead is in the box above. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pregunte si han hecho otra prueba, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA2525010"
+   ],
+   "en": "What to do about nitrate is in the box above. Ask for the newest nitrate test before you go back to the tap.",
+   "es": "Qué hacer sobre el nitrato está en el recuadro de arriba. Pida la prueba de nitrato más nueva antes de volver a usar la llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA1222044"
+   ],
+   "en": "What to do about nitrate is in the box above. Ask for the newest nitrate test before you go back to the tap.",
+   "es": "Qué hacer sobre el nitrato está en el recuadro de arriba. Pida la prueba de nitrato más nueva antes de volver a usar la llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA8156028"
+   ],
+   "en": "What to do about nitrite is in the box above. Ask for the newest nitrite test before you go back to the tap.",
+   "es": "Qué hacer sobre el nitrito está en el recuadro de arriba. Pida la prueba de nitrito más nueva antes de volver a usar la llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA2742076"
+   ],
+   "en": "The state's report for 2025 lists haloacetic acids over the limit here in all four quarters of the year, two entries for each. They form when chlorine cleans the water. The limit is a yearly average of 60 parts per billion. The report gives no numbers, and EPA's file doesn't have these at all. We found nothing newer. EPA ties years of too much to a higher risk of cancer. Ask the city for its newest result, and what it plans: 641-446-6221.",
+   "es": "El informe del estado de 2025 muestra aquí los ácidos haloacéticos por encima del límite en los cuatro trimestres del año, con dos entradas en cada uno. Se forman cuando el cloro limpia el agua. El límite es un promedio del año de 60 partes por mil millones. El informe no da números, y el archivo de la EPA no los tiene. No encontramos nada más nuevo. La EPA relaciona años de demasiado con un mayor riesgo de cáncer. Pida a la ciudad su resultado más nuevo, y pregunte qué planea: 641-446-6221.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA7950097"
+   ],
+   "en": "The state's report for 2025 lists haloacetic acids over the limit here once, for a period that ended January 30, 2025. They form when chlorine cleans the water. The report gives no number. It lists nothing later in 2025. Ask the city for its newest result: 641-623-5675.",
+   "es": "El informe del estado de 2025 muestra aquí los ácidos haloacéticos por encima del límite una vez, en un período que terminó el 30 de enero de 2025. Se forman cuando el cloro limpia el agua. El informe no da el número. No muestra nada más tarde en 2025. Pida a la ciudad su resultado más nuevo: 641-623-5675.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA7709601"
+   ],
+   "en": "The state's report for 2025 lists one violation here: a check of the system that had to follow tests for coliform germs wasn't done by the end of September 2025. That is about a missed step. It isn't a test that found E. coli. Ask if the check is done, and for the newest germ test: 712-291-2675.",
+   "es": "El informe del estado de 2025 muestra una infracción aquí: una revisión del sistema que debía hacerse después de unas pruebas de gérmenes coliformes no se hizo antes de terminar septiembre de 2025. Es un paso que faltó. No es una prueba que encontró E. coli. Pregunte si ya hicieron la revisión, y pida la prueba de gérmenes más nueva: 712-291-2675.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA5307048"
+   ],
+   "en": "EPA's record doesn't say what the 2025 violation here was about. The state's report for 2025 does: radium, and a step in how the water is treated. It says the city was back in compliance on May 2, 2025. Ask the city for its newest radium test: 319-558-8335.",
+   "es": "El registro de la EPA no dice de qué era la infracción de 2025 de aquí. El informe del estado de 2025 sí: el radio, y un paso en cómo se trata el agua. Dice que la ciudad volvió a cumplir el 2 de mayo de 2025. Pida a la ciudad su prueba de radio más nueva: 319-558-8335.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA5282305",
+    "IA5784303"
+   ],
+   "en": "The open violation here is about a check of the system that had to follow tests for coliform germs. It wasn't done on time. It isn't a test that found E. coli. Ask who runs the system if the check is done, and for the newest germ test. Or call the state on a weekday: 515-725-8200.",
+   "es": "La infracción abierta de aquí es sobre una revisión del sistema que debía hacerse después de unas pruebas de gérmenes coliformes. No se hizo a tiempo. No es una prueba que encontró E. coli. Pregunte a quien maneja el sistema si ya hicieron la revisión, y pida la prueba de gérmenes más nueva. O llame al estado entre semana: 515-725-8200.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA7930008"
+   ],
+   "en": "EPA's file has radium over the limit here in nine quarters from January 2024 to June 2026. The highest is 8.36 and the newest is 7.76 picocuries per liter. The limit is a yearly average of 5. Gross alpha, another measure of radiation, was over its limit of 15 in five quarters, the last one January to March 2025. Ask the city for its newest results, and what it plans: 641-990-7521.",
+   "es": "El archivo de la EPA tiene aquí el radio por encima del límite en nueve trimestres de enero de 2024 a junio de 2026. El más alto es 8.36 y el más nuevo es 7.76 picocuries por litro. El límite es un promedio del año de 5. La alfa total, otra medida de radiación, pasó su límite de 15 en cinco trimestres, el último de enero a marzo de 2025. Pida a la ciudad sus resultados más nuevos, y pregunte qué planea: 641-990-7521.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA1340001"
+   ],
+   "en": "The newest copper test here was high: 1 in 10 taps had 1.6 milligrams per liter or more. The action level is 1.3. Copper mostly comes from pipes. If water has sat for hours, run the tap until it is cold before you drink, cook or mix formula. Use only cold water. Ask for a test of your own tap.",
+   "es": "La prueba de cobre más nueva de aquí salió alta: 1 de cada 10 llaves tenía 1.6 miligramos por litro o más. El nivel de acción es 1.3. El cobre viene casi siempre de las tuberías. Si el agua pasó horas en la tubería, deje correr la llave hasta que salga fría antes de tomar, cocinar o preparar fórmula. Use solo agua fría. Pida una prueba de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA7853043"
+   ],
+   "en": "The newest copper test here was high: 1 in 10 taps had 1.48 milligrams per liter or more. The action level is 1.3. Copper mostly comes from pipes. If water has sat for hours, run the tap until it is cold before you drink, cook or mix formula. Use only cold water. Ask for a test of your own tap: 712-485-2307.",
+   "es": "La prueba de cobre más nueva de aquí salió alta: 1 de cada 10 llaves tenía 1.48 miligramos por litro o más. El nivel de acción es 1.3. El cobre viene casi siempre de las tuberías. Si el agua pasó horas en la tubería, deje correr la llave hasta que salga fría antes de tomar, cocinar o preparar fórmula. Use solo agua fría. Pida una prueba de su propia llave: 712-485-2307.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA9260302"
+   ],
+   "en": "The newest copper test here was high: 1 in 10 taps had 2.1 milligrams per liter or more. The action level is 1.3. Copper mostly comes from pipes. If water has sat for hours, run the tap until it is cold before you drink, cook or mix formula. Use only cold water. Ask for a test of your own tap.",
+   "es": "La prueba de cobre más nueva de aquí salió alta: 1 de cada 10 llaves tenía 2.1 miligramos por litro o más. El nivel de acción es 1.3. El cobre viene casi siempre de las tuberías. Si el agua pasó horas en la tubería, deje correr la llave hasta que salga fría antes de tomar, cocinar o preparar fórmula. Use solo agua fría. Pida una prueba de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA8222301"
+   ],
+   "en": "The newest copper test here was high: 1 in 10 taps had 1.8 milligrams per liter or more. The action level is 1.3. Copper mostly comes from pipes. If water has sat for hours, run the tap until it is cold before you drink, cook or mix formula. Use only cold water. Ask for a test of your own tap.",
+   "es": "La prueba de cobre más nueva de aquí salió alta: 1 de cada 10 llaves tenía 1.8 miligramos por litro o más. El nivel de acción es 1.3. El cobre viene casi siempre de las tuberías. Si el agua pasó horas en la tubería, deje correr la llave hasta que salga fría antes de tomar, cocinar o preparar fórmula. Use solo agua fría. Pida una prueba de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA9778054"
+   ],
+   "en": "In EPA's tests, one point in Sioux City's system had PFHxS, a forever chemical, at 22 to 35 parts per trillion from October 2023 to July 2024. Ground Truth worked out the average: about 30. The federal limit is 10, but it doesn't apply yet, and EPA proposed in May 2026 to drop it. Other points may differ. Ask the city for its newest PFAS test: 712-279-6150.",
+   "es": "En las pruebas de la EPA, un punto del sistema de Sioux City tenía PFHxS, un químico eterno, entre 22 y 35 partes por billón de octubre de 2023 a julio de 2024. Ground Truth calculó el promedio: cerca de 30. El límite federal es 10, pero todavía no se aplica, y la EPA propuso en mayo de 2026 quitarlo. Otros puntos pueden ser distintos. Pida a la ciudad su prueba de PFAS más nueva: 712-279-6150.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's PFAS test results",
+    "es": "Ver los resultados de PFAS de la EPA (en inglés)"
+   },
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "IA0790074"
+   ],
+   "en": "In EPA's tests, one point in Waterloo's system had PFHxS, a forever chemical, at 13 and then 9.8 parts per trillion in 2023. Ground Truth worked out the average: about 11. The federal limit is 10, but it doesn't apply yet, and EPA proposed in May 2026 to drop it. Other points may differ. Ask the city for its newest PFAS test: 319-232-6280.",
+   "es": "En las pruebas de la EPA, un punto del sistema de Waterloo tenía PFHxS, un químico eterno, en 13 y luego 9.8 partes por billón en 2023. Ground Truth calculó el promedio: cerca de 11. El límite federal es 10, pero todavía no se aplica, y la EPA propuso en mayo de 2026 quitarlo. Otros puntos pueden ser distintos. Pida a la ciudad su prueba de PFAS más nueva: 319-232-6280.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's PFAS test results",
+    "es": "Ver los resultados de PFAS de la EPA (en inglés)"
+   },
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "070000003"
+   ],
+   "en": "This system is on the Meskwaki Settlement. EPA checks it, not the state. The state's report for 2025 leaves it out. To ask the water office: 641-484-4600.",
+   "es": "Este sistema está en el Meskwaki Settlement, tierra de la tribu. Lo revisa la EPA, no el estado. El informe del estado de 2025 no lo incluye. Para preguntar a la oficina del agua: 641-484-4600.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators",
+   "link": {
+    "en": "Find who to ask at EPA",
+    "es": "Ver a quién preguntar en la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "A ZIP code is a poor way to find your water here, and a pin isn't much better. We have a water system for 922 of Iowa's 970 ZIP code areas. But only 35 of the 1,083 systems gave EPA a map of the area they serve. EPA worked out 931 others by computer, and those can be wrong. Many farms and small towns get water from a rural water system that covers several counties. Do you get a water bill? The name on it is your system. No bill? Ask your landlord, or go to the part about wells.",
+   "es": "Un código postal no sirve mucho para encontrar su agua aquí, y un punto en el mapa no es mucho mejor. Tenemos un sistema de agua para 922 de las 970 zonas postales de Iowa. Pero solo 35 de los 1,083 sistemas dieron a la EPA un mapa del área a la que sirven. La EPA calculó otros 931 por computadora, y esos pueden estar mal. Muchas granjas y pueblos chicos reciben agua de un sistema rural que cubre varios condados. ¿Recibe un recibo del agua? El nombre que trae es su sistema. ¿Sin recibo? Pregunte al dueño de su casa, o vaya a la parte sobre pozos.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "52531"
+   ],
+   "en": "EPA's map shows only a sliver of Albia for the city's own water system, about 1 percent of the city's land by our count. So a pin in town lands in the area of Rathbun Regional, the rural system around it. We list the city first, because EPA's file says it serves 3,721 people. If your bill comes from the city, look for Albia Municipal Water Works.",
+   "es": "El mapa de la EPA muestra solo una parte muy pequeña de Albia para el sistema de agua de la ciudad, cerca del 1 por ciento del terreno de la ciudad según nuestra cuenta. Así que un punto en el pueblo cae en el área de Rathbun Regional, el sistema rural de alrededor. Ponemos primero a la ciudad, porque el archivo de la EPA dice que sirve a 3,721 personas. Si su recibo viene de la ciudad, busque Albia Municipal Water Works.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "50216"
+   ],
+   "en": "EPA's map shows only a sliver of Panora for the city's own water system, about 1 percent of the city's land by our count. So a pin in town may land outside it. If your bill comes from the city, look for Panora Water Works, further down this list. Homes at Lake Panorama have a water company of their own.",
+   "es": "El mapa de la EPA muestra solo una parte muy pequeña de Panora para el sistema de agua de la ciudad, cerca del 1 por ciento del terreno de la ciudad según nuestra cuenta. Así que un punto en el pueblo puede caer fuera. Si su recibo viene de la ciudad, busque Panora Water Works, más abajo en esta lista. Las casas de Lake Panorama tienen su propia compañía de agua.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "50701",
+    "50702",
+    "50703",
+    "50707",
+    "51101",
+    "51103",
+    "51104",
+    "51105",
+    "51106",
+    "51108",
+    "51109",
+    "51111"
+   ],
+   "en": "EPA's map leaves out a large part of this city, by our count. So a pin in town can land outside the city's own water system. If your bill comes from the city, use the city's record here.",
+   "es": "El mapa de la EPA deja fuera una parte grande de esta ciudad, según nuestra cuenta. Así que un punto en la ciudad puede caer fuera del sistema de agua de la ciudad. Si su recibo viene de la ciudad, use el historial de la ciudad que está aquí.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Iowa has 1,083 systems where people live all year. We couldn't place 44 of them in any ZIP code. The largest is Osceola Rural Water System-South. Most of the others are mobile home parks and small groups of homes. A report near one gives its name if EPA's file says which county it is in.",
+   "es": "Iowa tiene 1,083 sistemas donde vive gente todo el año. No pudimos ubicar 44 en ningún código postal. El más grande es Osceola Rural Water System-South. Casi todos los demás son parques de casas móviles y grupos pequeños de casas. Un informe cercano da su nombre si el archivo de la EPA dice en qué condado está.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up a system on EPA's site",
+    "es": "Buscar un sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Do you drink water at a church, camp, school, resort or workplace with its own well? Those places aren't in this report. The state counted 36 nitrate violations in 2025, at 13 public water systems. Ten were at five town systems, and those are here. The other 26 were at eight places like these. Ask who runs the place for its newest nitrate test before you give the water to a baby.",
+   "es": "¿Toma agua en una iglesia, un campamento, una escuela, un resort o un trabajo con su propio pozo? Esos lugares no están en este informe. El estado contó 36 infracciones por nitrato en 2025, en 13 sistemas públicos de agua. Diez fueron en cinco sistemas de pueblos, y esos sí están aquí. Las otras 26 fueron en ocho lugares como estos. Pida a quien maneja el lugar la prueba de nitrato más nueva antes de dar el agua a un bebé.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The test results and violations here come from EPA's file, which can be months behind. When it says \"returned to compliance,\" the date is only the last day of that period. We checked all 128 of Iowa's. That doesn't show if the water got better. We also compared the file with the state's report for 2025. It was missing 10 health violations at three systems: Leon, Montezuma and Autumn Ridge Estates. We added them, with the state as the source. We did not compare earlier years, so more may be missing.",
+   "es": "Los resultados y las infracciones de aquí vienen del archivo de la EPA, que puede tener meses de atraso. Cuando dice \"returned to compliance\", la fecha es solo el último día de ese período. Revisamos las 128 de Iowa. Eso no muestra si el agua mejoró. También comparamos el archivo con el informe del estado de 2025. Le faltaban 10 infracciones de salud en tres sistemas: Leon, Montezuma y Autumn Ridge Estates. Las agregamos, con el estado como fuente. No comparamos los años anteriores, así que pueden faltar más.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report",
+   "link": {
+    "en": "Open the state's report for 2025",
+    "es": "Abrir el informe del estado de 2025 (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Manganese has no limit for public water, so no violation can show it, and this report has no results for it. That doesn't mean none was found. The state says that above 0.3 milligrams per liter, babies under 6 months should stop drinking the water and formula made with it right away. Don't boil it. That makes manganese stronger. Ask your water system for its manganese level. The state says not every system has to test.",
+   "es": "El manganeso no tiene un límite para el agua pública, así que ninguna infracción puede mostrarlo, y este informe no tiene resultados. Eso no quiere decir que no se haya encontrado. El estado dice que, con más de 0.3 miligramos por litro, los bebés de menos de 6 meses deben dejar de tomar de inmediato el agua y la fórmula hecha con ella. No la hierva. Eso concentra el manganeso. Pregunte a su sistema de agua cuánto manganeso tiene. El estado dice que no todos los sistemas tienen que analizarlo.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/drinking-water/health-advisories",
+   "link": {
+    "en": "Open the state's page on health advisories",
+    "es": "Abrir la página estatal sobre avisos de salud (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "EPA's file has PFAS (forever chemical) tests for 151 of the 1,083 systems here. Seven had at least one sample over 4 parts per trillion of PFOA or PFOS: Davenport, Dubuque, Muscatine, Osage, Sioux City, Waverly and West Burlington. The highest was 7.2. The limit goes by a yearly average and starts in 2029, so one sample over 4 is not a violation. For the other systems this report has no result, and that isn't the same as clean. The state ran its own tests in 2021 and 2022.",
+   "es": "El archivo de la EPA tiene pruebas de PFAS (químicos eternos) de 151 de los 1,083 sistemas de aquí. Siete tenían al menos una muestra de más de 4 partes por billón de PFOA o PFOS: Davenport, Dubuque, Muscatine, Osage, Sioux City, Waverly y West Burlington. La más alta fue 7.2. El límite usa un promedio del año y empieza en 2029, así que una muestra de más de 4 no es una infracción. De los demás sistemas este informe no tiene un resultado, y eso no es lo mismo que limpio. El estado hizo sus propias pruebas en 2021 y 2022.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's PFAS test results",
+    "es": "Ver los resultados de PFAS de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "On a well? Nobody checks it unless you ask. The state pays for free water tests for people with private wells, through a grant to nearly every county. Ask your county health office. The state says to test for bacteria and nitrate at least once a year, and for arsenic and manganese at least once.",
+   "es": "¿Usa un pozo? Nadie lo revisa si usted no lo pide. El estado paga pruebas gratis del agua para la gente con pozo privado, con un subsidio a casi todos los condados. Pregunte en la oficina de salud de su condado. El estado dice que analice bacterias y nitrato al menos una vez al año, y arsénico y manganeso al menos una vez.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program",
+   "link": {
+    "en": "Open the state's private well program",
+    "es": "Abrir el programa estatal de pozos privados (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Nitrate in a well can harm a baby within days. The limit for public water is 10 milligrams per liter. In the old federal and state tests we use, about 253 of 4,454 Iowa wells, or 6 in 100, were over it. The wells weren't picked at random, so yours may differ. The state says water over 10 should never be given to babies under 6 months. Use bottled water for them. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El nitrato en un pozo puede dañar a un bebé en pocos días. El límite para el agua pública es 10 miligramos por litro. En las pruebas viejas federales y estatales que usamos, unos 253 de 4,454 pozos de Iowa, o 6 de cada 100, lo pasaban. Los pozos no se eligieron al azar, así que el suyo puede ser distinto. El estado dice que nunca se dé agua con más de 10 a bebés de menos de 6 meses. Use agua embotellada para ellos. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program",
+   "link": {
+    "en": "Open the state's private well program",
+    "es": "Abrir el programa estatal de pozos privados (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Arsenic can be in well water, and you can't see, smell or taste it. In the old tests we use, about 118 of 2,375 Iowa wells, or 5 in 100, were over the limit for public water, 10 parts per billion. The wells weren't picked at random. The state says years of water over 10 raise the risk of illness like cancer. Over? Stop drinking it, the state says, and use bottled water, a public supply or a treatment made for arsenic.",
+   "es": "Puede haber arsénico en el agua de pozo, y no se ve, no huele ni tiene sabor. En las pruebas viejas que usamos, unos 118 de 2,375 pozos de Iowa, o 5 de cada 100, pasaban el límite para el agua pública, 10 partes por mil millones. Los pozos no se eligieron al azar. El estado dice que años de agua con más de 10 suben el riesgo de enfermedades como el cáncer. ¿Lo pasa? El estado dice que deje de tomarla, y que use agua embotellada, un sistema público o un tratamiento hecho para el arsénico.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program",
+   "link": {
+    "en": "Open the state's private well program",
+    "es": "Abrir el programa estatal de pozos privados (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "This report doesn't show the large hog, cattle and poultry farms near you. Iowa has thousands. So if nothing is listed, that doesn't mean nothing is there. The state has a map of the ones it keeps on file, and it leaves out many small ones. Manure in a creek or ditch? Call the state's spill line at any hour: 515-725-8694.",
+   "es": "Este informe no muestra las granjas grandes de cerdos, ganado y aves cerca de usted. Iowa tiene miles. Así que si no hay nada en la lista, eso no quiere decir que no haya nada. El estado tiene un mapa de las que tiene en sus archivos, y deja fuera muchas chicas. ¿Estiércol en un arroyo o una zanja? Llame a cualquier hora a la línea estatal de derrames: 515-725-8694.",
+   "url": "https://programs.iowadnr.gov/maps/afo/",
+   "link": {
+    "en": "Open the state's map of animal farms",
+    "es": "Abrir el mapa estatal de granjas de animales (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state keeps its own lists of fuel tanks, leaking tanks and polluted places. They aren't in this report. The cleanup places here are only the federal ones, from EPA. So an empty map doesn't mean the ground is clean. The state's map tool below is the place to look.",
+   "es": "El estado tiene sus propias listas de tanques de combustible, tanques que gotean y lugares contaminados. No están en este informe. Los lugares de limpieza de aquí son solo los federales, de la EPA. Así que un mapa vacío no quiere decir que la tierra esté limpia. El mapa del estado de abajo es el lugar para buscar.",
+   "url": "https://facilityexplorer.iowadnr.gov/",
+   "link": {
+    "en": "Open the state's map of sites",
+    "es": "Abrir el mapa estatal de sitios (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "A spill of fuel, manure, fertilizer or a chemical? If someone is in danger, call 911 first. Then call the state's spill line, at any hour: 515-725-8694. For a big spill, you can also call the National Response Center: 800-424-8802.",
+   "es": "¿Un derrame de combustible, estiércol, fertilizante o un químico? Si alguien está en peligro, llame primero al 911. Luego llame a la línea estatal de derrames, a cualquier hora: 515-725-8694. Por un derrame grande, también puede llamar al Centro Nacional de Respuesta: 800-424-8802.",
+   "url": "https://www.iowadnr.gov/environmental-protection/spills-emergency-planning/report-spill",
+   "link": {
+    "en": "See how to report a spill",
+    "es": "Ver cómo reportar un derrame (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Swimming in a lake? In summer the state tests the water at state park beaches and many local ones, for germs and for algae toxins. This report doesn't have the results. For the beach hotline, call 515-725-3434. If the water looks like green paint, stay out and keep pets out. Blue-green algae can make people sick and kill dogs. Don't drink it. Boiling doesn't help.",
+   "es": "¿Va a nadar en un lago? En verano el estado analiza el agua de las playas de los parques estatales y de muchas locales, por gérmenes y por toxinas de algas. Este informe no tiene los resultados. Para la línea de playas, llame al 515-725-3434. Si el agua parece pintura verde, no entre ni deje entrar a sus mascotas. Las algas verdeazules pueden enfermar a la gente y matar a los perros. No la tome. Hervirla no ayuda.",
+   "url": "https://programs.iowadnr.gov/aquia/Programs/Beaches",
+   "link": {
+    "en": "See the state's beach results",
+    "es": "Ver los resultados estatales de las playas (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "EPA doesn't list any part of Iowa as failing a federal air limit now. We read its list, dated November 30, 2026, on December 30, 2026. That goes by averages over years at a few monitors. It doesn't mean every day or every road is clean. Wildfire smoke can blow in from Canada and the West. Check AirNow on a smoky day.",
+   "es": "La EPA no tiene hoy a ninguna parte de Iowa en la lista de lugares que no cumplen un límite federal del aire. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años en unos pocos monitores. No quiere decir que cada día ni cada camino estén limpios. El humo de incendios puede llegar de Canadá y del oeste. Mire AirNow en un día con humo.",
+   "url": "https://www3.epa.gov/airquality/greenbook/ancl.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Trouble paying for heat or power, or a shutoff notice? Call the company first, and write down who you talked to and when. Then dial 2-1-1 and ask who can help in Iowa. It's free.",
+   "es": "¿Le cuesta pagar la calefacción o la luz, o le avisaron que le van a cortar el servicio? Llame primero a la compañía, y anote con quién habló y cuándo. Luego marque 2-1-1 y pregunte quién puede ayudar en Iowa. Es gratis.",
+   "url": "https://www.211.org/",
+   "link": {
+    "en": "Open 211's site",
+    "es": "Abrir el sitio del 211 (en inglés)"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying a home here? For most homes with one to four units, state law makes the seller give you a written form about the property. The state's sample form asks about water in the basement, a flood plain, radon tests, asbestos, lead pipes to the street, the well and the septic tank. It goes by what the seller knows, not what they tested. So get your own radon and well tests. For a home built before 1978, federal law makes the seller tell you what is known about lead paint.",
+   "es": "¿Va a comprar una casa aquí? Para casi todas las casas de una a cuatro viviendas, la ley estatal obliga al vendedor a darle un formulario escrito sobre la propiedad. El formulario de muestra del estado pregunta por agua en el sótano, zona de inundación, pruebas de radón, asbesto, tuberías de plomo hasta la calle, el pozo y el tanque séptico. Habla de lo que el vendedor sabe, no de lo que analizó. Así que haga sus propias pruebas de radón y del pozo. Si la casa es de antes de 1978, la ley federal obliga al vendedor a decir lo que sabe de la pintura con plomo.",
+   "url": "https://www.legis.iowa.gov/docs/iac/rule/01-21-2026.193E.14.1.pdf",
+   "link": {
+    "en": "See the state's rule and sample form (PDF)",
+    "es": "Ver la regla estatal y el formulario de muestra (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "50801"
+   ],
+   "en": "Do you fish in McKinley Lake, in Union County? The state says everyone should eat no more than 1 serving a week of channel catfish of any size from there, because of PCBs, old factory chemicals. We read it on December 30, 2026.",
+   "es": "¿Pesca en McKinley Lake, en el condado de Union? El estado dice que nadie coma más de 1 porción a la semana de bagre (channel catfish) de cualquier tamaño de ahí, por los PCB, químicos viejos de fábricas. Lo leímos el 30 de diciembre de 2026.",
+   "url": "https://www.iowadnr.gov/fishadvice",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir el consejo estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "52722",
+    "52767",
+    "52801",
+    "52803"
+   ],
+   "en": "Do you fish in the Mississippi River at Davenport? The state says everyone should eat no more than 1 serving a week of common carp over 20 inches from Pool 15, because of PCBs, old factory chemicals. We read it on December 30, 2026. Illinois shares this river and has its own advice, so look there too if you fish on both sides.",
+   "es": "¿Pesca en el río Mississippi en Davenport? El estado dice que nadie coma más de 1 porción a la semana de carpa común (common carp) de más de 20 pulgadas del tramo llamado Pool 15, por los PCB, químicos viejos de fábricas. Lo leímos el 30 de diciembre de 2026. Illinois comparte este río y tiene su propio consejo, así que mírelo también si pesca en los dos lados.",
+   "url": "https://www.iowadnr.gov/fishadvice",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir el consejo estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "some_none": true,
+   "en": "This is for some people only: anyone who is or might become pregnant, or is breastfeeding, and children under 12. The state says they should eat no muskellunge from any water in Iowa, because of mercury. It says 1 serving a week at most of northern pike, walleye over 19 inches, largemouth or smallmouth bass over 13, channel catfish over 24, flathead catfish over 18, or any turtle. We read it on December 30, 2026.",
+   "es": "Esto es solo para algunas personas: quien está o podría quedar embarazada, o amamanta, y los menores de 12 años. El estado dice que no coman muskellunge de ninguna agua de Iowa, por el mercurio. Dice que como máximo 1 porción a la semana de lucio (northern pike), walleye de más de 19 pulgadas, lobina (largemouth o smallmouth bass) de más de 13, bagre (channel catfish) de más de 24, bagre flathead de más de 18, o cualquier tortuga. Lo leímos el 30 de diciembre de 2026.",
+   "url": "https://www.iowadnr.gov/fishadvice",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir el consejo estatal sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "For the same people, the state's best choices are 2 to 3 servings a week: bluegill, crappie, trout, yellow perch, common carp, and smaller walleye, bass and catfish. For children it says 2 servings a week from these. The state says that in nearly all cases, Iowa fish are safe to eat. Its page has no PFAS advice for fish. It names only two waters, so your lake may never have been tested. We matched those two to ZIP codes ourselves, from Census maps, and can miss a place. Questions? Call the state on a weekday: 515-725-8200.",
+   "es": "Para las mismas personas, las mejores opciones del estado son de 2 a 3 porciones a la semana: bluegill, crappie, trucha, perca amarilla (yellow perch), carpa común, y walleye, lobina y bagre más chicos. Para los niños dice 2 porciones a la semana de estos. El estado dice que en casi todos los casos el pescado de Iowa es seguro para comer. Su página no tiene consejos sobre los PFAS en el pescado. Nombra solo dos aguas, así que puede que su lago nunca se haya analizado. Nosotros relacionamos esas dos con los códigos postales, con mapas del Censo, y puede faltar un lugar. ¿Preguntas? Llame al estado entre semana: 515-725-8200.",
+   "url": "https://www.iowadnr.gov/fishadvice",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir el consejo estatal sobre el pescado (en inglés)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "sewage-and-septic",
+  "name": "Casas sin alcantarillado o con una fosa séptica que falla",
+  "category": "water",
+  "what_it_is": "Donde no hay alcantarillado de la ciudad, una casa necesita su propio sistema. Una fosa séptica (tanque séptico) guarda los sólidos, y el resto del agua se va por líneas enterradas en el suelo. Si el suelo no puede absorber el agua, las aguas negras salen al patio o regresan a la casa. Un 'straight pipe' (tubo directo) saca las aguas negras de la casa y las deja en el suelo sin ningún tratamiento.",
+  "where_it_comes_from": "Un estudio del estado de 2006 contó más de 1.3 millones de casas de Pensilvania, cerca de 1 de cada 4, que tratan sus propias aguas negras. Un sistema puede fallar cuando es viejo, es muy pequeño, nunca se vacía, o está en tierra que no absorbe el agua. El estado dice que de 20 a 25 de cada 100 permisos son para reparaciones. Los drenajes de los pueblos también fallan. En ciudades viejas, los mismos tubos llevan la lluvia y las aguas negras, y una lluvia fuerte puede mandar una parte a los ríos sin tratarla del todo.",
+  "health": [
+    {
+      "statement": "Las aguas negras sí llevan gérmenes y parásitos que pueden enfermar a la gente, con diarrea, fiebre, cólicos, vómito o una enfermedad del hígado.",
+      "certainty": "strong",
+      "who_studied": "El Departamento de Salud Pública de Alabama, en sus consejos para personas con aguas negras en el patio.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/onsite/sewage.html"
+      ]
+    },
+    {
+      "statement": "El anquilostoma (hookworm), un gusano diminuto del intestino, sí se transmite cuando la gente camina descalza en tierra con desechos humanos infectados. Puede causar sarpullido, dolor de barriga, cansancio y falta de hierro, aunque muchas personas no sienten nada. Se quita con medicina, y el tratamiento dura de uno a tres días.",
+      "certainty": "strong",
+      "who_studied": "Los Centros para el Control y la Prevención de Enfermedades (CDC) de EE. UU.",
+      "sources": [
+        "https://www.cdc.gov/sth/about/hookworm.html"
+      ]
+    },
+    {
+      "statement": "La uncinaria probablemente es rara hoy, incluso en lugares cálidos del Sur donde antes era común. No encontramos un estudio de Pensilvania.",
+      "certainty": "moderate",
+      "who_studied": "En 2017, un estudio pequeño informó genes de anquilostoma en 19 de 55 personas del condado de Lowndes. Las cantidades eran muy bajas y no se vieron huevos. Las casas se eligieron porque tenían mal saneamiento. Después, un equipo más grande analizó a 704 niños de los condados de Lowndes, Wilcox y Perry de 2019 a 2022 y no encontró ninguno. En los registros estatales de Medicaid de 2010 a 2018, las visitas por gusanos fueron poco comunes. No encontramos un análisis más nuevo de adultos.",
+      "sources": [
+        "PMID:29016326",
+        "PMID:37987581",
+        "PMID:35073505"
+      ]
+    },
+    {
+      "statement": "No se sabe si un tubo directo en casa hace más probable que un niño tenga gérmenes del estómago.",
+      "certainty": "unknown",
+      "who_studied": "Científicos de la Universidad de Carolina del Norte analizaron heces de 488 niños de 2019 a 2021. Cerca de 1 de cada 4 tenía por lo menos un germen. Los niños de casas con mal saneamiento no los tenían más a menudo que los demás. El estudio era muy pequeño para descartar una diferencia, y no preguntó qué tan sucio estaba cada patio.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños que juegan en el suelo, los bebés, las personas mayores, las embarazadas y cualquiera con las defensas débiles. Las familias con un pozo cerca de una fosa que falla o de un tubo directo. Las personas que limpian cuando las aguas negras regresan a la casa.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA para la E. coli en el agua potable",
+      "value": "0",
+      "unit": "",
+      "note": "La E. coli señala desechos de personas o animales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Aguas negras en un patio",
+      "value": "none",
+      "unit": "",
+      "note": "No encontramos un límite de salud para un patio ni una agencia que analice patios. Aléjese de cualquier agua negra.",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No deje que los niños ni las mascotas se acerquen a tierra mojada o que huele mal. Use zapatos afuera, siempre. Lávese las manos con jabón después del baño y antes de comer, y lave bien lo que cosecha. Si alguien tiene diarrea, sarpullido, dolor de barriga o mucho cansancio, dígale al médico o la enfermera que hay aguas negras cerca de su casa.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/septic-systems"
+    },
+    {
+      "step": "Fíjese en las señales: drenajes lentos, olor a aguas negras, manchas mojadas o muy verdes sobre el campo de drenaje, o una bomba que no para o que nunca prende. Llame a su municipio y pida al 'sewage enforcement officer'. Es la persona local que revisa los sistemas y da permisos para repararlos.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/septic-systems"
+    },
+    {
+      "step": "¿Necesita arreglar o cambiar su sistema séptico, o conectarse al drenaje? La agencia de vivienda del estado tiene un préstamo para dueños de casa, de hasta $25,000. Llame al 855-827-3466 antes de empezar cualquier trabajo. El préstamo se tiene que cerrar primero, y necesita aprobación de crédito.",
+      "cost": "preguntar es gratis; es un préstamo",
+      "source": "https://www.phfa.org/programs/repairs.aspx"
+    },
+    {
+      "step": "Manténgalo en buen estado. Vacíe el tanque cada 3 a 5 años, reparta los días de lavar ropa, y no deje que el agua del techo, los carros ni los árboles lleguen al campo de drenaje. No tire por el baño toallitas, grasa, medicinas ni químicos.",
+      "cost": "varía",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/septic-systems"
+    },
+    {
+      "step": "¿Las aguas negras regresan adentro? Deje de usar agua. No deje entrar a los niños, y use botas de goma y guantes impermeables para limpiar. En un pueblo, llame primero a la compañía del drenaje. El tapón puede estar en su tubo. Pregunte el precio a cualquier contratista antes de aceptar.",
+      "cost": "varía",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/septic-systems"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de un sistema que falla? Analice gérmenes y nitrato cada año. El laboratorio de Penn State cobra $70 por los dos (WD04). Hasta saberlo, use agua embotellada para un bebé. Hervir por 1 minuto mata los gérmenes, pero hace más fuerte el nitrato.",
+      "cost": "$70 en el laboratorio de Penn State",
+      "source": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su municipio, para hablar con el 'sewage enforcement officer'",
+      "why": "Permisos, reparaciones y quejas sobre el sistema de aguas negras de una casa.",
+      "url": "https://www.pa.gov/agencies/dep/residents/my-water/septic-systems"
+    },
+    {
+      "name": "Pennsylvania Housing Finance Agency, la agencia de vivienda (855-827-3466)",
+      "why": "Préstamos para reparar un sistema séptico o conectarse al drenaje.",
+      "url": "https://www.phfa.org/programs/repairs.aspx"
+    },
+    {
+      "name": "Quejas al departamento ambiental del estado (866-255-5158)",
+      "why": "Un derrame, un mal olor, o agua o aire sucio. Si no puede esperar, la línea de emergencia contesta de día y de noche: 1-800-541-2050. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Laboratorio agrícola de Penn State, que analiza pozos de casa",
+      "why": "Análisis de agua por correo para pozos de casa. Los precios y los paquetes están en su página.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    }
+  ],
+  "honest_limits": "Esta tarjeta no puede decirle si un patio cercano tiene aguas negras. La cuenta de casas del estado tiene 20 años. No encontramos una más nueva, ni una cuenta de cuántos sistemas fallan hoy. Lo que se sabe de la uncinaria viene del Sur, donde hace más calor, no de Pensilvania. Esta tarjeta no es consejo legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked AL card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Counts from DEP's on-lot sewage pages, read earlier today. The loan page: up to $25,000, two offices (PENNVEST and PHFA). Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

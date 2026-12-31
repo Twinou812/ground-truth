@@ -24,10 +24,19 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `own_place_only`: numbers of water systems that serve one place only, like a base or a park's headquarters. A place that no system is matched to lists its county's, but never these.
 - `notes`: lines for one part of the report, with `section` (water, well, nearby, home, safe, climate, air, moving, fish), `en`, `es`, and if
   they are only for some places, `counties` or `zips`, or `not_counties` for everywhere else. `url` adds a link, `link` its words.
+  `systems` (water system numbers) puts the line inside the record of each of these, wherever it is listed, and nowhere else. `heading` is
+  for advice on what to drink in a water note: the line stands in a box above the list of systems, under a heading that says whom it is for.
+  When that advice is in force now, give the note an `action` with priority -1, so it leads the things to do. `systems` in the action keeps it to
+  places that list one of these water systems.
+  A note with a heading must say which water systems it names, in `about` or in its action's `systems`. Each of them is marked "Worth a closer look"
+  wherever it is listed, and the box stands above every list that has one. `advice: true` on a note with `systems` does the same for advice that stands
+  only in the record. `basis` finishes "The advice above comes from ...", for a system with no violations in EPA's file.
   Everything on eating what you catch stands in section `fish`. `fish` on such a note also puts one short line in the green box: only advice to everyone to eat no fish at all from a water,
   or none of a named kind, never "eat less often" and never advice for some people only. `as_of` is the day we last saw it at the note's `url`; each entry in
   `none` has `what`, `from` (in Spanish with its "de"), `zips` where the note itself covers more, and `short` for a long list of kinds. A group in
   local-sites.json does the same with `fish_as_of` and a `fish` on each place. See src/lib/fish.ts.
+  A system from the next state brings that state's notes on it (`scripts/states.mjs`).
+- `some_none: true` on a fish line: some people (like children) are told to eat none of a fish from a water here, but not everyone. The closed section then says so instead of "No match".
 - `fish_list`: every state has one. `url` is its own fish advice. `read` is the day we read all of it for waters where nobody should eat a fish: leave it out until
   then, and the report says we haven't checked. `miles` when its waters are matched by distance and not by the ZIP code areas they touch.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.

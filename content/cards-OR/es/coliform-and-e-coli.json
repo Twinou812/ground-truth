@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundaciones o agua de la superficie que se filtra por una tapa agrietada, un revestimiento (casing) dañado o un mal sello. Las inundaciones y las reparaciones del pozo son momentos comunes para esto. Casi 1 de cada 4 personas en Oregón usa un pozo de casa. En pruebas hechas al vender casas en Oregón, de 1989 a 2018, cerca de 1 de cada 10 encontró coliformes. El agua de la ciudad se trata, pero un sistema de agua puede publicar un aviso cuando algo sale mal. El 26 de diciembre de 2026, la lista del estado tenía 25 avisos de hervir el agua y 7 avisos de no tomarla. Algunos sistemas pequeños llevan años con un aviso. En Portland, 54 de 193 muestras de agua de río en 2025 tenían un germen llamado Cryptosporidium, en niveles muy bajos. La ciudad planea tener una planta de filtración para esto a más tardar el 30 de septiembre de 2029.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Oregón.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "El servicio de extensión de Oregon State University (OSU) dice que si se encuentran coliformes, no tome el agua sin hervirla, desinfecte el pozo y vuelva a analizar el agua antes de usarla.",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vea si su sistema de agua tiene un aviso hoy en la lista del estado, en yourwater.oregon.gov/advisories.php. Esta aplicación no muestra los avisos en vivo. También puede llamar a su compañía de agua. El número está en su factura.",
+      "cost": "gratis",
+      "source": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "step": "¿Hay un aviso de hervir el agua? Hierva el agua a borbotones durante 1 minuto y déjela enfriar. Hágalo para tomar, cocinar, cepillarse los dientes, hacer hielo y lavar alimentos o platos, aunque tenga un filtro. Para un bebé, use fórmula lista para tomar si puede. Puede ducharse, pero no trague el agua. A los niños pequeños, límpielos con una esponja en vez de bañarlos.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato y el arsénico, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Analice su pozo para coliformes y E. coli cada año, y después de una inundación, una reparación o un cambio de color o sabor. Use el frasco del laboratorio y lleve la muestra al laboratorio en menos de 24 horas.",
+      "cost": "unos $20-$40",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/testing-recommendations.aspx"
+    },
+    {
+      "step": "Si su pozo sale positivo, use agua embotellada hasta que el pozo esté arreglado y una nueva prueba salga limpia. Si no tiene, el servicio de extensión de OSU dice que hierva el agua durante 3 minutos. Hervirla hace más fuertes el nitrato y el arsénico, así que no dé agua de pozo hervida a un bebé, a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well"
+    },
+    {
+      "step": "Busque por dónde entran los gérmenes, como una tapa de pozo en mal estado o un sistema séptico cercano. Después haga desinfectar el pozo (cloración de choque) y vuelva a analizar el agua antes de tomarla. Si su pozo tiene arsénico, el cloro puede subirlo por un tiempo, así que analícelo también. Si los gérmenes siguen volviendo, agregue un sistema de cloro o de luz ultravioleta (UV).",
+      "cost": "varía",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Puede darle una descarga eléctrica, aunque use botas y guantes de goma. Primero pida que la revise un electricista o un contratista de pozos. No tome el agua ni se lave con ella hasta que una prueba salga limpia.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), Drinking Water Services (servicios de agua potable; 971-673-0405)",
+      "why": "Oficina estatal que supervisa los sistemas públicos de agua. Pregunte por un aviso de hervir o de no tomar el agua.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "name": "OHA Domestic Well Safety Program (programa de pozos de casa; 541-952-9254)",
+      "why": "Preguntas sobre gérmenes en un pozo de casa y qué hacer después de una prueba positiva.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "name": "OSU Extension Well Water Program (programa de agua de pozo de OSU; 541-713-5009)",
+      "why": "Programa de Oregon State University para personas con pozo.",
+      "url": "https://wellwater.oregonstate.edu"
+    },
+    {
+      "name": "Laboratorios de agua potable acreditados en Oregón",
+      "why": "Lista y mapa del estado. Llame primero para confirmar el precio, el horario para entregar muestras y que el laboratorio analiza pozos de casas.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "Portland Water Bureau, Water Quality Line (línea de calidad del agua de Portland; 503-823-7525)",
+      "why": "Preguntas sobre el agua de Portland. Si tiene el sistema inmunitario débil, pregunte a su médico si el agua de la llave es adecuada para usted. El informe de la ciudad da ese mismo consejo sobre el Cryptosporidium.",
+      "url": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas públicos de agua en tierras tribales. La lista de avisos del estado puede no incluirlos, así que pregunte también a la oficina de agua de la tribu.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden aparecer y desaparecer, así que una prueba limpia no significa que el pozo siga limpio. Una prueba normal de E. coli no le dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada sobre su propio pozo; solo las pruebas lo hacen. Los avisos cambian todos los días, así que el número en esta tarjeta ya es viejo. La cifra de ventas de casas solo incluye pozos que se analizaron para una venta. El estado no publica esos resultados por lugar. En Portland, la prueba cuenta el Cryptosporidium en el agua del río. No puede decirle si alguien se enfermó.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/coliform-and-e-coli.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

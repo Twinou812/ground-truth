@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona, Arkansas and West Virginia.
+no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona, Arkansas, West Virginia, Oregon, Nevada, Kentucky, California, Mississippi, South Dakota, Alabama, Wyoming, Pennsylvania, North Carolina, Connecticut, Idaho, New Jersey, Montana, Ohio, Illinois, Massachusetts, South Carolina, Wisconsin, Tennessee, Rhode Island, Colorado, Missouri, Georgia, Maine, Florida, Vermont, Maryland, Kansas, Washington State, Utah, New Hampshire, Delaware, Minnesota, North Dakota and Iowa.
 
 Live at https://ground-truth.onthehousesoftware.com
 
@@ -32,7 +32,7 @@ npm run release  # refuses to build if any sample data is still in public/data
 
 Optional page check (needs jsdom, not installed by default, and the built
 site served on port 8765): `JSDOM_PATH=/path/to/jsdom node tests/smoke-town.cjs`. `tests/smoke-links.cjs 8765` reads every
-section, with every fold and card open, and fails when a line names an element or chemical with no short form or no link to its card. `tests/print-report.cjs` writes reports out as text.
+section, with every fold and card open, and fails when a line names an element or chemical with no short form or no link to its card. `tests/print-report.cjs` writes reports out as text. `npx jiti tests/other-states.test.ts` fails when a card carries another state's facts: the same count, place, price, phone or state-law sentence in two states that nobody has read yet, or a count that isn't the state's own.
 
 The output is a static site in `out/`, ready for any plain web host.
 

@@ -1,0 +1,169 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxinas de algas verdeazuladas",
+  "category": "water",
+  "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+  "where_it_comes_from": "Las floraciones son más comunes en los meses cálidos, pero no solo entonces. En California se encuentran en muchos lagos, y como capas en el fondo de los ríos, por ejemplo en los ríos Eel, Russian y Klamath. Las toxinas pueden llegar a la llave de una casa cuando el agua viene de un lago. Clear Lake es el caso mejor estudiado. En 2021, una playa ahí tuvo más de 160,000 ppb de microcistinas. El nivel de peligro es 20. Los científicos analizaron casas que bombean su propia agua del lago. La toxina estaba en el agua de la llave de 22 de 31 casas, y 18 estaban en el nivel recomendado por la EPA, 0.3 ppb, o por encima. Las 31 tenían algún tipo de filtro. En 15 casas con pozos cerca de la orilla no se encontró. Los 17 sistemas públicos de agua del lago hicieron pruebas seguido y ajustaron su tratamiento para mantener las toxinas por debajo de ese nivel.",
+  "health": [
+    {
+      "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+      "certainty": "strong",
+      "who_studied": "La junta del agua de California y los CDC advierten sobre esto. En 2013 un perro se enfermó después de nadar en Clear Lake y murió, y las pruebas encontraron la toxina en el agua del lago. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+      "sources": [
+        "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:27005635",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+      "certainty": "moderate",
+      "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo. California contó 214 enfermedades en personas y animales por floraciones de agua dulce de 2018 a 2025. Muchos casos nunca se reportan.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289",
+        "https://oehha.ca.gov/sites/default/files/media/2026-07/FINAL%20FHAB%20illness%20tracking%202026%20factsheet.pdf"
+      ]
+    },
+    {
+      "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+      "certainty": "strong",
+      "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+  "limits": [
+    {
+      "label": "Letreros en lagos y ríos de California: Precaución (\"Caution\")",
+      "value": "0.8",
+      "unit": "ppb",
+      "note": "Para las microcistinas, la toxina más común. Aléjese de la nata. No deje entrar a las mascotas al agua. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "Letreros en lagos y ríos de California: Advertencia (\"Warning\")",
+      "value": "6",
+      "unit": "ppb",
+      "note": "Para las microcistinas. No nade. Aleje a las mascotas. Limpie bien el pescado y tire las tripas.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "Letreros en lagos y ríos de California: Peligro (\"Danger\")",
+      "value": "20",
+      "unit": "ppb",
+      "note": "Para las microcistinas. No entre al agua y aléjese del rocío. No coma pescado de ahí.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: niños pequeños",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Si pasa de esto por 10 días, los bebés y los niños menores de 6 años no deben tomarla. Sugerimos que tampoco la tomen las personas embarazadas, en diálisis o con enfermedad del hígado.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: las demás personas",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Para la cilindrospermopsina, otra toxina, los dos niveles son 0.7 y 3 ppb.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Límite legal o nivel de consejo de California para el agua de la llave",
+      "value": "none",
+      "unit": "",
+      "note": "El estado trabaja en niveles de consejo desde 2021, pero no los ha fijado. Sus científicos de salud sugirieron un número mucho más bajo para las microcistinas, 0.03 ppb.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/NotificationLevels.html"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de ir a un lago o río, mire el mapa de floraciones del estado y lea los letreros de la orilla. El mapa solo muestra lugares que alguien reportó o analizó. Si el agua tiene espuma o nata, parece pintura, o ve capas de algas en el fondo o la orilla, no entre y no deje entrar a niños ni perros.",
+      "cost": "gratis",
+      "source": "https://mywaterquality.ca.gov/habs/resources/reports-map/"
+    },
+    {
+      "step": "¿Su perro o su hijo entró al agua? Lávelo de inmediato con agua limpia de la llave, y no deje que el perro se lama el pelo. Si un perro vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. La atención rápida puede salvarle la vida. Si una persona se siente mal, llame a un médico o al centro de envenenamientos.",
+      "cost": "enjuagarlo es gratis; el veterinario varía",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Nunca hierva el agua para quitar estas toxinas. No funciona. El estado dice que hervir o filtrar el agua del lago no la hace buena para beber. Eso incluye los filtros para acampar.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/swamp/docs/2025/clear-lake-HABs-advisory.pdf"
+    },
+    {
+      "step": "¿Su sistema de agua mandó un aviso de no tomar el agua por toxinas de algas? Lea a quién cubre. Esas personas deben usar agua embotellada para tomar, cocinar, preparar fórmula de bebé, cepillarse los dientes y llenar máquinas CPAP o nebulizadores. Las mascotas también. Ducharse, bañarse y lavar los platos está bien, pero cuide que los niños pequeños no traguen el agua. ¿Está en diálisis? Llame a su clínica de inmediato.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Bombea el agua de su casa de un lago o río? En una floración, use agua embotellada para beber, cocinar, preparar fórmula y cepillarse los dientes, aunque tenga filtro. La mayoría de las casas de Clear Lake con filtro todavía tenía la toxina. Agregar cloro puede soltar más. Pida a su condado una prueba. Después, enjuague las tuberías y cambie los filtros antes de usar el agua.",
+      "cost": "lo que cueste el agua embotellada; las pruebas varían",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Pescado: mire el letrero. Peligro (\"Danger\"): no coma pescado de ahí. Advertencia (\"Warning\") o Precaución (\"Caution\"): tire las tripas y enjuague los filetes con agua de la llave o embotellada antes de cocinarlos. No coma mariscos con ninguno de los tres.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/swamp/docs/2025/clear-lake-HABs-advisory.pdf"
+    },
+    {
+      "step": "¿Vio una floración, o se enfermó una persona o un perro? Repórtelo. Llame al 1-844-729-6466 o escriba a CyanoHAB.reports@waterboards.ca.gov. Una foto ayuda. Su reporte puede hacer que se avise a los demás.",
+      "cost": "gratis",
+      "source": "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de California para floraciones de algas dañinas (1-844-729-6466)",
+      "why": "Reporte una floración, o una persona o un animal que se enfermó cerca de una. Llamada gratis.",
+      "url": "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf"
+    },
+    {
+      "name": "Centro de control de envenenamientos (Poison control; 1-800-222-1222)",
+      "why": "Si alguien se siente mal después de tragar o tocar agua con una floración. Gratis, de día y de noche. Llame al 911 si le cuesta respirar o tiene una convulsión.",
+      "url": "https://calpoison.org/contact"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (centro de envenenamiento de animales; 1-888-426-4435)",
+      "why": "Ayuda para una mascota enferma si no puede comunicarse con un veterinario. Cobran una tarifa.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte si usa un lago o río, si analiza estas toxinas y cuál fue el resultado más reciente.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Programa SAFER de la Junta Estatal del Agua (State Water Board; 916-445-5615)",
+      "why": "Si bombea su propia agua del lago y no tiene agua segura en casa. Pregunte por agua embotellada y por conectarse a un sistema público.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "honest_limits": "Esta aplicación no muestra los avisos en vivo, y las floraciones pueden cambiar en un día. El mapa del estado depende de reportes y pruebas, así que un lago que no aparece puede tener una floración. Los niveles de los letreros son consejos que los encargados de los lagos deciden seguir, no una ley. No encontramos ninguna norma de California que obligue a los sistemas de agua a analizar estas toxinas, ni una lista estatal de resultados. El estudio de Clear Lake es de 2021, un año muy malo, y cubrió 46 casas que aceptaron participar. No dice nada de otros lagos ni de otros años. El conteo de 214 enfermedades es solo lo que se reportó y se revisó.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/algae-toxins.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

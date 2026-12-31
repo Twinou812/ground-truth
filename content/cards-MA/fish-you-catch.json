@@ -1,0 +1,104 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in Massachusetts waters hold chemicals you can't see, smell or taste. The main ones are PCBs (old factory chemicals that build up in fat), mercury (a metal that builds up in the meat) and PFAS ('forever chemicals').",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. It is why the state has advice for many lakes and ponds. PCBs came from old factories and still sit in river mud, as in the Housatonic River and New Bedford Harbor. PFAS led to advice for more waters, such as Ashumet Pond on Cape Cod.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Massachusetts fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. Massachusetts has PFAS advice of its own for some lakes, ponds and rivers.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish from fresh waters not tested for mercury, if you are pregnant, could become pregnant or are nursing, and for children under 12",
+      "value": "none",
+      "unit": "",
+      "note": "State advice: eat none. It is advice, not a law. Trout that the state stocks are the exception, unless a water has PFAS advice.",
+      "source": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    },
+    {
+      "label": "Fish from waters on the state's list, for everyone else",
+      "value": "varies",
+      "unit": "",
+      "note": "From some waters the state says to eat none. From others it gives a number of meals a month, or advice for one kind of fish. Look up your water.",
+      "source": "https://www.mass.gov/info-details/freshwater-fish-consumption-advisory-lookup-table"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish table and look for your river, lake or pond. From some waters it says no one should eat some kinds of fish, or any fish. Can't open it? Call 617-624-5757 and ask.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/freshwater-fish-consumption-advisory-lookup-table"
+    },
+    {
+      "step": "Pregnant, could become pregnant or nursing, or feeding a child under 12? The state says to eat no fish from fresh waters that weren't tested for mercury. From the sea, it says to eat no bluefish. From Boston Harbor, it also says no lobster, flounder, soft-shell clams or other shellfish with two shells.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    },
+    {
+      "step": "Everyone else: look up the water by name. The state's table gives a number of meals a month for some waters, and none for others. If a water isn't in the table, that does not mean its fish were tested.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/freshwater-fish-consumption-advisory-lookup-table"
+    },
+    {
+      "step": "New Bedford Harbor? The state says no one should eat any fish, shellfish or lobster from inside the hurricane barrier. It says so for the green part inside a lobster (the tomalley) too.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environmental health office (617-624-5757)",
+      "why": "Ask about fish from your lake or river, and about your health.",
+      "url": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    },
+    {
+      "name": "Your local board of health",
+      "why": "Ask about warnings posted at a lake or pond in your town.",
+      "url": "https://www.mass.gov/info-details/eating-fish-safely-in-massachusetts"
+    }
+  ],
+  "honest_limits": "The state's table says no one should eat some or all kinds of fish from a list of rivers, lakes and ponds. This report names those waters for the ZIP codes near them. We read the table on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store. We didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Massachusetts card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State fish table: all 292 rows read. ZIP codes matched from the state's stretches in EPA's ATTAINS file and USGS names."
+}

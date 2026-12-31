@@ -1,0 +1,55 @@
+{
+ "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, de comida y etanol, de energía y de metal) con 10 o más trabajadores de tiempo completo deben reportar si usan más de cierta cantidad de un químico de la lista. Los números son sobre todo cálculos anuales de las propias compañías. En Iowa, 453 instalaciones están en el archivo de la EPA de 2025 (Ground Truth las contó el 30 de diciembre de 2026). Las granjas y los corrales de animales no están ahí.",
+ "what_you_can_do": [
+  {
+   "step": "¿Fuego, explosión, un olor químico fuerte, o alguien herido? Primero aléjese, y luego llame al 911. Después reporte el derrame o escape a la línea estatal de derrames: 515-725-8694.",
+   "cost": "gratis",
+   "source": "https://www.iowadnr.gov/environmental-protection/spills-emergency-planning/report-spill"
+  },
+  {
+   "step": "Por olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego avise a la oficina de su ciudad o condado. Repórtelo cada vez. Un registro de fechas y horas ayuda a un inspector.",
+   "cost": "gratis",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "¿Le preocupa un niño, un embarazo o un químico cercano? Pregunte a su médico, o llame a CDC-INFO: 800-232-4636. Dígales el nombre del químico o de la planta, si lo sabe, y lo que ha notado.",
+   "cost": "gratis",
+   "source": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+  },
+  {
+   "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+   "cost": "gratis",
+   "source": "https://echo.epa.gov/node/44"
+  },
+  {
+   "step": "¿Vive cerca de una planta grande? Mire AirNow en los días malos, cierre las ventanas cuando huela humo o químicos, y pida a la planta su teléfono de emergencia y cómo avisa a los vecinos.",
+   "cost": "gratis",
+   "source": "https://www.airnow.gov/"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Centro Nacional de Respuesta (800-424-8802)",
+   "why": "Para reportar un derrame de químicos o aceite, de día o de noche. ¿Hay peligro? Llame primero al 911.",
+   "url": "https://nrc.uscg.mil/"
+  },
+  {
+   "name": "Línea estatal de derrames (515-725-8694)",
+   "why": "Para reportar un derrame, de día o de noche. ¿Hay peligro? Llame primero al 911.",
+   "url": "https://www.iowadnr.gov/environmental-protection/spills-emergency-planning/report-spill"
+  },
+  {
+   "name": "EPA ECHO",
+   "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+   "url": "https://echo.epa.gov/"
+  },
+  {
+   "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+   "why": "Explica lo que significan y lo que no significan los números del TRI.",
+   "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+  }
+ ],
+ "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no dicen qué llegó a su casa. Muchas emisiones están permitidas. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico y muchos químicos, así que un lugar sin instalaciones del TRI igual puede tener contaminación.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Iowa card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE, MN or ND card. The Spanish is an AI translation and no Spanish speaker has read it. 453 facilities: facilities.json, reporting year 2025."
+}

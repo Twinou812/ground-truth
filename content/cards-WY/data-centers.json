@@ -1,0 +1,113 @@
+{
+  "where_it_comes_from": "Most of Wyoming's data centers are in and around Cheyenne. In May 2026 the mayor said 13 were running in the city. A much bigger one, called Project Jade, is planned south of Cheyenne. News reports put it at 2.7 gigawatts, and say its power would come from new gas plants. One partner left the project in 2026, and the other says it is going ahead. In May 2026 Cheyenne's council voted 8 to 1 against a one-year pause on new ones. Plans change fast, and some may never be built.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup engines at Wyoming data centers, and no health study of people living near them.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise tests at Wyoming sites, and no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "In Cheyenne, 13 data centers use about 200 acre-feet of water a year, or 1.48 percent of the city's water, the mayor said in May 2026. We don't know how much the planned ones would use, or how much is used anywhere else in the state.",
+      "certainty": "unknown",
+      "who_studied": "The mayor's numbers in a news story. An acre-foot is about 326,000 gallons, so 200 is about 65 million gallons. In June 2026 the governor signed an order that asks big data centers to use less water. A consultant who read it says it sets out what the state expects and is not a new permit.",
+      "sources": [
+        "https://cowboystatedaily.com/2026/05/08/as-data-centers-boom-wyomingites-want-to-know-where-the-waters-coming-from/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of household bills in Wyoming.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site.",
+      "certainty": "contested",
+      "who_studied": "News reports from 2026. We found no state count of the jobs created or the tax paid.",
+      "sources": [
+        "https://www.wyomingpublicmedia.org/wyoming-economy/2026-05-28/no-pause-on-data-centers-for-cheyenne"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Wyoming limit on a data center's water or noise",
+      "value": "None found",
+      "unit": "",
+      "note": "We found no state law made just for data centers. Cities and counties decide land use.",
+      "source": "https://trinityconsultants.com/resources/data-centers-the-wyoming-way-what-governor-gordons-executive-order-2026-03-means/"
+    },
+    {
+      "label": "Size planned for Project Jade, south of Cheyenne",
+      "value": "2.7",
+      "unit": "gigawatts",
+      "note": "From a news report of June 11, 2026. It is a plan, not a place that is running.",
+      "source": "https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city council, county commission and planning meetings, or send a written comment. Cities and counties decide how land is used, so these votes count. Check the date before you go.",
+      "cost": "free",
+      "source": "https://www.wyomingpublicmedia.org/wyoming-economy/2026-05-28/no-pause-on-data-centers-for-cheyenne"
+    },
+    {
+      "step": "Ask your city or water system how much water each data center uses in a year, and where it comes from. In Cheyenne, ask the Board of Public Utilities. For well water rights, call the State Engineer: 307-777-6150.",
+      "cost": "free",
+      "source": "https://seo.wyo.gov/"
+    },
+    {
+      "step": "Ask the developer and your county, in writing: How much water, and from where? How loud at the nearest home? How often will the generators run? Who pays for new power lines? What happens to the land if you leave?",
+      "cost": "free",
+      "source": "https://cowboystatedaily.com/2026/05/08/as-data-centers-boom-wyomingites-want-to-know-where-the-waters-coming-from/"
+    },
+    {
+      "step": "Worried about your power bill? The Public Service Commission rules on rates for the companies it regulates. Call 307-777-7427 and ask how to comment on a big power contract. Do you get power from a co-op or a city? Ask its board.",
+      "cost": "free",
+      "source": "https://psc.wyo.gov/about-us/contact-us"
+    },
+    {
+      "step": "Noise, smoke, dust or bright lights? Keep a log with the date, the time and what you noticed. For noise and lights, call your city or county. For smoke, dust or a fuel spill, call the state: 307-777-7501.",
+      "cost": "free",
+      "source": "https://deq.wyoming.gov/spill-and-complaints/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city council or county commission",
+      "why": "Land use, noise rules and pauses are decided here.",
+      "url": "https://www.wyomingpublicmedia.org/wyoming-economy/2026-05-28/no-pause-on-data-centers-for-cheyenne"
+    },
+    {
+      "name": "Wyoming Public Service Commission (307-777-7427)",
+      "why": "Power contracts and rates for the companies the state regulates.",
+      "url": "https://psc.wyo.gov/about-us/contact-us"
+    },
+    {
+      "name": "Wyoming State Engineer (307-777-6150)",
+      "why": "Who has the right to use water, and how much.",
+      "url": "https://seo.wyo.gov/"
+    },
+    {
+      "name": "Spills and complaints, state environment department (307-777-7501)",
+      "why": "A spill, a bad smell or dirty water. If anyone is in danger, call 911 first.",
+      "url": "https://deq.wyoming.gov/spill-and-complaints/"
+    }
+  ],
+  "honest_limits": "Much about data centers in Wyoming is not public or keeps changing. Our map comes from public lists, and most of the dots have no company name. Company promises are not measurements, and nobody can measure a place that isn't running. The water numbers here are from the mayor, in a news story, not from a meter we saw. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written with help from Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Amazon, Google, Microsoft and others. News reports say Amazon and Google have each put billions of dollars into Anthropic. Microsoft has agreed to put in money too. Microsoft runs data centers in Cheyenne. News reports say the customer for Project Jade has not been named. We found no public record that ties Anthropic to a data center in Wyoming, as of December 29, 2026. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. Water: Cowboy State Daily, May 8, 2026. Pause vote: Wyoming Public Media, May 28, 2026. Jade: https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/ . House Bill 90 (a water study) was introduced in 2026; we couldn't tell if it passed, so it isn't on the card. The ties to Amazon, Google and Microsoft are worded as on the checked South Dakota card."
+}

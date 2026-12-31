@@ -1,0 +1,171 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. Toxins can get into tap water when a water system draws from a lake or river with a bloom. In September 2019, a dry month, blooms spread in patches along about 300 miles of the Ohio River, from Huntington, West Virginia, to Louisville. The most algae was near downtown Cincinnati. One sample had about 125 times the level Kentucky used then to warn people to stay out. The story said Louisville's water company had been treating its water for the algae for about six weeks. In 2025 the state put out a warning for Herrington Lake, tested 19 spots, and lifted the warning by early July. Blooms can come late in the year too: a stream near Mount Washington, Pennsylvania Run, was under a state advisory from November 20 until early December 2026.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC warns about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "Level Kentucky used in 2019 to warn people to stay out of a lake or river (microcystins)",
+      "value": "8",
+      "unit": "ppb",
+      "note": "From a 2019 news story, quoting a scientist who studies the Ohio River. We don't know if the state still uses it. The state's own page gives no number, and in July 2026 EPA's list of state levels showed none for Kentucky. If the state has a warning up, follow it.",
+      "source": "https://lpm.org/news/2019-09-30/drought-driving-toxic-algal-blooms-along-ohio-river"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: babies and preschool children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Advice for 10 days of drinking. EPA says people who are pregnant, on dialysis or have liver disease may also need care.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: babies and preschool children",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Kentucky legal limit for tap water",
+      "value": "none",
+      "unit": "",
+      "note": "We found none, and no Kentucky rule that makes water systems test for these toxins.",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Pages/Advisory.aspx"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Does the water look like green paint, pea soup or foam, or have scum on it? Stay out, and keep children, dogs and farm animals out. Kentucky doesn't close a lake that has a warning, so 'open' doesn't mean clear of toxins. Check the state's bloom map first. No warning doesn't mean no bloom.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water company send a do-not-drink notice for algae toxins? Read who it covers. Those people, and pets, should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. Showers, baths and dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake, pond or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Adding chlorine can let more toxin out. Ask your county health department how to test. Afterward, flush the pipes and change the filters before you use the water.",
+      "cost": "cost of bottled water; test prices vary",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Caught fish in water with a bloom? The state says you can eat the fillets, but not the guts or organs. Rinse the fillets in clean tap or bottled water first, never lake water. Fish swimming slowly or found dead? We say leave them.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "step": "Saw a bloom, or did a person or animal get sick? Report it to the state at 502-564-3410. Nights and weekends, call 1-800-928-2380. Your report can put up a warning that protects someone else.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Kentucky Division of Water (DOW), main office (502-564-3410)",
+      "why": "Report a bloom, or ask about a warning on a lake or river.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "name": "Kentucky environmental emergency line, day and night (1-800-928-2380)",
+      "why": "Report a bloom on nights and weekends.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "name": "Kentucky's bloom map (state viewer)",
+      "why": "Shows places the state is watching and the latest note for each. It lists only a few waters.",
+      "url": "https://kygis.maps.arcgis.com/apps/webappviewer/index.html?id=b4cecafe06ee4e9187b5bc4589006e1e"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was.",
+      "url": "https://www.epa.gov/ccr"
+    }
+  ],
+  "honest_limits": "This app may not show today's warnings, and blooms can change in a day. On December 26, 2026, the state's map listed 7 places and none was under a warning. Most Kentucky lakes, ponds and streams aren't on it, so a lake that isn't listed may still have a bloom. A warning for a lake is about swimming and pets, not about tap water. We looked for results of toxin tests in Kentucky's treated tap water and found none, so ask your water company if it tests. The 2019 Ohio River numbers come from a news story, and they are from river water, not from a Kentucky tap.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED: 502-564-3410 is the Division of Water's main line (Water Referral Directory, 'REVISED MAR 2026'). 1-800-928-2380: the state's algae page calls it a 24-hour hotline for after hours and weekends. State lab list: revised April 28, 2025; it doesn't clearly say which lab does what, so none is named, and no Kentucky price for metals was found. EPA's Safe Drinking Water Hotline number is left off because EPA's own page no longer shows it. || ALGAE. Whole card, from the checked Oregon card (health, notice step, boiling) and two steps from the checked California card (rinse a dog or child; homes that pump lake water). KENTUCKY PAGE: HABS.aspx, stored November 26, 2026, no date on it: 'Public lakes or rivers identified with a HAB advisory remain open to the public'; avoid contact; keep pets and livestock away; 'Fish fillets (not organs) may be consumed after the fillets have been rinsed in clean, non-lake water'; report at 502-564-3410, after hours 502-564-2380 or 1-800-928-2380. The page gives NO toxin level and nothing on drinking water. 8 PPB: Louisville Public Media, September 30, 2019, quoting the Ohio River Valley Water Sanitation Commission: 'about 125 times higher than the 8 microgram-per-liter advisory threshold in Kentucky'. HUMAN CHECK with the Division of Water that 8 is still used. The story says the highest concentrations were near downtown Cincinnati; that the 125-times sample was the one from there is our reading: HUMAN CHECK. It says Louisville Water 'began treating the city's drinking water about six weeks ago'. HERRINGTON LAKE: Northern Kentucky Tribune, July 4 or 5, 2025, state news release: toxins at 19 spots 'below or only marginally above detectable levels for two consecutive weeks'. The date the warning began isn't given. The release called tap water drawn from that lake 'safe'; we don't repeat that word. 2026: state map layer, read live December 26: 7 rows, 6 'NoDetect', 1 'Below'; Pennsylvania Run downstream (Mount Washington) advisory of November 20 taken off by the note of December 9; Old Springfield Reservoir lifted November 18. Whether these lakes feed a tap: not checked. EPA ADVICE: page updated June 23, 2026, 10-day values, 'not regulations'. EPA's fact sheet names 'infants, young children under the age of six and other vulnerable populations'; the list in the note (pregnant, dialysis, liver) was read by the Oregon writer. BOILING AND FILTERS: no Kentucky or federal page we could open says it, so the link is Oregon's state health page, which does. The EPA public message file was not readable. HOMES ON LAKE WATER: CDC's MMWR paper on Clear Lake, California (PMID 36227773, read by the California writer). NOTICE STEP: CDC; the dialysis line is ours; CPAP and pets come from Oregon's 2019 sheet. FISH: other states say don't eat fish from a bloom; Kentucky allows fillets, so the card gives Kentucky's words. HUMAN CHECK. The last line of that step is ours. PHONES NOBODY HAS CALLED: also 1-800-222-1222 and 1-888-426-4435. || HEALTH: PMID 26995270 (abstract only); PMID 36422978 (one dog, SW England, 45 minutes); PMID 16606468: 1.7 (1.0 to 2.8) for any symptom, 2.1 (1.1 to 4.0) respiratory; only 37% finished the follow-up; self-reported. PMID 33332289: 421 events, all harmful algae, salt water too. PMID 9516222: 116 of 130 patients got sick, 101 met the case definition, 50 died; CDC-led study. PMID 42784297: liver OR 2.13 (1.29 to 3.53), two estimates; 'about twice as common' is a plain reading of odds. It wasn't registered in advance. The cancer question is left out: no human review was read that settles it. HUMAN CHECK: a clinician or toxicologist, and a vet, should read the health section. || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): 8 ppb is backed only by the September 30, 2019 story ('8 microgram-per-liter advisory threshold in Kentucky'). EPA's page of state toxin thresholds (changed July 13, 2026) says 'No Thresholds' for Kentucky, for tap water and for swimming. A November 2023 advisory story says 'above the advisory threshold' with no number. Card now dates it. The story doesn't say where the 125-times sample was taken, so the place was cut."
+}

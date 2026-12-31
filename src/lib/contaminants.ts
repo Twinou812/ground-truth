@@ -23,7 +23,16 @@ const ES: Record<string, string> = {
   "groundwater rule (treatment/source problems)": "norma de aguas subterráneas (problemas de tratamiento o de la fuente)",
   "disinfection byproducts rule (treatment)": "norma de subproductos de la desinfección (tratamiento)",
   "operator license rule (about staffing, not a water test)": "norma de la licencia del operador (sobre el personal, no una prueba del agua)",
+  "pfas (the state's own limit)": "PFAS (límite del propio estado)",
   "chlorine (disinfectant)": "cloro (desinfectante)",
+  // New York's own limits. Its script (pipeline-ny/ny.py names) gives these names, so a limit set for taste doesn't read as one for health.
+  "chloride (new york limit, set for taste)": "cloruro (límite del estado de Nueva York, puesto por el sabor)",
+  "iron (new york limit, set for color and stains)": "hierro (límite del estado de Nueva York, puesto por el color y las manchas)",
+  "manganese (new york limit)": "manganeso (límite del estado de Nueva York)",
+  "sulfate (new york limit)": "sulfato (límite del estado de Nueva York)",
+  "zinc (new york limit, set for taste)": "zinc (límite del estado de Nueva York, puesto por el sabor)",
+  "odor (new york limit, set for smell)": "olor (límite del estado de Nueva York, puesto por el olor)",
+  "color (new york limit, set for looks)": "color (límite del estado de Nueva York, puesto por el aspecto)",
   nitrate: "nitrato",
   nitrite: "nitrito",
   "nitrate + nitrite": "nitrato y nitrito",
@@ -39,13 +48,15 @@ const ES: Record<string, string> = {
   // Names from pipeline/rule500.py: limits and rules that EPA files as outside its national ones.
   "pfoa (a forever chemical)": "PFOA (un «químico eterno»)", "pfos (a forever chemical)": "PFOS (un «químico eterno»)", "1,4-dioxane": "1,4-dioxano",
   "treatment rule (epa's record doesn't say which)": "norma de tratamiento (el registro de la EPA no dice cuál)", "mtbe (a gasoline additive)": "MTBE (un aditivo de la gasolina)",
-  chloride: "cloruro", iron: "hierro", manganese: "manganeso", zinc: "zinc", aluminum: "aluminio", odor: "olor", color: "color", chloromethane: "clorometano", bromomethane: "bromometano",
+  chloride: "cloruro", iron: "hierro", manganese: "manganeso", zinc: "zinc", aluminum: "aluminio", odor: "olor", color: "color", "total dissolved solids (tds)": "sólidos disueltos totales (TDS)", chloromethane: "clorometano", bromomethane: "bromometano",
   chloroethane: "cloroetano", "1,2,4-trimethylbenzene": "1,2,4-trimetilbenceno", "dichloroethylene, total": "dicloroetileno total", "o-xylene": "o-xileno",
   "1,1-dichloroethylene": "1,1-dicloroetileno", "cis-1,2-dichloroethylene": "cis-1,2-dicloroetileno", "trans-1,2-dichloroethylene": "trans-1,2-dicloroetileno",
   "1,2-dichloroethane": "1,2-dicloroetano", "1,1,1-trichloroethane": "1,1,1-tricloroetano", "1,1,2-trichloroethane": "1,1,2-tricloroetano", "1,2-dichloropropane": "1,2-dicloropropano",
   "1,2,4-trichlorobenzene": "1,2,4-triclorobenceno", "o-dichlorobenzene": "o-diclorobenceno", "p-dichlorobenzene": "p-diclorobenceno", chlorobenzene: "clorobenceno",
-  benzene: "benceno", toluene: "tolueno", ethylbenzene: "etilbenceno", "xylenes, total": "xilenos totales", styrene: "estireno", "vinyl chloride": "cloruro de vinilo",
+  benzene: "benceno", toluene: "tolueno", ethylbenzene: "etilbenceno", "xylenes, total": "xilenos totales", tetrahydrofuran: "tetrahidrofurano", hexanal: "hexanal", sulfate: "sulfato", "free residual chlorine": "cloro libre residual", styrene: "estireno", "vinyl chloride": "cloruro de vinilo",
   "carbon tetrachloride": "tetracloruro de carbono", dichloromethane: "diclorometano", trichloroethylene: "tricloroetileno", tetrachloroethylene: "tetracloroetileno",
+  "1,2,3-trichloropropane": "1,2,3-tricloropropano", perchlorate: "perclorato",
+  "heterotrophic bacteria (hpc or spc)": "bacterias comunes del agua (conteo de heterótrofas)",
   "1,2-dibromo-3-chloropropane": "1,2-dibromo-3-cloropropano", "ethylene dibromide": "dibromuro de etileno", acrylamide: "acrilamida", epichlorohydrin: "epiclorohidrina",
   "di(2-ethylhexyl) phthalate": "ftalato de di(2-etilhexilo)", "di(2-ethylhexyl) adipate": "adipato de di(2-etilhexilo)", "benzo(a)pyrene": "benzo(a)pireno",
   hexachlorobenzene: "hexaclorobenceno", hexachlorocyclopentadiene: "hexaclorociclopentadieno", pentachlorophenol: "pentaclorofenol", "total polychlorinated biphenyls (pcb)": "bifenilos policlorados totales (PCB)",
@@ -55,7 +66,7 @@ const ES: Record<string, string> = {
 };
 
 /** EPA's file calls total organic carbon "Carbon, total". */
-const EN: Record<string, string> = { "carbon, total": "Total organic carbon" };
+const EN: Record<string, string> = { "carbon, total": "Total organic carbon", "copper, free": "Copper", "heterotrophic bacteria (hpc or spc)": "Common water bacteria (heterotrophic plate count)" };
 
 /** Whether the name has a Spanish one. */
 export const hasSpanish = (name: string) => Object.prototype.hasOwnProperty.call(ES, name.trim().toLowerCase());

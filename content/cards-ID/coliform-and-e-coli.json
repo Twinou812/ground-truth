@@ -1,0 +1,127 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap, a damaged casing or a bad seal. Floods and well repairs are common times for this. Town water is tested and often treated, but germs can still get in when a pipe breaks or pressure drops. In EPA's records for the last five years, 33 Idaho water systems had an E. coli violation. Most are small, and most are marked fixed.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Idaho.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "The state says to test a home well every year for bacteria. A sample with coliform means germs may be getting in. Use bottled water until a new test is good.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. In Idaho the owner is the one who has to test.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there's a water notice? Ask which kind, because the wrong step can hurt you. Call your water system: the number is on your bill. No answer? Call the state's drinking water program: 208-373-0140. We found no statewide list of notices, and this app can't show live ones.",
+      "cost": "free",
+      "source": "https://www.deq.idaho.gov/water-quality/drinking-water/drinking-water-faqs/"
+    },
+    {
+      "step": "'Boil water'? Boil it hard for 1 minute, or 3 minutes above 6,500 feet. Use it to drink, cook, make ice, brush teeth and wash food, even with a filter. For a baby, ready-to-feed formula is best. If you have none, mix with bottled water, or boiled if that's all there is. Give small children a sponge bath.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "A 'do not drink' notice is different. Don't boil. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. Boiling makes nitrate, arsenic and uranium stronger, and it doesn't remove lead or algae toxins.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well, test for bacteria every year, and after a flood, a repair, or a change in color, taste or smell. Call the state's lab, 208-334-2235, for a clean bottle. Don't rinse it, keep the sample cold, and send it right away. Ask how fast it must arrive.",
+      "cost": "varies by lab",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "step": "Well test positive? Use bottled water until the well is disinfected and a new test is clean. If you have none, boil it for 1 minute (3 above 6,500 feet). Don't give a baby boiled well water unless a test shows nitrate, arsenic and uranium are low. Boiling makes all three stronger.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Then find how germs get in, like a cracked cap or a septic system close by. Have a well driller or pump contractor disinfect the well. The power must be off first, and no one should use the water until the bleach is flushed out, away from the septic tank. Test again before you drink it.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    },
+    {
+      "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. If electric parts were under water, call a professional. Use bottled water, and don't wash with the well water either, until a test is clean. Boiling or bleach won't take out fuel or farm chemicals.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State drinking water program (208-373-0140)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://www.deq.idaho.gov/water-quality/drinking-water/"
+    },
+    {
+      "name": "Idaho Bureau of Laboratories (208-334-2235)",
+      "why": "Ask which tests to order for a home well, the price, and how to send the sample.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "State health department, wells and pollution (800-445-8647)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "Your state environment (DEQ) regional office",
+      "why": "Report smoke, dust, a strong smell or a spill. Boise is 208-373-0550. The page has the others.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "name": "EPA's Northwest office (800-424-4372)",
+      "why": "It checks the water systems on tribal land. Call your water system first.",
+      "url": "https://www.epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one clean test doesn't mean the well stays clean. A standard E. coli test doesn't tell you whether the dangerous kinds of E. coli are there. Area data says nothing about your own well; only testing does. We found no public list of boil or do-not-drink notices in force for Idaho. If this app shows no notice, that does not mean there is none. When EPA's record says 'archived', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 33 systems counted from public/data/ID/water-systems.json, violations since Dec 26, 2021. The state's page says boil 1 minute; the 3 minutes above 6,500 feet is CDC's."
+}

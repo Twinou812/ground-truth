@@ -1,0 +1,106 @@
+{
+  "where_it_comes_from": "En California, la mayor parte del arsénico en el agua subterránea es natural. Sale de la roca y la tierra. Es un problema conocido en el Valle de San Joaquín, el desierto de Mojave y el Valle de Coachella. El Servicio Geológico de EE. UU. (USGS) analizó pozos de casas en estos lugares. Calcula que cerca del 27 por ciento del agua subterránea que usan las casas en el Valle de Coachella pasa del límite legal (37 pozos, 2020). En la parte del valle del condado de Kern es cerca del 14 por ciento (33 pozos, 2022), y cerca de Stockton, un 9 por ciento (46 áreas, 2019). En la zona del río Mojave, en 2018, también encontró arsénico por encima del límite.",
+  "most_at_risk": "Las personas que toman por muchos años agua sin tratar de un pozo privado, o de un sistema compartido muy pequeño, en zonas con mucho arsénico. Eso incluye los parques de casas móviles con su propio pozo, como en el este del Valle de Coachella. Hay algunas pruebas de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto. El agua de la ciudad se tiene que analizar. Aun así, el estado dice que 55 sistemas públicos de agua pasaron el límite de arsénico en 2025, así que revise las infracciones en su reporte.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante; 10 partes por mil millones, o 0.010 mg/L), obligatorio para los sistemas de agua pública desde 2006. La meta de salud (MCLG) es 0. Las infracciones de esta app siguen este límite.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de California (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "Igual al de la EPA, vigente en California desde noviembre de 2008.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Meta de salud de California",
+      "value": "0.004",
+      "unit": "ppb",
+      "note": "No es un límite legal, y nadie recibe una multa por no cumplirla. Es el nivel que los científicos del estado relacionan con un riesgo muy pequeño de cáncer. El límite legal es 2,500 veces más alto, en parte porque llegar a niveles más bajos es difícil y caro.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El límite público de 10 ppb es una referencia útil.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no la traguen.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Pasa de 10 ppb? Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta tratar el agua. Los bebés, los niños pequeños y las personas embarazadas deben cambiar hoy. Si pasa de 50 ppb, nadie debe tomarla ni cocinar con ella desde ahora. Si pasa de 500 ppb, tampoco se bañe ni limpie con ella, y llame a la oficina de salud ambiental de su condado.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "¿Vive en un parque de casas móviles o en un grupo de casas con su propio pozo? Pida al dueño el resultado más nuevo de arsénico. Si son de 5 a 14 casas, la oficina de salud ambiental de su condado supervisa el agua, así que pregunte también ahí.",
+      "cost": "gratis",
+      "source": "https://www.law.cornell.edu/regulations/california/22-CCR-64211"
+    },
+    {
+      "step": "¿Alquila una casa con un pozo que sirve hasta a cuatro casas? Donde un programa de pruebas gratis respaldado por el estado tiene lugar, el dueño debe usarlo y darle los resultados dentro de 10 días. No puede cobrarle ni subirle la renta por eso. Pregunte al 916-445-5615.",
+      "cost": "gratis",
+      "source": "https://oag.ca.gov/system/files/attachments/press-docs/AB%202454%20Enforcement%20Advisory%203-12-26%20final.pdf"
+    },
+    {
+      "step": "Pida una prueba gratis que incluya arsénico. En la zona de Modesto, Turlock, Merced, Madera, Stockton y el condado de Yolo, llame al 209-750-3867. En la Costa Central, llame al 1-844-613-5152. Diga la palabra arsénico, porque muchos programas gratis solo analizan el nitrato.",
+      "cost": "gratis",
+      "source": "https://valleywaterc.org/"
+    },
+    {
+      "step": "En cualquier otro lugar, pague una prueba de laboratorio si su pozo nunca la ha tenido. El estado calcula unos $50 a $70 para el arsénico. Los niveles pueden cambiar con las estaciones, así que si está cerca de 10, repita la prueba en otra época del año.",
+      "cost": "unos $50-$70",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "Para tratar una sola llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Si el suyo es más alto, siga con agua embotellada y pida ayuda. Los suavizadores y los filtros sencillos de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Valley Water Collaborative (209-750-3867)",
+      "why": "Pruebas de pozo gratis que incluyen arsénico, desde Merced y Madera hacia el norte hasta el condado de Yolo. Si su hogar es de bajos ingresos o está en una comunidad de bajos ingresos, pida ayuda también para el arsénico.",
+      "url": "https://valleywaterc.org/"
+    },
+    {
+      "name": "Self-Help Enterprises (pruebas de pozo 559-802-1285; agua embotellada 559-802-1284)",
+      "why": "Hogares de bajos ingresos con pozo en los condados de Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus y Tulare. Las pruebas son gratis si sus ingresos califican. Para el agua embotellada gratis necesita una prueba del último año. Deje un mensaje con su nombre y teléfono.",
+      "url": "https://communitywatercenter.org/sjv-safe-water-resources"
+    },
+    {
+      "name": "Pueblo Unido Community Development Corporation (760-777-7550)",
+      "why": "Este del Valle de Coachella: pregunte por filtros de agua para casas y parques de casas móviles con arsénico en el pozo.",
+      "url": "https://pucdc.org/"
+    },
+    {
+      "name": "Pruebas de pozo gratis en la Costa Central (1-844-613-5152)",
+      "why": "Pruebas gratis para pozos de casas en los condados de Monterey, Santa Cruz, San Benito, San Luis Obispo y Santa Barbara, y el sur del condado de Santa Clara.",
+      "url": "https://sites.google.com/view/ccgroundwater"
+    },
+    {
+      "name": "Junta Estatal del Agua (State Water Board), programa SAFER (916-445-5615)",
+      "why": "¿No tiene agua segura en casa hoy? Pida ayuda aquí. Quizá no contesten de noche ni en fin de semana. Pregunte también por pruebas de pozo gratis donde vive y qué pueden pedir los inquilinos. Los hogares tribales también pueden llamar.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Mapa de laboratorios acreditados por el estado",
+      "why": "Encuentre un laboratorio cerca de usted. Pida el arsénico por su nombre, pregunte el precio y si analiza agua de pozos de casas.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "El arsénico puede estar alto en un pozo y bajo en otro de la misma calle, porque depende de qué tan hondo es el pozo y de qué capa de roca saca el agua. Los números del USGS son cálculos para toda una zona a partir de pocos pozos, así que muestran riesgo, no cómo está su agua. El mapa del estado de zonas de riesgo es una razón para hacer la prueba, no una prueba. Solo una prueba de su propio pozo se lo puede decir. Los sistemas en tierras tribales responden a la EPA, no al estado, así que no están en la lista estatal de sistemas que fallan. En el Mojave no encontramos ninguna prueba de arsénico gratis para pozos de casas.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/arsenic.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

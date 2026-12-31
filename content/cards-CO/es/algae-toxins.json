@@ -1,0 +1,147 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxinas de algas verdeazuladas",
+  "category": "water",
+  "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+  "where_it_comes_from": "Las floraciones son más comunes en verano y otoño, pero no solo entonces. Pueden aparecer en agua quieta con sol, como lagos, embalses, estanques y curvas lentas de los ríos. El estado dice que estas algas son naturales en Colorado, y que el problema empieza cuando se multiplican rápido. Las toxinas pueden llegar al agua de la llave cuando un sistema toma agua de un lago o río con una floración. El nitrógeno y el fósforo de campos, estiércol y jardines las ayudan a crecer.",
+  "health": [
+    {
+      "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+      "certainty": "strong",
+      "who_studied": "Los CDC advierten sobre esto. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+      "certainty": "moderate",
+      "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+      "certainty": "strong",
+      "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo, y el ganado y otros animales que toman de un estanque o lago. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+  "limits": [
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: bebés y niños en edad preescolar",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Es un consejo para 10 días de tomar el agua. La EPA dice que las personas embarazadas, en diálisis o con enfermedad del hígado también pueden necesitar cuidado.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: todos los demás",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: bebés y niños en edad preescolar",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "La cilindrospermopsina es otra toxina que producen las algas verdeazuladas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: todos los demás",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿El agua parece pintura derramada, sopa de chícharos o pasto cortado, o tiene nata? No entre, y no deje entrar a niños, perros ni animales de granja. Busque letreros de aviso antes de que alguien entre. Sin letrero, igual puede haber una floración, porque el estado dice que solo se revisan algunas aguas.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "step": "¿Su perro o su hijo entró al agua? Lávelos de inmediato con agua limpia de la llave, y no deje que el perro se lama el pelo. Si un perro vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. La atención rápida puede salvarle la vida. Si una persona se siente mal, llame al médico o al centro de envenenamientos.",
+      "cost": "enjuagarlos es gratis; el veterinario varía",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Nunca hierva el agua para quitar estas toxinas. Hervirla no las quita, y puede romper las algas y soltar más. Los filtros para acampar y la mayoría de los filtros de casa tampoco las quitan.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "¿Su compañía de agua mandó un aviso de no tomar el agua por toxinas de algas? Lea a quién cubre. Esas personas, y las mascotas, deben usar agua embotellada para tomar, cocinar, preparar fórmula, cepillarse los dientes y llenar máquinas CPAP o nebulizadores. Ducharse, bañarse y lavar platos está bien, pero cuide que los niños pequeños no la traguen. ¿Está en diálisis? Llame a su clínica de inmediato.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Bombea el agua de su casa de un lago, estanque o río? Durante una floración, use agua embotellada para tomar, cocinar, preparar fórmula y cepillarse los dientes, aunque tenga filtro. Agregar cloro puede soltar más toxina. Pregunte a la línea de salud del estado qué hacer después: 303-692-2606. Luego enjuague las tuberías y cambie los filtros antes de usar el agua.",
+      "cost": "lo que cueste el agua embotellada; las pruebas varían",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "¿Su ganado u otros animales toman de un estanque o lago con una floración? Muévalos a agua limpia, y cerque la floración si puede. Estas toxinas pueden matar a mascotas y ganado. Llame al veterinario si un animal estuvo expuesto. ¿Va a pescar? Enjuague el pescado con agua limpia y coma solo el filete.",
+      "cost": "varía",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "step": "¿Vio una floración? Avise a quien maneja el lago o el parque, para que ponga un letrero. Para preguntas de salud, llame a la línea del estado, 303-692-2606, o escriba a cdphe_toxcall@state.co.us.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de salud del estado, ToxCall (303-692-2606)",
+      "why": "Pregunte sobre las algas tóxicas y su salud.",
+      "url": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "name": "Control de envenenamientos, Poison Control (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://poisonhelp.hrsa.gov/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (centro de envenenamiento de animales; 1-888-426-4435)",
+      "why": "Ayuda para una mascota enferma si no puede comunicarse con un veterinario. Cobran una tarifa.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Programa estatal de agua potable (303-692-3556)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://cdphe.colorado.gov/dwinfo"
+    }
+  ],
+  "honest_limits": "Esta aplicación no muestra los avisos de hoy, y las floraciones pueden cambiar en un día. El estado publica floraciones recientes de solo algunos lagos. Así que un lago que no está ahí puede tener una. Un aviso para un lago trata de nadar y de los animales, no del agua de la llave. No buscamos pruebas de toxinas en el agua tratada de Colorado, así que pregunte a su sistema de agua si usa un lago o río y si hace pruebas.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "Nitrate gets into groundwater mostly from farm fertilizer, septic systems and animal waste. Shallow wells, and wells near fields, feedlots or septic tanks, are more likely to have it. In the public records we use, about 200 of 4,333 Montana wells had a test over 10 mg/L, about 1 in 22. We counted that ourselves, and many of the tests are old. In EPA's records for the last five years, nine water systems went over the limit: Worden-Ballantine, King Ranch Colony, Turner Colony, Duck Creek, Crystal Springs, Arrow Creek, Granite Park, Swan Ridge and Still River Estates.",
+  "most_at_risk": "Babies under 6 months who drink formula made with well water, and pregnant people. Families on shallow wells in farm country or near septic systems are more likely to have high nitrate. If you get a water bill, your water company has to test for nitrate.",
+  "what_you_can_do": [
+    {
+      "step": "Is your well, or your water system, over 10 mg/L? Use bottled water for drinking, cooking and baby formula today. Never tested? Use bottled water for a baby until you know. If a baby's skin or lips look bluish, get medical help right away. Call 911 if the baby has trouble breathing or won't wake up.",
+      "cost": "cost of bottled water",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Never boil water to get rid of nitrate. Boiling makes it stronger. No one should drink or cook with water over 10 mg/L, or use it for baby formula. If your lab says 'as nitrate', the line is 45 instead of 10. Bathing is fine, for babies too, California's water agency says. Just don't let anyone swallow the water.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/nitrate/fact_sheet_nitrate_may2014_update.pdf"
+    },
+    {
+      "step": "On a well, test for nitrate and bacteria every year, the state says. Test before a baby comes home, and again after a flood or work on the well. The state lab's basic screen covers both, and cost $55 on its July 2025 form: 1-800-821-7284. Renting? Ask the owner for the last test, or order your own.",
+      "cost": "$55 at the state lab (July 2025 price)",
+      "source": "https://deq.mt.gov/Water/resources"
+    },
+    {
+      "step": "A good nitrate result says nothing about arsenic or uranium. Both are natural in some Montana rock. Ask the lab for them by name.",
+      "cost": "$135 at the state lab (July 2025 price)",
+      "source": "https://dphhs.mt.gov/assets/publichealth/Epidemiology/MEHEA/MEHEAWellWaterFactsheet.pdf"
+    },
+    {
+      "step": "On town water, ask for the newest nitrate number, or look up your system in the state's water report tool. Look for nitrate and compare it with 10.",
+      "cost": "free",
+      "source": "https://svc.mt.gov/deq/pwsreport"
+    },
+    {
+      "step": "To treat the water, get a reverse osmosis system certified for nitrate. NSF lists no pitcher or simple carbon filter for nitrate. Test the treated water before anyone drinks it. For a baby under 6 months, bottled water is still the careful choice.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Montana Environmental Laboratory (1-800-821-7284)",
+      "why": "Ask which tests to order for a home well, the price, and how to send the sample.",
+      "url": "https://dphhs.mt.gov/assets/publichealth/Lab/EnvironmentalLabtesting/PrivateWellScreenBlueSheet1.pdf"
+    },
+    {
+      "name": "Montana State University, Well Educated program (406-994-7381)",
+      "why": "Ask which county offices have well test kits, and what a result means.",
+      "url": "https://waterquality.montana.edu/well-ed/index.html"
+    },
+    {
+      "name": "State drinking water program (406-444-4400)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://deq.mt.gov/water/Programs/dw"
+    },
+    {
+      "name": "EPA's office for Montana (1-800-227-8917)",
+      "why": "It checks the water systems on tribal land. Call your water system first.",
+      "url": "https://www.epa.gov/region8-waterops"
+    }
+  ],
+  "honest_limits": "Nitrate can change with seasons, rain and nearby farming, so one test is a snapshot. Area data can't tell you your own well's level. The wells we counted weren't picked at random, and many aren't home wells. A system named here had a violation at some time in the last five years. That doesn't say what its water is like today. When EPA's record says 'archived', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Well count: 198 of 4,333 from wells-grid.json. Yearly test: DEQ's water resources page."
+}

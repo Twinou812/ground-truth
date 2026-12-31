@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Oregón tiene muchos centros de datos para su tamaño. Los atrajeron la electricidad barata, el terreno y las rebajas del impuesto a la propiedad. Un estudio de julio de 2026 contó 111 funcionando: 70 en el este de Oregón, sobre todo en los condados de Morrow, Umatilla y Crook, y 41 en el oeste, sobre todo alrededor de Hillsboro. Contó 32 más planeados. Usaron cerca del 23% de la electricidad que se vendió en Oregón en 2025. En el otoño de 2026, la gobernación le ordenó al estado parar el trabajo en los permisos de aire y agua para centros de datos nuevos o más grandes hasta julio de 2027. La ciudad de Umatilla y el condado de Umatilla le pidieron a una corte que termine esa pausa, por el dinero que perderían. El caso seguía abierto en diciembre.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. Un informe de noviembre de 2026 para la gobernación dice que el estado lleva la cuenta de 2,482 motores diésel de respaldo en los centros de datos de Oregón. El jefe de calidad del aire del estado dice que la contaminación sería 'increíblemente alta' si muchos funcionaran al mismo tiempo en un apagón. Amazon dice que sus motores funcionan unas 12 horas al año, casi todas para pruebas, y que su cooperativa de luz local nunca ha perdido la luz en toda su zona a la vez en 89 años. Unas dos semanas después, eso le pasó a una cooperativa vecina, por cerca de una hora, a causa de un incendio forestal. No se encontró ningún estudio de salud de personas que viven cerca de centros de datos en Oregón.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.oregon.gov/energy/data-and-reports/Documents/2026-DCAC-Report-to-the-Governor.pdf",
+        "https://opb.org/article/2026/07/22/data-center-eastern-oregon-air-quality-umatilla-basin"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: el informe de noviembre de 2026 para la gobernación pide que se mida el ruido cerca de las casas. No encontramos un conteo público de pruebas de ruido en los centros de datos de Oregón, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.oregon.gov/energy/data-and-reports/Documents/2026-DCAC-Report-to-the-Governor.pdf"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan en total los centros de datos de Oregón, porque los números están incompletos o son privados. En algunos pueblos es una parte grande del agua de la ciudad.",
+      "certainty": "unknown",
+      "who_studied": "En The Dalles, los números de la ciudad que publicó Oregon Public Broadcasting (OPB, la radio y televisión pública) muestran que el uso de Google subió de 104 millones de galones en 2012 a unos 434 millones en 2024, más o menos un tercio del agua de la ciudad. El alcalde dijo que el reportaje de OPB tenía errores, y un director jubilado de obras públicas dijo que era muy engañoso ('egregiously misleading'). OPB corrigió un número sobre las tarifas del agua y un detalle sobre los derechos de agua. Mantiene su reportaje. El informe de noviembre de 2026 para la gobernación da un número más bajo para 2024: 361 millones de galones. No dice por qué. Ese informe también dice que el crecimiento de los centros de datos en Oregón y Washington usaría menos del 0.2% del agua que se usa en Oregón.",
+      "sources": [
+        "https://opb.org/article/2026/01/23/the-dalles-mayor-data-center-google",
+        "https://www.oregon.gov/energy/data-and-reports/Documents/2026-DCAC-Report-to-the-Governor.pdf"
+      ]
+    },
+    {
+      "statement": "En los condados de Morrow y Umatilla, muchos pozos tienen demasiado nitrato, que es peligroso para los bebés. Personas de ahí dicen en una corte que los centros de datos lo empeoraron. Ninguna corte ha decidido eso, y Amazon lo niega.",
+      "certainty": "contested",
+      "who_studied": "Es una acusación en una demanda, no un estudio de salud. Los demandantes dicen que Amazon usó aguas residuales del puerto, que ya tenían nitrato, para enfriar sus computadoras. Dicen que parte del agua se evaporó, que el nitrato en el resto quedó más concentrado, y que después se echó en campos de cultivo. En marzo de 2026 Amazon aceptó pagar $20.5 millones y no admitió haber hecho nada malo. Un juez va a revisar si el acuerdo es justo el 12 de enero de 2027. El estado dice que el nitrato viene de fertilizantes, estiércol, fosas sépticas y aguas residuales, y no dice cuánto viene de cada uno.",
+      "sources": [
+        "https://www.opb.org/article/2026/03/31/amazon-fine-northeast-oregon-boardman-nitrate-pollution-well/",
+        "https://easternoregonwatersettlement.com/PearsonvAmazonDataServices"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. En Oregón, una ley de 2025 llamada POWER Act pone a los centros de datos de más de 20 megavatios en su propio grupo de precios, para que los demás clientes no paguen sus costos. El estado aprobó en 2026 los nuevos precios de Portland General Electric bajo esa ley, y dice que bajan las tarifas de los hogares 1.3% en promedio. Los de Pacific Power no estaban listos cuando el estado escribió su informe. La ley no cubre a las compañías de luz que son de una ciudad, de un distrito o de una cooperativa.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.oregon.gov/puc/forms/Forms%20and%20Reports/2026%20POWER%20Act%20Legislative%20Report.pdf"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Los centros de datos tienen pocos trabajadores para su tamaño. Pagan mucho dinero a algunos condados pequeños, y también reciben grandes rebajas de impuestos.",
+      "certainty": "contested",
+      "who_studied": "El estudio de julio de 2026 de ECOnorthwest y la University of Virginia, pagado por una fundación, contó unas 2,630 personas que trabajan en los sitios. Un informe para la gobernación dice 7,623 empleos, y parece contar más tipos de trabajo. El estudio dice que los centros de datos pagaron unos $60 millones de impuesto a la propiedad en 2025, y que las rebajas les ahorraron, según sus cálculos, de $230 millones a $450 millones. En el condado de Morrow pagan cerca del 32% de todo el impuesto a la propiedad. El estudio dice que sus números son preliminares.",
+      "sources": [
+        "https://www.oregon.gov/energy/get-involved/Documents/2026-07-31-ECONW-Understanding-Data-Center-Industry.pdf",
+        "https://www.opb.org/article/2026/09/17/oregon-data-centers-consume-quarter-state-power-report/",
+        "https://www.oregon.gov/energy/data-and-reports/Documents/2026-DCAC-Report-to-the-Governor.pdf"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Tamaño que pone a un centro de datos en su propio grupo de precios de electricidad (POWER Act, 2025)",
+      "value": "20",
+      "unit": "megawatts or more",
+      "note": "Solo para Portland General Electric, Pacific Power e Idaho Power. No cubre a las compañías de luz de ciudades, distritos ni cooperativas.",
+      "source": "https://www.oregon.gov/puc/forms/Forms%20and%20Reports/2026%20POWER%20Act%20Legislative%20Report.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Su casa usa un pozo privado en el norte del condado de Morrow o el noroeste del condado de Umatilla? En la zona que el estado llama Lower Umatilla Basin (cuenca baja del Umatilla), la prueba de nitrato de cada año es gratis. Si la prueba da 10 o más, puede recibir agua gratis, y quizás un filtro gratis. Llame al 541-952-9254. No use agua con mucho nitrato para la fórmula del bebé, y no la hierva. Hervirla concentra más el nitrato.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "step": "¿Es dueño, renta o vive en esa misma zona? Entonces es parte del acuerdo con Amazon. Llame a la oficina del acuerdo al 1-877-317-7870. Más adelante, un formulario de reclamo puede pagar por hacer más profundos algunos pozos privados o cambiarlos. En diciembre de 2026 todavía no había formulario ni fecha límite, así que pida que le avisen cuando haya. Un juez todavía tiene que aprobar el acuerdo. El último día para salirse fue el 8 de septiembre de 2026.",
+      "cost": "gratis",
+      "source": "https://easternoregonwatersettlement.com/PearsonvAmazonDataServices"
+    },
+    {
+      "step": "Pida por escrito a su ciudad, condado o compañía de agua cuánta agua usa un centro de datos y qué acuerdos de impuestos tiene. Cualquier persona puede pedirlo. En la mayoría de los casos tienen 5 días hábiles para decir que recibieron su petición, y luego 10 más para responder o decirle cuándo lo harán. Le pueden cobrar por el trabajo. Si pasa de $25, deben avisarle antes y esperar a que usted diga que sí. Puede pedir que le bajen el cobro porque ayuda al público.",
+      "cost": "pedirlo es gratis; las copias y el tiempo del personal pueden costar",
+      "source": "https://oregon.public.law/statutes/ors_192.324"
+    },
+    {
+      "step": "Regístrese para recibir los avisos públicos de la agencia ambiental del estado. Le dicen cuándo puede dar su opinión sobre un permiso de aire o de agua. Para verlos todos, vaya a ordeq.org/YDOpublicnotices y marque 'Public Notices Only' (solo avisos públicos).",
+      "cost": "gratis",
+      "source": "https://oregon.gov/deq/Get-Involved/Pages/Public-Notices.aspx"
+    },
+    {
+      "step": "¿Le molestan el humo, los olores o el agua sucia? Lleve un registro con la fecha, la hora y lo que vio. Deje un mensaje al 1-888-997-7888. Lo puede hacer en español. Para el ruido, el estado dejó de recibir quejas en 1991. Llame a la policía de su ciudad, al sheriff del condado o a la oficina de códigos, por la línea que no es de emergencia.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/deq/Residential/Pages/noise.aspx"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? Si su compañía es Portland General Electric, Pacific Power o Idaho Power, llame a la comisión de servicios públicos del estado al 503-378-6600 o al 800-522-2404 y pregunte cuánto pagan los centros de datos. Si su luz viene de una ciudad, de un distrito o de una cooperativa, el estado no fija sus precios. Vaya a la reunión de su junta directiva y pregunte ahí.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/puc/utilities/Pages/Energy-Who-We-Regulate.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina del acuerdo de la demanda por el agua del este de Oregón (1-877-317-7870)",
+      "why": "Preguntas sobre el acuerdo con Amazon y el formulario de reclamo para los pozos. No sabemos si atienden en español.",
+      "url": "https://easternoregonwatersettlement.com/PearsonvAmazonDataServices"
+    },
+    {
+      "name": "Oregon Domestic Well Safety Program: programa del estado para pozos de casas (541-952-9254)",
+      "why": "Pruebas de nitrato y agua gratis en la cuenca baja del Umatilla (Lower Umatilla Basin).",
+      "url": "https://www.oregon.gov/oha/ERD/Pages/Lower-Umatilla-well-users-urgers-to-re-test-drinking-water-this-summer-07.16.2026.aspx"
+    },
+    {
+      "name": "Oregon Public Utility Commission, PUC: comisión de servicios públicos (503-378-6600 u 800-522-2404)",
+      "why": "Facturas y precios de las compañías de luz privadas grandes.",
+      "url": "https://www.oregon.gov/puc/utilities/Pages/Energy-Who-We-Regulate.aspx"
+    },
+    {
+      "name": "Oregon Department of Environmental Quality, DEQ: agencia ambiental del estado, quejas (1-888-997-7888)",
+      "why": "Humo, olores, derrames en el agua. También da los permisos de aire y de agua.",
+      "url": "https://www.oregon.gov/deq/Get-Involved/Pages/File-Pollution-Complaint.aspx"
+    },
+    {
+      "name": "Su concejo municipal y los comisionados de su condado",
+      "why": "Aquí se deciden los acuerdos de terreno, agua e impuestos. También las reglas sobre el ruido.",
+      "url": "https://www.oregon.gov/deq/Residential/Pages/noise.aspx"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de Oregón no es público. El informe para la gobernación dice que las compañías muchas veces usan otros nombres, y hacen que los funcionarios firmen papeles que les impiden hablar de un plan. Informes distintos dan cuentas distintas de lo mismo, y mostramos las dos cuando podemos. Las noticias pueden cambiar rápido, así que fíjese en la fecha de esta tarjeta. Las promesas de las compañías, las acusaciones en una corte y los informes pagados por un solo lado no son mediciones. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta se escribió con ayuda de Claude, una inteligencia artificial de la empresa Anthropic. Anthropic le compra mucha capacidad de cómputo a Amazon, que también ha invertido dinero en Anthropic, y también le compra a Google. Esta tarjeta nombra a Amazon y a Google. No encontramos ninguna fuente que diga si Anthropic usa sus centros de datos de Oregón. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Oregon English card (cards-OR/data-centers.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

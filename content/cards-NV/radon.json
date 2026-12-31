@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The University of Nevada, Reno has counted 24,271 radon tests in Nevada homes from 1989 to 2026. About 1 in 4 (26.0%) were at or above 4, the level where EPA says to fix a home. The average was 3.61. It changes a lot by county. High tests made up about 59% in Pershing County, 41% in Douglas and Mineral counties, 40% in Carson City, 36% in Elko, 27% in Lyon, 22% in Washoe and 11% in Clark. A county with few high tests still has homes that are high.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Test your home. The university's radon program sells a short test for $15 at its Extension offices. It comes with a postage-paid envelope to mail it in. Ask if the lab fee is in the price. In 2025 and 2026 the tests were free in January and February, while they lasted. We didn't see the 2027 offer posted yet, so call 775-336-0252 and ask before you pay.",
+      "cost": "$15; free some winters",
+      "source": "https://extension.unr.edu/publication.aspx?PubID=2619"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away. If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Between 2 and 4? EPA says no level is known to be safe, and to think about fixing the home. Test again in another season to see if it goes up.",
+      "cost": "about $15",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. Ask them to check that gas, oil or wood heaters still vent outside. Ask the radon program how to find someone certified: 775-336-0252. Get more than one price, and test again after. Don't count on only opening windows or sealing cracks.",
+      "cost": "varies",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-Mitigation.aspx"
+    },
+    {
+      "step": "Renting or buying? Ask for any past radon test, in writing. Renters can test their own home and show the landlord. We didn't read any Nevada law that makes a landlord fix radon.",
+      "cost": "free to ask",
+      "source": "https://extension.unr.edu/publication.aspx?PubID=2619"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669). In Spanish, call 1-855-335-3569.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Radon Education Program, University of Nevada, Reno Extension (775-336-0252)",
+      "why": "Test kits, free kit dates, what your result means, and who fixes homes.",
+      "url": "https://extension.unr.edu/publication.aspx?PubID=2619"
+    },
+    {
+      "name": "Test results by county and ZIP code",
+      "why": "See how many homes near you were tested and how many were high. A few tests can't tell you much.",
+      "url": "https://extension.unr.edu/radon/pub.aspx?PubID=6652"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999. We don't know if they answer in Spanish.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. The counts come from tests that people chose to do, so they are not a fair sample. A home can be in there twice, and some counties have few tests: Mineral has 106, and Esmeralda has 3. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. This card is about radon in the air. It can also be in well water, and we didn't find Nevada results for that.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. RADON, complete card (pattern: Oregon; health, limits, most_at_risk word for word from its second-read card, not reopened). COUNTS: statewide table, https://extension.unr.edu/radon/pub.aspx?PubID=6652 , read by the source helper: 24,271 valid tests, 6,303 at 4 or more, 26.0%, average 3.61; county rows add up. Douglas 40.7, Mineral 40.6 (106 tests), Carson City 39.8, Elko 36.3, Lyon 27.1, Washoe 21.9, Clark 11.1. Pershing 58.5 (205 tests). The county pages give slightly other totals (Clark 10.74%, Washoe 23.8% as printed). KITS: 'Each kit is $15', 2 to 4 days, prepaid envelope (kit page, reopened today, undated). That the lab fee is inside the $15 is our reading of 'device, instructions, information form, and a pre-paid return envelope': CALL 775-336-0252 to confirm, and ask for the 2027 free dates. FREE: January 2026 notice, 'from now through Feb. 28, while supplies last', https://www.unr.edu/nevada-today/news/2026/radon-action-month . The hotline 888-RADON10 was not read, so not printed. FIXING: general text from Oregon's page (its link). Nevada's rules for radon contractors were not read. NEVADA LAW on radon in sales or rentals was not looked up beyond this. Testing again in another season is ours. Radon in well water: a 2012 state-hosted sheet names it as a Nevada well problem, no numbers. SECOND READER, Dec 27, 2026: Kit page read again: $15, 2 to 4 days, prepaid envelope; nothing about the lab fee, so the card no longer says it is included. 'pCi/L or more' stays in English in the Spanish file on purpose: the app translates that unit. December 26, 2026, late: heaters that still vent outside added to the fix step. EPA's Consumer's Guide to Radon Reduction (2016), page 8, says a contractor may be concerned about 'backdrafting of combustion appliances' and may suggest a check."
+}

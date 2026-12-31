@@ -1,0 +1,107 @@
+{
+  "where_it_comes_from": "Facilities in certain industries (like chemical plants, refineries, power plants and metal plants) with 10 or more full-time workers must report if they use more than set amounts of a listed chemical. The numbers are mostly the companies' own yearly estimates. In California, oil and gas wells matter too, and most don't report to TRI. The state's list showed 53,547 active wells on December 26, 2026. Tens of thousands more sit idle, and 147,750 are plugged. 'Active' doesn't mean a well is pumping today. In August 2026, the state counted 3,254 deserted wells, with no owner taking care of them. A 2022 law sets a 3,200-foot zone (about 0.6 mile) around homes, schools, parks and clinics. The state can't approve most new wells there. Old wells in the zone can keep running, but must have leak alarms by 2030 or stop. The federal government is suing to end the law; on November 25, 2026, a court refused to pause it. The city of Los Angeles banned new wells in October 2026 and will close old ones over 20 years. Some plants use ethylene oxide, a gas that cleans medical tools. Breathing it for years raises the risk of some cancers. The South Coast air district lists three such plants it is looking into, in Vernon, Ontario and Carson. That doesn't mean a rule was broken. See aqmd.gov/home/eto.",
+  "health": [
+    {
+      "statement": "A big release number does not by itself mean you are breathing or drinking that chemical. Whether people are harmed depends on how toxic it is, where it goes after release, and how much reaches people.",
+      "certainty": "strong",
+      "who_studied": "EPA's own guidance on how to read TRI data.",
+      "sources": [
+        "https://epa.gov/toxics-release-inventory-tri-program/tri-and-estimating-potential-risk",
+        "https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf"
+      ]
+    },
+    {
+      "statement": "Living within about 3 miles (5 km) of a refinery or chemical plant may raise the risk of leukemia. For rarer blood cancers, we don't know.",
+      "certainty": "low",
+      "who_studied": "A 2020 review that pooled 16 studies covering about 187,000 people living near petrochemical plants in several countries. It found about 30% higher leukemia risk than in areas without such plants. These studies compare places, not each person's actual exposure.",
+      "sources": [
+        "PMID:32430062"
+      ]
+    },
+    {
+      "statement": "Living near polluted industrial sites may be linked to low birth weight and birth defects, but the studies have gaps and can't prove cause.",
+      "certainty": "low",
+      "who_studied": "A 2017 review of 41 studies in wealthy countries of people living near industrial plants, landfills and hazardous waste sites. It found no clear rise in infant deaths.",
+      "sources": [
+        "PMID:28558782"
+      ]
+    },
+    {
+      "statement": "Living very close to working oil and gas wells during pregnancy may raise the chance of a baby born small or early. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of 2.9 million California births from 2006 to 2015 found about 40% higher odds of low birth weight in the countryside near the busiest wells, but almost no difference in cities. A San Joaquin Valley study of 27,913 early births found 8% to 14% higher odds of a very early birth near many wells. A 2026 study of birth defects found some links, but its authors said they may be due to chance.",
+      "sources": [
+        "PMID:32490702",
+        "PMID:32832838",
+        "PMID:41540200"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is a well leaking, or is there a fire, an explosion or a strong chemical or gas smell? Get away first, then call 911. The state says to do that for any oil or gas well that is leaking or dangerous. Don't smoke, light anything or start a car next to it. If officials say to stay inside, go in and shut the windows and doors.",
+      "cost": "free",
+      "source": "https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx"
+    },
+    {
+      "step": "For a smell, smoke or dust that isn't an emergency, write down the date, time, wind direction and what you notice. Then call your local air district while it is still happening, so an inspector can find it. Los Angeles area: 1-800-288-7664. Bay Area: 1-800-334-6367. San Joaquin Valley: see the numbers below. Ask for a complaint number.",
+      "cost": "free",
+      "source": "https://www.aqmd.gov/Complaints"
+    },
+    {
+      "step": "Live near a refinery? State law makes big refineries measure the air at their fence and post it online. The state's page has the links, from Richmond and Martinez to Torrance, Wilmington and Bakersfield. The companies run most of these sites themselves. Two plants have stopped refining: Phillips 66 in Los Angeles in late 2025, and Valero in Benicia in early 2026. Their readings may stop.",
+      "cost": "free",
+      "source": "https://ww2.arb.ca.gov/our-work/programs/incident-air-monitoring/refinery-air-monitoring/refinery-real-time-community-and"
+    },
+    {
+      "step": "Got a letter that a company plans to drill within 3,200 feet of your home? Owners and renters can ask for a test of their well, pond or stream, before and after. The company pays. You have only 20 days from the notice. Ask in writing the same day, with proof of delivery, like certified mail. Then let them in: without access, they don't have to test.",
+      "cost": "free",
+      "source": "https://california.public.law/codes/public_resources_code_section_3284"
+    },
+    {
+      "step": "See if a well is near you on the state's map of 3,200-foot zones: maps.conservation.ca.gov/calgem/HPZ. The state is still checking some places on it. A dot is a well, not a leak. Buying a home or digging a foundation? Ask the state's oil and gas office about old plugged wells on the land.",
+      "cost": "free",
+      "source": "https://conservation.ca.gov/calgem/Documents/Basics%20to%20Using%20the%20HPZ%20Public%20App.pdf"
+    },
+    {
+      "step": "Look up a nearby facility in EPA's ECHO by city, zip code or name. Its Detailed Facility Report shows inspections, violations, enforcement actions, permits and TRI releases for the last 5 to 10 years.",
+      "cost": "free",
+      "source": "https://echo.epa.gov/node/44"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Coast Air Quality Management District (1-800-288-7664, 1-800-CUT-SMOG)",
+      "why": "Smells, smoke and dust in Orange County and most of Los Angeles, Riverside and San Bernardino counties.",
+      "url": "https://www.aqmd.gov/Complaints"
+    },
+    {
+      "name": "Bay Area Air District, 24 hours (1-800-334-6367, 1-800-334-ODOR)",
+      "why": "Smells, smoke and dust, refineries included. Interpreters in over 150 languages.",
+      "url": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "name": "San Joaquin Valley Air Pollution Control District, 24 hours",
+      "why": "San Joaquin, Stanislaus and Merced: 800-281-7003. Madera, Fresno and Kings: 800-870-1037. Tulare and the valley part of Kern: 800-926-5550. Interpreters are available.",
+      "url": "https://valleyair.org/complaints"
+    },
+    {
+      "name": "Somewhere else, or not sure? California Air Resources Board (1-800-952-5588)",
+      "why": "It can point you to your local air district. San Diego County: 858-586-2650. Imperial County: 442-265-1800. Sacramento County: 279-207-1122.",
+      "url": "https://ww2.arb.ca.gov/california-air-districts"
+    },
+    {
+      "name": "California's oil and gas office, CalGEM",
+      "why": "Questions or worries about a well that isn't an emergency. Long Beach: 562-637-4400. Bakersfield: 661-322-4031. Ventura and Orcutt: 805-937-7246. Sacramento: 916-322-1110. Email: CommunityConcern@conservation.ca.gov.",
+      "url": "https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "See a facility's inspections, violations and enforcement record.",
+      "url": "https://echo.epa.gov/"
+    }
+  ],
+  "honest_limits": "TRI numbers are yearly estimates the companies report themselves. They don't show when releases happened, they aren't air or water measurements, and they don't tell you what reached your home. Many releases are allowed under permits. Distance alone doesn't mean harm. TRI also leaves out small businesses, traffic and many chemicals, so a place with no TRI facilities can still have pollution. The state's well list has limits too. Some old wells were never written down or are in the wrong place. The state can skip the water test before drilling in an emergency, or where the water isn't fit for use. No list shows which wells leak. Leak plans under the new law aren't due until July 1, 2028. A refinery's fence readings are made by the company. They show the air at the fence, not at your door.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California overlay written 2026-12-26; pages read that day through a tool that summarizes, often from stored copies. Limits and most_at_risk unchanged (no Texas text). HEALTH: the three base statements are repeated word for word, and ONE is added on oil and gas wells; if the base card changes, change it here too. NOBODY HAS CALLED ANY NUMBER. 1) WELL COUNTS: the state's CalGEM well layer, read live by the notes' author on December 26, 2026: Active 53,547, Plugged 147,750, all kinds 242,688. IDLE: three state counts disagree (29,660 on the layer, about 32,000 and 'over 37,000' on two pages), so no idle number is printed. Active includes gas storage, injection and water wells. Deserted: 3,254, August 2026 update, https://www.conservation.ca.gov/calgem/Pages/State-Abandonments.aspx ; 'deserted' is a formal finding, for example when an operator stops paying fees or answering. That most oil wells don't report to TRI is general knowledge (oil and gas production isn't a listed industry): HUMAN CHECK with EPA. 2) THE 3,200-FOOT LAW (SB 1137): https://www.conservation.ca.gov/calgem/Pages/SB1137-FAQ.aspx : permits can still be given to plug a well, by court order, or for a health or safety threat; leak systems 'by 2030 or cease operations'. Leak plans due July 1, 2028: read by the notes' author. Court: Earthjustice, a party on one side, November 25, 2026, https://earthjustice.org/press/2026/california-oil-gas-health-protection-law-survives-second-trump-administration-attack ('will remain in effect while the lawsuit proceeds'; first request denied in March). RECHECK THE WEEK OF LAUNCH. 3) WATER TEST RIGHT: Public Resources Code 3284, read on a public copy: notice in writing at least 30 days before drilling, to owners and tenants within 3,200 feet of the wellhead; request within '20 days from the date notice is provided'; 'costs ... shall be borne by the operator'; no drilling until a baseline sample is taken. Baseline and follow-up samples of wells and surface water: https://www.waterboards.ca.gov/oil-gas/health-protection-zones/propertyowners-tenants.html (questions: DWQ-HPZoneSampling@waterboards.ca.gov). Left off for length: the state can waive it in a danger to life or health; it can be refused if the water isn't usable; it also covers rework that drills out of the old hole. If the owner or tenant gives no access, the company has done its part. 4) LOS ANGELES CITY: council vote October 28, 2026; signed by the mayor and published October 30, 2026, https://justthenews.com/nation/states/center-square/los-angeles-mayor-signs-ban-oil-and-gas-drilling/ (20 years; exceptions for safety work). It does not cover county areas or other cities. A 2022 ban was thrown out in court. RECHECK. 5) REFINERIES: the state's page (no date, doesn't mention closures). Phillips 66 Los Angeles 'did shut' in the fourth quarter of 2025: state Senate committee paper, https://senv.senate.ca.gov/media/740 . Valero Benicia: units idled, February 25, 2026, https://news.bloomberglaw.com/environment-and-energy/valero-california-refinery-idles-all-units-ahead-of-closure . The company sites opened as blank pages in our tool. PLACE LINKS for the app: Richmond (Chevron) https://www.richmondairmonitoring.org/ ; Rodeo (Phillips 66) https://www.rodeofencelinemonitoring.com/ ; Benicia (Valero) https://www.beniciarefineryairmonitors.org/measurements.html ; Martinez (Martinez Refinery) https://www.fenceline.org/martinez/ and (Marathon) https://marathonmartinez.com/ ; El Segundo (Chevron) https://elsegundo1180.com/ ; Torrance https://torc.data.spectrumenvsoln.com/ ; Carson and Wilmington (Marathon) https://marathonlosangelesrefineryfencelinemonitoring.com/ and (Phillips 66) https://www.p66losangeles1180.com/ ; Wilmington (Valero) https://wilmingtonrefinerymonitoring.org/ ; Bakersfield (Kern Oil) https://kern4460.com/ ; and the air district's own monitors near the Los Angeles refineries, live and with a Subscribe link, https://xappprod.aqmd.gov/Rule1180CommunityAirMonitoring/ . HUMAN CHECK: click each. 6) ETHYLENE OXIDE: https://www.aqmd.gov/home/eto , 'Ongoing Investigations', no date on the statuses. Being looked into is not a finding that a company broke a rule. OWNER'S CHOICE whether to name the companies. 7) WHO TO CALL FOR A WELL: 'call 911' for a leaking or hazardous well: https://www.conservation.ca.gov/calgem/Pages/calgem_contacts.aspx . Which counties each office serves is only a picture there: HUMAN CHECK. 'Don't smoke, light anything or start a car' is ours, common gas safety. The state spill line (Cal OES, 1-800-852-7550) is written for the company that spills, so it is not on the card. 8) ZONE MAP: address from the notes' author; the guide says verified and potential zones are shown. 9) ADDED HEALTH STATEMENT: PMID 32490702 (2,918,089 births; rural, over 100 barrels a day: low birth weight 1.40, 1.14 to 1.71; early birth 1.03, no clear link; cities near null), 32832838 (27,913 early births; 1.08 to 1.14 for births at 31 weeks or before; seen in Black and Hispanic women and those with 12 years of school or less), 41540200 ('may be spurious'). Also read: 34909552 (fracked wells, mixed). 'Low' is our judgment. 10) ECHO step and contact are from the base card; the TRI program contact was dropped to keep six. Air district phones: see the notes in fine-particles-pm25.json. SECOND READER, Dec 26 (step numbers above may be off): sterilizer companies' names removed; towns kept, with the air district's page. Public Resources Code 3284 read again: 20 days from the notice, request 'in writing, with a record of delivery', owner makes room for sampling within 10 days, no access means no breach, follow-up 30 to 60 days after drilling. Shelter line is ours. Three PubMed abstracts read again; numbers fit. See CHECK-CA-CARDS-3.md."
+}

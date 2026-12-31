@@ -1,0 +1,127 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota, un tubo dañado o un mal sello. Las inundaciones y las reparaciones del pozo son momentos comunes para esto. El agua del pueblo se analiza y muchas veces se trata, pero pueden entrar gérmenes cuando se rompe un tubo o baja la presión. En los registros de la EPA de los últimos cinco años, 33 sistemas de agua de Idaho tuvieron una infracción por E. coli. Casi todos son pequeños, y casi todas están marcadas como resueltas.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Idaho.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "El estado dice que se analicen las bacterias de un pozo cada año. Una muestra con coliformes quiere decir que pueden estar entrando gérmenes. Use agua embotellada hasta que una prueba nueva salga bien.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. En Idaho, al dueño le toca hacer las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Pregunte de qué tipo es, porque el paso equivocado le puede hacer daño. Llame a su sistema de agua: el número está en su recibo. ¿No contestan? Llame al programa de agua potable del estado: 208-373-0140. No encontramos una lista estatal de avisos, y esta aplicación no puede mostrarlos al momento.",
+      "cost": "gratis",
+      "source": "https://www.deq.idaho.gov/water-quality/drinking-water/drinking-water-faqs/"
+    },
+    {
+      "step": "¿'Hervir el agua' (boil water)? Déjela hervir a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura. Úsela para tomar, cocinar, hacer hielo, cepillarse los dientes y lavar alimentos, aunque tenga filtro. Para un bebé, lo mejor es fórmula lista para tomar. Si no tiene, use agua embotellada, o hervida si no hay otra. A los niños pequeños, báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato, el arsénico y el uranio, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si tiene pozo, analice las bacterias cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. Pida una botella limpia al laboratorio del estado, 208-334-2235. No la enjuague, mantenga fría la muestra y mándela de inmediato. Pregunte en cuánto tiempo debe llegar.",
+      "cost": "varía por laboratorio",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua por 1 minuto (3 a más de 6,500 pies). No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato, el arsénico y el uranio están bajos. Hervir hace más fuertes los tres.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa agrietada o un sistema séptico cercano. Pida a un perforador de pozos o a un contratista de bombas que desinfecte el pozo. Primero hay que cortar la electricidad, y nadie debe usar el agua hasta sacar todo el cloro, lejos del tanque séptico. Vuelva a analizar antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Si las partes eléctricas estuvieron bajo el agua, llame a un profesional. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan el combustible o los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Programa estatal de agua potable (208-373-0140)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://www.deq.idaho.gov/water-quality/drinking-water/"
+    },
+    {
+      "name": "Laboratorio del estado, Idaho Bureau of Laboratories (208-334-2235)",
+      "why": "Pregunte qué pruebas pedir para un pozo, el precio y cómo mandar la muestra.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "Departamento de salud del estado, pozos y contaminación (800-445-8647)",
+      "why": "Pregunte qué significa una prueba de pozo y qué hacer después.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "La oficina regional del departamento ambiental del estado (DEQ)",
+      "why": "Reporte humo, polvo, un olor fuerte o un derrame. La de Boise es 208-373-0550. La página tiene las demás.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "name": "Oficina de la EPA para el noroeste (800-424-4372)",
+      "why": "Revisa los sistemas de agua en tierras tribales. Llame primero a su sistema de agua.",
+      "url": "https://www.epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una prueba limpia no quiere decir que el pozo siga limpio. Una prueba normal de E. coli no le dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. No encontramos una lista pública de los avisos de hervir o de no tomar el agua vigentes en Idaho. Si esta aplicación no muestra un aviso, eso no significa que no haya ninguno. Cuando el registro de la EPA dice 'archived' (archivado), el papeleo está cerrado. No demuestra que el agua haya mejorado.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 33 systems counted from public/data/ID/water-systems.json, violations since Dec 26, 2021. The state's page says boil 1 minute; the 3 minutes above 6,500 feet is CDC's."
+}

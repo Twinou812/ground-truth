@@ -1,0 +1,59 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo por los fertilizantes de los cultivos, los sistemas sépticos y los desechos de animales. Los pozos poco profundos, y los pozos cerca de campos de cultivo, corrales de engorda o fosas sépticas, tienen más probabilidad de tenerlo. El nitrato alto no es común en el agua subterránea de Misisipi. La agencia ambiental del estado tiene registros de 1990 a 2023 de unos 2,400 pozos. Su tabla muestra que cuatro de ellos pasaron de 10 mg/L, el mismo número que el límite. La tabla no da el resultado de unos 100 pozos, así que podrían ser más. En el acuífero poco profundo bajo el Delta, ninguno de 1,427 pozos pasó. El informe no dice cuántos eran pozos de casas, y los pozos cerca de una fosa séptica o de corrales de animales todavía pueden tener mucho.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el nitrato. Hervirla hace que el nitrato quede más concentrado.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Haga analizar el nitrato de su pozo al menos una vez al año, y antes de que llegue un bebé a casa o si alguien queda embarazada.",
+      "cost": "unos $30",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "El Mississippi State Chemical Laboratory (laboratorio químico estatal) tenía la prueba de nitrato a $30 en la última lista de precios que encontramos (2024). Llame primero al 662-325-3428 para confirmar el precio, cómo tomar la muestra y si aceptan muestras de casas. Puede mandar la muestra por correo, pero la de nitrato tiene que ir fría. La prueba de pozo del departamento de salud del estado es solo para bacterias.",
+      "cost": "unos $30",
+      "source": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 mg/L, use agua embotellada para la fórmula del bebé. El departamento de salud de Minnesota dice que siga haciéndolo para los bebés menores de 6 meses aun después de instalar un tratamiento, por si el sistema falla.",
+      "cost": "varía",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Para tratar el agua, la ósmosis inversa es el tipo que NSF tiene en su lista como certificado para nitrato. Vuelva a analizar el agua después de instalarla. Mantenga las fosas sépticas, los fertilizantes y los corrales de animales lejos del pozo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Chemical Laboratory (laboratorio químico estatal; 662-325-3428)",
+      "why": "Precio bajo en su lista para una prueba de nitrato. Le puede dar un número, pero no decirle si el agua es segura.",
+      "url": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "name": "Lista de laboratorios privados certificados por el estado (601-576-7582)",
+      "why": "Laboratorios de Misisipi certificados para analizar agua potable. Para minerales y metales, busque uno que diga 'chemistry' (química), como Micro-Methods en Ocean Springs (228-875-6420).",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing/water-supply-certification-labs"
+    },
+    {
+      "name": "Mississippi Well Owner Network (red de dueños de pozos; 662-325-1788)",
+      "why": "Programa del servicio de extensión de Mississippi State University para personas con pozo. Talleres gratis y ayuda con preguntas sobre su pozo.",
+      "url": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "name": "Pruebas de pozos privados del estado (1-855-220-0192)",
+      "why": "El departamento de salud toma y analiza muestras de pozos para bacterias. Pregunte el precio y la espera.",
+      "url": "https://extension.msstate.edu/publications/testing-residential-private-well-drinking-water-and-understanding-bacteriological-analyses"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 4 de la EPA (404-562-9761)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de la Mississippi Band of Choctaw Indians (tribu choctaw de Misisipi).",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-MS/nitrate.json. Vea las reviewer_notes de ese archivo para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

@@ -8,6 +8,7 @@ do=tie     the system also serves this ZIP area: match=zip_listed, with places (
            people: only for a town's own system, the share of the ZIP area's people who live in that town (own_towns.py). The app orders the list by it.
            Where EPA's outline already gives the tie, only people is added to it.
 do=untie   it doesn't serve this ZIP area, though EPA's outline reaches into it: that tie goes, the outline stays.
+           Also for a tie by a town's name (by_town.py), when a better source has the system in another ZIP area.
 do=unmap   EPA draws it somewhere it isn't: its outline, the word on who drew it and its ties by that outline go. Give it a tie row, or a county row.
 do=cut     one piece of its outline is another utility's land (own_towns.py): the piece that holds the point in places_en ("32.75,-89.11") goes, the others stay.
            Its ties there need untie rows.
@@ -130,7 +131,7 @@ def apply(rows, ws, zw, wb, areas):
     before = {q: [s["pwsid"] for s in r["systems"]] for q, r in zips.items()}
     loose = {(r["pwsid"], r["zip"]) for r in rows if r["do"] == "untie"}
     for q, r in zips.items():
-        for s in [s for s in r["systems"] if (s["pwsid"] in off or (s["pwsid"], q) in loose) and s.get("match") == "overlap"]:
+        for s in [s for s in r["systems"] if (s["pwsid"] in off and s.get("match") == "overlap") or ((s["pwsid"], q) in loose and s.get("match") in ("overlap", "community"))]:
             r["systems"].remove(s)
             said.append(f"out {q}: {who(s['pwsid'])}, share was {s.get('share')}")
     for r in rows:

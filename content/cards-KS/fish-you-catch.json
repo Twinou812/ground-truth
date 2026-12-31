@@ -1,0 +1,92 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (lead, PCBs and mercury)",
+  "category": "water",
+  "what_it_is": "Some fish in Kansas waters hold chemicals you can't see, smell or taste. The main ones are PCBs (old factory chemicals that build up in fat), mercury (a metal that builds up in the meat), and lead and cadmium from old mines, which build up in mussels, clams and crayfish.",
+  "where_it_comes_from": "PCBs came from old factories. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Lead and cadmium came from old mines in southeast Kansas and still sit in the mud of some streams. The state's newest advice is from January 13, 2026. We read it on December 30, 2026. The state puts out new advice most years, so look for a newer one.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "People who eat more fish they catch in the Great Lakes area likely have more PCBs, mercury and lead in their blood.",
+      "certainty": "moderate",
+      "who_studied": "New York's health department tested 409 adults with fishing licences and 206 Burmese refugees in western New York from 2010 to 2015. The link was seen in the group with licences. The study measured blood, not illness.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children 17 or younger, and anyone who is pregnant, nursing or could get pregnant. The state has stricter advice for them. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Most the state advises of bass, flathead catfish or buffalo, for people who are or could get pregnant, are nursing, or are 17 or younger",
+      "value": "1 or 2",
+      "unit": "servings a month",
+      "note": "For fish caught anywhere in Kansas, because of mercury. If your fish are over 20 inches, make it 1. A serving is 8 ounces before cooking from age 13, 4 ounces for ages 6 to 12, and 2 ounces for younger children. This is advice, not a law.",
+      "source": "https://www.kdhe.ks.gov/m/newsflash/home/detail/1831"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your water before you eat the catch. The state's advice names each river or lake, the fish, and how often you can eat it. For seven waters it says not to eat some kind at all, for everyone.",
+      "cost": "free",
+      "source": "https://www.kdhe.ks.gov/m/newsflash/home/detail/1831"
+    },
+    {
+      "step": "No one should eat bottom-feeding fish, like carp and catfish, from two stretches: the Arkansas River from Lincoln Street in Wichita to Cowskin Creek, and the Kansas River from Lawrence to Eudora. That is because of PCBs.",
+      "cost": "free",
+      "source": "https://www.kdhe.ks.gov/m/newsflash/home/detail/1831"
+    },
+    {
+      "step": "No one should eat mussels, clams or crayfish from Shoal Creek, the lower Spring River, or Mill Creek below Washington, because of metals. No one should eat any fish from the south lake at Antioch Park in Overland Park or the Arkalon Park lakes in Liberal.",
+      "cost": "free",
+      "source": "https://www.kdhe.ks.gov/m/newsflash/home/detail/1831"
+    },
+    {
+      "step": "There are limits too. For bottom-feeding fish it is one serving a month from Cow Creek in Hutchinson and K-96 Lake in Wichita. The state's page lists the Little Arkansas River under both one and two a month, so we'd use one.",
+      "cost": "free",
+      "source": "https://www.kdhe.ks.gov/m/newsflash/home/detail/1831"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat, so don't count on it for lead either.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State fish program (785-296-6220)",
+      "why": "Ask about a fish or a water that isn't on the list.",
+      "url": "https://www.kdhe.ks.gov/1268/Fish-Consumption-Advisories"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. Many small lakes and streams have never had their fish tested, so no warning doesn't mean the fish were checked. Where a river is a border, the other state may have its own advice. It is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. State release of January 13, 2026, read as a saved page."
+}

@@ -1,0 +1,133 @@
+{
+  "where_it_comes_from": "Las casas construidas antes de 1978 probablemente tienen algo de pintura con plomo, muchas veces debajo de capas más nuevas. El polvo se junta en las repisas de las ventanas, los pisos, los porches y las escaleras, y lijar o raspar pintura vieja durante reparaciones lo esparce. En 2023, los laboratorios analizaron la sangre de 415,043 niños de California menores de 6 años. En 11,248 de ellos, casi 3 de cada 100, el plomo era de 3.5 o más. A muchos niños nunca les hacen la prueba. El plomo también puede estar en la tierra, por pintura vieja, por el humo de los carros de antes y por algunas fábricas. Dos lugares del condado de Los Ángeles resaltan. Cerca de la vieja planta de baterías Exide, en Vernon, cayó polvo de plomo en los patios por años. El estado había limpiado 6,118 casas para marzo de 2026, y miles todavía pasan de su nivel. En la zona del incendio Eaton de enero de 2025, el condado encontró 10 de 23 cuadras con un promedio de plomo mayor que el nivel del estado.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde el nacimiento o la infancia en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la única manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Valor de referencia de plomo en la sangre de los CDC (niños)",
+      "value": "3.5",
+      "unit": "µg/dL",
+      "note": "No es un nivel seguro. Señala a los niños con más plomo que el 97.5% de los niños de EE. UU. de 1 a 5 años, para que reciban seguimiento.",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    },
+    {
+      "label": "Nivel de California para plomo en la tierra de las casas",
+      "value": "80",
+      "unit": "ppm (partes por millón)",
+      "note": "Un nivel que dice 'revise más', no una línea entre lo seguro y lo peligroso. En la hoja del laboratorio puede decir mg/kg, que es lo mismo.",
+      "source": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/GUIDANCE_FOR_EVALUATIING_SOIL_SCREENING_RESULTS-en.pdf"
+    },
+    {
+      "label": "Nivel de la EPA para plomo en la tierra de las casas",
+      "value": "200",
+      "unit": "ppm (partes por millón)",
+      "note": "La EPA lo usa en los sitios federales de limpieza, y desde 600 piensa en actuar más rápido. El de California es más estricto.",
+      "source": "https://www.epa.gov/superfund/residential-soil-lead-directive-cercla-sites-and-rcra-hazardous-waste-cleanup-facilities"
+    },
+    {
+      "label": "Casas que cubre la regla de divulgación sobre el plomo",
+      "value": "1978",
+      "unit": "construidas antes de",
+      "note": "Los vendedores y arrendadores de la mayoría de las casas construidas antes de 1978 deben decirle lo que saben sobre la pintura con plomo antes de que firme.",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida al médico de su hijo una prueba de plomo en la sangre. Basta con que usted la pida. Desde el 6 de julio de 2026, a los niños con Medi-Cal, WIC o programas parecidos se les debe hacer la prueba a los 12 y a los 24 meses, y si les faltó, hasta los 6 años. A los demás, el médico les debe preguntar por lugares construidos antes de 1978 con pintura pelada o arreglos recientes. Si usted dice que sí o 'no sé', le toca la prueba.",
+      "cost": "gratis con Medi-Cal; con otro seguro, pregunte cuánto cuesta",
+      "source": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta. Cubra la pintura pelada con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arregle.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Cubra la tierra descubierta donde juegan los niños y cerca de las puertas con plantas, mantillo (mulch) o tierra limpia. Siembre comida en camas elevadas con tierra limpia, y lave y pele lo que coseche. Lávense las manos después de estar afuera. Si una prueba da 80 o más y ahí vive un niño o una persona embarazada, el condado de Los Ángeles dice que piense en contratar a un profesional para que revise.",
+      "cost": "gratis a unos $50",
+      "source": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/GUIDANCE_FOR_EVALUATIING_SOIL_SCREENING_RESULTS-en.pdf"
+    },
+    {
+      "step": "¿Vive a 1.7 millas o menos de la vieja planta Exide en Vernon? Llame al estado al 844-225-3887 para preguntar por una prueba gratis de la tierra. El dueño o el inquilino puede firmar el formulario. Primero van los patios con más plomo, así que el suyo puede tardar. ¿Ya lo limpiaron? En un estudio de una universidad, la mayoría de los patios limpiados todavía tenía un punto arriba del nivel del estado. Pregunte por otra prueba.",
+      "cost": "gratis",
+      "source": "https://a54.asmdc.org/exide-cleanup-1"
+    },
+    {
+      "step": "¿Vive en Altadena, en Palisades o en otra parte de Los Ángeles? La University of Southern California (USC) analiza gratis el plomo en la tierra. Tomó el lugar del condado en agosto de 2026. Regístrese en su página CLEAN, en inglés o español. Cerca de los incendios de 2025, pida una prueba gratis de plomo en la sangre al 1-800-524-5323. Mientras no sepa, mantenga a los niños y las mascotas lejos de la ceniza y la tierra descubierta.",
+      "cost": "gratis",
+      "source": "https://public-exchange.org/usc/project/soil-testing/"
+    },
+    {
+      "step": "¿Renta, y hay pintura pelada en una casa de antes de 1978? Avise a su arrendador (landlord) por escrito y guarde una copia. Si no pasa nada, llame a la oficina de códigos (code enforcement) de su ciudad o condado. Según la ley del estado, 2 pies cuadrados de pintura con plomo dañada en un cuarto, o 20 afuera, pueden ser una infracción si es probable que dañen la salud. También puede serlo rasparla sin contener el polvo.",
+      "cost": "gratis",
+      "source": "https://california.public.law/codes/ca_health_and_safety_code_section_17920.10"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo. En casas de antes de 1978, toda persona pagada por un trabajo que daña la pintura debe tener el certificado 'lead-safe' (trabajo seguro con plomo) de la EPA, también los arrendadores y sus trabajadores. Los trabajos muy pequeños no lo necesitan: hasta 6 pies cuadrados en un cuarto o 20 afuera, pero cambiar ventanas siempre sí. Pida ver el certificado. Para quitar el plomo del todo, busque a una persona certificada por el estado: 1-800-597-5323.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "California Department of Public Health: oficina del estado para prevenir el envenenamiento por plomo en los niños (510-620-5600)",
+      "why": "Pruebas de sangre de los niños, y trabajo peligroso de una persona certificada por el estado para el plomo.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "name": "Lead-Related Construction Information Line: línea del estado sobre trabajos con plomo (1-800-597-5323)",
+      "why": "Qué tipo de inspector o trabajador certificado para el plomo necesita, y cómo encontrarlo.",
+      "url": "https://www.cdph.ca.gov/chc/deodc/clppb/find_lead_prof/"
+    },
+    {
+      "name": "Línea de la limpieza de Exide, oficina de sustancias tóxicas del estado, DTSC (844-225-3887)",
+      "why": "Pruebas gratis de tierra y limpieza cerca de Vernon. En persona: los martes en 3355 East Gage Ave., Huntington Park, y los jueves en 5701 South Eastern Ave., Commerce, de 10 a 3. La página no tiene fecha, así que llame antes.",
+      "url": "https://dtsc.ca.gov/exide-office-hours"
+    },
+    {
+      "name": "Lead Free Homes LA (casas sin plomo), condado de Los Ángeles (626-586-1959)",
+      "why": "Quita gratis los peligros de la pintura con plomo en casas de antes de 1978 donde vive o visita seguido un niño menor de 6 años, o donde vive una mujer embarazada. Pregunte si su ciudad está incluida. Hablan español.",
+      "url": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/Lead_Free_Homes_LA_Flyer-en.pdf"
+    },
+    {
+      "name": "Programa de plomo en los niños del condado de Los Ángeles (1-800-524-5323, 1-800-LA-4-LEAD)",
+      "why": "Pruebas gratis de plomo en la sangre para personas cerca de los incendios de 2025, y preguntas sobre el plomo.",
+      "url": "https://publichealth.lacounty.gov/media/eaton-soil-testing/"
+    },
+    {
+      "name": "National Lead Information Center: centro nacional de información sobre el plomo (1-800-424-5323, 1-800-424-LEAD)",
+      "why": "Reporte a un contratista sin el certificado 'lead-safe', o si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    }
+  ],
+  "honest_limits": "Solo podemos adivinar a partir del año en que se construyeron las casas de su zona. Eso no le dice si su casa tiene pintura con plomo ni si se está pelando. Solo una inspección de la pintura o una evaluación de riesgos puede decirlo sobre su casa, solo una prueba de la tierra puede decirlo sobre su patio, y solo una prueba de sangre puede decirlo sobre su hijo. La tierra puede cambiar mucho de un punto a otro. No encontramos un mapa de todo el estado de las viejas fundidoras de plomo ni del plomo en los patios. La cuenta de 2023 es solo de los niños que se hicieron la prueba, así que no es la proporción real de todos los niños. Al rentar o comprar una casa de antes de 1978, le deben dar un formulario y un folleto sobre el plomo antes de firmar. Esa regla no cubre las rentas de 100 días o menos, las ventas por ejecución hipotecaria (foreclosure), ni la mayoría de los estudios y viviendas para personas mayores donde no vive un niño menor de 6 años. El plomo también viene de tuberías viejas de agua, de algunas especias importadas, de trastes de barro y de algunos remedios, que esta tarjeta no cubre. Esta tarjeta no es consejo legal.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the California English card (cards-CA/lead-paint-old-homes.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,98 @@
+{
+  "where_it_comes_from": "Our map file shows 47 data centers in Pennsylvania. It comes from OpenStreetMap, which volunteers build, so it can miss some or show one that isn't running. Much bigger ones are planned. Amazon is building one in Salem Township, Luzerne County, beside a nuclear plant. In December 2026 a news site, DeSmog, said four developments in that township would cover about 8,000 acres. Plans change fast, and some may never be built.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of Pennsylvania data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers will use in Pennsylvania, or the effect on any one town's supply, because we found no statewide number and plans are still changing.",
+      "certainty": "unknown",
+      "who_studied": "The Susquehanna River Basin Commission, which controls large water uses in the middle of the state. In mid-2026 it said it had approved water use for only one data center project there. A state law signed in July 2026 makes data centers report their yearly water and power use, so there should be numbers later.",
+      "sources": [
+        "https://www.srbc.gov/regulatory/data-centers/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in Pennsylvania.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Water a project can use in the Susquehanna basin before it needs approval",
+      "value": "20,000",
+      "unit": "gallons a day used up",
+      "note": "Averaged over 30 days. Taking 100,000 gallons a day or more also needs approval, even if some goes back. This is a permit rule, not a health limit.",
+      "source": "https://www.srbc.gov/regulatory/data-centers/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your township or borough meetings, and the planning and zoning ones. Land use is decided there. State law gives residents and taxpayers a fair chance to comment before a vote. A special meeting needs only 24 hours' notice, so check often.",
+      "cost": "free",
+      "source": "https://www.openrecords.pa.gov/SunshineAct.cfm"
+    },
+    {
+      "step": "Ask the developer and your township, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://www.openrecords.pa.gov/SunshineAct.cfm"
+    },
+    {
+      "step": "Ask for the papers. Under the Right-to-Know Law you can write to the state, county or township for public records. The office has five business days to answer, and may take 30 more days. If it says no, you can appeal to the state's Office of Open Records.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://www.openrecords.pa.gov/"
+    },
+    {
+      "step": "Worried about water? In the Susquehanna River basin, big water users need approval from a river commission, and it takes public comments. Look up the project on its website. If your well drops or changes, write down the date and tell the state: 866-255-5158.",
+      "cost": "free",
+      "source": "https://www.srbc.gov/regulatory/data-centers/"
+    },
+    {
+      "step": "Power costs worry you? The Public Utility Commission oversees private power companies. Call 1-800-692-7380 and ask how to comment on a case. For smoke, dust or a strong smell, call the state at 866-255-5158, or 412-350-4636 in Allegheny County.",
+      "cost": "free",
+      "source": "https://www.puc.pa.gov/about-the-puc/contact-us/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your township, borough or city office",
+      "why": "Zoning, meetings and what is planned near you.",
+      "url": "https://www.openrecords.pa.gov/SunshineAct.cfm"
+    },
+    {
+      "name": "Pennsylvania Public Utility Commission (1-800-692-7380)",
+      "why": "Questions and comments about power cases.",
+      "url": "https://www.puc.pa.gov/about-the-puc/contact-us/"
+    },
+    {
+      "name": "State environment department complaints (866-255-5158)",
+      "why": "A spill, a bad smell, or dirty water or air. If it can't wait, the emergency line answers day and night: 1-800-541-2050. If anyone is in danger, call 911 first.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Susquehanna River Basin Commission",
+      "why": "Large water uses in its basin. Projects and comments are on its website.",
+      "url": "https://www.srbc.gov/regulatory/data-centers/"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. Companies like Anthropic use data centers. In December 2026 we found no Pennsylvania data center that Anthropic has confirmed it uses, but news reports have guessed about some, and that could change. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Written by Claude, made by Anthropic; the card says so. Technical.ly listed an Anthropic pledge in Pennsylvania as in progress and Epoch AI guessed about one Amazon site; neither is confirmed, so neither place is named. RECHECK this before going live. Reporting law: SB 146, signed July 12, 2026. Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

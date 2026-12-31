@@ -6,7 +6,7 @@ import { contaminantName, hasSpanish, violationFor, violationStart } from "../sr
 import { needsLook, pickActions } from "../src/lib/actions";
 import { translate } from "../src/lib/i18n";
 import { noPhone, stateInfo, STATES, tooSmall, tribalOverseer } from "../src/lib/states";
-import { isPipeList, olderOpen } from "../src/lib/violations";
+import { isPipeList, olderOpen, urgency } from "../src/lib/violations";
 import type { WaterSystem } from "../src/lib/types";
 import { allCards, allCardsEs } from "../src/lib/cards-server";
 import { niceName } from "../src/lib/names";
@@ -23,6 +23,12 @@ assert.equal(contaminantName("Something new", "es", true), "Something new");
 assert.equal(hasSpanish("Something new"), false);
 assert.equal(contaminantName("constructor", "es"), "constructor");
 console.log("ok names in both languages");
+// A state's limit for taste or color comes after everything set for health, and its name says what it is for.
+{
+  const by = (c: string) => urgency({ contaminant: c });
+  assert.ok(by("Iron (New York limit, set for color and stains)") > by("PFOA (a forever chemical)") && by("Iron (New York limit, set for color and stains)") < by("Pipe list"));
+  for (const c of ["Chloride (New York limit, set for taste)", "Iron (New York limit, set for color and stains)", "Manganese (New York limit)", "Odor (New York limit, set for smell)", "Treatment rule (EPA's record doesn't say which)", "1,4-Dioxane", "PFOA (a forever chemical)", "PFOS (a forever chemical)"]) assert.ok(hasSpanish(c), c);
+}
 
 // A broken rule reads as one, not as something wrong with the water.
 const GWR = "Groundwater rule (treatment/source problems)";
@@ -103,6 +109,81 @@ for (const [raw, said] of [
   ["WVAWC-KANAWHA VALLEY DIST", "West Virginia American Water (Kanawha Valley District)"], ["WVAW -  WESTON", "West Virginia American Water (Weston)"],
   ["WVAWC NEW RIVER REGIONAL WTR TRTMT PLT", "West Virginia American Water (New River)"], ["IDABEL PWA", "Idabel PWA"], ["MID-ARKANSAS UTILITIES P.W.A", "Mid-Arkansas Utilities P.W.A"],
   ["TEXAS A&M UNIVERSITY MAIN CAMPUS", "Texas A&M University Main Campus"], ["WATER & SEWER DISTRICT", "Water & Sewer District"], ["CITY OF GEORGETOWN", "City of Georgetown"],
+  ["SCLIWC", "Southern Cayuga Lake Intermunicipal Water Commission (Bolton Point)"], ["SHELDRAKE Y", "Sheldrake Y"], ["STEVENSVILLE+RFL", "Stevensville Water District (Route 55, Ferndale, Loomis)"], ["MVWA - MOHAWK VALLEY WATER AUTHORITY", "MVWA - Mohawk Valley Water Authority"],
+  // An owner by its name, where EPA has only its letters, and names that EPA has back to front or cut short (content/water-names.json).
+  ["TUD - UPPER BASIN WATER SYSTEM", "Tuolumne Utilities District - Upper Basin Water System"], ["TUD-APPLE VALLEY ESTATES", "Tuolumne Utilities District - Apple Valley Estates"],
+  ["FCSA 30 - EL PORVENIR", "Fresno County Service Area 30 - El Porvenir"], ["EL DORADO ID - MAIN", "El Dorado Irrigation District - Main"], ["MCWA", "Monroe County Water Authority"],
+  ["GLENDALE-CITY, WATER DEPT.", "City of Glendale Water Dept."], ["LA WATER CO-OP", "LA Water Co-op"], ["THE DALLES, CITY OF", "City of The Dalles"], ["TRI-CITY JW&SA", "Tri-City JW&SA"],
+  ["FOLSOM, CITY OF - MAIN", "City of Folsom - Main"], ["LAKE HAVASU CITY OF", "Lake Havasu City"], ["CITY OF MODESTO - DEL RIO", "City of Modesto - Del Rio"], ["TRUTH OR CONSEQUENCES", "Truth or Consequences"], ["BLYTHE - CITY OF", "City of Blythe"], ["SEA RANCH WATER COMPANY,THE (PUC)", "The Sea Ranch Water Company"],
+  // Mississippi's owners, and names that need their capitals.
+  ["FCWA - OLDENBURG", "Franklin County Water Association - Oldenburg"], ["HCUA-WEST", "Harrison County Utility Authority - West"], ["HANCUA-PEARLINGTON", "Hancock County Utility Authority - Pearlington"], ["PRCUA-PICAYUNE WATER SYSTEM", "Pearl River County Utility Authority - Picayune Water System"],
+  ["PRVWSD-MAIN HARBOR", "Pearl River Valley Water Supply District - Main Harbor"], ["CMU - LAKE CAROLINE", "Canton Municipal Utilities - Lake Caroline"], ["ECHCPUD-DESOTO TRAILS SUBDIVISION", "ECHCPUD - DeSoto Trails Subdivision"], ["ACL WATER ASSOCIATION #2", "ACL Water Association #2"],
+  ["DIBERVILLE W/S", "D'Iberville W/S"], ["TOWN OF DLO", "Town of D'Lo"], ["TOWN OF DEKALB", "Town of DeKalb"], ["SANDERS WATER ASSOCIATION,INC", "Sanders Water Association, Inc"], ["NORTH DESOTO WATER SYSTEM", "North DeSoto Water System"],
+  // South Dakota's owners, and names cut off in EPA's file.
+  ["WR/LJ - NORTH STANLEY COUNTY", "West River/Lyman Jones - North Stanley County"], ["WEB WATER DEVELOPMENT ASSOCIATION", "WEB Water Development Association"], ["BY WATER DISTRICT", "B-Y Water District"],
+  ["DAKOTA DUNES CID", "Dakota Dunes Community Improvement District"], ["FALL RIVER WUD-SOUTH", "Fall River Water Users District - South"], ["BUTTE-MEADE SWD-VALE WELL", "Butte-Meade Sanitary Water District - Vale Well"],
+  ["MILK`S CAMP WATER SYSTEM", "Milk's Camp Water System"], ["COLONIAL PINE HILLS SANITARY DISTRIC", "Colonial Pine Hills Sanitary District"], ["THRALL MTN. PROPERTY OWNERS ASSOCIAT", "Thrall Mountain Property Owners Association"],
+  ["PLEASANT VALLEY HOMEOWNERS ASSOCIATI", "Pleasant Valley Homeowners Association"], ["NORTH BROOKINGS WATER AND SANITARY D", "North Brookings Water and Sanitary District"], ["LEWIS AND CLARK REGIONAL WATER SYSTE", "Lewis and Clark Regional Water System"],
+  ["SOUTH IDEAL WATER SYSTEM", "Winner Housing Water System (South Ideal)"], ["T C & G RURAL WATER SYSTEM", "T C & G Rural Water System"], ["DE SMET", "De Smet"], ["MCLAUGHLIN", "McLaughlin"],
+  // Alabama's boards, authorities and districts, and names that need their capitals.
+  ["SELMONT-WEST SELMONT, UTILITIES BOARD OF", "Selmont-West Selmont Utilities Board"], ["CALERA, THE WWB OF TE CITY OF", "Calera Water Works Board"], ["ORANGE BEACH WATER SEWER AND F.P.A.", "Orange Beach Water Sewer and Fire Protection Authority"], ["MCINTOSH WATER & FIRE PRO AUTHORITY", "McIntosh Water and Fire Protection Authority"],
+  ["CHATOM, THE UTILITIES BOARD OF THE TOWN", "Chatom Utilities Board"], ["GULF SHORES, THE UB OF THE CITY OF", "Gulf Shores Utilities Board"], ["SUMMERDALE, WW BOARD OF THE TOWN OF", "Summerdale Water Works Board"], ["EAST CENTRAL BALDWIN COUNTY WATER & FPA", "East Central Baldwin County Water and Fire Protection Authority"],
+  ["THE WW & SB OF THE CITY OF UNIONTOWN", "Uniontown Water Works and Sewer Board"], ["GREENSBORO, UTILITIES BD OF THE CITY OF", "Greensboro Utilities Board"], ["GORDO WTR GAS & SEWER BOARD", "Gordo Water, Gas and Sewer Board"], ["HALE COUNTY WATER AUTHORITY, THE", "The Hale County Water Authority"],
+  ["FORT RUCKER -AMERICAN WATER ENTERPRISES", "Fort Rucker (American Water)"], ["COPELAND FERRY/PUMPKIN CENTER WA", "Copeland Ferry/Pumpkin Center Water Authority"], ["ALICEVILLE, WATER & SB OF THE CITY OF", "Aliceville Water and Sewer Board"], ["NEWTON, THE WW AND SB OF THE TOWN OF", "Newton Water Works and Sewer Board"],
+  ["DALEVILLE, THE WWSB OF THE CITY OF", "Daleville Water Works and Sewer Board"], ["WETUMPKA, THE WW & SB OF THE CITY OF", "Wetumpka Water Works and Sewer Board"], ["GOODWATER WTR WORKS & SEWER BD, CITY OF", "Goodwater Water Works and Sewer Board"], ["SOUTH MARENGO CO WATER & FIRE PRO AUTH", "South Marengo County Water and Fire Protection Authority"],
+  ["MONROEVILLE, WATER WORKS BD. OF CITY OF", "Monroeville Water Works Board"], ["RED BAY, THE WATER WORKS & GAS BD", "Red Bay Water Works and Gas Board"], ["BRILLIANT, THE UB OF THE TOWN", "Brilliant Utilities Board"], ["ANDALUSIA, UTILITIES BOARD OF", "Andalusia Utilities Board"],
+  ["BOLDO WATER & FIRE PROT. AUTHORITY", "Boldo Water and Fire Protection Authority"], ["GEORGIANA, THE WW BOAD OF THE TOWN OF", "Georgiana Water Works Board"], ["TURNERVILLE WATER & FIRE PRO DISTRICT", "Turnerville Water and Fire Protection District"], ["SARALAND, BD OF W&S COMMISSIONERS", "Saraland Board of Water and Sewer Commissioners"],
+  ["GILBERTOWN, UTILITIES BOARD OF TOWN OF", "Gilbertown Utilities Board"], ["ST STEPHENS WATER SYSTEM", "St. Stephens Water System"], ["MCCALL WATER SYSTEM INC", "McCall Water System Inc"], ["UNION SPRINGS UTIL BOARD", "Union Springs Utilities Board"],
+  ["WEST JEFFERSON WATER WORKS, TOWN OF", "Town of West Jefferson Water Works"], ["FSI GREEN PARK SOUTH PROPERTY LLC", "Green Park South (FSI)"], ["FSI EVERGREEN ESTATES PROPERTY, LLC", "Evergreen Estates (FSI)"], ["ALBERTVILLE, MUNICIPAL UB OF THE CITY OF", "Albertville Municipal Utilities Board"],
+  ["ARAB (WATER WORKS BOARD OF THE CITY OF)", "Arab Water Works Board"], ["CHANDLER MTN/GREASY COVE WATER AUTHORITY", "Chandler Mountain/Greasy Cove Water Authority"], ["RAGLAND, THE WWB OF THE TOWN OF", "Ragland Water Works Board"], ["PINEDALE SHORES WSFPA", "Pinedale Shores Water, Sewer and Fire Protection Authority"],
+  ["ODENVILLE, THE UTILLITIES BD OF THE TOWN", "Odenville Utilities Board"], ["RAINBOW CITY, WWB OF THE TOWN OF", "Rainbow City Water Works Board"], ["REECE CITY (TOWN OF)", "Town of Reece City"], ["FORDS VALLEY & HWY 278 WATER", "Fords Valley and Highway 278 Water"],
+  ["WEAVER WATER SYSTEM, CITY 0F", "Weaver Water System"], ["DEKALB-JACKSON WATER SUPPLY DISTRICT", "DeKalb-Jackson Water Supply District"], ["NORTHEAST ALABAMA WATER SEWER AND FPD", "Northeast Alabama Water, Sewer and Fire Protection District"], ["STEVENSON, UTIL. BOARD OF THE TOWN OF", "Stevenson Utilities Board"],
+  ["FORT PAYNE, THE WW BD OF THE CITY OF", "Fort Payne Water Works Board"], ["NE MORGAN CO WATER AND SEWER AUTHORITY", "Northeast Morgan County Water and Sewer Authority"], ["US ARMY GARRISON-REDSTONE ARSENAL", "Redstone Arsenal (US Army)"], ["DOUBLE SPRINGS, TOWN OF W&S BOARD", "Double Springs Water and Sewer Board"],
+  ["CHISHOLM HEIGHTS WATER & F P AUTHORITY", "Chisholm Heights Water and Fire Protection Authority"], ["WEST LAUDERDALE CO WATER & FPA", "West Lauderdale County Water and Fire Protection Authority"], ["HAWK PRIDE MT WATER SYSTEM", "Hawk Pride Mountain Water System"], ["MADISON, THE W & WW BOARD OF THE CITY OF", "Madison Utilities (City of Madison)"],
+  ["WEST MORGAN-EAST LAWRENCE W&S AUTHORITY", "West Morgan-East Lawrence Water and Sewer Authority"], ["SWAN CREEK COMMUNITY, ROYCE SWAN, LLC", "Swan Creek Community"], ["SHEFFIELD UTITLIES, CITY OF SHEFFIELD DB", "Sheffield Utilities"], ["LEIGHTON, WSB OF THE TOWN OF", "Leighton Water and Sewer Board"],
+  ["LAGRANGE MOUNTAIN WATER AUTHORITY", "LaGrange Mountain Water Authority"], ["MT ANDREW WATER AUTHORITY", "Mt. Andrew Water Authority"], ["OPELIKA, WW BD. OF THE CITY OF", "Opelika Water Works Board"], ["LAFAYETTE WATER WORKS", "LaFayette Water Works"],
+  ["ANNISTON ALABAMA, THE WWSB OF THE CITY O", "Anniston Water Works and Sewer Board"], ["BIRMINGHAM, THE WW BOARD OF THE CITY OF", "Central Alabama Water (was Birmingham Water Works)"], ["ATHENS, THE WATERWORKS BD OF THE CITY OF", "Athens Water Works Board"], ["LIMESTONE COUNTY WATER & SEWER AUTH.", "Limestone County Water and Sewer Authority"],
+  ["TUSKEGEE, UTILITIES BOARD OF THE CITY OF", "Tuskegee Utilities Board"], ["MOBILE, BD. OF W&S COMM. OF THE CITY OF", "Mobile Area Water and Sewer System (MAWSS)"], ["DECATUR, MUNICIPAL UTILITIES BOARD OF", "Decatur Municipal Utilities Board"], ["ROANOKE, THE UTIL. BD. OF THE CITY OF", "Roanoke Utilities Board"],
+  ["FLORENCE, WATER DEPARTMENT, CITY OF", "Florence Water Department"], ["EAST ALABAMA WATER & FIRE PRO DISTRICT", "East Alabama Water and Fire Protection District"], ["LEMOYNE WATER SYSTEM, INC.", "LeMoyne Water System, Inc."], ["AUTAUGA CO WATER AUTHORITY", "Autauga County Water Authority"],
+  ["YORK WATER SYSTEM/CITY OF YORK", "York Water System"], ["FAIRHOPE, CITY OF", "City of Fairhope"], ["FAIRVIEW WATER SYSTEM, CONECUH", "Fairview Water System, Conecuh"], ["ALLGOOD WATER WORKS, TOWN OF", "Town of Allgood Water Works"],
+  ["FAYETTE CO. WATER COORD. & F. P. A.", "Fayette County Water Coordinating and Fire Prevention Authority"], ["FAYETTE CO., WATER COORD. & F. P. A.", "Fayette County Water Coordinating and Fire Prevention Authority"], ["NE MORGAN CO., WATER & SEWER AUTHORITY", "Northeast Morgan County Water & Sewer Authority"], ["CENTRAL ALABAMA WATER", "Central Alabama Water (was Birmingham Water Works)"], ["SECTION & DUTTON, WATER WORKS BD. OF", "Section & Dutton Water Works Board"], ["MONTGOMERY, THE WW&SSB OF THE CITY OF", "Montgomery Water Works and Sanitary Sewer Board"], ["V.A.W. WATER SYSTEM, INC", "V.A.W. Water System, Inc"],
+  // Wyoming: the parks and the base by their names, and boards and districts spelled out.
+  ["YNP-OLD FAITHFUL", "Yellowstone National Park - Old Faithful"], ["USAF  F.E. WARREN AFB", "F.E. Warren Air Force Base"], ["SIERRA MADRE JPB", "Sierra Madre Joint Powers Board"],
+  // Pennsylvania: names are written out in its own data (pipeline-pa/pa_names.py).
+  ["PENNSYLVANIA AMERICAN WATER - PITTSBURGH", "Pennsylvania American Water - Pittsburgh"], ["AQUA PENNSYLVANIA - MAIN SYSTEM", "Aqua Pennsylvania - Main System"], ["LEHIGH COUNTY AUTHORITY - ALLENTOWN DIVISION", "Lehigh County Authority - Allentown Division"],
+  // North Carolina: names are written out in its own data (pipeline-nc/nc_names.py).
+  ["CAPE FEAR PUBLIC UTILITY AUTHORITY - WILMINGTON", "Cape Fear Public Utility Authority - Wilmington"], ["MARINE CORPS BASE CAMP LEJEUNE - HADNOT POINT", "Marine Corps Base Camp Lejeune - Hadnot Point"], ["TOWN OF NASHVILLE", "Town of Nashville"],
+  // Connecticut: names are written out in its own data (pipeline-ct/ct_names.py).
+  ["CONNECTICUT WATER COMPANY - SHORELINE REGION - CHESTER VILLAGE WEST", "Connecticut Water Company - Shoreline Region - Chester Village West"], ["SEELY-BROWN VILLAGE", "Seely-Brown Village"],
+  // Idaho: names are written out in its own data (pipeline-id/id_names.py).
+  ["GARDEN CITY WATER AND SEWER SYSTEM", "Garden City Water and Sewer System"], ["M AND M MOUNTAIN VIEW SUBDIVISION EM2", "M and M Mountain View Subdivision EM2"],
+  // New Jersey: names are written out in its own data (pipeline-nj/nj_names.py).
+  ["ROXBURY TOWNSHIP WATER DEPARTMENT - SKYVIEW", "Roxbury Township Water Department - Skyview"], ["JERSEY CITY MUA", "Jersey City MUA"],
+  // Montana: names are written out in its own data (pipeline-mt/mt_names.py).
+  ["HAYS/WHITE COW CANYON WATER SYSTEM", "Hays/White Cow Canyon Water System"], ["B & M ZOO", "B & M Zoo"], ["FOREST PARK WATER - RSID 24", "Forest Park Water - RSID 24"],
+  // Ohio: names are written out in its own data (pipeline-oh/oh_names.py).
+  ["CITY OF ST. CLAIRSVILLE", "City of St. Clairsville"], ["Athens County - The Plains S.D. 1", "Athens County - The Plains S.D. 1"], ["INN AT THE PINES ALF & MC", "Inn at the Pines ALF & MC"], ["LE-AX REGIONAL WATER DISTRICT", "Le-Ax Regional Water District"],
+  // Massachusetts: names are written out in its own data (pipeline-ma/ma_names.py).
+  ["CHELSEA WATER DEPARTMENT (MWRA)", "Chelsea Water Department (MWRA)"], ["CITY OF NEW BEDFORD DPI", "City of New Bedford DPI"], ["RAYNHAM CENTER WATER DISTRICT", "Raynham Center Water District"],
+  // South Carolina: names are written out in its own data (pipeline-sc/sc_names.py).
+  ["CITY OF GAFFNEY", "City of Gaffney"], ["SJWD MIDDLE TYGER WATER TREATMENT PLANT", "SJWD Middle Tyger Water Treatment Plant"], ["SUMMERVILLE CPW", "Summerville CPW"], ["BLUE GRANITE WATER COMPANY - MURRAY PARK ESTATES", "Blue Granite Water Company - Murray Park Estates"],
+  // Colorado: names are written out in its own data (pipeline-co/co_names.py). Nobody has confirmed what LOA, WCA, WIA and JCMHP stand for.
+  ["BEAR CREEK LOA", "Bear Creek LOA"], ["SHAWNEE WCA", "Shawnee WCA"], ["MILL CREEK WIA", "Mill Creek WIA"], ["CSU MAIN AND WEST HOUSING CAMPUS", "CSU Main and West Housing Campus"], ["DURANGO JCMHP LLC", "Durango JCMHP LLC"], ["WIDEFIELD WATER AND SANITATION DISTRICT", "Widefield Water and Sanitation District"], ["A AND B WA INC", "A and B WA Inc"],
+  // Rhode Island: names are written out in its own data (pipeline-ri/ri_names.py). Nobody has confirmed what CNE and JEMP stand for.
+  ["CNE - HOPKINS HILL ROAD ENTRY POINT", "CNE - Hopkins Hill Road Entry Point"], ["JEMP 1 LLC", "JEMP 1 LLC"], ["CITY OF NEWPORT", "City of Newport"], ["WARWICK - POTOWOMUT", "Warwick - Potowomut"], ["NARRAGANSETT WATER DEPARTMENT - NORTH END", "Narragansett Water Department - North End"],
+  // Tennessee: names are written out in its own data (pipeline-tn/tn_names.py).
+  ["KNOXVILLE UTILITIES BOARD - KUB", "Knoxville Utilities Board - KUB"], ["JEA-MERCER PLANT", "JEA-Mercer Plant"], ["NSA - MIDSOUTH", "NSA - Midsouth"], ["H.B.& T.S. UTILITY DISTRICT", "H.B.& T.S. Utility District"], ["METRO LYNCHBURG/MOORE COUNTY UTILITY DISTRICT NO. 1", "Metro Lynchburg/Moore County Utility District No. 1"],
+  // Wisconsin: names are written out in its own data (pipeline-wi/wi_names.py).
+  ["MADISON WATER UTILITY", "Madison Water Utility"], ["CEX' HA CI", "Cex' Ha Ci"], ["COULEE CREEK ESTATES BV", "Coulee Creek Estates BV"], ["TOWN OF SHELBY SANITARY DISTRICT 2 ARBOR HL", "Town of Shelby Sanitary District 2 Arbor HL"],
+  // Illinois: names are written out in its own data (pipeline-il/il_names.py).
+  ["ILUR WOODS EDGE MOBILE HOME PARK LLC", "ILUR Woods Edge Mobile Home Park LLC"], ["CENTRAL LAKE COUNTY JAWA", "Central Lake County JAWA"], ["WESTERN IL CORRECTIONAL CENTER", "Western IL Correctional Center"], ["ILLINOIS AMERICAN - PEORIA", "Illinois American - Peoria"],
+  // Letters nobody could prove stay letters, and the same letters aren't spelled out where they are another owner's.
+  ["KINGSBURY GID", "Kingsbury GID"], ["STILLWATER VILLAGE (SCWA)", "Stillwater Village (Saratoga County Water Authority)"], ["SCWA - LAGUNA/VINEYARD", "Sacramento County Water Agency - Laguna/Vineyard"], ["RINCON DEL DIABLO MWD (ID-1)", "Rincon del Diablo MWD (ID-1)"],
+  // Capitals where a person would put them.
+  ["MCALLEN PUBLIC UTILITY", "McAllen Public Utility"], ["PINE GROVE WATER DIST (KLAMATH)", "Pine Grove Water Dist (Klamath)"], ["THE MEADOWS (OF OTSEGO COUNTY)", "The Meadows (of Otsego County)"], ["62ND COURT MUTUAL WATER CO", "62nd Court Mutual Water Co"],
+  ["GOLDEN STATE WATER COMPANY - LOS OSOS", "Golden State Water Company - Los Osos"], ["RANCHO DEL PARADISO-CAL WATER SVC (PUC)", "Rancho del Paradiso-Cal Water Service"], ["COLONIA DE LA PAZ WSC", "Colonia de la Paz WSC"],
+  ["MT SHASTA, CITY OF", "City of Mt. Shasta"], ["ST. HELENA, CITY OF", "City of St. Helena"], ["SHERWOOD-MT PISGAH WSC", "Sherwood-Mt. Pisgah WSC"], ["LEVEE RD WATER ASSOCIATION INC", "Levee Rd Water Association Inc"], ["VEOLIA WATER NEW YORK, INC. RD-1", "Veolia Water New York, Inc. RD-1"],
+  ["U.S.M.A. - LUSK SYSTEM", "U.S.M.A. - Lusk System"], ["TABLE ROCK MOBILE ESTATES (NORTH&SOUTH)", "Table Rock Mobile Estates (North & South)"], ["MADERA CO MD10A-MADERA RANCHOS", "Madera Co MD10A-Madera Ranchos"], ["GREAT BASIN WATER CO  SPRING CREEK", "Great Basin Water Co Spring Creek"],
   ["FULTON COUNTY WATER AUTHORI", "Fulton County Water Authority"], ["HOLMWOOD ANGELINA & NECHES RIVER AUTHORI", niceName("HOLMWOOD ANGELINA & NECHES RIVER AUTHORITY")],
 ]) assert.equal(niceName(raw), said);
 // EPA's rule names and "Carbon, total" get plain words, under the record and in the things to do.
@@ -140,11 +221,22 @@ console.log("ok names for limits that a state set itself");
     ["en", "too many trihalomethanes (TTHMs) in it", "too many [trihalomethanes (TTHMs)||disinfection-byproducts] in it"],
     ["en", "It may have lead paint.", "It may have [lead|Pb|lead-paint-old-homes] paint."],
     ["es", "pueden tener pintura con plomo", "pueden tener pintura con [plomo|Pb|lead-paint-old-homes]"],
+    ["en", "Old mining in the Silver Valley.", "Old mining in the Silver Valley."],
     ["en", "That can lead to more. Silver Creek and Leadville are places.", "That can lead to more. Silver Creek and Leadville are places."],
+    ["en", "Eat no fish except silver carp from there.", "Eat no fish except silver carp from there."],
     ["es", "La radio lo dijo.", "La radio lo dijo."],
     ["es", "Consiga un radio meteorológico. En un radio de 5 millas buscaron radio, un metal.", "Consiga un radio meteorológico. En un radio de 5 millas buscaron [radio|Ra|radium], un metal."],
     ["en", `Call ${asName("Iron Mountain Water")} about iron.`, "Call Iron Mountain Water about [iron|Fe|other-chemicals]."],
     ["en", "No level of PFAS", "No level of [PFAS||pfas]"],
+    // California's and Nevada's own cards.
+    ["en", "chromium-6, chromium and 1,2,3-TCP", "[chromium-6|Cr6|chromium-6], [chromium|Cr|other-chemicals] and [1,2,3-TCP||tcp-123]"],
+    ["es", "el cromo 6, el 1,2,3-tricloropropano y el perclorato", "el [cromo 6|Cr6|chromium-6], el [1,2,3-tricloropropano|TCP|tcp-123] y el [perclorato|ClO4|perchlorate]"],
+    ["en", "Mercury in fish", "[Mercury|Hg|mercury-in-fish] in fish"],
+    ["en", "Iron (New York limit, set for color and stains)", "[Iron|Fe|other-chemicals|New York limit, set for color and stains]"],
+    // Lead is also a town in South Dakota.
+    ["en", "The gold mine at Lead put lead in the creek. Lead was high in Whitewood, Lead and Deadwood.", "The gold mine at Lead put [lead|Pb|lead] in the creek. [Lead|Pb|lead] was high in Whitewood, Lead and Deadwood."],
+    ["en", "Lead, Lawrence County", "Lead, Lawrence County"],
+    ["en", "ask about the violation for Lead and copper (rule requirements)", "ask about the violation for [Lead|Pb|lead] and [copper|Cu|copper|rule requirements]"],
   ] as ["en" | "es", string, string][]) assert.equal(marked(line, lang), want);
   // Every name of ours is there word for word when its pieces are put back together.
   for (const c of ["Combined radium (-226 & -228) (radioactive)", "Total trihalomethanes (disinfection byproduct)", "Lead and copper (rule requirements)", "Nitrate + nitrite", "Fine particles in the air (PM2.5), yearly average", "Partículas finas (PM2.5)"]) for (const lang of ["en", "es"] as const) {

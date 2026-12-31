@@ -1,0 +1,140 @@
+{
+  "id": "old-mines",
+  "name": "Old mines, mine waste and old shells",
+  "category": "industry",
+  "what_it_is": "Some ground in South Dakota still holds what people left behind: gold mine waste with arsenic, open uranium pits, hollow ground over an old gypsum mine, and shells from an old bombing range. Most homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Four places stand out. Whitewood Creek (Lawrence, Butte and Meade counties): for about 100 years, until 1977, a gold mine at Lead put its waste, called tailings, into the creek. It holds arsenic. Uranium: old mines and pits lie in the Cave Hills of Harding County, dug in the 1950s and 1960s, and around Edgemont. One group counts about 270 old uranium mines and digs in those areas. At Riley Pass in the North Cave Hills, about a third of 300 acres has been restored. The old mill at Edgemont was cleaned up by 1989, and its waste is buried under a cover. Black Hawk (Meade County): in April 2020 the ground opened over an old gypsum mine, and about a dozen homes were condemned. Pine Ridge: during and after World War II, the military fired and dropped bombs on land it took on the reservation of the Oglala Lakota people. Shells still wash out of the buttes.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "We don't know if living along Whitewood Creek has made people sick. We found no study of the families there. Mud from the banks near the mine had up to 2,020 parts per million of arsenic. Natural soil in the region has about 10.",
+      "certainty": "unknown",
+      "who_studied": "A University of New Mexico team that took 26 mud samples in 2016, from Whitewood Creek to the Cheyenne River. It tested mud and river water, not people or tap water.",
+      "sources": [
+        "PMID:30714588"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We found no count for South Dakota.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt or by the creek, people who garden or dig along Whitewood Creek, and families with a home well near old mine ground. Also ranchers, hikers, fossil hunters and children on the old bombing range, and anyone new to the area who hasn't been told what is in the ground.",
+  "limits": [
+    {
+      "label": "Arsenic in soil that Lawrence County allows at a home on Whitewood Creek",
+      "value": "100",
+      "unit": "parts per million (must be below)",
+      "note": "The soil must test below this before a home is built. It is a cleanup line, not a promise of safety.",
+      "source": "https://codelibrary.amlegal.com/codes/lawrencecounty/latest/lawrencecty_sd_land/0-0-0-4126"
+    },
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "On Pine Ridge or in the South Unit of the Badlands, see something that looks like a shell, bomb or rocket? Stop. Don't go closer, touch it or move anything near it. Note a landmark and leave at once. There could be more, so watch your step. Then call the Park Service at 605-455-2878. No answer? Call 911. Teach children the same.",
+      "cost": "free",
+      "source": "https://npshistory.com/publications/badl/brochures/gunnery-range-2014.pdf"
+    },
+    {
+      "step": "Live by Whitewood Creek? Call your county planning office before you dig, build or plant. In Lawrence County, call 605-578-3871. Its rules ban homes on mine tailings, and tailings in yards, gardens or driveways. So don't bring in creek dirt. If a flood reaches your yard, keep children off it. The rules say to tell Homestake Mining Company: ask the county how.",
+      "cost": "free to ask",
+      "source": "https://codelibrary.amlegal.com/codes/lawrencecounty/latest/lawrencecty_sd_land/0-0-0-4126"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off old uranium pits and piles of dirt or rock that look out of place. Don't dig, build, play or graze animals there, don't take rocks home, and don't drink the water. Going to the North Cave Hills? Call the Forest Service office in Camp Crook first, 605-797-4432, and ask which places to avoid.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "Have a home well near old mines? Test it for arsenic and uranium by name: about $23 and $26 at the state lab, 1-800-738-2301. Tests done when a well is drilled don't include them. Until you know, use bottled water for a baby. Boiling makes both stronger. Shallow wells in the Whitewood Creek tailings aren't allowed.",
+      "cost": "about $49 for both",
+      "source": "https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/"
+    },
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Buying land or a home? Ask the seller and the county in writing about old mines, mine tailings, sinking ground and old shells. The state's seller form asks about a landfill or mineshaft, but no question names mine waste or sinking ground. Along Whitewood Creek, owners are asked to tell buyers about the mine waste, but no signs or deed limits do it for them.",
+      "cost": "free",
+      "source": "https://sdlegislature.gov/api/Statutes/43-4-44.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "A shell when no one else answers, ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "National Park Service, White River Visitor Center (605-455-2878)",
+      "why": "To report a shell or bomb on the old range on Pine Ridge. It is usually open only from May through October. If no one answers, call 911.",
+      "url": "https://home.nps.gov/articles/000/aerial-gunnery-range.htm"
+    },
+    {
+      "name": "Lawrence County Planning & Zoning (605-578-3871)",
+      "why": "Whitewood Creek: digging, building, gardens. Monday to Friday, 8 to 5 Mountain time. In Butte or Meade County, call that county.",
+      "url": "https://dakotaathome.sd.gov/search/c2f54a4d-2a69-5efb-86d4-b20bfd6cf14b"
+    },
+    {
+      "name": "DANR, old mines and Superfund (605-773-4201)",
+      "why": "Old mine waste or a mine opening elsewhere in the state.",
+      "url": "https://danr.sd.gov/Environment/MineralsMining/superfund/default.aspx"
+    },
+    {
+      "name": "Forest Service, Sioux Ranger District (605-797-4432)",
+      "why": "Old uranium mines in the Cave Hills of Harding County. The office is in Camp Crook. Monday to Friday, 8 to 4:30 Mountain time.",
+      "url": "https://www.fs.usda.gov/r01/custergallatin/offices/sioux-ranger-district"
+    },
+    {
+      "name": "South Dakota Public Health Laboratory (605-773-3368; in the state 1-800-738-2301)",
+      "why": "Order bottles to test a home well for arsenic and uranium.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    }
+  ],
+  "honest_limits": "Your report can't show whether there is an old mine, tailings or a shell on your land. We found no public map of old uranium mines, and no page that lists which towns the bombing range reached. The count of about 270 uranium mines comes from a clean water group, not from the state. The rules for Whitewood Creek are Lawrence County's. We didn't read the rules of Butte or Meade County. The Forest Service page on the Cave Hills doesn't tell visitors how to stay safe, so our advice comes from EPA's leaflet for families at a school on the Navajo Nation. The house habits come from EPA's page for Butte, Montana, another mining town. We don't know whether home insurance here covers a mine collapse. This card is about old mines. A company also wants to open a new uranium mine, using wells, near Edgemont. It isn't running. The state hearing on its water, set for December 2, 2026, was put off, and we found no new date.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota complete card written 2026-12-28 by an AI helper. NOBODY HAS CALLED ANY NUMBER. Category is 'industry' (Nevada's card, about open shafts, says 'climate'): change it if the app needs. SHELLS: what to do is from the Park Service leaflet of February 2014 ('Do not continue to move toward a suspected UXO', 'Do not move or disturb UXO', 'Leave the hazard area immediately'); 605-455-2878 is on that leaflet and on the Park Service page updated November 10, 2020. CALL IT FIRST: hours unknown, so the card says 911 if nobody answers (our line). The tribe's own project number 605-867-1271 is on one 2014 page only: not printed. No page lists the counties or ZIP codes of the range, so the card says 'parts of Pine Ridge and the South Unit of Badlands National Park'. 'During and after World War II' because pages disagree on the end year. WHITEWOOD CREEK: Lawrence County land code (100 ppm, no tailings in yards, gardens or driveways, no shallow wells in tailings, call before building, tell buyers, tell Homestake after a flood); Butte and Meade counties' own words not read. The creek mud test is PMID 30714588 (doi in the studies file), through studies-SD.json. 605-578-3871: state directory, checked there Sept 4, 2026. URANIUM: Riley Pass page (Nov 24, 2026 copy): about 105 of about 300 acres reclaimed; page tells visitors nothing on safety, so the step uses EPA's 2014 leaflet written for the Navajo Nation. The count of about 170 and 100 old uranium mines is one advocacy group's and says so. Edgemont mill: Department of Energy sheet. BLACK HAWK: SD News Watch, July 10, 2026. DEWEY-BURDOCK: KELO, December 2, 2026; no new hearing date found. This is about a new mine, so one line only. WELL: lab prices Sept 22, 2026. HEALTH: arsenic text from the base card, uranium text from the checked Nevada card, mine dangers from the National Park Service. HOUSE HABITS step (hands, shoes, vegetables): the federal page linked says only 'limit contact with soil'; the rest is common advice that needs a second source. LEFT OUT: Homestake today (only a 2005 report read), Igloo (on the Superfund card), Slim Buttes, group claims on the Cheyenne River without numbers. SECOND READER (AI, 2026-12-28): Changed after reading the pages again. SHELLS: the leaflet's words match; it doesn't say 911 (ours). It also says not to cross fences with warning signs and to note the place. WHITEWOOD: the county code (II-6.013) matches: 100 ppm, no homes on tailings, no tailings in yards, gardens or driveways, no shallow wells, call before building, tell buyers. FLOOD: the code says to tell HOMESTAKE, not the county, so the step now says so; the code prints no phone. '1977' is from the study's authors; the state's page says mine discharge hurt the creek until 1984. HABITS step now links EPA's Butte page (hands, shoes, scrub vegetables, children and bare dirt): this fixes the missing source. URANIUM step: EPA's leaflet (October 2014) is for families of a Navajo Nation school; it doesn't mention camping, so 'camp' was cut. FOREST SERVICE: 406-587-6710 is NOT on the Riley Pass page it was linked to, and the supervisor's office page would not open. Replaced by the Sioux Ranger District in Camp Crook, SD, 605-797-4432, from its own page, which doesn't name the North Cave Hills: call to confirm. The uranium card still prints the old number. RILEY PASS: 105 acres reclaimed, 197 not: matches. Drowning: the Park Service says 'water-filled quarries and pits'. LAB: $23 and $26 match. The seller form also lists 'Expansive Soil', which is about swelling clay."
+}

@@ -1,0 +1,194 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"forever chemicals\")",
+  "category": "water",
+  "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied.",
+  "where_it_comes_from": "PFAS get into water from factories that make or use them, from some firefighting foams, and in some places from sewage sludge spread on fields. Most people take in some PFAS from food and household things too. In EPA's tests from 2023 to 2025, 66 of 165 South Carolina water systems had a result over 4 parts per trillion (ppt) for PFOA or PFOS. They serve about 2.4 million people (Ground Truth counted them on December 30, 2026). The state also tested public wells and river and lake plants from 2020 to 2023.",
+  "health": [
+    {
+      "statement": "PFAS likely raise cholesterol, a fat in the blood.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies, a national science group, reviewed the human studies in 2022 and rated the evidence for this link \"sufficient.\" A 2025 review of 74 studies also found the link in adults, but not in pregnant women. Another 2025 review, by scientists at consulting firms, was less sure, because studies that followed people over time did not show it clearly. A 2020 review by scientists who studied one highly exposed community found no link with heart disease itself.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "PFOA likely raises the risk of kidney cancer in people with high exposure for years. Expert groups do not fully agree on how strong the proof in people is.",
+      "certainty": "moderate",
+      "who_studied": "A study of 32,254 adults whose water was polluted by a chemical plant, or who worked there, found more kidney cancer with more PFOA, but chance could not be ruled out. That research grew out of a lawsuit settlement paid for by the company that ran the plant, and a science panel chosen under the settlement ran it. The National Academies (2022) rated the kidney cancer link \"sufficient.\" The World Health Organization's cancer agency (IARC) said in 2023 that PFOA causes cancer, based mostly on animal studies and on changes seen in exposed people. It called the direct proof in people \"limited\" and PFOS only \"possibly\" cancer-causing. A 2025 review of three blood-test studies (1,011 patients) found no clear link.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "PFOA and PFOS in the mother's blood are likely linked with slightly lower birth weight.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated slower growth before and after birth \"sufficient.\" A 2023 review of 21 studies found babies weighed about 2 ounces (59 grams) less for each tenfold rise in the mother's PFOA. Some scientists think part of this may come from normal body changes in pregnancy and not from PFAS. In a town with very high PFAS in its water, boys weighed slightly less and girls slightly more.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "PFAS may also be linked with testicular cancer, high blood pressure in pregnancy, changes in liver tests, thyroid disease and ulcerative colitis (a bowel disease). This is not settled.",
+      "certainty": "low",
+      "who_studied": "The National Academies (2022) rated these links \"limited or suggestive.\" The science panel that studied the highly exposed community found a \"probable link\" in 2012 between PFOA and most of them. In 2020, former panel members said the evidence overall was still limited.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "GenX and other PFAS from the plant near Fayetteville got into people's bodies. We don't know yet what most of them do to health over many years.",
+      "certainty": "unknown",
+      "who_studied": "Researchers at North Carolina State University and others. In 344 people in Wilmington tested in 2017 and 2018, GenX was not found in the blood, but three other PFAS from the plant were in more than 85 of every 100 people. Their levels fell by about a quarter to two thirds in six months. Later, among 1,020 people in the wider study, 29 of every 100 had a total for some older PFAS above 20 parts per billion, a level where experts advise extra health checks.",
+      "sources": [
+        "PMID:32697103",
+        "https://genxstudy.ncsu.edu/our-findings/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drank water high in PFAS for years, such as people living near a polluted site, and people who work where PFAS are made. Pregnancy, early childhood and older age are times when the body may be more sensitive. PFAS can pass to a baby before birth and in breast milk. Even so, ATSDR says the benefits of breastfeeding outweigh the possible risks from PFAS, based on what is known now.",
+  "limits": [
+    {
+      "label": "EPA legal limit for PFOA (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Set in 2024. Systems must meet it by April 26, 2029. In May 2026 EPA proposed letting systems ask for two more years, to April 2031. That was not final when we checked on December 25, 2026. The limit is a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "EPA legal limit for PFOS (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Same dates and same yearly average as PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "EPA health goal for PFOA and PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "A goal, not enforceable. EPA lists heart, immune and liver effects and some cancers as the reasons.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for PFHxS, PFNA and GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt for each one, in the 2024 rule. EPA proposed in May 2026 to drop these three limits. That was not final when we checked on December 25, 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "EPA limit for a mix of four PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "A score, called a Hazard Index, that adds up PFHxS, PFNA, GenX and PFBS. Over 1 is over the limit. EPA proposed in May 2026 to drop this one too. Not final when we checked.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "South Carolina legal limit for tap water",
+      "value": "none of its own",
+      "unit": "",
+      "note": "We found none. The federal limits above are the ones that will count, starting in 2029.",
+      "source": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas/pfas-bureau-water"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA does not regulate private wells. Use the public water limits as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your water company for its newest PFOA and PFOS results, its yearly average, and what it plans to do. Ask too if it filters for PFAS now. A regular treatment plant doesn't take them out.",
+      "cost": "free",
+      "source": "https://www.des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas/pfas-drinking-water-sampling-results"
+    },
+    {
+      "step": "Don't boil water to get rid of PFAS. EPA says heating or boiling can't remove them. You can still bathe and shower. EPA says only a small amount gets in through the skin.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "If you breastfeed, ATSDR and CDC advise most mothers to keep going, and to bring questions to their doctor. Mixing formula with water high in PFAS? Use other water or a certified filter (next step). On a well, use bottled water until nitrate is tested too. Ready-to-feed formula needs no water.",
+      "cost": "free",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "To lower PFAS at home, look for a filter certified to NSF/ANSI 53 or NSF/ANSI 58 \"for PFAS reduction.\" Reverse osmosis, activated carbon and ion exchange filters can all work. Change the filter on schedule, because an old one can let more PFAS through.",
+      "cost": "about $20 to more than $1,000, plus new filters",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "Don't expect a filter to promise zero. NSF says a certified filter must bring PFAS below 20 ppt. EPA says certification doesn't yet show that a filter gets down to its limit of 4 ppt, but that lowering PFAS still helps.",
+      "cost": "free",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    },
+    {
+      "step": "On a home well? You can apply to the state for a free PFAS test. The form is on its page, in English and Spanish. If PFAS are found, the state says you may qualify for a filter, or for money to connect to public water.",
+      "cost": "free",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Buying a filter yourself? Ask the state well line which kind works for a whole house or for one tap: 1-888-761-5989. Then test the treated water. A private lab may charge several hundred dollars, so ask the price first.",
+      "cost": "varies",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Do you eat fish you catch? In 2023 the state suggested that everyone eat less largemouth bass, bluegill, redear sunfish and black crappie because of PFAS, and only the fillets. See the fish card.",
+      "cost": "free",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for its PFOA and PFOS yearly averages, and its plan.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State well line (1-888-761-5989)",
+      "why": "Ask how to test a home well, how to disinfect it, and which treatment works.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about PFAS. ATSDR also has a sheet to take to your doctor. A blood test can show some PFAS in your blood, but it can't tell you if you will get sick.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce PFOA and PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "A PFAS test shows the water on the day it was taken, and only for the PFAS the lab looked for. The highest result is not the average, and neither one is a test of your own tap. Some systems have no result in the files we used. That does not mean there is no PFAS. Most studies compare groups of people, so they can't say what will happen to you. Many looked at people who also took in PFAS from food and other sources. The best known community studies looked at people with far more PFOA in their blood than most Americans. They were paid for under a lawsuit settlement. Where this app gives an average for a South Carolina system, it says who worked it out. A system may have added treatment since its last test. The federal limits may change: two EPA proposals and a court case were still open in December 2026. Nobody tests home wells unless the owner asks or there is an investigation.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 66 of 165 systems and 2,422,132 people counted in site-data/SC pfas.json. State tables: https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf and https://des.sc.gov/sites/des/files/media/document/PFAS%20Drinking%20Water%20Strategy%20%28Data%29.pdf"
+}

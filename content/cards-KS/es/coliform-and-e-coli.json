@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo o a un manantial desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un mal sello. El agua de la ciudad tiene tratamiento, pero las tuberías rotas, las inundaciones y las tormentas pueden traer avisos de hervir. En los últimos cinco años, siete sistemas comunitarios de Kansas tuvieron una infracción por E. coli (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). La más nueva fue en Barnard, en 2025. El archivo de la EPA no tiene ninguna abierta.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes de los pozos privados causaron probablemente casi todas las visitas a emergencias por enfermedad del estómago ligadas al agua de tomar, aunque solo cerca de un tercio de la gente usa pozos. No se sabe si pasa lo mismo en Kansas.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. La universidad Kansas State y el estado dicen que se analicen cada año, pero le toca al dueño.",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo). Pregunte de cuál es: 'hervir' o 'no tomar'. Los pasos son distintos. No encontramos en Kansas una lista de avisos. ¿No contestan? Llame al estado: 785-296-5514.",
+      "cost": "gratis",
+      "source": "https://www.kdhe.ks.gov/468/Disruption-in-Water-Service"
+    },
+    {
+      "step": "Aviso de 'hervir el agua': el estado dice que hierva el agua un minuto y la deje enfriar. Hágalo para tomar, cocinar, hacer hielo, lavarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, el estado dice que use solo fórmula enlatada que no necesita agua. Hervir mata los gérmenes. No quita plomo, nitrato, metales, toxinas de algas ni combustible.",
+      "cost": "gratis",
+      "source": "https://www.kdhe.ks.gov/468/Disruption-in-Water-Service"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Usa un pozo o un manantial? La universidad Kansas State y el estado dicen que lo analice cada año, y después de una inundación o un arreglo. Hágalo también si el agua se ve, huele o sabe distinta. Casi todas las oficinas de extensión del condado tienen un kit. Pida a la suya una prueba de gérmenes.",
+      "cost": "varía según el laboratorio",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "step": "Luego busque por dónde entran los gérmenes, como una tapa rota o un tanque séptico cercano. Haga desinfectar el pozo y repita la prueba. Si los gérmenes siguen, quizás necesite un equipo que trate el agua todo el tiempo. Haga otra prueba unos meses después, porque los gérmenes pueden volver.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga, aun con botas y guantes de hule. No tome el agua ni se lave con ella. Haga desinfectar y analizar el pozo antes de usarlo. Hervir no quita químicos agrícolas ni combustible.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados de sus pruebas más nuevas.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Oficina estatal de agua pública (785-296-5514)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://www.kdhe.ks.gov/468/Disruption-in-Water-Service"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Pregunte cómo analizar un pozo de casa, y el precio.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "La oficina de extensión de K-State de su condado",
+      "why": "Pregunte cómo analizar un pozo, por un kit, y qué quiere decir un resultado.",
+      "url": "https://extension.k-state.edu/about/statewide-locations/"
+    }
+  ],
+  "honest_limits": "Los gérmenes de un pozo van y vienen, así que una buena prueba no quiere decir que el pozo siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba. Este informe no puede mostrar los avisos de hervir de hoy, porque Kansas publica cada uno como un comunicado de prensa aparte. El consejo del estado sobre hervir es de octubre de 2018; lo leímos el 30 de diciembre de 2026. Cuando el registro de la EPA dice 'archived' (archivado), el trámite está cerrado. No muestra que el agua mejoró.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Boil advice: state PDF of October 2018, read as a saved copy."
+}

@@ -1,0 +1,90 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. Otros dos metales naturales, el hierro y el manganeso, pueden poner el agua oxidada u oscura y dejar manchas. En Lakeview, en el sur de Oregón, el pueblo dice que su agua tiene mucho hierro y manganeso. En 2022, 6 de 9 muestras de ahí pasaron el nivel federal recomendado para manganeso, según OPB (la radio y televisión pública de Oregón). En marzo de 2026 el pueblo dijo que su nueva planta de tratamiento debía estar lista en diciembre de 2026, con agua tratada en 2027. No pudimos confirmar si ya está lista.",
+  "limits": [
+    {
+      "label": "Nivel secundario de la EPA para el sulfato",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secundario (guía para el sabor), no es obligatorio y no es un límite de salud.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel de aviso de salud sugerido para el sulfato",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Sugerido en 2003 por un panel de expertos de la EPA y los CDC para prevenir la diarrea en los bebés. No es un límite legal.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Sulfuro de hidrógeno",
+      "value": "none",
+      "unit": "",
+      "note": "No hay una norma federal para el agua potable. La guía de olor de la EPA (3 en el número de umbral de olor) cubre el olor a huevo podrido y otros olores.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel recomendado por la EPA para manganeso",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Para bebés menores de 6 meses que toman biberón, es el nivel para 10 días de consumo. También es el nivel recomendado de por vida para todas las personas. Es un consejo, no un límite legal. Las manchas y el sabor empiezan antes, cerca de 0.05 mg/L.",
+      "source": "https://oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/gw/FeMnInGroundwater.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque de dónde viene el olor. Después de unas horas fuera de casa, huela el agua fría de la llave y luego la caliente. Si solo huele el agua caliente, es probable que la causa sea el calentador de agua, y un plomero puede cambiar la varilla de metal que tiene adentro.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/OHA_2366_Sulfur_Fact_Sheet_(ENG).pdf"
+    },
+    {
+      "step": "Si el olor está en el agua del pozo, analice coliformes y nitrato para descartar aguas negras. La autoridad de salud de Oregón dice que normalmente no hace falta una prueba para el olor mismo.",
+      "cost": "unos $20-$40 por cada prueba",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/testing-recommendations.aspx"
+    },
+    {
+      "step": "¿Su agua sale café o negra, o deja manchas? Pida a un laboratorio que analice hierro y manganeso. Si el manganeso pasa de 0.3 mg/L, no use el agua para la fórmula del bebé, y no la hierva, porque eso hace más fuerte el manganeso. Bañarse está bien. Si tiene agua del pueblo, pida al pueblo su resultado más reciente.",
+      "cost": "varía",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Si el sulfato pasa de 500 mg/L, use agua embotellada o fórmula lista para tomar para un bebé. Haga lo mismo con las bebidas nutritivas en polvo para una persona enferma o mayor. Si un bebé tiene diarrea, llame al médico. Los bebés se deshidratan rápido.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo, un filtro de carbón puede servir para niveles bajos (menos de 1 mg/L, más o menos). Los niveles más altos necesitan otro tratamiento. La cloración de choque del pozo puede ayudar, pero el olor muchas veces vuelve. Si su pozo tiene arsénico, el cloro puede subirlo, así que vuelva a analizar el agua. Nunca entre en un foso de pozo. El gas es venenoso.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), Domestic Well Safety Program (programa de pozos de casa; 541-952-9254)",
+      "why": "Preguntas sobre olor, manchas o metales en un pozo de casa.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "name": "Laboratorios de agua potable acreditados en Oregón",
+      "why": "Lista y mapa del estado. Pida por su nombre la prueba de coliformes, nitrato, sulfato, hierro o manganeso, y pregunte primero el precio.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "OSU Extension Well Water Program (programa de agua de pozo de OSU; 541-713-5009)",
+      "why": "Programa de Oregon State University para personas con pozo.",
+      "url": "https://wellwater.oregonstate.edu"
+    },
+    {
+      "name": "Pueblo de Lakeview (Town of Lakeview; 541-947-2020)",
+      "why": "Si tiene agua de Lakeview: pida los resultados más recientes de manganeso, hierro, arsénico y plomo, y pregunte si la nueva planta ya funciona.",
+      "url": "https://townoflakeview.org/water-treatment-facility/"
+    },
+    {
+      "name": "OHA Drinking Water Services (servicios de agua potable; 971-673-0405)",
+      "why": "Oficina estatal para los sistemas públicos de agua, si el agua de su pueblo sale café o huele mal y no le dan respuestas.",
+      "url": "https://yourwater.oregon.gov"
+    }
+  ],
+  "honest_limits": "El olor y el color son pistas, no una prueba. Un pozo puede oler bien y aun así tener gérmenes u otros problemas, y el agua de un pozo que huele mal puede estar bien para tomar. El sulfuro de hidrógeno se escapa del agua rápido, así que una muestra para el laboratorio se tiene que manejar de forma especial; pregunte al laboratorio cómo hacerlo. La EPA no tiene un límite legal para el manganeso, así que las infracciones en el reporte de esta aplicación no dicen nada sobre él. En Lakeview, el pueblo dijo en marzo de 2026 que las pruebas de agua obligatorias se dejaron de hacer a partir de 2022, así que no tener infracciones en los registros no quiere decir que el agua se haya analizado. No encontramos un mapa de pozos con mal olor o con mucho sulfato en Oregón.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/sulfate-and-sulfur-smell.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

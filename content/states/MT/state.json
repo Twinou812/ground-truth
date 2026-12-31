@@ -1,0 +1,1599 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      590,
+      599
+    ]
+  ],
+  "water_lookup": "https://svc.mt.gov/deq/pwsreport",
+  "water_office": {
+    "phone": "4064444400",
+    "en": "the state's drinking water program",
+    "es": "al programa estatal de agua potable"
+  },
+  "links": {
+    "boil": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+    "radon": "https://deq.mt.gov/air/Programs/radon",
+    "pfas": "https://deq.mt.gov/cleanupandrec/programs/pfas"
+  },
+  "fish_list": {
+    "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+    "read": "2026-12-29"
+  },
+  "must_have": {
+    "tribal": [
+      "083090002",
+      "083090003",
+      "083090004",
+      "083090005",
+      "083090007",
+      "083090008",
+      "083090009",
+      "083090011",
+      "083090012",
+      "083090014",
+      "083090021",
+      "083090022",
+      "083090023",
+      "083090024",
+      "083090025",
+      "083090026",
+      "083090027",
+      "083090029",
+      "083090030",
+      "083090031",
+      "083090032",
+      "083090033",
+      "083090034",
+      "083090036",
+      "083090038",
+      "083090041",
+      "083090044",
+      "083090045",
+      "083090047",
+      "083090050",
+      "083090051",
+      "083090052",
+      "083090053",
+      "083090057",
+      "083090058",
+      "083090061",
+      "083090062",
+      "083090063",
+      "083090064",
+      "083090074",
+      "083090075",
+      "083090079",
+      "083090090",
+      "083090091",
+      "083090305",
+      "083090309",
+      "083090312"
+    ],
+    "files": [
+      "local-facts.json",
+      "local-sites.json",
+      "lands.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. In Montana, EPA worked out most of its water maps by computer, and about 1 in 4 systems isn't on them at all. So a system listed here may not be yours, and yours may be missing. The order goes by how many people live inside each outline. It doesn't mean the first one serves you. No bill and no system? You may be on a well.",
+      "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. En Montana, la EPA hizo casi todos sus mapas del agua por computadora, y cerca de 1 de cada 4 sistemas no está en ellos. Así que un sistema de esta lista quizás no sea el suyo, y el suyo puede faltar. El orden va por cuánta gente vive dentro de cada contorno. No significa que el primero le sirva a usted. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Search the state's list of water systems",
+        "es": "Buscar en la lista de sistemas de agua del estado (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "59457"
+      ],
+      "heading": {
+        "en": "Water advice for King Ranch Colony, in Fergus County",
+        "es": "Consejo sobre el agua para King Ranch Colony, en el condado de Fergus"
+      },
+      "en": "Is your water from King Ranch Colony? The state's records show nitrate at 10.7 parts per million on September 30, 2026, the newest test we found. The limit is 10. It was 11.5 in June and 12.3 in March. Never give this water to a baby under 6 months or use it in formula: use bottled water. If you are pregnant, use bottled water to drink too. Boiling makes nitrate stronger. A blue or gray baby is an emergency: call 911.",
+      "es": "¿Su agua viene de King Ranch Colony? Los registros del estado muestran nitrato, 10.7 partes por millón, el 30 de septiembre de 2026, la prueba más nueva que encontramos. El límite es 10. Tuvo 11.5 en junio y 12.3 en marzo. Nunca dé esta agua a un bebé menor de 6 meses ni la use en la fórmula: use agua embotellada. Si está embarazada, tome también agua embotellada. Hervir el agua hace más fuerte el nitrato. Un bebé azul o gris es una emergencia: llame al 911.",
+      "action": {
+        "en": "If your water is from King Ranch Colony: use bottled water for baby formula, for babies, and to drink if you are pregnant. Nitrate was over the limit in September 2026. Don't boil it: that makes nitrate stronger. Ask for the newest test, or call the state: 406-444-4400.",
+        "es": "Si su agua viene de King Ranch Colony: use agua embotellada para la fórmula, para los bebés y para tomar si está embarazada. El nitrato pasaba el límite en septiembre de 2026. No la hierva: eso hace más fuerte el nitrato. Pida la prueba más nueva, o llame al estado: 406-444-4400.",
+        "priority": -1,
+        "systems": [
+          "MT0000432"
+        ]
+      },
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000432"
+      ],
+      "en": "What to do about nitrate is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, and the newest state test was still over the limit.",
+      "es": "Lea qué hacer con el nitrato en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró, y la prueba más nueva del estado todavía pasaba el límite.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "59526"
+      ],
+      "basis": {
+        "en": "EPA's emergency order",
+        "es": "la orden de emergencia de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Fort Belknap Agency, in Blaine County",
+        "es": "Consejo sobre el agua para Fort Belknap Agency, en el condado de Blaine"
+      },
+      "en": "Is your water from the Fort Belknap Agency system? In December 2025 EPA gave an emergency order after an open hatch was found on a water tank. The order says the boil notice stays until EPA ends it in writing. We found no paper that ends it, as of December 29, 2026, but we may have missed one. Ask the tribe's water office: 406-353-8313. Until they say it ended, take the water for drinking, cooking, brushing teeth and formula and boil it hard for 1 minute first.",
+      "es": "¿Su agua viene del sistema Fort Belknap Agency? En diciembre de 2025, la EPA dio una orden de emergencia después de que se encontró abierta la tapa de un tanque de agua. La orden dice que el aviso de hervir sigue hasta que la EPA lo termine por escrito. No encontramos un papel que lo termine, al 29 de diciembre de 2026, pero quizás se nos pasó. Pregunte a la oficina de agua de la tribu: 406-353-8313. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de tomar, cocinar, cepillarse los dientes o preparar fórmula.",
+      "action": {
+        "en": "If your water is from the Fort Belknap Agency system: ask if the boil notice still stands, 406-353-8313. EPA ordered it, and we found no paper that ends it. Until they say it ended, boil the water hard for 1 minute first. No answer? Call EPA: 1-800-227-8917.",
+        "es": "Si su agua viene del sistema Fort Belknap Agency: pregunte si sigue el aviso de hervir, 406-353-8313. Lo ordenó la EPA, y no encontramos un papel que lo termine. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de usarla. ¿No contestan? Llame a la EPA: 1-800-227-8917.",
+        "priority": -1,
+        "systems": [
+          "083090041"
+        ]
+      },
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/case%20filings/SDWA-08-2026-0029~1",
+      "link": {
+        "en": "Open EPA's papers on this order",
+        "es": "Abrir los papeles de la EPA sobre esta orden (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090041"
+      ],
+      "en": "What to do about the boil notice is in the box above. It comes from an EPA emergency order, which isn't in the list of violations here.",
+      "es": "Lea qué hacer con el aviso de hervir en el recuadro de arriba. Viene de una orden de emergencia de la EPA, que no está en la lista de infracciones de aquí.",
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/case%20filings/SDWA-08-2026-0029~1",
+      "link": {
+        "en": "Open EPA's papers on this order",
+        "es": "Abrir los papeles de la EPA sobre esta orden (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "59527"
+      ],
+      "basis": {
+        "en": "EPA's emergency order",
+        "es": "la orden de emergencia de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Hays/White Cow Canyon, in Blaine County",
+        "es": "Consejo sobre el agua para Hays/White Cow Canyon, en el condado de Blaine"
+      },
+      "en": "Is your water from the Hays/White Cow Canyon system? In June 2026 EPA gave an emergency order after E. coli, a sign of human or animal waste, was found in a well. The order says the boil notice stays until EPA ends it in writing. We found no paper that ends it, as of December 29, 2026, but we may have missed one. Ask the tribe's water office: 406-353-8313. Until they say it ended, take the water for drinking, cooking, brushing teeth and formula and boil it hard for 1 minute first.",
+      "es": "¿Su agua viene del sistema Hays/White Cow Canyon? En junio de 2026, la EPA dio una orden de emergencia después de que se encontró en un pozo E. coli, señal de desechos humanos o de animales. La orden dice que el aviso de hervir sigue hasta que la EPA lo termine por escrito. No encontramos un papel que lo termine, al 29 de diciembre de 2026, pero quizás se nos pasó. Pregunte a la oficina de agua de la tribu: 406-353-8313. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de tomar, cocinar, cepillarse los dientes o preparar fórmula.",
+      "action": {
+        "en": "If your water is from the Hays/White Cow Canyon system: ask if the boil notice still stands, 406-353-8313. EPA ordered it, and we found no paper that ends it. Until they say it ended, boil the water hard for 1 minute first. No answer? Call EPA: 1-800-227-8917.",
+        "es": "Si su agua viene del sistema Hays/White Cow Canyon: pregunte si sigue el aviso de hervir, 406-353-8313. Lo ordenó la EPA, y no encontramos un papel que lo termine. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de usarla. ¿No contestan? Llame a la EPA: 1-800-227-8917.",
+        "priority": -1,
+        "systems": [
+          "083090044"
+        ]
+      },
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/case%20filings/SDWA-08-2026-0042~1",
+      "link": {
+        "en": "Open EPA's papers on this order",
+        "es": "Abrir los papeles de la EPA sobre esta orden (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090044"
+      ],
+      "en": "What to do about the boil notice is in the box above. It comes from an EPA emergency order, which isn't in the list of violations here.",
+      "es": "Lea qué hacer con el aviso de hervir en el recuadro de arriba. Viene de una orden de emergencia de la EPA, que no está en la lista de infracciones de aquí.",
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/case%20filings/SDWA-08-2026-0042~1",
+      "link": {
+        "en": "Open EPA's papers on this order",
+        "es": "Abrir los papeles de la EPA sobre esta orden (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000022"
+      ],
+      "en": "The state's records show nitrate between 0.6 and 2 parts per million here on November 17, 2026, well under the limit of 10. The well behind the violations listed here had 9.94 in March and 5.71 in June 2026. Mixing formula for a baby? Ask for the newest test: 406-670-4550.",
+      "es": "Los registros del estado muestran nitrato entre 0.6 y 2 partes por millón aquí el 17 de noviembre de 2026, muy por debajo del límite de 10. El pozo de las infracciones de esta lista tuvo 9.94 en marzo y 5.71 en junio de 2026. ¿Prepara fórmula para un bebé? Pida la prueba más nueva: 406-670-4550.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0004770"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 10.8 parts per million here on March 2, 2026, over the limit of 10. Newer tests were under it: 6.2 in June and 8.07 on September 3, 2026. Nitrate goes up and down. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato aquí, 10.8 partes por millón, el 2 de marzo de 2026, por encima del límite de 10. Las pruebas más nuevas salieron por debajo: 6.2 en junio y 8.07 el 3 de septiembre de 2026. El nitrato sube y baja. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0003986"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 8.29 parts per million here on October 12, 2026, and 9.76 in March. That is under the limit of 10, but close to it. It was 10.1 in March 2025. Nitrate goes up and down. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato aquí, 8.29 partes por millón, el 12 de octubre de 2026, y 9.76 en marzo. Está por debajo del límite de 10, pero cerca. Tuvo 10.1 en marzo de 2025. El nitrato sube y baja. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001772"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 5.29 parts per million here on December 15, 2026, under the limit of 10. But it was 10.7 on September 16, 2026, and 12.5 in September 2024. Fall tests here have been the high ones. Nitrate goes up and down. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato aquí, 5.29 partes por millón, el 15 de diciembre de 2026, por debajo del límite de 10. Pero tuvo 10.7 el 16 de septiembre de 2026, y 12.5 en septiembre de 2024. Las pruebas de otoño han sido las altas. El nitrato sube y baja. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0004563"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 9.8 parts per million here on November 5, 2026, just under the limit of 10. They also show E. coli, a sign of human or animal waste, on July 1, 2026. Germ tests since then were clean, the newest on December 1. Nitrate goes up and down. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato aquí, 9.8 partes por millón, el 5 de noviembre de 2026, apenas por debajo del límite de 10. También muestran E. coli, señal de desechos humanos o de animales, el 1 de julio de 2026. Las pruebas de gérmenes salieron limpias desde entonces, la más nueva el 1 de diciembre. El nitrato sube y baja. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001786"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 9.9 parts per million in the north well on September 17, 2026, just under the limit of 10. The south well had 2.44. The north well had 11.3 in September 2025. Nitrate goes up and down. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato, 9.9 partes por millón, en el pozo del norte el 17 de septiembre de 2026, apenas por debajo del límite de 10. El pozo del sur tuvo 2.44. El del norte tuvo 11.3 en septiembre de 2025. El nitrato sube y baja. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001646"
+      ],
+      "en": "This system has a new well. The state's records show no arsenic found in it in 2026. The violations listed here are from its old supply, which had 39 parts per billion in June 2025. The limit is 10. Ask if the old well is still used.",
+      "es": "Este sistema tiene un pozo nuevo. Los registros del estado no muestran arsénico en él en 2026. Las infracciones de esta lista son de su fuente vieja, que tuvo 39 partes por mil millones en junio de 2025. El límite es 10. Pregunte si todavía se usa el pozo viejo.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000359"
+      ],
+      "en": "The state's records show uranium coming down here in 2026: 25.8 parts per billion in May, 15.2 in July and 12.9 on October 29. The limit is 30, as a yearly average. EPA's list shows violations through early 2026. Ask the town for the newest test and what changed: 406-287-3972.",
+      "es": "Los registros del estado muestran que aquí el uranio bajó en 2026: 25.8 partes por mil millones en mayo, 15.2 en julio y 12.9 el 29 de octubre. El límite es 30, como promedio del año. La lista de la EPA muestra infracciones hasta principios de 2026. Pida al pueblo la prueba más nueva y pregunte qué cambió: 406-287-3972.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "uranium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090312"
+      ],
+      "advice": true,
+      "en": "EPA's file shows fluoride over the limit of 4 parts per million here into 2026, and marks it as archived. That closes the paperwork. It doesn't show that the water got better. Over many years, too much can harm bones and teeth, and children's teeth are the most at risk. Ask the tribe's water office for the newest test, and ask your child's dentist about it.",
+      "es": "El archivo de la EPA muestra que aquí el fluoruro pasó el límite de 4 partes por millón hasta 2026, y lo marca como archivado. Eso cierra el trámite. No muestra que el agua mejoró. Por muchos años, demasiado puede dañar los huesos y los dientes, y los dientes de los niños corren más riesgo. Pida la prueba más nueva a la oficina de agua de la tribu, y pregunte al dentista de su hijo.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000239"
+      ],
+      "en": "The state's records show trihalomethanes, made when chlorine cleans river water, at 110 parts per billion in March 2026, 100 in June, 36 in September and 59 on December 14. The limit is 80, as a yearly average. Ground Truth worked out that these four average about 76, just under it. Ask the city for its own average: 406-353-2361.",
+      "es": "Los registros del estado muestran trihalometanos, que se forman cuando el cloro limpia el agua de río: 110 partes por mil millones en marzo de 2026, 100 en junio, 36 en septiembre y 59 el 14 de diciembre. El límite es 80, como promedio del año. Ground Truth calculó que las cuatro dan un promedio de cerca de 76, apenas por debajo. Pida a la ciudad su propio promedio: 406-353-2361.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000514"
+      ],
+      "advice": true,
+      "en": "The state's records show trihalomethanes, made when chlorine cleans water, at 133 parts per billion in February 2026, 80 in May, 0 in August and 154 on November 16. The limit is 80, as a yearly average. Ground Truth worked out that these four average about 92, over it. The risk builds over years. A filter certified for it can help. Ask what is being done. EPA's two public files don't agree on the newest one: one says it is open, the other says archived. We show it as open.",
+      "es": "Los registros del estado muestran trihalometanos, que se forman cuando el cloro limpia el agua: 133 partes por mil millones en febrero de 2026, 80 en mayo, 0 en agosto y 154 el 16 de noviembre. El límite es 80, como promedio del año. Ground Truth calculó que las cuatro dan un promedio de cerca de 92, por encima. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pregunte qué se está haciendo. Los dos archivos públicos de la EPA no coinciden en la más nueva: uno dice que sigue abierta y el otro que está archivada. La mostramos abierta.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0004072"
+      ],
+      "advice": true,
+      "en": "The state's records show trihalomethanes, made when chlorine cleans water, jumping up and down here: 109 parts per billion in May 2026, 501 on August 11 and 0 on November 9. The limit is 80, as a yearly average. The risk builds over years. A filter certified for it can help. Ask what is being done. EPA's two public files don't agree on the newest one: one says it is open, the other says archived. We show it as open.",
+      "es": "Los registros del estado muestran que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, suben y bajan mucho: 109 partes por mil millones en mayo de 2026, 501 el 11 de agosto y 0 el 9 de noviembre. El límite es 80, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pregunte qué se está haciendo. Los dos archivos públicos de la EPA no coinciden en la más nueva: uno dice que sigue abierta y el otro que está archivada. La mostramos abierta.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000007"
+      ],
+      "advice": true,
+      "en": "The state's records show haloacetic acids, made when chlorine cleans water, at 60 parts per billion in February 2026, 55 in May, 72 in August and 77 on November 17. The limit is 60, as a yearly average. Ground Truth worked out that these four average 66, over it. The risk builds over years. A filter certified for it can help. Ask what is being done. EPA's two public files don't agree on the newest one: one says it is open, the other says archived. We show it as open.",
+      "es": "Los registros del estado muestran ácidos haloacéticos, que se forman cuando el cloro limpia el agua: 60 partes por mil millones en febrero de 2026, 55 en mayo, 72 en agosto y 77 el 17 de noviembre. El límite es 60, como promedio del año. Ground Truth calculó que las cuatro dan un promedio de 66, por encima. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pregunte qué se está haciendo. Los dos archivos públicos de la EPA no coinciden en la más nueva: uno dice que sigue abierta y el otro que está archivada. La mostramos abierta.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090041"
+      ],
+      "en": "EPA's file also shows trihalomethanes, made when chlorine cleans river water, over the limit here into 2026, and marks it as archived. That closes the paperwork. It doesn't show that the water got better. The risk builds over years. Ask the tribe's water office for the newest number: 406-353-8313.",
+      "es": "El archivo de la EPA también muestra aquí trihalometanos, que se forman cuando el cloro limpia el agua de río, por encima del límite hasta 2026, y lo marca como archivado. Eso cierra el trámite. No muestra que el agua mejoró. El riesgo crece con los años. Pida el número más nuevo a la oficina de agua de la tribu: 406-353-8313.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0002939"
+      ],
+      "en": "The state's records show trihalomethanes under the limit here all through 2026. The newest was 42 parts per billion on November 10. The limit is 80, as a yearly average.",
+      "es": "Los registros del estado muestran los trihalometanos por debajo del límite aquí durante todo 2026. La más nueva fue 42 partes por mil millones el 10 de noviembre. El límite es 80, como promedio del año.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000304"
+      ],
+      "advice": true,
+      "en": "This town's water comes from a mountain lake. State and EPA records show it hasn't met the rule to filter it, month after month since March 2025. A filter takes out germs that chlorine can miss. Germ tests here were clean, the state's records show. A weak immune system, or a baby at home? Ask your doctor about this water. Ask the town when a filter will come: 406-859-3821.",
+      "es": "El agua de este pueblo viene de un lago de montaña. Los registros del estado y de la EPA muestran que no ha cumplido la regla de filtrarla, mes tras mes desde marzo de 2025. Un filtro quita gérmenes que el cloro puede no matar. Las pruebas de gérmenes salieron limpias, según los registros del estado. ¿Tiene las defensas bajas, o un bebé en casa? Pregunte a su médico por esta agua. Pregunte al pueblo cuándo habrá un filtro: 406-859-3821.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000199"
+      ],
+      "en": "The state's records show missed checks on the filter and the germ killer here through January 2026. Germ tests were clean, the newest on December 17, 2026. A missed check means nobody can say how well it worked those days. Ask the town if the checks are done now, or call the state: 406-444-4400.",
+      "es": "Los registros del estado muestran que faltaron revisiones del filtro y del desinfectante aquí hasta enero de 2026. Las pruebas de gérmenes salieron limpias, la más nueva el 17 de diciembre de 2026. Si falta una revisión, nadie puede decir qué tan bien funcionó esos días. Pregunte al pueblo si ya se hacen, o llame al estado: 406-444-4400.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000250"
+      ],
+      "en": "Germs showed up in tests from September 29 to October 5, 2025. Tests since then were clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 406-444-4400.",
+      "es": "Hubo gérmenes en pruebas del 29 de septiembre al 5 de octubre de 2025. Desde entonces las pruebas salieron limpias, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 406-444-4400.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001262"
+      ],
+      "en": "Germs showed up in tests from September to November 2025. The test on December 1, 2026 was clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 406-444-4400.",
+      "es": "Hubo gérmenes en pruebas de septiembre a noviembre de 2025. La prueba del 1 de diciembre de 2026 salió limpia, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 406-444-4400.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0002132"
+      ],
+      "en": "Germs showed up in tests in November 2025. The test on December 2, 2026 was clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 406-444-4400.",
+      "es": "Hubo gérmenes en pruebas de noviembre de 2025. La prueba del 2 de diciembre de 2026 salió limpia, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 406-444-4400.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0004873"
+      ],
+      "en": "Germs showed up in tests from May to August 11, 2026. The last three, through December 1, 2026, were clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 406-444-4400.",
+      "es": "Hubo gérmenes en pruebas de mayo al 11 de agosto de 2026. Las últimas tres, hasta el 1 de diciembre de 2026, salieron limpias, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 406-444-4400.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001772",
+        "083090064",
+        "083090009"
+      ],
+      "en": "EPA's file shows a problem with the germ rule still open here. It doesn't say which step is missing, or whether germs are in the water now. Ask the people who run it for the newest germ test, and what is left to fix.",
+      "es": "El archivo de la EPA muestra aquí un problema con la regla de gérmenes todavía abierto. No dice qué paso falta, ni si ahora hay gérmenes en el agua. Pida la prueba de gérmenes más nueva a quienes lo manejan, y pregunte qué falta por arreglar.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090002",
+        "083090011",
+        "083090012"
+      ],
+      "en": "The groundwater rule is about keeping germs out of wells. EPA's file shows a problem here still open. It doesn't say germs were found. It can mean a repair or a step wasn't finished on time. Ask the tribe's water office what is left to do.",
+      "es": "La regla del agua subterránea trata de que no entren gérmenes en los pozos. El archivo de la EPA muestra aquí un problema todavía abierto. No dice que se encontraron gérmenes. Puede ser un arreglo o un paso que no se terminó a tiempo. Pregunte a la oficina de agua de la tribu qué falta por hacer.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090090"
+      ],
+      "en": "EPA's file shows a problem with a rule on treating lake and river water, open here since December 2022. It doesn't say what step is missing. Ask the tribe's water office what is left to do.",
+      "es": "El archivo de la EPA muestra un problema con una regla sobre el tratamiento del agua de lagos y ríos, abierto aquí desde diciembre de 2022. No dice qué paso falta. Pregunte a la oficina de agua de la tribu qué falta por hacer.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090052"
+      ],
+      "en": "EPA's file shows a lead and copper rule problem still open here. It is about a step the rule asks for, and it doesn't say lead was found. Ask what is missing, and for the newest lead test.",
+      "es": "El archivo de la EPA muestra aquí un problema con la regla de plomo y cobre todavía abierto. Es por un paso que pide la regla, y no dice que se encontró plomo. Pregunte qué falta, y pida la prueba más nueva de plomo.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0003229"
+      ],
+      "en": "The 66 parts per billion of lead in EPA's file came from five taps tested in July 2024. The state's records show two newer rounds far lower: 9 in September 2024 and 2 on April 13, 2025. The action level is 15. Lead comes from pipes, so your own tap may differ. A child under 6, or a baby on the way? Ask how to get your tap tested.",
+      "es": "Las 66 partes por mil millones de plomo del archivo de la EPA vienen de cinco llaves analizadas en julio de 2024. Los registros del estado muestran dos rondas más nuevas mucho más bajas: 9 en septiembre de 2024 y 2 el 13 de abril de 2025. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. ¿Tiene un niño menor de 6 años, o espera un bebé? Pregunte cómo analizar su llave.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0001599"
+      ],
+      "en": "The 37 parts per billion of lead in EPA's file came from tests in September 2023. The state's records show two newer rounds far lower: 2 in June 2024 and none found on September 20, 2024. The action level is 15. Lead comes from pipes, so your own tap may differ. A child under 6, or a baby on the way? Ask how to get your tap tested.",
+      "es": "Las 37 partes por mil millones de plomo del archivo de la EPA vienen de pruebas de septiembre de 2023. Los registros del estado muestran dos rondas más nuevas mucho más bajas: 2 en junio de 2024 y nada el 20 de septiembre de 2024. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. ¿Tiene un niño menor de 6 años, o espera un bebé? Pregunte cómo analizar su llave.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0003035"
+      ],
+      "en": "EPA's file gives 24 parts per billion of lead here, from August 2023. The newest round in the state's records, on September 29, 2026, was far lower: 2. The action level is 15. Lead comes from pipes, so your own tap may differ. A child under 6, or a baby on the way? Ask how to get your tap tested.",
+      "es": "El archivo de la EPA da 24 partes por mil millones de plomo aquí, de agosto de 2023. La ronda más nueva en los registros del estado, del 29 de septiembre de 2026, fue mucho más baja: 2. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. ¿Tiene un niño menor de 6 años, o espera un bebé? Pregunte cómo analizar su llave.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000259",
+        "MT0003229"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "Ask for the newest PFAS (forever chemicals) test, and if your area gets water from the well that had it. In EPA's tests, one sample here was over the federal limit of 4 parts per trillion for PFOS. That limit is a yearly average and doesn't apply yet, so one test isn't a violation.",
+      "es": "Pida la prueba más nueva de los PFAS (químicos eternos), y pregunte si a su zona llega agua del pozo que los tuvo. En las pruebas de la EPA, una muestra de aquí pasó el límite federal de 4 partes por billón de PFOS. Ese límite es un promedio del año y todavía no se aplica, así que una prueba no es una infracción.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MT0000274"
+      ],
+      "en": "The December 2025 flood hit Libby's water, and health notices went out. News reports say the last one was lifted on March 13, 2026. The state's records show clean germ tests through December 15, 2026. Never heard that it ended? Call the city: 406-293-1278.",
+      "es": "La inundación de diciembre de 2025 afectó el agua de Libby, y hubo avisos de salud. Según las noticias, el último se quitó el 13 de marzo de 2026. Los registros del estado muestran pruebas de gérmenes limpias hasta el 15 de diciembre de 2026. ¿Nunca oyó que terminó? Llame a la ciudad: 406-293-1278.",
+      "url": "https://svc.mt.gov/deq/pwsreport",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "083090002",
+        "083090003",
+        "083090004",
+        "083090005",
+        "083090007",
+        "083090008",
+        "083090009",
+        "083090011",
+        "083090012",
+        "083090014",
+        "083090021",
+        "083090022",
+        "083090023",
+        "083090024",
+        "083090025",
+        "083090026",
+        "083090027",
+        "083090029",
+        "083090030",
+        "083090031",
+        "083090032",
+        "083090033",
+        "083090034",
+        "083090036",
+        "083090038",
+        "083090041",
+        "083090044",
+        "083090045",
+        "083090047",
+        "083090050",
+        "083090051",
+        "083090052",
+        "083090053",
+        "083090057",
+        "083090058",
+        "083090061",
+        "083090062",
+        "083090063",
+        "083090064",
+        "083090074",
+        "083090075",
+        "083090079",
+        "083090090",
+        "083090091",
+        "083090305",
+        "083090309",
+        "083090312"
+      ],
+      "en": "This is a system on tribal land. EPA checks it, not the state. Call the tribe's water office first. No answer? Call EPA's office for Montana and ask for the drinking water program: 1-800-227-8917.",
+      "es": "Este es un sistema en tierras tribales. Lo revisa la EPA, no el estado. Llame primero a la oficina de agua de la tribu. ¿No contestan? Llame a la oficina de la EPA para Montana y pida el programa de agua potable: 1-800-227-8917.",
+      "url": "https://www.epa.gov/region8-waterops",
+      "link": {
+        "en": "EPA's drinking water office for tribes here",
+        "es": "La oficina de agua potable de la EPA para las tribus de aquí (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "en": "No agency checks a private well in Montana. The owner has to. The state says to test for bacteria and nitrate every year, and after a flood or a change in taste or smell. Ask for arsenic, uranium and lead at least once. The state's lab can tell you the price: 1-800-821-7284. Not sure what a result means? Montana State University's well program can help: 406-994-7381.",
+      "es": "Ninguna agencia revisa un pozo privado en Montana. Le toca al dueño. El estado dice que analice las bacterias y el nitrato cada año, y después de una inundación o un cambio de sabor u olor. Pida arsénico, uranio y plomo al menos una vez. El laboratorio del estado le dice el precio: 1-800-821-7284. ¿No sabe qué significa un resultado? El programa de pozos de Montana State University ayuda: 406-994-7381.",
+      "url": "https://deq.mt.gov/Water/resources",
+      "link": {
+        "en": "Read the state's page on wells",
+        "es": "Leer la página del estado sobre los pozos (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Broadwater",
+        "Deer Lodge",
+        "Jefferson",
+        "Lewis and Clark",
+        "Madison",
+        "Powell",
+        "Silver Bow"
+      ],
+      "en": "A federal study tested 128 wells in seven counties here from 2007 to 2010, most of them home wells. About 4 in 10 had a natural radioactive substance, like uranium or radon, over a drinking water limit or guide. It was most common in granite, between Butte and Helena. Ask the lab for uranium by name: many basic tests leave it out.",
+      "es": "Un estudio federal analizó 128 pozos en siete condados de aquí de 2007 a 2010, casi todos de casas. Cerca de 4 de cada 10 tenían una sustancia radiactiva natural, como uranio o radón, por encima de un límite o guía del agua potable. Fue más común en el granito, entre Butte y Helena. Pida al laboratorio la prueba de uranio por su nombre: muchas pruebas básicas no la incluyen.",
+      "url": "https://dphhs.mt.gov/publichealth/Epidemiology/TEPH/ehresources/safedrinkingwater",
+      "link": {
+        "en": "Read the state's summary",
+        "es": "Leer el resumen del estado (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Cascade"
+      ],
+      "en": "Do you have a home well near Malmstrom Air Force Base or the Great Falls airport? The state lists it as a place it is looking at for PFAS, the forever chemicals in some firefighting foam. We found no public results for home wells nearby. That doesn't mean there are none. Ask the state what is known about your area: 406-444-4400.",
+      "es": "¿Tiene un pozo cerca de la base aérea Malmstrom o el aeropuerto de Great Falls? El estado lo tiene en su lista de lugares que estudia por los PFAS, los químicos eternos de algunas espumas contra incendios. No encontramos resultados públicos de pozos de casas cercanas. Eso no quiere decir que no haya. Pregunte al estado qué se sabe de su zona: 406-444-4400.",
+      "url": "https://deq.mt.gov/cleanupandrec/programs/pfas",
+      "link": {
+        "en": "Read the state's PFAS page",
+        "es": "Leer la página del estado sobre los PFAS (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Lewis and Clark"
+      ],
+      "en": "Do you have a home well near Fort Harrison or the Helena airport? The state lists it as a place it is looking at for PFAS, the forever chemicals in some firefighting foam. We found no public results for home wells nearby. That doesn't mean there are none. Ask the state what is known about your area: 406-444-4400.",
+      "es": "¿Tiene un pozo cerca de Fort Harrison o el aeropuerto de Helena? El estado lo tiene en su lista de lugares que estudia por los PFAS, los químicos eternos de algunas espumas contra incendios. No encontramos resultados públicos de pozos de casas cercanas. Eso no quiere decir que no haya. Pregunte al estado qué se sabe de su zona: 406-444-4400.",
+      "url": "https://deq.mt.gov/cleanupandrec/programs/pfas",
+      "link": {
+        "en": "Read the state's PFAS page",
+        "es": "Leer la página del estado sobre los PFAS (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Valley"
+      ],
+      "en": "Do you have a home well near the old Glasgow Air Force Base? The state lists it as a place it is looking at for PFAS, the forever chemicals in some firefighting foam. We found no public results for home wells nearby. That doesn't mean there are none. Ask the state what is known about your area: 406-444-4400.",
+      "es": "¿Tiene un pozo cerca de la vieja base aérea de Glasgow? El estado lo tiene en su lista de lugares que estudia por los PFAS, los químicos eternos de algunas espumas contra incendios. No encontramos resultados públicos de pozos de casas cercanas. Eso no quiere decir que no haya. Pregunte al estado qué se sabe de su zona: 406-444-4400.",
+      "url": "https://deq.mt.gov/cleanupandrec/programs/pfas",
+      "link": {
+        "en": "Read the state's PFAS page",
+        "es": "Leer la página del estado sobre los PFAS (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "59923",
+        "59935"
+      ],
+      "en": "Live in or near Libby or Troy? Old vermiculite from the mine can hold asbestos. It can be in yards, gardens, attics and walls. Call the county's asbestos hotline, 406-291-5335, before you dig, landscape, remodel, repair or tear down, and before you sell or divide land. A county rule covers this. Found shiny, flaky rock? Stop, don't touch it or sweep it, keep children away, and call. We don't show which properties were cleaned. The hotline can look up yours.",
+      "es": "¿Vive en Libby o Troy, o cerca? La vieja vermiculita de la mina puede tener asbesto. Puede estar en patios, jardines, áticos y paredes. Llame a la línea de asbesto del condado, 406-291-5335, antes de excavar, arreglar el jardín, remodelar, reparar o demoler, y antes de vender o dividir un terreno. Una regla del condado cubre esto. ¿Encontró piedra brillante en hojuelas? Pare, no la toque ni la barra, aleje a los niños y llame. No mostramos qué propiedades se limpiaron. La línea puede buscar la suya.",
+      "action": {
+        "en": "In or near Libby or Troy: call the asbestos hotline, 406-291-5335, before you dig, remodel or tear anything down. Found shiny, flaky vermiculite? Don't touch it. Keep children away, and call.",
+        "es": "En Libby o Troy, o cerca: llame a la línea de asbesto, 406-291-5335, antes de excavar, remodelar o demoler. ¿Encontró vermiculita brillante en hojuelas? No la toque. Aleje a los niños, y llame.",
+        "priority": 1
+      },
+      "url": "https://lcarp.org/arp-hotline/",
+      "link": {
+        "en": "Open the asbestos hotline page",
+        "es": "Abrir la página de la línea de asbesto (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "59923"
+      ],
+      "en": "The December 2025 flood may have moved mine dirt with asbestos onto land near Libby, the state said. By August 2026 it had looked at 56 yards, and 27 of them needed soil samples. If it finds contaminated material in a private yard, it says it will pay to remove it and bring clean fill. Flood mud or rock in your yard? Don't dig or dry sweep it. Call 406-291-5335 first.",
+      "es": "La inundación de diciembre de 2025 pudo llevar tierra de la mina con asbesto a terrenos cerca de Libby, dijo el estado. Hasta agosto de 2026 había revisado 56 patios, y 27 necesitaban muestras de tierra. Si encuentra material contaminado en un patio privado, dice que pagará por sacarlo y traer tierra limpia. ¿Tiene lodo o piedra de la inundación? No excave ni lo barra en seco. Llame antes al 406-291-5335.",
+      "url": "https://deq.mt.gov/News/pressrelease-folder/news-article-deq-completes-libby-creek-stabilization",
+      "link": {
+        "en": "Read the state's August 2026 update",
+        "es": "Leer el informe del estado de agosto de 2026 (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Silver Bow"
+      ],
+      "en": "Old mining and smelting left lead and arsenic in dirt in parts of Butte. The county's program tests yards and indoor dust for free: 406-497-5040. Blood lead tests are free for people who live here: 406-497-5003. EPA lowered the level that calls for a cleanup, and added more than 7,000 properties to the program. Keep shoes at the door, and wash children's hands before they eat.",
+      "es": "Las viejas minas y fundiciones dejaron plomo y arsénico en la tierra de partes de Butte. El programa del condado analiza gratis los patios y el polvo de la casa: 406-497-5040. Las pruebas de plomo en la sangre son gratis para quienes viven aquí: 406-497-5003. La EPA bajó el nivel que obliga a limpiar, y agregó más de 7,000 propiedades al programa. Deje los zapatos en la puerta, y lave las manos de los niños antes de comer.",
+      "action": {
+        "en": "If you live in Butte, have your yard and house dust tested for lead and arsenic. It's free: 406-497-5040.",
+        "es": "Si vive en Butte, pida que analicen el plomo y el arsénico de su patio y del polvo de su casa. Es gratis: 406-497-5040.",
+        "priority": 3
+      },
+      "url": "https://www.epa.gov/butte/factsheet-what-know-about-epas-proposed-plan-addressing-lead-residential-soils-0",
+      "link": {
+        "en": "Read EPA's fact sheet for Butte",
+        "es": "Leer la hoja de la EPA sobre Butte (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "59711"
+      ],
+      "en": "An old smelter left lead and arsenic in dirt around Anaconda. EPA has cleaned many yards, and work goes on. Before you buy, garden or dig, ask EPA if your yard was tested and if you need a permit: 1-800-227-8917. Keep shoes at the door, and wash children's hands before they eat.",
+      "es": "Una vieja fundición dejó plomo y arsénico en la tierra alrededor de Anaconda. La EPA ha limpiado muchos patios, y el trabajo sigue. Antes de comprar, sembrar o excavar, pregunte a la EPA si se analizó su patio y si necesita un permiso: 1-800-227-8917. Deje los zapatos en la puerta, y lave las manos de los niños antes de comer.",
+      "url": "https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0800403",
+      "link": {
+        "en": "Open EPA's page on this site",
+        "es": "Abrir la página de la EPA sobre este sitio (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "59635"
+      ],
+      "en": "An old smelter left lead and arsenic in dirt around East Helena. EPA has cleaned many yards, and work goes on. Before you buy, garden or dig, ask EPA if your yard was tested and if you need a permit: 1-800-227-8917. Keep shoes at the door, and wash children's hands before they eat.",
+      "es": "Una vieja fundición dejó plomo y arsénico en la tierra alrededor de East Helena. La EPA ha limpiado muchos patios, y el trabajo sigue. Antes de comprar, sembrar o excavar, pregunte a la EPA si se analizó su patio y si necesita un permiso: 1-800-227-8917. Deje los zapatos en la puerta, y lave las manos de los niños antes de comer.",
+      "url": "https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0800377",
+      "link": {
+        "en": "Open EPA's page on this site",
+        "es": "Abrir la página de la EPA sobre este sitio (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "The state has maps of cleanup places, spills and old tanks. They aren't in this report. Nobody has told us in writing if we may reuse them, and some of their codes aren't explained. To ask about a place near your home, call the state: 406-444-2544.",
+      "es": "El estado tiene mapas de lugares de limpieza, derrames y tanques viejos. No están en este informe. Nadie nos ha dicho por escrito si podemos usarlos, y algunos de sus códigos no están explicados. Para preguntar por un lugar cerca de su casa, llame al estado: 406-444-2544.",
+      "url": "https://deq.mt.gov/",
+      "link": {
+        "en": "Open the state environment department's site",
+        "es": "Abrir el sitio del departamento ambiental del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Missoula"
+      ],
+      "en": "On July 9, 2026 Missoula County put a one-year pause on new data centers outside the city. In December the city voted for a two-year pause, a news report says. To speak up, ask your city or county when it meets next.",
+      "es": "El 9 de julio de 2026, el condado de Missoula puso una pausa de un año para los centros de datos nuevos fuera de la ciudad. En diciembre la ciudad aprobó una pausa de dos años, según una noticia. Para opinar, pregunte a su ciudad o condado cuándo es la próxima reunión.",
+      "url": "https://www.mtpr.org/montana-news/2026-07-10/missoula-county-approves-one-year-pause-in-data-center-development",
+      "link": {
+        "en": "Read the news report",
+        "es": "Leer la noticia (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Yellowstone"
+      ],
+      "en": "A company plans a very large data center near Broadview. Yellowstone County's leaders say a 2025 state law makes it hard for them to pause projects like it. To speak up, ask the county when it meets next.",
+      "es": "Una compañía planea un centro de datos muy grande cerca de Broadview. Los líderes del condado de Yellowstone dicen que una ley estatal de 2025 les hace difícil ponerles una pausa. Para opinar, pregunte al condado cuándo es la próxima reunión.",
+      "url": "https://dailymontanan.com/2026/07/10/counties-take-different-approaches-to-data-center-regulation/",
+      "link": {
+        "en": "Read a news report",
+        "es": "Leer una noticia (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Vermiculite insulation in the attic, loose, pebbly and gray-brown or shiny? EPA says to treat it as if it has asbestos, because most of what was sold came from Libby. Leave it alone. Don't store things up there or let children play there. Hire a trained asbestos contractor if work would disturb it.",
+      "es": "¿Tiene en el ático aislante de vermiculita, suelto, como piedritas, gris café o brillante? La EPA dice que lo trate como si tuviera asbesto, porque casi todo lo que se vendió vino de Libby. No lo mueva. No guarde cosas ahí ni deje jugar a los niños. Contrate a un especialista en asbesto si una obra lo va a mover.",
+      "url": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+      "link": {
+        "en": "Read EPA's advice on vermiculite",
+        "es": "Leer el consejo de la EPA sobre la vermiculita (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "From November 1 to April 1, a power or gas company the state regulates needs the state's OK to shut you off. It won't get it if your income is under the poverty line, you get public assistance, or someone at home is 62 or older or has a disability. You have to tell the company, and you still owe the bill. Co-ops and propane aren't covered. Problems? Call 1-800-646-6150.",
+      "es": "Del 1 de noviembre al 1 de abril, una compañía de luz o gas que regula el estado necesita permiso del estado para cortarle el servicio. No lo recibe si su ingreso está bajo la línea de pobreza, si recibe ayuda pública, o si en casa hay alguien de 62 años o más o con una discapacidad. Usted tiene que decírselo a la compañía, y sigue debiendo. No cubre a las cooperativas ni al propano. ¿Problemas? Llame al 1-800-646-6150.",
+      "url": "https://montanalawhelp.org/resource/special-winter-rules-utility-shutoffs",
+      "link": {
+        "en": "Read the winter rules",
+        "es": "Leer las reglas de invierno (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat, or low on propane? The state's heating help takes applications from October 1 to April 30: 1-833-317-1080. Call 2-1-1 for other help near you.",
+      "es": "¿Está atrasado con la calefacción, o le queda poco propano? La ayuda del estado para la calefacción recibe solicitudes del 1 de octubre al 30 de abril: 1-833-317-1080. Llame al 2-1-1 para otra ayuda cerca.",
+      "url": "https://dphhs.mt.gov/hcsd/energyassistance",
+      "link": {
+        "en": "Read about heat help",
+        "es": "Leer sobre la ayuda para la calefacción (en inglés)"
+      }
+    },
+    {
+      "section": "air",
+      "en": "Much of Montana is far from an air monitor. There, the number above comes from a computer model, and it can miss smoke near you. The state says to use your eyes: if smoke hides things 3 miles away, children, older people and anyone with heart or lung trouble should stay in. If it hides things 1 mile away, everyone should.",
+      "es": "Gran parte de Montana está lejos de un monitor del aire. Ahí, el número de arriba viene de un modelo de computadora, y puede no captar humo cerca de usted. El estado dice que use los ojos: si el humo tapa lo que está a 3 millas, deben quedarse adentro los niños, las personas mayores y quien tiene problemas del corazón o los pulmones. Si tapa lo que está a 1 milla, todos.",
+      "url": "https://dphhs.mt.gov/airquality/SmokefromFires",
+      "link": {
+        "en": "Read the state's page on smoke",
+        "es": "Leer la página del estado sobre el humo (en inglés)"
+      }
+    },
+    {
+      "section": "air",
+      "zips": [
+        "59923"
+      ],
+      "en": "Libby is the one place in Montana where the state says the air doesn't meet the yearly limit of 9 for fine particles (soot). It says wood stoves are the main source, and that winter is the worst time. In September 2026 EPA wrote that a monitor here may not meet the limit. Its decision isn't final. Burn only dry wood, and on still, smoky days keep windows shut.",
+      "es": "Libby es el único lugar de Montana donde el estado dice que el aire no cumple el límite anual de 9 para las partículas finas (hollín). Dice que la fuente principal son las estufas de leña, y que el invierno es la peor época. En septiembre de 2026, la EPA escribió que un monitor de aquí quizás no cumple el límite. Su decisión no es final. Queme solo leña seca, y en días quietos y con humo cierre las ventanas.",
+      "url": "https://www.epa.gov/system/files/documents/2026-09/mt_state-recommendation.pdf",
+      "link": {
+        "en": "Read the state's report (PDF)",
+        "es": "Leer el informe del estado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "State law says a home seller must tell you in writing what they know about the water supply, the well, the septic system, flooding, mold, radon, lead paint, asbestos and other pollution. You can back out for 3 days after you get it, unless you agree to something else in writing. They only have to tell you what they know, so do your own tests too.",
+      "es": "La ley del estado dice que quien vende una casa debe decirle por escrito lo que sabe del agua, el pozo, el sistema séptico, inundaciones, moho, radón, pintura con plomo, asbesto y otra contaminación. Puede echarse atrás hasta 3 días después de recibirlo, a menos que acuerde otra cosa por escrito. Solo tiene que decir lo que sabe, así que haga también sus propias pruebas.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0200/part_0050/section_0020/0700-0200-0050-0020.html",
+      "link": {
+        "en": "Read the law",
+        "es": "Leer la ley (en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "If you rent, state law says the landlord must keep the home fit to live in. That covers plumbing, heat from October 1 to May 1, and working smoke and carbon monoxide alarms when you move in. Tell the owner in writing, and list each problem. Get legal help before you hold back rent: call 2-1-1 to find it. On tribal land, other rules may apply.",
+      "es": "Si renta, la ley del estado dice que el dueño debe mantener la casa en condiciones para vivir. Eso cubre las tuberías, la calefacción del 1 de octubre al 1 de mayo, y alarmas de humo y de monóxido de carbono que funcionen cuando usted entra. Avise al dueño por escrito y ponga cada problema. Busque ayuda legal antes de dejar de pagar renta: llame al 2-1-1. En tierras tribales pueden valer otras reglas.",
+      "url": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0240/part_0030/section_0030/0700-0240-0030-0030.html",
+      "link": {
+        "en": "Read the law",
+        "es": "Leer la ley (en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "zips": [
+        "59923",
+        "59935"
+      ],
+      "en": "Buying in or near Libby or Troy? Ask the county's asbestos program for the property's record before you sign: 406-291-5335. A county rule covers sales of land and homes.",
+      "es": "¿Va a comprar en Libby o Troy, o cerca? Pida al programa de asbesto del condado el historial de la propiedad antes de firmar: 406-291-5335. Una regla del condado cubre la venta de terrenos y casas.",
+      "url": "https://lcarp.org/property-evaluation-regulation/",
+      "link": {
+        "en": "Read about the county's rule",
+        "es": "Leer sobre la regla del condado (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59804",
+        "59808",
+        "59820",
+        "59834",
+        "59846",
+        "59856",
+        "59859",
+        "59866",
+        "59872"
+      ],
+      "en": "Do you fish the Clark Fork River between the Bitterroot and Flathead rivers? The state says no one should eat any fish from that stretch, of any kind or size. The guide names dioxins, PCBs and PFOS, chemicals from old industry and foam. Cooking doesn't make these fish safe. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Clark Fork, entre los ríos Bitterroot y Flathead? El estado dice que nadie coma ningún pescado de ese tramo, de ningún tipo ni tamaño. La guía nombra dioxinas, PCB y PFOS, químicos de la vieja industria y de espumas. Cocinarlos no los hace seguros. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the Clark Fork River between the Bitterroot and Flathead rivers",
+              "es": "del río Clark Fork entre los ríos Bitterroot y Flathead"
+            },
+            "zips": [
+              "59804",
+              "59808",
+              "59820",
+              "59834",
+              "59846",
+              "59856",
+              "59859",
+              "59866",
+              "59872"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59412",
+        "59463",
+        "59465",
+        "59469",
+        "59479"
+      ],
+      "en": "Do you fish the creeks near Neihart and Monarch? The state says no one should eat fish of 6 to 14 inches from Snow Creek, cutthroat trout of 6 to 10 inches from Carpenter Creek near Belt Creek, or rainbow trout of 6 to 10 inches from Dry Fork Belt Creek near Monarch. It is about arsenic and mercury. Old silver and lead mines are close by. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en los arroyos cerca de Neihart y Monarch? El estado dice que nadie coma peces de 6 a 14 pulgadas de Snow Creek, truchas cutthroat de 6 a 10 pulgadas de Carpenter Creek cerca de Belt Creek, ni truchas arcoíris de 6 a 10 pulgadas de Dry Fork Belt Creek cerca de Monarch. Es por el arsénico y el mercurio. Hay viejas minas de plata y plomo cerca. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish of 6 to 14 inches",
+              "es": "ningún pescado de 6 a 14 pulgadas"
+            },
+            "from": {
+              "en": "Snow Creek near Neihart",
+              "es": "de Snow Creek, cerca de Neihart"
+            },
+            "zips": [
+              "59465"
+            ]
+          },
+          {
+            "what": {
+              "en": "cutthroat trout of 6 to 10 inches",
+              "es": "truchas cutthroat de 6 a 10 pulgadas"
+            },
+            "from": {
+              "en": "Carpenter Creek near Belt Creek",
+              "es": "de Carpenter Creek, cerca de Belt Creek"
+            },
+            "zips": [
+              "59465"
+            ],
+            "short": {
+              "en": "some trout",
+              "es": "algunas truchas"
+            }
+          },
+          {
+            "what": {
+              "en": "rainbow trout of 6 to 10 inches",
+              "es": "truchas arcoíris de 6 a 10 pulgadas"
+            },
+            "from": {
+              "en": "Dry Fork Belt Creek near Monarch",
+              "es": "de Dry Fork Belt Creek, cerca de Monarch"
+            },
+            "zips": [
+              "59412",
+              "59463",
+              "59465",
+              "59469",
+              "59479"
+            ],
+            "short": {
+              "en": "some trout",
+              "es": "algunas truchas"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59923"
+      ],
+      "en": "Do you fish the Libby Ponds on Fifth Street? The state says no one should eat brook trout or largescale suckers of 10 to 18 inches from them, because of mercury and PCBs, old factory chemicals. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en los estanques Libby Ponds, en Fifth Street? El estado dice que nadie coma truchas de arroyo (brook trout) ni matalotes largescale (largescale sucker) de 10 a 18 pulgadas de ahí, por el mercurio y los PCB, químicos viejos de fábricas. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "brook trout or largescale suckers of 10 to 18 inches",
+              "es": "truchas de arroyo ni matalotes de 10 a 18 pulgadas"
+            },
+            "from": {
+              "en": "the Libby Ponds on Fifth Street",
+              "es": "de los Libby Ponds, en Fifth Street"
+            },
+            "zips": [
+              "59923"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59401",
+        "59404",
+        "59405",
+        "59414"
+      ],
+      "en": "Do you take crayfish or mussels from the Missouri River near Black Eagle Dam? The state says no one should eat any from above or below the dam, because of arsenic. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Saca langostinos de río (crayfish) o mejillones del río Missouri cerca de la presa Black Eagle? El estado dice que nadie coma ninguno, ni de arriba ni de abajo de la presa, por el arsénico. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "crayfish or mussels",
+              "es": "langostinos de río ni mejillones"
+            },
+            "from": {
+              "en": "the Missouri River near Black Eagle Dam",
+              "es": "del río Missouri cerca de la presa Black Eagle"
+            },
+            "zips": [
+              "59401",
+              "59404",
+              "59405",
+              "59414"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59014",
+        "59035"
+      ],
+      "en": "Do you fish Bighorn Reservoir? The state says no one should eat sauger of 22 to 26 inches, smallmouth bass of 14 to 18 inches, or walleye of 18 to 30 inches from it, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Bighorn Reservoir? El estado dice que nadie coma sauger de 22 a 26 pulgadas, lobina de boca chica (smallmouth bass) de 14 a 18 pulgadas, ni walleye de 18 a 30 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "big sauger, smallmouth bass or walleye",
+              "es": "sauger, lobinas ni walleye grandes"
+            },
+            "from": {
+              "en": "Bighorn Reservoir",
+              "es": "de Bighorn Reservoir"
+            },
+            "zips": [
+              "59014",
+              "59035"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59803",
+        "59804",
+        "59828",
+        "59829",
+        "59833",
+        "59840",
+        "59847",
+        "59870",
+        "59875"
+      ],
+      "en": "Do you fish the Bitterroot River? The state says no one should eat northern pike of 26 inches or more from it. It is about dioxins and PCBs, old factory chemicals. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Bitterroot? El estado dice que nadie coma lucios (northern pike) de 26 pulgadas o más de ahí. Es por las dioxinas y los PCB, químicos viejos de fábricas. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "northern pike of 26 inches or more",
+              "es": "lucios de 26 pulgadas o más"
+            },
+            "from": {
+              "en": "the Bitterroot River",
+              "es": "del río Bitterroot"
+            },
+            "zips": [
+              "59803",
+              "59804",
+              "59828",
+              "59829",
+              "59833",
+              "59840",
+              "59847",
+              "59870",
+              "59875"
+            ],
+            "short": {
+              "en": "big northern pike",
+              "es": "lucios grandes"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59701"
+      ],
+      "en": "Do you fish Browns Gulch near Rocker? The state says no one should eat brook trout of 6 to 10 inches from it, because of arsenic and mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Browns Gulch, cerca de Rocker? El estado dice que nadie coma truchas de arroyo (brook trout) de 6 a 10 pulgadas de ahí, por el arsénico y el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "brook trout of 6 to 10 inches",
+              "es": "truchas de arroyo de 6 a 10 pulgadas"
+            },
+            "from": {
+              "en": "Browns Gulch near Rocker",
+              "es": "de Browns Gulch, cerca de Rocker"
+            },
+            "zips": [
+              "59701"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59844",
+        "59853",
+        "59873",
+        "59874"
+      ],
+      "en": "Do you fish Noxon Rapids or Cabinet Gorge Reservoir? The state says no one should eat walleye of 30 inches or more, or smallmouth bass of 18 to 22 inches, from Noxon Rapids, or walleye of 22 to 26 inches from Cabinet Gorge. Women who are or could get pregnant and children 6 and under should eat no walleye at all from Noxon Rapids. It is about mercury and dioxins. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Noxon Rapids o en Cabinet Gorge Reservoir? El estado dice que nadie coma walleye de 30 pulgadas o más ni lobinas de boca chica (smallmouth bass) de 18 a 22 pulgadas de Noxon Rapids, ni walleye de 22 a 26 pulgadas de Cabinet Gorge. Las mujeres embarazadas o que podrían embarazarse y los niños de 6 años o menos no deben comer nada de walleye de Noxon Rapids. Es por el mercurio y las dioxinas. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "big walleye or smallmouth bass",
+              "es": "walleye ni lobinas grandes"
+            },
+            "from": {
+              "en": "Noxon Rapids Reservoir",
+              "es": "de Noxon Rapids Reservoir"
+            },
+            "zips": [
+              "59853",
+              "59873",
+              "59874"
+            ]
+          },
+          {
+            "what": {
+              "en": "walleye of 22 to 26 inches",
+              "es": "walleye de 22 a 26 pulgadas"
+            },
+            "from": {
+              "en": "Cabinet Gorge Reservoir",
+              "es": "de Cabinet Gorge Reservoir"
+            },
+            "zips": [
+              "59844",
+              "59853"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59860",
+        "59910",
+        "59911",
+        "59914",
+        "59915",
+        "59922",
+        "59931",
+        "59932"
+      ],
+      "en": "Do you fish Flathead Lake? The state says no one should eat lake trout of 30 inches or more from it, because of mercury and PCBs, old factory chemicals. Smaller ones have limits too. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el lago Flathead? El estado dice que nadie coma truchas de lago (lake trout) de 30 pulgadas o más de ahí, por el mercurio y los PCB, químicos viejos de fábricas. Las más pequeñas también tienen límites. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "lake trout of 30 inches or more",
+              "es": "truchas de lago de 30 pulgadas o más"
+            },
+            "from": {
+              "en": "Flathead Lake",
+              "es": "del lago Flathead"
+            },
+            "zips": [
+              "59860",
+              "59910",
+              "59911",
+              "59914",
+              "59915",
+              "59922",
+              "59931",
+              "59932"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59758"
+      ],
+      "en": "Do you fish the Firehole River in Yellowstone, near Madison Junction? It is in Wyoming, but Montana's guide covers it. It says no one should eat brown trout of 10 to 14 inches from there, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Firehole, en Yellowstone, cerca de Madison Junction? Está en Wyoming, pero la guía de Montana lo cubre. Dice que nadie coma truchas café (brown trout) de 10 a 14 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "brown trout of 10 to 14 inches",
+              "es": "truchas café de 10 a 14 pulgadas"
+            },
+            "from": {
+              "en": "the Firehole River near Madison Junction",
+              "es": "del río Firehole, cerca de Madison Junction"
+            },
+            "zips": [
+              "59758"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59486"
+      ],
+      "en": "Do you fish Lake Frances? The state says no one should eat walleye of 22 to 26 inches from it, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Lake Frances? El estado dice que nadie coma walleye de 22 a 26 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "walleye of 22 to 26 inches",
+              "es": "walleye de 22 a 26 pulgadas"
+            },
+            "from": {
+              "en": "Lake Frances",
+              "es": "de Lake Frances"
+            },
+            "zips": [
+              "59486"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59602"
+      ],
+      "en": "Do you fish Lake Helena? The state says no one should eat walleye of 22 to 26 inches from it, because of mercury, arsenic and PFOS. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Lake Helena? El estado dice que nadie coma walleye de 22 a 26 pulgadas de ahí, por el mercurio, el arsénico y el PFOS. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "walleye of 22 to 26 inches",
+              "es": "walleye de 22 a 26 pulgadas"
+            },
+            "from": {
+              "en": "Lake Helena",
+              "es": "de Lake Helena"
+            },
+            "zips": [
+              "59602"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59313",
+        "59344"
+      ],
+      "en": "Do you fish South Sandstone Reservoir? The state says no one should eat walleye of 22 to 26 inches from it, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en South Sandstone Reservoir? El estado dice que nadie coma walleye de 22 a 26 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "walleye of 22 to 26 inches",
+              "es": "walleye de 22 a 26 pulgadas"
+            },
+            "from": {
+              "en": "South Sandstone Reservoir",
+              "es": "de South Sandstone Reservoir"
+            },
+            "zips": [
+              "59313",
+              "59344"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59837"
+      ],
+      "en": "Do you fish Lower Willow Creek Reservoir near Drummond? The state says no one should eat cutthroat trout of 10 to 18 inches from it, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Lower Willow Creek Reservoir, cerca de Drummond? El estado dice que nadie coma truchas cutthroat de 10 a 18 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "cutthroat trout of 10 to 18 inches",
+              "es": "truchas cutthroat de 10 a 18 pulgadas"
+            },
+            "from": {
+              "en": "Lower Willow Creek Reservoir",
+              "es": "de Lower Willow Creek Reservoir"
+            },
+            "zips": [
+              "59837"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59602",
+        "59633",
+        "59640"
+      ],
+      "en": "Do you fish Silver Creek north of Helena? The state says no one should eat cutthroat trout of 14 to 22 inches from it, because of mercury. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Silver Creek, al norte de Helena? El estado dice que nadie coma truchas cutthroat de 14 a 22 pulgadas de ahí, por el mercurio. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "cutthroat trout of 14 to 22 inches",
+              "es": "truchas cutthroat de 14 a 22 pulgadas"
+            },
+            "from": {
+              "en": "Silver Creek north of Helena",
+              "es": "de Silver Creek, al norte de Helena"
+            },
+            "zips": [
+              "59602",
+              "59633",
+              "59640"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "59444",
+        "59456",
+        "59474",
+        "59522"
+      ],
+      "en": "Do you fish Tiber Reservoir (Lake Elwell)? The state says no one should eat northern pike of 30 inches or more from it, because of mercury. Women who are or could get pregnant and children 6 and under should also eat no walleye of 10 to 26 inches from there. This is in the state's April 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Tiber Reservoir (Lake Elwell)? El estado dice que nadie coma lucios (northern pike) de 30 pulgadas o más de ahí, por el mercurio. Las mujeres embarazadas o que podrían embarazarse y los niños de 6 años o menos tampoco deben comer walleye de 10 a 26 pulgadas de ahí. Está en la guía del estado de abril de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "northern pike of 30 inches or more",
+              "es": "lucios de 30 pulgadas o más"
+            },
+            "from": {
+              "en": "Tiber Reservoir",
+              "es": "de Tiber Reservoir"
+            },
+            "zips": [
+              "59444",
+              "59456",
+              "59474",
+              "59522"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "en": "For fish or waters that aren't on its chart, the state's guide goes by size. It says to avoid smallmouth bass over 15 inches, walleye over 22, and northern pike and lake trout over 28. That page doesn't say who the sizes are for. The guide is written above all for women who are or could get pregnant, for young children, and for people who eat a lot of fish. Not sure if it means you? Ask: 406-444-2449.",
+      "es": "Para los peces o lugares que no están en su tabla, la guía del estado va por tamaño. Dice que evite la lobina de boca chica (smallmouth bass) de más de 15 pulgadas, el walleye de más de 22, y el lucio (northern pike) y la trucha de lago (lake trout) de más de 28. Esa página no dice para quién son los tamaños. La guía es sobre todo para mujeres embarazadas o que podrían embarazarse, niños pequeños y personas que comen mucho pescado. ¿No sabe si es para usted? Pregunte: 406-444-2449.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "We read the state's fish guide of April 21, 2026 on December 29, 2026. The chart has a stricter column for women who are or could get pregnant and for children 6 and under. This report names only what the guide says nobody should eat, and a few of the stricter ones. The state's own chart is the one to follow. We matched the waters to ZIP codes ourselves. A lake or river that isn't named here may not have been tested.",
+      "es": "El 29 de diciembre de 2026 leímos la guía del estado sobre el pescado, del 21 de abril de 2026. La tabla tiene una columna más estricta para mujeres embarazadas o que podrían embarazarse y para niños de 6 años o menos. Este informe nombra solo lo que la guía dice que nadie coma, y unos pocos de los más estrictos. La tabla del estado es la que hay que seguir. Nosotros relacionamos las aguas con los códigos postales. Un lago o río que no se nombra aquí quizás no se ha analizado.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf",
+      "link": {
+        "en": "Open the state's fish guide (PDF)",
+        "es": "Abrir la guía del estado sobre el pescado (PDF, en inglés)"
+      }
+    }
+  ]
+}

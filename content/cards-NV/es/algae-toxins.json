@@ -1,0 +1,139 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxinas de algas verdeazuladas",
+  "category": "water",
+  "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+  "where_it_comes_from": "Las floraciones son más comunes en los meses cálidos, pero no solo entonces. En Lake Mead y Lake Mohave, el Servicio de Parques Nacionales dice que aparecen sobre todo al final del verano y a principios del otoño. El estado tiene un mapa en línea de lagos y ríos que muestra si hay una floración. Las toxinas pueden llegar al agua de la llave cuando un sistema de agua toma agua de un lago con una floración. Eso ha pasado en otros estados. Cerca del 90 por ciento del agua del Las Vegas Valley Water District viene de Lake Mead. No encontramos ningún aviso ni resultado publicado de estas toxinas en el agua de la llave de Nevada, así que no podemos decir ni que sí ni que no. Los pozos normalmente no se ven afectados.",
+  "health": [
+    {
+      "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+      "certainty": "strong",
+      "who_studied": "Los CDC y la agencia ambiental de Nevada advierten sobre esto. Nevada dice que la mayoría de los contactos matan a la mascota, aun con buena atención. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+      "sources": [
+        "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+      "certainty": "moderate",
+      "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+      "certainty": "strong",
+      "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+  "limits": [
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: niños pequeños",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Si pasa de esto por 10 días, los bebés y los niños menores de 6 años no deben tomarla. Sugerimos que tampoco la tomen las personas embarazadas, en diálisis o con enfermedad del hígado. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: las demás personas",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Para la cilindrospermopsina, otra toxina, los dos niveles son 0.7 y 3 ppb.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de ir a un lago o río, mire el mapa de floraciones del estado (se llama Nevada HAB Dashboard) y lea los letreros de la orilla. Si un lago no tiene aviso, puede ser solo que nadie lo ha revisado. Si el agua tiene espuma o nata, o parece pintura, no entre y no deje entrar a niños ni perros. Nunca tome de esa agua.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "¿Su perro entró al agua? Póngase guantes y enjuáguelo de inmediato con agua limpia de la llave. No deje que se lama el pelo ni que coma peces muertos. Si vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. Las señales pueden empezar en 15 minutos o tardar días. La atención rápida le da la mejor oportunidad.",
+      "cost": "enjuagarlo es gratis; el veterinario varía",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "¿Una persona la tragó o la tocó? Enjuáguese con agua limpia. Si alguien se siente mal, llame a un médico de inmediato, o al centro de envenenamientos: 1-800-222-1222. Llame al 911 si hay dificultad para respirar o una convulsión.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "step": "Nunca hierva el agua para quitar estas toxinas. Hervirla no las quita, y puede soltar más. Tampoco confíe en un filtro para acampar.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "¿Su sistema de agua mandó un aviso de no tomar el agua por toxinas de algas? Lea a quién cubre. Esas personas deben usar agua embotellada para tomar, cocinar, preparar fórmula de bebé, cepillarse los dientes y llenar máquinas CPAP o nebulizadores. Las mascotas también. Ducharse, bañarse y lavar los platos está bien, pero cuide que los niños pequeños no traguen el agua. ¿Está en diálisis? Llame a su clínica de inmediato.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Bombea el agua de su casa de un lago o río? En una floración, use agua embotellada para tomar, cocinar, preparar fórmula y cepillarse los dientes, aunque tenga filtro. En un estudio de un lago en otro estado, la mayoría de las casas con filtro todavía tenía la toxina.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "¿Vio una floración? No coma pescado de esa agua, porque el riesgo no se conoce bien. Repórtela al estado: 888-331-6337. En Lake Mead o Lake Mohave, llame al parque: 702-293-8998. Su reporte puede hacer que se avise a los demás.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection: división de protección ambiental de Nevada, reportes de algas (888-331-6337)",
+      "why": "Reporte una floración, o pregunte por una. La página también tiene el enlace al mapa del estado.",
+      "url": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "name": "Centro de envenenamientos (Poison control; 1-800-222-1222)",
+      "why": "Si alguien se siente mal después de tragar o tocar agua con una floración. Llame al 911 si hay dificultad para respirar o una convulsión.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "Lake Mead National Recreation Area: área recreativa nacional (702-293-8998)",
+      "why": "Reporte algas, o a alguien que se enfermó, en Lake Mead o Lake Mohave.",
+      "url": "https://www.nps.gov/lake/planyourvisit/safety.htm"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center: centro de envenenamientos de animales (1-888-426-4435)",
+      "why": "Ayuda para una mascota enferma si no puede llegar a un veterinario. Cobran una tarifa.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Su sistema de agua (el número está en su factura del agua)",
+      "why": "Pregunte si usa un lago o río, si analiza estas toxinas y cuál fue el resultado más reciente. Las Vegas Valley Water District: 702-258-3215.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    }
+  ],
+  "honest_limits": "Esta aplicación no muestra los avisos en vivo, y las floraciones pueden cambiar en un día. No pudimos leer el mapa en vivo del estado, así que revíselo usted. La página del estado no dice que se revisen todos los lagos, y no explica con palabras qué quieren decir sus niveles 'watch' (vigilancia), 'warning' (advertencia) y 'danger' (peligro). Están en una imagen. Un aviso para un lago trata de nadar, no del agua de la llave. No encontramos ninguna regla de Nevada ni una lista de resultados sobre estas toxinas en el agua de la llave. Eso no quiere decir que no existan. El estudio de casas con filtro se hizo en 2021 en un solo lago, con 46 casas.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/algae-toxins.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

@@ -1,0 +1,127 @@
+{
+  "id": "mercury-in-fish",
+  "name": "Mercurio en el pescado que usted pesca",
+  "category": "water",
+  "what_it_is": "El mercurio es un metal. En el agua, seres vivos muy pequeños lo cambian a una forma llamada metilmercurio, que entra en los peces. Los peces grandes y viejos que comen otros peces normalmente tienen más. No se ve, no huele y no tiene sabor, y limpiar o cocinar el pescado no lo quita.",
+  "where_it_comes_from": "A lo largo del río Carson, la mayor parte quedó de la fiebre de la plata y el oro de los años 1800. El estado dice que unos 250 molinos del Comstock usaban mercurio para sacar el oro y la plata de la roca, y que se calcula que 14 millones de libras se perdieron en la tierra y el agua. El río todavía lo lleva desde la zona de Dayton hasta el embalse Lahontan (Lahontan Reservoir). Desde 1990 es un sitio federal de limpieza Superfund. Las minas de oro y plata de hoy también sueltan algo de mercurio al aire: unas 472 libras en 2025, menos que las más de 4,800 de 2007. No ha bajado de forma pareja: en 2021 fueron unas 3,200. No supimos de dónde vino el mercurio de los otros lagos de la lista del estado.",
+  "health": [
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Los peces del embalse Lahontan sí tenían mucho más mercurio que el nivel que la EPA usa para sus consejos sobre el pescado.",
+      "certainty": "strong",
+      "who_studied": "Científicos del Servicio Geológico de EE. UU., en un estudio publicado en 2007. Los peces de ahí tenían más de 1 parte por millón. El nivel de la EPA es 0.3. El estudio midió los peces, no a las personas.",
+      "sources": [
+        "PMID:17533833"
+      ]
+    },
+    {
+      "statement": "Comer pescado con poco mercurio probablemente ayuda al cerebro de los niños a crecer. Así que la meta es elegir mejor el pescado, no dejar de comerlo.",
+      "certainty": "moderate",
+      "who_studied": "El consejo conjunto de la EPA y la FDA sobre comer pescado.",
+      "sources": [
+        "https://www.epa.gov/node/66731"
+      ]
+    },
+    {
+      "statement": "No se sabe si las personas que comieron pescado del río Carson se enfermaron por eso. No encontramos ningún estudio sobre ellas.",
+      "certainty": "unknown",
+      "who_studied": "Solo encontramos estudios de aves. Científicos del gobierno vieron señales de daño en los nervios, el hígado, los riñones y las defensas de aves jóvenes que comen peces en la parte baja del río. Eso no nos dice qué pasa en las personas.",
+      "sources": [
+        "PMID:12211695",
+        "PMID:17994274"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los bebés que toman pecho y los niños pequeños. Es decir, quienes están embarazadas, podrían quedar embarazadas o dan pecho deben tener más cuidado. También las personas que pescan para dar de comer a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para el mercurio en el pescado",
+      "value": "0.3",
+      "unit": "ppm",
+      "note": "Partes por millón, en el pescado mismo. Los estados lo usan para decidir sus consejos sobre el pescado. No es una ley sobre lo que usted puede comer.",
+      "source": "PMID:17533833"
+    },
+    {
+      "label": "Una comida de pescado para un adulto, como la cuenta el estado",
+      "value": "8",
+      "unit": "onzas",
+      "note": "Más o menos del tamaño de dos barajas de cartas. La porción de la EPA para un adulto es la mitad, 4 onzas. A los niños deles menos.",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No coma ningún pescado del río Carson entre Dayton y la presa Lahontan (Lahontan Dam), ni de ninguna agua del valle de Lahontan, cerca de Fallon. El estado da este consejo para todos, no solo para los niños. Pescar y soltar está bien. Una hoja más vieja del estado también dice que tenga cuidado con cuántos patos y gansos come de ahí.",
+      "cost": "gratis",
+      "source": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+    },
+    {
+      "step": "Otros cuatro lugares tienen una lista de peces que no se deben comer. Little y Big Washoe Lakes: nada de 'white bass' (lobina blanca). Rye Patch Reservoir: nada de 'wipers' ni 'walleye', y no más de una comida de 8 onzas a la semana de cualquier otro pescado. Chimney Reservoir: nada de 'walleye'. Comins Lake, cerca de Ely: nada de 'largemouth bass' (lobina negra) ni 'northern pike' (lucio).",
+      "cost": "gratis",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "¿Está embarazada, da pecho o da de comer a un niño? El estado dice que limite el pescado que pesca, pero no da un número. Lo más prudente es no comer nada de las aguas de arriba. Elija peces pequeños de otras aguas, o pescado de la tienda de la lista 'best choices' (mejores opciones) de la EPA y la FDA. Una porción es de 4 onzas para un adulto, 1 de 1 a 3 años, y 2 de 4 a 7 años.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/node/66731"
+    },
+    {
+      "step": "¿Pesca en Topaz Lake, en la línea con California? La agencia de salud de California dice que los niños y las mujeres de 18 a 49 años no deben comer lobina (bass) de ahí, y cuando mucho una porción de trucha a la semana, por el mercurio. En aguas tribales, como Pyramid Lake o Duck Valley, pregunte a la tribu antes de comer lo que pescó. Las tribus dan sus propios consejos sobre el pescado.",
+      "cost": "gratis",
+      "source": "https://oehha.ca.gov/media/downloads/advisories/topazlakereport022620.pdf"
+    },
+    {
+      "step": "¿Va a otro lugar? Busque su lago o río antes de comer lo que pescó, en la página sobre mercurio del departamento de vida silvestre. Tiene enlaces a listas del oeste, el este y el sur del estado. Algunas aguas tienen un límite por mes. ¿No encuentra la suya? Pregunte a la oficina de vida silvestre (775-688-1506 en el oeste, 775-777-2300 en el este) antes de comer mucho de un solo lugar.",
+      "cost": "gratis",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "Quitar la piel no baja el mercurio, dice el estado. Está en la carne. Lo que ayuda: peces más pequeños, porciones más pequeñas y repartir las comidas de pescado en el mes. Cuente también el pescado que compra.",
+      "cost": "gratis",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "¿Ya comió mucho pescado del río Carson o de Lahontan, y está embarazada o da pecho, o fue para un niño pequeño? No se asuste. Deje de comerlo, y pregunte a su médico o clínica por una prueba de mercurio.",
+      "cost": "varía; pregunte en su clínica",
+      "source": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Department of Wildlife: departamento de vida silvestre, región oeste, Reno (775-688-1506)",
+      "why": "Qué peces evitar en el río Carson, Lahontan, Washoe Lakes, Rye Patch y Chimney.",
+      "url": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+    },
+    {
+      "name": "Nevada Department of Wildlife: departamento de vida silvestre, región este (775-777-2300)",
+      "why": "Qué peces evitar, cerca de Elko y Ely.",
+      "url": "https://www.eregulations.com/nevada/fishing/eastern-region-regulations"
+    },
+    {
+      "name": "Nevada Department of Wildlife: página sobre el mercurio (en inglés)",
+      "why": "Los consejos del estado para cada lago o río, con enlaces a la lista de cada región.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection: división de protección ambiental de Nevada (775-687-4670)",
+      "why": "Preguntas sobre la limpieza del mercurio del río Carson, o sobre cavar en su patio cerca del río o de un molino viejo.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Si está embarazada, da pecho o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en un lugar. No le puede decir qué tiene el pez que usted trae en la mano. Puede que muchas aguas nunca se hayan analizado, así que si no hay consejo no quiere decir que revisaron los peces. Las reglas de pesca del estado de 2026 para el sur, con Lake Mead y Lake Mohave, no dicen nada del mercurio. No pudimos abrir la lista aparte del estado para el sur. Esta tarjeta trata de comer pescado. No trata del agua de la llave, y no encontramos una página del estado sobre nadar en la parte baja del río Carson. Los 14 millones de libras son un cálculo viejo, y la hoja del estado es de 2012. Los números de las minas son los que las minas reportan. No nos dicen cuánto llega a un lago.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/mercury-in-fish.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

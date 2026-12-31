@@ -1,0 +1,94 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in South Carolina waters hold chemicals you can't see, smell or taste. The main ones are mercury (a metal that builds up in the meat) and PCBs (old factory chemicals that build up in fat). The state has also found PFAS ('forever chemicals') in fish.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. It is the reason for most of the state's advice, above all on the slow, dark rivers of the coastal plain. PCBs came from old factories and still sit in lake mud, as in Lake Hartwell. Some fish in the Savannah River also hold small amounts of radioactive cesium and strontium, the state says.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from South Carolina fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. In 2023 South Carolina suggested eating less of four kinds of fish because of PFAS. It says that is not a formal advisory.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish from a water with state advice for one or more fish, if you are pregnant, may get pregnant or are nursing, and for children under 14",
+      "value": "none",
+      "unit": "",
+      "note": "State advice: eat none from that water. It is advice, not a law. From other fresh waters, one meal a week.",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "label": "Fish from waters in the state's table, for everyone else",
+      "value": "varies",
+      "unit": "",
+      "note": "It goes by the kind of fish and the water: none, one meal a month, one meal a week, or no limit.",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish table and look for your river or lake. From about 30 waters it says no one should eat some kinds of fish, most often bowfin (mudfish) and largemouth bass. Can't open it? Call 1-888-849-7241 and ask.",
+      "cost": "free",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    },
+    {
+      "step": "Pregnant, may get pregnant or nursing, or feeding a child under 14? The state says to eat no fish from a water that has advice for one or more fish. From the sea, no king mackerel, shark, swordfish, tilefish or cobia.",
+      "cost": "free",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "step": "Lake Hartwell? Because of PCBs, the state says no one should eat any fish from Twelve Mile Creek or the Seneca River arm. From the rest of the lake, no one should eat hybrid bass or striped bass.",
+      "cost": "free",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State fish advice line (1-888-849-7241)",
+      "why": "Ask about fish from your lake or river.",
+      "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    }
+  ],
+  "honest_limits": "The state's table says no one should eat some or all kinds of fish from a list of rivers and lakes. This report names those waters for the ZIP codes near them. The table shows no date, but its file was made in April 2020, so the state may have changed its advice since. We read it on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store. We didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State table read whole, by eye. The file's own data says it was made in April 2020; no date is printed. 29 river stretches and lakes with a do-not-eat row, plus the sea."
+}

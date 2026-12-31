@@ -1,0 +1,153 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Disinfection byproducts (TTHM and HAA5)",
+  "category": "water",
+  "what_it_is": "These are chemicals that form when chlorine or similar germ killers meet bits of leaves, soil and other natural matter in the water. Two groups are tested: total trihalomethanes (TTHM) and five haloacetic acids (HAA5). Chlorine is added for a good reason: it kills germs that can make people sick fast.",
+  "where_it_comes_from": "They form at the treatment plant and keep forming in the pipes. TTHM tends to be higher where water has sat longer in the pipes, when the water is warm, and when there is more natural matter in it. That is why results can differ from one part of town to another and from season to season. The state's report for 2025 shows no South Dakota water system over the limits. Water from the Missouri River tends to make more of them than well water, because river water holds more natural matter. Two rural systems show the difference in their 2025 reports. Mid-Dakota, which treats water from Lake Oahe, had 44.65 ppb of TTHM and 20.90 of HAA5. Clark Rural Water, with wells, had 6.98 and 2.83. All four are under the limits. That is two systems, not the whole state. Rural pipes here can run a long way, and water that sits in them has more time to make TTHM.",
+  "health": [
+    {
+      "statement": "Disinfecting water does prevent serious illness. Water treated with chlorine is far better than water with no germ control, even with some byproducts in it.",
+      "certainty": "strong",
+      "who_studied": "EPA says illnesses spread by water dropped dramatically across the country after disinfection became routine in the early 1900s. CDC says water systems add it to kill germs and keep people from getting sick. Researchers who study the harms of byproducts say the same.",
+      "sources": [
+        "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf",
+        "https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html",
+        "PMID:40440853"
+      ]
+    },
+    {
+      "statement": "Drinking water high in TTHM for many years may raise the risk of bladder cancer, and perhaps bowel (colorectal) cancer. The increase seen is modest, and it hasn't been proved that TTHM is the cause.",
+      "certainty": "low",
+      "who_studied": "A 2025 review covered 29 reports from North America, Europe and Taiwan. Bladder cancer was about a third more common in people with the most TTHM in their water than in those with the least, and bowel cancer about 15 percent more common. The bladder cancer link showed up above 41 ppb, which is below today's limit. The reviewers called the evidence limited. An older study that pooled 2,806 patients found the link in men but not in women. Another 2025 review said studies that followed people over time have not settled it.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:15097021",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "TTHM and HAA5 during pregnancy may be linked with babies being a little smaller than expected. Studies don't agree, and the difference found is small.",
+      "certainty": "low",
+      "who_studied": "A 2021 review of 16 reports found the odds of a small baby were about 7 percent higher with more TTHM and 12 percent higher with more HAA5. A 2010 review found little or no link with low birth weight or early birth. When a water company in England improved its treatment, birth results did not clearly change overall. But the areas where one byproduct dropped the most had fewer low-weight births.",
+      "sources": [
+        "PMID:33035558",
+        "PMID:20375841",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause birth defects, miscarriage or stillbirth.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of 31 studies found some birth defects were more common where TTHM was high, and called for stricter limits. A 2018 review found that only 12 of 32 studies showed any link with pregnancy problems, though it noted a slightly higher risk of pregnancy loss. The study in England, with 429,599 live births, found no clear drop in stillbirths after byproducts were lowered.",
+      "sources": [
+        "PMID:40440853",
+        "PMID:29676755",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "High levels may also be linked with cancer of the uterus. Only two studies have looked, and they can't prove the cause.",
+      "certainty": "low",
+      "who_studied": "In a study of 10,501 older women in Iowa, this cancer was about twice as common with the most TTHM as with the least. It was also more common in women whose water was over half the U.S. limit for 36 years or more. A study of 53,100 women in California found slightly more with higher TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause other cancers, such as prostate cancer.",
+      "certainty": "unknown",
+      "who_studied": "A U.S. study of 40,403 men found no link with prostate cancer.",
+      "sources": [
+        "PMID:41423865"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limit for many years. The limits are set with a lifetime of drinking in mind, not one glass or one month. EPA says some people who drink water over the TTHM limit for many years may have problems with their liver, kidneys or nervous system. A water system notice posted by EPA suggests that people who are pregnant, have a baby, are older or have a weak immune system ask their doctor about drinking the water.",
+  "limits": [
+    {
+      "label": "EPA legal limit for TTHM (public water)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "A yearly average at each test spot: the last four quarterly tests there, added up and divided by four. The rule calls it 0.080 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for HAA5 (public water)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "Also a yearly average at each test spot. The rule calls it 0.060 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "none",
+      "unit": "",
+      "note": "There is no single goal for either group. Some of the chemicals in each group have their own goals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep using your tap water unless your water system tells you not to. EPA's model notice for these violations says it is not an emergency and that no other water source is needed. If you are pregnant, have a baby or have a health problem, ask your doctor.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2026-06/pn_tthm_haa5_mcl_both.pdf"
+    },
+    {
+      "step": "Ask your water system for the newest TTHM and HAA5 results, which test spot was high, its yearly average, and if your home is near it. The number is on your bill. You can also read its yearly report on the state's page. No answer? Call the state at 605-773-3754, or EPA for a tribal system: 1-800-227-8917.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/AnnualDWReport.aspx"
+    },
+    {
+      "step": "Don't boil water to fix this. Boiling pushes TTHM out of the water and into the air you breathe, and in studies it did little to lower HAA5. But if you get a boil notice, always boil hard for 1 minute, or 3 minutes above 6,500 feet. Germs can make you sick right away. Open a window while you do.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Let drinking water stand in a clean pitcher in the refrigerator. TTHM slowly leaves the water. In one study, storage alone cut it by about 30 percent within two days. It did nothing for HAA5. Chlorine fades too, so use the water within a day or two.",
+      "cost": "free",
+      "source": "PMID:16889815"
+    },
+    {
+      "step": "Air out the bathroom. Some TTHM gets into the air in a hot shower. Open a window or run the fan, and keep showers shorter.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "For drinking water, a carbon filter works better. Look for one certified to NSF/ANSI 53 for TTHM reduction, and change it on schedule. In one study a filter pitcher, plus time in the refrigerator, cut TTHM by about 92 percent and haloacetic acids by about 66 percent.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for results by test spot, the yearly average at each one, and the plan to bring them down.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR), Drinking Water Program (605-773-3754)",
+      "why": "State office for the water systems it oversees. Its page has each system's yearly report, with TTHM and HAA5.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8, water systems on tribal lands (1-800-227-8917)",
+      "why": "EPA, not the state, oversees most tribal water systems. Call your tribe's water office first, then ask EPA for the drinking water program. We found no after-hours number.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce TTHM.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "One high quarter means levels were high at that test spot on that day. By itself it is usually not a violation, because the limit is an average of four quarters. It can still pull the average up for the next year, and one very high result can put the average over the limit early. A violation means the yearly average was over at one or more test spots. It does not mean every home had that level. Yours could be lower or higher. Some systems test only once a year or less. If one of their results is over the limit, they must start testing every quarter. The studies had to guess how much people drank over decades, and fewer looked at HAA5 than at TTHM. There are also other byproducts that these two tests don't measure. Your report may show a violation of the byproducts rule that isn't a level over the limit. In 2025 the state counted 25 of these, at 24 systems, for a missed treatment or operator step. A chlorine violation is different again: it is about too much of the germ killer itself. The state's report doesn't say if it counts tribal systems. Look at the newest yearly report from your water system.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) 605-773-3754 is the DANR Drinking Water Program, on its program page, the 2025 compliance report and the 2020 permitting guide; weekdays 8 to 5 Central is from the 2021 Public Notification Handbook. (b) State lab 605-773-3368 and 1-800-738-2301 (in state only) and prices: https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/ , 'Content last updated: September 22, 2026', read again today; shipping and turnaround are not on it. Bottle order form: test-a-private-well page, updated October 5, 2026. (c) The state's test of a new well covers bacteria, nitrate, sodium, sulfate and conductivity: https://danr.sd.gov/OfficeOfWater/DrinkingWater/NewWellSamplingProgram.aspx (read by the source helper). (d) EPA Region 8 1-800-227-8917: EPA contact list updated May 27, 2026; no after-hours number on it. (e) 2025 compliance report (May 9, 2026): 13 violations of a legal limit: nitrate 1, gross alpha 5, combined radium 3, E. coli 4. It names no system and doesn't say if tribal systems are in it. The PDF tables came through scrambled: HUMAN CHECK. (f) EPA violation records pulled December 28, 2026 by the source helper. (g) EPA's old hotline number, the operators' weekend line and staff members' own lines are left out on purpose. || BYPRODUCTS. Whole card. Health, limits and home steps: word for word the second-read Kentucky copy of the shared card (see its notes for PMIDs and rule text). 2025: state report, chlorine byproducts over the limit 0 (three readings agree); 25 'treatment technique' violations at 24 systems in the row 'Precursors/Operator Certification', which mixes two things. In EPA's data they are code 0400, violation type 12, read as a missing qualified operator; EPA's own code table was not opened: HUMAN CHECK before the app words it. MID-DAKOTA: https://mdrws.com/about/water-quality-report/ , yearly averages, tested November 6, 2025. CLARK: https://danr.sd.gov/wrimage/DW/DWQPDFs/2277ccr.pdf (Clark Rural Water-Kampeska, 2025 data). 'River water holds more natural matter' and 'rural pipes can run a long way' are general, from the shared card's causes and the rural systems' size. CHLORINE: EPA has records at four tribal systems for April to June 2026 with no level given; the systems are not named here. BOIL time: CDC, and 1 minute in the state's 2021 handbook. || SECOND READER, December 28, 2026: No change. 44.65 and 20.90 (Mid-Dakota, running yearly averages) and 6.98 and 2.83 (Clark) match their reports; so do 25 violations at 24 systems and 0 over the limits in the state's report."
+}

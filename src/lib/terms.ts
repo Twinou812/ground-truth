@@ -77,7 +77,7 @@ const TERMS: (Term & { en: string; es: string })[] = [
   { key: "silver", abbr: "Ag", card: OTHER, en: "silver", es: "plata" },
   { key: "cyanide", abbr: "CN", card: OTHER, en: "cyanide", es: "cianuro" },
   { key: "ammonia", abbr: "NH3", card: OTHER, en: "ammonia", es: "amoniaco|amoníaco" },
-  { key: "asbestos", card: OTHER, en: "asbestos", es: "asbesto" },
+  { key: "asbestos", card: "asbestos", other: OTHER, en: "asbestos", es: "asbesto" },
   { key: "benzene", card: OTHER, en: "benzene", es: "benceno" },
   { key: "dce", abbr: "DCE", card: OTHER, en: "1,1-dichloroethylene", es: "1,1-dicloroetileno" },
   { key: "dehp", abbr: "DEHP", card: OTHER, en: "di\\(2-ethylhexyl\\) phthalate", es: "ftalato de di\\(2-etilhexilo\\)" },
@@ -218,7 +218,7 @@ export const SHARED = new Set([
 export const hasTermCard = (id: string, own: string[] | undefined) => SHARED.has(id) || !!own?.includes(id);
 
 /** States whose uranium card is "Uranium, radium and gross alpha": the card for radium and gross alpha there (tests/limits.test.ts compares this with the cards). */
-export const ONE_CARD = new Set(["CO", "CT", "ID", "IL", "IN", "MA", "MT", "NC", "NJ", "OH", "RI", "SC", "SD", "TN", "WI", "WY"]);
+export const ONE_CARD = new Set(["CO", "CT", "DE", "FL", "GA", "IA", "ID", "IL", "KS", "MA", "MD", "ME", "MN", "MO", "MT", "NC", "ND", "NH", "NJ", "OH", "RI", "SC", "SD", "TN", "UT", "VT", "WA", "WI", "WY"]);
 export const cardIn = (id: string, st: string | null | undefined) => ((id === "radium" || id === "gross-alpha") && st && ONE_CARD.has(st) ? "uranium" : id);
 
 /** The names and what they have, for the test that a name in the data has a short form and a card. */

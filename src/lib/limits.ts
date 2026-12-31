@@ -1,7 +1,7 @@
 // Water systems over a federal limit for nitrate, arsenic, uranium, radium or gross alpha in EPA's newest records (pipeline/limits.py picks them and the numbers).
 // The report says what to do in the box above the list of systems: once for each of the five, over the names of the systems it is for,
 // so a ZIP code with six of them stays as short as one with two.
-import { adviceLines } from "./headlines";
+import { adviceLines, namedIn } from "./headlines";
 import type { Report } from "./lookup";
 import { niceName } from "./names";
 import type { OverLimit } from "./types";
@@ -35,10 +35,17 @@ export interface LimitItem extends OverLimit {
 }
 export type LimitGroup = { what: Limited; items: LimitItem[] };
 
-type Needs = Pick<Report, "facts" | "water" | "waterOthers" | "unplaced" | "nowhere">;
+type Needs = Pick<Report, "facts" | "water" | "waterOthers" | "unplaced" | "nowhere"> & Partial<Pick<Report, "notes">>;
+
+/** What the state's own notes already say about one system and one of these: advice, in a box or in its record, or a newer test under the limit.
+ * Advice on radium covers gross alpha too: that test counts radium, and the advice is the same. */
+export function noteCovers(r: Pick<Needs, "notes">, pwsid: string, what: Limited): boolean {
+  return (r.notes ?? []).some((n) => (n.newer_under && n.systems?.includes(pwsid) && n.newer_under.includes(what)) ||
+    ((namedIn(n).includes(pwsid) || (n.advice && n.systems?.includes(pwsid))) && (isAbout(what, n.en) || (what === "alpha" && isAbout("radium", n.en)))));
+}
 
 /** The systems listed here that are over one of these limits, by what they are over for. One that the state's own firm advice in the same box already
- * covers for the same thing is left out: it would say the same twice. */
+ * covers for the same thing is left out, and so is one that the state's own notes cover: it would say the same twice. */
 export function limitGroups(r: Needs): LimitGroup[] {
   const all = [
     ...r.water.map((w) => ({ s: w.system, phone: w.system.phone ?? null, far: false })),
@@ -47,7 +54,7 @@ export function limitGroups(r: Needs): LimitGroup[] {
   ].filter((x) => x.s.over?.length);
   if (!all.length) return [];
   const firm = adviceLines(r);
-  const said = (pwsid: string, what: Limited) => firm.some((f) => f.key.endsWith(`_${pwsid}`) && isAbout(what, f.en.one));
+  const said = (pwsid: string, what: Limited) => firm.some((f) => f.key.endsWith(`_${pwsid}`) && isAbout(what, f.en.one)) || noteCovers(r, pwsid, what);
   const alphaOf = (s: { pwsid: string; over?: OverLimit[] }) => (said(s.pwsid, "alpha") ? undefined : s.over?.find((o) => o.what === "alpha"));
   const radium = new Set(all.filter(({ s }) => s.over!.some((o) => o.what === "radium") && !said(s.pwsid, "radium")).map(({ s }) => s.pwsid));
   return LIMITED.flatMap((what) => {

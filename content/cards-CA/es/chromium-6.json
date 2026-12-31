@@ -1,0 +1,159 @@
+{
+  "id": "chromium-6",
+  "name": "Cromo-6 (cromo hexavalente)",
+  "category": "water",
+  "what_it_is": "El cromo es un metal. Tiene dos formas principales. El cromo-3 es común y mucho menos dañino. El cromo-6 es el dañino. No tiene olor, y en los niveles que suele haber en el agua de la llave no se ve ni se siente en el sabor. California tiene un límite solo para el cromo-6. La EPA no.",
+  "where_it_comes_from": "En California, la mayor parte viene de roca natural. El metal de la roca se convierte poco a poco en cromo-6 y pasa al agua subterránea. La industria agrega más en algunos lugares: cromado, tintes, tratamiento de madera y curtido de cuero. Los científicos encontraron que la industria causa los peores puntos, pero el cromo-6 natural llega a más pozos y a más personas. El estado revisó 8,776 pozos públicos analizados de 2015 a 2025. 693 de ellos (cerca del 8%) pasaban de 10 ppb. Esa es agua de pozo antes de cualquier tratamiento. En 2025 el estado contó 6 infracciones de este límite, en 6 sistemas, pero las primeras fechas para cumplirlo eran posteriores (vea los límites abajo). El estado dice que los condados de San Bernardino, Los Ángeles y Fresno tienen la mayor cantidad de lugares que pasan el límite. En el Valle de Coachella, cinco de seis proveedores de agua todavía tenían trabajo por hacer en julio de 2026.",
+  "health": [
+    {
+      "statement": "Respirar cromo-6 en el trabajo durante años sí causa cáncer de pulmón.",
+      "certainty": "strong",
+      "who_studied": "La EPA, la OSHA (agencia federal de seguridad en el trabajo) y otros grupos científicos están de acuerdo. Viene de estudios de trabajadores en plantas de cromo. Los trabajos con más contacto son el cromado, soldar acero inoxidable y rociar algunas pinturas. Esto trata de polvo y humo en el trabajo, no del agua de la llave.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "PMID:25231674",
+        "https://www.osha.gov/hexavalent-chromium"
+      ]
+    },
+    {
+      "statement": "Los científicos no están de acuerdo en cuánto riesgo de cáncer viene de tomar cromo-6 en los niveles de la mayoría del agua de la llave.",
+      "certainty": "contested",
+      "who_studied": "La EPA dijo en 2024 que es \"probable\" que tragarlo cause cáncer de boca, estómago o intestino en las personas. Eso se basa sobre todo en pruebas del gobierno en las que ratas y ratones tomaron cantidades muy altas durante dos años. Otros científicos, varios de ellos de empresas de consultoría, dicen que el estómago convierte las cantidades pequeñas en la forma menos dañina. Hay pocos estudios de personas. En pueblos de China con pozos muy contaminados, científicos de la agencia de salud ambiental de California encontraron más muertes por cáncer de estómago. Otro equipo, con consultores, no encontró una relación clara en los mismos registros. Un artículo anterior sobre esos pueblos fue retirado porque no informó del dinero y la participación de terceros ligados a la industria. En una zona de Grecia hubo más muertes por cáncer de hígado, pero el estudio se basó en números pequeños.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "PMID:19479012",
+        "PMID:18091413",
+        "PMID:19184749",
+        "PMID:18091414",
+        "PMID:21609468",
+        "PMID:12851114"
+      ]
+    },
+    {
+      "statement": "Es probable que bastante cromo-6 en el agua de beber por mucho tiempo dañe el intestino y el hígado.",
+      "certainty": "moderate",
+      "who_studied": "La EPA llegó a esto en su revisión de 2024. También calificó como \"probable\" el daño al desarrollo del bebé antes de nacer. En febrero de 2026, los científicos de salud de California fijaron 5 ppb como el nivel para proteger el hígado durante toda la vida. Las dos cosas se basan sobre todo en estudios de ratas y ratones que recibieron mucho más de lo que las personas reciben del agua de la llave.",
+      "sources": [
+        "https://iris.epa.gov/static/pdfs/0144_summary.pdf",
+        "https://oehha.ca.gov/sites/default/files/media/2026-02/Cr6%20noncancernotice020926_1.pdf",
+        "PMID:19479012"
+      ]
+    },
+    {
+      "statement": "El cromo-6 en el agua de la llave puede estar relacionado con un poco más de presión alta en el embarazo.",
+      "certainty": "low",
+      "who_studied": "Un estudio comparó los registros de nacimientos de California de 2007 a 2012 con datos del agua de la zona de la madre. La relación fue pequeña, el estudio no pudo medir cuánta agua tomó cada persona, y no puede mostrar la causa.",
+      "sources": [
+        "PMID:33870020"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por muchos años agua que pasa el límite, y las que tienen un pozo privado en zonas donde es común, porque nadie está obligado a analizar el pozo de su casa por usted. Por respirarlo: las personas que hacen cromado, sueldan acero inoxidable o pintan con rociador.",
+  "limits": [
+    {
+      "label": "Límite legal de California (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "Vigente desde el 1 de octubre de 2024, pero la fecha para cumplirlo depende del tamaño. Sistemas con 10,000 conexiones o más: 1 de octubre de 2026. De 1,000 a 9,999: 1 de octubre de 2027. Menos de 1,000: 1 de octubre de 2028. Por eso un sistema pequeño puede pasar de 10 hoy y todavía no estar incumpliendo la norma. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/SWRCBDDW-21-003_hexavalent_chromium.html"
+    },
+    {
+      "label": "Qué quiere decir 10 ppb",
+      "value": "1 en 2,000",
+      "unit": "",
+      "note": "El cálculo del estado de la probabilidad de tener cáncer por tomar 2 litros al día con 10 ppb durante 70 años. El límite es un equilibrio entre la salud y el costo, no un nivel sin riesgo.",
+      "source": "https://www.waterboards.ca.gov/press_room/press_releases/2024/pr-cr6-mcl-adoption.html"
+    },
+    {
+      "label": "Nivel de salud de California para el hígado",
+      "value": "5",
+      "unit": "ppb",
+      "note": "Lo fijaron los científicos de salud del estado en febrero de 2026. Es un consejo, no una norma, y es más bajo que el límite legal. Por eso el agua puede cumplir el límite y aun así pasar de este nivel.",
+      "source": "https://oehha.ca.gov/sites/default/files/media/2026-02/Cr6%20noncancernotice020926_1.pdf"
+    },
+    {
+      "label": "Meta de salud de California para el cáncer",
+      "value": "0.02",
+      "unit": "ppb",
+      "note": "Fijada en 2011 para un riesgo muy pequeño. Es una meta, no una norma. Las pruebas que usa el estado solo tienen que ver hasta 0.1 ppb. El estado trabaja en un número nuevo.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Cromo total (todas las formas), límite de California",
+      "value": "50",
+      "unit": "ppb",
+      "note": "Este límite más antiguo todavía se aplica en todo el estado. El límite de la EPA para el cromo total es 100 ppb. La EPA no tiene límite solo para el cromo-6, así que las infracciones de esta aplicación, que vienen de la lista de la EPA, casi nunca lo muestran.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "Ningún límite se aplica al pozo de una casa. Use 10 ppb como guía.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pregunte a su sistema de agua: \"¿Cuál es nuestro nivel de cromo-6? ¿Pasa de 10 ppb? ¿Cuántas conexiones tenemos y cuál es nuestra fecha para cumplir el límite?\". El número también está en el informe anual del agua. Un sistema que pasa el límite tiene que darle un plan al estado.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "Puede bajarlo en casa para beber y cocinar. Busque un filtro certificado por NSF u otro laboratorio para reducir cromo hexavalente (\"hexavalent chromium\" en la etiqueta). La ósmosis inversa es un tipo que funciona. No todos los filtros de carbón sirven, así que busque esas palabras y cambie las piezas a tiempo. Esto importa más si su agua pasa de 10 ppb y no tiene fecha de arreglo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "No hierva el agua para arreglar esto. Hervirla no quita los metales. Al irse el agua en vapor, lo que queda se hace más fuerte. Si recibe un aviso de hervir el agua por gérmenes, sí hiérvala.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "No cambie a agua embotellada solo por esto. El estado no lo aconseja, porque el agua embotellada no se analiza para cromo-6. Pero sí use agua embotellada si se lo indican, o si su agua también tiene demasiado nitrato, arsénico o plomo.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/cr6-mcl-public-faq.pdf"
+    },
+    {
+      "step": "¿Tiene pozo privado? Primero llame a la línea del estado y pregunte si una prueba gratis cubre su dirección y si incluye el cromo-6. La mayoría analiza otras cosas. Si paga un laboratorio acreditado por el estado, pida \"hexavalent chromium\" por su nombre. Una prueba de cromo total no distingue las dos formas. ¿Pasa de 10 ppb? Use un filtro certificado (paso 2) para beber y cocinar.",
+      "cost": "gratis en algunas zonas; los precios varían",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "step": "¿En su trabajo hace cromado, suelda acero inoxidable o pinta con rociador? El daño por respirarlo es el mejor comprobado. Pida a su empleador los resultados de las pruebas del aire. Llame a Cal/OSHA con preguntas sobre sus derechos y su seguridad.",
+      "cost": "gratis",
+      "source": "https://www.osha.gov/hexavalent-chromium"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida sus resultados de cromo-6, su fecha para cumplir el límite y su plan.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Programa SAFER de la Junta Estatal del Agua (State Water Board; 916-445-5615)",
+      "why": "Pregunte por pruebas gratis de pozos cerca de usted y dónde pedir ayuda si no tiene agua segura en casa. Correo: SAFER@waterboards.ca.gov.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "name": "Drinking Water Watch, Junta Estatal del Agua (sitio web, en inglés)",
+      "why": "Busque los resultados de las pruebas de su sistema de agua y la oficina estatal de distrito que lo vigila.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para reducir el cromo hexavalente.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "name": "Cal/OSHA (agencia estatal de seguridad en el trabajo; 833-579-0927)",
+      "why": "Preguntas sobre el cromo-6 en el aire del trabajo. Abre de 9 am a 7 pm, con ayuda en español. Su sitio web explica cómo presentar una queja.",
+      "url": "https://www.dir.ca.gov/dosh/contactus.html"
+    }
+  ],
+  "honest_limits": "Esta tarjeta no puede decirle cuánto cromo-6 hay en su llave. Una prueba de un pozo no es una prueba de la llave, porque el agua puede tratarse o mezclarse antes. Esta aplicación muestra infracciones de la lista de la EPA, y la EPA no tiene límite para el cromo-6, así que \"ninguna\" ahí no le dice nada sobre él. El cálculo de cáncer por tomarla toda la vida se hizo a partir de animales, y el riesgo real podría ser más bajo o más alto. La norma también podría cambiar: algunas agencias de agua y otros grupos fueron a los tribunales para quitarla. Perdieron la primera ronda en Fresno, y su apelación seguía abierta en julio de 2026. No encontramos nada más reciente. No pudimos encontrar una lista de qué sistemas grandes cumplieron la fecha de octubre de 2026.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/chromium-6.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

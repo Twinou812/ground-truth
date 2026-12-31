@@ -1,0 +1,159 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxinas de algas verdeazuladas",
+  "category": "water",
+  "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+  "where_it_comes_from": "Las floraciones son más comunes en los meses cálidos, pero no solo entonces. Las toxinas pueden llegar al agua de la llave cuando un sistema de agua toma agua de un lago o río con una floración. Algunos sistemas de Alabama usan ríos y lagos. Buscamos una página, un mapa o un teléfono del estado de Alabama sobre estas floraciones y no encontramos ninguno. La lista de la EPA con las páginas de los estados solo muestra para Alabama un programa de pruebas en las playas de la costa. Eso no quiere decir que los lagos de Alabama no tengan floraciones. Quiere decir que no tenemos una lista del estado para mostrarle, así que aquí sus propios ojos importan más.",
+  "health": [
+    {
+      "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+      "certainty": "strong",
+      "who_studied": "Los CDC advierten sobre esto. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+      "certainty": "moderate",
+      "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+      "certainty": "strong",
+      "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+  "limits": [
+    {
+      "label": "Nivel de Alabama para lagos o agua de la llave",
+      "value": "none",
+      "unit": "",
+      "note": "No encontramos un nivel de Alabama para estas toxinas. Eso no prueba que no exista.",
+      "source": "https://www.epa.gov/cyanohabs/state-habs-resources"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: bebés y niños en edad preescolar",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Es un consejo para 10 días de tomar el agua. La EPA dice que las personas embarazadas, en diálisis o con enfermedad del hígado también pueden necesitar cuidado. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, microcistinas: todos los demás",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: bebés y niños en edad preescolar",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "La cilindrospermopsina es otra toxina que producen las algas verdeazuladas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: todos los demás",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿El agua parece pintura verde o sopa de chícharos, tiene espuma o nata, o huele mal? No entre, y no deje entrar a niños, perros ni animales de granja. Los peces muertos en la orilla son otra advertencia. Que no haya un letrero no quiere decir que no haya una floración, porque no encontramos un programa del estado que revise estas toxinas en los lagos de Alabama.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    },
+    {
+      "step": "¿Su perro o su hijo entró al agua? Lávelos de inmediato con agua limpia de la llave, y no deje que el perro se lama el pelo. Si un perro vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. La atención rápida puede salvarle la vida. Si una persona se siente mal, llame al médico o al centro de envenenamientos.",
+      "cost": "enjuagarlos es gratis; el veterinario varía",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Nunca hierva el agua para quitar estas toxinas. Hervirla no las quita, y puede romper las algas y soltar más. Los filtros para acampar y la mayoría de los filtros de casa tampoco las quitan.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "¿Su compañía de agua mandó un aviso de no tomar el agua por toxinas de algas? Lea a quién cubre. Esas personas, y las mascotas, deben usar agua embotellada para tomar, cocinar, preparar fórmula, cepillarse los dientes y llenar máquinas CPAP o nebulizadores. Ducharse, bañarse y lavar platos está bien, pero cuide que los niños pequeños no la traguen. ¿Está en diálisis? Llame a su clínica de inmediato.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Bombea el agua de su casa de un lago, estanque o río? Durante una floración, use agua embotellada para tomar, cocinar, preparar fórmula y cepillarse los dientes, aunque tenga filtro. Agregar cloro puede soltar más toxina. Pregunte al departamento de salud de su condado cómo analizarla. Después, enjuague las tuberías y cambie los filtros antes de usar el agua.",
+      "cost": "lo que cueste el agua embotellada; las pruebas varían",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "¿Va a pescar? Los CDC dicen que no pesque donde hay señales de una floración. Las toxinas pueden estar en el pescado y los mariscos aunque no se vean, no huelan y no tengan sabor, y cocinar no las quita. Busque otro lugar, y revise también los consejos del estado sobre el pescado (vea la tarjeta sobre el pescado que usted pesca).",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    },
+    {
+      "step": "¿Vio una floración? Avise a quien maneja el lago o el parque, y llame a la línea principal del estado, 334-271-7700. Pregunte quién recibe el reporte. ¿Se enfermó una persona o un animal? Avise también al departamento de salud de su condado. Ayudan una foto y el lugar exacto.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Department of Environmental Management (ADEM, agencia ambiental del estado), línea principal (334-271-7700)",
+      "why": "Reporte una floración en un lago o río. No encontramos una línea especial para esto, así que pregunte quién lo recibe.",
+      "url": "https://adem.alabama.gov/contact-adem"
+    },
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Si una persona o un animal se enfermó después de tocar el agua.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Centro de control de envenenamientos (Poison control; 1-800-222-1222)",
+      "why": "Si alguien se siente mal después de tragar o tocar agua con una floración. Llame al 911 si le cuesta respirar o tiene una convulsión.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (centro de envenenamiento de animales; 1-888-426-4435)",
+      "why": "Ayuda para una mascota enferma si no puede comunicarse con un veterinario. Cobran una tarifa.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte si usa un lago o río, si analiza estas toxinas y cuál fue el resultado más reciente.",
+      "url": "https://www.epa.gov/ccr"
+    }
+  ],
+  "honest_limits": "No encontramos ninguna página, mapa, nivel de consejo ni resultado de pruebas de Alabama sobre estas toxinas, ni en lagos ni en el agua de la llave. Así que esta tarjeta no tiene números locales, y no puede decirle si un lago tiene hoy una floración. Puede que la aplicación no muestre un aviso que ponga un parque o una ciudad. Un aviso para un lago trata de nadar y de las mascotas, no del agua de la llave. Sobre el agua de la llave, pregunte a su compañía de agua si la toma de un lago o río, y si hace la prueba.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre (algae-toxins.json). Vea ahí las notas del revisor (reviewer_notes)."
+}

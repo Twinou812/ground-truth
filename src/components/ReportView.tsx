@@ -2,17 +2,17 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { niceName } from "@/lib/names";
 import { contaminantName, hasSpanish, violationFor, violationStart } from "@/lib/contaminants";
-import { adviceLines, noticeAbove, yearlyAir } from "@/lib/headlines";
+import { adviceLines, noticeAbove, pointsUp, yearlyAir } from "@/lib/headlines";
 import { type Action, cardsFor, housingShown, isOutage, leadAbove, needsLook, pfasOver, topActions, wellRisky } from "@/lib/actions";
-import { FISH_CARDS, fishState } from "@/lib/fish";
-import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
+import { FISH_CARDS, fishLineKey, fishState } from "@/lib/fish";
+import { currentViolations, isPipeList, isStaffing, olderOpen, olderRecord, plainWords, recordsReach, stateLines, violationLines, weightiestFirst, type VioLine } from "@/lib/violations";
 import { hasWords, joinList, orList, pct, type Lang } from "@/lib/i18n";
 import { ADVICE_URL, boxedFor, limitGroups, type LimitItem, READ } from "@/lib/limits";
 import { leadKept, leadMore, leadOther, leadResult } from "@/lib/lead";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
-import { noPhone, stateInfo, stateName, tribalOverseer } from "@/lib/states";
+import { noPhone, stateInfo, stateName, tribalOverseer, whoseCopy } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
-import type { FilesDiffer, OlderViolation, PartRating, WaterSystem } from "@/lib/types";
+import type { FilesDiffer, OlderViolation, PartRating, StateNote, WaterSystem } from "@/lib/types";
 import { fullDate, monthSpan, monthYear } from "@/lib/dates";
 import { CardDisclosure } from "./CardDisclosure";
 import { useDocTitle, useLang } from "./LangProvider";
@@ -90,6 +90,7 @@ function closedLine(l: VioLine, t: (k: string, p?: Record<string, string | numbe
   if (l.end !== null && l.end < l.begin) return t("vio_odd", { date: monthYear(l.begin, lang) });
   const p = { when: monthSpan(l.begin, l.end ?? l.begin, lang), n: l.quarters };
   const what = l.limit ? "over" : "rule";
+  if (l.ahead) return t(`vio_${what}_ahead`, p);
   const row = l.quarters > 1 ? t(l.fromStart ? "vio_row_start" : "vio_row", p) : "";
   const base = l.quarters > 1 ? t(`vio_${what}_every`, p) : t(`vio_${what}`, p);
   if (l.kind === "now") return `${base}, ${t("vio_newest")}${row}`;
@@ -105,9 +106,10 @@ function staffLine(l: VioLine, t: ReturnType<typeof useLang>["t"], lang: Lang) {
 /** What the end dates can and can't tell, for the lines shown. */
 function ViolationNotes({ lines, newest }: { lines: VioLine[]; newest: string | null }) {
   const { t, lang } = useLang();
+  const to = newest && recordsReach(lines, newest);
   return (
     <>
-      {lines.some((l) => l.kind === "now") && newest && <p>{t("vio_note_now", { to: monthYear(newest, lang) })}</p>}
+      {lines.some((l) => l.kind === "now") && newest && <p>{to ? t("vio_note_now", { to: monthYear(to, lang) }) : t("vio_note_now_some")}</p>}
       {lines.some((l) => l.kind === "past") && <p className="text-stone-700">{t("vio_note_past")}</p>}
       {lines.some((l) => isPipeList(l.contaminant)) && <p><Words>{t("pipe_list_note")}</Words></p>}
     </>
@@ -146,7 +148,7 @@ function ViolationList({ lines, max }: { lines: VioLine[]; max: number }) {
             ) : l.kind === "open" ? (
               <>
                 {" "}({monthYear(l.begin, lang)}):{" "}
-                <strong>{howLongSince(l.begin, t) ? t("violation_open_for", { dur: howLongSince(l.begin, t) ?? "" }) : t("violation_open")}</strong>
+                <strong>{l.disputed ? t("violation_disputed") : howLongSince(l.begin, t) ? t("violation_open_for", { dur: howLongSince(l.begin, t) ?? "" }) : t("violation_open")}</strong>
               </>
             ) : (
               <>: {l.kind === "now" ? <strong>{closedLine(l, t, lang)}</strong> : closedLine(l, t, lang)}</>
@@ -167,6 +169,39 @@ function VioName({ name, open = false }: { name: string; open?: boolean }) {
   return <span lang={only}><Words lang={only}>{violationStart(name, lang, open)}</Words></span>;
 }
 
+/** What the state's own yearly reports list and EPA's file doesn't have: its own block, with the state named as the source and each report's link. */
+function StateViolations({ system, state }: { system: Pick<WaterSystem, "state_reports" | "state">; state: string }) {
+  const { t, lang } = useLang();
+  const lines = stateLines(system);
+  const r = system.state_reports;
+  if (!r || !lines.length) return null;
+  const has = (x: RegExp) => lines.some((l) => x.test(l.contaminant));
+  const one = r.violations.length === 1;
+  return (
+    <div data-state-reports className="space-y-3">
+      <p className="font-semibold">{t(r.other_kind ? "state_vio_head_kind" : one ? "state_vio_head_one" : "state_vio_head", { n: r.violations.length, state: stateName(system.state ?? state, lang) })}</p>
+      <ul className="list-disc pl-6">
+        {lines.map((l, i) => (
+          <li key={i}><VioName name={l.contaminant} />: {l.end ? closedLine(l, t, lang) : t("state_vio_no_end", { date: monthYear(l.begin, lang) })}</li>
+        ))}
+      </ul>
+      <p>{t(r.notice ? (one ? "state_vio_note_notice_one" : "state_vio_note_notice") : one ? "state_vio_note_one" : "state_vio_note")}</p>
+      {has(/^groundwater rule/i) && <p className="text-stone-700">{t("state_vio_gwr")}</p>}
+      {has(/^e\. coli/i) && <p className="text-stone-700"><Words>{t("state_vio_ecoli")}</Words></p>}
+      {has(/^pfas/i) && <p className="text-stone-700"><Words>{t("state_vio_pfas")}</Words></p>}
+      <p className="text-stone-700">
+        {t("state_vio_source")}{" "}
+        {r.reports.map((x, i) => (
+          <span key={x.year}>
+            {i > 0 && ", "}
+            <a href={x.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">{t(x.dated ? "state_vio_report_dated" : "state_vio_report", { year: x.year, date: monthYear(x.dated, lang) })}<span className="sr-only"> {t("new_tab")}</span></a>
+          </span>
+        ))}.
+      </p>
+    </div>
+  );
+}
+
 /** Where EPA's two public files say something different about a violation: one line for each, with what each file says and its date. */
 function DiffersLines({ list }: { list?: FilesDiffer[] }) {
   const { t, lang } = useLang();
@@ -176,7 +211,7 @@ function DiffersLines({ list }: { list?: FilesDiffer[] }) {
     <>
       {list.map((d, i) => (
         <p key={i} data-differs className="text-stone-700">
-          <VioName name={d.contaminant} />: {t(d.kind === "real" ? "differs_real" : d.says === "Unaddressed" ? "differs_unaddressed" : "differs_status", { when: d.end ? monthSpan(d.begin, d.end, lang) : "", from: monthYear(d.begin, lang), to: d.end ? fullDate(d.end, lang) ?? "" : "", says: d.says, pulled: fullDate(d.pulled, lang) ?? "", read: fullDate(d.read, lang) ?? "" })}
+          <VioName name={d.contaminant} />: {t(d.kind === "real" ? "differs_real" : d.says === "Unaddressed" ? "differs_unaddressed" : d.says === "Resolved" ? "differs_resolved" : "differs_status", { when: d.end ? monthSpan(d.begin, d.end, lang) : "", from: monthYear(d.begin, lang), to: d.end ? fullDate(d.end, lang) ?? "" : "", says: d.says, pulled: fullDate(d.pulled, lang) ?? "", read: fullDate(d.read, lang) ?? "" })}
         </p>
       ))}
       <p>{link("https://echo.epa.gov/tools/data-downloads/sdwa-download-summary", "differs_link")} · {link("https://www.epa.gov/DWdata/sdwis-federal-reporting-services-data-dictionary", "differs_link_2")}</p>
@@ -418,12 +453,15 @@ function SectionMenu({
 
 /** The names of systems a report doesn't show in full. The ones with violations come first, with what's on record; a long
  * list of the rest folds, with a box to find the name on a water bill. */
-function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines: (x: NamedSystem) => VioLine[]; since: string | null; newest: string | null }) {
+function NamesList({ list, lines, since, newest, readOn, report }: { report: Report; list: NamedSystem[]; lines: (x: NamedSystem) => VioLine[]; since: string | null; newest: string | null; readOn: string | null }) {
   const { t, lang } = useLang();
   const [find, setFind] = useState("");
   const named = (x: NamedSystem) => `${niceName(x.name)}${x.state ? ` (${stateName(x.state, lang)})` : ""}`;
-  const marked = (x: NamedSystem) => x.violations_5y.length > 0 || olderOpen(x).length > 0;
-  const withV = list.filter(marked);
+  const { notes, advice } = report;
+  const onRecord = (x: NamedSystem) => x.violations_5y.length > 0 || olderOpen(x).length > 0;
+  const marked = (x: NamedSystem) => !!advice[x.pwsid] || onRecord(x) || !!x.state_reports;
+  // The ones with advice on what to drink come first.
+  const withV = list.filter(marked).sort((a, b) => Number(!!advice[b.pwsid]) - Number(!!advice[a.pwsid]));
   const clean = list.filter((x) => !marked(x));
   const past = (x: NamedSystem) => since && <OlderLine list={x.older?.past ?? []} since={since} />;
   const long = list.length > LONG_LIST;
@@ -437,11 +475,13 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
         <li key={x.pwsid} data-term-block>
           {named(x)}
           {past(x)}
+          <SystemNotes notes={notes} pwsid={x.pwsid} />
         </li>
       ))}
     </ul>
   );
   const some = t(since ? "water_missing_clean_since" : "water_missing_clean", { n: rest.length, since: since ?? "" });
+  const copy = <p>{t(whoseCopy(rest.map((x) => x.pwsid)))}</p>;
   return (
     <>
       {long && (
@@ -459,23 +499,28 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
       {long && words.length > 0 && flagged.length + rest.length === 0 && <p role="status">{t("water_filter_none")}</p>}
       {flagged.length > 0 && (
         <>
-          <p>{t(since && !list.some((x) => x.older) ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>
+          {flagged.some(onRecord) && <p>{t(since && !list.some((x) => x.older) ? "water_missing_marked_since" : "water_missing_marked", { since: since ?? "" })}</p>}
           <ul className="list-disc space-y-2 pl-6">
             {flagged.map((x) => (
               <li key={x.pwsid} data-term-block>
                 {named(x)}
+                {advice[x.pwsid] && <strong className="block text-amber-900">{t("needs_look")}</strong>}
                 <div className="pb-2">
+                  <AdviceLines report={report} pwsid={x.pwsid} />
                   {since && <OlderOpenList list={olderOpen(x)} since={since} />}
                   <ViolationList lines={lines(x)} max={3} />
                   <DiffersLines list={x.differs} />
                   {past(x)}
+                  {!onRecord(x) && <NoneOnRecord report={report} pwsid={x.pwsid} since={since} />}
+                  <StateViolations system={x} state={report.state} />
+                  <SystemNotes notes={notes} pwsid={x.pwsid} />
                 </div>
               </li>
             ))}
           </ul>
           {flagged.some((x) => olderOpen(x).length > 0) && <p className="text-stone-700">{t("older_open_note")}</p>}
           <ViolationNotes lines={flagged.flatMap((x) => shownLines(lines(x), 3))} newest={newest} />
-          {flagged.some((x) => x.envirofacts) && <p className="text-stone-700">{t("vio_envirofacts_some")}</p>}
+          {flagged.some((x) => x.envirofacts) && <p className="text-stone-700">{readOn && !flagged.some((x) => x.envirofacts && x.state) ? t("vio_envirofacts_some_read", { date: fullDate(readOn, lang) }) : t("vio_envirofacts_some")}</p>}
           <PlainNotes names={flagged.flatMap((x) => [...shownLines(lines(x), 3), ...olderOpen(x)].map((l) => l.contaminant))} />
         </>
       )}
@@ -483,11 +528,14 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
         (long && !words.length ? (
           <details data-section>
             <summary className="min-h-12 cursor-pointer font-semibold">{withV.length ? some : t("water_missing_show", { n: rest.length })}</summary>
-            <div className="pt-2">{bare}</div>
+            <div className="space-y-2 pt-2">
+              {withV.length > 0 && copy}
+              {bare}
+            </div>
           </details>
         ) : (
           <>
-            {flagged.length > 0 && <p>{some}</p>}
+            {flagged.length > 0 && <><p>{some}</p>{copy}</>}
             {bare}
           </>
         ))}
@@ -496,6 +544,73 @@ function NamesList({ list, lines, since, newest }: { list: NamedSystem[]; lines:
 }
 
 type SectionName = Report["notes"][number]["section"];
+/** One of the state's own lines, with its link. The section on fish ends with a link to the state's list, so a note from that list doesn't have it too (linked). */
+function NoteText({ note, linked = true }: { note: StateNote; linked?: boolean }) {
+  const { t, lang } = useLang();
+  return (
+    <p>
+      <Words>{note[lang]}</Words>
+      {note.url && linked && (
+        <>
+          {" "}
+          <a href={note.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+            {note.link?.[lang] ?? t("link_more")}
+            <span className="sr-only"> {t("new_tab")}</span>
+          </a>
+        </>
+      )}
+    </p>
+  );
+}
+/** A note with advice, one that sends the reader to the box above the list, or one marked first comes first in a system's record. */
+const leads = (x: StateNote) => !!x.advice || !!x.first || pointsUp(x);
+/** What the state's file says about one water system, inside that system's record, under the rest of it. */
+function SystemNotes({ notes, pwsid }: { notes: StateNote[]; pwsid: string }) {
+  return <>{notes.filter((x) => x.systems?.includes(pwsid) && !leads(x)).map((x, i) => <NoteText key={i} note={x} />)}</>;
+}
+/** First in the record of a system our own notes give advice on: the advice, or one line that says it's in the box above. */
+function AdviceLines({ report, pwsid }: { report: Report; pwsid: string }) {
+  const { t } = useLang();
+  const own = report.notes.filter((x) => x.systems?.includes(pwsid) && leads(x));
+  return (
+    <>
+      {report.advice[pwsid]?.where === "box" && !own.some(pointsUp) && <p>{t("advice_in_box")}</p>}
+      {own.map((x, i) => <NoteText key={i} note={x} />)}
+    </>
+  );
+}
+/** "No violations", whose record that is, and, where a notice or advice stands above it, where that comes from. */
+function NoneOnRecord({ report, pwsid, since }: { report: Report; pwsid: string; since: string | null }) {
+  const { t, lang } = useLang();
+  const basis = report.advice[pwsid]?.basis;
+  return (
+    <p>
+      {since ? t("violations_none_since", { since }) : t("violations_none")} {t(whoseCopy([pwsid]))}
+      {report.notices[pwsid] ? <> {t("none_but_notice")}</> : basis && <> <Words>{t("none_but_advice", { from: basis[lang] })}</Words></>}
+    </p>
+  );
+}
+/** A line for one city's customers, in a box with its own heading, so nobody reads it as part of the record above it. */
+function HeadedNote({ note }: { note: StateNote }) {
+  const { lang } = useLang();
+  return (
+    <div className="space-y-2 rounded-xl border-2 border-stone-300 p-4">
+      <h3 className="text-xl font-bold"><Words>{note.heading![lang]}</Words></h3>
+      <NoteText note={note} />
+    </div>
+  );
+}
+/** Advice with a heading, for one city's or area's customers: it stands above the list of water systems. */
+const headed = (x: StateNote) => x.section === "water" && !!x.heading;
+/** Everything on what to drink that must not be missed, above the list. */
+function AboveList({ report }: { report: Report }) {
+  return (
+    <>
+      <AdviceBox report={report} />
+      {report.notes.filter(headed).map((x, i) => <HeadedNote key={i} note={x} />)}
+    </>
+  );
+}
 /** Advice in force on a water system here, from the state's own list, above the list of systems: a person may be about to drink it. */
 function AdviceBox({ report }: { report: Report }) {
   const { t, lang } = useLang();
@@ -596,27 +711,12 @@ function StateParts({ report, section }: { report: Report; section: SectionName 
   const at = section === "nearby" ? "industry" : section;
   const boxed = adviceLines(report);
   const n = (x: number) => x.toLocaleString(lang === "es" ? "es-US" : "en-US");
-  const newTab = <span className="sr-only"> {t("new_tab")}</span>;
   const credit = (words: string, url?: string) => <Credit words={words} url={url} />;
   return (
     <>
       {report.notes
-        .filter((x) => x.section === section)
-        .map((x, i) => (
-          <p key={`n${i}`}>
-            <Words>{x[lang]}</Words>
-            {/* The section on fish ends with a link to the state's list, so a note from that list doesn't link to it too. */}
-            {x.url && !(section === "fish" && x.url === report.local?.fish_list?.url) && (
-              <>
-                {" "}
-                <a href={x.url} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
-                  {x.link?.[lang] ?? t("link_more")}
-                  {newTab}
-                </a>
-              </>
-            )}
-          </p>
-        ))}
+        .filter((x) => x.section === section && !x.systems && !headed(x))
+        .map((x, i) => <NoteText key={`n${i}`} note={x} linked={section !== "fish" || x.url !== report.local?.fish_list?.url} />)}
       {report.facts
         .filter((f) => f.section === section && !boxed.includes(f))
         .map((f) => {
@@ -664,7 +764,7 @@ function FishLine({ a }: { a: Action }) {
   const { t, lang } = useLang();
   return (
     <>
-      <Words>{t("act_fish", { fish: a.params?.[`fish_${lang}`] ?? "", date: fullDate(a.params?.as_of, lang) ?? "" })}</Words>{" "}
+      <Words>{t(fishLineKey(a.params?.as_of), { fish: a.params?.[`fish_${lang}`] ?? "", date: fullDate(a.params?.as_of, lang) ?? "" })}</Words>{" "}
       <a href="#sec-fish" onClick={(e) => { e.preventDefault(); goTo("sec-fish"); }} className="font-semibold underline">{t("act_fish_more")}</a>
     </>
   );
@@ -719,19 +819,22 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     return h ? ` ${t(key, { p: pct(h.share), rating: nri(h.to) })}` : "";
   };
 
-  const flaggedSystem = (s: WaterSystem) => needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid], report.notices[s.pwsid]);
+  const flaggedSystem = (s: WaterSystem) => needsLook(s, report.newestQuarter, report.limits[s.pwsid], report.pfas[s.pwsid], report.notices[s.pwsid], report.advice[s.pwsid]);
   /** The most urgent reason a system has its mark, in one sentence, for its folded line. */
   const whyFlagged = (s: WaterSystem, lines: VioLine[]) => {
     const limit = report.limits[s.pwsid];
     if (limit && isOutage(limit)) return t("limit_outage", { date: monthYear(limit.reported, lang) });
     if (report.notices[s.pwsid]) return noticeAbove(report, s.pwsid, lang) ?? report.notices[s.pwsid][lang];
+    if (report.advice[s.pwsid]) return t(`advice_in_${report.advice[s.pwsid].where}`);
     const v = lines.find((l) => l.kind !== "past");
     // A late pipe list never stands in front of a lead test over the limit.
     if (v && !((isPipeList(v.contaminant) || isStaffing(v.contaminant)) && leadAbove(s))) {
       if (v.kind === "open" && isStaffing(v.contaminant)) return `${violationStart(v.contaminant, lang, true)}: ${staffLine(v, t, lang)}.`;
       const open = howLongSince(v.begin, t);
-      return `${isPipeList(v.contaminant) ? t("pipe_list") : violationStart(v.contaminant, lang, v.kind === "open")}: ${v.kind === "open" ? (open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
+      return `${isPipeList(v.contaminant) ? t("pipe_list") : violationStart(v.contaminant, lang, v.kind === "open")}: ${v.kind === "open" ? (v.disputed ? t("violation_disputed") : open ? t("violation_open_for", { dur: open }) : t("violation_open")) : closedLine(v, t, lang)}.`;
     }
+    const st = stateLines(s).find((l) => l.now);
+    if (st) return `${violationStart(st.contaminant, lang, false)}: ${closedLine(st, t, lang)}. ${t("state_vio_source")} ${t("state_vio_report", { year: st.end!.slice(0, 4) })}.`;
     if (leadAbove(s)) return s.lead_copper ? (leadKept(s.lead_copper, leadActionLevel()) && leadOther(s.lead_copper, leadActionLevel(), t, lang)) || leadResult(s.lead_copper, t, lang) : t("lead_above", { level: leadActionLevel() });
     if (s.history?.serious_violator) return t("hist_serious");
     // Its newest months on record are older than the state's newest quarter, as with radium, whose records come in later.
@@ -741,7 +844,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     if (old && !pfasOver(report.pfas[s.pwsid])) return `${violationStart(old.contaminant, lang, true)}: ${t(old.from ? "older_open_flag" : "older_open_flag_undated", { date: monthYear(old.from, lang) })}.`;
     return t("flag_pfas");
   };
-  const waterAct = report.water.some((w) => flaggedSystem(w.system)) || limitGroups(report).length > 0;
+  // A system no map ties to this ZIP code counts too when a notice or our own advice names it: the list below marks it.
+  const waterAct = report.water.some((w) => flaggedSystem(w.system)) || [...report.unplaced, ...report.nowhere].some((x) => report.notices[x.pwsid] || report.advice[x.pwsid]) || limitGroups(report).length > 0;
   const waterLookup = stateInfo(report.state).waterLookup;
   const links = report.local?.links ?? {};
   const hasCard = (id: string) => !!report.local?.cards.includes(id);
@@ -791,8 +895,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const fish = fishState(report);
   const fishWords = { state: stateName(report.state, lang), date: fullDate(fish.list?.read, lang), mi: fish.list?.miles ?? 0 };
   /** What the state's list says here, or that nobody read it. Beside waters named above it, what those leave out. */
-  const fishAfter = fish.found || (fish.some && fish.how === "unread");
-  const fishSays = fish.how === "failed" ? didntLoad : fishAfter
+  const fishAfter = fish.found || fish.partly || (fish.some && fish.how === "unread");
+  const fishSays = fish.how === "failed" ? didntLoad : fishAfter && !(fish.partly && !fish.found && fish.how === "read")
     ? t(fish.how === "read" ? "fish_others" : "fish_rest_unread", fishWords)
     : fish.how === "read" ? t(fish.list?.miles ? "fish_none_miles" : "fish_none", fishWords) : t("fish_unread", fishWords);
   const housingOk = !!report.hazards?.housing && housingShown(report.hazards.housing);
@@ -811,7 +915,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             n: Math.max(report.well.arsenic?.wells ?? 0, report.well.fluoride?.wells ?? 0, report.well.nitrate?.wells ?? 0, report.well.sulfate?.wells ?? 0, report.well.uranium?.wells ?? 0),
           })
         : t("sum_well_none"),
-    fish: t(fish.found ? "sum_fish_found" : fish.how === "failed" ? "layer_failed_short" : fish.how === "read" ? "sum_fish_none" : fish.some ? "sum_fish_some" : "sum_fish_unread", { date: fullDate(fish.list?.read, lang) }),
+    fish: t(fish.found ? "sum_fish_found" : fish.how === "failed" ? "layer_failed_short" : fish.partly ? "sum_fish_partly" : fish.how === "read" ? "sum_fish_none" : fish.some ? "sum_fish_some" : "sum_fish_unread", { date: fullDate(fish.list?.read, lang) }),
     nearby: miss("facilities")
       ? t("layer_failed_short")
       : nearby.filter((x) => x in nearbyCounts).map((x) => t(`sum_${x}`, { n: nearbyCounts[x] })).concat(nearbyMore).join(" · "),
@@ -843,11 +947,11 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   const left = report.waterOthers.length + report.unplaced.length + report.nowhere.length;
   // A name alone would hide what's on record, so any violations stand under it.
   const namedLines = (x: NamedSystem) => violationLines(x.violations_5y, report.newestQuarter, winStart);
-  const names = (list: NamedSystem[]) => <NamesList list={list} lines={namedLines} since={since} newest={report.newestQuarter} />;
+  const names = (list: NamedSystem[]) => <NamesList list={list} lines={namedLines} since={since} newest={report.newestQuarter} readOn={readOn} report={report} />;
   // The two lists nothing on a map ties to this ZIP code.
   const unsure = [...report.unplaced, ...report.nowhere];
   const unsureNotices = unsure.filter((x) => report.notices[x.pwsid]);
-  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => x.over?.length) || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0 || olderOpen(x).length > 0);
+  const unplacedLook = unsureNotices.length > 0 || unsure.some((x) => report.advice[x.pwsid] || x.over?.length) || unsure.some((x) => currentViolations(x.violations_5y, report.newestQuarter).length > 0 || olderOpen(x).length > 0);
   const missing = left > 0 && (
     <details>
       <summary className="min-h-12 cursor-pointer font-semibold">{t(unsure.length === 0 ? "water_missing" : report.waterOthers.length === 0 ? "water_missing_unsure" : "water_missing_both", { n: report.waterOthers.length, m: unsure.length })}{unplacedLook && <>. <strong>{t("needs_look")}</strong></>}</summary>
@@ -969,12 +1073,12 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         {miss("water") ? (
           <>
             {didntLoad}
-            <AdviceBox report={report} />
+            <AboveList report={report} />
           </>
         ) : report.water.length === 0 ? (
           <>
             <p>{t("water_none")}</p>
-            <AdviceBox report={report} />
+            <AboveList report={report} />
             {missing}
           </>
         ) : (
@@ -996,9 +1100,10 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     ? t(report.water.some((w) => w.system.state) ? "water_intro_county_across" : one("water_intro_county", report.water), { county: inText(report.countyName ?? "") })
                     : t(one("water_intro_zip", report.water))}
             </p>
-            <AdviceBox report={report} />
+            <AboveList report={report} />
+            {report.water.some((w) => w.open) && <p className="text-stone-700">{t("water_open")}</p>}
             <ul className="space-y-5">
-              {report.water.map(({ system: s, how, share, places, places_es }, wi) => {
+              {report.water.map(({ system: s, how, share, inside, places, places_es }, wi) => {
                 const tribal = tribalOverseer(s.pwsid);
                 const office = stateInfo(s.state ?? report.state).waterOffice;
                 const serves = (lang === "es" ? places_es : undefined) ?? places;
@@ -1006,13 +1111,13 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const lines = violationLines(s.violations_5y, report.newestQuarter, winStart);
                 const { open, past } = since ? olderRecord(s) : { open: [], past: [] };
                 const staff = s.violations_5y.filter((v) => isStaffing(v.contaminant)).length;
-                const cards = new Set(cardsFor(since ? s : { violations_5y: s.violations_5y }));
+                const cards = new Set(cardsFor(since ? s : { violations_5y: s.violations_5y, state_reports: s.state_reports }));
                 // The lead explainer is the same for every system, so show it once, under the first that has lead tests.
                 const firstLead = report.water.findIndex((w) => typeof w.system.lead_copper?.lead_90th_ppb === "number");
                 if (wi === firstLead) cards.add("lead");
                 const sysAct = flaggedSystem(s);
                 const shareLine =
-                  how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t(WHOLESALERS.has(s.pwsid) ? "water_share_seller" : "water_share", { share: pct(share) }) : null;
+                  how === "overlap" && inside !== undefined ? t(inside === 0 ? "water_inside_none" : "water_inside", { p: inside < 0.01 ? t("inside_under") : t("inside_about", { p: pct(inside) }) }) : how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t(WHOLESALERS.has(s.pwsid) ? "water_share_seller" : "water_share", { share: pct(share) }) : null;
                 const leadBlock = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
                     <p>
@@ -1034,6 +1139,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {report.notices[s.pwsid] && (
                       <Notice report={report} pwsid={s.pwsid} />
                     )}
+                    <AdviceLines report={report} pwsid={s.pwsid} />
                     <LimitAbove report={report} pwsid={s.pwsid} />
                     <p className="text-stone-700">
                       {t(s.population === 0 ? "water_people_none" : tribal?.by === "epa" ? "water_people_tribal" : "water_people", { n: n(s.population) })}
@@ -1064,7 +1170,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <p>
                         {t("water_tests_before")}{" "}
                         <a href={stateInfo(s.state).waterLookup!} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
-                          {t("water_tests_link_other", { other: stateName(s.state, lang) })}
+                          {t(stateInfo(s.state).waterLookup!.startsWith("https://echo.epa.gov") ? "water_tests_link_epa" : "water_tests_link_other", { other: stateName(s.state, lang) })}
                           {newTab}
                         </a>{" "}
                         {t("water_tests_after", { id: s.pwsid })}
@@ -1163,7 +1269,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {since && <OlderOpenList list={open} since={since} />}
                     {open.length > 0 && <p className="text-stone-700">{t("older_open_note")}</p>}
                     {s.violations_5y.length === 0 ? (
-                      <p>{since ? t("violations_none_since", { since }) : t("violations_none")}</p>
+                      <NoneOnRecord report={report} pwsid={s.pwsid} since={since} />
                     ) : (
                       <>
                         <p className="font-semibold">
@@ -1183,6 +1289,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         )}
                       </>
                     )}
+                    <StateViolations system={s} state={report.state} />
                     {(staff > 0 || open.some((v) => isStaffing(v.contaminant))) && <p>{t("staff_note")}</p>}
                     <PlainNotes names={[...shownLines(lines, 6), ...open].map((l) => l.contaminant)} />
                     {since && <OlderLine list={past} since={since} />}
@@ -1201,6 +1308,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       </>
                     )}
                     {!leadFirst && leadBlock}
+                    <SystemNotes notes={report.notes} pwsid={s.pwsid} />
                     {report.pfas[s.pwsid] &&
                       (() => {
                         const p = report.pfas[s.pwsid];
@@ -1263,11 +1371,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                         <span className="block text-stone-700">
                           {shareLine && `${shareLine} `}
                           {/* "Nothing flagged" alone would hide a long record that has ended. */}
-                          {s.violations_5y.length > 0 && since
+                          {s.state_reports && !s.violations_5y.length
+                            ? t(s.state_reports.violations.length === 1 ? "sys_state_only_one" : "sys_state_only", { n: s.state_reports.violations.length })
+                            : s.violations_5y.length > 0 && since
                             ? t(s.violations_5y.length === 1 ? "sys_nothing_open_one" : "sys_nothing_open", { n: n(s.violations_5y.length), since })
                             : past.length > 0
                               ? t("sys_nothing_flagged_older", { since: since ?? "" })
                               : t("sys_nothing_flagged")}
+                          {s.state_reports && s.violations_5y.length > 0 && ` ${t("sys_state_also", { n: s.state_reports.violations.length })}`}
                         </span>
                       </summary>
                       <div className="space-y-3 pt-2">{body}</div>
@@ -1305,7 +1416,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
         <StateParts report={report} section="water" />
         <LooseCards />
         <div className="space-y-1">
-          {report.water.some((w) => w.atSpot || !(w.how === "zip_listed" && w.places?.length)) && <SourceLine kind="worked" who="who_service_maps" layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
+          {report.water.some((w) => w.atSpot || !(w.how === "zip_listed" && w.places?.length)) && <SourceLine kind="worked" who={report.water.some((w) => w.inside !== undefined) ? "who_service_people" : "who_service_maps"} layer="zctaWater" report={report} pick={/service-area-boundaries/i} />}
           {report.water.length > 0 && <SourceLine kind="reported" who="who_epa" layer="water" report={report} pick={/echo\.epa\.gov/i} />}
           {report.water.some((w) => w.how === "zip_listed" && w.places?.length) && <SourceLine kind="worked" who="who_by_hand" layer="zctaWater" report={report} pick={/^$/} />}
           {/* How systems the map leaves out were placed. Some states say it the same way for all of them, once. */}
@@ -1699,9 +1810,9 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 <h3 className="text-xl font-bold"><Words title>{words.title}</Words></h3>
                 {words.distance_note && <p className="font-semibold"><Words>{words.distance_note}</Words></p>}
                 <p className="text-stone-700">
-                  {words.who
+                  <Words>{words.who
                     ? t("study_who_full", { who: words.who, when: words.when })
-                    : t("study_who", { who: s.who, kind: t(`study_kind_${s.who_kind.replace(/ /g, "_")}`), when: words.when })}
+                    : t("study_who", { who: s.who, kind: t(`study_kind_${s.who_kind.replace(/ /g, "_")}`), when: words.when })}</Words>
                 </p>
                 <p>
                   <strong>{t("study_found")}</strong> <Words>{words.found}</Words>

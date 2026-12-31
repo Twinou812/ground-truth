@@ -1,0 +1,127 @@
+{
+  "where_it_comes_from": "The state's energy office counts more than 200 working data centers in California. A Pew Research Center count from February 2026 says nearly 300, with 54 more planned. Most of the biggest are in the Bay Area. The city of Santa Clara alone has about 55 to 60. In San José, Microsoft is building one with 224 natural gas generators, and Google has proposed a bigger one. The plan that news reports call the state's largest is in Imperial County: almost 1 million square feet and 330 megawatts. In September 2026 a judge stopped it until the county studies its effects on the environment. The builder asked for a new trial, and in early December the judge had not ruled. The county has also paused new data centers outside its cities until June 16, 2028. The builder fought an earlier pause in court, so this may change. On September 21, 2026, the governor signed seven data center laws. Most start on January 1, 2027.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. In California, groups that want tighter rules quote the Bay Area's own air agency. They say it found that nearly half of the data centers it looked at in Santa Clara, San José and Sunnyvale ran their diesel generators for more than tests between September 2019 and September 2020. The industry's trade group says they are tightly regulated and rarely used. A 2025 report by the group Next 10 and a University of California, Riverside researcher put the health cost of the air pollution from California data centers at more than $155 million in 2023. That is a computer estimate, and most of it comes from power plants, not from the sites themselves. We found no study of the health of people living near California data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://biologicaldiversity.org/programs/energy-justice/pdfs/Diesel-generator-data-center-petition-04222026.pdf",
+        "https://calmatters.org/environment/2025/11/data-center-environmental-report/"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public list of noise tests in California, and no health studies of data center noise. A new state law makes companies that want a local permit say how loud a data center of 10 megawatts or more will be.",
+      "sources": [
+        "PMID:29470452",
+        "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+      ]
+    },
+    {
+      "statement": "We don't know how much water most California data centers use, because most don't make it public. One estimate is small for the whole state, but one big site can matter a lot in a dry place.",
+      "certainty": "unknown",
+      "who_studied": "The 2025 Next 10 report estimated about 750 million gallons used at the sites in 2023, about twice as much as in 2019. A 2026 report by Santa Clara University for Next 10 says no water company it asked would share data centers' use, and that more than 90% of the water is used at power plants, not at the site. It found papers for only a few. Papers filed before building expected about 5.9 million gallons a year for one site in Santa Clara, and about 7.5 million for an Amazon site in Gilroy. Nobody could check what they really use. The builder of the Imperial County plan says it needs about 750,000 gallons a day. The local water district said no, and the builder sued. The industry says water used to make power shouldn't be counted as theirs.",
+      "sources": [
+        "https://calmatters.org/environment/2025/11/data-center-environmental-report/",
+        "https://www.next10.org/sites/default/files/2026-05/Data-Centers-Water-Use-Report-Final.pdf",
+        "https://www.kpbs.org/news/environment/2026/06/15/imperial-valley-data-center-developer-files-lawsuit-seeking-access-to-colorado-river-water"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. It cites one estimate that each added gigawatt of data centers could lower PG&E home bills by 1 to 2 percent, if they pay for their own hookups. The Union of Concerned Scientists, an environmental group, says there is 'a distinct risk' that costs go up because the state has too few rules. The state says data centers used about 2% of the power at the busiest hour in early 2026, and expects 9% by 2040. Two of the new laws tell the state to set special prices for big data centers, so other customers don't pay for them. Most of those prices are due by January 1, 2028.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.ucs.org/sites/default/files/2026-05/data-centers-in-california.pdf",
+        "https://www.energy.ca.gov/programs-and-topics/topics/data-centers",
+        "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Some cities earn a lot from data centers. We found no public count of lasting jobs for California.",
+      "certainty": "contested",
+      "who_studied": "A local newspaper, using city budget papers, says data centers brought Santa Clara about $45 million in 2024-2025, about 13% of its main budget. They buy about 60% of the power from the city's own electric company. A city council member there told KQED that home power rates have gone up to pay for new equipment. Business groups say data centers are key to the area's economy.",
+      "sources": [
+        "https://www.svvoice.com/data-centers-santa-claras-third-largest-general-fund-revenue-generator/amp/",
+        "https://www.kqed.org/news/12099195/full-on-backlash-against-data-centers-occurring-as-san-jose-courts-them"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Size of data center that must tell the state its power use each year (AB 1577)",
+      "value": "10",
+      "unit": "megawatts or more",
+      "note": "Starts in 2027. The state will publish only totals, not what one site uses. A company asking for a local permit must also give its expected power use, its generators and its noise.",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "label": "Water facts a company must give before a city or county can approve a new data center (AB 2469)",
+      "value": "required",
+      "unit": "",
+      "note": "Starts in 2027; a drought plan is added in 2028. It also covers a bigger data center that would use more water at its peak. It covers plans, not data centers already running. Another new law, AB 2619, asks running ones to report last year's water use when they renew a city or county business license.",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is a data center planned near you? From January 1, 2027, your city or county can't approve it until the company says how much water it expects to use. From January 1, 2028, it also needs a plan for droughts. Ask the planning office for those papers and, for 10 megawatts or more, the power, noise and generator numbers. Then comment before the vote, in writing or at the meeting.",
+      "cost": "free",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "step": "Is one already running? Ask your city, county or public water company in writing for its water use, permits and tax deals. This is a public records request, and any person can make one. They have 10 days to say if they have papers they can give you, and up to 14 more in unusual cases. They may say some numbers are private.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://california.public.law/codes/ca_gov%27t_code_section_7922.535"
+    },
+    {
+      "step": "Backup generators need a permit from your local air district. In the Bay Area, sign up on the air district's website for weekly emails about new permits, and send comments before it decides. Elsewhere, call the state air board at 1-800-952-5588 to find your district, and ask how it tells neighbors.",
+      "cost": "free",
+      "source": "https://www.baaqmd.gov/permits/public-notices?sc_lang=en"
+    },
+    {
+      "step": "Smoke or a strong diesel smell? Write down the date, time and wind direction, and call your air district while it is happening. Bay Area: 1-800-334-6367, day or night. For noise, call your city or county code enforcement office, not the air district. Ask for a complaint number each time.",
+      "cost": "free",
+      "source": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "step": "Worried about your power bill? With PG&E, Southern California Edison or San Diego Gas & Electric, call the state's utility commission at 1-800-649-7570 and ask what big data centers pay. If your power company belongs to a city or a public district, as in Santa Clara, Los Angeles, Sacramento or Imperial County, go to its board meeting and ask there.",
+      "cost": "free",
+      "source": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint/utility-complaint/how-the-consumer-affairs-branch-can-help"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city council or county supervisors, and the planning office",
+      "why": "Land, water, noise and tax decisions are made here, in open meetings.",
+      "url": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "name": "California Public Utilities Commission, CPUC (1-800-649-7570)",
+      "why": "Power bills and prices of the big private power companies. Weekdays 8:30 to 4:30, in the language you choose.",
+      "url": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint/utility-complaint/how-the-consumer-affairs-branch-can-help"
+    },
+    {
+      "name": "Bay Area Air District, complaints (1-800-334-6367)",
+      "why": "Smoke and smells from generators, day or night.",
+      "url": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "name": "California Air Resources Board (1-800-952-5588)",
+      "why": "It can point you to your local air district.",
+      "url": "https://ww2.arb.ca.gov/california-air-districts"
+    },
+    {
+      "name": "California Energy Commission, data centers page",
+      "why": "State power counts and forecasts, and big generator projects of 50 megawatts or more.",
+      "url": "https://www.energy.ca.gov/programs-and-topics/topics/data-centers"
+    }
+  ],
+  "honest_limits": "Much about data centers in California is not public. The new laws ask for more, but the state will publish totals, not what one site uses, and companies can still call some numbers secret. Different groups give different counts for the same thing, and we say whose count it is. The new laws are described here from a law firm's summary, not from the laws themselves. News facts can change fast, above all in Imperial County, so check the date on this card. Company promises, claims in court and reports paid for by one side are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written by Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Amazon, Google and Microsoft, which are all named on this card. Amazon and Microsoft have also agreed to put money into Anthropic. We found no source that says whether Anthropic uses their California data centers. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California overlay written 2026-12-26 by an AI helper; pages read that day through a tool that summarizes, often from stored copies. NOBODY HAS CALLED ANY NUMBER. THIS CARD AGES FAST: recheck after January 1, 2027. Certainty labels of the five base statements unchanged; statements 3 and 5 reworded and all who_studied lines rewritten (they held another state's numbers). LIMITS REPLACED IN FULL. DISCLOSURE FOR THE OWNER: Claude, made by Anthropic, wrote this card. The wording is in honest_limits; please don't drop it silently. Sources: https://www.anthropic.com/news/anthropic-amazon-compute (April 20, 2026) and https://www.anthropic.com/news/google-broadcom-partnership-compute (April 6, 2026), both read for the earlier state's card, and https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships , read today (November 18, 2025: Anthropic 'has committed to purchase $30 billion of Azure compute capacity'; Microsoft to invest up to $5 billion). Search titles also show a Google cloud deal and a SpaceX computing deal (https://www.anthropic.com/news/higher-limits-spacex ): not read, SpaceX isn't on the card. None read names a California site. 1) COUNTS: state energy office page (copy of December 8, 2026): 'more than 200 active data centers'; Pew, February 2026, in KQED: nearly 300 and 54 planned, https://www.kqed.org/news/12100746/newsom-signs-new-restrictions-on-data-center-development . Santa Clara: 60 (KQED 2026), 55 with three more coming (Silicon Valley Voice, September 15, 2025); a petition says 73 in nine square miles. Biggest ones in the Bay Area: Union of Concerned Scientists, May 2026 (all but two of the 19 largest). San José: KQED: Microsoft 99 megawatts with 224 gas generators; Google proposal 250 megawatts. 2) IMPERIAL COUNTY: size and ruling KPBS September 9, 2026, https://www.kpbs.org/news/environment/2026/09/09/court-overturns-approval-of-imperial-county-data-center-orders-environmental-review (city of Imperial and Sierra Club sued; county 'prejudicially abused its discretion by approving the lot merger' before review); 330 megawatts and new trial request: Courthouse News, December 3, 2026, https://www.courthousenews.com/developer-of-californias-largest-proposed-data-center-seeks-do-over/ (the judge said he may rule before the end of the year: CHECK). Pause to June 16, 2028, land outside city limits, vote of November 17, 2026: https://citizenportal.ai/articles/12476389/California/Imperial-County/Board-extends-temporary-moratorium-on-data-centers-in-unincorporated-Imperial-County-to-June-16-2028 , a site that writes up meetings; the same date and area are in the Desert Review, https://www.thedesertreview.com/news/supervisors-extend-data-center-moratorium-to-2028/article_55d25ed9-1f7b-413d-acf2-4ddf28426b29.html . An earlier county pause was struck down in court (titles only). WATER: about 750,000 gallons a day is the developer's figure; the suit asks for 260 million gallons a year in KPBS, other outlets print 287 million (880 acre-feet is 287 million by our math). 3) LAWS: a law firm's article (source of step 1), not the bills or the Governor's page, which goes in a redirect circle. SB 886, AB 2383, SB 1168 (prices; special prices for data centers up to a 25 megawatt line, due mostly January 1, 2028), AB 1577 (energy reports, 10 megawatts, totals only), AB 2469 (water facts before approval; drought plan from January 1, 2028, so 'what happens in a drought' may come a year later than the rest: CHECK), AB 2619 (water estimates to the water company and on business licenses), SB 887 (no skipping environmental review). A PERSON SHOULD READ AB 2469 AND AB 2619 at leginfo.legislature.ca.gov. This corrects the notes, which say no yearly reports were in the new laws. 4) GENERATORS: the air agency's finding (September 2019 to September 2020, a time with planned blackouts) is quoted in a petition of April 22, 2026 by groups that want tighter rules; the agency's own paper was not read: CHECK. Industry answer: Data Center Coalition in CalMatters, November 2025. That generators need permits: state energy page. We found no count of generators at California data centers. 5) HEALTH COST: Next 10 and UC Riverside: $45 million in 2019, over $155 million in 2023, up to $266 million by 2028; mostly from fossil power plants; a model, limited data. 6) WATER: 1,078 acre-feet in 2019 and 2,302 in 2023 at the sites (CalMatters); 2,302 x 325,851 = 750 million gallons, our math. Santa Clara site (CoreSite SV9) 5,865,325 gallons; Gilroy (Amazon) 23 acre-feet, 7.5 million by our math, a projection. 7) POWER: about 1,000 megawatts, 2% of the grid operator's peak, early 2026; 4,500 megawatts and 9% by 2040. 8) BILLS: Columbia page read today for its California lines; the 1 to 2 percent is for each gigawatt in PG&E's area, from one study it cites. IARC, noise and Columbia's general finding come from the base card. 9) RECORDS: Government Code 7922.535: 10 days, extension of up to 14. Copy costs: general knowledge. 10) PHONES: CPUC page (copy of September 27, 2026) says 'in the language of your choice'; it doesn't say which companies it covers, and the list of three big companies and of public ones is general knowledge. 1-800-334-6367 and 1-800-952-5588 were read by the writer of the factories card today; the air district's own notices page also prints 415-749-5000 and 1-800-HELP-AIR. 11) Statewide the Bay Area petition and city bans (Monterey Park voted one in 2026, KQED) are left off for length. SECOND READER, Dec 26 (step numbers above may be off): law firm article read again: the drought plan starts January 1, 2028; AB 1577's permit facts (power, noise, generators) apply at 10 megawatts or more; AB 2619 reaches running sites at license renewal. Next 10 report read: the Santa Clara and Gilroy water figures are forecasts from planning papers, not measured use. See CHECK-CA-CARDS-3.md. SECOND READER, Dec 26 (step numbers above may be off): KPBS, August 28, 2026: a judge's tentative ruling was against the county's earlier pause (no 'current and immediate threat' shown). See CHECK-CA-CARDS-3.md."
+}

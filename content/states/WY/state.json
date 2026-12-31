@@ -1,0 +1,370 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      820,
+      831
+    ]
+  ],
+  "zips": [
+    "83414"
+  ],
+  "water_lookup": "https://sdwisdww.epa.gov/DWWR8WY/",
+  "water_office": {
+    "phone": "8002278917",
+    "en": "EPA's Region 8 drinking water office",
+    "es": "a la oficina del agua potable de la Región 8 de la EPA"
+  },
+  "links": {
+    "boil": "https://www.epa.gov/region8-waterops/tier-1-public-notices-issued-epa",
+    "radon": "https://health.wyo.gov/publichealth/cancer-and-chronic-disease-prevention-unit/cancer/radon/",
+    "pfas": "https://deq.wyoming.gov/water-quality/emerging-contaminants/pfas-in-drinking-water-monitoring-assistance-program/"
+  },
+  "well_ask": [
+    {
+      "counties": [
+        "Fremont",
+        "Goshen"
+      ],
+      "for": [
+        "uranium"
+      ]
+    },
+    {
+      "counties": [
+        "Sweetwater"
+      ],
+      "for": [
+        "arsenic",
+        "fluoride"
+      ]
+    }
+  ],
+  "fish_list": {"url": "https://wgfd.wyo.gov/fishing-boating/fish-consumption-advice"},
+  "must_have": {
+    "tribal": [
+      "085690002",
+      "085690003",
+      "085690004",
+      "085690008"
+    ],
+    "files": [
+      "local-facts.json",
+      "local-sites.json",
+      "lands.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "In Wyoming, EPA checks the public water systems, not the state. EPA says Wyoming is the only state that never took over that job. So if your water system doesn't answer, call EPA's office for this region and ask for the drinking water program: 1-800-227-8917.",
+      "es": "En Wyoming, la EPA revisa los sistemas públicos de agua, no el estado. La EPA dice que Wyoming es el único estado que nunca pidió hacerse cargo de ese trabajo. Si su sistema de agua no contesta, llame a la oficina de la EPA para esta región y pida el programa de agua potable: 1-800-227-8917.",
+      "url": "https://www.epa.gov/region8-waterops/basic-information-about-wyoming-and-tribal-drinking-water-programs-epa-region-8"
+    },
+    {
+      "section": "water",
+      "zips": [
+        "82240"
+      ],
+      "heading": {
+        "en": "Water advice for Cottonwood Acres, near Torrington",
+        "es": "Consejo sobre el agua para Cottonwood Acres, cerca de Torrington"
+      },
+      "en": "Is your water from Cottonwood Acres? EPA's records show its water over the limit for nitrate from April through June 2026, and over the limit for uranium from January through March 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest tests. Until you know both are under the limit, use bottled water to drink, cook and mix baby formula. Boiling makes both stronger. For a baby under 6 months, too much nitrate can be an emergency.",
+      "es": "¿Su agua viene de Cottonwood Acres? Los registros de la EPA muestran su agua por encima del límite de nitrato de abril a junio de 2026, y por encima del límite de uranio de enero a marzo de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida las pruebas más nuevas a quienes lo manejan. Hasta saber que los dos están por debajo del límite, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua los hace más fuertes. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from Cottonwood Acres: use bottled water to drink, cook and mix baby formula until you see new tests under the limits for nitrate and uranium. EPA's records show it over both in the first half of 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes both stronger.",
+        "es": "Si su agua viene de Cottonwood Acres: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver pruebas nuevas por debajo de los límites de nitrato y uranio. Los registros de la EPA la muestran por encima de los dos en la primera mitad de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso los hace más fuertes.",
+        "priority": -1,
+        "systems": [
+          "WY5601233"
+        ]
+      },
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83001"
+      ],
+      "heading": {
+        "en": "Water advice for Snake River Mobile Home Park, near Jackson",
+        "es": "Consejo sobre el agua para Snake River Mobile Home Park, cerca de Jackson"
+      },
+      "en": "Is your water from Snake River Mobile Home Park? EPA's records show its water over the limit for nitrate from July through December 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de Snake River Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de nitrato de julio a diciembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from Snake River Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit in the last half of 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de Snake River Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite en la segunda mitad de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "WY5600214"
+        ]
+      },
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "WY5601233"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "WY5600214"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "WY5600187"
+      ],
+      "advice": true,
+      "en": "Ask the town for its newest uranium test: 307-322-2962. EPA's records show the water over the limit from January through March 2026, and the archived mark doesn't show that it got better. Uranium is a risk that builds over years. If you mix baby formula, use bottled water until you see a test under 30 parts per billion. Boiling makes uranium stronger.",
+      "es": "Pida al pueblo su prueba más nueva de uranio: 307-322-2962. Los registros de la EPA muestran el agua por encima del límite de enero a marzo de 2026, y la marca de archivada no muestra que mejoró. El uranio es un riesgo que se acumula con los años. Si prepara fórmula de bebé, use agua embotellada hasta ver una prueba por debajo de 30 partes por mil millones. Hervir el agua hace más fuerte el uranio.",
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "WY5600861"
+      ],
+      "advice": true,
+      "basis": {
+        "en": "EPA's emergency order",
+        "es": "la orden de emergencia de la EPA"
+      },
+      "en": "In June 2026 E. coli was found here, and people were told to boil their water. EPA closed its emergency order on July 27, 2026, after repairs and new tests. Its letter doesn't say when the boil water notice ended. If you never heard that it did, ask the district before you drink it unboiled, or call EPA: 1-800-227-8917.",
+      "es": "En junio de 2026 se encontró E. coli aquí, y se pidió a la gente hervir el agua. La EPA cerró su orden de emergencia el 27 de julio de 2026, después de arreglos y pruebas nuevas. Su carta no dice cuándo terminó el aviso de hervir. Si nunca oyó que terminó, pregunte al distrito antes de tomarla sin hervir, o llame a la EPA: 1-800-227-8917.",
+      "action": {
+        "en": "If your water is from Warm Springs Water District, near Dubois, ask if the June 2026 notice to boil it is over. EPA closed its emergency order in July, but we found no page that says when the notice ended. Can't reach the district? Call EPA: 1-800-227-8917.",
+        "es": "Si su agua viene de Warm Springs Water District, cerca de Dubois, pregunte si ya terminó el aviso de hervirla de junio de 2026. La EPA cerró su orden de emergencia en julio, pero no encontramos una página que diga cuándo terminó el aviso. ¿No contesta el distrito? Llame a la EPA: 1-800-227-8917.",
+        "priority": 0,
+        "systems": [
+          "WY5600861"
+        ]
+      },
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/Filings/09B6AB277F5794DA85258E4100688150/$File/SDWA-08-2026-0046%20closure.pdf",
+      "link": {
+        "en": "Read EPA's letter (PDF)",
+        "es": "Leer la carta de la EPA (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "WY5601292"
+      ],
+      "en": "EPA's records show E. coli here in August 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you stay or live here, ask the people who run the park.",
+      "es": "Los registros de la EPA muestran E. coli aquí en agosto de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si se queda o vive aquí, pregunte a quienes manejan el lugar.",
+      "url": "https://sdwisdww.epa.gov/DWWR8WY/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "085690004"
+      ],
+      "advice": true,
+      "basis": {
+        "en": "EPA's emergency order from 2022",
+        "es": "la orden de emergencia de la EPA de 2022"
+      },
+      "en": "In July 2022 EPA gave an emergency order here after the water lost pressure, and people were told to boil it. The order said to keep boiling until EPA wrote that it was over. We found no page that shows that letter, and this was years ago. Ask the utility, or EPA at 1-800-227-8917, if any notice stands today.",
+      "es": "En julio de 2022 la EPA dio una orden de emergencia aquí después de que el agua perdió presión, y se pidió a la gente hervirla. La orden decía que siguieran hirviendo hasta que la EPA escribiera que había terminado. No encontramos una página que muestre esa carta, y esto fue hace años. Pregunte a la oficina de agua, o a la EPA al 1-800-227-8917, si hoy hay algún aviso.",
+      "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/Filings/336E86D40B0ECCCA852588830073D964",
+      "link": {
+        "en": "See the order",
+        "es": "Ver la orden (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "085690003"
+      ],
+      "en": "For PFAS (forever chemicals), ask the Shoshone Utility Organization for its newest tests and its yearly average: 307-332-3458. The newest one in EPA's file is from December 2024.",
+      "es": "Sobre los PFAS (químicos eternos), pida a la Shoshone Utility Organization sus pruebas más nuevas y su promedio del año: 307-332-3458. La más nueva en el archivo de la EPA es de diciembre de 2024.",
+      "url": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf",
+      "link": {
+        "en": "Read the system's 2024 report (PDF)",
+        "es": "Leer el informe de 2024 del sistema (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "counties": [
+        "Fremont",
+        "Hot Springs"
+      ],
+      "en": "Tribal water on the Wind River Reservation: for Fort Washakie, call the Shoshone Utility Organization, 307-332-3458. For Ethete and Arapahoe, we couldn't find a water office number that we could check, so start with the Northern Arapaho Tribe's main office, 307-332-6120. EPA oversees these systems. We found no public list of boil water notices, so a notice may exist that this report can't show.",
+      "es": "Agua tribal en la reserva Wind River: para Fort Washakie, llame a la Shoshone Utility Organization, 307-332-3458. Para Ethete y Arapahoe no encontramos un número de la oficina de agua que pudiéramos comprobar, así que empiece por la oficina principal de la tribu Northern Arapaho, 307-332-6120. La EPA supervisa estos sistemas. No encontramos una lista pública de avisos de hervir el agua, así que puede haber un aviso que este informe no puede mostrar.",
+      "url": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    },
+    {
+      "section": "well",
+      "en": "The state's well page says to test for bacteria and nitrate every year, and every five years for arsenic, lead, copper, iron, manganese, sulfate and dissolved solids. Not sure what a result means? Call the state's Know Your Well line: 307-777-9355.",
+      "es": "La página del estado sobre pozos dice que se analicen las bacterias y el nitrato cada año, y cada cinco años el arsénico, el plomo, el cobre, el hierro, el manganeso, el sulfato y los sólidos disueltos. ¿No sabe qué significa un resultado? Llame a la línea del estado Know Your Well (conozca su pozo): 307-777-9355.",
+      "url": "https://deq.wyoming.gov/water-quality/groundwater/know-your-well/"
+    },
+    {
+      "section": "well",
+      "en": "Is your well near an airport, a fire training site, a base, a landfill or a factory? The state may test it for PFAS (forever chemicals) for free. Ask if yours counts: 307-777-7158.",
+      "es": "¿Su pozo está cerca de un aeropuerto, un lugar de entrenamiento de bomberos, una base, un basurero o una fábrica? El estado quizá lo analice gratis para PFAS (químicos eternos). Pregunte si el suyo cuenta: 307-777-7158.",
+      "url": "https://deq.wyoming.gov/water-quality/emerging-contaminants/pfas-in-drinking-water-monitoring-assistance-program/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Goshen"
+      ],
+      "en": "Test for nitrate every year here. In public records, 37 of the 185 wells tested in Goshen County had more than the limit for public water, 10 parts per million. Ground Truth worked that out, and many of the tests are old. For a baby, use bottled water until you have a result. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Aquí, analice el nitrato cada año. En los registros públicos, 37 de los 185 pozos analizados en el condado de Goshen pasaban el límite del agua pública, 10 partes por millón. Esa cuenta la hizo Ground Truth, y muchas de las pruebas son viejas. Para un bebé, use agua embotellada hasta tener un resultado. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://www.waterqualitydata.us/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Sweetwater"
+      ],
+      "en": "Ask for fluoride when you test a well here, above all if you have a child 8 or younger. In public records, 47 of the 99 wells tested in Sweetwater County had more than EPA's limit of 4 parts per million. Ground Truth worked that out. Many of the tests are old, and some wells are deep or for industry, not homes.",
+      "es": "Pida también el fluoruro cuando analice un pozo aquí, sobre todo si tiene un niño de 8 años o menos. En los registros públicos, 47 de los 99 pozos analizados en el condado de Sweetwater pasaban el límite de la EPA de 4 partes por millón. Esa cuenta la hizo Ground Truth. Muchas de las pruebas son viejas, y algunos pozos son hondos o de industria, no de casas.",
+      "url": "https://www.waterqualitydata.us/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Laramie"
+      ],
+      "en": "Do you have a well west of Cheyenne, near the old missile site or the air base? The state says a cleaning solvent called TCE spread more than 10 miles in the groundwater there. It reached city wells and private ones, and that water is now treated. Ask if your well has been tested, and who looks after your filter if you have one: 307-777-8275.",
+      "es": "¿Tiene un pozo al oeste de Cheyenne, cerca del viejo sitio de misiles o de la base aérea? El estado dice que un solvente de limpieza llamado TCE se extendió más de 10 millas en el agua subterránea de ahí. Llegó a pozos de la ciudad y a pozos privados, y esa agua ahora se trata. Pregunte si su pozo se ha analizado, y quién cuida su filtro si tiene uno: 307-777-8275.",
+      "url": "https://deq.wyoming.gov/shwd/federal-facilities/"
+    },
+    {
+      "section": "well",
+      "zips": [
+        "82523"
+      ],
+      "en": "Do you have a well near Pavillion? Tests have found gas, salts and bad smells in some wells there. People don't agree on the cause: the state said in 2019 that it found no link to oil and gas work, and Stanford scientists said in 2016 that the work had affected the groundwater. If your water smells, fizzes or looks oily, don't drink it. Ask the state what is known about your well: 307-777-7937.",
+      "es": "¿Tiene un pozo cerca de Pavillion? Las pruebas han encontrado gas, sales y malos olores en algunos pozos de ahí. No hay acuerdo sobre la causa: el estado dijo en 2019 que no encontró relación con el trabajo de petróleo y gas, y científicos de Stanford dijeron en 2016 que ese trabajo había afectado el agua subterránea. Si su agua huele, hace burbujas o se ve aceitosa, no la tome. Pregunte al estado qué se sabe de su pozo: 307-777-7937.",
+      "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2019-12-24/deq-confirms-no-connection-between-oil-and-gas-and-pavillion-contaminated-water"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Fremont"
+      ],
+      "en": "A uranium mill ran southwest of Riverton from 1958 to 1963. Its waste was hauled away, but a federal fact sheet says the shallow groundwater still has 15 to 130 times the limit for uranium. Homes there got another water supply in 1998. Don't drink from a shallow well there. Not sure if your home is in that area? Call 1-877-695-5322.",
+      "es": "Un molino de uranio funcionó al suroeste de Riverton de 1958 a 1963. Sus desechos se llevaron a otro lugar, pero una hoja federal dice que el agua subterránea poco profunda todavía tiene de 15 a 130 veces el límite de uranio. Las casas de ahí recibieron otra fuente de agua en 1998. No tome agua de un pozo poco hondo de ahí. ¿No sabe si su casa está en esa zona? Llame al 1-877-695-5322.",
+      "url": "https://www.energy.gov/sites/default/files/2023-07/RivertonFactSheet.pdf"
+    },
+    {
+      "section": "nearby",
+      "en": "This report can't show oil and gas wells near you: the state's map didn't answer when we asked it. Wyoming has a lot of them. To ask about one near your home, or to report an old one that nobody looks after, call the state's Oil and Gas Conservation Commission in Casper: 307-234-7147.",
+      "es": "Este informe no puede mostrar los pozos de petróleo y gas cerca de usted: el mapa del estado no contestó cuando lo consultamos. Wyoming tiene muchos. Para preguntar por uno cerca de su casa, o avisar de uno viejo que nadie cuida, llame a la Oil and Gas Conservation Commission (la comisión estatal de petróleo y gas), en Casper: 307-234-7147.",
+      "url": "https://wogcc.wyo.gov/about-us/contacts"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Laramie"
+      ],
+      "en": "A very large data center called Project Jade is planned south of Cheyenne. News reports put it at 2.7 gigawatts of power, from new gas plants. In May 2026 the city council voted 8 to 1 against a one-year pause on new ones. The mayor said the 13 running in the city use about 200 acre-feet of water a year, 1.48 percent of the city's water. To speak up, ask the city or county when it meets next.",
+      "es": "Se planea un centro de datos muy grande, llamado Project Jade, al sur de Cheyenne. Las noticias hablan de 2.7 gigavatios de luz, de plantas nuevas de gas. En mayo de 2026 el concejo de la ciudad votó 8 a 1 contra una pausa de un año para los nuevos. El alcalde dijo que los 13 que funcionan en la ciudad usan unos 200 acres-pie de agua al año, el 1.48 por ciento del agua de la ciudad. Para opinar, pregunte a la ciudad o al condado cuándo es la próxima reunión.",
+      "url": "https://www.wyomingpublicmedia.org/wyoming-economy/2026-05-28/no-pause-on-data-centers-for-cheyenne"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Laramie"
+      ],
+      "en": "We found no results from home wells near F.E. Warren Air Force Base for PFAS, the forever chemicals in some firefighting foam. That doesn't mean there are none. The base is on EPA's Superfund list for other pollution, and the state says cleanup goes on. To ask, call the state's federal sites program: 307-777-8275.",
+      "es": "No encontramos resultados de pozos de casa cerca de la base aérea F.E. Warren sobre los PFAS, los químicos eternos de algunas espumas contra incendios. Eso no quiere decir que no haya. La base está en la lista Superfund de la EPA por otra contaminación, y el estado dice que la limpieza sigue. Para preguntar, llame al programa estatal de sitios federales: 307-777-8275.",
+      "url": "https://deq.wyoming.gov/shwd/federal-facilities/"
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat, or low on propane? The state's energy help, LIEAP, takes applications until April 30, 2027: 1-800-246-4221. If you get a shutoff notice, a company the state regulates must give 7 days, and 15 more if a health care provider writes that a cutoff is a danger. It can't cut you off for a late bill from December 24 to January 2. Co-ops, cities and tribes may have other rules.",
+      "es": "¿Está atrasado con la calefacción, o le queda poco propano? La ayuda de energía del estado, LIEAP, recibe solicitudes hasta el 30 de abril de 2027: 1-800-246-4221. Si recibe un aviso de corte, una compañía que regula el estado debe dar 7 días, y 15 más si un profesional de salud escribe que el corte es un peligro. No puede cortar por falta de pago del 24 de diciembre al 2 de enero. Las cooperativas, ciudades y tribus pueden tener otras reglas.",
+      "url": "https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9",
+      "link": {
+        "en": "Read the shutoff rule",
+        "es": "Leer la regla de cortes (en inglés)"
+      }
+    },
+    {
+      "section": "climate",
+      "counties": [
+        "Laramie"
+      ],
+      "en": "On August 1, 1985 a flash flood in Cheyenne killed 12 people. Creeks and streets there can fill in minutes. If a flash flood warning comes, get to high ground right away, and never drive into moving water.",
+      "es": "El 1 de agosto de 1985, una inundación repentina en Cheyenne mató a 12 personas. Los arroyos y las calles de ahí se pueden llenar en minutos. Si llega una alerta de inundación repentina, vaya de inmediato a un lugar alto, y nunca maneje por agua en movimiento.",
+      "url": "https://www.weather.gov/safety/flood-states-wy"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Sublette"
+      ],
+      "en": "In winter, ozone can build up over the gas fields here on calm, sunny days with snow on the ground. The state posts alerts from January through March. Hear the recording at 1-888-996-9332. On an alert day, children and anyone with asthma should take it easy outside.",
+      "es": "En invierno, el ozono se puede juntar sobre los campos de gas de aquí en días tranquilos y con sol, con nieve en el suelo. El estado da alertas de enero a marzo. Escuche la grabación en el 1-888-996-9332. En un día de alerta, los niños y quien tenga asma deben evitar el ejercicio fuerte afuera.",
+      "url": "https://deq.wyoming.gov/aqd/ozone/winter-ozone/"
+    },
+    {
+      "section": "air",
+      "en": "Much of Wyoming is far from an air monitor. There, the number above comes from a computer model that fills in between monitors, and it can miss smoke or dust near you. If you see or smell smoke, treat it as a bad air day. In October 2026 EPA said it plans to call nearly all of the state within its yearly limit of 9.",
+      "es": "Gran parte de Wyoming está lejos de un monitor del aire. Ahí, el número de arriba viene de un modelo de computadora que calcula lo que hay entre los monitores, y puede no captar humo o polvo cerca de usted. Si ve o huele humo, trátelo como un día de aire malo. En octubre de 2026 la EPA dijo que piensa declarar que casi todo el estado cumple su límite anual de 9.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/region-8_wyoming_120-day-letter_2026.pdf",
+      "link": {
+        "en": "Read EPA's letter (PDF)",
+        "es": "Leer la carta de la EPA (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "We found no Wyoming form that makes a seller tell you about past floods, radon, bad well water or old mines. So ask in writing, and keep the answer. In old coal towns, ask the state if the home sits over a mine, and what its cheap insurance costs: 1-800-510-0283.",
+      "es": "No encontramos un formulario de Wyoming que obligue al vendedor a contarle de inundaciones pasadas, radón, mala agua de pozo o minas viejas. Pregunte por escrito, y guarde la respuesta. En los pueblos viejos de carbón, pregunte al estado si la casa está sobre una mina, y cuánto cuesta su seguro barato: 1-800-510-0283.",
+      "url": "https://deq.wyoming.gov/aml/subsidence-insurance/"
+    },
+    {
+      "section": "moving",
+      "en": "If you rent, state law says the home must be fit to live in, with power, heat, plumbing and hot and cold water that work, unless you agreed in writing to something else. If something breaks, stay current on rent and tell the owner in writing. If nothing changes, the law calls for a second notice, and then court. Get legal help before you hold back rent. It's free for many people: Legal Aid of Wyoming, 1-877-432-9955. On tribal land, other rules may apply.",
+      "es": "Si renta, la ley del estado dice que la vivienda debe ser apta para vivir, con luz, calefacción, tuberías y agua caliente y fría que funcionen, salvo que usted haya aceptado otra cosa por escrito. Si algo se descompone, siga al día con la renta y avise al dueño por escrito. Si nada cambia, la ley pide un segundo aviso, y luego la corte. Busque ayuda legal antes de dejar de pagar. Es gratis para mucha gente: Legal Aid of Wyoming, 1-877-432-9955. En tierras tribales pueden valer otras reglas.",
+      "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+      "link": {
+        "en": "Read the law (PDF)",
+        "es": "Leer la ley (PDF, en inglés)"
+      }
+    }
+  ]
+}

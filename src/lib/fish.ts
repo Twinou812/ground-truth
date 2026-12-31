@@ -20,13 +20,16 @@ export function fishHere(notes: StateNote[], sites: StateBundle["sites"], zip: s
   return out;
 }
 
-/** What we know for this place. found: the state says nobody should eat some fish from a water here. some: there is other advice to show, like a limit or advice for some people only. how: "read" when all of the state's list was read and could be
+/** What we know for this place. found: the state says nobody should eat some fish from a water here. some: there is other advice to show, like a limit or advice for some people only. partly: a line here says some people should eat none of a fish. how: "read" when all of the state's list was read and could be
  * matched to this place, "unread" when it wasn't, "failed" when the file that would tell didn't load. "read" without found is the only case that may say none matched. */
-export function fishState(r: { fish: FishHere[]; notes: { section: string }[]; sites: { section: string }[]; missing: string[]; zcta: unknown; local: Pick<StateLocal, "fish_list"> | null }): { found: boolean; some: boolean; how: "read" | "unread" | "failed"; list: FishList | null } {
+export function fishState(r: { fish: FishHere[]; notes: { section: string; some_none?: true }[]; sites: { section: string }[]; missing: string[]; zcta: unknown; local: Pick<StateLocal, "fish_list"> | null }): { found: boolean; some: boolean; partly: boolean; how: "read" | "unread" | "failed"; list: FishList | null } {
   const list = r.local?.fish_list ?? null;
   const how = !r.local || r.missing.includes("local") || r.missing.includes("sites") ? "failed" : list?.read && (list.miles || r.zcta) ? "read" : "unread";
-  return { found: r.fish.length > 0, some: [...r.notes, ...r.sites].some((x) => x.section === "fish"), how, list };
+  return { found: r.fish.length > 0, some: [...r.notes, ...r.sites].some((x) => x.section === "fish"), partly: r.notes.some((x) => x.section === "fish" && x.some_none), how, list };
 }
+
+/** The line at the top gives the day we last saw the advice. Where the advice itself is old, its as_of is a month, like "2003-07": the month it was written. The line then says so, and that we found nothing newer. */
+export const fishLineKey = (as_of: unknown) => (/^\d{4}-\d\d$/.test(String(as_of)) ? "act_fish_dated" : "act_fish");
 
 /** Longer than this, the line at the top says "some kinds of fish" where a water has a long list of them. The section names every one. */
 const LONG_LINE = 150;

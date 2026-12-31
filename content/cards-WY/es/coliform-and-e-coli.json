@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, inundaciones o agua de la superficie que entra por una tapa agrietada, un tubo dañado o un mal sello. Pasa mucho con inundaciones y reparaciones del pozo. De 2009 a 2012, científicos federales buscaron gérmenes en 141 pozos de Wyoming. Encontraron coliformes en 60, unos 4 de cada 10, y E. coli en 2. El agua del pueblo se trata, pero los gérmenes todavía pueden entrar cuando se rompe un tubo o baja la presión. En los registros de la EPA de los últimos cinco años, tres sistemas de Wyoming tuvieron una infracción por E. coli. En 2026 la EPA dio una orden de emergencia a uno de ellos, Warm Springs Water District, en Dubois. La orden se cerró el 27 de julio de 2026.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Wyoming.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "La página del estado sobre pozos dice que se analicen las bacterias cada año. Una muestra con coliformes quiere decir que pueden estar entrando gérmenes. Use agua embotellada hasta que una prueba nueva salga bien.",
+      "source": "https://deq.wyoming.gov/water-quality/groundwater/know-your-well/"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. En Wyoming, el dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Pregunte de qué tipo es, porque el paso equivocado le puede hacer daño. Llame a su sistema de agua: el número está en su recibo. ¿No contestan? Llame a la EPA, que revisa los sistemas de Wyoming: 1-800-227-8917. No encontramos una lista estatal de avisos, y esta aplicación no puede mostrarlos al momento.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    },
+    {
+      "step": "¿'Hervir el agua' (boil water)? Déjela hervir a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura, y gran parte de Wyoming está cerca de esa altura o más arriba. Úsela para tomar, cocinar, hacer hielo, cepillarse los dientes y lavar alimentos, aunque tenga filtro. Para un bebé, lo mejor es fórmula lista para tomar. Si no tiene, use agua embotellada, o hervida si no hay otra. A los niños pequeños, báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato, el arsénico y el uranio, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si tiene pozo, analice los coliformes cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. Pida una botella limpia al laboratorio agrícola del estado en Laramie, 307-742-2984. No la enjuague, mantenga fría la muestra y mándela de inmediato. Pregunte en cuánto tiempo debe llegar.",
+      "cost": "pregunte al laboratorio",
+      "source": "https://deq.wyoming.gov/water-quality/groundwater/know-your-well/"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua por 1 minuto (3 a más de 6,500 pies). No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato, el arsénico y el uranio están bajos. Hervir hace más fuertes los tres.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa agrietada o un sistema séptico cercano. Pida a un perforador de pozos o a un contratista de bombas que desinfecte el pozo. Primero hay que cortar la electricidad, y nadie debe usar el agua hasta sacar todo el cloro, lejos del tanque séptico. Vuelva a analizar antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Si las partes eléctricas estuvieron bajo el agua, llame a un profesional. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan el combustible o los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), la oficina del agua potable de Wyoming (1-800-227-8917)",
+      "why": "En Wyoming, la EPA revisa los sistemas públicos de agua, no el estado. También los tribales. Llame primero a su sistema de agua, y luego pida en la EPA el programa de agua potable.",
+      "url": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    },
+    {
+      "name": "Laboratorio del Departamento de Agricultura de Wyoming, en Laramie (307-742-2984)",
+      "why": "Análisis de agua para pozos de casa. Pregunte el precio, pida las botellas y cómo mandarlas.",
+      "url": "https://agriculture.wy.gov/water-testing"
+    },
+    {
+      "name": "Know Your Well (conozca su pozo), del departamento ambiental del estado (307-777-9355)",
+      "why": "Qué análisis pedir, y qué significa el resultado de un pozo.",
+      "url": "https://deq.wyoming.gov/water-quality/groundwater/know-your-well/"
+    },
+    {
+      "name": "Shoshone Utility Organization, el agua de Fort Washakie (307-332-3458)",
+      "why": "El agua tribal de Fort Washakie. Para Ethete o Arapahoe, empiece por la oficina principal de la tribu Northern Arapaho, 307-332-6120.",
+      "url": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf"
+    },
+    {
+      "name": "Wyoming State Engineer, agua subterránea (ingeniero del estado, 307-777-6150)",
+      "why": "El registro de cómo se hizo su pozo, y quién puede perforar o arreglar uno.",
+      "url": "https://seo.wyo.gov/"
+    },
+    {
+      "name": "Derrames y quejas, departamento ambiental del estado (307-777-7501)",
+      "why": "Si combustible, estiércol o aguas negras pueden estar llegando al agua potable. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://deq.wyoming.gov/spill-and-complaints/"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una prueba limpia no significa que el pozo siga limpio. Una prueba normal de E. coli no dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. Los 141 pozos no se escogieron al azar, y muchos no eran de casas. No encontramos una lista pública de los avisos de hervir o de no tomar el agua vigentes en Wyoming. Si esta aplicación no muestra un aviso, eso no quiere decir que no haya. Cuando el registro de la EPA dice que una infracción está 'returned', el trámite se cerró. No demuestra que el agua mejoró.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. 141 wells: USGS SIR 2014-5130, https://pubs.usgs.gov/sir/2014/5130/pdf/sir2014-5130.pdf . Warm Springs order SDWA-08-2026-0046. Wyoming public health lab in Cheyenne also tests coliform (307-777-7431); the $8 price is from a 2018 sheet, so it is left out. Called December 31, 2026, number is right: 307-332-6120 (Northern Arapaho Tribe), 307-332-3458 (Shoshone Utility). Only the number was checked, not the open questions."
+}

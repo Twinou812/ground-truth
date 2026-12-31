@@ -1,0 +1,116 @@
+{
+  "where_it_comes_from": "Several data centers already run in Alabama. Meta has them in Huntsville and Montgomery, and Google has one in Jackson County, near Bridgeport, where a coal power plant used to be. Smaller ones run in Huntsville, Birmingham, Montgomery and Columbiana. A private tracking site counted 58 projects of all kinds in December 2026, and many may never be built. The biggest plan we found is Project Marvel in Bessemer: 18 buildings on 1,600 acres. On December 18, 2026, the company said it will go ahead now that the city has approved a permit. Some towns want to slow down. In June 2026, Leeds put a one-year pause on new data center campuses. A September 2026 news story said at least eight Alabama cities had paused them or made their rules stricter.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup engines at Alabama data centers, and no health study of people living near them.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise tests at Alabama sites, and no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers use in Alabama, or the effect on any one town's supply, because we found no public number for any site that is running.",
+      "certainty": "unknown",
+      "who_studied": "For the big plan in Bessemer, called Project Marvel, a law group that opposes it says it could need 'millions to possibly tens of millions of gallons of water a day.' That is the group's estimate from July 2026, not a permit or a measurement. The group also says three city workers, the mayor among them, signed a secrecy deal. In December 2026, the company said it won't sign secrecy deals with the city.",
+      "sources": [
+        "https://www.selc.org/?p=43400"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. Alabama Power says data centers pay the full cost of their power, so costs don't shift to homes. It also says its rates are frozen through 2027. A news review in August 2026 found that key parts of those contracts are blacked out in the public files. A state law in force since October 1, 2026 tells the utility commission to look at whether big users pay for the costs they add. Critics say it depends on how the commission uses the law. We found no independent study of Alabama bills.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Alabama lets data centers skip some taxes for years. A 2026 law made that time shorter for new ones.",
+      "certainty": "contested",
+      "who_studied": "The law itself, called HB399, passed in April 2026. For tax breaks granted from January 1, 2027, the limit is 20 years. It was up to 30 for the biggest. A company can get 10 more years if it signs a deal to pay for local things like roads, water, broadband or schools, and the local government agrees. In Bessemer, the company says it will bring about 350 lasting jobs. That is its own claim. We found no state count of the jobs created or the tax given up.",
+      "sources": [
+        "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf",
+        "https://legiscan.com/AL/bill/HB399",
+        "https://abc3340.com/news/local/qts-says-bessemer-data-center-project-will-move-forward-after-permit-approval"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Longest tax break for a new data center (HB399)",
+      "value": "20",
+      "unit": "years",
+      "note": "For tax breaks granted from January 1, 2027. It can reach 30 if the company signs a deal to pay for local needs. This is a tax rule, not a health limit.",
+      "source": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf"
+    },
+    {
+      "label": "Project Marvel in Bessemer, planned power",
+      "value": "about 1,200",
+      "unit": "megawatts",
+      "note": "A plan, not a measurement. The number comes from a law group that opposes it, July 2026.",
+      "source": "https://www.selc.org/?p=43400"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city council, county commission and planning meetings. Land, noise and tax deals are decided there. Look for the notice, usually posted at least 7 days before. You have a right to attend. A board doesn't have to let you speak, so ask first how to comment.",
+      "cost": "free",
+      "source": "https://alabar.org/news/from-the-alabama-lawyer-a-primer-on-the-alabama-open-meetings-act/"
+    },
+    {
+      "step": "Ask your city and the developer, in writing: How much water, and from where? How loud at the nearest home? How often will the generators run? Did the city sign a secrecy deal? After January 1, 2027, a company that wants 10 extra tax-free years needs your local government's yes. Ask what your town gets for it.",
+      "cost": "free",
+      "source": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf"
+    },
+    {
+      "step": "Ask for the papers. If you live in Alabama, you can ask a state or local office for public records in writing. Follow its own steps or form, or it doesn't have to answer. It must confirm a simple request within 10 days, then answer in 15 business days or say it needs longer. It can charge a fee.",
+      "cost": "free to ask; the office may charge a fee",
+      "source": "https://legiscan.com/AL/text/SB270/id/2994713/Alabama-2024-SB270-Enrolled.pdf"
+    },
+    {
+      "step": "Worried about your power bill? With Alabama Power, call the state's utility commission at 1-800-392-8050. Ask what big data centers pay, and how to comment. If you have a co-op, a city company or TVA power, the commission doesn't cover it. Go to that company's board meeting and ask there.",
+      "cost": "free",
+      "source": "https://psc.alabama.gov/consumers/"
+    },
+    {
+      "step": "Smoke, dust or a strong smell? Write down the date, time and what you noticed, and call while it's happening. In Jefferson County, where Bessemer is, call 205-930-1276. Elsewhere, call the state air office at 334-271-7861. For noise, call your city or county. If anyone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://www.jcdh.org/SitePages/Programs-Services/EnvironmentalHealth/Air-RadiationProtectionDivision/AirRadProDiv.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city council and county commission",
+      "why": "Zoning, land, noise, tax deals and local pauses. In June 2026, Leeds paused new data centers for one year.",
+      "url": "https://businessalabama.com/as-data-centers-boom-some-alabama-cities-say-wait-a-minute/"
+    },
+    {
+      "name": "Alabama Public Service Commission (1-800-392-8050)",
+      "why": "Alabama Power's bills and contracts. Weekdays, 8 to 5. It doesn't cover co-ops, city companies or TVA.",
+      "url": "https://psc.alabama.gov/consumers/"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM), air office (334-271-7861)",
+      "why": "Generator permits, smoke and dust outside Jefferson County and Huntsville.",
+      "url": "https://adem.alabama.gov/contact-adem"
+    },
+    {
+      "name": "Jefferson County Department of Health, air complaints (205-930-1276)",
+      "why": "Smoke, dust and smells in Birmingham, Bessemer and the rest of the county.",
+      "url": "https://www.jcdh.org/SitePages/Programs-Services/EnvironmentalHealth/Air-RadiationProtectionDivision/AirRadProDiv.aspx"
+    }
+  ],
+  "honest_limits": "Much about data centers in Alabama is not public. Some towns sign secrecy deals, power contracts are partly blacked out, and tenants are often secret. We found no state list of data centers, and no water or noise numbers for the ones that run now. We used news stories, a private tracking site and papers from groups that take a side, and we say whose words they are. We didn't read the Bessemer permit. Plans change fast, so check the date on this card. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written by Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Google, which is named on this card. News reports say Google has also put billions of dollars into Anthropic. We found no public record that Anthropic uses a data center in Alabama. Tenants are often kept secret, so we can't rule it out. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Second reader: December 28, 2026, see CHECK-AL-CARDS-2.md. NOBODY HAS CALLED ANY NUMBER. Pages came through a web tool that summarizes, often from a stored copy, and quotes short pieces. THIS CARD AGES FAST: recheck in January 2027. DISCLOSURE FOR THE OWNER: Claude, made by Anthropic, wrote this card. The owner decided such a line stays (December 26, 2026). It is in honest_limits, in the form of the California card. Please don't drop it silently. Google: https://www.anthropic.com/news/google-broadcom-partnership-compute (April 6, 2026), read for an earlier state's card, not again. No link between Anthropic and an Alabama site: two searches and three pages by the source writer, and two more searches and four pages by the second reader, on December 28, 2026; 'not found', not 'none'. The line on Google's money is from the checked Nevada card, not read again. Health statements 1, 2 and 4: word for word from the checked cards; the cancer agency, noise and Columbia papers were not read again. RUNNING SITES and 58 projects: https://cleanview.co/data-centers/alabama , December 28, 2026, a private tracker; Columbiana and the smaller ones are from it. GOOGLE AND LEEDS: Business Alabama, September 15, 2026 (retired TVA coal plant site; Leeds, June 8, 2026, 'a temporary one-year moratorium'). PROJECT MARVEL: 18 buildings, 1,600 acres, about 1,200 megawatts and the water words: Southern Environmental Law Center, July 13, 2026. COMPANY'S WORDS OF DECEMBER 18, 2026: ABC 33/40, December 19, read today; the story doesn't say what kind of permit; also about 350 permanent jobs and over 5,000 building jobs at the peak. A civil rights group's release about blasting near a Black community was seen in search, not opened, so the card doesn't say whether work has begun. HUMAN CHECK. TAX LAW: HB399, 'Enacted' April 17, 2026 (LegiScan); enrolled text on the legislature's site, read today: 'a period of 20 years', 'For abatements granted on or after January 1, 2027, a private user or users may qualify for an additional 10 years', total 'not to exceed 30 years', agreement approved by the revenue and commerce departments and the affected local government; school taxes that are local construction taxes can't be waived; the act itself took effect June 1, 2026. A lawyer should read it. The state's fiscal note describes an earlier version and differs. BILLS: Inside Climate News, August 19, 2026: company ads ('pay the full cost', 'frozen through 2027'), redacted terms, SB 270 of 2026 in force October 1. The company says projects already approved locally don't go through the new process; left off for length. POWER REQUESTS: a Lowndes County plan asked for 1,500 megawatts (same story); left off, status not read. MEETINGS: Alabama State Bar article, July 2021: '7 days prior to meeting'; in some cases much less, down to one hour; right to attend, 'not the right to speak'. RECORDS: SB270 of 2024 (a different SB270), residents only, 10 days, 15 business days with extensions, 45 for big requests, 'a reasonable fee'. GENERATOR PERMITS: that the state air office handles them is general; Jefferson County and Huntsville run their own air programs (state's 2026 plan)."
+}

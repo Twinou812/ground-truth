@@ -1,0 +1,102 @@
+{
+  "where_it_comes_from": "El flúor llega al agua subterránea desde los minerales de la roca, así que algunos pozos tienen más que otros. No encontramos ningún mapa ni informe de Nevada que muestre dónde hay pozos con mucho flúor, así que una prueba es la única forma de saberlo. En un estudio nacional de 11,032 pozos de casa, el 2.6 por ciento pasaba de 2 mg/L, y los niveles altos importan más en partes del oeste. Una ley estatal obliga a los sistemas de agua grandes, los que sirven a 100,000 personas o más, a agregar flúor en los condados con 700,000 personas o más. Eso quiere decir el condado de Clark. A los sistemas pequeños de ahí puede que se les agregue o no, así que pregunte. A los pozos de casa no. En 2025 los promedios anuales del Las Vegas Valley Water District fueron de 0.65 a 0.70 mg/L. Truckee Meadows, en la zona de Reno, no incluye el flúor en su reporte de 2026, así que pregunte si quiere saber su número.",
+  "limits": [
+    {
+      "label": "Límite de Nevada (agua pública)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "La mitad del límite de la EPA. Cubre los sistemas de agua de casas, y de lugares como escuelas y trabajos, con algunas excepciones. Las infracciones de esta app vienen de la EPA y siguen el 4 de la EPA, así que un sistema entre 2 y 4 quizá no aparezca.",
+      "source": "https://www.law.cornell.edu/regulations/nevada/NAC-445A-455"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL (nivel máximo de contaminante), obligatorio para los sistemas de agua pública, fijado para proteger contra enfermedades de los huesos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Nivel secundario de la EPA",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secundario (guía), fijado para proteger contra las manchas en los dientes. No es obligatorio, pero los sistemas de agua comunitarios que tienen entre 2 y 4 mg/L deben avisar a sus clientes. La EPA aconseja usar otra agua para los niños de 8 años o menos cuando pasa de este nivel.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Guía de la World Health Organization (Organización Mundial de la Salud)",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Valor guía; es el nivel que la revisión del NTP de 2024 usó como punto de referencia.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use los niveles públicos de arriba como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Su agua pasa de 2 mg/L? Dé a los niños de 8 años o menos otra agua para tomar. El agua embotellada que dice 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) tiene poco o nada de flúor, a menos que la etiqueta diga que se agregó. Para un bebé, use fórmula lista para tomar, o mezcle el polvo con esa agua. Con 4 mg/L o más, los adultos también deben usar otra agua, o un filtro que quite el flúor.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Con agua de la ciudad, pregunte a su compañía de agua su nivel de flúor, natural y agregado, o búsquelo en su reporte anual del agua. En el Las Vegas Valley Water District, llame al 702-258-3215. En la zona de Reno, llame al 775-834-8118.",
+      "cost": "gratis",
+      "source": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "step": "Si tiene un pozo, pida a un laboratorio certificado por Nevada la prueba de flúor por su nombre, sobre todo si tiene un niño de 8 años o menos. Las pruebas comunes de cada año, de gérmenes y nitrato, no lo muestran. En el sur de Nevada, pregunte al distrito de salud si su prueba de pozo gratis incluye flúor: 702-759-1000.",
+      "cost": "varía, pregunte al laboratorio",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "Dígale al dentista de su hijo el nivel de flúor de su agua, sea alto o bajo, para que le aconseje sobre la pasta de dientes y otros productos con flúor.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    },
+    {
+      "step": "No confíe en hervir el agua. Eso no le quita el flúor.",
+      "cost": "gratis",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP, división de protección ambiental de Nevada), Bureau of Safe Drinking Water (oficina estatal de agua potable; 775-687-9521)",
+      "why": "Resultados de flúor de su sistema de agua, y ayuda para entender una prueba de pozo.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District (distrito de salud del sur de Nevada), pruebas de agua de pozo (702-759-1000)",
+      "why": "Pregunte por una prueba gratis para pozos de casa en el sur de Nevada, y si incluye flúor.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Laboratorios certificados por Nevada para agua potable",
+      "why": "Pida flúor por su nombre, y el precio. La lista es una imagen, así que llame al estado si no la puede leer.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "Las Vegas Valley Water District (distrito de agua del valle de Las Vegas), calidad del agua (702-258-3215)",
+      "why": "Preguntas sobre el flúor en el agua del distrito.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Truckee Meadows Water Authority (compañía de agua de la zona de Reno), calidad del agua (775-834-8118)",
+      "why": "Preguntas sobre el flúor en el agua de la zona de Reno.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    }
+  ],
+  "honest_limits": "Esta tarjeta trata del flúor que está naturalmente alto en el agua de pozo. Si las ciudades deben agregar flúor al agua es un debate de política aparte, y esta tarjeta no toma partido. No encontramos números de Nevada sobre cuántos pozos tienen mucho flúor. Eso no quiere decir que no haya ninguno. Los registros de la EPA no muestran ningún sistema de agua de Nevada por encima del límite de flúor de la EPA desde julio de 2021, pero no muestran los sistemas entre el 2 de Nevada y el 4 de la EPA. El flúor también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, como el azúcar, la falta de acceso a un dentista y la boca seca, así que los dientes manchados o con caries no quieren decir, por sí solos, que el agua tenga la culpa.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/fluoride.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

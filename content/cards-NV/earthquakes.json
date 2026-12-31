@@ -1,0 +1,129 @@
+{
+  "id": "earthquakes",
+  "name": "Earthquakes and sinking ground",
+  "category": "climate",
+  "what_it_is": "An earthquake is a sudden slip deep in the ground that shakes everything above it. It can break homes, water and sewer pipes, and gas lines. In parts of Las Vegas Valley the ground has also sunk slowly over the years, and that can crack walls and streets.",
+  "where_it_comes_from": "Nevada has many active faults, which are cracks where the ground can slip. The state's geologists say it is one of the top three states for large earthquakes over the last 150 years, with California and Alaska. The Reno and Carson City area has the higher chance of strong shaking. Las Vegas has more buildings that could be damaged. In 2008, a magnitude 6.0 earthquake hit the town of Wells. The ground in Las Vegas Valley sank mostly because groundwater was pumped out. In places it has gone down as much as 6 feet since the 1930s.",
+  "health": [
+    {
+      "statement": "Most deaths in earthquakes come from buildings that fall. In a 1994 Los Angeles earthquake, most people who went into the hospital had fallen or been hit by something.",
+      "certainty": "strong",
+      "who_studied": "A 2013 review of earthquakes around the world from 1980 to 2009 found that injuries from falling buildings were the main cause of death. After the 1994 Northridge earthquake in Los Angeles, researchers checked coroner and hospital records and found 171 people: 33 who died and 138 who went into the hospital. Older people were hurt more often.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "After a big disaster, sickness can likely spread when many people have to live close together without clean water and toilets. Fear of germs from dead bodies is mostly a mistake.",
+      "certainty": "moderate",
+      "who_studied": "A 2007 review by World Health Organization scientists of outbreaks after natural disasters around the world. It is about disasters of many kinds, not only earthquakes.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Earthquakes may raise the chance of a heart attack afterward.",
+      "certainty": "low",
+      "who_studied": "A 2018 review of 26 studies of 12 earthquakes. Heart attacks or heart deaths went up after nine of them, but not clearly after three, including Loma Prieta in California. These studies can't prove the cause.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Many survivors likely have lasting stress, such as bad dreams, fear or trouble sleeping. It is common, and there is help for it.",
+      "certainty": "moderate",
+      "who_studied": "A 2016 review of 46 articles with 76,101 earthquake survivors found that about 1 in 4 had post-traumatic stress disorder. The studies differed a lot, from about 1% to 83%, and many were of very deadly earthquakes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "People who live, work or shop in old brick buildings that were never made stronger. People in older homes or mobile homes, or on soft ground. People who need power for medical equipment, medicine kept cold, or regular treatment. Anyone without extra water, because pipes can be out for a long time.",
+  "limits": [
+    {
+      "label": "Water to store",
+      "value": "1",
+      "unit": "gallon a day for each person",
+      "note": "For at least 3 days, or two weeks if you can.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Boil water to kill germs",
+      "value": "1",
+      "unit": "minute at a full, rolling boil",
+      "note": "EPA says 3 minutes if you live above 5,000 feet. Many Nevada towns are higher than that.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "label": "Plain bleach to kill germs, if you can't boil",
+      "value": "8",
+      "unit": "drops of 6% bleach in a gallon of clear water",
+      "note": "Stir and wait 30 minutes. With 8.25% bleach, use 6 drops. Cloudy water: filter it through a clean cloth and use twice as much. Use only plain, unscented bleach with no added cleaners.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "When the ground shakes: drop to your hands and knees, cover your head and neck, get under a strong table if you can, and hold on until it stops. In bed, stay there and cover your head with a pillow. Outside, stay outside, away from buildings and wires. Driving, stop in an open place. Then expect more shaking.",
+      "cost": "free",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "In an old brick building? Stay in and cover. Don't run out while it shakes, because bricks fall at the doors. In the 2008 Wells earthquake, 10 of 15 such buildings had moderate to severe damage. If you own one, ask an engineer about making it stronger. If you rent in one, ask the owner if it was done.",
+      "cost": "free to ask; the work varies",
+      "source": "https://data.nbmg.unr.edu/public/freedownloads/misc/presentations/earthquakes/NESC_URMB_final_report.pdf"
+    },
+    {
+      "step": "Smell gas or see a broken gas line? Get everyone out. Don't touch light switches, matches or lighters: a spark can set off an explosion. If it is safe, shut the gas valve outside; only a professional should reopen it. Call 911 and the gas company from far away. No power? Generators, camp stoves and grills stay outside, 20 feet or more from doors and windows. The fumes can kill.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Store water now: 1 gallon a day for each person, for at least 3 days, or two weeks if you can. Add a few bottles each week, and keep them somewhere cool and dark. Add food, medicine, a flashlight, a radio, sturdy shoes and baby supplies. Do you need power for a medical machine? Ask your supplier for a backup.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "After a big quake, don't trust the tap until officials say it is fine to drink. Use bottled water first, above all for baby formula. None? Boil it 1 minute, or 3 minutes above 5,000 feet, or use plain bleach (see the amounts on this card). Boiling and bleach don't take out fuel, chemicals, nitrate or arsenic, and boiling makes nitrate and arsenic stronger.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Make your home safer. Strap the water heater, bookcases and mirrors to the wall, and move heavy things away from beds. Owners: ask if the house is bolted to its foundation. Home, renters and condo policies usually don't pay for earthquake damage, the state says. Ask your insurance agent what quake cover would cost.",
+      "cost": "varies",
+      "source": "https://nbmg.unr.edu/Geohazards/Earthquakes/Preparedness.html"
+    },
+    {
+      "step": "In Las Vegas Valley? A county map marks areas near faults and sinking ground for extra soil checks before building. Being in one doesn't mean your home is sinking. New long cracks in walls, floors or the yard? Call the city or county building office, or hire a ground engineer (geotechnical).",
+      "cost": "free to call; an engineer costs more",
+      "source": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is hurt or trapped, or there is a fire or a gas leak. Save the phone for emergencies. If you are trapped, send a text or bang on a pipe or wall instead of shouting.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Nevada Bureau of Mines and Geology, the state's geologists (775-784-6691)",
+      "why": "Questions about faults, earthquakes, sinking ground and cracks.",
+      "url": "https://nbmg.unr.edu/Geohazards/Earthquakes/Preparedness.html"
+    },
+    {
+      "name": "Nevada Division of Insurance (888-872-3234)",
+      "why": "Questions about earthquake cover, or a problem with a claim. Carson City 775-687-0700, Las Vegas 702-486-4009.",
+      "url": "https://www.business.nv.gov/news-media/press-releases/2026/division-of-insurance/nevada-division-of-insurance-issues-guidance-for-nevadans-affected-by-wildfires/"
+    },
+    {
+      "name": "Nevada 211 (2-1-1 or 1-866-535-5654)",
+      "why": "Shelter and local help after a disaster. Monday to Friday, 9 a.m. to 9 p.m. Closed weekends and holidays.",
+      "url": "https://www.nevada211.org/housing-and-shelter/extreme-heat-cooling-centers/"
+    }
+  ],
+  "honest_limits": "No one can say what day an earthquake will come. We found no list of Nevada's old brick buildings by address. A state council's draft report, with no date, says there are hundreds, maybe a few thousand. We don't know how fast Las Vegas Valley is sinking today, because the state page we read is old. The county's soil zone is wide, about 2,000 feet around faults, so many sound homes are in it. It is a building rule, not a sign that your home is sinking. The worst known case is Windsor Park in North Las Vegas. By December 11, 2026, 38 of 93 new homes for its families were finished. Only an engineer can look at your building.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper (batch C). Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. EARTHQUAKES. Complete NEW card, pattern of the checked neighbor-state quake cards without the tsunami. HEALTH: four statements word for word from the second-read card (the drowning one is left out). STEPS 1, 3, 4, 5 and the bleach limit: general checked text, sources ready.gov, CDC, EPA; not reopened. RANK: 'ranks in the top three states subject to the most large earthquakes over the last 150 years', https://nbmg.unr.edu/Geohazards/Earthquakes/Earthquakes.html (no date). RENO AGAINST LAS VEGAS, active faults, basin: UNLV release, July 12, 2019 (archived page), https://www.unlv.edu/news/release/earthquakes-southern-nevada-knowing-risk-and-how-prepare, read in this job: greater hazard in Reno and Carson City, 'the risk is higher in the Las Vegas Valley because the area has more buildings and infrastructure that could be damaged'; it asks for 3 days of supplies. WELLS 2008, magnitude 6.0, 10 of 15 with moderate to severe damage, 3 of 15 partly or fully fell: https://data.nbmg.unr.edu/public/freedownloads/misc/presentations/earthquakes/NESC_URMB_final_report.pdf, marked DRAFT REPORT, no date; 'non-home' masonry buildings; 'Unreinforced Masonry' is worded 'old brick buildings that were never made stronger'. SINKING: 'locally as much as 6 feet since the 1930s', https://nbmg.unr.edu/Geohazards/Subsidence.html (old text); that pumping was the main cause is from general knowledge and the card on falling groundwater. COUNTY ZONE: https://maps.clarkcountynv.gov/arcgis/rest/services/GISMO/SoilsGuideline/MapServer , layer 'Subsidence and 2,000 foot compaction or seismic fault buffer zone (includes 90% of mapped fissures)'; terms and update date not read. WINDSOR PARK: KTNV, December 11, 2026, https://www.ktnv.com/neighborhoods/north-las-vegas/a-new-beginning-windsor-park-families-prepare-to-leave-sinking-homes-behind ; first 22 families expected before the new year: CHECK IN JANUARY. 'The worst known case' is our wording. INSURANCE: state page read in this job, https://doi.nv.gov/Consumers/Homeowners-Insurance/Earthquake-Insurance ; its phones are from the division's August 11, 2026 release on wildfires. 'Many Nevada towns are above 5,000 feet' is general knowledge (Ely, Elko, Virginia City). The chance of a quake in each city was NOT FOUND (state booklet SP 27 would not open). SECOND READER, Dec 27, 2026: Read again: pumping as the cause of the sinking, 6 feet, 775-784-6691, 38 of 93 homes. No change to the card. LEFT OUT: people in wheelchairs; ready.gov's quake page has no advice for them that we could read. Insurance phones and the old-brick report not reopened."
+}

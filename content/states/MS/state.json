@@ -1,0 +1,142 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      386,
+      397
+    ]
+  ],
+  "water_lookup": "https://apps.msdh.ms.gov/DWW/index.jsp",
+  "water_office": {
+    "phone": "6015767518",
+    "en": "the Mississippi State Department of Health's Bureau of Public Water Supply",
+    "es": "a la Oficina de Suministro Público de Agua del Departamento de Salud de Misisipi"
+  },
+  "links": {
+    "boil": "https://msdh.ms.gov/boilwater",
+    "radon": "https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "counties": [
+        "Hinds",
+        "Madison",
+        "Rankin"
+      ],
+      "heading": {
+        "en": "Lead advice for City of Jackson water customers",
+        "es": "Consejo sobre el plomo para clientes del agua de la Ciudad de Jackson"
+      },
+      "action": {
+        "en": "If your water bill is from JXN Water or the City of Jackson: children 5 and under and anyone pregnant should drink and cook only with bottled water, or tap water run through a filter certified for lead (NSF 53). That is the state's advice. Its page still gave it on December 29, 2026, and says to keep following it until the state says it is over. Questions: 601-576-7518.",
+        "es": "Si su recibo de agua es de JXN Water o de la Ciudad de Jackson: los niños de 5 años o menos y las personas embarazadas deben beber y cocinar solo con agua embotellada, o con agua de la llave pasada por un filtro certificado para plomo (NSF 53). Es el consejo del estado. Su página todavía lo daba el 29 de diciembre de 2026, y dice que se siga hasta que el estado diga que terminó. Preguntas: 601-576-7518.",
+        "systems": ["MS0250008", "MS0250012"],
+        "priority": -1
+      },
+      "en": "Is your water bill from JXN Water or the City of Jackson? The state health department's page says children 5 and under and anyone pregnant should drink and cook only with bottled water, or tap water run through a filter certified for lead (NSF 53). For baby formula, use ready-to-feed, or mix it with that water. For everyone, it says to run the cold tap one to two minutes before you drink or cook, and never to use hot tap water. Keep following this until the state says it is over. Questions: the state water office, 601-576-7518.",
+      "es": "¿Su recibo de agua es de JXN Water o de la Ciudad de Jackson? La página del departamento de salud del estado dice que los niños de 5 años o menos y las personas embarazadas deben beber y cocinar solo con agua embotellada, o con agua de la llave pasada por un filtro certificado para plomo (NSF 53). Para la fórmula de bebé, use la que viene lista, o mézclela con esa agua. A todos les dice que dejen correr el agua fría de uno a dos minutos antes de beber o cocinar, y que nunca usen agua caliente de la llave. Siga este consejo hasta que el estado diga que terminó. Preguntas: la oficina de agua del estado, 601-576-7518.",
+      "url": "https://msdh.ms.gov/jacksonwater",
+      "link": {
+        "en": "Read the state's advice for Jackson",
+        "es": "Leer el consejo del estado para Jackson"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MS0250008"
+      ],
+      "en": "How current is the lead advice for Jackson? We read the state's page on December 29, 2026, and it still gives the advice. The page has no date, and the tests it cites are from January to June 2021. The 2025 tests in Jackson were under the federal action level, but a few homes were over it, and at least one was far over. The state says the advice lasts until the water's chemistry is steady, so that it stops eating at pipes. On December 29, 2026, the water quality manager at Jacobs, a company that works on Jackson's water system, told us by email that this work has been done at the J. H. Fewell plant since 2024 and is 95% complete at the O. B. Curtis plant. Those two plants supply this system. The email also says that the water meets the state's settings for it across the system. That is what the company told us, not a finding by the state, and we didn't measure it. We found no page that lifts the advice. We've asked the state's health department whether it still stands, and don't have its answer yet.",
+      "es": "¿Qué tan reciente es el consejo sobre el plomo para Jackson? Leímos la página del estado el 29 de diciembre de 2026, y todavía da el consejo. La página no tiene fecha, y las pruebas que cita son de enero a junio de 2021. Las pruebas de 2025 en Jackson estuvieron por debajo del nivel de acción federal, pero unas pocas casas lo pasaron, y al menos una lo pasó por mucho. El estado dice que el consejo dura hasta que la química del agua sea estable, para que deje de desgastar las tuberías. El 29 de diciembre de 2026, la gerencia de calidad del agua de Jacobs, una empresa que trabaja en el sistema de agua de Jackson, nos dijo por correo electrónico que este trabajo está terminado en la planta J. H. Fewell desde 2024 y va en un 95% en la planta O. B. Curtis. Esas dos plantas abastecen a este sistema. El correo también dice que el agua cumple en todo el sistema con los valores que fija el estado para esto. Eso es lo que nos dijo la empresa, no una conclusión del estado, y nosotros no lo medimos. No encontramos ninguna página que quite el consejo. Le preguntamos al departamento de salud del estado si sigue vigente, y todavía no tenemos su respuesta.",
+      "url": "https://jxnwater.com/lead/#reducerisk",
+      "link": {
+        "en": "Read what JXN Water, the city's water system, says about lead",
+        "es": "Leer lo que dice del plomo JXN Water, el sistema de agua de la ciudad (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "MS0250012"
+      ],
+      "en": "This system uses wells. The news about work at Jackson's Fewell and Curtis treatment plants to keep lead out of the water is about the City of Jackson system, not this one. The state's page says all City of Jackson customers should follow its lead advice, and it doesn't mention Maddox Road.",
+      "es": "Este sistema usa pozos. La noticia sobre los trabajos en las plantas Fewell y Curtis de Jackson para que no llegue plomo al agua es sobre el sistema City of Jackson, no sobre este. La página del estado dice que todos los clientes de la Ciudad de Jackson deben seguir su consejo sobre el plomo, y no menciona a Maddox Road.",
+      "url": "https://msdh.ms.gov/jacksonwater",
+      "link": {
+        "en": "Read the state's advice for Jackson",
+        "es": "Leer el consejo del estado para Jackson"
+      }
+    },
+    {
+      "section": "water",
+      "counties": [
+        "Hinds",
+        "Madison",
+        "Rankin"
+      ],
+      "en": "In Jackson, boil water notices for single streets are on JXN Water's own page, not on the state's list. To ask about your street, call 601-500-5200 at any hour.",
+      "es": "En Jackson, los avisos de hervir el agua para calles específicas están en la página de JXN Water, no en la lista del estado. Para preguntar por su calle, llame al 601-500-5200 a cualquier hora.",
+      "url": "https://jxnwater.com/boil-water-notices/",
+      "link": {
+        "en": "See today's Jackson notices",
+        "es": "Ver los avisos de hoy en Jackson"
+      }
+    },
+    {
+      "section": "water",
+      "en": "EPA's inspector general found that some of Jackson's past violations reached the national records late or not at all. We can't tell how often that happened with other Mississippi systems, so a clean record here may not be complete.",
+      "es": "El inspector general de la EPA encontró que algunas violaciones pasadas de Jackson llegaron tarde a los registros nacionales, o nunca llegaron. No podemos saber qué tan seguido pasó con otros sistemas de Misisipi, así que un historial limpio aquí puede no estar completo.",
+      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2025-03/full_report_-_24-e-0055_errata.pdf"
+    },
+    {
+      "section": "nearby",
+      "en": "For a spill, or an old oil or gas well that leaks, call the state's warning center (State Warning Point) at 1-800-222-6362, day or night. For a problem at a well that can wait, call the Mississippi State Oil and Gas Board at 601-576-4917. If there is fire or danger, call 911 first.",
+      "es": "Si hay un derrame, o un pozo viejo de petróleo o gas con fugas, llame al centro de avisos del estado (State Warning Point) al 1-800-222-6362, de día o de noche. Si el problema en un pozo puede esperar, llame a la Mississippi State Oil and Gas Board al 601-576-4917. Si hay fuego o peligro, llame primero al 911.",
+      "url": "https://www.mdeq.ms.gov/about-mdeq/emergency-response-division/"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Lamar"
+      ],
+      "en": "This county has the Salmon site, where the government set off two underground nuclear tests in the 1960s. The state still tests the water. In October 2025, radioactive tritium in the public water at Baxterville, North Lumberton and Purvis was too low for the lab to measure. The state doesn't test private wells there.",
+      "es": "En este condado está el sitio Salmon, donde el gobierno hizo dos pruebas nucleares subterráneas en los años 60. El estado todavía analiza el agua. En octubre de 2025, el tritio radiactivo en el agua pública de Baxterville, North Lumberton y Purvis era demasiado bajo para que el laboratorio lo midiera. El estado no analiza los pozos privados de esa zona.",
+      "url": "https://msdh.ms.gov/page/resources/21941.pdf"
+    },
+    {
+      "section": "nearby",
+      "en": "You can read the permits and inspections of a plant near you on enSearch, the state's online records.",
+      "es": "Puede leer los permisos y las inspecciones de una planta cercana en enSearch, los registros del estado en internet.",
+      "url": "https://opc.deq.state.ms.us/ensearchonline",
+      "link": {
+        "en": "Open enSearch",
+        "es": "Abrir enSearch"
+      }
+    },
+    {
+      "section": "well",
+      "en": "The state health department tests home wells for germs only. Call 1-855-220-0192. For arsenic, lead or nitrate, call the Mississippi State Chemical Laboratory at 662-325-3428 and ask if it takes home samples.",
+      "es": "El departamento de salud del estado analiza los pozos de casas solo para buscar gérmenes. Llame al 1-855-220-0192. Para arsénico, plomo o nitrato, llame al Mississippi State Chemical Laboratory al 662-325-3428 y pregunte si recibe muestras de casas."
+    },
+    {
+      "section": "well",
+      "en": "We found no count of how many home wells in Mississippi have germs, and no map of home well tests. Only a test of your own well can tell you.",
+      "es": "No encontramos un conteo de cuántos pozos de casas en Misisipi tienen gérmenes, ni un mapa de análisis de pozos. Solo un análisis de su propio pozo puede decírselo."
+    }
+  ],
+  "fish_list": {"url": "https://www.mdeq.ms.gov/water/field-services/fish-advisories-and-bans/ms-fish-tissue-advisories-and-commercial-bans/"},
+  "must_have": {
+    "tribal": [
+      "042800001",
+      "042800002",
+      "042800003",
+      "042800004"
+    ],
+    "files": [
+      "oil-gas.json",
+      "oil-gas-points.json",
+      "local-facts.json"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "asbestos",
+  "name": "Asbesto (Libby y edificios viejos)",
+  "category": "industry",
+  "what_it_is": "El asbesto es un mineral hecho de fibras muy pequeñas. En el aire no se ven. Hace daño cuando se rompe o se levanta y la gente lo respira. En Libby venía mezclado con vermiculita, un mineral brillante en hojuelas que se usó en áticos, jardines y tierra de relleno.",
+  "where_it_comes_from": "Una mina cerca de Libby sacó vermiculita hasta 1990. La EPA dice que de ahí salió más del 70 por ciento de toda la vermiculita que se vendió en Estados Unidos de 1919 a 1990. Casas de todo el país pueden tener algo en el ático. En Libby y Troy también llegó a patios, jardines y edificios. La EPA y el estado limpiaron muchas propiedades, y una parte se dejó donde nadie la mueve. En diciembre de 2025 hubo grandes inundaciones en la zona, y el estado avisó que pudieron mover material de la mina. El asbesto también se usó en todas partes en forros de tubos, losetas, revestimientos y otros productos de construcción.",
+  "health": [
+    {
+      "statement": "Respirar fibras de asbesto sí causa cáncer de pulmón, cicatrices en los pulmones (asbestosis) y mesotelioma, un cáncer raro alrededor de los pulmones o el vientre.",
+      "certainty": "strong",
+      "who_studied": "La EPA y el programa de asbesto del condado de Lincoln. La EPA dice que no se conoce un nivel seguro de exposición al asbesto.",
+      "sources": [
+        "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+        "https://lcarp.org/asbestos-health-risks/"
+      ]
+    },
+    {
+      "statement": "En la zona de Libby, de 1979 a 2011 murieron más personas de lo esperado por asbestosis y otras enfermedades del pulmón, hombres y mujeres.",
+      "certainty": "strong",
+      "who_studied": "ATSDR, una agencia federal de salud, revisó los registros de muertes. Encontró 694 muertes con una causa relacionada con el asbesto. El aumento seguía ahí al quitar a los antiguos trabajadores de la mina. No pudo descartar que algunas personas vivieran con un trabajador.",
+      "sources": [
+        "https://doi.org/10.1038/jes.2016.18"
+      ]
+    },
+    {
+      "statement": "Fumar y el asbesto juntos suben la probabilidad de cáncer de pulmón más que el asbesto solo.",
+      "certainty": "strong",
+      "who_studied": "Lo dicen la EPA y el programa de asbesto del condado de Lincoln.",
+      "sources": [
+        "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+        "https://lcarp.org/asbestos-faq/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que trabajaron en la mina de Libby o sus plantas, y sus familias, porque el polvo llegaba a casa en la ropa. Las personas que vivieron en Libby o cerca cuando la mina trabajaba. Quien excava, remodela o demuele ahí hoy sin preguntar antes. Las personas que fuman: el tabaco y el asbesto juntos suben más el riesgo de cáncer de pulmón.",
+  "limits": [
+    {
+      "label": "Asbesto en el aire que respira",
+      "value": "No se conoce",
+      "unit": "nivel seguro",
+      "note": "La EPA dice que no se conoce un nivel seguro, así que la meta es no levantarlo.",
+      "source": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation"
+    },
+    {
+      "label": "Límite de la EPA para el asbesto en el agua potable pública",
+      "value": "7",
+      "unit": "millones de fibras largas por litro",
+      "note": "Cuenta las fibras de más de 10 micrómetros. No obliga a un pozo privado.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "En Libby o Troy, llame a la línea de asbesto del condado antes de cualquier proyecto: 406-291-5335. Es decir, antes de excavar, nivelar, arreglar el jardín, remodelar, reparar o demoler. El personal puede buscar su propiedad y visitarla. Una regla del condado cubre estos trabajos, y también vender o dividir un terreno.",
+      "cost": "gratis",
+      "source": "https://lcarp.org/arp-hotline/"
+    },
+    {
+      "step": "¿Encontró ahí vermiculita brillante en hojuelas, en la tierra, el ático o una pared? Pare. No la toque, no la barra ni la mueva. Aleje a los niños y las mascotas, y llame al 406-291-5335.",
+      "cost": "gratis",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "¿La inundación de diciembre de 2025 dejó lodo o piedra en su patio cerca de Libby? Llame al 406-291-5335 antes de limpiarlo. El estado dice que, si encuentra material contaminado en un patio privado, pagará por sacarlo y poner tierra limpia.",
+      "cost": "gratis",
+      "source": "https://deq.mt.gov/News/pressrelease-folder/news-article-deq-completes-libby-creek-stabilization"
+    },
+    {
+      "step": "¿Aislante de vermiculita en un ático, en cualquier lugar? Trátelo como si tuviera asbesto, dice la EPA. No lo mueva. No guarde cajas ahí ni deje jugar a los niños. Nunca lo saque usted: contrate a un especialista en asbesto.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation"
+    },
+    {
+      "step": "En la zona de Libby, evite levantar polvo. Moje la tierra antes de excavar, quítese los zapatos en la puerta y limpie con un trapo o trapeador mojado. Use una aspiradora con filtro HEPA, no una escoba.",
+      "cost": "gratis",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "¿Vivió, trabajó o jugó en el condado de Lincoln por 6 meses o más antes de 2003? La clínica CARD de Libby recomendó una revisión de los pulmones a personas como usted. Pregunte a su médico, y cuéntele lo del asbesto, aunque se sienta bien.",
+      "cost": "preguntar es gratis",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "¿Fuma? Dejarlo es lo mejor que puede hacer por sus pulmones, sobre todo si respiró asbesto. Para ayuda gratis, llame al 1-855-DÉJELO-YA (1-855-335-3569).",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea del programa de asbesto del condado de Lincoln (406-291-5335)",
+      "why": "Libby y Troy: llame antes de excavar, remodelar o demoler, o si encuentra vermiculita.",
+      "url": "https://lcarp.org/arp-hotline/"
+    },
+    {
+      "name": "Departamento de Salud del condado de Lincoln (406-283-2442)",
+      "why": "Preguntas generales sobre el asbesto y sobre la regla del condado.",
+      "url": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "name": "Departamento ambiental del estado, DEQ (406-444-2544)",
+      "why": "Pregunte por el lodo de la inundación, y por el trabajo del estado en Libby.",
+      "url": "https://deq.mt.gov/News/pressrelease-folder/news-article-deq-completes-libby-creek-stabilization"
+    },
+    {
+      "name": "Oficina de la EPA para Montana (1-800-227-8917)",
+      "why": "Pida hablar con la persona que trabaja en el sitio Libby Asbestos.",
+      "url": "https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0801744"
+    }
+  ],
+  "honest_limits": "Nadie puede decirle por su código postal si hay asbesto en su patio, su ático o sus paredes. Este informe no muestra qué propiedades se limpiaron ni cuáles todavía tienen. El programa del condado puede buscar la suya. Estar cerca del asbesto no significa que se enfermará. Depende de cuánto respiró, cada cuánto y por cuánto tiempo, y la enfermedad puede tardar de 10 a 30 años o más en aparecer. Esta tarjeta no es consejo médico.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. ARP pages read Dec 29, 2026: hotline, FAQ, property rule, flood page. The FAQ page shows two office numbers. 406-283-2442 is the right one: called December 31, 2026, the county health department answered. Don't use the other one, lower on that page: it isn't an office. CARD screening advice: check that the clinic still runs it. Study: PubMed, doi 10.1038/jes.2016.18."
+}

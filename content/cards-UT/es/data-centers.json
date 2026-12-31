@@ -1,0 +1,108 @@
+{
+  "where_it_comes_from": "Nuestro archivo de mapas muestra 22 centros de datos en Utah. En 2026 hubo discusiones sobre unos nuevos muy grandes, como el proyecto Stratos en el condado de Box Elder. Una noticia del 9 de octubre de 2026 dice que los condados de Box Elder e Iron habían puesto cada uno una pausa de 180 días, la más larga que permite la ley de Utah. Logan y Clearfield también tenían pausas. En diciembre, el condado de Utah aprobó reglas que los permiten con límites, dice otra noticia. Los planes cambian rápido, y algunos quizás nunca se construyan.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los motores de respaldo en los centros de datos de Utah, ni un estudio de salud de las personas que viven cerca.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos pruebas públicas de ruido en sitios de Utah, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Algunos centros de datos usan mucha agua para enfriar, y otros poca. No encontramos un número público de cuánta usa ninguno en Utah.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos a nadie que lo haya publicado sobre Utah.",
+      "sources": [
+        "https://waterrights.utah.gov/data-centers/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. No encontramos ningún estudio sobre las facturas de los hogares en Utah.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio.",
+      "certainty": "contested",
+      "who_studied": "Noticias de 2026. No encontramos una cuenta del estado de los empleos creados ni de los impuestos pagados.",
+      "sources": [
+        "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "La pausa más larga que un condado o ciudad de Utah puede poner a los centros de datos nuevos",
+      "value": "180",
+      "unit": "días",
+      "note": "De una noticia del 9 de octubre de 2026. Los condados de Box Elder e Iron tenían una cada uno. Pregunte al suyo si sigue.",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "label": "Uso de agua que obliga a un centro de datos grande y nuevo a informar al estado",
+      "value": "75",
+      "unit": "acres-pie al año",
+      "note": "Unos 24 millones de galones. Es para los nuevos de más de 10,000 pies cuadrados, desde el 1 de julio de 2026. Es una regla de informar, no un límite de uso.",
+      "source": "https://waterrights.utah.gov/data-centers/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del concejo de su ciudad, de la comisión del condado y de planeación, o mande un comentario por escrito. Las ciudades y los condados deciden cómo se usa el terreno, así que esos votos cuentan. Confirme la fecha antes de ir.",
+      "cost": "gratis",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "step": "Pregunte cuánta agua usaría uno cerca de usted. Según una ley de 2026, los centros de datos grandes y nuevos deben avisar al estado antes de construir, y cada año después. El estado dice que publicará los informes anuales antes del 1 de septiembre. Pregunte a su ciudad o sistema de agua por los más viejos.",
+      "cost": "gratis",
+      "source": "https://waterrights.utah.gov/data-centers/"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto funcionarán los generadores? ¿Quién paga las líneas eléctricas nuevas? ¿Qué pasa con el terreno si se van?",
+      "cost": "gratis",
+      "source": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "step": "¿Le preocupa su recibo de la luz? La división estatal de servicios públicos (Division of Public Utilities) recibe quejas de las compañías de luz que el estado regula, y puede decirle cómo opinar sobre las tarifas: 801-530-7622 u 800-874-0904. ¿Su luz es de una cooperativa o de la ciudad? Pregunte a su junta o concejo.",
+      "cost": "gratis",
+      "source": "https://commerce.utah.gov/dpu/customer-service/faqs/utility-complaint-procedure/"
+    },
+    {
+      "step": "¿Ruido, humo, polvo o luces fuertes? Lleve un registro con la fecha, la hora y lo que notó. Por ruido y luces, llame a su ciudad o condado. Por humo o polvo, llame al estado: 801-536-4000. Por un derrame de combustible, llame al 801-536-4123.",
+      "cost": "gratis",
+      "source": "https://deq.utah.gov/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El concejo de su ciudad o la comisión del condado",
+      "why": "Deciden dónde puede ir un centro de datos y qué debe cumplir.",
+      "url": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+    },
+    {
+      "name": "División de servicios públicos de Utah, Division of Public Utilities (801-530-7622 u 800-874-0904)",
+      "why": "Comente sobre las tarifas de luz y los contratos grandes.",
+      "url": "https://commerce.utah.gov/dpu/customer-service/faqs/utility-complaint-procedure/"
+    },
+    {
+      "name": "División de calidad del aire de Utah (801-536-4000)",
+      "why": "Reporte humo, polvo o un olor fuerte.",
+      "url": "https://deq.utah.gov/daq/no-burn-days"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de Utah no es público o sigue cambiando. Nuestro mapa viene de OpenStreetMap, que hacen voluntarios, y le pueden faltar algunos. Las promesas de una compañía no son mediciones, y nadie puede medir un lugar que no funciona. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta se escribió con ayuda de Claude, una inteligencia artificial de la compañía Anthropic. Anthropic compra mucha capacidad de cómputo a Amazon, Google, Microsoft y otros. Las noticias dicen que Amazon y Google han puesto cada uno miles de millones de dólares en Anthropic. Microsoft también aceptó poner dinero. También dicen que en agosto de 2026 entró en una sociedad para construir sus propios centros de datos en Estados Unidos. No encontramos un registro público que relacione a Anthropic con un centro de datos en Utah, al 30 de diciembre de 2026. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. 22 mapped data centers: OpenStreetMap. Pauses: KUER, October 9, 2026. Utah County rules: Daily Herald, December 9, 2026. 75 acre-feet is about 24.4 million gallons. Theseus partnership: HPCwire, August 2026."
+}

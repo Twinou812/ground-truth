@@ -2,15 +2,15 @@
 // A state's own list can know something EPA's record doesn't, so a line on top must never say "nothing" over it.
 import { translate } from "./i18n";
 import type { Report } from "./lookup";
-import type { LocalFact } from "./types";
+import type { LocalFact, StateNote } from "./types";
 
 /** EPA's yearly standard for fine particles (PM2.5), in µg/m³. */
 export const PM_YEARLY = 9;
 
-/** What a state's list says about one water system has the system's number in its key: an open notice (boil_AK2271025), a legal limit it is over
- * (over_AZ0407039), PFAS over EPA's coming limit in the state's tests (pfas_AZ0402000). The most urgent first. */
-const KINDS = ["boil", "over", "pfas"];
-const ABOUT_A_SYSTEM = /^(boil|over|pfas)_([A-Z]{2}\d{7}|\d{9})$/;
+/** What a state's list says about one water system has the system's number in its key: an open notice (boil_AK2271025), a place on the state's list of
+ * failing systems (failing_CA1000009), a legal limit it is over (over_AZ0407039), PFAS over EPA's coming limit in the state's tests (pfas_AZ0402000). The most urgent first. */
+const KINDS = ["boil", "failing", "over", "pfas"];
+const ABOUT_A_SYSTEM = /^(boil|failing|over|pfas)_([A-Z]{2}\d{7}|\d{9})$/;
 
 export interface SystemNotice {
   en: string;
@@ -36,6 +36,16 @@ export function systemNotices(facts: LocalFact[]): Record<string, SystemNotice> 
   });
   // One line for each system: written last wins, so the most urgent is written last.
   return Object.fromEntries(rows.sort((a, b) => b.kind - a.kind).map((r) => [r.id, r.words]));
+}
+
+/** The systems a note with a heading names. */
+export const namedIn = (n: StateNote): string[] => (n.heading ? (n.about ?? n.action?.systems ?? []) : []);
+/** A line in a system's record that sends the reader to the box above the list. */
+export const pointsUp = (n: StateNote) => !!n.systems && /in the box above/.test(n.en);
+/** Every system the state's own notes give advice on: in a box above the list, or only in the system's record. */
+export function advisedSystems(notes: StateNote[]): Record<string, { where: "box" | "record"; basis?: StateNote["basis"] }> {
+  const say = (where: "box" | "record", n: StateNote, ids: string[]) => ids.map((p) => [p, { where, ...(n.basis ? { basis: n.basis } : {}) }] as const);
+  return Object.fromEntries([...notes.flatMap((n) => (n.advice ? say("record", n, n.systems ?? []) : [])), ...notes.flatMap((n) => say("box", n, namedIn(n)))]);
 }
 
 /** What stands in the box above the list of systems: firm advice, and "ask the system" for a place that has no record here to hold it, like a school with its own well. */

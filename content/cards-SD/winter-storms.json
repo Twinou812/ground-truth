@@ -1,0 +1,167 @@
+{
+  "id": "winter-storms",
+  "name": "Winter storms and deep cold",
+  "category": "climate",
+  "what_it_is": "A blizzard is strong wind with blowing snow, so thick you can't see the road or even your own barn. In South Dakota a storm can close roads and knock out power for days. The biggest dangers are the cold itself, bad fumes from heaters and generators, and running out of fuel, food or medicine before help can reach you.",
+  "where_it_comes_from": "Cold air from the north, open land and strong wind. Homes far from town, at the end of a long road or heated with propane feel it most, because plows and fuel trucks may not get through. In December 2022, two storms hit the Pine Ridge and Rosebud reservations. More than 30 inches of snow fell in places. Roads were closed even to rescue crews, and some families burned clothes to stay warm. Rosebud officials reported at least six deaths by December 28 that year. The federal government declared a disaster.",
+  "health": [
+    {
+      "statement": "Getting too cold (hypothermia) is a medical emergency and does kill. Signs in adults are shivering, being very tired, confusion, fumbling hands, memory loss, slurred speech and sleepiness. A baby may have bright red, cold skin and very low energy. A body temperature under 95°F needs medical help right away.",
+      "certainty": "strong",
+      "who_studied": "CDC public health guidance on winter weather, updated in August 2026. A federal count of death certificates from 2006 to 2010 shows that people do die of it.",
+      "sources": [
+        "https://www.cdc.gov/winter-weather/prevention/index.html",
+        "PMID:25073563"
+      ]
+    },
+    {
+      "statement": "Fumes from generators, grills and fuel-burning heaters do kill people after storms. The gas is carbon monoxide. You can't see or smell it. Signs are headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion. It can feel like the flu. People who are asleep can die without waking up.",
+      "certainty": "strong",
+      "who_studied": "CDC, which says more than 400 people in the U.S. die this way each year, not counting fires. A review of 28 papers found 1,888 people poisoned and 75 deaths after U.S. disasters from 1991 to 2009. Generators were behind most of the deaths, and charcoal grills were a major source in winter storms. After a 2009 ice storm in Kentucky, propane and kerosene heaters were sources too.",
+      "sources": [
+        "https://www.cdc.gov/carbon-monoxide/about/index.html",
+        "PMID:22897556",
+        "PMID:21563718"
+      ]
+    },
+    {
+      "statement": "After a very big snowfall, car exhaust is likely a top cause of this poisoning. Snow can block the pipe and push the fumes inside.",
+      "certainty": "moderate",
+      "who_studied": "One study that compared calls to a poison center in Connecticut after a 2013 snowstorm and after a 2011 storm that cut the power. Cars were the most common source after the snow, and generators after the outage. The advice to clear the pipe is from the National Weather Service.",
+      "sources": [
+        "PMID:24745638",
+        "https://www.weather.gov/safety/winter-during"
+      ]
+    },
+    {
+      "statement": "Cold likely kills more people in the U.S. than heat waves, floods and storms do.",
+      "certainty": "moderate",
+      "who_studied": "A federal count of death certificates from 2006 to 2010. Weather was behind about 2,000 deaths a year: 63 percent from cold and 31 percent from heat. Other ways of counting give other answers. It is not a count for South Dakota.",
+      "sources": [
+        "PMID:25073563"
+      ]
+    }
+  ],
+  "most_at_risk": "Older adults without enough food, clothing or heat, babies who sleep in cold rooms, people who work or stay outside for long, and people who drink alcohol or use drugs. For bad fumes: babies, older adults, and people with heart disease, anemia or breathing problems. Also anyone who needs power for oxygen or another machine, and homes that a plow can't reach.",
+  "limits": [
+    {
+      "label": "Body temperature that needs medical help right away",
+      "value": "95",
+      "unit": "°F or lower",
+      "note": "CDC says 'below 95'. Don't wait for a thermometer if the person is confused or very sleepy. Call 911.",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "label": "Least distance from a generator to any window, door or vent",
+      "value": "20",
+      "unit": "feet, outside only",
+      "note": "Never in a house, basement, garage or shed, even with the door open.",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "label": "Extra wait before a winter shutoff, for six companies",
+      "value": "30",
+      "unit": "days",
+      "note": "From November 1 to March 31. It is a delay, not a ban. Co-ops and city power aren't covered.",
+      "source": "https://sdlegislature.gov/api/Rules/20:10:20:10.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before a storm, stock extra fuel, food, water, medicine and baby supplies. We suggest enough for a week or more. Keep blankets, a flashlight and a battery weather radio. Fill the propane tank early. On a ranch, move animals to shelter, with feed and water close by. Ask your tribe or county now how it reaches homes when roads close.",
+      "cost": "varies",
+      "source": "https://bready.sd.gov/bReady/anythingfiles/blizzards.aspx"
+    },
+    {
+      "step": "Never run a generator in a house, basement, garage or shed. Keep it outside, more than 20 feet from windows, doors and vents. Never heat your home with a grill, a camp stove or a gas oven. Use a fuel heater only if it is made for indoors and has fresh air. Put a battery carbon monoxide alarm near where you sleep.",
+      "cost": "free; an alarm costs money",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "step": "The alarm sounds, or people have headaches, feel dizzy or throw up? Get everyone outside to fresh air at once. Then call 911. Don't go back in until the fire crew says you can. Keep snow away from the furnace's outside vent, so the fumes can leave the house. Clear it only when it is safe to go out.",
+      "cost": "free",
+      "source": "https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+    },
+    {
+      "step": "Shivering, confused, clumsy or very sleepy? Call 911. Get the person inside and take off wet clothes. Warm the chest, neck, head and groin first, with dry blankets. Give a warm drink only if they are awake, and no alcohol. Even if they seem dead, start CPR, and keep on until they respond or help comes.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "Red or sore skin can be the first sign of frostbite. Then it turns numb, waxy, white or grayish-yellow. Get medical help. Until then, get into a warm room and put the spot in warm water, not hot. Don't rub it. Don't use a heating pad, heat lamp, stove or fire on it. Don't walk on frozen feet unless you must.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "Stuck in the car? Stay in it. Clear snow from the exhaust pipe first. Run the engine about 10 minutes each hour, with a window open a little. Tie a bright cloth to the car. Move your arms and legs to keep warm. Call 911. Before any trip, check SD511, and stay home if it says no travel.",
+      "cost": "free",
+      "source": "https://www.weather.gov/safety/winter-during"
+    },
+    {
+      "step": "On oxygen or another machine that needs power? Ask your supplier today for a backup that works without it, and how long it lasts. Tell your power company and your fire department that you depend on it. Write down who to call. If the backup is running low, call 911 before it runs out.",
+      "cost": "free to ask",
+      "source": "https://www.fda.gov/media/80782/download"
+    },
+    {
+      "step": "Medicine in the fridge, and the power off for a day or more? CDC says to throw it out, unless the label says it can stay warm. If your life depends on it, don't stop: use it only until you can get a new supply. Call a pharmacist or your clinic right away and ask.",
+      "cost": "free to ask",
+      "source": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+    },
+    {
+      "step": "Low on propane, or behind on heat? Call 800-233-8503 before you run out. If your income is low enough, crisis help covers a cutoff notice for your main heat. It can also help with a tank under 20 percent when the dealer won't deliver or wants cash. On a reservation, call your tribe's energy office first: see below. Cold now? Call 2-1-1.",
+      "cost": "free if you qualify",
+      "source": "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx"
+    },
+    {
+      "step": "Shutoff notice? From November 1 to March 31, a covered company must add 30 days. A doctor, or a health or social services official, can write that a cutoff would make a medical emergency worse. That buys 30 days, one time. Offer a fair payment plan too. You still owe the bill. Co-op, city or tribal power? Call and ask today.",
+      "cost": "free from the company; the clinic may charge",
+      "source": "https://sdlegislature.gov/api/Rules/20:10:20:10.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is very cold, confused, passed out, trapped, or sick from fumes.",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "name": "South Dakota 2-1-1 (dial 2-1-1, or text your ZIP code to 898211)",
+      "why": "A warm place to stay, food, fuel and other help, day and night.",
+      "url": "https://www.helplinecenter.org/services/211-helpline/"
+    },
+    {
+      "name": "SD511, state road conditions (sd511.org)",
+      "why": "Closed roads and travel advice. Put map apps away in a storm: the state says they can send you around a closed highway onto a side road that is worse.",
+      "url": "https://dot.sd.gov/inside-sddot/media/sddot-blog/why-navigation-apps-are-not-helpful-during-winter-weather-events/"
+    },
+    {
+      "name": "Poison Center (800-222-1222)",
+      "why": "Fumes from a heater, generator or car, when nobody is in danger right now. If someone is sick, call 911 first.",
+      "url": "https://www.cdc.gov/hurricanes/media/pdfs/338199-A_NCEH_PUB_HurricaneKeyMsgs-English-508.pdf"
+    },
+    {
+      "name": "State energy help line (800-233-8503)",
+      "why": "Crisis help for heat and propane. Monday to Friday, 8 to 5 Central. After hours, leave your name, number and what is wrong.",
+      "url": "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx"
+    },
+    {
+      "name": "Tribal energy help offices (LIHEAP)",
+      "why": "Homes on these reservations may have to ask the tribe first. Cheyenne River: 605-964-8384. Oglala: 605-867-5169. Rosebud: 605-747-5273 or 605-747-2381. Yankton: 605-384-3641, ext. 1013. Standing Rock: 701-854-8549. For any other tribe, call 800-233-8503 and ask who serves you.",
+      "url": "https://acf.gov/ocs/map/liheap-map-tribal-contact-listing"
+    },
+    {
+      "name": "Oglala Sioux Tribe, Emergency Management (605-867-5011)",
+      "why": "Pine Ridge: snowed in, or out of food, medicine or heat. For another tribe, call its main office now and write down its emergency number.",
+      "url": "https://www.oglala.gov/programs/"
+    },
+    {
+      "name": "South Dakota Public Utilities Commission, PUC (605-773-3201 or 800-332-1782)",
+      "why": "If one of the six covered companies won't follow the winter or medical rule. It can't help with co-op, city or tribal power.",
+      "url": "https://puc.sd.gov/consumer/consumercomplaints.aspx"
+    }
+  ],
+  "honest_limits": "A forecast is for an area. It can't tell you how cold your house will get, or when your road will be plowed. The six power companies with the winter and medical rules are Black Hills Energy, MidAmerican, Montana-Dakota, NorthWestern, Otter Tail and Xcel. MidAmerican, Montana-Dakota and NorthWestern also sell natural gas here, and we read the rules as covering gas too. Ask yours. We found no state rule that stops a shutoff on a very cold day, and no rule for propane dealers. We found no list of warming places for the whole state. We have a direct emergency number for only one tribe, Oglala. The number of deaths in December 2022 is what Rosebud officials said that month, not a final count. Most tribal energy numbers come from a federal list with no date. Oglala's comes from the tribe's own page. Rules, money and phone numbers change, so call before the snow comes. This card is not medical or legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "NEW complete card written 2026-12-28 by an AI helper. NOBODY HAS CALLED ANY NUMBER. Pages came through a web tool that summarizes. HEALTH: CDC winter page (Aug 25, 2026), CDC carbon monoxide page (Oct 26, 2026): 'more than 400 Americans die', 20 feet, never charcoal or camp stove indoors, never heat with a gas oven. PubMed: PMID 22897556 (doi 10.2105/AJPH.2012.300674; 1,888 cases, 75 deaths, 1991-2009; generators in 83% of deaths; charcoal grills a major source in winter storms), 21563718 (doi 10.1177/00333549111260S114; Kentucky 2009; 144 cases, 10 deaths, 8 tied to where the generator stood), 24745638 (doi 10.1016/j.amepre.2014.01.006; car exhaust most frequent after a big snowstorm), 25073563 (cold 63%, heat 31% of about 2,000 weather deaths a year, 2006-2010; summaries read, not full papers). Other counts of cold and heat deaths differ, so that line is 'moderate'. The CDC page we read says get medical help below 95°F. 'Warm water, not hot': CDC says 'warm-to-touch'. DECEMBER 2022: Native News Online, Dec 30, 2022 (Yahoo copy), FEMA 4688; the six deaths are what Rosebud officials reported by December 28, 2022, not a final count; no names. CAR: NWS page and the state's bReady page (old, 2016) agree on 10 minutes an hour, window, exhaust pipe. 511 and the map-app warning: Dakota News Now, Nov 20, 2026. 'A week or more' of supplies is OUR advice drawn from the 2022 storms; the state page gives no number of days. MEDICINE: CDC says throw out refrigerated medicine after a day without power unless the label says otherwise, and that a life-saving one may be used until a new supply comes (paraphrased; a pharmacist should read this step). OXYGEN: the FDA booklet only asks questions (backup, batteries, who to tell); it doesn't mention oxygen by name. PROPANE: crisis help rules from the state energy page (tank under 20% with a pay-on-delivery company). SHUTOFF: ARSD 20:10:20:10 and :11; six investor-owned power companies only. 'We found no rule for propane dealers' = not found in what we read. That a shed or covered porch isn't safe for a generator: PMID 26345640 (doi 10.1177/1524500413493426). The SD511 lines are not on the NWS page the step links to. NOT FOUND: a state phone list of warming centers; phones of tribal emergency offices other than Oglala's 605-867-5011 (from the tribe's own programs page). ready.gov's winter page would not open, so it isn't cited. SECOND READER (AI, 2026-12-28): Changed after reading the pages again. OGLALA ENERGY: the federal list's 605-545-8298 is replaced by 605-867-5169, which is on oglala.gov/programs AND in the tribe's 2026 LIHEAP plan (liheapch.ncat.org/docs/2026/tribal-plans/SD_OglalaSioux_2026.pdf). Rosebud's 605-747-2381 is the main building, for when the first number is off in summer (same federal list). Cheyenne River's number is also in its 2026 plan, Yankton's in its 2025 plan. SHUTOFF RULES :03, :10, :11 opened at sdlegislature.gov: they match. :08 and :11 were amended by 53 SDR 49, effective November 4, 2026, so docket RM26-001 is now LAW; the 30 days, once, stayed. :03 item 4 (the customer must be unwilling to make a reasonable payment agreement) is why the step says to offer a plan. GAS: :03 item 6 speaks of gas and electric from one utility, and the PUC lists three gas companies; that the winter rule covers a gas-only customer is our reading, ask the PUC. ALARM step: now links a CPSC page (December 12, 2025: 'Get outside immediately, then call 911'; clear snow from outside vents). 'Don't go back in until the fire crew says you can' and 'call 911 before it runs out' are plain safety lines of ours. MEDICINE has its own step with CDC's page (August 26, 2026). MAP APPS: the state road department's page names secondary and county roads, not tribal ones. The car rules match the Weather Service page. DSS crisis rules reworded to the page: 'delivery refusal with less than 20% in tank' and cash-on-delivery. The week of supplies is still our advice."
+}

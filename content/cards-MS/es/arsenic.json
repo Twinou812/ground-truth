@@ -1,0 +1,55 @@
+{
+  "where_it_comes_from": "El arsénico en el agua de pozo de Misisipi viene de forma natural de la tierra. El lugar que hay que vigilar es el acuífero poco profundo bajo el Delta, las tierras planas de cultivo junto al río Misisipi. Científicos del Servicio Geológico de EE. UU. hicieron un mapa de dónde es probable que el arsénico pase el límite. Encontraron que va junto con mucho hierro y con agua subterránea más vieja, muchas veces cerca de arroyos. En 2025 la agencia ambiental del estado analizó 60 pozos en 28 condados. El arsénico apareció en 26, y 2 pasaron el límite. Los dos eran pozos agrícolas. Ninguno de los 16 pozos de agua para tomar lo pasó. Esa misma agua del Delta muchas veces tiene mucho hierro y manganeso. El nivel medio de hierro ahí es de 5.4 mg/L, unas 18 veces la guía de sabor de la EPA.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años donde hay mucho arsénico, como la de algunos pozos poco profundos del Delta. Las personas embarazadas y los niños pequeños pueden ser más sensibles.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla hace que los metales queden más concentrados.",
+      "cost": "gratis",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Haga analizar el arsénico de su pozo. El Mississippi State Chemical Laboratory (laboratorio químico estatal) lo tenía a $10 en la última lista de precios que encontramos (2024). Llame primero al 662-325-3428 para confirmar el precio, cómo tomar la muestra y si aceptan muestras de casas. Puede mandar la muestra por correo. Si el laboratorio le manda una botella con un conservante, manéjela con cuidado, porque puede quemar la piel.",
+      "cost": "unos $10",
+      "source": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "step": "En el Delta, pida también las pruebas de hierro y manganeso, a $10 cada una en la lista. No cuente con la prueba de pozo del departamento de salud del estado ni con los talleres gratis para el arsénico. La prueba del estado solo busca bacterias.",
+      "cost": "unos $20 más",
+      "source": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 10 ppb (0.010 mg/L en algunos informes de laboratorio), use otra fuente, como agua embotellada, para tomar y cocinar hasta que pueda tratarla.",
+      "cost": "varía",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Antes de comprar un filtro, pregunte al laboratorio y al vendedor por las dos formas de arsénico. Una es más difícil de quitar, y un análisis normal no las distingue. El departamento de salud de Connecticut dice que la ósmosis inversa quita cerca de 95 a 98% de una forma, pero solo cerca de 60 a 65% de la otra si el agua no se trata antes. NSF solo tiene en su lista filtros certificados para la forma más fácil, hasta 50 ppb. Haga analizar el agua filtrada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://portal.ct.gov/dph/environmental-health/private-well-water-program/arsenic-in-private-well-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Chemical Laboratory (laboratorio químico estatal; 662-325-3428)",
+      "why": "Precio bajo en su lista para una prueba de arsénico. Le puede dar un número, pero no decirle si el agua es segura.",
+      "url": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "name": "Lista de laboratorios privados certificados por el estado (601-576-7582)",
+      "why": "Laboratorios de Misisipi certificados para analizar agua potable. Para minerales y metales, busque uno que diga 'chemistry' (química), como Micro-Methods en Ocean Springs (228-875-6420).",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing/water-supply-certification-labs"
+    },
+    {
+      "name": "Mississippi Well Owner Network (red de dueños de pozos; 662-325-1788)",
+      "why": "Programa del servicio de extensión de Mississippi State University para personas con pozo. Talleres gratis y ayuda con preguntas sobre su pozo.",
+      "url": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 4 de la EPA (404-562-9761)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de la Mississippi Band of Choctaw Indians (tribu choctaw de Misisipi).",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-MS/arsenic.json. Vea las reviewer_notes de ese archivo para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

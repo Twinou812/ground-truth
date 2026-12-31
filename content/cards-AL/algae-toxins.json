@@ -1,0 +1,159 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. Toxins can get into tap water when a water system draws from a lake or river with a bloom. Some Alabama systems use rivers and lakes. We looked for an Alabama state page, map or phone line about these blooms and couldn't find one. EPA's list of state pages shows only a beach testing program on the coast for Alabama. That doesn't mean Alabama's lakes have no blooms. It means we have no state list to show you, so your own eyes matter more here.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC warns about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "Alabama level for lakes or tap water",
+      "value": "none",
+      "unit": "",
+      "note": "We found no Alabama level for these toxins. That isn't proof there is none.",
+      "source": "https://www.epa.gov/cyanohabs/state-habs-resources"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: babies and preschool children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Advice for 10 days of drinking. EPA says people who are pregnant, on dialysis or have liver disease may also need care.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: babies and preschool children",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Does the water look like green paint, pea soup or foam, have scum on it, or smell bad? Stay out, and keep children, dogs and farm animals out. Dead fish on the shore are another warning. No sign doesn't mean no bloom, because we found no state program that checks Alabama's lakes for these toxins.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water company send a do-not-drink notice for algae toxins? Read who it covers. Those people, and pets, should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. Showers, baths and dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake, pond or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Adding chlorine can let more toxin out. Ask your county health department how to test. Afterward, flush the pipes and change the filters before you use the water.",
+      "cost": "cost of bottled water; test prices vary",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Fishing? CDC says not to fish in water that shows signs of a bloom. The toxins can be in fish and shellfish even when you can't see, smell or taste them, and cooking doesn't take them out. Pick another spot, and check the state's fish advice too (see the card on fish you catch).",
+      "cost": "free",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    },
+    {
+      "step": "Saw a bloom? Tell whoever runs the lake or park, and call the state's main line, 334-271-7700. Ask who takes the report. Did a person or animal get sick? Tell your county health department too. A photo and the exact place help.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Department of Environmental Management (ADEM), main line (334-271-7700)",
+      "why": "Report a bloom in a lake or river. We found no special line for this, so ask who takes it.",
+      "url": "https://adem.alabama.gov/contact-adem"
+    },
+    {
+      "name": "Your county health department",
+      "why": "If a person or animal got sick after touching the water.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was.",
+      "url": "https://www.epa.gov/ccr"
+    }
+  ],
+  "honest_limits": "We found no Alabama page, map, advice level or test results for these toxins, in lakes or in tap water. So this card has no local numbers, and it can't tell you if a lake has a bloom today. The app may not show a warning that a park or city puts up. A warning for a lake is about swimming and pets, not about tap water. For tap water, ask your water company if it draws from a lake or river, and if it tests.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || ALGAE. NO STATE PAGE: two searches by the source writer and one more today for ADEM or ADPH pages; EPA's page of state resources (copy of December 11, 2026) lists only the ADEM/ADPH coastal beach program for Alabama. ADEM 334-271-7700 is a general line; HUMAN CHECK: 'Who takes reports of algae in a lake?' STAY OUT, FISH, RINSE, REPORT: CDC prevention page, copy of December 24, 2026. 'Leave the fish' is ours: CDC says to follow local advisories, and we found none. Health, EPA advice levels and steps 2 to 5: checked Kentucky and Oregon text, not reopened. PHONES NOBODY HAS CALLED: also 1-800-222-1222 and 1-888-426-4435. Some Alabama systems use rivers and lakes: ADEM's PFAS page speaks of surface water sources. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: CDC's page itself says not to fish in water with signs of a bloom, so the step no longer says 'we say'."
+}

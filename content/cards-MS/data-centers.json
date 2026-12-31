@@ -1,0 +1,109 @@
+{
+  "where_it_comes_from": "Mississippi has become a busy place for data centers. A September 2026 news report counted seven campuses being built, worth over $55 billion. Amazon's site in Canton is running, and Amazon is building or preparing others in Ridgeland, Vicksburg and Clinton. In Southaven, xAI (now part of SpaceX) runs gas turbines that power its Colossus 2 data center, just across the line in Memphis. It was finishing two more data centers in Southaven in late 2026. Compass broke ground in Meridian in 2025. Announced but not built yet: AVAIO in Brandon, a campus in Jefferson Davis County, and CoreWeave in Ellisville. In July 2026 the city of Jackson put a pause on new data centers.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. Southaven is different: gas turbines there have been a main power source, not a backup. As many as 69 temporary ones were brought in without an air permit. The state environmental agency (MDEQ) said they didn't need one. In October 2026 a federal judge disagreed in an early ruling. MDEQ says that ruling doesn't bind it, and the case goes on. The mayor said 45 were left on November 30 and that 12 would be left by the end of December. We could not confirm that count. The state's schedule has the last ones stop by July 14, 2027. A state board approved 41 permanent ones in March 2026, about 1,200 megawatts in all, and kept that permit in November, 6 to 1, after groups appealed. No health study of people living near Mississippi data centers was found, for generators or for turbines.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/",
+        "https://mississippitoday.org/2026/11/02/federal-judge-southaven-data-center-gas-turbines-must-have-air-permits/",
+        "https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/",
+        "https://desotocountynews.com/desoto-county-news/southaven-xai-wall-64-foot",
+        "https://mississippitoday.org/2026/11/06/spacexai-southaven-data-center-fines-mdeq/"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: no public count of noise studies at Mississippi data centers was found. Some Southaven residents say in a federal lawsuit that near-constant turbine noise has harmed them. The court has not decided it. No health studies of data center noise were found.",
+      "sources": [
+        "PMID:29470452",
+        "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"
+      ]
+    },
+    {
+      "statement": "We don't know how much water Mississippi's data centers will use in all, or the effect on any one town's water supply, because most of the numbers are missing or are company estimates.",
+      "certainty": "unknown",
+      "who_studied": "No statewide count was found. News reports in June 2026 gave these numbers for Amazon's sites, in gallons a year: Canton, about 83 million of recycled wastewater, starting in 2027 (a partner company's estimate). Ridgeland, up to about 93 million. Vicksburg, 25 million requested. Clinton is to be cooled with air and use very little. These are plans, not measurements.",
+      "sources": [
+        "https://mississippitoday.org/2026/06/09/amazon-data-centers-mississippi/",
+        "https://mississippitoday.org/2026/09/16/data-centers-faq/"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In Mississippi, two estimates point in opposite directions. Entergy, the power company, says that by 2030 rates will be 16% lower than they would have been otherwise. A May 2026 report done for environmental groups says the projects have already added up to $10.60 a month to Entergy Mississippi home bills. A 2024 state law let Entergy's contract with Amazon go ahead without the Public Service Commission's approval, and the terms are secret, so outsiders can't fully check either claim. The commission can still review the costs later and refuse to put them on bills.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://mississippitoday.org/2026/06/09/amazon-data-centers-electric-bills/",
+        "https://mississippitoday.org/2026/09/16/data-centers-faq/",
+        "https://earthjustice.org/press/2026/new-report-data-centers-could-already-be-costing-utility-customers-11-mo-in-one-state"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Builders expect many construction jobs but far fewer lasting ones. The state gives up sales, income and franchise tax, and counties can cut property tax, while still expecting large new payments.",
+      "certainty": "contested",
+      "who_studied": "For CoreWeave's Ellisville plan (December 2026), news reports gave about 1,100 construction jobs at the peak and about 40 permanent ones. For Amazon, Madison County expects about $28 million in payments in 2027 and over $1 billion in the first 10 years, split among the county, schools, a city and a college. Companies with these local deals can pay as little as one-third of their usual property tax. Madison is the only county that has published its expected payments. These are plans and estimates, not results. No independent study of Mississippi's data center tax deals was found.",
+      "sources": [
+        "https://www.wlox.com/2026/12/22/61b-data-center-investment-could-benefit-jones-county-communities-officials-say/?outputType=amp",
+        "https://mississippitoday.org/2026/07/29/data-centers-incentives-mississippi/"
+      ]
+    }
+  ],
+  "limits": [],
+  "honest_limits": "Much about data centers in Mississippi is not public. Amazon's power contract with Entergy is confidential, even how long it lasts. Most companies have not said how much water they will use. Many facts here come from news reports, because we did not find one state list of data centers. Plans change fast, so check the date on this card. Company promises, power company forecasts and reports done for one side are not measurements. Some disputes in Southaven are still open. The state says building started there without needed stormwater permits, and the company says it is working with the state to settle that. The NAACP, a civil rights group, is also suing over the temporary turbines, which the state let run without an air permit. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Ground Truth takes no side for or against data centers.",
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your county supervisors, city council and school board. Their meetings must be open to the public. Special meetings can be called with as little as one hour's notice, so ask in writing to be emailed about them. The law doesn't promise you a turn to speak, so ask ahead of time how to comment.",
+      "cost": "free",
+      "source": "https://www.ethics.ms.gov/node/39"
+    },
+    {
+      "step": "Ask your county, city or water system in writing for records about a data center's water, land or tax deals. Any person can ask. They must answer within 7 working days, or explain in writing why they need up to 14. Some records are exempt. If you are refused, you can complain to the Mississippi Ethics Commission.",
+      "cost": "free to ask; copies and staff time may cost",
+      "source": "https://www.ethics.ms.gov/node/40"
+    },
+    {
+      "step": "Check the public notices of the Mississippi Department of Environmental Quality (MDEQ) for proposed air, water and well permits. You can sign up to get the permit notices by email.",
+      "cost": "free",
+      "source": "https://www.mdeq.ms.gov/permits/public-notices/"
+    },
+    {
+      "step": "If smoke, dust, muddy runoff or a spill bothers you, keep a log (date, time, what you saw) and call MDEQ's complaint hotline at 1-888-786-0661. After hours, leave a recorded message. For a spill that needs help now, call 1-800-222-6362, day or night. For noise, call your city or county.",
+      "cost": "free",
+      "source": "https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/"
+    },
+    {
+      "step": "Worried about your power bill? If your power comes from a city or a co-op, call them first. Otherwise call your public service commissioner's office. Northern district: 800-356-6428. Central: 800-356-6430. Southern: 800-356-6429. Ask what data center costs are in your rates and when the next review is.",
+      "cost": "free",
+      "source": "https://www.psc.ms.gov/node/220"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "MDEQ complaint hotline (1-888-786-0661)",
+      "why": "Report smoke, dust, runoff or spills. MDEQ also gives out air, water and well permits.",
+      "url": "https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/"
+    },
+    {
+      "name": "Mississippi Public Service Commission (800-356-6428 north, 800-356-6430 central, 800-356-6429 south)",
+      "why": "Reviews power company costs and rates, and takes complaints.",
+      "url": "https://www.psc.ms.gov/node/220"
+    },
+    {
+      "name": "Mississippi Ethics Commission",
+      "why": "Takes complaints when a public office won't share records or closes a meeting.",
+      "url": "https://www.ethics.ms.gov/node/40"
+    },
+    {
+      "name": "Your county supervisors, city council and school board",
+      "why": "Land, zoning and tax deals are decided here, in open meetings.",
+      "url": "https://www.ethics.ms.gov/node/39"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Mississippi overlay written 2026-12-25. Replaces where_it_comes_from, health (only who_studied text, plus statements 3 and 5, which held Texas numbers; every certainty label kept), limits (emptied: both Texas rows are Texas law), honest_limits, steps and contacts. Statements 1, 2 and 4 are word for word from the base. Sources: 1) Seven campuses under construction worth over $55 billion, and Jefferson Davis County (Eagle Rock Partners, Big Woods Technology Park, $6 billion, design stage, could start 2027, on-site gas power needing MDEQ approval, 200 permanent and 1,000+ construction jobs, says it will not ask for tax breaks): Mississippi Today, Sept 30, 2026, https://mississippitoday.org/2026/09/30/6b-data-center-planned-for-jefferson-davis-one-of-the-poorest-counties-in-the-country/ . The article does not name all seven. 2) Amazon: Canton 'five buildings operational'; Ridgeland early construction; Vicksburg and Clinton site prep or pre-construction; about $25 billion, 2,000 jobs; water figures (Canton about 83 million gallons a year of recycled wastewater, Veolia estimate, 'starting next year'; Ridgeland up to about 93 million; Vicksburg 25 million requested; Clinton air cooled); Amazon says it pays all the cost of new power for its new campuses and cools with water about 9% of the time: Mississippi Today, June 9, 2026, https://mississippitoday.org/2026/06/09/amazon-data-centers-mississippi/ . 3) Southaven: 41 permanent turbines approved March 2026; board kept the permit 6 to 1 after a Nov 9 to 10 hearing; challengers can still go to court; residents' noise class action pending; NAACP Clean Air Act case allowed to go on in October 2026; SpaceX absorbed xAI and MZX Tech in 2026; the plant powers Colossus 2 in Memphis: https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/ and https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/ (this one gives 2400 Stateline Road; neither gives megawatts). The news uses xAI, SpaceXAI and SpaceXSI for the same unit; the card says 'xAI (now part of SpaceX)'. Two more Southaven sites on Tulane Road expected online in November and December 2026, and an offer to buy more than 400 nearby homes and businesses: WSMV, Nov 5 to 6, 2026, https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/?outputType=amp . Not verified whether either opened. 4) Stormwater: MDEQ notices of violation Aug 10, 2026; company says it is cooperating and discussing one agreed order; no penalty announced; a federal judge found MDEQ misread the Clean Air Act over 69 temporary turbines, MDEQ says the ruling doesn't bind it, appeal possible: https://mississippitoday.org/2026/11/06/spacexai-southaven-data-center-fines-mdeq/ . Card gives both sides and no fine amount. A Nov 2026 chemical spill story was seen in search results, not read, and left off. 5) Compass, Meridian: ground broken, eight buildings over eight years, about 500 MW from Mississippi Power: https://www.datacenterdynamics.com/en/news/compass-datacenters-breaks-ground-on-10bn-campus-in-meridian-mississippi (Feb 4, 2025). No page read says whether any building is running in December 2026. An aging coal unit was kept running to help power it (FAQ in 9). 6) AVAIO, Brandon: planned for 2027: https://www.wlox.com/2026/11/18/brandon-residents-voice-concerns-about-6-billion-data-center-planned-2027/?outputType=amp . City fact sheet says about 4,000 gallons a day per building for bathrooms and irrigation, city water for phase 1, recycled later, backup generators under 50 hours a year outside blackouts: https://brandonms.org/wp-content/uploads/2026/07/Brandon-DC-FAQ-8.5x11revise.pdf . City claims, left off the card for length. 7) CoreWeave, Ellisville: announced Dec 21, 2026; 140 MW, over $6.1 billion, about 40 permanent and 1,100 peak construction jobs, closed-loop cooling; approvals still needed: https://www.wlox.com/2026/12/22/61b-data-center-investment-could-benefit-jones-county-communities-officials-say/?outputType=amp . 8) Jackson moratorium, July 2026, 'the first data center moratorium in the state'; the article also says SB 2001 (2024) treats deal terms as trade secrets outside the Public Records Act: https://mississippitoday.org/2026/10/13/data-centers-opposition-mississippi-politicians/ . How long the pause lasts was not read. 9) Bills: 2024 law (SB 2001), secret contract, after-the-fact cost review, Entergy's 16% forecast, and that the Synapse report was commissioned by environmental nonprofits: https://mississippitoday.org/2026/06/09/amazon-data-centers-electric-bills/ ; $10.60 a month (Synapse Energy Economics) and 'companies have not publicly disclosed most water footprints': https://mississippitoday.org/2026/09/16/data-centers-faq/ . CHECK: the two articles are read as describing the same Synapse report. New Entergy gas plants at Greenville, Ridgeland and Vicksburg are in the same article; left off for length. 10) Tax: standard break (2019 law): 10-year sales and use tax exemption plus income and franchise tax exemptions, now at $20 million invested and 20 jobs; SB 2001 gives Amazon a permanent sales tax exemption on equipment; fee-in-lieu as low as one-third; Madison County about $28 million in 2027 and over $1 billion in 10 years; only Madison has published its figures: https://mississippitoday.org/2026/07/29/data-centers-incentives-mississippi/ . 11) Open Meetings Act text: https://www.ethics.ms.gov/node/39 ; Public Records Act: any person; 7 working days, 14 at most with a written reason unless both sides agree; 1 working day if the office has no written procedures; actual cost fees: https://www.ethics.ms.gov/node/40 . 12) MDEQ notices and email sign-up: https://www.mdeq.ms.gov/permits/public-notices/ ; hotline 1-888-786-0661 and 1-800-222-6362 (State Warning Point): https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/ . 13) PSC numbers by district: https://www.psc.ms.gov/node/220 (that page names commissioners; we don't). Customers of city-owned systems may not be covered. Left off: Prado AI's off-grid campus (place not disclosed in the Dec 3 story, though Mississippi Today's FAQ names Chickasaw County) and proposals in Hattiesburg and Panola County. No state list of data centers, no state rule for reporting data center water use, and no peer-reviewed neighbor health study was found. RECHECK all statuses before publishing; they change weekly. || SECOND READER, 2026-12-26: MAIN FIX: the card called the temporary turbines 'earlier', as if they were gone. They were still there in late 2026. 69 temporary, retirement from Aug 18, 2026, last by July 14, 2027, and '1.2 (gigawatt)' for the permanent plant: https://mississippitoday.org/2026/07/31/southaven-xai-turbines-deadline/ . 45 on Nov 30, plan for 21 that week and 12 by the end of December, said by the Southaven mayor on Dec 1: https://desotocountynews.com/desoto-county-news/southaven-xai-wall-64-foot and https://www.memphisflyer.com/southaven-officials-announce-plans-to-reduce-spacexai-noise-complaints/ . A 64-foot noise wall is planned for the end of January 2027; no decibel readings were found. No December count was found: RECHECK. Ruling: U.S. District Court, a denied motion to dismiss, about Oct 30, 2026 (the story of Nov 2 says 'Friday'); the request to stop the turbines was still open. MDEQ 'not binding': the Nov 6 story. Bills: the report is by Synapse 'on behalf of' Environmental Advocates Mississippi and Earthjustice and says 'up to $10.60'; who paid isn't stated, so 'paid for' became 'done for'. Entergy's 16% is about 'rates', not home rates. Entergy also says data centers avoided a $4.87 a month increase in July 2026 (https://entergy.com/news/first-benefits-from-data-centers-appear-in-entergy-mississippi-customer-bills-eliminating-nearly-5-monthly-increase ); left off for length. City and co-op line in step 5 is our own advice, not from the page."
+}

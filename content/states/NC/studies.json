@@ -1,0 +1,510 @@
+{
+  "rows": [
+    {
+      "id": "genx-exposure-study-wilmington-2017-2018",
+      "state": "NC",
+      "who": "North Carolina State University",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Wilmington, New Hanover County",
+          "lat": 34.2092,
+          "lon": -77.8858,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "PFAS in the blood of people in Wilmington",
+        "when": "blood taken in 2017 and 2018",
+        "found": "The team tested the blood of 344 people who drank water from the Cape Fear River. GenX wasn't found in anyone's blood. Three other PFAS (forever chemicals) from the plant upriver were in more than 85 of every 100 people. In people tested again six months later, those three had fallen by 28 to 65 percent.",
+        "cant_tell": "The study doesn't say if anyone got sick, or what these PFAS do over many years. GenX leaves the blood fast, so not finding it doesn't mean no one drank it. If you lived here then, tell your doctor.",
+        "who": "North Carolina State University, with other universities",
+        "distance_note": "The people lived in the Wilmington area. Our point is the middle of the city."
+      },
+      "es": {
+        "title": "PFAS en la sangre de personas de Wilmington",
+        "when": "sangre tomada en 2017 y 2018",
+        "found": "El equipo analizó la sangre de 344 personas que tomaban agua del río Cape Fear. No se encontró GenX en la sangre de nadie. Tres otros PFAS (químicos eternos) de la planta río arriba estaban en más de 85 de cada 100 personas. En las personas analizadas otra vez seis meses después, esos tres habían bajado entre 28 y 65 por ciento.",
+        "cant_tell": "El estudio no dice si alguien se enfermó, ni qué hacen estos PFAS en muchos años. El GenX sale rápido de la sangre, así que no encontrarlo no quiere decir que nadie lo tomó. Si vivía aquí entonces, dígaselo a su médico.",
+        "who": "la Universidad Estatal de Carolina del Norte, con otras universidades",
+        "distance_note": "Las personas vivían en la zona de Wilmington. Nuestro punto es el centro de la ciudad."
+      },
+      "url": "https://doi.org/10.1289/EHP6837",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "pfas-wells-near-fayetteville-plant",
+      "state": "NC",
+      "who": "North Carolina State University",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Hope Mills, Cumberland County",
+          "lat": 34.9692,
+          "lon": -78.9599,
+          "radius_miles": 10
+        },
+        {
+          "name": "St. Pauls, Robeson County",
+          "lat": 34.8123,
+          "lon": -78.9815,
+          "radius_miles": 10
+        }
+      ],
+      "en": {
+        "title": "PFAS in home wells near the Fayetteville plant",
+        "when": "tested in 2019",
+        "found": "The team tested 84 home wells and 153 people who lived near the chemical plant. In 74 of every 100 wells, they found six or more of the plant's PFAS (forever chemicals). In the middle well, those added up to 842 parts per trillion.",
+        "cant_tell": "The wells were near the plant, so they don't stand for all wells here. The study doesn't say if anyone got sick. If you have a well near the plant, the company must pay to test it if it qualifies: 910-678-1101.",
+        "who": "North Carolina State University, with other universities",
+        "distance_note": "Our points are two towns near the plant, not the wells."
+      },
+      "es": {
+        "title": "PFAS en pozos de casa cerca de la planta de Fayetteville",
+        "when": "pruebas de 2019",
+        "found": "El equipo analizó 84 pozos de casa y a 153 personas que vivían cerca de la planta química. En 74 de cada 100 pozos encontró seis o más de los PFAS (químicos eternos) de la planta. En el pozo de en medio, sumaban 842 partes por billón.",
+        "cant_tell": "Los pozos estaban cerca de la planta, así que no representan a todos los pozos de aquí. El estudio no dice si alguien se enfermó. Si tiene un pozo cerca de la planta, la compañía debe pagar la prueba si califica: 910-678-1101.",
+        "who": "la Universidad Estatal de Carolina del Norte, con otras universidades",
+        "distance_note": "Nuestros puntos son dos pueblos cerca de la planta, no los pozos."
+      },
+      "url": "https://doi.org/10.1038/s41370-023-00626-x",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "hog-farm-neighbors-health-survey",
+      "state": "NC",
+      "who": "University of North Carolina",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Kenansville, Duplin County",
+          "lat": 34.9598,
+          "lon": -77.966,
+          "radius_miles": 12
+        },
+        {
+          "name": "Warsaw, Duplin County",
+          "lat": 34.9996,
+          "lon": -78.0927,
+          "radius_miles": 12
+        },
+        {
+          "name": "Clinton, Sampson County",
+          "lat": 35.0013,
+          "lon": -78.3319,
+          "radius_miles": 12
+        },
+        {
+          "name": "Beulaville, Duplin County",
+          "lat": 34.9228,
+          "lon": -77.7713,
+          "radius_miles": 12
+        },
+        {
+          "name": "Rose Hill, Duplin County",
+          "lat": 34.826,
+          "lon": -78.0259,
+          "radius_miles": 12
+        },
+        {
+          "name": "Magnolia, Duplin County",
+          "lat": 34.8962,
+          "lon": -78.0533,
+          "radius_miles": 12
+        },
+        {
+          "name": "Wallace, Duplin County",
+          "lat": 34.7383,
+          "lon": -77.9904,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "How neighbors of a large hog farm felt",
+        "when": "published in 2000",
+        "found": "The team asked people in 155 eastern North Carolina homes about their health. Some lived near a farm with about 6,000 hogs, some near cattle farms, and some near no farm of that kind. People near the hog farm told of more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+        "cant_tell": "It's what people said, and no one was examined. It's one small, older study, and a link isn't proof of a cause. The places are not named, so this may not be your area. Trouble breathing? Call your doctor.",
+        "who": "the University of North Carolina at Chapel Hill",
+        "distance_note": "The study didn't name the places. Our points are towns in the two counties with the most hog farms."
+      },
+      "es": {
+        "title": "Cómo se sentían los vecinos de una granja grande de cerdos",
+        "when": "publicado en 2000",
+        "found": "El equipo preguntó por su salud a personas de 155 casas del este de Carolina del Norte. Unas vivían cerca de una granja de unos 6,000 cerdos, otras cerca de granjas de ganado y otras lejos de granjas de ese tipo. Las personas cerca de la granja de cerdos contaron más dolores de cabeza, nariz que escurre, dolor de garganta, tos, diarrea y ardor de ojos.",
+        "cant_tell": "Es lo que dijo la gente, y no se examinó a nadie. Es un estudio pequeño y viejo, y una relación no prueba una causa. No se nombran los lugares, así que puede no ser su zona. ¿Le cuesta respirar? Llame a su médico.",
+        "who": "la Universidad de Carolina del Norte en Chapel Hill",
+        "distance_note": "El estudio no nombró los lugares. Nuestros puntos son pueblos de los dos condados con más granjas de cerdos."
+      },
+      "url": "https://doi.org/10.1289/ehp.00108233",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "hog-odor-blood-pressure",
+      "state": "NC",
+      "who": "University of North Carolina",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Kenansville, Duplin County",
+          "lat": 34.9598,
+          "lon": -77.966,
+          "radius_miles": 12
+        },
+        {
+          "name": "Warsaw, Duplin County",
+          "lat": 34.9996,
+          "lon": -78.0927,
+          "radius_miles": 12
+        },
+        {
+          "name": "Clinton, Sampson County",
+          "lat": 35.0013,
+          "lon": -78.3319,
+          "radius_miles": 12
+        },
+        {
+          "name": "Beulaville, Duplin County",
+          "lat": 34.9228,
+          "lon": -77.7713,
+          "radius_miles": 12
+        },
+        {
+          "name": "Rose Hill, Duplin County",
+          "lat": 34.826,
+          "lon": -78.0259,
+          "radius_miles": 12
+        },
+        {
+          "name": "Magnolia, Duplin County",
+          "lat": 34.8962,
+          "lon": -78.0533,
+          "radius_miles": 12
+        },
+        {
+          "name": "Wallace, Duplin County",
+          "lat": 34.7383,
+          "lon": -77.9904,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "Hog farm smell and blood pressure",
+        "when": "published in 2013",
+        "found": "The team followed 101 adults who lived near hog farms in eastern North Carolina. For about two weeks they sat outside twice a day, rated the smell, and took their own blood pressure. When the smell or the gas hydrogen sulfide was stronger, blood pressure went up a little.",
+        "cant_tell": "The rises were small and short. The study can't say if they lead to heart disease. If you have high blood pressure, take your medicine as told, and stay indoors when the smell is strong.",
+        "who": "the University of North Carolina at Chapel Hill",
+        "distance_note": "The people lived near hog farms in the east of the state. Our points are main towns, not the exact places studied."
+      },
+      "es": {
+        "title": "El olor de las granjas de cerdos y la presión",
+        "when": "publicado en 2013",
+        "found": "El equipo siguió a 101 adultos que vivían cerca de granjas de cerdos en el este de Carolina del Norte. Por unas dos semanas se sentaron afuera dos veces al día, calificaron el olor y se midieron la presión. Cuando el olor o el gas sulfuro de hidrógeno era más fuerte, la presión subía un poco.",
+        "cant_tell": "Las subidas fueron pequeñas y cortas. El estudio no puede decir si llevan a enfermedades del corazón. Si tiene la presión alta, tome su medicina como le indicaron, y quédese adentro cuando el olor sea fuerte.",
+        "who": "la Universidad de Carolina del Norte en Chapel Hill",
+        "distance_note": "Las personas vivían cerca de granjas de cerdos en el este del estado. Nuestros puntos son los pueblos principales, no los lugares exactos del estudio."
+      },
+      "url": "https://doi.org/10.1289/ehp.1205109",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "hurricanes-hog-farms-stomach-illness",
+      "state": "NC",
+      "who": "Ohio State and the University of North Carolina",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Kenansville, Duplin County",
+          "lat": 34.9598,
+          "lon": -77.966,
+          "radius_miles": 12
+        },
+        {
+          "name": "Warsaw, Duplin County",
+          "lat": 34.9996,
+          "lon": -78.0927,
+          "radius_miles": 12
+        },
+        {
+          "name": "Clinton, Sampson County",
+          "lat": 35.0013,
+          "lon": -78.3319,
+          "radius_miles": 12
+        },
+        {
+          "name": "Beulaville, Duplin County",
+          "lat": 34.9228,
+          "lon": -77.7713,
+          "radius_miles": 12
+        },
+        {
+          "name": "Rose Hill, Duplin County",
+          "lat": 34.826,
+          "lon": -78.0259,
+          "radius_miles": 12
+        },
+        {
+          "name": "Magnolia, Duplin County",
+          "lat": 34.8962,
+          "lon": -78.0533,
+          "radius_miles": 12
+        },
+        {
+          "name": "Wallace, Duplin County",
+          "lat": 34.7383,
+          "lon": -77.9904,
+          "radius_miles": 12
+        },
+        {
+          "name": "Kinston, Lenoir County",
+          "lat": 35.2751,
+          "lon": -77.5934,
+          "radius_miles": 12
+        },
+        {
+          "name": "Goldsboro, Wayne County",
+          "lat": 35.3782,
+          "lon": -77.9719,
+          "radius_miles": 12
+        },
+        {
+          "name": "Lumberton, Robeson County",
+          "lat": 34.6306,
+          "lon": -79.0186,
+          "radius_miles": 12
+        },
+        {
+          "name": "Whiteville, Columbus County",
+          "lat": 34.3305,
+          "lon": -78.7014,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "Hurricanes, hog farms and stomach illness",
+        "when": "2016 to 2019",
+        "found": "The team looked at emergency room visits for stomach illness after two hurricanes. After Florence in 2018, visits went up about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Matthew in 2016, they changed little.",
+        "cant_tell": "The two storms gave different answers, and no one tested the water people drank. It can't say what made any one person sick. After a flood, use bottled water until your well is tested, and keep children out of flood water.",
+        "who": "Ohio State University and the University of North Carolina",
+        "distance_note": "The study covers ZIP codes across the state. Our points are towns where hog farms or floods are common."
+      },
+      "es": {
+        "title": "Huracanes, granjas de cerdos y enfermedades del estómago",
+        "when": "2016 a 2019",
+        "found": "El equipo revisó las visitas a emergencias por enfermedades del estómago después de dos huracanes. Después de Florence, en 2018, subieron cerca de 15 por ciento en los códigos postales con mucha lluvia y más de 10 granjas de cerdos. Después de Matthew, en 2016, casi no cambiaron.",
+        "cant_tell": "Las dos tormentas dieron respuestas distintas, y nadie analizó el agua que tomó la gente. No puede decir qué enfermó a una persona. Después de una inundación, use agua embotellada hasta que analicen su pozo, y no deje que los niños entren al agua.",
+        "who": "la Universidad Estatal de Ohio y la Universidad de Carolina del Norte",
+        "distance_note": "El estudio cubre códigos postales de todo el estado. Nuestros puntos son pueblos donde son comunes las granjas de cerdos o las inundaciones."
+      },
+      "url": "https://doi.org/10.1088/2752-5309/ad9ecf",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "stokes-county-wells-metals",
+      "state": "NC",
+      "who": "University of North Carolina and Duke",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Walnut Cove, Stokes County",
+          "lat": 36.2935,
+          "lon": -80.1409,
+          "radius_miles": 12
+        },
+        {
+          "name": "Danbury, Stokes County",
+          "lat": 36.411,
+          "lon": -80.2117,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "Arsenic, lead and coal ash: home wells in Stokes County",
+        "when": "published in 2019",
+        "found": "The team tested well water in 39 homes in Stokes County. Four were over the limit for arsenic in public water, and two were over the level for lead. Boron, a sign of coal ash, was low, so the team thought ash was an unlikely source. One kind of filter pitcher took out about 99 percent of both.",
+        "cant_tell": "It's a small group of homes, tested once. A low boron result doesn't rule out ash everywhere. Rock here can hold arsenic too. If you use a well, test it for arsenic and lead.",
+        "who": "the University of North Carolina and Duke University, with people who live there",
+        "distance_note": "Our points are two towns in the county, not the homes tested."
+      },
+      "es": {
+        "title": "Arsénico, plomo y ceniza de carbón: pozos de casa en el condado de Stokes",
+        "when": "publicado en 2019",
+        "found": "El equipo analizó el agua de pozo de 39 casas del condado de Stokes. Cuatro pasaban el límite de arsénico del agua pública, y dos el nivel de plomo. El boro, una señal de la ceniza de carbón, era bajo, así que el equipo pensó que era poco probable que viniera de la ceniza. Un tipo de jarra con filtro quitó cerca del 99 por ciento de los dos.",
+        "cant_tell": "Son pocas casas, analizadas una vez. Un resultado bajo de boro no descarta la ceniza en todos lados. La roca de aquí también puede tener arsénico. Si usa un pozo, analice el arsénico y el plomo.",
+        "who": "la Universidad de Carolina del Norte y la Universidad Duke, con personas que viven ahí",
+        "distance_note": "Nuestros puntos son dos pueblos del condado, no las casas analizadas."
+      },
+      "url": "https://doi.org/10.1016/j.envres.2019.108618",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "arsenic-private-wells-north-carolina",
+      "state": "NC",
+      "who": "University of North Carolina",
+      "who_kind": "university",
+      "places": [
+        {
+          "name": "Asheville, Buncombe County",
+          "lat": 35.571,
+          "lon": -82.5527,
+          "radius_miles": 12
+        },
+        {
+          "name": "Boone, Watauga County",
+          "lat": 36.2138,
+          "lon": -81.6652,
+          "radius_miles": 12
+        },
+        {
+          "name": "Raleigh, Wake County",
+          "lat": 35.8315,
+          "lon": -78.6396,
+          "radius_miles": 12
+        },
+        {
+          "name": "Durham, Durham County",
+          "lat": 35.9779,
+          "lon": -78.8981,
+          "radius_miles": 12
+        },
+        {
+          "name": "Charlotte, Mecklenburg County",
+          "lat": 35.209,
+          "lon": -80.831,
+          "radius_miles": 12
+        },
+        {
+          "name": "Greensboro, Guilford County",
+          "lat": 36.0949,
+          "lon": -79.8236,
+          "radius_miles": 12
+        },
+        {
+          "name": "Winston-Salem, Forsyth County",
+          "lat": 36.1029,
+          "lon": -80.2608,
+          "radius_miles": 12
+        },
+        {
+          "name": "Hickory, Catawba County",
+          "lat": 35.7388,
+          "lon": -81.3196,
+          "radius_miles": 12
+        },
+        {
+          "name": "Fayetteville, Cumberland County",
+          "lat": 35.0816,
+          "lon": -78.9732,
+          "radius_miles": 12
+        },
+        {
+          "name": "Wilmington, New Hanover County",
+          "lat": 34.2092,
+          "lon": -77.8858,
+          "radius_miles": 12
+        },
+        {
+          "name": "Greenville, Pitt County",
+          "lat": 35.5925,
+          "lon": -77.3727,
+          "radius_miles": 12
+        },
+        {
+          "name": "Rocky Mount, Nash County",
+          "lat": 35.9685,
+          "lon": -77.8083,
+          "radius_miles": 12
+        },
+        {
+          "name": "Salisbury, Rowan County",
+          "lat": 35.6651,
+          "lon": -80.4919,
+          "radius_miles": 12
+        },
+        {
+          "name": "Gastonia, Gaston County",
+          "lat": 35.2509,
+          "lon": -81.1843,
+          "radius_miles": 12
+        },
+        {
+          "name": "Burlington, Alamance County",
+          "lat": 36.0761,
+          "lon": -79.4683,
+          "radius_miles": 12
+        },
+        {
+          "name": "Hendersonville, Henderson County",
+          "lat": 35.3243,
+          "lon": -82.4563,
+          "radius_miles": 12
+        },
+        {
+          "name": "Sanford, Lee County",
+          "lat": 35.4938,
+          "lon": -79.1765,
+          "radius_miles": 12
+        },
+        {
+          "name": "Jacksonville, Onslow County",
+          "lat": 34.7298,
+          "lon": -77.394,
+          "radius_miles": 12
+        },
+        {
+          "name": "Goldsboro, Wayne County",
+          "lat": 35.3782,
+          "lon": -77.9719,
+          "radius_miles": 12
+        },
+        {
+          "name": "Lumberton, Robeson County",
+          "lat": 34.6306,
+          "lon": -79.0186,
+          "radius_miles": 12
+        },
+        {
+          "name": "New Bern, Craven County",
+          "lat": 35.0927,
+          "lon": -77.0718,
+          "radius_miles": 12
+        },
+        {
+          "name": "Elizabeth City, Pasquotank County",
+          "lat": 36.2942,
+          "lon": -76.2381,
+          "radius_miles": 12
+        },
+        {
+          "name": "Monroe, Union County",
+          "lat": 35.0033,
+          "lon": -80.5589,
+          "radius_miles": 12
+        },
+        {
+          "name": "Wadesboro, Anson County",
+          "lat": 34.9638,
+          "lon": -80.0747,
+          "radius_miles": 12
+        }
+      ],
+      "en": {
+        "title": "Arsenic in North Carolina's home wells",
+        "when": "eleven years of tests, published in 2011",
+        "found": "The team mapped about 63,000 tests of home wells from the state's files. Arsenic showed up in 7,712 of them, and 1,436 were over the limit for public water, about 2 in every 100. High results clustered in the slate belt, a band of rock across the Piedmont. The team named Stanly and Union counties as places to test more.",
+        "cant_tell": "The tests are old, and wells weren't picked evenly. Two wells side by side can differ, so this can't tell you about yours. Only a lab test can. Boiling makes arsenic stronger.",
+        "who": "the University of North Carolina at Chapel Hill, with the state health department",
+        "distance_note": "The study covers the whole state. Our points are main towns, not the exact places studied."
+      },
+      "es": {
+        "title": "Arsénico en los pozos de casa de Carolina del Norte",
+        "when": "once años de pruebas, publicado en 2011",
+        "found": "El equipo puso en un mapa unas 63,000 pruebas de pozos de casa de los archivos del estado. Había arsénico en 7,712, y 1,436 pasaban el límite del agua pública, unas 2 de cada 100. Los resultados altos se juntaban en el slate belt, una franja de roca que cruza el Piedmont. El equipo señaló los condados de Stanly y Union como lugares donde hacer más pruebas.",
+        "cant_tell": "Las pruebas son viejas, y los pozos no se escogieron de forma pareja. Dos pozos vecinos pueden ser distintos, así que esto no puede decirle cómo está el suyo. Solo una prueba de laboratorio puede. Hervir el agua hace más fuerte el arsénico.",
+        "who": "la Universidad de Carolina del Norte en Chapel Hill, con el departamento de salud del estado",
+        "distance_note": "El estudio cubre todo el estado. Nuestros puntos son los pueblos principales, no los lugares exactos del estudio."
+      },
+      "url": "https://doi.org/10.1016/j.envint.2011.08.005",
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,1517 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      70,
+      89
+    ]
+  ],
+  "water_lookup": "https://waterviewer.nj.gov/",
+  "water_office": {
+    "phone": "6092925550",
+    "en": "the state's drinking water office",
+    "es": "a la oficina estatal de agua potable"
+  },
+  "links": {
+    "boil": "https://www.nj.gov/dep/watersupply/pdf/water-advisory-factsheet.pdf",
+    "radon": "https://dep.nj.gov/rpp/radon/",
+    "pfas": "https://dep.nj.gov/pfas/public-water-customers/"
+  },
+  "fish_list": {
+    "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+    "read": "2026-12-29"
+  },
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. Many New Jersey ZIP codes have more than one, and a small one, like a mobile home park or an apartment complex, can sit inside a big one's area. No bill and no system? You may be on a well.",
+      "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. Muchos códigos postales de Nueva Jersey tienen más de uno, y uno pequeño, como el de un parque de casas móviles o unos apartamentos, puede estar dentro de la zona de uno grande. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Search the state's list of water systems",
+        "es": "Buscar en la lista de sistemas de agua del estado (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07432",
+        "07450",
+        "07452",
+        "07481"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Ridgewood Water, in Bergen County",
+        "es": "Consejo sobre el agua para Ridgewood Water, en el condado de Bergen"
+      },
+      "en": "Is your water from Ridgewood Water? On the state's site, PFOA was 15.6 to 29.3 parts per trillion in treated water at 11 places in October 2026. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Ridgewood Water? En la página del estado, el PFOA estaba entre 15.6 y 29.3 partes por billón en el agua tratada de 11 lugares en octubre de 2026. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Ridgewood Water: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Call 201-670-5521, or the state: 609-292-5550.",
+        "es": "Si su agua viene de Ridgewood Water: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Llame al 201-670-5521, o al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ0251001"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0251001"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's. It serves four towns, and not every place it treats water has the same level.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey. Sirve a cuatro pueblos, y no todos los lugares donde trata el agua tienen el mismo nivel.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "08092"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Oaks Mobile Home Park, in Ocean County",
+        "es": "Consejo sobre el agua para Oaks Mobile Home Park, en el condado de Ocean"
+      },
+      "en": "Is your water from Oaks Mobile Home Park? On the state's site, treated water there had PFOA at 28.4 and PFOS at 50 parts per trillion on November 5, 2026. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Oaks Mobile Home Park? En la página del estado, el agua tratada de ahí tenía PFOA en 28.4 y PFOS en 50 partes por billón el 5 de noviembre de 2026. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Oaks Mobile Home Park: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Oaks Mobile Home Park: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1508001"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1508001"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "08016",
+        "08505",
+        "08518",
+        "08554"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Florence Township Water Department, in Burlington County",
+        "es": "Consejo sobre el agua para Florence Township Water Department, en el condado de Burlington"
+      },
+      "en": "Is your water from Florence Township Water Department? On the state's site, PFOA in treated water was 12 parts per trillion on September 3, 2026, and 20 on December 2. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Florence Township Water Department? En la página del estado, el PFOA del agua tratada estaba en 12 partes por billón el 3 de septiembre de 2026, y en 20 el 2 de diciembre. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Florence Township Water Department: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Call 609-499-2525, or the state: 609-292-5550.",
+        "es": "Si su agua viene de Florence Township Water Department: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Llame al 609-499-2525, o al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ0315001"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0315001"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07826"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Branchville Water Department, in Sussex County",
+        "es": "Consejo sobre el agua para Branchville Water Department, en el condado de Sussex"
+      },
+      "en": "Is your water from Branchville Water Department? On the state's site, tests of treated water in October 2026 swung from 3.5 to 21 parts per trillion for PFOA, and from 9.7 to 28 for PFOS. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Branchville Water Department? En la página del estado, las pruebas del agua tratada de octubre de 2026 iban de 3.5 a 21 partes por billón para el PFOA, y de 9.7 a 28 para el PFOS. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Branchville Water Department: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Call 973-948-5515, or the state: 609-292-5550.",
+        "es": "Si su agua viene de Branchville Water Department: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Llame al 973-948-5515, o al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1903001"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1903001"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07480"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Wonder Lake Properties, in Passaic County",
+        "es": "Consejo sobre el agua para Wonder Lake Properties, en el condado de Passaic"
+      },
+      "en": "Is your water from Wonder Lake Properties? On the state's site, PFOA in treated water was 13 parts per trillion on July 13, 2026, and 23 on October 2. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Wonder Lake Properties? En la página del estado, el PFOA del agua tratada estaba en 13 partes por billón el 13 de julio de 2026, y en 23 el 2 de octubre. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Wonder Lake Properties: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Wonder Lake Properties: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1615017"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1615017"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07039"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Livingston Township Division of Water, in Essex County",
+        "es": "Consejo sobre el agua para Livingston Township Division of Water, en el condado de Essex"
+      },
+      "en": "Is your water from Livingston Township Division of Water? On the state's site, treated water at one of its places had PFOA at 14.4 to 15.8 parts per trillion in three tests from October 22 to November 19, 2026. New Jersey's limits are 14 for PFOA and 13 for PFOS, two forever chemicals (PFAS). The state's site still lists the violation as unresolved. Ask if your home's water is filtered now. Until you know, the careful choice is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Livingston Township Division of Water? En la página del estado, el agua tratada de uno de sus lugares tenía PFOA entre 14.4 y 15.8 partes por billón en tres pruebas del 22 de octubre al 19 de noviembre de 2026. Los límites de Nueva Jersey son 14 para el PFOA y 13 para el PFOS, dos químicos eternos (PFAS). La página del estado todavía muestra la infracción sin resolver. Pregunte si ya filtran el agua de su casa. Hasta saberlo, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no quita los PFAS.",
+      "action": {
+        "en": "If your water is from Livingston Township Division of Water: to drink, cook and mix baby formula, the careful choice is bottled water, or a filter certified to reduce PFAS, until you know the water is filtered. The state's newest tests show forever chemicals (PFAS) over its limit. Boiling doesn't help. Call 973-992-5000, or the state: 609-292-5550.",
+        "es": "Si su agua viene de Livingston Township Division of Water: para tomar, cocinar y preparar la fórmula del bebé, lo más prudente es agua embotellada, o un filtro certificado para reducir PFAS, hasta saber que filtran el agua. Las pruebas más nuevas del estado muestran químicos eternos (PFAS) por encima de su límite. Hervir el agua no los quita. Llame al 973-992-5000, o al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ0710001"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0710001"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's own files don't list this violation, because the limit is New Jersey's. Its other treated water tests since July were 8.3 or less.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los archivos de la EPA no muestran esta infracción, porque el límite es de Nueva Jersey. Sus otras pruebas de agua tratada desde julio dieron 8.3 o menos.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "08318"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Village I, in Salem County",
+        "es": "Consejo sobre el agua para Village I, en el condado de Salem"
+      },
+      "en": "Is your water from Village I in Pittsgrove? On the state's site, water tested on November 10, 2026 had radium at 6.5 picocuries per liter and gross alpha radiation at 25. The limits are 5 and 15. The state still lists the violations as unresolved. Use bottled water to drink, cook and mix baby formula until you see a new test under both limits. Boiling doesn't take radium out. The risk builds over years.",
+      "es": "¿Su agua viene de Village I, en Pittsgrove? En la página del estado, el agua analizada el 10 de noviembre de 2026 tenía radio en 6.5 picocuries por litro y radiación alfa total en 25. Los límites son 5 y 15. El estado todavía muestra las infracciones sin resolver. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva por debajo de los dos límites. Hervir el agua no quita el radio. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Village I in Pittsgrove: use bottled water to drink, cook and mix baby formula until you see a new test under the limits for radium and gross alpha radiation. The November 2026 test was over both. Boiling doesn't take radium out. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Village I, en Pittsgrove: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva por debajo de los límites de radio y radiación alfa total. La de noviembre de 2026 pasaba los dos. Hervir el agua no quita el radio. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1710006"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1710006"
+      ],
+      "en": "What to do about radium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended.",
+      "es": "Lea qué hacer con el radio en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07803",
+        "07836",
+        "07847",
+        "07852",
+        "07876"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Roxbury Township Water Department - Skyview, in Morris County",
+        "es": "Consejo sobre el agua para Roxbury Township Water Department - Skyview, en el condado de Morris"
+      },
+      "en": "Is your water from Roxbury Township Water Department - Skyview? In its newest lead test on the state's site, for July through December 2026, 1 in 10 taps had 34.3 parts per billion (ppb) or more, and 14 of 53 taps were over 15. The action level is 15. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de Roxbury Township Water Department - Skyview? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 34.3 partes por mil millones (ppb) o más, y 14 de 53 llaves pasaban de 15. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from Roxbury Township Water Department - Skyview: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Call 973-448-2018, or the state: 609-292-5550.",
+        "es": "Si su agua viene de Roxbury Township Water Department - Skyview: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Llame al 973-448-2018, o al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1436004"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1436004"
+      ],
+      "en": "What to do about lead is in the box above. The lead number from EPA's file, 4.9, is older than the state's.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El número de plomo del archivo de la EPA, 4.9, es más viejo que el del estado.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "08055"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Medford Leas, in Burlington County",
+        "es": "Consejo sobre el agua para Medford Leas, en el condado de Burlington"
+      },
+      "en": "Is your water from Medford Leas? In its newest lead test on the state's site, for 2026, 1 in 10 taps had 31.5 parts per billion (ppb) or more, and 3 of 5 taps were over 15. The action level is 15. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de Medford Leas? En su prueba de plomo más nueva en la página del estado, de 2026, 1 de cada 10 llaves tenía 31.5 partes por mil millones (ppb) o más, y 3 de 5 llaves pasaban de 15. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from Medford Leas: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Medford Leas: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ0320002"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0320002"
+      ],
+      "en": "What to do about lead is in the box above. The lead number from EPA's file, 2.7, is older than the state's.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El número de plomo del archivo de la EPA, 2.7, es más viejo que el del estado.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "07438",
+        "07460"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Lake Stockholm, in Sussex County",
+        "es": "Consejo sobre el agua para Lake Stockholm, en el condado de Sussex"
+      },
+      "en": "Is your water from Lake Stockholm? In its newest lead test on the state's site, for July through December 2026, 1 in 10 taps had 15.9 parts per billion (ppb) or more, and 2 of 10 taps were over 15. The action level is 15. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de Lake Stockholm? En su prueba de plomo más nueva en la página del estado, de julio a diciembre de 2026, 1 de cada 10 llaves tenía 15.9 partes por mil millones (ppb) o más, y 2 de 10 llaves pasaban de 15. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from Lake Stockholm: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Lake Stockholm: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ1911002"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1911002"
+      ],
+      "en": "What to do about lead is in the box above. The lead number from EPA's file, 2.9, is older than the state's.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El número de plomo del archivo de la EPA, 2.9, es más viejo que el del estado.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "08234"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Norms Dale Mobile Home Park, in Atlantic County",
+        "es": "Consejo sobre el agua para Norms Dale Mobile Home Park, en el condado de Atlantic"
+      },
+      "en": "Is your water from Norms Dale Mobile Home Park? In its newest lead test on the state's site, for 2026, the result was 15.1 parts per billion (ppb). It means about 1 in 10 taps may have that much or more. The action level is 15. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use bottled water, or a filter certified for lead, to drink, cook and mix baby formula. Use only cold water. Boiling doesn't take lead out.",
+      "es": "¿Su agua viene de Norms Dale Mobile Home Park? En su prueba de plomo más nueva en la página del estado, de 2026, el resultado fue 15.1 partes por mil millones (ppb). Quiere decir que cerca de 1 de cada 10 llaves puede tener eso o más. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría. Hervir el agua no quita el plomo.",
+      "action": {
+        "en": "If your water is from Norms Dale Mobile Home Park: use bottled water, or a filter certified for lead, to drink, cook and mix baby formula until your own tap is tested. The newest test on the state's site was over the action level for lead. Use only cold water. Boiling doesn't take lead out. Ask the people who run it, or call the state: 609-292-5550.",
+        "es": "Si su agua viene de Norms Dale Mobile Home Park: use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. La prueba más nueva en la página del estado pasó el nivel de acción del plomo. Use solo agua fría. Hervir el agua no quita el plomo. Pregunte a quienes lo manejan, o llame al estado: 609-292-5550.",
+        "priority": -1,
+        "systems": [
+          "NJ0108004"
+        ]
+      },
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0108004"
+      ],
+      "en": "What to do about lead is in the box above. EPA's file has the same number for 2026, 15.1. The 2.4 in EPA's file is from 2025.",
+      "es": "Lea qué hacer con el plomo en el recuadro de arriba. El archivo de la EPA tiene el mismo número para 2026: 15.1. El 2.4 del archivo de la EPA es de 2025.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1411001"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "On the state's site, treated water had PFOA, a forever chemical, at 17.3 and 16.8 parts per trillion on December 8, 2026. New Jersey's limit is 14. That is one test, and the limit is a yearly average, so the state lists no violation. Ask for the average and the next test. Until then, bottled water is the careful choice for baby formula, and if you are pregnant or nursing.",
+      "es": "En la página del estado, el agua tratada tenía PFOA, un químico eterno, en 17.3 y 16.8 partes por billón el 8 de diciembre de 2026. El límite de Nueva Jersey es 14. Es una sola prueba, y el límite es un promedio de un año, así que el estado no muestra una infracción. Pida el promedio y la próxima prueba. Mientras tanto, el agua embotellada es lo más prudente para la fórmula del bebé, y si está embarazada o amamanta.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1216001"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "On the state's site, treated water had PFOA, a forever chemical, at 15 parts per trillion on November 23, 2026. New Jersey's limit is 14. That is one test, and the limit is a yearly average, so the state lists no violation. Ask for the average and the next test. Until then, bottled water is the careful choice for baby formula, and if you are pregnant or nursing.",
+      "es": "En la página del estado, el agua tratada tenía PFOA, un químico eterno, en 15 partes por billón el 23 de noviembre de 2026. El límite de Nueva Jersey es 14. Es una sola prueba, y el límite es un promedio de un año, así que el estado no muestra una infracción. Pida el promedio y la próxima prueba. Mientras tanto, el agua embotellada es lo más prudente para la fórmula del bebé, y si está embarazada o amamanta.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1427010"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "On the state's site, treated water had PFOA at 14.4 and PFOS at 15.4 parts per trillion on September 23, 2026. They are forever chemicals. New Jersey's limits are 14 and 13. That is one test, and the limit is a yearly average, so the state lists no violation. Ask for the average and the next test. Until then, bottled water is the careful choice for baby formula, and if you are pregnant or nursing.",
+      "es": "En la página del estado, el agua tratada tenía PFOA en 14.4 y PFOS en 15.4 partes por billón el 23 de septiembre de 2026. Son químicos eternos. Los límites de Nueva Jersey son 14 y 13. Es una sola prueba, y el límite es un promedio de un año, así que el estado no muestra una infracción. Pida el promedio y la próxima prueba. Mientras tanto, el agua embotellada es lo más prudente para la fórmula del bebé, y si está embarazada o amamanta.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ2112001"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "On the state's site, treated water had PFOS, a forever chemical, at 13.1 parts per trillion on October 7, 2026. New Jersey's limit is 13. That is one test, and the limit is a yearly average, so the state lists no violation. Ask for the average and the next test. Until then, bottled water is the careful choice for baby formula, and if you are pregnant or nursing.",
+      "es": "En la página del estado, el agua tratada tenía PFOS, un químico eterno, en 13.1 partes por billón el 7 de octubre de 2026. El límite de Nueva Jersey es 13. Es una sola prueba, y el límite es un promedio de un año, así que el estado no muestra una infracción. Pida el promedio y la próxima prueba. Mientras tanto, el agua embotellada es lo más prudente para la fórmula del bebé, y si está embarazada o amamanta.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0720001"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "In EPA's tests, PFOA, a forever chemical, was 44.5 parts per trillion in treated water at the Fairview Avenue plant on December 8, 2025. New Jersey's limit is 14. Water Verona buys was far lower, about 5. On December 29, 2026, the state's site showed no open PFAS violation here. Ask the town if that well is in use, and if it is filtered now: 973-857-4805.",
+      "es": "En las pruebas de la EPA, el PFOA, un químico eterno, estaba en 44.5 partes por billón en el agua tratada de la planta de Fairview Avenue el 8 de diciembre de 2025. El límite de Nueva Jersey es 14. El agua que Verona compra estaba mucho más baja, cerca de 5. El 29 de diciembre de 2026, la página del estado no mostraba una infracción abierta por PFAS aquí. Pregunte al pueblo si ese pozo se usa, y si ya lo filtran: 973-857-4805.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0242001"
+      ],
+      "en": "In EPA's tests in the summer of 2023, PFOA and PFOS, two forever chemicals, were 21 to 23 parts per trillion at two of its plants. New Jersey's limits are 14 and 13. The state's site now marks its PFAS violation as fixed, and a test in November 2026 found PFOA at 5.5. Ask for the newest result: 201-337-8104.",
+      "es": "En las pruebas de la EPA del verano de 2023, el PFOA y el PFOS, dos químicos eternos, estaban entre 21 y 23 partes por billón en dos de sus plantas. Los límites de Nueva Jersey son 14 y 13. La página del estado ya marca su infracción por PFAS como resuelta, y una prueba de noviembre de 2026 encontró PFOA en 5.5. Pida el resultado más nuevo: 201-337-8104.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0332002"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFOA, a forever chemical, as unresolved, through December 2026. The newest treated water test it shows was lower, 6.8 parts per trillion on September 10. The limit is 14. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFOA, un químico eterno, hasta diciembre de 2026. La prueba más nueva del agua tratada que muestra fue más baja, 6.8 partes por billón el 10 de septiembre. El límite es 14. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0233005"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFOA, a forever chemical, as unresolved, through June 2026. The newest test it shows was 13 parts per trillion on August 5, just under the limit of 14. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFOA, un químico eterno, hasta junio de 2026. La prueba más nueva que muestra fue de 13 partes por billón el 5 de agosto, apenas debajo del límite de 14. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0706001"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFOA, a forever chemical, as unresolved, for July through September 2026. We saw no treated water test over the limit of 14 parts per trillion there since July. Ask if it is fixed: 973-226-3400.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFOA, un químico eterno, de julio a septiembre de 2026. Ahí no vimos ninguna prueba de agua tratada por encima del límite de 14 partes por billón desde julio. Pregunte si ya está resuelto: 973-226-3400.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1106002"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFOS, a forever chemical, as unresolved, through December 2025. The newest test it shows was 10.9 parts per trillion on November 18, 2026. The limit is 13. Ask if it is fixed: 609-532-1572.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFOS, un químico eterno, hasta diciembre de 2025. La prueba más nueva que muestra fue de 10.9 partes por billón el 18 de noviembre de 2026. El límite es 13. Pregunte si ya está resuelto: 609-532-1572.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0247001"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFOS, a forever chemical, as unresolved, from early 2024. The newest tests it shows are under the limits: PFOA was 12.3 parts per trillion at most in November 2026, and the limit is 14. Ask if it is fixed: 201-919-2597.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFOS, un químico eterno, de principios de 2024. Las pruebas más nuevas que muestra están debajo de los límites: el PFOA llegó a 12.3 partes por billón en noviembre de 2026, y el límite es 14. Pregunte si ya está resuelto: 201-919-2597.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0820001"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFNA, a forever chemical, as unresolved, through September 2025. The newest test we saw there was 7.1 parts per trillion on October 15, 2026. The limit is 13. Ask if it is fixed: 856-845-4004.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFNA, un químico eterno, hasta septiembre de 2025. La prueba más nueva que vimos ahí fue de 7.1 partes por billón el 15 de octubre de 2026. El límite es 13. Pregunte si ya está resuelto: 856-845-4004.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0821001"
+      ],
+      "en": "The state's site still lists a violation of its limit for PFNA, a forever chemical, as unresolved, for early 2026. It shows no test that found PFNA from July through December 2026. The limit is 13 parts per trillion. Ask if it is fixed: 856-456-7785.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de PFNA, un químico eterno, de principios de 2026. No muestra ninguna prueba que encontrara PFNA de julio a diciembre de 2026. El límite es 13 partes por billón. Pregunte si ya está resuelto: 856-456-7785.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1710304"
+      ],
+      "en": "The state's site still lists a violation of its limit for radium as unresolved, through June 2026. EPA marks it as archived, which only closes the paperwork. The newest radium test it shows was 4.3 picocuries per liter on November 23, 2026, under the limit of 5. Nitrate was 9.48 that day, close to its limit of 10. Babies under 6 months are most at risk from nitrate. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de radio, hasta junio de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. La prueba de radio más nueva que muestra fue de 4.3 picocuries por litro el 23 de noviembre de 2026, debajo del límite de 5. El nitrato estaba en 9.48 ese día, cerca de su límite de 10. Los bebés menores de 6 meses son los que más riesgo corren con el nitrato. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "radium"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0607001"
+      ],
+      "en": "The state's site still lists a violation of its limit for gross alpha radiation as unresolved, for April through June 2026. EPA marks it as archived, which only closes the paperwork. It was 27.9 picocuries per liter in April and 5.24 on October 13. The limit is 15. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de radiación alfa total, de abril a junio de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. Estaba en 27.9 picocuries por litro en abril y en 5.24 el 13 de octubre. El límite es 15. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1101002"
+      ],
+      "en": "The state's site still lists a violation of its limit for gross alpha radiation as unresolved, for April through June 2024. EPA marks it as archived, which only closes the paperwork. The limit is 15 picocuries per liter. Ask if it is fixed: 609-443-6000.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de radiación alfa total, de abril a junio de 2024. La EPA la marca como archivada, lo que solo cierra el trámite. El límite es 15 picocuries por litro. Pregunte si ya está resuelto: 609-443-6000.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1922015"
+      ],
+      "en": "The state's site still lists a violation of its limit for nitrate as unresolved, for April through June 2026. EPA marks it as archived, which only closes the paperwork. It was 11.28 parts per million on June 24, and 0.45 on November 12. The limit is 10. Mixing baby formula? Ask for the newest number first. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de nitrato, de abril a junio de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. Estaba en 11.28 partes por millón el 24 de junio, y en 0.45 el 12 de noviembre. El límite es 10. ¿Prepara fórmula de bebé? Pregunte primero el número más nuevo. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "nitrate"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1111001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, for October through December 2024. EPA marks it as archived, which only closes the paperwork. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 609-433-4749.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, de octubre a diciembre de 2024. La EPA la marca como archivada, lo que solo cierra el trámite. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 609-433-4749.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1212001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, through June 2026. EPA marks it as archived, which only closes the paperwork. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask the people who run it if it is fixed.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, hasta junio de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte a quienes lo manejan si ya está resuelto.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1214001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, for April through June 2026. EPA marks it as archived, which only closes the paperwork. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 908-331-5681.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, de abril a junio de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 908-331-5681.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1416001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, through September 2026. EPA marks it as archived, which only closes the paperwork. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 973-897-1659.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, hasta septiembre de 2026. La EPA la marca como archivada, lo que solo cierra el trámite. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 973-897-1659.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1433001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, for October through December 2026. It isn't in EPA's file yet. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 973-835-6077.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, de octubre a diciembre de 2026. Todavía no está en el archivo de la EPA. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 973-835-6077.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1616001"
+      ],
+      "en": "The state's site still lists a violation of its limit for TTHM, a group of chemicals left by disinfection, as unresolved, for July through September 2026. It isn't in EPA's file yet. The limit is a yearly average of 80 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 551-427-7375.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de TTHM, un grupo de químicos que deja la desinfección, de julio a septiembre de 2026. Todavía no está en el archivo de la EPA. El límite es un promedio anual de 80 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 551-427-7375.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1808001"
+      ],
+      "en": "The state's site still lists a violation of its limit for HAA5, a group of chemicals left by disinfection, as unresolved, for July through December 2026. It isn't in EPA's file yet. The limit is a yearly average of 60 parts per billion, and the risk builds over many years. The card on disinfection byproducts says what helps at home. Ask if it is fixed: 732-249-7800.",
+      "es": "La página del estado todavía muestra sin resolver una infracción de su límite de HAA5, un grupo de químicos que deja la desinfección, de julio a diciembre de 2026. Todavía no está en el archivo de la EPA. El límite es un promedio anual de 60 partes por mil millones, y el riesgo crece con muchos años. La tarjeta de los subproductos de la desinfección dice qué ayuda en casa. Pregunte si ya está resuelto: 732-249-7800.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1009001"
+      ],
+      "en": "On the state's site, treated water had arsenic at 6.01 parts per billion on October 19, 2026. New Jersey's limit is 5, half the federal 10, and it goes by a yearly average. Ask for the average: 973-583-3193.",
+      "es": "En la página del estado, el agua tratada tenía arsénico en 6.01 partes por mil millones el 19 de octubre de 2026. El límite de Nueva Jersey es 5, la mitad del federal de 10, y se mide con un promedio de un año. Pida el promedio: 973-583-3193.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1007002"
+      ],
+      "en": "On the state's site, treated water had arsenic at 5.1 parts per billion on December 16, 2026. New Jersey's limit is 5, half the federal 10, and it goes by a yearly average. Ask the people who run it for the average.",
+      "es": "En la página del estado, el agua tratada tenía arsénico en 5.1 partes por mil millones el 16 de diciembre de 2026. El límite de Nueva Jersey es 5, la mitad del federal de 10, y se mide con un promedio de un año. Pida el promedio a quienes lo manejan.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0248001"
+      ],
+      "en": "On the state's site, treated water at one place had arsenic at 5.36 and 5.16 parts per billion on October 28, 2026, and 4.5 on November 18. New Jersey's limit is 5, half the federal 10, and it goes by a yearly average. Ask for the average: 201-825-3400.",
+      "es": "En la página del estado, el agua tratada de un lugar tenía arsénico en 5.36 y 5.16 partes por mil millones el 28 de octubre de 2026, y en 4.5 el 18 de noviembre. El límite de Nueva Jersey es 5, la mitad del federal de 10, y se mide con un promedio de un año. Pida el promedio: 201-825-3400.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ2116002"
+      ],
+      "en": "The lead number above, 220, is from January to June 2026, when 1 of 5 taps was over the action level. The state's site has a newer one, for July to December 2026: 1.5. One low test can't clear every tap. Lead comes from pipes, so ask for a test of your own, and use only cold water to drink and cook.",
+      "es": "El número de plomo de arriba, 220, es de enero a junio de 2026, cuando 1 de 5 llaves pasó el nivel de acción. La página del estado tiene uno más nuevo, de julio a diciembre de 2026: 1.5. Una prueba baja no asegura todas las llaves. El plomo viene de los tubos, así que pida que analicen la suya, y use solo agua fría para tomar y cocinar.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0605001"
+      ],
+      "en": "The lead number above, 17.8, is from January to June 2026. The state's site has a newer one, for July to December 2026: 0. One low test can't clear every tap. Lead comes from pipes, so ask for a test of your own, and use only cold water to drink and cook.",
+      "es": "El número de plomo de arriba, 17.8, es de enero a junio de 2026. La página del estado tiene uno más nuevo, de julio a diciembre de 2026: 0. Una prueba baja no asegura todas las llaves. El plomo viene de los tubos, así que pida que analicen la suya, y use solo agua fría para tomar y cocinar.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ1904006"
+      ],
+      "en": "The lead number above, 16.6, is from 2024. The state's site has a newer one, for July to December 2026: 1.5. One low test can't clear every tap. Lead comes from pipes, so ask for a test of your own, and use only cold water to drink and cook.",
+      "es": "El número de plomo de arriba, 16.6, es de 2024. La página del estado tiene uno más nuevo, de julio a diciembre de 2026: 1.5. Una prueba baja no asegura todas las llaves. El plomo viene de los tubos, así que pida que analicen la suya, y use solo agua fría para tomar y cocinar.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NJ0813001"
+      ],
+      "en": "From January to June 2026, 1 in 10 taps tested here had 2.198 mg/L of copper or more. The action level is 1.3. The state's site shows only one test since then. Too much copper can upset your stomach. Run the cold tap until it feels colder before you drink, and ask what is being done: 856-468-5228.",
+      "es": "De enero a junio de 2026, 1 de cada 10 llaves analizadas aquí tuvo 2.198 mg/L de cobre o más. El nivel de acción es 1.3. La página del estado muestra solo una prueba desde entonces. Demasiado cobre puede caerle mal al estómago. Deje correr el agua fría hasta que salga más fría antes de tomar, y pregunte qué están haciendo: 856-468-5228.",
+      "url": "https://waterviewer.nj.gov/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "en": "New Jersey's own limits for PFAS (forever chemicals) are 14 parts per trillion for PFOA and 13 each for PFOS and PFNA. The federal limit for PFOA and PFOS will be 4, but systems don't have to meet it yet. EPA's list of violations leaves out New Jersey's PFAS limits. We read those by hand on the state's site on December 29, 2026.",
+      "es": "Los límites propios de Nueva Jersey para los PFAS (químicos eternos) son 14 partes por billón para el PFOA y 13 para el PFOS y para el PFNA. El límite federal para el PFOA y el PFOS será 4, pero los sistemas todavía no tienen que cumplirlo. La lista de infracciones de la EPA no incluye los límites de Nueva Jersey para los PFAS. Esas las leímos a mano en la página del estado el 29 de diciembre de 2026.",
+      "url": "https://www.nj.gov/health/ceohs/documents/pfas_drinking%20water.pdf",
+      "link": {
+        "en": "Read the state's PFAS sheet",
+        "es": "Leer la hoja del estado sobre los PFAS"
+      }
+    },
+    {
+      "section": "well",
+      "en": "The state has seen arsenic most in wells of the Piedmont, the band that runs from Bergen County to Hunterdon County: about 17 of every 100 were over its limit of 5. In the south, in sandy ground, watch for radium and mercury too. You can't see, taste or smell any of them. Ask the lab for each by name.",
+      "es": "El estado ha visto arsénico sobre todo en pozos del Piedmont, la franja que va del condado de Bergen al de Hunterdon: unos 17 de cada 100 pasaban su límite de 5. En el sur, en tierra arenosa, cuídese también del radio y el mercurio. Ninguno se ve, sabe ni huele. Pida cada uno al laboratorio por su nombre.",
+      "url": "https://dep.nj.gov/privatewells/arsenic/",
+      "link": {
+        "en": "Read the state's arsenic page",
+        "es": "Leer la página del estado sobre el arsénico"
+      }
+    },
+    {
+      "section": "well",
+      "en": "Renting a home with its own well? State law says the owner must test it every five years and give you a copy of the results. Ask for it in writing. Buying? The well must be tested, and buyer and seller both see the results before closing. The law doesn't make anyone fix the water.",
+      "es": "¿Renta una casa con pozo propio? La ley del estado dice que el dueño debe analizarlo cada cinco años y darle una copia de los resultados. Pídala por escrito. ¿Va a comprar? El pozo se tiene que analizar, y el comprador y el vendedor ven los resultados antes del cierre. La ley no obliga a nadie a arreglar el agua.",
+      "url": "https://dep.nj.gov/privatewells/pwta/",
+      "link": {
+        "en": "Read about the well testing law",
+        "es": "Leer sobre la ley de pruebas de pozos"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "08360",
+        "08361"
+      ],
+      "en": "A very large data center, about 2.6 million square feet, is going up in Vineland, and neighbors complained of a hum, NJ101.5 reported in August 2026. Ask the city's planning board when the next meeting is, and write down the dates and times of any noise.",
+      "es": "En Vineland se construye un centro de datos muy grande, de unos 2.6 millones de pies cuadrados, y los vecinos se quejaron de un zumbido, informó NJ101.5 en agosto de 2026. Pregunte a la junta de planificación de la ciudad cuándo es la próxima reunión, y anote las fechas y horas de cualquier ruido.",
+      "url": "https://nj1015.com/data-center-bans-sweep-new-jersey/",
+      "link": {
+        "en": "Read the news story",
+        "es": "Leer la noticia"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat, power or water? From November 15 to March 15, the state's Winter Termination Program protects many people from a shutoff, like those on LIHEAP, USF, SSI or TANF. Tell the company right away that you want it. If it won't listen, call the Board of Public Utilities: 800-624-0241. For help with the bill, dial 2-1-1.",
+      "es": "¿Está atrasado con la calefacción, la luz o el agua? Del 15 de noviembre al 15 de marzo, el programa estatal Winter Termination Program protege de los cortes a muchas personas, como las que reciben LIHEAP, USF, SSI o TANF. Dígale enseguida a la compañía que lo quiere. Si no le hacen caso, llame a la Board of Public Utilities: 800-624-0241. Para ayuda con el recibo, marque 2-1-1.",
+      "url": "https://www.nj.gov/bpu/newsroom/2026/approved/20261127.html",
+      "link": {
+        "en": "Read the state's winter rules",
+        "es": "Leer las reglas de invierno del estado"
+      }
+    },
+    {
+      "section": "air",
+      "en": "Every county in New Jersey is on EPA's list of places over the 2015 limit for ozone (smog), with the grade \"Serious\", as of November 30, 2026. Ozone is worst on hot, sunny afternoons. On those days, exercise early, and keep children with asthma inside after lunch. Check AirNow first.",
+      "es": "Todos los condados de Nueva Jersey están en la lista de la EPA de lugares que pasan el límite de 2015 para el ozono (smog), con el grado \"Serious\" (serio), al 30 de noviembre de 2026. El ozono es peor en las tardes calurosas y de sol. Esos días, haga ejercicio temprano, y tenga adentro después del mediodía a los niños con asma. Mire antes AirNow.",
+      "url": "https://www3.epa.gov/airquality/greenbook/anayo_nj.html",
+      "link": {
+        "en": "See EPA's list",
+        "es": "Ver la lista de la EPA"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Burlington",
+        "Camden",
+        "Gloucester",
+        "Salem"
+      ],
+      "en": "EPA wrote in September 2026 that it expects to put this county in a Philadelphia area that may not meet the 9.0 limit for fine particles (soot), because of air monitors in the area. It was not final when we checked in December 2026. It is about a whole region, so your own street can be better or worse.",
+      "es": "La EPA escribió en septiembre de 2026 que espera poner este condado en una zona de Filadelfia que quizás no cumple el límite de 9.0 para las partículas finas (hollín), por monitores de aire de la zona. No era definitivo cuando revisamos en diciembre de 2026. Es sobre toda una región, así que su calle puede estar mejor o peor.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/region-2_nj_120-day-letter_pm25-2024.pdf",
+      "link": {
+        "en": "Read EPA's letter",
+        "es": "Leer la carta de la EPA"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "Since March 20, 2024, state law says sellers and landlords must tell you in writing what they know about flooding at the home, and whether it is in a flood zone. Read it before you sign, and keep a copy. They can only tell you what they know, so check the address on the flood map yourself.",
+      "es": "Desde el 20 de marzo de 2024, la ley del estado dice que quienes venden o rentan deben decirle por escrito lo que saben de inundaciones en la casa, y si está en una zona de inundación. Léalo antes de firmar, y guarde una copia. Solo pueden decir lo que saben, así que busque usted la dirección en el mapa de inundaciones.",
+      "url": "https://dep.nj.gov/flooddisclosure/",
+      "link": {
+        "en": "Read about the flood law",
+        "es": "Leer sobre la ley de inundaciones"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "07011",
+        "07014",
+        "07026",
+        "07029",
+        "07031",
+        "07032",
+        "07055",
+        "07057",
+        "07070",
+        "07071",
+        "07073",
+        "07102",
+        "07104",
+        "07105",
+        "07109",
+        "07110"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish or shellfish",
+              "es": "ningún pescado ni marisco"
+            },
+            "from": {
+              "en": "the lower Passaic River",
+              "es": "de la parte baja del río Passaic"
+            },
+            "zips": [
+              "07011",
+              "07014",
+              "07026",
+              "07029",
+              "07031",
+              "07032",
+              "07055",
+              "07057",
+              "07070",
+              "07071",
+              "07073",
+              "07102",
+              "07104",
+              "07105",
+              "07109",
+              "07110"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish or crab in the lower Passaic River? From Garfield down to Newark Bay, and in the streams the tide reaches there, the state says no one should eat any fish or shellfish. It also says not to catch blue crabs there. Dioxin and PCBs, old factory chemicals, still sit in the mud. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca o atrapa cangrejos en la parte baja del río Passaic? De Garfield a Newark Bay, y en los arroyos de ahí donde llega la marea, el estado dice que nadie coma ningún pescado ni marisco. También dice que no se atrapen ahí cangrejos azules. En el lodo siguen la dioxina y los PCB, químicos viejos de fábricas. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "07002",
+        "07008",
+        "07032",
+        "07036",
+        "07047",
+        "07064",
+        "07070",
+        "07071",
+        "07072",
+        "07073",
+        "07077",
+        "07094",
+        "07105",
+        "07114",
+        "07201",
+        "07202",
+        "07206",
+        "07304",
+        "07305",
+        "07306",
+        "07601",
+        "07603",
+        "07606",
+        "07643",
+        "07646",
+        "07649",
+        "07657",
+        "07660",
+        "07661",
+        "07666",
+        "08861"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "blue crab or gizzard shad",
+              "es": "cangrejo azul ni gizzard shad"
+            },
+            "from": {
+              "en": "the Newark Bay area",
+              "es": "de la zona de Newark Bay"
+            },
+            "zips": [
+              "07002",
+              "07008",
+              "07032",
+              "07036",
+              "07047",
+              "07064",
+              "07070",
+              "07071",
+              "07072",
+              "07073",
+              "07077",
+              "07094",
+              "07105",
+              "07114",
+              "07201",
+              "07202",
+              "07206",
+              "07304",
+              "07305",
+              "07306",
+              "07601",
+              "07603",
+              "07606",
+              "07643",
+              "07646",
+              "07649",
+              "07657",
+              "07660",
+              "07661",
+              "07666",
+              "08861"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish or crab in Newark Bay, the lower Hackensack River, the Arthur Kill or the Kill Van Kull? The state says no one should eat blue crab or gizzard shad from them, and not to catch the crabs at all. It is about dioxin and PCBs, old factory chemicals. Cooking doesn't take them out. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca o atrapa cangrejos en Newark Bay, la parte baja del río Hackensack, Arthur Kill o Kill Van Kull? El estado dice que nadie coma cangrejo azul ni gizzard shad de ahí, y que no se atrapen los cangrejos. Es por la dioxina y los PCB, químicos viejos de fábricas. Cocinarlos no los quita. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "07010",
+        "07020",
+        "07024",
+        "07030",
+        "07047",
+        "07086",
+        "07087",
+        "07093",
+        "07302",
+        "07305",
+        "07310",
+        "07311",
+        "07620",
+        "07632",
+        "07670"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "white catfish or gizzard shad",
+              "es": "white catfish ni gizzard shad"
+            },
+            "from": {
+              "en": "the Hudson River below Alpine",
+              "es": "del río Hudson más abajo de Alpine"
+            },
+            "zips": [
+              "07010",
+              "07020",
+              "07024",
+              "07030",
+              "07047",
+              "07086",
+              "07087",
+              "07093",
+              "07302",
+              "07305",
+              "07310",
+              "07311",
+              "07620",
+              "07632",
+              "07670"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in the Hudson River? From Alpine down to Bayonne, the state says no one should eat white catfish or gizzard shad from it, because of PCBs, old factory chemicals. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en el río Hudson? De Alpine a Bayonne, el estado dice que nadie coma white catfish ni gizzard shad de ahí, por los PCB, químicos viejos de fábricas. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "07716",
+        "07718",
+        "07730",
+        "07732",
+        "07734",
+        "07735",
+        "07737",
+        "07748",
+        "07758",
+        "08816",
+        "08817",
+        "08832",
+        "08837",
+        "08861",
+        "08872",
+        "08879",
+        "08901",
+        "08904"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "gizzard shad",
+              "es": "gizzard shad"
+            },
+            "from": {
+              "en": "Raritan Bay and the Raritan River below Route 1",
+              "es": "de Raritan Bay y del río Raritan más abajo de la Route 1"
+            },
+            "zips": [
+              "07716",
+              "07718",
+              "07730",
+              "07732",
+              "07734",
+              "07735",
+              "07737",
+              "07748",
+              "07758",
+              "08816",
+              "08817",
+              "08832",
+              "08837",
+              "08861",
+              "08872",
+              "08879",
+              "08901",
+              "08904"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in Raritan Bay, or in the Raritan River below Route 1? The state says no one should eat gizzard shad from them, because of PCBs, old factory chemicals. Other fish there have limits too. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Raritan Bay, o en el río Raritan más abajo de la Route 1? El estado dice que nadie coma gizzard shad de ahí, por los PCB, químicos viejos de fábricas. Otros peces de ahí también tienen límites. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "07080",
+        "08805",
+        "08812",
+        "08817",
+        "08820",
+        "08846",
+        "08854"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Bound Brook",
+              "es": "de Bound Brook"
+            },
+            "zips": [
+              "07080",
+              "08805",
+              "08812",
+              "08817",
+              "08820",
+              "08846",
+              "08854"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in Bound Brook, New Market Pond or Spring Lake in South Plainfield? The state says no one should eat any fish from Bound Brook, Spring Lake included, because of PCBs, old factory chemicals. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Bound Brook, New Market Pond o Spring Lake, en South Plainfield? El estado dice que nadie coma ningún pescado de Bound Brook, incluido Spring Lake, por los PCB, químicos viejos de fábricas. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "08201",
+        "08205",
+        "08234"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "largemouth bass, pickerel or yellow perch",
+              "es": "lobina, pickerel ni yellow perch"
+            },
+            "from": {
+              "en": "the Atlantic City Reservoir",
+              "es": "del Atlantic City Reservoir"
+            },
+            "zips": [
+              "08201",
+              "08205",
+              "08234"
+            ]
+          }
+        ]
+      },
+      "en": "The state says no one should eat largemouth bass, chain pickerel or yellow perch from the Atlantic City Reservoir. Fishing isn't allowed there either. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "El estado dice que nadie coma lobina, chain pickerel ni yellow perch del Atlantic City Reservoir. Ahí tampoco se permite pescar. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "08050"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "chain pickerel",
+              "es": "chain pickerel"
+            },
+            "from": {
+              "en": "Lake Manahawkin",
+              "es": "de Lake Manahawkin"
+            },
+            "zips": [
+              "08050"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in Lake Manahawkin? The state says no one should eat chain pickerel from it. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Lake Manahawkin? El estado dice que nadie coma chain pickerel de ahí. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "08057"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "common carp",
+              "es": "carpa"
+            },
+            "from": {
+              "en": "Strawbridge Lake",
+              "es": "de Strawbridge Lake"
+            },
+            "zips": [
+              "08057"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in Strawbridge Lake in Moorestown? The state says no one should eat common carp from it. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Strawbridge Lake, en Moorestown? El estado dice que nadie coma carpa de ahí. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "08312",
+        "08322"
+      ],
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "chain pickerel",
+              "es": "chain pickerel"
+            },
+            "from": {
+              "en": "Wilson Lake",
+              "es": "de Wilson Lake"
+            },
+            "zips": [
+              "08312",
+              "08322"
+            ]
+          }
+        ]
+      },
+      "en": "Do you fish in Wilson Lake in Gloucester County? The state says no one should eat chain pickerel from it. This is in the state's 2026 guide. We read it on December 29, 2026.",
+      "es": "¿Pesca en Wilson Lake, en el condado de Gloucester? El estado dice que nadie coma chain pickerel de ahí. Está en la guía del estado de 2026. La leímos el 29 de diciembre de 2026.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "For fresh water anywhere in New Jersey, the state's usual limit for bass and pickerel is one meal a week. For infants, children, and people who are pregnant, nursing or could have a baby, it is one a month, and no carp. The Pinelands and many lakes have stricter limits, so look up yours.",
+      "es": "Para el agua dulce de toda Nueva Jersey, el límite usual del estado para la lobina y el pickerel es una comida a la semana. Para bebés, niños y personas embarazadas, que amamantan o que pueden tener un bebé, es una al mes, y nada de carpa. Los Pinelands y muchos lagos tienen límites más estrictos, así que busque el suyo.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "From the ocean and the bays, the state says no striped bass, bluefish or American eel for infants, children, and people who are pregnant, nursing or could have a baby. For everyone, it says to leave the green part inside a lobster. PCBs, old factory chemicals, build up in these.",
+      "es": "Del mar y las bahías, el estado dice que los bebés, los niños y las personas embarazadas, que amamantan o que pueden tener un bebé no coman striped bass, bluefish ni anguila americana. Para todos, dice que no se coman la parte verde de adentro de la langosta. Ahí se juntan los PCB, químicos viejos de fábricas.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "On December 29, 2026, we read the state's 2026 guide, which has about 930 lines of limits for single waters. We show here only the waters where it tells everyone to eat none of some fish. Hundreds more have limits, many of them stricter for children and pregnancy. If your water isn't named here, that doesn't mean it has no advice. Ask: 609-940-4080.",
+      "es": "El 29 de diciembre de 2026 leímos la guía del estado de 2026, que tiene unas 930 líneas de límites para aguas concretas. Aquí mostramos solo las aguas de las que dice que nadie coma ciertos peces. Cientos más tienen límites, muchos más estrictos para niños y embarazo. Si su agua no aparece aquí, no quiere decir que no tenga consejo. Pregunte: 609-940-4080.",
+      "url": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf",
+      "link": {
+        "en": "Read the state's fish guide",
+        "es": "Leer la guía del estado sobre el pescado"
+      }
+    }
+  ]
+}

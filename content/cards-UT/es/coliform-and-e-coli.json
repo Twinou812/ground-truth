@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota, un tubo dañado o un mal sello. Muchos pueblos pequeños de Utah usan manantiales, y ahí también pueden entrar. El agua del pueblo se analiza y muchas veces se trata, pero pueden entrar gérmenes cuando se rompe una tubería o baja la presión. En los registros de la EPA de los últimos cinco años, 17 sistemas de Utah tuvieron una infracción por E. coli, y hoy ninguna está abierta. La más nueva fue en Glendale, en noviembre de 2025. Quince tuvieron una infracción por coliformes, y tres siguen abiertas: Kingston, North Valley Ranches y Monument Valley Mission.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Utah.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Los CDC dicen que se analicen las bacterias de un pozo cada año. Una muestra con coliformes quiere decir que pueden estar entrando gérmenes. Use agua embotellada hasta que una prueba nueva salga bien.",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "Ni la EPA ni el estado regulan los pozos privados. En Utah al dueño le toca hacer la prueba.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Pregunte de qué tipo es, porque el paso equivocado puede hacerle daño. Llame a su sistema de agua: el número está en su recibo. ¿No contestan? Llame a la división estatal de agua potable: 801-536-4200. No encontramos una lista estatal de avisos, y esta aplicación no puede mostrar los de hoy.",
+      "cost": "gratis",
+      "source": "https://deq.utah.gov/ddw/faq-boil-water-order"
+    },
+    {
+      "step": "¿Aviso de 'hervir el agua'? El estado dice que la mantenga hirviendo a borbotones al menos cinco minutos. Úsela para tomar, cocinar, hacer hielo, lavarse los dientes y lavar la comida, aunque tenga filtro. Para un bebé, lo mejor es la fórmula lista para tomar. Si no tiene, mézclela con agua embotellada, o hervida si no hay otra. A los niños pequeños báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://deq.utah.gov/ddw/faq-boil-water-order"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato, el arsénico y el uranio, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si usa un pozo, analice las bacterias cada año. Hágalo otra vez después de una inundación, un arreglo, o un cambio de sabor u olor. La página de Utah State University tiene una lista de laboratorios certificados. Use el frasco del laboratorio, no lo enjuague, y pregunte qué tan rápido debe llegar.",
+      "cost": "varía; pregunte al laboratorio",
+      "source": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua 5 minutos, como dice el estado. No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato, el arsénico y el uranio están bajos. Hervir hace más fuertes los tres.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa agrietada o un sistema séptico cercano. Pida a un perforador de pozos o a un contratista de bombas que desinfecte el pozo. Primero hay que cortar la electricidad, y nadie debe usar el agua hasta sacar todo el cloro, lejos del tanque séptico. Vuelva a analizar antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Si las partes eléctricas estuvieron bajo el agua, llame a un profesional. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan el combustible o los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "División de agua potable de Utah (801-536-4200)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://deq.utah.gov/division-drinking-water"
+    },
+    {
+      "name": "Lista de laboratorios de agua certificados, de Utah State University",
+      "why": "Elija un laboratorio para un pozo o una llave, y pregunte antes el precio.",
+      "url": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    },
+    {
+      "name": "Línea Wellcare (888-395-1033)",
+      "why": "Preguntas sobre un pozo de casa, y qué significa un resultado.",
+      "url": "https://www.watersystemscouncil.org/download/wellcare-hotline/"
+    },
+    {
+      "name": "Oficina de la EPA para Utah (1-800-227-8917)",
+      "why": "Revisa los sistemas de agua en tierras tribales. Llame primero a su sistema de agua.",
+      "url": "https://www.epa.gov/aboutepa/epa-region-8-mountains-and-plains"
+    }
+  ],
+  "honest_limits": "Los gérmenes de un pozo van y vienen, así que una prueba limpia no quiere decir que el pozo siga limpio. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba. No encontramos una lista pública de los avisos de hervir o de no tomar vigentes en todo Utah. Si esta aplicación no muestra un aviso, eso no quiere decir que no haya. Los CDC dicen que se hierva un minuto, o tres muy arriba en las montañas. Utah dice cinco, así que mostramos lo de Utah. La EPA marca una infracción terminada como resuelta. Eso no muestra si el agua mejoró.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Boil advice: the state's own FAQ, five minutes."
+}

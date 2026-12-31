@@ -1,0 +1,112 @@
+{
+  "where_it_comes_from": "Lead usually gets into water from pipes, faucets, solder and brass parts in the home, not from the river or aquifer. California water systems have reported 0 lead pipes between the street and the house, out of about 10 million lines. They still don't know what about 695,000 (7 percent) are made of, and about 12,500 are old galvanized steel pipes that must be replaced. That count stops at the building. It says nothing about pipes, solder or faucets inside, where most of the risk is. The state warns that faucets and fittings made before 2010 can hold more lead, and lead solder was allowed until 1986. Private wells can pick up lead from well parts and home plumbing.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA set it at zero because lead can harm health even at low levels.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "EPA action level (public water)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Action level, not a safe level. If more than 1 in 10 home samples in a water system are above it, the system must act. Drops to 10 ppb on November 1, 2027 under the Lead and Copper Rule Improvements, unless a pending court case changes that. California is working on its own version of that rule, planned for the same date.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "California health goal",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "Not a legal limit. It is the level the state's scientists set to protect health. A legal limit can be higher.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "California level for child care centers",
+      "value": "5.5",
+      "unit": "ppb",
+      "note": "Over this, a licensed center must stop using that tap and bring in safe water. It is stricter than the 15 ppb used for water systems. It covers centers in buildings from before 2010, not child care in someone's home.",
+      "source": "https://ab2370assistance.owp.csus.edu/apis/teamResource/download-static-files/team_resources/Fact%20Sheet%20for%20Providers%202026_06_08/pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The well owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use only cold tap water for drinking, cooking and baby formula. Boiling does not remove lead. If the water has sat for hours, run the tap until it is as cold as it gets. Clean the little screen (aerator) on the faucet every few months.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pregnant, or mixing formula for a baby? Running the tap may not be enough. Until a test shows your tap is low, use a filter certified to reduce lead (NSF/ANSI 53). Change it on time, and never run hot water through it. On a well, use bottled water for formula until you test for nitrate. A lead filter may not take that out.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Ask your water company if it tests taps for lead for free. In the East Bay, any EBMUD customer, renters too, can get one free test a year: 1-866-403-2683. In San Francisco it costs $25 a tap, or nothing if you are on WIC: 650-652-3100.",
+      "cost": "free to $25",
+      "source": "https://www.ebmud.com/water/about-your-water/water-quality/lead-information/lead-sample-voucher-program"
+    },
+    {
+      "step": "Everywhere else, or on a well, use a state-accredited lab. EPA says a lead test usually costs $20 to $100. If lead is found, use a certified filter and ask a plumber which parts to change. The state says faucets and fittings made before 2010 can hold more lead.",
+      "cost": "about $20-$100",
+      "source": "https://www.waterboards.ca.gov/lead-copper-rule/docs/faq-lsli.pdf"
+    },
+    {
+      "step": "Ask your child's doctor for a blood lead test. Since July 6, 2026, children on Medi-Cal, WIC or similar programs must get one at 12 and 24 months, and up to age 6 if one was missed. For other children, the doctor must ask about old or remodeled homes, and test if you say yes or don't know.",
+      "cost": "varies",
+      "source": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "step": "Is your child in a licensed child care center in a building from before 2010? It must test its drinking taps every five years and tell parents the results. Over 5.5 ppb, it must shut off that tap at once and bring in safe water. Ask to see the newest result.",
+      "cost": "free",
+      "source": "https://codes.findlaw.com/ca/health-and-safety-code/hsc-sect-1597-16/"
+    },
+    {
+      "step": "Ask your child's school when it last tested its taps. The state's big round of school tests ended in July 2019, so those results are old. We found no California rule today that makes schools test again on a schedule, but the state urges them to, and they can ask their water company for help. A new federal rule would start school tests in November 2027.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/leadsamplinginschools.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water company",
+      "why": "Ask what your own service line is made of and if it offers a lead test. The number is on your bill. The link is the state's count of street pipes.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/lead-copper-rule/service-line-data.html"
+    },
+    {
+      "name": "EBMUD customer service (1-866-403-2683)",
+      "why": "Free yearly lead test voucher for its customers in the East Bay, renters and owners.",
+      "url": "https://www.ebmud.com/water/about-your-water/water-quality/lead-information/lead-sample-voucher-program"
+    },
+    {
+      "name": "San Francisco Public Utilities Commission, Water Quality Division (650-652-3100)",
+      "why": "Lead tests for San Francisco taps: $25 a tap, free for people on WIC.",
+      "url": "https://www.sfpuc.gov/lead"
+    },
+    {
+      "name": "Los Angeles Department of Water and Power, Water Quality Hotline (213-367-3182)",
+      "why": "Water quality questions in the City of Los Angeles. It doesn't offer free lead tests. It says private labs charge about $50.",
+      "url": "https://www.ladwp.com/who-we-are/water-system/water-quality/water-quality-faqs"
+    },
+    {
+      "name": "California Department of Public Health, Childhood Lead Poisoning Prevention Branch (510-620-5600)",
+      "why": "Questions about lead and children's blood tests.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "name": "Map of state-accredited labs",
+      "why": "Find a lab near you. Ask for lead in tap water, the price, and how to take the sample.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "Lead almost always comes from the pipes in a building, so a water system's report or a map of your area can't tell you what comes out of your own tap. Only a test of your tap can. One test can also miss lead that comes and goes. '0 lead pipes' is what water systems told the state, and 287 of 4,309 systems hadn't reported when it was counted. It does not mean there is no lead in your water. If this app shows a lead violation for your system, read what kind. In California, most are about a late or unfinished list of pipes, not a water test. The child care rule leaves out centers in newer buildings and all child care in someone's home. In the state's first round, about 1 in 4 centers had a tap over the level used then (5 ppb), news outlet KQED reported in 2023.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) SAFER line 916-445-5615 and SAFER@waterboards.ca.gov: State Water Board rental well page (updated June 30, 2026) and its list of help for home wells (updated March 25, 2026). (b) Test advice and prices: State Water Board well owner guide, June 2025 (https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf): once a year for total coliform, nitrate and electrical conductivity; coliform $30 to $70, nitrate $25 to $60, arsenic $50 to $70, fluoride $50 to $70; 'please contact your local environmental health agency'. (c) Self-Help Enterprises 559-802-1285 (tests), 559-802-1284 (bottled water, needs a test from the last year), 559-802-1685 (dry wells): Community Water Center page and the state list. The nine counties are on the state list. (d) Labs: https://www.waterboards.ca.gov/drinking_water/certlic/labs/ links the ELAP map. || LEAD. STREET PIPES: state page updated September 21, 2026 (summary August 1; data April 21, 2026): 10,096,151 lines; lead 0; galvanized requiring replacement 12,493; unknown 694,610 (6.9%); non-lead 9,389,048; 4,022 of 4,309 systems, so 287 missing. 'Interior building plumbing' is not included. CONFLICT: the state's map layer shows three systems with 9, 1 and 1 lead lines (SOURCES-EXTRA-WATER.md section 3); the state counts only accepted lists. BEFORE 2010 and FILTERS: state questions sheet ('manufactured before Jan. 1, 2010, they may contain higher amounts of lead'; NSF/ANSI 53). 1986: same sheet dates the federal lead-free rule to June 19, 1986; the state uses January 1, 1986 for its ban on lead pipe. The card says 'until 1986'. Step 1: EPA page (base card's source); the state sheet says to run the tap 'until the water is cold'. FREE TESTS: EBMUD: 'one voucher per year', 'for all customers', renters too, 1-866-403-2683. San Francisco: '$25.00 per tap', free for WIC, 650-652-3100, check or money order, kit by mail. Los Angeles: 'services are available from private laboratories for a fee', about $50; hotline 213-367-3182. LADWP also says its water 'has no lead'; not repeated because it speaks of water before it reaches the building. San Diego's page names no free test. Other cities weren't checked. BLOOD TEST: CDPH page updated August 6, 2026: in force July 6, 2026; 12 and 24 months; catch-up to 72 months; children outside public programs: assessment first; a parent's request is listed among 'Other indications for a blood lead test'. 510-620-5600 is on the page. CHILD CARE: state-funded fact sheet of June 8, 2026: 'Action Level of 5.5 parts per billion', built before January 1, 2010, not family child care homes. Duties (tell parents, shut off at once, safe water, every five years): Health and Safety Code 1597.16, read at FindLaw, not the state's own site. RESULTS BY CENTER: https://www.waterboards.ca.gov/drinking_water/programs/lsicc/ links a map and a monthly file; the app could link it. 1 IN 4: KQED, May 26, 2023: almost 1,700 of nearly 6,900 centers, over 5 ppb. SCHOOLS: state page: schools built before 2010, tested by July 1, 2019, database closed after December 31, 2020; it still 'encourages' schools to test. A school may have its own district rule. NOVEMBER 2027: federal rule and the state's plan (school and child care tests November 1, 2027 to October 31, 2032). STATE RULE STATUS: https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/lead-copper-rule/ca-lcri-regs.html (stored copy October 4, 2026): 'This emergency rulemaking is in progress'; text approved by the Board August 19, 2026; a newer proposal is dated November 2026. RECHECK. The 10 ppb date and court case are the base card's. VIOLATION RECORDS: 793 of 4,732 'health-based' rows are EPA code 5200 about the pipe list, 725 still open (SOURCES-EXTRA-WATER.md section 2). PHONES NOBODY HAS CALLED: 1-866-403-2683, 650-652-3100, 213-367-3182, 510-620-5600. SECOND READER'S LOG (what changed after these notes were written): ../CHECK-CA-CARDS-1.md."
+}

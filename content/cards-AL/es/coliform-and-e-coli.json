@@ -1,0 +1,140 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde una fosa séptica que falla, un tubo directo (que saca las aguas negras al suelo), desechos de animales, agua de inundación o agua de la superficie que entra por una tapa rota o un mal sello. En el norte de Alabama, gran parte del suelo es piedra caliza con grietas y cuevas, así que la lluvia puede llevar gérmenes hacia abajo rápido. En 1999, científicos federales analizaron 32 pozos y 2 manantiales en ese tipo de roca en el norte de Alabama y el centro de Tennessee. Cerca del 40 por ciento tenía gérmenes que señalan desechos. De 2022 a 2024, la Universidad de Auburn analizó 43 pozos privados en los condados de Mobile y Baldwin. Aparecieron coliformes en el 25 por ciento. El resumen no dice si eso quiere decir pozos o pruebas. El agua de la ciudad se trata, pero las tuberías rotas, las inundaciones y las heladas pueden llevar a avisos de hervir el agua.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Alabama.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    },
+    {
+      "statement": "En el Black Belt de Alabama, los niños de casas que probablemente usan un pozo privado pueden llevar gérmenes del estómago más a menudo que los niños con agua pública.",
+      "certainty": "low",
+      "who_studied": "Científicos de la Universidad de Carolina del Norte analizaron heces de 488 niños de 2019 a 2021. Los de casas que probablemente usan pozo tenían genes de gérmenes unas 1.7 veces más a menudo. Solo 67 niños estaban en ese grupo, no se analizó ningún pozo, y tener los genes no quiere decir que el niño se sintiera enfermo.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "En el resultado del departamento de salud, las letras CA, FA o ECA quieren decir que no se encontraron gérmenes. CP, FP o ECP quieren decir que sí se encontraron. Entonces desinfecte el pozo y repita la prueba.",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "Ni la EPA ni el estado regulan los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://adem.alabama.gov/water/information-consumers"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? No encontramos una lista pública de todo Alabama, y esta aplicación no puede mostrar los avisos de hoy. Llame a su compañía de agua (el número está en su recibo), al departamento de salud de su condado o al estado al 334-271-7773. Pregunte de qué tipo es: 'boil' (hervir) o 'do not drink' (no tomar). Los pasos son distintos.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Aviso de hervir ('boil water'): hierva agua clara a borbotones por 1 minuto y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Tiene pozo? Analice los gérmenes cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. Pida la botella en el departamento de salud de su condado y devuélvala el mismo día, de lunes a jueves. O pida que manden a alguien a tomar la muestra. Pregunte el precio. No encontramos ninguno publicado.",
+      "cost": "varía según el condado",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta desinfectar el pozo y que una prueba nueva no encuentre ninguno. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa rota o una fosa séptica que falla cerca, y arregle eso primero. La página del estado explica cómo desinfectar un pozo con cloro común, sin perfume. Nunca mezcle cloro con amoníaco. No use el agua en toda la noche, déjela correr hasta que no huela a cloro y repita la prueba. ¿Tiene dudas? Pregunte al departamento de salud.",
+      "cost": "lo que cueste el cloro; el precio de la prueba varía",
+      "source": "https://www.alabamapublichealth.gov/environmental/well-water.html"
+    },
+    {
+      "step": "¿El agua de una inundación cubrió su pozo? Considérelo sucio. No se acerque a la bomba ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Pida primero que la revise un electricista o un contratista de pozos. No tome el agua ni se la dé a los animales hasta que una prueba salga limpia. Hervir no quita los químicos agrícolas ni el combustible.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado (county health department)",
+      "why": "Pruebas de gérmenes, avisos en su zona y ayuda después de una inundación o un mal resultado.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM, agencia ambiental del estado), oficina de agua potable (334-271-7773)",
+      "why": "Problemas con un sistema público de agua, o un aviso de hervir cuando su compañía de agua no contesta.",
+      "url": "https://adem.alabama.gov/water/drinking-water-branch"
+    },
+    {
+      "name": "Alabama Private Well Program (programa de pozos privados), Universidad de Auburn (1-888-844-4785)",
+      "why": "Ayuda para elegir una prueba de pozo y entender los resultados.",
+      "url": "https://aaes.auburn.edu/wrc/step-by-step-guide-well-water/"
+    },
+    {
+      "name": "Laboratorios que analizan agua de pozo (lista de Alabama Extension, junio de 2025)",
+      "why": "Si quiere un laboratorio privado. La lista dice cuáles analizan gérmenes. Llame primero.",
+      "url": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    },
+    {
+      "name": "PCI Utilities Authority, tribu Poarch Band of Creek Indians (251-446-1617)",
+      "why": "Si su agua viene del sistema propio de la tribu. Entre semana, de 7 a 5.",
+      "url": "https://pci-nsn.gov/our-government/utilities/"
+    },
+    {
+      "name": "Alabama State Warning Point (línea de emergencias del estado), de día y de noche (800-843-0699)",
+      "why": "Si un derrame puede estar llegando al agua potable. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://adem.alabama.gov/emergency-response"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una buena prueba no quiere decir que el pozo siga así. Una prueba común de E. coli no le dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo hace. No encontramos un conteo de todo el estado de pozos de casa con gérmenes, y los dos estudios de esta tarjeta cubren solo partes del estado. Las pruebas de 1999 son viejas, y su resumen no dice qué parte es de Alabama. No encontramos una página que diga quién decide un aviso de hervir en Alabama ni quién lo termina, así que pregunte a quien le mandó el suyo.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre (coliform-and-e-coli.json). Vea ahí las notas del revisor (reviewer_notes)."
+}

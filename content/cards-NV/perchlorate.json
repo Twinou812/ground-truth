@@ -1,0 +1,134 @@
+{
+  "id": "perchlorate",
+  "name": "Perchlorate",
+  "category": "water",
+  "what_it_is": "Perchlorate is a salt that dissolves easily in water. It is used in rocket fuel, fireworks and explosives, and a little forms in nature. It has no color or smell, so only a lab test can find it.",
+  "where_it_comes_from": "Two old plants in Henderson made perchlorate, one from 1945 to 1998 and one from 1958 to 1988. It got into the groundwater, then into the Las Vegas Wash, which flows into Lake Mead. In 1997 it was found in the lower Colorado River. Cleanup has cut it a lot. In the Wash, it fell from 1,200 ppb in October 1998 to 53 ppb in April 2019. In the river at Willow Beach, downstream of the lake, it fell from 9.7 to 1.0 ppb. At the main site, about 13.3 million pounds had been taken out by the end of 2025. The state says the Las Vegas Valley Water District's tap water averaged 0.5 ppb in 2020. We found no newer number.",
+  "health": [
+    {
+      "statement": "Perchlorate does keep iodine from getting into the thyroid, a small gland in the neck. At high doses, that lowers the thyroid hormones the body needs to grow and to run.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR) and EPA, based on studies of people and animals. ATSDR says healthy volunteers who took moderate amounts for a short time had no thyroid problems.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181",
+        "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+      ]
+    },
+    {
+      "statement": "Low levels may slightly lower thyroid hormones in some women, above all if they are pregnant or get little iodine. Studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of 1,880 pregnant women in Southern California, where a plant had polluted the water at levels near 6 ppb, found lower hormones in those with more perchlorate. A national study of 2,299 people found a link in women, but not in men. A study of 430 pregnant women in China found no clear link.",
+      "sources": [
+        "PMID:26485730",
+        "PMID:17185277",
+        "PMID:39236867"
+      ]
+    },
+    {
+      "statement": "In mothers whose thyroid is already low in pregnancy, high levels may be linked with lower test scores in their children. One study can't settle this.",
+      "certainty": "low",
+      "who_studied": "A study of 487 mothers with low thyroid hormones, in Wales and Italy, and their children at age 3. Children of the mothers with the most perchlorate were more often in the lowest tenth for IQ. The authors said it must be repeated. Most of these women also got little iodine.",
+      "sources": [
+        "PMID:25057878"
+      ]
+    },
+    {
+      "statement": "We don't know whether the amounts once found in Las Vegas tap water affected babies. The one study we found saw no difference.",
+      "certainty": "unknown",
+      "who_studied": "A study compared a thyroid blood test of newborns in Las Vegas, where the water then had up to 15 ppb, with newborns in Reno, where none was found. It covered December 1998 to October 1999. It looked at one hormone, not at how the children grew up. A consulting company did it, and the summary doesn't say who paid.",
+      "sources": [
+        "PMID:11091365"
+      ]
+    },
+    {
+      "statement": "We don't know whether perchlorate causes cancer in people. ATSDR found no studies of people. Rats and mice given it for a long time got thyroid cancer.",
+      "certainty": "unknown",
+      "who_studied": "ATSDR's fact sheet, last reviewed in March 2014. It says the National Academy of Sciences thought thyroid cancer in people from it was unlikely.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, above all if the mother has a low thyroid or gets little iodine. Babies and young children, because they need thyroid hormones to grow. People who drink from a home well near the old plants in Henderson have more reason to ask for a test.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none yet",
+      "unit": "",
+      "note": "In January 2026 EPA proposed three choices: 20, 40 or 80 ppb. It must sign a final rule by May 21, 2027. Until a limit is in force, no water system can have a violation for it.",
+      "source": "https://www.epa.gov/dwstandardsregulations/perchlorate-drinking-water"
+    },
+    {
+      "label": "EPA's proposed health goal",
+      "value": "20",
+      "unit": "ppb",
+      "note": "Proposed, not final. A goal is not enforceable.",
+      "source": "https://www.epa.gov/dwstandardsregulations/perchlorate-drinking-water"
+    },
+    {
+      "label": "Nevada's provisional action level",
+      "value": "18",
+      "unit": "ppb",
+      "note": "Set by the state for its cleanup work. It is not a drinking water law.",
+      "source": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "On city water in the Las Vegas Valley? The last average we found, 0.5 ppb in 2020, is far under the state's 18. Ask your own water office for the newest perchlorate result and its date. For the Las Vegas Valley Water District, call 702-258-3215. Henderson, North Las Vegas and Boulder City have their own water offices.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    },
+    {
+      "step": "Pregnant, planning to be, nursing, or have a thyroid problem? Ask your doctor about your thyroid and about iodine. Keep taking the vitamins your doctor told you to take, but don't add iodine pills on your own, because too much can also upset the thyroid.",
+      "cost": "free to ask",
+      "source": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+    },
+    {
+      "step": "On a home well in or near Henderson? Call the state in Las Vegas at 702-668-3900. Ask if your well is near the polluted groundwater, and which lab tests for perchlorate by name. Usual well tests don't look for it. Until you know, use bottled water if you are pregnant, and for baby formula.",
+      "cost": "free to call; the test varies",
+      "source": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=893&toxid=181"
+    },
+    {
+      "step": "Don't count on boiling. EPA says boiling kills germs but doesn't take out chemicals. Perchlorate is a salt, so it stays in the pot.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Showers and baths are not the worry. Massachusetts, which has its own legal limit of 2 ppb, says perchlorate getting in through the skin is not a concern. Small children should not swallow bath water that has it.",
+      "cost": "free",
+      "source": "https://www.mass.gov/guides/perchlorate-frequently-asked-questions"
+    },
+    {
+      "step": "Thinking of a filter? Many only fix taste. Look for a reverse osmosis system certified to NSF/ANSI 58 'for perchlorate reduction,' and ask the seller for written proof. Change the filter on time, and test the filtered water.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/knowledge-library/nsf-ansi-58-reverse-osmosis-drinking-water-treatment-systems"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Las Vegas office (702-668-3900)",
+      "why": "The Henderson cleanup, and home wells near it.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate"
+    },
+    {
+      "name": "NDEP, Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Perchlorate in a public water system, and help reading a test.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Las Vegas Valley Water District, water quality (702-258-3215)",
+      "why": "Ask for the newest perchlorate result.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "Questions about your thyroid, iodine and pregnancy.",
+      "url": "https://www.epa.gov/system/files/documents/2026-01/508_final_external-faq-perchlorate_01.05.25.pdf"
+    }
+  ],
+  "honest_limits": "Water systems don't have to report perchlorate yet, so there may be no number for your tap. The Las Vegas Valley Water District's report for 2025 doesn't mention it. The 0.5 ppb is an average for one water district in 2020, given by the state. The Wash and river numbers are from 2019 and are not tap water. We found no list of home wells tested for it. A 2025 fact sheet from the cleanup, on the state's website, says groundwater isn't a source of drinking water for the City of Henderson. That doesn't cover home wells.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper (batch C). Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. PERCHLORATE. Complete NEW card. CHANGE FROM THE PLAN: the brief said no tap number is published. The state's perchlorate page does give one: LVVWD 2020 average '0.5 ppb, well below Nevada's provisional action level', and 'established 18 ppb as a provisional action level for Nevada' (https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/perchlorate, read once). That page is partly old: it still says EPA decided in June 2020 not to regulate, which EPA's January 2, 2026 proposal replaces. Plants: Kerr-McGee 1945 to 1998 and AMPAC 1958 to 1988 (not named on the card). Wash 1200 ppb October 1998 to 53 April 2019; Willow Beach 9.7 June 1999 to 1.0 April 2019. 13.3 million pounds: cleanup trust fact sheet 2025, read by the source helper (https://www.ndep.nv.gov/uploads/env-sitecleanup-active-bmi-nert/nert-2025-fact-sheet-english.pdf). 'By the end of 2025' is our reading of 'about 199,000 pounds removed in 2025': CHECK. The state page has a different, older total for all sites (6,320 tons by January 2019). EPA: goal 0.02 mg/L, choices 20, 40, 80, final rule by May 21, 2027, page updated October 15, 2026. HEALTH, PubMed abstracts read in this job: 26485730 (https://doi.org/10.1289/ehp.1409614), 17185277 (https://doi.org/10.1289/ehp.9466), 39236867 (https://doi.org/10.1016/j.fct.2024.114982), 25057878 (https://doi.org/10.1210/jc.2014-1901; odds ratio 3.14; middle iodine level 72 ug/L), 11091365 (Las Vegas and Reno, https://doi.org/10.1002/1096-9926(200012)62:6<429::AID-TERA10>3.0.CO;2-I; lead author at Consultants in Epidemiology and Occupational Health). Labels are our judgment. LEFT OUT: a Chile study (10874653) with no effect at 100 to 120 ppb, a 2026 review (42546630). 'Too much iodine can also upset the thyroid' and 'don't start pills on your own' are general knowledge, no page read: DOCTOR SHOULD CHECK. Boiling: EPA's page is about chemicals in general, not perchlorate. Filter step: the NSF page was not opened in this job, and whether it lists perchlorate was not checked. No home filter claim is made. CALL 702-258-3215: newest perchlorate result? CALL 702-668-3900: any home wells inside the polluted area? || SECOND READER, Dec 27, 2026: the filter step named no standard and cited a page that doesn't mention perchlorate. NSF/ANSI 58 has a perchlorate claim (NSF page read today). 'Don't start iodine pills' could make a pregnant reader drop prenatal vitamins, so it now says to keep them: ours, A DOCTOR SHOULD CHECK. The Henderson groundwater line is from the cleanup trust's sheet, not the state's page. State page (0.5 ppb in 2020, 18 ppb, plant years, river numbers), EPA page (20, 40 or 80; May 21, 2027) and Massachusetts page reopened and agree."
+}

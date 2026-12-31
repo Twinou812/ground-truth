@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "El pescado que usted pesca (mercurio, PCB y PFAS)",
+ "category": "water",
+ "what_it_is": "Algunos peces de los lagos y ríos de Iowa tienen químicos que no se ven, no huelen ni tienen sabor. El consejo del estado es sobre dos. El mercurio es un metal que se acumula en la carne, y los peces grandes tienen más. Los PCB son químicos viejos de fábricas que se acumulan en la grasa. El estado dice que en casi todos los casos el pescado de Iowa es seguro para comer.",
+ "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. Una parte es natural, y otra viene de quemar carbón y otros combustibles. Los PCB vienen de fábricas viejas. Los PFAS vienen de fábricas, de algunas espumas para apagar incendios y de desechos. La página del estado no tiene consejos sobre los PFAS en el pescado.",
+ "health": [
+  {
+   "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+   "certainty": "moderate",
+   "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+   "certainty": "moderate",
+   "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en desarrollo y el corazón. No sabemos cuánto de ese riesgo viene del pescado de Iowa, porque el pescado también tiene grasas buenas para usted.",
+   "certainty": "low",
+   "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos sobre el pescado en 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+ "limits": [
+  {
+   "label": "Bagre (channel catfish) de cualquier tamaño, de McKinley Lake en el condado de Union",
+   "value": "1",
+   "unit": "porción a la semana como máximo, para todos",
+   "note": "Consejo del estado, por los PCB, leído el 30 de diciembre de 2026. Lo mismo vale para la carpa común (common carp) de más de 20 pulgadas del tramo Pool 15 del río Mississippi, en Davenport. Es un consejo, no una ley.",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "label": "Muskellunge de cualquier agua, si está o podría quedar embarazada, si amamanta, o si tiene menos de 12 años",
+   "value": "0",
+   "unit": "porciones",
+   "note": "Consejo del estado, por el mercurio. Para estas mismas personas, como máximo 1 porción a la semana de lucio (northern pike), walleye de más de 19 pulgadas, o lobina (largemouth o smallmouth bass) de más de 13 pulgadas. La tabla del estado tiene los demás tipos.",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Antes de comer lo que pescó, búsquelo en la página del estado. Nombra dos aguas con un límite para todos: McKinley Lake en el condado de Union, y el tramo Pool 15 del río Mississippi en Davenport. ¿Preguntas? Llame al estado entre semana: 515-725-8200.",
+   "cost": "gratis",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "¿Está embarazada, podría estarlo, amamanta, o da de comer a un menor de 12 años? El estado dice que no coman muskellunge. Sus mejores opciones son bluegill, crappie, trucha, perca amarilla (yellow perch), y walleye, lobina y bagre más chicos: de 2 a 3 porciones a la semana para usted, y 2 para un niño.",
+   "cost": "gratis",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "Cuente sus porciones. Quédese con los peces más chicos y suelte los grandes, porque los grandes tienen más mercurio. Quitar la piel y la grasa baja los PCB, pero no baja el mercurio.",
+   "cost": "gratis",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "¿Pescó un pez con llagas o bultos? No lo coma. Lávese las manos después de tocarlo.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Departamento estatal de recursos naturales (515-725-8200)",
+   "why": "Da el consejo sobre el pescado. Pregunte si su lago se analizó.",
+   "url": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "name": "Su médico o clínica",
+   "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "Leímos la página del estado el 30 de diciembre de 2026. No tenía fecha. Nosotros relacionamos sus dos aguas con los códigos postales, con mapas del Censo, así que puede faltar un lugar. Si su lago no aparece, eso no quiere decir que su pescado sea seguro ni que se analizó. Illinois comparte el río Mississippi y tiene su propio consejo. Cuando dos estados no coinciden, nosotros seguiríamos el más estricto. Esta tarjeta es sobre lo que usted pesca, no sobre el pescado de la tienda.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Iowa card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE, MN or ND card. The Spanish is an AI translation and no Spanish speaker has read it. State fish page saved by hand on 2026-12-30, chart read by eye."
+}

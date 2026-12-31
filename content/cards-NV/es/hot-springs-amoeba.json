@@ -1,0 +1,123 @@
+{
+  "id": "hot-springs-amoeba",
+  "name": "El germen de las aguas termales (Naegleria)",
+  "category": "water",
+  "what_it_is": "Naegleria fowleri es un ser vivo muy pequeño, una ameba, que vive en agua dulce tibia como la de aguas termales, lagos y estanques. Si el agua con esta ameba entra por la nariz, puede llegar al cerebro. Eso es muy raro, pero casi siempre es mortal. No se contagia por tomar agua.",
+  "where_it_comes_from": "Vive en la naturaleza. No es contaminación, y un manantial que se ve limpio la puede tener. El Servicio de Parques Nacionales dice que puede vivir en las aguas termales de Lake Mead. En octubre de 2022, el Southern Nevada Health District (distrito de salud) informó que una persona del condado de Clark había muerto por esta infección. Puede que se haya expuesto en Lake Mead, en el lado de Arizona. En julio de 2023, autoridades del estado informaron que un niño murió después de visitar unas aguas termales naturales a unas 100 millas al norte de Las Vegas. Muchas personas se meten a las aguas termales de Nevada y no se enferman. Un hábito es el que más importa: no meta la cabeza al agua.",
+  "health": [
+    {
+      "statement": "Esta infección sí mata a casi todas las personas a las que les da. De 180 personas que se sabe que la tuvieron en EE. UU. de 1937 a 2025, cuatro vivieron.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, que cuentan los casos reportados en todo el país.",
+      "sources": [
+        "https://www.cdc.gov/naegleria/about/index.html"
+      ]
+    },
+    {
+      "statement": "Es muy rara. Normalmente les da a menos de 10 personas al año en todo Estados Unidos.",
+      "certainty": "strong",
+      "who_studied": "La cuenta de los CDC. Los CDC la comparan con miles de muertes al año por ahogamiento.",
+      "sources": [
+        "https://www.cdc.gov/naegleria/about/index.html",
+        "https://cdc.gov/naegleria/prevention/swimming.html"
+      ]
+    },
+    {
+      "statement": "Sí entra solo por la nariz. No le puede dar por tragar agua, y no se pega de una persona a otra.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, a partir de los casos que han revisado. La mayoría ocurrieron después de nadar o echarse clavados en agua dulce tibia. Unos pocos ocurrieron por enjuagarse la nariz con agua de la llave que la tenía.",
+      "sources": [
+        "https://www.cdc.gov/naegleria/about/index.html",
+        "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+      ]
+    },
+    {
+      "statement": "Las señales sí llegan rápido. Normalmente empiezan unos 5 días después de que el agua entró por la nariz, pero puede ser de 1 a 12 días. Primero hay dolor de cabeza, fiebre, náusea o vómito. Después hay cuello rígido, confusión y convulsiones.",
+      "certainty": "strong",
+      "who_studied": "La hoja informativa de los CDC, a partir de casos pasados. Después de las primeras señales, las personas murieron en unos 5 días en promedio, con un rango de 1 a 18 días.",
+      "sources": [
+        "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Cualquier persona a la que le entre agua dulce tibia por la nariz. Los CDC dicen que les da más a los niños varones, y que los casos son más comunes en julio, agosto y septiembre. En las aguas termales el agua está tibia todo el año, así que tampoco meta la cabeza en invierno.",
+  "limits": [
+    {
+      "label": "Hierva el agua antes de usarla para enjuagarse la nariz",
+      "value": "1",
+      "unit": "minuto",
+      "note": "Después déjela enfriar. A más de 6,500 pies de altura, hiérvala 3 minutos. Esto es solo para enjuagues de nariz.",
+      "source": "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+    },
+    {
+      "label": "Límite legal o prueba de rutina para aguas termales y lagos",
+      "value": "none",
+      "unit": "",
+      "note": "No encontramos ninguno en Nevada. Un manantial sin letrero no quiere decir que lo hayan revisado.",
+      "source": "https://cdc.gov/naegleria/prevention/swimming.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Tiene dolor de cabeza, fiebre, vómito, cuello rígido o confusión en los 12 días después de que le entró agua dulce tibia por la nariz? Vaya ahora a una sala de emergencias o llame al 911. Diga 'estuve en aguas termales' o 'estuve en un lago tibio' (en inglés: 'I was in a hot spring'). Es tan raro que los médicos quizá no piensen en esto. Ellos pueden llamar a los CDC de día o de noche: 770-488-7100.",
+      "cost": "varía",
+      "source": "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+    },
+    {
+      "step": "En aguas termales, o en el arroyo tibio que sale de ellas, mantenga la cabeza fuera del agua todo el tiempo. No se sumerja, no se eche clavados y no salpique la cara a nadie. Cargue a los niños pequeños para que no se mojen la cara, y no los deje saltar al agua.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/naegleria/prevention/swimming.html"
+    },
+    {
+      "step": "En lagos y estanques tibios, tápese la nariz o use una pinza para la nariz si salta o se echa un clavado. No escarbe en el lodo ni lo revuelva donde hay poca agua. Tenga más cuidado al final del verano, cuando el agua está más tibia y más baja.",
+      "cost": "gratis; una pinza para la nariz cuesta unos dólares",
+      "source": "https://cdc.gov/naegleria/prevention/swimming.html"
+    },
+    {
+      "step": "¿Se enjuaga la nariz o los senos nasales, o usa una olla neti (neti pot)? No use agua directo de la llave. Use agua que se venda como destilada o estéril, o agua de la llave hervida 1 minuto (3 minutos a más de 6,500 pies) y ya fría. Limpie la olla con la misma agua y déjela secar por completo.",
+      "cost": "más o menos lo que cuesta un galón de agua destilada",
+      "source": "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+    },
+    {
+      "step": "¿Tiene pozo en casa? Hervir mata este germen, pero hace más fuertes el arsénico, el nitrato y el uranio. Para enjuagarse la nariz, lo más sencillo es el agua destilada.",
+      "cost": "más o menos lo que cuesta un galón de agua destilada",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "No necesita agua embotellada por este germen. No le da por tomar agua de la llave ni por lavar los platos con ella. Pero no tome agua de un lago o un manantial, porque otros gérmenes lo pueden enfermar.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/naegleria/about/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911 o la sala de emergencias más cercana",
+      "why": "Fiebre, dolor de cabeza, vómito, cuello rígido o confusión después de que entró agua dulce tibia por la nariz.",
+      "url": "https://cdc.gov/naegleria/media/pdfs/naegleria_factsheet508c.pdf"
+    },
+    {
+      "name": "CDC Emergency Operations Center: centro de emergencias de los CDC, para médicos y hospitales (770-488-7100)",
+      "why": "Dé este número al médico. Los CDC ayudan con las pruebas y el tratamiento a cualquier hora.",
+      "url": "https://www.cdc.gov/naegleria/hcp/diagnosis-testing/index.html"
+    },
+    {
+      "name": "Southern Nevada Health District: distrito de salud del sur de Nevada (702-759-1000)",
+      "why": "Preguntas sobre este germen en el condado de Clark.",
+      "url": "https://southernnevadahealthdistrict.org/?p=305208"
+    },
+    {
+      "name": "Lake Mead National Recreation Area: área recreativa nacional (702-293-8998)",
+      "why": "Reporte algas en el lago, o a alguien que se enfermó después de estar en él. En una emergencia, llame al 911.",
+      "url": "https://www.nps.gov/lake/planyourvisit/safety.htm"
+    },
+    {
+      "name": "CDC: páginas sobre Naegleria",
+      "why": "Respuestas claras sobre nadar, las aguas termales y los enjuagues de nariz.",
+      "url": "https://www.cdc.gov/naegleria/about/index.html"
+    }
+  ],
+  "honest_limits": "Nadie le puede decir si un manantial o un lago tiene este germen hoy. No encontramos una lista de manantiales analizados en Nevada. El número de los CDC cuenta solo los casos detectados y reportados, así que pueden faltar algunos. Leímos sobre dos muertes relacionadas con el sur de Nevada desde 2022. Puede haber otros de antes. El aviso del estado sobre la muerte de 2023 no se pudo abrir, así que ese dato viene de CBS News. Las aguas termales tienen otros peligros, como el agua que quema, que esta tarjeta no cubre.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/hot-springs-amoeba.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

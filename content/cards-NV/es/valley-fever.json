@@ -1,0 +1,129 @@
+{
+  "id": "valley-fever",
+  "name": "Fiebre del Valle",
+  "category": "air",
+  "what_it_is": "La fiebre del Valle (Valley fever) es una infección de los pulmones. Da por respirar polvo que lleva un hongo que vive en la tierra. No se pega de una persona a otra, ni de los animales a las personas.",
+  "where_it_comes_from": "El hongo crece en la tierra seca. El viento, las excavaciones, la construcción y el trabajo del campo lo pueden levantar al aire. El Southern Nevada Health District (distrito de salud) dice que vive de forma natural en la tierra del sur de Nevada. El condado de Clark tuvo 285 casos reportados en 2023, 284 en 2024 y 220 en 2025. Muchos casos nunca se detectan, así que el número real es más alto. También le puede dar al visitar otros lugares secos del suroeste. No encontramos una cuenta para Reno ni para todo el estado.",
+  "health": [
+    {
+      "statement": "La fiebre del Valle sí enferma a algunas personas por semanas o meses. Las señales son tos, fiebre, cansancio, dificultad para respirar, dolor de cabeza y dolor de músculos o articulaciones. Muchas personas tienen que faltar al trabajo o a la escuela.",
+      "certainty": "strong",
+      "who_studied": "El departamento de salud de California, los CDC, y un estudio de 215 personas con neumonía por fiebre del Valle en California y Arizona, publicado en 2026. Cerca de 1 de cada 3 seguía enferma después de 85 días. Cerca de 1 de cada 100 seguía enferma después de un año.",
+      "sources": [
+        "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx",
+        "https://www.cdc.gov/valley-fever/media/314949-A_FS_ValleyFever_Coccidioides_508.pdf",
+        "PMID:43135056"
+      ]
+    },
+    {
+      "statement": "La mayoría de las personas que respiran el hongo nunca se sienten enfermas. En un número pequeño, cerca de 1 de cada 100, sí se extiende más allá de los pulmones, a la piel, los huesos o el cerebro. Eso puede ser mortal.",
+      "certainty": "strong",
+      "who_studied": "Revisiones de muchos estudios hechas por médicos de California y Arizona. Dicen que cerca de 6 de cada 10 personas no tienen señales, y que se extiende en cerca de 0.5% a 2%. California dice que más de 1,000 de sus habitantes han estado en el hospital por ella cada año, y que cerca de 1 de cada 10 de ellos ha muerto.",
+      "sources": [
+        "PMID:35233706",
+        "PMID:18365998",
+        "PMID:43135056",
+        "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+      ]
+    },
+    {
+      "statement": "La fiebre del Valle sí se confunde con una neumonía común. Los antibióticos no la curan, porque es un hongo.",
+      "certainty": "strong",
+      "who_studied": "Investigadores de California revisaron a 7 trabajadores enfermos de una planta solar de ese estado en 2024. A los 7 les dijeron primero que tenían neumonía por bacterias y les dieron antibióticos. Tomó unos 21 días encontrar la respuesta correcta, y uno murió. En otro estudio, cerca de 1 de cada 4 personas con neumonía en clínicas de Bakersfield, Fresno y el Antelope Valley tenía fiebre del Valle.",
+      "sources": [
+        "PMID:43204514",
+        "PMID:43135056"
+      ]
+    },
+    {
+      "statement": "Algunas personas probablemente se enferman mucho más: las personas negras o filipinas, las mujeres embarazadas, las personas con diabetes, las de 60 años o más y las que tienen las defensas bajas. Los científicos no saben por qué la raza importa en este caso.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 380 adultos en el condado de Kern, registros de hospitales de California de 1997 a 2002, y dos revisiones. Una revisión dice que muchos de los estudios sobre la raza tienen puntos débiles. El departamento de salud de California da la misma lista.",
+      "sources": [
+        "PMID:11229838",
+        "PMID:18214188",
+        "PMID:21193657",
+        "PMID:21810749",
+        "https://cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/ValleyFeverRiskGroupsFlyer.pdf"
+      ]
+    },
+    {
+      "statement": "Trabajar entre tierra y polvo probablemente aumenta mucho el riesgo.",
+      "certainty": "moderate",
+      "who_studied": "Estudios de brotes en lugares de trabajo de California. En dos plantas solares, se enfermaron 44 de 3,572 trabajadores. En una cuadrilla de 12 que cavaba una zanja para tubería, se enfermaron 10, y ninguno había usado una mascarilla hecha para el polvo. En una planta solar en 2024, los trabajadores se enfermaron a una tasa unas 3.5 veces la del condado más afectado. Estos estudios no pueden decir qué tarea o qué día lo causó.",
+      "sources": [
+        "PMID:26484688",
+        "PMID:19845993",
+        "PMID:43204514"
+      ]
+    }
+  ],
+  "most_at_risk": "De contagiarse por el polvo: las personas que viven, trabajan o viajan donde es común, sobre todo las que cavan, construyen, trabajan en el campo o en el jardín, o viven junto a una obra. De enfermarse de gravedad: los adultos de 60 años o más, las personas negras o filipinas, las mujeres embarazadas (sobre todo al final del embarazo), las personas con diabetes, y las que tienen las defensas bajas por cáncer, VIH, un trasplante de órgano, una enfermedad autoinmune, quimioterapia o esteroides. También les puede dar a adultos y niños sanos. También les puede dar a los perros y los gatos.",
+  "limits": [
+    {
+      "label": "Cuándo pedir un análisis de sangre para la fiebre del Valle",
+      "value": "7 a 10",
+      "unit": "días o más de tos, fiebre, dificultad para respirar o cansancio",
+      "note": "Si estuvo cerca de tierra o polvo donde hay fiebre del Valle, como el sur de Nevada. Es un consejo de salud de California, no un límite legal.",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Lleva más de 7 a 10 días con tos, fiebre, dificultad para respirar o cansancio? Pida a un médico el análisis de sangre para la fiebre del Valle (Valley fever). Dígale si estuvo cerca de tierra o polvo, y si está embarazada. ¿No mejora con antibióticos? Pregunte otra vez. El primer análisis puede no detectarla, así que pregunte por otro en unas semanas. Si no puede respirar bien, llame al 911.",
+      "cost": "varía; pregunte en su clínica",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "step": "En los días de viento y polvo, quédese adentro con las ventanas y las puertas cerradas. En el carro, mantenga las ventanas arriba y ponga el aire en recirculación. ¿Hace calor en su casa y no tiene aire acondicionado? No se quede encerrado. Vaya a un lugar fresco, como una biblioteca.",
+      "cost": "gratis",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Moje la tierra antes de cavar, y colóquese de modo que el viento se lleve el polvo lejos de usted. Cubra la tierra descubierta alrededor de su casa con pasto, plantas, grava o astillas de madera. Si está embarazada o en otro grupo que se puede enfermar de gravedad, deje que otra persona cave si es posible.",
+      "cost": "gratis",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Si no puede evitar el polvo, use una mascarilla N95 que diga NIOSH, y ajústela bien. Las mascarillas de tela, los paliacates, las mascarillas quirúrgicas y las KN95 no protegen igual de bien contra este polvo. Si tiene una enfermedad del corazón o de los pulmones, pregunte a su médico antes de usar una.",
+      "cost": "varía",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Quítese la ropa con polvo. No la sacuda. Si otra persona la lava, avísele antes, para que no respire el polvo.",
+      "cost": "gratis",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "¿Trabaja en la tierra? Pida a su patrón que mojen la tierra, cabinas cerradas y mascarillas N95 que ajusten bien. Si se enferma, dígale al médico en qué trabaja, y avise a su patrón por escrito. Puede contar como enfermedad del trabajo. Si hay demasiado polvo y no lo protegen, llame a Nevada OSHA: Las Vegas 702-486-9020, Reno 775-688-3700.",
+      "cost": "gratis",
+      "source": "PMID:43204514"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su médico o clínica",
+      "why": "Pida un análisis de sangre para la fiebre del Valle. Las pruebas de COVID y de gripe, que se hacen con un hisopo en la nariz o la garganta, no la detectan.",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "name": "Southern Nevada Health District: distrito de salud del sur de Nevada (702-759-1000)",
+      "why": "Preguntas generales sobre la fiebre del Valle en el condado de Clark.",
+      "url": "https://media.southernnevadahealthdistrict.org/download/epi/disease-stats/2025/1225-disease-stat.pdf"
+    },
+    {
+      "name": "Condado de Clark: línea de quejas por polvo (702-385-3878, 702-385-DUST)",
+      "why": "Polvo que sale de una obra o de un lote vacío. Diga el lugar, la hora y de dónde viene. Fuera de la zona telefónica de Las Vegas: 1-866-407-6965.",
+      "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints"
+    },
+    {
+      "name": "Nevada OSHA: seguridad en el trabajo (Las Vegas 702-486-9020, Reno 775-688-3700)",
+      "why": "Demasiado polvo en el trabajo y sin protección.",
+      "url": "https://dir.nv.gov/uploadedFiles/dir.nv.gov/content/OSHA/Features/2026-05-21%20(Updated%20Heat%20Illness%20Prevention%20Guidance).pdf"
+    }
+  ],
+  "honest_limits": "Esta tarjeta no le puede decir si el hongo está en la tierra cerca de usted. No encontramos un mapa que lo muestre calle por calle, y los monitores del aire no lo buscan. Los números por condado cuentan dónde viven las personas enfermas, no dónde respiraron el hongo. El número real es más alto, porque a muchas personas nunca les hacen el análisis. Científicos federales creen que en 2019 el número real en todo el país fue de 10 a 18 veces el número reportado. La cuenta de 2025 del condado de Clark es al 5 de febrero de 2026. No encontramos un estudio que diga cuánto baja su riesgo una mascarilla. Hay medicina para la fiebre del Valle. Los médicos la usan para las personas de alto riesgo a las que les da neumonía por ella, y cuando se ha extendido. No todos la necesitan, y un estudio de 2026 no pudo decir cuánto ayuda a las personas con casos más leves en los pulmones. Algunas de estas medicinas pueden dañar al bebé al principio del embarazo, así que dígale al médico si está o podría estar embarazada.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/valley-fever.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

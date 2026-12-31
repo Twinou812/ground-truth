@@ -1,0 +1,123 @@
+{
+  "id": "hauled-water",
+  "name": "Agua acarreada y cisternas (casas sin tubería de agua)",
+  "category": "water",
+  "what_it_is": "Algunas casas de Wyoming no tienen tubería de agua. Las familias llevan el agua a casa en garrafones, o en camión a una cisterna (un tanque para guardar agua, muchas veces bajo tierra). Otras la acarrean por un tiempo porque un pozo se secó o se rompió una tubería.",
+  "where_it_comes_from": "No encontramos una cuenta completa de las casas que acarrean agua aquí. Una noticia de 2020, con números del censo, dijo que más de 800 casas de Wyoming no tienen plomería completa. No es lo mismo que acarrear, porque una casa con cisterna puede tener plomería completa. Cerca de Pavillion, el estado puso 19 cisternas en el invierno de 2013 a 2014 y pensaba poner 16 más. A esas casas les llevaban en camión agua tratada del pueblo. La ayuda del agua iba a durar de seis a ocho años, y no encontramos qué pasó después. En la reserva Wind River, no encontramos una cuenta de casas que acarrean agua.",
+  "health": [
+    {
+      "statement": "Cuando las casas de la Alaska rural reciben agua por tubería, la gente probablemente tiene menos infecciones de los pulmones, la piel y el estómago.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 1,032 personas en cuatro aldeas del oeste de Alaska, 3 años antes y 3 años después de que llegaron las tuberías. El uso de agua subió de más o menos 1.5 a 25.7 galones al día por persona. Las visitas a la clínica bajaron 16% por infecciones respiratorias, 20% por infecciones de la piel y 38% por infecciones del estómago. No hubo una aldea de comparación, y una aldea donde solo algunas casas recibieron tuberías no tuvo un cambio claro.",
+      "sources": [
+        "PMID:26837837",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+      ]
+    },
+    {
+      "statement": "Vivir donde pocas casas tienen agua por tubería puede aumentar el riesgo de terminar en el hospital por neumonía, gripe o infecciones de la piel. Parece que importa tener suficiente agua para lavarse, no solo agua limpia para tomar.",
+      "certainty": "low",
+      "who_studied": "Un estudio de registros de hospital de personas nativas de la Alaska rural, de 2000 a 2004. Las regiones donde menos casas tenían agua tuvieron unas 2.5 veces las hospitalizaciones por neumonía y gripe, y unas 1.9 veces las de infecciones de la piel. Las hospitalizaciones por diarrea no fueron distintas. Comparó lugares, no personas, así que no puede comprobar la causa. Las casas con mucha gente o los bajos ingresos podrían influir.",
+      "sources": [
+        "PMID:18382002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636427"
+      ]
+    },
+    {
+      "statement": "El agua guardada en casa probablemente se contamina con gérmenes, aunque estuviera limpia al principio.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de agua guardada en 43 casas sin tuberías en dos aldeas nativas de Alaska, de 2018 a 2019. Unas 30 de cada 100 muestras tenían bacterias coliformes, una señal de advertencia, y 2 de cada 100 tenían E. coli. Parte de esa agua venía de ríos, lluvia o hielo, así que no todos los gérmenes entraron en casa.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469"
+      ]
+    },
+    {
+      "statement": "Una estación para lavarse las manos en casa, con su propio tanque de agua, puede ayudar a la gente a lavarse con agua limpia más seguido. Todavía no sabemos cuántas enfermedades evita.",
+      "certainty": "low",
+      "who_studied": "Entrevistas con 147 hogares en 14 comunidades nativas de Alaska que recibieron una unidad llamada Mini-PASS. De los 139 que dijeron cómo se lavan, el 65% usaba sobre todo la estación, y las casas que la tenían por más tiempo tenían más probabilidad de usarla. También parecían acarrear un poco más de agua, pero eso puede ser casualidad.",
+      "sources": [
+        "PMID:41134308"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés y niños pequeños, los mayores, las personas con el sistema inmunitario débil y las familias grandes que comparten poca agua. También es más difícil para quienes no pueden levantar o cargar mucho, no tienen camioneta o viven lejos de una estación. Las tormentas de invierno pueden cerrar caminos por días, así que una casa que acarrea agua se puede quedar sin ella.",
+  "limits": [
+    {
+      "label": "Uso de agua donde se ven beneficios para la salud",
+      "value": "8-14",
+      "unit": "gallons a day per person",
+      "note": "De una guía de capacitación para operadores de agua de Alaska. Cuenta lavarse además de tomar. Es una meta, no una ley.",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "label": "Lo que usaban las aldeas del estudio antes de las tuberías",
+      "value": "1.5",
+      "unit": "gallons a day per person",
+      "note": "Después de que llegaron las tuberías, fue de 25.7.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Llene solo donde el agua está tratada para tomar. Pregunte antes al pueblo o al sistema de agua, porque algunas pueden ser para el ganado o para obras. No tome agua de un arroyo, un estanque o tanque para ganado, ni de un pozo viejo de molino de viento.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "Guarde el agua para tomar en un garrafón de boca pequeña con tapa que cierre bien. Sírvala vaciándola, sin meter tazas. Nunca use uno que haya tenido combustible, químicos agrícolas o cloro. Límpielo seguido: lávelo con jabón de platos, enjuáguelo y agítelo con 1 cucharadita de cloro simple, sin aroma, en 1 cuarto de galón de agua. Espere 30 segundos, vacíelo y deje que se seque al aire.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "¿Tiene una cisterna con agua tratada, pero cree que entraron gérmenes? Los CDC dicen: cierre las válvulas del suavizador o filtro. Agregue 3 tazas de cloro simple, sin aroma, por cada 100 galones de agua. Abra cada llave hasta oler el cloro. Espere al menos 12 horas. Vacíela, llénela con agua limpia y deje correr las llaves hasta que no huela. No tome el agua antes.",
+      "cost": "lo que cuesten el cloro y volver a llenarla",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "Nunca se meta ni se asome dentro de una cisterna. El aire de adentro lo puede matar. Nunca mezcle cloro con amoníaco. Aleje a los niños de la tapa abierta. Los CDC dicen que vacíe el agua con cloro al drenaje de la ciudad. ¿No tiene? No la eche a un arroyo o lago, ni un tanque entero al sistema séptico. Bombéela a terreno abierto, lejos del pozo, la huerta y los animales.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/print/document-search/pub2476"
+    },
+    {
+      "step": "¿Entró agua de inundación, basura de una tormenta o combustible a la cisterna? No la use. El cloro no funciona bien después de una inundación, y nada que agregue quita el combustible o los químicos agrícolas. Use agua embotellada. Pida que un servicio la vacíe y la limpie desde afuera, y luego analice los gérmenes. Pida botellas al laboratorio agrícola del estado: 307-742-2984.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "¿No tiene nada de agua tratada? Déjela asentar o cuélela, y luego hiérvala a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura. Nunca use una estufa de campamento ni una parrilla adentro: los gases pueden matar. Para un bebé, use agua embotellada o fórmula lista para tomar. Hervir hace más fuertes el nitrato, el arsénico y el uranio, y no arregla el combustible ni los químicos agrícolas.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Pida que lo conecten, y apúntese en la lista aunque sea larga. En la reserva Wind River, llame a la oficina de agua de la tribu: 307-332-3458 para Fort Washakie, o 307-332-6120 para Ethete y Arapahoe. Pregunte también por la ayuda del Indian Health Service (Servicio de Salud Indígena). En otros lugares, llame al pueblo o distrito de agua más cercano, y pregunte cuándo.",
+      "cost": "preguntar es gratis",
+      "source": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Shoshone Utility Organization, el agua de Fort Washakie (307-332-3458)",
+      "why": "El agua tribal de Fort Washakie. Para Ethete o Arapahoe, empiece por la oficina principal de la tribu Northern Arapaho, 307-332-6120.",
+      "url": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf"
+    },
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), la oficina del agua potable de Wyoming (1-800-227-8917)",
+      "why": "Pregunte si se analiza el agua de una estación, y si hay algún aviso.",
+      "url": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    },
+    {
+      "name": "Laboratorio del Departamento de Agricultura de Wyoming, en Laramie (307-742-2984)",
+      "why": "Botellas para analizar una cisterna o un pozo.",
+      "url": "https://agriculture.wy.gov/water-testing"
+    },
+    {
+      "name": "2-1-1 de Wyoming (marque 2-1-1, o mande su código postal por texto al 898211)",
+      "why": "Ayuda local con refugio, comida, renta y cuentas. Contestan entre semana. No encontramos que atiendan de noche.",
+      "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/"
+    }
+  ],
+  "honest_limits": "No encontramos una página de Wyoming sobre cómo acarrear agua, limpiar una cisterna o tirar su agua con cloro. No encontramos una lista de estaciones para llenar, ni una regla sobre quién puede vender agua acarreada, así que pregunte al que la lleva de dónde viene. Faltan registros sobre el agua acarreada en Wind River. Eso no quiere decir que nadie la acarree ahí. Los estudios de salud se hicieron en pueblos de Alaska, y no encontramos ninguno parecido en Wyoming. No pueden decirle si su agua está limpia hoy. Solo una prueba puede. No tener tubería no es culpa de la familia.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. 800 homes: https://www.wyomingpublicmedia.org/post/report-highlights-corners-mountain-west-lacking-running-water (census survey 2017; confirm the year of the story). Pavillion: https://www.wyomingpublicmedia.org/natural-resources-energy/2014-05-06/water-deliveries-begin-to-pavillion . Called December 31, 2026, number is right: 307-332-6120 (Northern Arapaho Tribe), 307-332-3458 (Shoshone Utility). Only the number was checked, not the open questions."
+}

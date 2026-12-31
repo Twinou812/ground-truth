@@ -1,0 +1,112 @@
+{
+  "id": "radon",
+  "name": "Radón (un gas dentro de las casas)",
+  "category": "home",
+  "what_it_is": "El radón es un gas radiactivo que se forma en la tierra y se puede acumular dentro de las casas. No se ve, no huele y no tiene sabor. La única manera de saber el nivel en su casa es hacer una prueba.",
+  "where_it_comes_from": "El radón se forma cuando se descompone el uranio natural del suelo y la roca. Entra por grietas y huecos, sótanos y espacios debajo de la casa. El estado dice que la casa promedio de Montana tiene 5.9 pCi/L de radón. El promedio del país es 1.3, y la EPA dice que hay que arreglar la casa si tiene 4 o más.",
+  "health": [
+    {
+      "statement": "Respirar radón por muchos años sí aumenta el riesgo de cáncer de pulmón. En EE. UU. es la segunda causa principal de cáncer de pulmón, después de fumar.",
+      "certainty": "strong",
+      "who_studied": "La EPA, que calcula unas 21,000 muertes por cáncer de pulmón al año (podrían ser de 8,000 a 45,000), un número que también usan los CDC. Trece estudios europeos de 7,148 personas con cáncer de pulmón y 14,208 sin él encontraron que el riesgo subía de forma constante cuando subía el radón en la casa. Siete estudios de Norteamérica apuntaron a lo mismo.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "El radón es mucho más peligroso para las personas que fuman. Con 4 pCi/L toda la vida, la EPA calcula que unas 62 de cada 1,000 personas que fuman podrían tener cáncer de pulmón, y unas 7 de cada 1,000 que nunca fumaron.",
+      "certainty": "strong",
+      "who_studied": "Los cálculos de riesgo de la EPA, que salen de un modelo, no de contar casos. Los estudios europeos también encontraron un riesgo mucho más alto en las personas que fuman.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "No se sabe si los niños tienen más riesgo de cáncer que los adultos con el mismo nivel de radón. Puede que reciban una dosis más grande porque respiran más rápido.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay suficientes datos para saberlo.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que fuman o fumaban, y las que pasan mucho tiempo en un edificio con mucho radón, sobre todo en el piso más bajo o en un sótano.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para arreglar una casa",
+      "value": "4",
+      "unit": "pCi/L o más",
+      "note": "Es un consejo, no una línea segura. La EPA dice que no se conoce ningún nivel seguro, y que se piense en arreglar una casa que tenga entre 2 y 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Promedio dentro de las casas de EE. UU.",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "El aire de afuera tiene en promedio 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Llame a la línea estatal del radón, 1-800-546-0483, y pida una prueba de bajo costo. Algunas oficinas de salud del condado también tienen: Missoula 406-258-4755, Gallatin 406-582-3120, Cascade 406-454-6950, Ravalli 406-375-6565, y el condado de Lincoln, en Libby, 406-283-2442.",
+      "cost": "varía",
+      "source": "https://deq.mt.gov/air/Programs/radon"
+    },
+    {
+      "step": "Ponga la prueba en el piso más bajo donde vive su familia y siga las instrucciones. El invierno es la mejor época, porque las ventanas y puertas están cerradas. Al terminar, séllela y mándela por correo de inmediato.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Si una prueba corta da 4 o más, haga una segunda. Si el promedio de las dos es de 4 o más, haga arreglar el problema. Entre 2 y 4, piense en arreglarlo.",
+      "cost": "varía",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Para arreglarlo, un contratista por lo general pone un tubo y un ventilador que sacan el radón afuera. Pídale revisar que el humo de calentadores de gas, petróleo o leña siga saliendo afuera. Compare precios. Haga otra prueba después. Abrir ventanas no basta: el radón suele volver unas 12 horas después de cerrarlas. Solo sellar grietas no ha demostrado funcionar bien.",
+      "cost": "varía; la EPA dice que cuesta más o menos lo mismo que otras reparaciones comunes de la casa",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Revise al contratista antes de pagar. Pida ver un certificado de NRPP o NRSB, los dos programas nacionales que certifican a los contratistas de radón.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/radon/find-radon-test-kit-or-measurement-and-mitigation-professional"
+    },
+    {
+      "step": "¿Va a comprar una casa? En Montana, el vendedor debe decirle por escrito lo que sabe de pruebas o arreglos por radón, y usted puede echarse atrás en los 3 días después de recibir ese formulario. ¿No hay prueba? Pida una antes de comprar. ¿Renta? Haga usted la prueba y dé el resultado por escrito al dueño.",
+      "cost": "gratis",
+      "source": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0200/part_0050/section_0020/0700-0200-0050-0020.html"
+    },
+    {
+      "step": "No fume adentro. El radón y el tabaco juntos son mucho peores que cada uno por separado. Para recibir ayuda gratis para dejar de fumar, llame al 1-855-DÉJELO-YA (1-855-335-3569).",
+      "cost": "gratis",
+      "source": "https://cdc.gov/tobacco/campaign/tips/spanish/dejar-fumar/llamar-linea-dejar-fumar/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea estatal del radón (1-800-546-0483)",
+      "why": "Pida una prueba de bajo costo, y ayuda si el resultado sale alto.",
+      "url": "https://deq.mt.gov/air/Programs/radon"
+    },
+    {
+      "name": "National Radon Helpline (línea nacional de ayuda sobre el radón; 1-800-557-2366)",
+      "why": "Hable con una persona sobre el radón. Si necesita ayuda para arreglar una casa, llame al 1-800-644-6999. No sabemos si atienden en español.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "Departamento ambiental del estado, DEQ (406-444-2544)",
+      "why": "Pregunte quién puede contestar sobre el radón si la línea está ocupada.",
+      "url": "https://deq.mt.gov/air/Programs/radon"
+    }
+  ],
+  "honest_limits": "Su código postal no le dice el nivel de su casa, y la prueba de un vecino tampoco. La EPA tiene un mapa del radón por condado, pero dice que no se use para decidir si hacer la prueba, porque se han encontrado casas con radón alto en todas las zonas. El radón sube y baja con la temporada y el clima, así que una prueba corta puede no mostrar el promedio del año. El promedio del estado viene, hasta donde sabemos, de casas que hicieron la prueba, no de todas. Los números de personas que podrían enfermarse de cáncer son cálculos, no una predicción para usted.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. DEQ radon page read Dec 29, 2026: 5.9 pCi/L average, 1.3 for the country, county kit list. The 3 days: MCA 70-20-502(2)(c), 'unless the buyer and seller have otherwise agreed in writing'."
+}

@@ -1,0 +1,166 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. Toxins can get into tap water when a water system draws from a lake or river with a bloom. Nitrogen and phosphorus from fields, manure and yards help them grow. In 2026 the state listed warnings for five lakes: Twin Lakes in Spink County (June 15), Wall Lake in Minnehaha County (August 11), Clear Lake in Hamlin County (August 18), and Lake Poinsett in Hamlin County and Lake Albert in Kingsbury County (both September 15). At Lake Mitchell, the city closed the beach on July 31, 2026. State warnings end with the calendar year, so on January 1 these are history. They show where blooms have come before.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC warns about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur, and cattle and other animals that drink from a pond or lake. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "Level the city of Mitchell uses to warn swimmers at its lake",
+      "value": "8",
+      "unit": "ppb",
+      "note": "The city tests every week from Memorial Day to Labor Day. This is the city's level. The state's page gives no level for its own warnings. If a sign or warning is up, follow it.",
+      "source": "https://extension.sdstate.edu/beach-closings-and-harmful-algal-blooms"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: babies and preschool children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Advice for 10 days of drinking. EPA says people who are pregnant, on dialysis or have liver disease may also need care.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: babies and preschool children",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "South Dakota legal limit for tap water",
+      "value": "none",
+      "unit": "",
+      "note": "We found none. The state's algae page says nothing about tap water.",
+      "source": "https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Does the water look like green paint, pea soup or foam, or have scum on it? Stay out, and keep children, dogs and farm animals out. The state says: when in doubt, stay out. Check its warning list and map first. No warning doesn't mean no bloom, because most lakes aren't checked all the time.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water company send a do-not-drink notice for algae toxins? Read who it covers. Those people, and pets, should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. Showers, baths and dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake, pond or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Adding chlorine can let more toxin out. Ask the state how to test: 605-773-3754. Afterward, flush the pipes and change the filters before you use the water.",
+      "cost": "cost of bottled water; test prices vary",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Do cattle or other animals drink from a pond or lake with a bloom? Move them to clean water, and fence off the bloom if you can. The state says these toxins can kill pets and livestock, and to see a vet if an animal was exposed. Don't eat fish from a bloom. That part is ours: the state's page gives no fish advice.",
+      "cost": "varies",
+      "source": "https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx"
+    },
+    {
+      "step": "Saw a bloom, or did a person or animal get sick? Report it to the state: 605-773-3623. Your report can put up a warning that protects someone else. We found no number for nights or weekends. On tribal land, tell your tribe's environment office too.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR), algae blooms (605-773-3623)",
+      "why": "Report a bloom, or ask about a warning on a lake.",
+      "url": "https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx"
+    },
+    {
+      "name": "South Dakota's bloom map (state viewer)",
+      "why": "Shows lakes with a state warning.",
+      "url": "https://sdbit.maps.arcgis.com/apps/instant/sidebar/index.html?appid=45804d54f0bb4ba5ae20b9228ce1f28a"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "DANR Drinking Water Program (605-773-3754), or EPA Region 8 for tribal systems (1-800-227-8917)",
+      "why": "Questions about algae toxins and your tap water. Ask your water system first: the number is on your bill.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    }
+  ],
+  "honest_limits": "This app may not show today's warnings, and blooms can change in a day. We read the state's warning list from a copy made in October 2026, so later ones may be missing. Most South Dakota lakes, ponds and stock dams aren't tested, so a lake that isn't listed may still have a bloom. We couldn't find if the beach at Lake Mitchell opened again. A warning for a lake is about swimming and animals, not about tap water. We found no results of toxin tests in South Dakota's treated tap water, so ask your water system if it uses a lake or river and if it tests.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) 605-773-3754 is the DANR Drinking Water Program, on its program page, the 2025 compliance report and the 2020 permitting guide; weekdays 8 to 5 Central is from the 2021 Public Notification Handbook. (b) State lab 605-773-3368 and 1-800-738-2301 (in state only) and prices: https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/ , 'Content last updated: September 22, 2026', read again today; shipping and turnaround are not on it. Bottle order form: test-a-private-well page, updated October 5, 2026. (c) The state's test of a new well covers bacteria, nitrate, sodium, sulfate and conductivity: https://danr.sd.gov/OfficeOfWater/DrinkingWater/NewWellSamplingProgram.aspx (read by the source helper). (d) EPA Region 8 1-800-227-8917: EPA contact list updated May 27, 2026; no after-hours number on it. (e) 2025 compliance report (May 9, 2026): 13 violations of a legal limit: nitrate 1, gross alpha 5, combined radium 3, E. coli 4. It names no system and doesn't say if tribal systems are in it. The PDF tables came through scrambled: HUMAN CHECK. (f) EPA violation records pulled December 28, 2026 by the source helper. (g) EPA's old hotline number, the operators' weekend line and staff members' own lines are left out on purpose. || ALGAE. Whole card. Health, EPA advice levels, notice, boiling and lake-water-home steps: word for word the second-read Kentucky card (which took them from the checked Oregon and California cards). STATE PAGE https://danr.sd.gov/Conservation/WatershedProtection/HAB.aspx , read again today from a copy of October 23, 2026: report by phone 605-773-3623; 'When in doubt, stay out!'; 'toxins that can be harmful to people and fatal to pets and livestock'; 'see a veterinarian if an animal is exposed'; 'Shower immediately'; 'Advisories expire at the end of the calendar year'; five 2026 warnings with dates. It gives NO toxin level and nothing on fish or tap water. LAKE MITCHELL: SDSU Extension, updated August 11, 2026: closed July 31, weekly tests, warning at 8 micrograms per liter. 'Most lakes aren't tested' and the nitrogen and phosphorus line are general knowledge: CHECK. 'Fence off the bloom' and the fish line are ours. Boiling and filter step links to Oregon's state health page, because no South Dakota or federal page we read says it. AFTER JANUARY 1, 2027 the five warnings are over: reword then. HUMAN CHECK: a vet on the livestock step. || SECOND READER, December 28, 2026: Lakes, dates, both phones, Mitchell's 8 micrograms and July 31 match. Only step 6 was shortened."
+}

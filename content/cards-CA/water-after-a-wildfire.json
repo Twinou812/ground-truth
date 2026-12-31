@@ -1,0 +1,143 @@
+{
+  "id": "water-after-a-wildfire",
+  "name": "Water after a wildfire",
+  "category": "water",
+  "what_it_is": "When a fire burns through a town, the water pipes can take in harmful chemicals. The best known is benzene, which is also in smoke and gasoline. You often can't see, smell or taste it at levels that matter. In Paradise after the 2018 fire, and in Los Angeles after the 2025 fires, most homes left standing that were tested did not have a high level. Only a test can tell.",
+  "where_it_comes_from": "Fire melts plastic pipes and meters. So much water runs out that the pipes lose pressure and can suck in smoke and melted plastic. The chemicals soak into the pipe walls and leak back out for weeks or months. It was first seen in Santa Rosa in 2017. In Paradise, after the 2018 fire, benzene was found at 29% of connections to burned buildings and 2% of connections to standing homes. The town's notice for standing homes lasted until May 2020. After Oregon's 2020 fires, 7 of 25 water systems tested went over a limit or health level. After the January 2025 Los Angeles fires, nine water systems told people not to drink or boil the water. The last notice was lifted by May 9, 2025. Researchers then tested 53 homes. One had benzene just over the state limit.",
+  "health": [
+    {
+      "statement": "Benzene does cause cancer of the blood (leukemia) in people who breathe a lot of it for years.",
+      "certainty": "strong",
+      "who_studied": "The World Health Organization's cancer agency says benzene causes cancer. A review of 15 studies of workers found leukemia more often in those exposed to benzene, and more with more exposure. These people breathed it at work for years. That is far more than a few weeks of tap water after a fire.",
+      "sources": [
+        "PMID:20584305",
+        "PMID:29107678"
+      ]
+    },
+    {
+      "statement": "Lower amounts of benzene, breathed for years, likely lower the number of blood cells the body makes.",
+      "certainty": "moderate",
+      "who_studied": "Government scientists compared 250 workers who breathed benzene with 140 who did not. White blood cells and platelets were lower, even in workers with levels under the legal limit for U.S. workplaces.",
+      "sources": [
+        "PMID:15576619"
+      ]
+    },
+    {
+      "statement": "Benzene may raise the risk of leukemia in children.",
+      "certainty": "low",
+      "who_studied": "A review of 29 studies found a certain childhood leukemia a little more often when mothers were around solvents, paint or gasoline in pregnancy. A review with a Swiss study found more leukemia in children who lived very close to gas stations, but it rested on few children. Neither one measured benzene in water.",
+      "sources": [
+        "PMID:25333868",
+        "PMID:34652533"
+      ]
+    },
+    {
+      "statement": "We don't know how much harm comes from drinking or washing with fire-polluted water for days or weeks.",
+      "certainty": "unknown",
+      "who_studied": "Scientists have tested the water after fires, but we found no study that followed the health of the people who used it. The closest is a U.S. health agency study of about 155,000 Marines and sailors. Their base had solvents, some of it benzene, in its water for decades. Years later, some blood cancers were 1.2 to 1.7 times as common in them as in Marines from a base without those solvents in its water. That was a different mix of chemicals, and often months or years of use.",
+      "sources": [
+        "PMID:34423333",
+        "PMID:39446420"
+      ]
+    }
+  ],
+  "most_at_risk": "People who go back to a burned area early, before the water is tested. Homes where a building on the same water line burned, homes left empty for months, and homes with melted plastic pipe. Homes on private wells, because no water company tests them. Babies and people who are pregnant should be extra careful until a test is clear.",
+  "limits": [
+    {
+      "label": "California legal limit for benzene (public water)",
+      "value": "1",
+      "unit": "ppb",
+      "note": "EPA's limit is 5 ppb, so California's is stricter. After a fire, use 1 ppb.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "EPA legal limit for benzene (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "The violations in this app follow EPA's list, so they may not show a system that is over 1 but under 5.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/ccr/mcls_epa_vs_dwp.pdf"
+    },
+    {
+      "label": "California health goal for benzene",
+      "value": "0.15",
+      "unit": "ppb",
+      "note": "A goal, not a rule.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Private wells and the pipes in your own home",
+      "value": "none",
+      "unit": "",
+      "note": "No one checks these for you. Use 1 ppb as a yardstick.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/programs/documents/benzenecustomeradvisoryfinal.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "First, find out if there is a notice for your address. Check your water company's website, call the number on your bill, and look at your county's alerts. California has no public list of every notice. If the fire reached your area and you can't find out, use bottled water. Until you know, don't boil tap water, and wash only with cool or lukewarm water.",
+      "cost": "free; bottled water costs vary",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/emp/wildfire_recovery"
+    },
+    {
+      "step": "Know the four notices. Boil water: boil it 1 minute (3 above 6,500 feet). But if homes burned on your water lines, use bottled water until you hear benzene was checked. Do not drink: bottled water only; short, lukewarm showers until you hear benzene was checked. Do not drink, do not boil: bottled water; short, cool showers; no baths. Boiling can put benzene in the air. Do not use: don't use it at all.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/emp/wildfire_recovery"
+    },
+    {
+      "step": "Don't count on a home filter or pitcher to make the water OK during a notice. They aren't built for the high levels a fire can cause. Use bottled water for pets, baby formula, ice and brushing teeth too.",
+      "cost": "cost of bottled water",
+      "source": "https://engineering.purdue.edu/PlumbingSafety/resources/After-a-Wildfire-Water-Safety-in-Buildings-2025-01-12.pdf"
+    },
+    {
+      "step": "When the notice is lifted, flush your own pipes before you use the water. Open windows. Run every cold tap about 5 minutes, outside ones too. Then run each hot tap until it turns cold. Run the refrigerator's water for several minutes, then change its filter. Throw out old ice and the next three batches.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/drinking_water/programs/documents/benzenecustomeradvisoryfinal.pdf"
+    },
+    {
+      "step": "Test your tap if your pipes, your meter or a building on your water line burned. Flush first. Then let the water sit unused 72 hours if you can, at least 8. Use cold water from an unfiltered kitchen tap. Throw out the first two cups, then fill the bottles. Ask a state-accredited lab for the full \"EPA 524.2\" list. Benzene over 1 ppb, or anything over its legal limit? Use bottled water, flush, test again, and call your water company.",
+      "cost": "about $150 to $350",
+      "source": "https://www.waterboards.ca.gov/drinking_water/programs/documents/benzenecustomeradvisoryfinal.pdf"
+    },
+    {
+      "step": "Rebuilding, or is the lot next door burned? Ask your water company in writing if the line from the main to your meter was tested or replaced. Do this before you hook up a house or trailer. Old plastic line can keep leaking chemicals.",
+      "cost": "free to ask",
+      "source": "https://engineering.purdue.edu/PlumbingSafety/project/opinions/Opinion-Revision-CA-Code-Drinking-Water-Post-Fire-2025-02-26.pdf"
+    },
+    {
+      "step": "On a private well? Don't drink or boil the water until it's tested. If wires or the pump look burned, don't touch them. Call a licensed well contractor. Turn off the pump's power before you look for melted pipe, tanks and caps. Test for bacteria at the least. If parts burned or the fire was heavy nearby, add the full 524.2 list and metals.",
+      "cost": "bacteria test about $30 to $70; full 524.2 list about $150 to $350",
+      "source": "https://cdc.gov/environmental-health-services/php/water/private-wells-after-a-wildfire.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water company (number on your water bill)",
+      "why": "Ask what notice covers your address, what they tested for, how long the water sat first, and the results for your street.",
+      "url": "https://www.waterboards.ca.gov/water_issues/programs/emp/wildfire_recovery"
+    },
+    {
+      "name": "State Water Board SAFER program (916-445-5615)",
+      "why": "For homes with no safe water, and for private wells. Ask if a free test program covers you. Email: SAFER@waterboards.ca.gov.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "name": "State map of accredited labs (website)",
+      "why": "Find a lab. Call first and ask: \"Do you do EPA 524.2 for homes?\" and \"What does it cost?\"",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    },
+    {
+      "name": "Your county environmental health office",
+      "why": "For private wells and very small shared systems.",
+      "url": "https://cdc.gov/environmental-health-services/php/water/private-wells-after-a-wildfire.html"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after using the water. Free, day and night. Call 911 for trouble breathing or fainting.",
+      "url": "https://calpoison.org/contact"
+    }
+  ],
+  "honest_limits": "This app doesn't show live notices. When a water system is cleared, that covers its pipes, not the pipes in your home or on your land. Experts disagree on how to test. The state has water systems test for benzene, saying it is a good sign of the other chemicals, and its 2019 advice for homes says to let water sit at least 8 hours. Purdue University scientists say that can miss things. They want 72 hours and a list of 51 chemicals. EPA said in 2021 that benzene is \"not a perfect indicator\", because some water with no benzene had other chemicals, and that longer waits find more. In 2025, Los Angeles water systems did use 72 hours. That is why we suggest the longer wait and the full list. Even a clean test shows only that day. The state's fire recovery page says nothing about private wells.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW card, written for California on 2026-12-26 by an AI helper so that OR can reuse the general part (health, notices, home pipes, wells). No base card behind it. For OR: change steps 1, 5 (lab), contacts 2, 3 and 4, the limits (OR may follow EPA's 5 ppb) and the last lines of honest_limits. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOTICES: state wildfire recovery page, last updated May 9, 2025. The page allows cold or lukewarm showers under 'do not drink, do not boil'; 'keep it short' is ours. That there is no public statewide list of notices: SOURCES-EXTRA-WATER.md section 3. 'Bottled water for pets, formula, ice, teeth' is ours. PARADISE: PMID 34423333, full text read: 9,800 of 11,000 connections burned; 5,056 samples; benzene in 29% of samples from lines to destroyed buildings (21% over 1 ppb), 2% to standing homes (1% over); highest 923 ppb; notice for standing homes until May 2020; taps in 136 standing homes 10 to 11 months later: benzene in 2, both under the limit, but methylene chloride in 26, four over 5 ppb. That one was more common in empty homes, with long standing time and where another building on the line burned. It may come from chlorine byproducts in old iron pipes, not the fire. 'Most homes left standing never have a high level' is our reading of 1% over the limit in Paradise and 1 of 53 homes in Los Angeles; both were tested late. PIPES: PMID 35647583, 39954443 (plastic pipe gives off benzene from 150 C; pipes dug up after fires leached benzene over the limit), 37841341 (soaks in and comes back out). OREGON 2020: https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/VOC-Key-Findings-2022.pdf : 25 systems sampled, 20 with some chemical found, 7 over a legal limit or health advisory, 31 benzene results over the limit; 'BTEX or benzene testing alone is not a good indicator of more widespread VOC contamination'. LOS ANGELES 2025: nine systems and May 9, 2025: state press release https://waterboards.ca.gov/press_room/press_releases/2025/pr20250509-la-wildfire-recovery.html . Los Angeles Times, Feb 21, 2025, gives early results over 1 ppb: Lincoln Avenue 30 of 296, Rubio Canon 6 of 100, LADWP 14 of 276 sites (8 after flushing); left off the card as they are old and changed fast. 53 HOMES: LA Fire HEALTH Study, news summary of May 2025, https://www.watereducation.org/aquafornia-news/researchers-find-drinking-water-safe-eaton-palisades-burn-areas ; the group's own page was not read. 'University-led' is from general knowledge of the group: HUMAN CHECK. 72 HOURS IN LOS ANGELES: Maven's Notebook, Jan 14, 2026, https://mavensnotebook.com/2026/01/14/from-flames-to-faucets-addressing-post-wildfire-water-contamination/ : over 1,500 samples, 8% with benzene. DISAGREEMENT: the state's reasoning is quoted from the Los Angeles Times, not from a state page. Law: Health and Safety Code 116596 makes the state require benzene tests after a fire of 300 acres or more that damaged a connected building. Purdue: letter dated Feb 17, 2025, posted Feb 26. EPA 2021 also lists 8, 24, 48 and 72 hours as used in the past. We found no newer state advice for homes than August 2019. HUMAN CHECK: ask the state if there is one. HOME TEST: state sheet: throw away the first two cups, no filter on the faucet, 'minimum of 8 hours'. PRICES: state well guide, June 2025: VOC package $150 to $350, coliform $30 to $70. FILTERS: Purdue sheet, Jan 12, 2025; EPA 2021 says filters 'can be effective' when well kept but can be overwhelmed. WELLS: CDC, updated Aug 18, 2026. HEALTH: PMID 20584305 (any leukemia 1.72 times, 1.37 to 2.17); 29107678 is a news report of the cancer agency's meeting with no abstract; its title and subject headings only were read. 15576619: 'below 1 ppm'. 25333868: 28 case-control and 1 cohort study; solvent 1.25, paint 1.23, petroleum 1.42. 34652533: pooled 2.01 (1.25 to 3.22) from four studies; the Swiss result itself was 1.08 and not clear. 24552493: 154,932 at the base; other solvents were the main ones. Whether benzene in water does the same as in air was not studied in these. HUMAN CHECK: a toxicologist should read the health section, and someone at the state drinking water division the notices step. PHONES NOBODY HAS CALLED: 916-445-5615, 1-800-222-1222. || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): Step 2: EPA 2021 (addressing-contamination ... after-wildfires_508.pdf): 'until VOC contamination is ruled out, boiling the water or hot water use (e.g., showering) could create an inhalation risk', so a plain boil notice no longer stands alone; boil times from CDC (germs card). Step 5: the source is now the state sheet (Method 524.2, kitchen tap, 8 hours after flushing, no filter, second sample, 1 ug/L); 72 hours and the full list are Purdue's; prices are from the state well guide. Step 7: CDC 'Turn off power to the pump before inspecting'; 'don't boil' is ours. Camp Lejeune: the 2014 study (PMID 24552493) was replaced by the 2024 follow-up (PMID 39446420: 154,821 at the base; all myeloid cancers 1.24, 1.03 to 1.49; acute myeloid leukemia 1.38, 1.03 to 1.85; mostly trichloroethylene). The 2014 line said the numbers were too small to be sure, which is no longer the newest finding. 'University-led' taken out. || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): 'No baths' under 'do not drink, do not boil' comes from Oregon's notice template for wildfires ('Do not take baths', 'Limit shower time (use lukewarm water and ventilate area)', https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/publicnotices/do-not-drink-notice-template-wildfire.pdf ); California's page speaks only of 'cold and tepid' water for showering. || SECOND READER OF THE OREGON CARD, 2026-12-26 (../OR/CHECK-OR-CARDS-2.md): under a plain 'do not drink' this card said 'showers are fine'. The state's page does allow showers, but EPA (2021) says that until these chemicals are ruled out, hot water use such as showering could be a breathing risk, and Oregon's fire notice limits showers. So: short and lukewarm until benzene is checked. Camp Lejeune range corrected to 1.2 to 1.7 (myelodysplastic and myeloproliferative syndromes 1.68). Step 5: the state sheet says throw out the first two cups and repeat the same steps for a second sample; 'anything over its legal limit' is ours, because methylene chloride went over in Paradise homes."
+}

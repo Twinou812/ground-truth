@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { pickActions, topActions } from "../src/lib/actions";
 import { loadState } from "../src/lib/data";
-import { FISH_CARDS, fishLine, fishState, type FishHere } from "../src/lib/fish";
+import { FISH_CARDS, fishLine, fishState, fishLineKey, type FishHere } from "../src/lib/fish";
+import { fullDate } from "../src/lib/dates";
 import { translate } from "../src/lib/i18n";
 import { buildReport, type Report } from "../src/lib/lookup";
 import { STATES } from "../src/lib/states";
@@ -35,6 +36,11 @@ t("three about drinking water keep their places, and it stands right under the b
 });
 t("no such advice changes nothing", () => { const r = rep([note("nearby", 1), note("water", 5)], [], [sys]); assert.deepEqual(topActions(r), { box: pickActions(r), under: null }); });
 
+t("old advice says when it was written, and that nothing newer was found", () => {
+  assert.equal(fishLineKey("2026-12-30"), "act_fish"); assert.equal(fishLineKey("2003-07"), "act_fish_dated");
+  assert.equal(translate("en", "act_fish_dated" as "act_fish", { fish: "x", date: fullDate("2003-07", "en")! }), "If you fish, the state says not to eat x. That advice is from July 2003, and we found nothing newer.");
+  assert.match(translate("es", "act_fish_dated" as "act_fish", { fish: "x", date: fullDate("2003-07", "es")! }), /Ese consejo es de julio de 2003, y no encontramos nada más nuevo/);
+});
 t("a long list of kinds gets short words at the top, and only there", () => {
   const long = { ...f("flathead catfish, gar, bowfin, drum, pickerel or largemouth bass 16 inches or longer", "the Felsenthal refuge"), short: { en: "some kinds of fish", es: "ciertos peces" } };
   assert.ok(fishLine([long])!.text.en.startsWith("flathead catfish"));
@@ -98,7 +104,7 @@ async function real() {
       for (const x of r.fish) waters.add(x.from.en);
       const line = fishLine(r.fish)!;
       for (const l of ["en", "es"] as const) {
-        const s = translate(l, "act_fish", { fish: line.text[l], date: line.as_of });
+        const s = translate(l, fishLineKey(line.as_of) as "act_fish", { fish: line.text[l], date: line.as_of });
         assert.ok(!/[{}]|undefined/.test(s), s);
         if (l === "en" && s.length > long.length) long = `${z.zcta}: ${s}`;
       }

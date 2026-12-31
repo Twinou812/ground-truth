@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Springs, sinkholes and cave country water",
+  "category": "water",
+  "what_it_is": "Parts of Pennsylvania sit on karst: limestone full of cracks, caves and sinkholes. A sinkhole is a hole or dip where the ground has settled or washed away and rain drains straight down. In karst, that water can run underground fast and come out at a spring or a well with very little cleaning along the way.",
+  "where_it_comes_from": "In karst, rain doesn't seep slowly through soil that filters out some germs. Rain, manure, septic waste, oil and trash can wash down a sinkhole and skip that filter. So a spring or a well can look clear and cold and still carry germs. The state names 14 counties where sinkholes are common: Adams, Berks, Bucks, Centre, Chester, Cumberland, Dauphin, Franklin, Lancaster, Lebanon, Lehigh, Montgomery, Northampton and York. The ground can also open under a yard, a road or a house, often after heavy rain or where a pipe leaks.",
+  "health": [
+    {
+      "statement": "Drinking spring or well water that no one treats does make people sick at times, with diarrhea, vomiting and cramps. Some outbreaks have been deadly.",
+      "certainty": "strong",
+      "who_studied": "CDC scientists reviewed 248 U.S. outbreaks tied to untreated groundwater from 1971 to 2008. At least 23,478 people got sick and 13 died. In 172 of the outbreaks they could look for causes. Human sewage was the top source of the germs. In 45 of them, germs had moved fast through rock such as karst. In 36, heavy rain or a flood came first.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Water from a spring in cave country likely carries germs, even when it looks clear.",
+      "certainty": "moderate",
+      "who_studied": "University of Kentucky scientists tested Royal Spring in Georgetown about once a week for a year. They found E. coli in almost every sample, from 12 to 1,733 per 100 milliliters. They looked for one dangerous kind of E. coli (O157:H7) and did not find it. In Ireland, ten years of tests at 132 water supplies found that wells and springs in karst limestone were more likely to have E. coli than those in rock that holds little water.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "Cryptosporidium, a parasite that causes diarrhea, can travel from a sinkhole to a spring and to a well. Chlorine does not kill it well.",
+      "certainty": "moderate",
+      "who_studied": "A 2011 study took 36 water samples from one karst system: a sinkhole, a spring and a well joined underground. The parasite was in 78 percent of them, in small amounts. The study tested water, not people. The summary we read doesn't say where the system is.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Spring water in farm country can also carry weed killers and fertilizer. We don't know whether the amounts found in one Kentucky study harm people who drink them for years, and we found no such study for Pennsylvania springs.",
+      "certainty": "unknown",
+      "who_studied": "In 2004, federal scientists took 48 samples from springs and streams along Sinking Creek, in Breckinridge County. Atrazine, a weed killer used on corn, was in every one. Two spring samples were over the drinking water limit. Nitrate stayed under its limit. A University of Kentucky study of 71,768 births found more early births in counties with more atrazine in public tap water. It compared counties, not what each mother drank, so it can't prove a cause.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Families whose home water comes from a spring, a shallow well or a cistern in limestone country, because no agency tests it for them. Babies, young children, older people and people with weak immune systems, because the same germs hit them harder. People who fill jugs at a roadside spring.",
+  "limits": [
+    {
+      "label": "EPA health goal for E. coli and total coliform",
+      "value": "0",
+      "unit": "",
+      "note": "None is the goal. Public systems must test for these. A roadside spring has no such rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for nitrate (public water)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL. Above this, no one should drink it, a baby above all. See the nitrate card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for atrazine (public water)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, as a yearly average. Atrazine is a weed killer used on corn.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Springs, private wells and cisterns",
+      "value": "none",
+      "unit": "",
+      "note": "Neither EPA nor the state sets limits for them or tests them. Use the levels above as yardsticks.",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/private-wells"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is the ground opening, or is your house cracking or tilting? Get everyone out, keep others away and call 911. If a gas or water line is near the hole, call that company too. Don't fill the hole yourself. Ask your township and an engineer first.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dcnr/conservation/geology/geologic-hazards/sinkholes"
+    },
+    {
+      "step": "Don't drink from a roadside spring, even a clear, cold one your family has always used. The water can change fast, so one good test doesn't settle it. Use tap water, or bottled water if you don't trust your tap.",
+      "cost": "free, or the cost of bottled water",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "step": "Tap out, and a spring is all you have? Let cloudy water settle or pour it through a clean cloth. Then boil it hard for 1 minute. Boiling kills germs. It doesn't take out fuel, metals, nitrate or farm chemicals. For a baby, use ready-to-feed formula or bottled water. If the water smells like fuel, don't use it at all.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Is your home on a spring, a well or a cistern? Test for germs and nitrate every year, after any flood, and when the water turns muddy or changes. If it turns muddy after rain, stop drinking it until a new test is good. Penn State's lab charges $70 for both (WD04).",
+      "cost": "$70 at Penn State's lab",
+      "source": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "step": "Never put trash, dead animals, oil, paint, farm chemicals or sewage in a sinkhole. It can end up in your own well, a neighbor's well or a town's water. Keep animals and their runoff out of sinkholes too.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/sinkholes"
+    },
+    {
+      "step": "Saw a spill, sewage or dumping going into a sinkhole? Call the state's emergency line, day or night: 1-800-541-2050. Tell neighbors on wells and springs to stop using the water until the state says more. If anyone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "Ask your home insurance company, in writing, if it covers sinkholes. Many policies leave them out unless you add it. The state's mine insurance does not cover limestone sinkholes.",
+      "cost": "free to ask",
+      "source": "https://dep.pa.gov/msi"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Pennsylvania Geological Survey (717-702-2017)",
+      "why": "Questions about sinkholes and the rock under your area.",
+      "url": "https://www.pa.gov/agencies/dcnr/conservation/geology/geologic-hazards/sinkholes"
+    },
+    {
+      "name": "State environment department complaints (866-255-5158)",
+      "why": "A spill, a bad smell, or dirty water or air. If it can't wait, the emergency line answers day and night: 1-800-541-2050. If anyone is in danger, call 911 first.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Penn State's farm services lab, which tests home wells",
+      "why": "Mail-in water tests for home wells. Prices and kits are on its page.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "name": "State health department, environmental health (717-787-3350)",
+      "why": "Questions about a health risk where you live.",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health"
+    }
+  ],
+  "honest_limits": "We found no list of test results for Pennsylvania's roadside springs, so we can't say how bad any one is. The spring studies in this card come from Kentucky and other places with the same kind of rock, not from Pennsylvania. This app can't tell you if your home or well sits over a cave, or where a sinkhole near you drains. A well that tests good today can go bad after one storm. Old mines can make the ground sink too, and that is a different problem with its own state office. See the coal mining card.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. The 14 counties are from the state geologists' page. Health findings are kept from Kentucky and Ireland and say so. QUESTION: does the state publish roadside spring tests? Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

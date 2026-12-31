@@ -1,0 +1,120 @@
+{
+  "id": "old-mines",
+  "name": "Old mines and mine waste",
+  "category": "industry",
+  "what_it_is": "Some ground in Idaho still holds what people left behind: open shafts and pits, piles of waste rock, and dirt with lead and arsenic in it. Many homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Idaho has more than 8,500 old mines, mineral spots and claims on the state environment department's list. The biggest cleanup is in the Silver Valley. Mines and mills there started in the mid 1880s and left lead and other metals in yards, creeks and river banks from the Montana border into Washington. More than 3,200 properties have been cleaned up under that program's count, and work goes on.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We found no count for Idaho.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt near old mine waste or on river beaches with mine mud, pregnant people, and families with a home well near old mine ground. Also hikers, hunters and children who might go into an old opening, and people who buy a home without being told about the dirt.",
+  "limits": [
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Live in the Silver Valley or the Coeur d'Alene Basin? Call the health district in Kellogg, 208-783-0707. Services that cost nothing include a home visit, a vacuum to borrow, soil tests, clean soil or gravel, and blood lead tests for children. Soil and gravel usually come from April to October.",
+      "cost": "free",
+      "source": "https://cdabasin.idaho.gov/free-services/"
+    },
+    {
+      "step": "Digging, building or doing yard work there? Ask at 208-783-0707 if you need a permit first. Clean dirt covers old mine waste in many yards, and digging can bring it up.",
+      "cost": "free",
+      "source": "https://cdabasin.idaho.gov"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off old uranium pits and piles of dirt or rock that look out of place. Don't dig, build, play or graze animals there. Don't take rocks home, and don't drink the water.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "Home well near old mines? Test it for lead, arsenic and uranium by name. Call the state's lab: 208-334-2235. Until you know, use bottled water for a baby. Boiling makes all three stronger.",
+      "cost": "varies by lab",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "step": "Buying land or a home? Idaho's seller form asks if the seller knows of hazardous materials on the property. Ask in writing about mine waste and past cleanup too, and ask to see the soil test.",
+      "cost": "free",
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH25/SECT55-2508/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Panhandle Health District, Kellogg (208-783-0707)",
+      "why": "Silver Valley and Coeur d'Alene Basin: free home visits, soil tests, clean soil, blood lead tests and digging permits.",
+      "url": "https://cdabasin.idaho.gov"
+    },
+    {
+      "name": "State lead program (800-445-8647)",
+      "why": "How to get a child tested, and what the number means.",
+      "url": "https://healthandwelfare.idaho.gov/lead-poisoning"
+    },
+    {
+      "name": "Your state environment (DEQ) regional office",
+      "why": "Report an open shaft or mine waste, and ask what the state knows about a site.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "name": "Idaho Bureau of Laboratories (208-334-2235)",
+      "why": "Ask which tests to order for a home well, the price, and how to send the sample.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    }
+  ],
+  "honest_limits": "Your report can't show for sure whether there is an old mine under or near your land. The state's list is a table by county with no map points, so this report doesn't place them. The state says most of the sites it checked didn't need cleanup for how the land is used today. The house habits come from EPA's page for Butte, Montana, another mining town. This card is about old mines, not the ones running today.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 8,500: DEQ's Preliminary Assessment page. 3,200 properties: cdabasin.idaho.gov said 3,236 on Dec 29, 2026. EPA gives a bigger count that we did not open."
+}

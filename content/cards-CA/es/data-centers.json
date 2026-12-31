@@ -1,0 +1,127 @@
+{
+  "where_it_comes_from": "La oficina de energía del estado cuenta más de 200 centros de datos funcionando en California. Una cuenta de Pew Research Center de febrero de 2026 dice que son casi 300, con 54 más planeados. La mayoría de los más grandes están en la zona de la bahía de San Francisco. Solo la ciudad de Santa Clara tiene unos 55 a 60. En San José, Microsoft está construyendo uno con 224 generadores de gas natural, y Google ha propuesto uno más grande. El plan que las noticias llaman el más grande del estado está en el condado de Imperial: casi 1 millón de pies cuadrados y 330 megavatios. En septiembre de 2026 un juez lo paró hasta que el condado estudie sus efectos en el medio ambiente. El constructor pidió un nuevo juicio, y a principios de diciembre el juez no había decidido. El condado también puso en pausa los centros de datos nuevos fuera de sus ciudades hasta el 16 de junio de 2028. El constructor peleó en la corte contra una pausa anterior, así que esto puede cambiar. El 21 de septiembre de 2026 se firmaron siete leyes del estado sobre centros de datos. La mayoría empieza el 1 de enero de 2027.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. En California, grupos que quieren reglas más estrictas citan a la propia agencia del aire de la zona de la bahía. Dicen que encontró que casi la mitad de los centros de datos que revisó en Santa Clara, San José y Sunnyvale usaron sus generadores de diésel para algo más que pruebas entre septiembre de 2019 y septiembre de 2020. El grupo de la industria dice que tienen reglas estrictas y que casi no se usan. Un informe de 2025 del grupo Next 10 y un investigador de la University of California, Riverside calculó que la contaminación del aire de los centros de datos de California costó más de $155 millones en salud en 2023. Es un cálculo de computadora, y la mayor parte viene de las plantas de electricidad, no de los propios sitios. No encontramos ningún estudio de la salud de las personas que viven cerca de centros de datos en California.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://biologicaldiversity.org/programs/energy-justice/pdfs/Diesel-generator-data-center-petition-04222026.pdf",
+        "https://calmatters.org/environment/2025/11/data-center-environmental-report/"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos una lista pública de pruebas de ruido en California, ni estudios de salud sobre su ruido. Una nueva ley del estado obliga a las compañías que piden un permiso local a decir cuánto ruido hará un centro de datos de 10 megavatios o más.",
+      "sources": [
+        "PMID:29470452",
+        "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan la mayoría de los centros de datos de California, porque casi ninguno lo hace público. Un cálculo es pequeño para todo el estado, pero un solo sitio grande puede importar mucho en un lugar seco.",
+      "certainty": "unknown",
+      "who_studied": "El informe de Next 10 de 2025 calculó unos 750 millones de galones usados en los sitios en 2023, más o menos el doble que en 2019. Un informe de 2026 de Santa Clara University para Next 10 dice que ninguna compañía de agua a la que preguntó quiso compartir cuánta usan los centros de datos, y que más del 90% del agua se usa en las plantas de electricidad, no en el sitio. Encontró documentos de solo unos cuantos. Los documentos presentados antes de construir esperaban unos 5.9 millones de galones al año para un sitio en Santa Clara, y unos 7.5 millones para uno de Amazon en Gilroy. Nadie pudo comprobar cuánto usan de verdad. El constructor del plan del condado de Imperial dice que necesita unos 750,000 galones al día. El distrito de agua local dijo que no, y el constructor lo demandó. La industria dice que el agua para producir electricidad no se le debe contar a ella.",
+      "sources": [
+        "https://calmatters.org/environment/2025/11/data-center-environmental-report/",
+        "https://www.next10.org/sites/default/files/2026-05/Data-Centers-Water-Use-Report-Final.pdf",
+        "https://www.kpbs.org/news/environment/2026/06/15/imperial-valley-data-center-developer-files-lawsuit-seeking-access-to-colorado-river-water"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. Cita un cálculo de que cada gigavatio más de centros de datos podría bajar de 1 a 2 por ciento las facturas de los hogares de PG&E, si ellos pagan sus propias conexiones. La Union of Concerned Scientists, un grupo ambientalista, dice que hay un riesgo claro ('a distinct risk') de que suban los costos porque el estado tiene muy pocas reglas. El estado dice que los centros de datos usaron cerca del 2% de la electricidad en la hora de más uso a principios de 2026, y espera un 9% para 2040. Dos de las nuevas leyes le ordenan al estado fijar precios especiales para los centros de datos grandes, para que los demás clientes no paguen por ellos. La mayoría de esos precios deben estar listos para el 1 de enero de 2028.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.ucs.org/sites/default/files/2026-05/data-centers-in-california.pdf",
+        "https://www.energy.ca.gov/programs-and-topics/topics/data-centers",
+        "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Algunas ciudades ganan mucho con los centros de datos. No encontramos una cuenta pública de los empleos permanentes en California.",
+      "certainty": "contested",
+      "who_studied": "Un periódico local, con documentos del presupuesto de la ciudad, dice que los centros de datos le dejaron a Santa Clara unos $45 millones en 2024-2025, cerca del 13% de su presupuesto principal. Compran cerca del 60% de la electricidad de la compañía de luz de la propia ciudad. Un miembro del concejo de esa ciudad le dijo a KQED que las tarifas de luz de los hogares han subido para pagar equipo nuevo. Grupos de negocios dicen que los centros de datos son clave para la economía de la zona.",
+      "sources": [
+        "https://www.svvoice.com/data-centers-santa-claras-third-largest-general-fund-revenue-generator/amp/",
+        "https://www.kqed.org/news/12099195/full-on-backlash-against-data-centers-occurring-as-san-jose-courts-them"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Tamaño de centro de datos que debe decirle al estado cuánta electricidad usa cada año (AB 1577)",
+      "value": "10",
+      "unit": "megavatios o más",
+      "note": "Empieza en 2027. El estado publicará solo totales, no lo que usa un sitio. Una compañía que pide un permiso local también debe decir cuánta electricidad espera usar, qué generadores tendrá y cuánto ruido hará.",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "label": "Datos sobre el agua que una compañía debe dar antes de que una ciudad o condado apruebe un centro de datos nuevo (AB 2469)",
+      "value": "obligatorios",
+      "unit": "",
+      "note": "Empieza en 2027; en 2028 se agrega un plan para sequías. También cubre a un centro de datos que crece y usaría más agua en su punto más alto. Cubre planes, no centros de datos que ya funcionan. Otra ley nueva, AB 2619, les pide a los que ya funcionan que reporten el agua que usaron el año anterior al renovar su licencia de negocio de la ciudad o el condado.",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Planean un centro de datos cerca de usted? Desde el 1 de enero de 2027, su ciudad o condado no puede aprobarlo hasta que la compañía diga cuánta agua espera usar. Desde el 1 de enero de 2028, también necesita un plan para sequías. Pida esos documentos a la oficina de planificación (planning) y, si es de 10 megavatios o más, los datos de electricidad, ruido y generadores. Luego opine antes del voto, por escrito o en la reunión.",
+      "cost": "gratis",
+      "source": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "step": "¿Ya hay uno funcionando? Pida por escrito a su ciudad, condado o compañía pública de agua cuánta agua usa, sus permisos y sus acuerdos de impuestos. Esto es una petición de documentos públicos (public records request), y cualquier persona puede hacerla. Tienen 10 días para decirle si hay documentos que le pueden dar, y hasta 14 más en casos poco comunes. Pueden decir que algunos números son privados.",
+      "cost": "pedirlo es gratis; las copias pueden costar",
+      "source": "https://california.public.law/codes/ca_gov%27t_code_section_7922.535"
+    },
+    {
+      "step": "Los generadores de respaldo necesitan un permiso del distrito del aire de su zona. En la zona de la bahía de San Francisco, regístrese en el sitio del distrito del aire para recibir cada semana correos sobre permisos nuevos, y mande comentarios antes de que decida. En otros lugares, llame a la junta estatal del aire al 1-800-952-5588 para saber cuál es su distrito, y pregunte cómo avisa a los vecinos.",
+      "cost": "gratis",
+      "source": "https://www.baaqmd.gov/permits/public-notices?sc_lang=en"
+    },
+    {
+      "step": "¿Hay humo o un olor fuerte a diésel? Anote la fecha, la hora y la dirección del viento, y llame a su distrito del aire mientras está pasando. Zona de la bahía: 1-800-334-6367, de día o de noche. Por el ruido, llame a la oficina de códigos (code enforcement) de su ciudad o condado, no al distrito del aire. Pida un número de queja cada vez.",
+      "cost": "gratis",
+      "source": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? Si su compañía es PG&E, Southern California Edison o San Diego Gas & Electric, llame a la comisión de servicios públicos del estado al 1-800-649-7570 y pregunte cuánto pagan los centros de datos grandes. Si su compañía de luz es de una ciudad o de un distrito público, como en Santa Clara, Los Ángeles, Sacramento o el condado de Imperial, vaya a la reunión de su junta directiva y pregunte ahí.",
+      "cost": "gratis",
+      "source": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint/utility-complaint/how-the-consumer-affairs-branch-can-help"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su concejo municipal o los supervisores de su condado, y la oficina de planificación",
+      "why": "Aquí se decide sobre terrenos, agua, ruido e impuestos, en reuniones abiertas.",
+      "url": "https://natlawreview.com/article/california-enacts-seven-data-center-bills-effective-january-1-2027-new-tariff-0"
+    },
+    {
+      "name": "California Public Utilities Commission, CPUC: comisión de servicios públicos (1-800-649-7570)",
+      "why": "Facturas y precios de las compañías de luz privadas grandes. De lunes a viernes de 8:30 a 4:30, en el idioma que usted elija.",
+      "url": "https://www.cpuc.ca.gov/consumer-support/file-a-complaint/utility-complaint/how-the-consumer-affairs-branch-can-help"
+    },
+    {
+      "name": "Bay Area Air District: distrito del aire de la zona de la bahía de San Francisco, quejas (1-800-334-6367)",
+      "why": "Humo y olores de los generadores, de día o de noche.",
+      "url": "https://www.baaqmd.gov/online-services/air-pollution-complaints/"
+    },
+    {
+      "name": "California Air Resources Board: junta estatal del aire (1-800-952-5588)",
+      "why": "Le puede decir cuál es su distrito del aire.",
+      "url": "https://ww2.arb.ca.gov/california-air-districts"
+    },
+    {
+      "name": "California Energy Commission: página de la comisión de energía sobre centros de datos",
+      "why": "Cuentas y cálculos del estado sobre la electricidad, y proyectos grandes de generadores de 50 megavatios o más.",
+      "url": "https://www.energy.ca.gov/programs-and-topics/topics/data-centers"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de California no es público. Las nuevas leyes piden más, pero el estado publicará totales, no lo que usa un sitio, y las compañías todavía pueden decir que algunos números son secretos. Grupos distintos dan cuentas distintas de lo mismo, y decimos de quién es cada cuenta. Aquí se describen las nuevas leyes con el resumen de un bufete de abogados, no con las leyes mismas. Las noticias pueden cambiar rápido, sobre todo en el condado de Imperial, así que fíjese en la fecha de esta tarjeta. Las promesas de las compañías, las acusaciones en una corte y los informes pagados por un solo lado no son mediciones. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta la escribió Claude, una inteligencia artificial de la empresa Anthropic. Anthropic les compra mucha capacidad de cómputo a Amazon, Google y Microsoft, y esta tarjeta nombra a las tres. Amazon y Microsoft también acordaron invertir dinero en Anthropic. No encontramos ninguna fuente que diga si Anthropic usa sus centros de datos de California. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the California English card (cards-CA/data-centers.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

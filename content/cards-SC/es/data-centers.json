@@ -1,0 +1,93 @@
+{
+  "where_it_comes_from": "Nuestro mapa muestra 15 centros de datos en Carolina del Sur. Viene de OpenStreetMap, que hacen voluntarios, así que puede faltar alguno o mostrar uno que no funciona. Vienen más. En septiembre de 2026 el estado dio un permiso de aire a uno que se construye en Spartanburg. Algunos condados han puesto en pausa los nuevos mientras escriben reglas. FOX Carolina informó en diciembre de 2026 que entre ellos están Anderson, Greenwood, Spartanburg y partes de Laurens. Cada pausa tiene su fecha y sus excepciones, así que pregunte a su condado.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como causa conocida de cáncer en 2012, sobre todo por estudios de trabajadores muy expuestos, como mineros. No encontramos ningún estudio de vecinos de centros de datos en Carolina del Sur.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usarán los centros de datos en Carolina del Sur, ni el efecto en el agua de un pueblo, porque no encontramos un número para todo el estado y los planes siguen cambiando.",
+      "certainty": "unknown",
+      "who_studied": "La ley del estado obliga a quien saca más de 3 millones de galones en un mes de un río o lago a informarlo al estado. Un centro de datos que compra agua de la ciudad no aparece ahí. Pregunte a la ciudad.",
+      "sources": [
+        "https://www.scstatehouse.gov/code/t49c004.php"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de la Universidad de Columbia sobre estudios en EE. UU. encontró evidencia mixta y dijo que el aumento de la demanda no era la causa principal de las alzas recientes. No encontramos ningún estudio de los centros de datos y los recibos de las casas en Carolina del Sur.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Uso de agua de ríos o lagos que hay que informar al estado",
+      "value": "3,000,000",
+      "unit": "galones en un mes",
+      "note": "La regla cubre a quien saca más que esto en un mes. No es un límite de salud.",
+      "source": "https://www.scstatehouse.gov/code/t49c004.php"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones de su ciudad o condado, y a las de planificación y zonificación. Ahí se decide el uso del suelo. La ley del estado dice que la agenda debe publicarse al menos 24 horas antes de la reunión.",
+      "cost": "gratis",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su ciudad o condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "Pida los papeles. La ley del estado permite ver los registros públicos de una oficina del estado, la ciudad o el condado. Pídalos por escrito. La oficina debe decirle su decisión en 10 días hábiles, o 20 si el registro tiene más de dos años. Algunos registros pueden seguir cerrados.",
+      "cost": "preguntar es gratis; las copias pueden costar",
+      "source": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "step": "¿Le preocupa el agua? Pregunte a la oficina de agua de la ciudad si el proyecto usará agua de la ciudad, y cuánta en un día de calor. Si su pozo baja o cambia, anote la fecha, tome una foto y llame a la oficina ambiental del estado de su zona.",
+      "cost": "gratis",
+      "source": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? Llame a la oficina estatal del consumidor, ORS, y pregunte cómo opinar cuando se fijan las tarifas: 1-800-922-1531. Por humo, polvo o un olor fuerte, llame al departamento ambiental del estado: 803-898-3432.",
+      "cost": "gratis",
+      "source": "https://ors.sc.gov/consumers/electric-natural-gas"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de planificación de su ciudad o condado",
+      "why": "Zonificación, reuniones y qué se planea cerca de usted.",
+      "url": "https://www.scstatehouse.gov/code/t30c004.php"
+    },
+    {
+      "name": "Oficina estatal del consumidor de luz y gas, ORS (1-800-922-1531)",
+      "why": "Si una compañía privada de luz, gas o agua no sigue las reglas. No cubre los sistemas de una ciudad.",
+      "url": "https://ors.sc.gov/consumers/electric-natural-gas"
+    },
+    {
+      "name": "Departamento ambiental del estado (SCDES), oficinas locales",
+      "why": "Reporte agua sucia, aire malo, un olor o peces muertos. La página tiene el teléfono de la oficina de su condado.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA de la compañía Anthropic. Compañías como Anthropic usan centros de datos. Ground Truth no toma partido a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 15 mapped data centers: OpenStreetMap. Valara permit: https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center . Holds: https://www.foxcarolina.com/2026/12/30/data-centers-were-flashpoint-upstate-2026-heres-where-things-stand/ . Greenville and Pickens counties were still voting. S.C. Code 30-4-30, 30-4-80 and 49-4 read."
+}

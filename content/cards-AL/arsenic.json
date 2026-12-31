@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "Arsenic in well water mostly comes from natural rock. The state's groundwater guide lists it among the things that Alabama's soil and rock can add to groundwater. We found no state map or count that shows where wells are high. Auburn University scientists tested 43 private wells in Mobile and Baldwin counties, 126 samples in all, from 2022 to 2024. Arsenic was too high in about 1 percent. The summary doesn't say if that means wells or samples. Coal ash ponds can also add arsenic to the groundwater next to them (see the card on coal mining and coal ash).",
+  "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. A 2015 state report said about 11 percent of people in Alabama drink well water. The state doesn't regulate private wells, so nobody tests yours unless you do. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it. Over 500 ppb, don't bathe or clean with it either, and call your county health department.",
+      "cost": "cost of bottled water",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Test your well for arsenic. The usual county health department test looks only for germs. Alabama Extension's list shows which labs are certified for chemicals. Ask one of those for arsenic by name, and ask the price first. If your water is cloudy, tell the lab, because arsenic can ride on bits of dirt.",
+      "cost": "varies; ask the lab",
+      "source": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    },
+    {
+      "step": "Not sure what the lab's number means? Compare it with 10 ppb. A lab may write that as 0.010 mg/L. Auburn University's private well program can help you read the result: 1-888-844-4785. If you rent a home with a well, ask your landlord for past results.",
+      "cost": "free to ask",
+      "source": "https://aaes.auburn.edu/wrc/step-by-step-guide-well-water/"
+    },
+    {
+      "step": "To treat the water at one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). Higher than that? Stay on bottled water and get advice. Softeners and simple carbon filters don't remove it. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Ask what well tests it offers and what they cost.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Labs that test well water (Alabama Extension list, June 2025)",
+      "why": "Find a lab. Call first and ask for arsenic by name.",
+      "url": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    },
+    {
+      "name": "Alabama Private Well Program, Auburn University (1-888-844-4785)",
+      "why": "Help choosing a well test and reading the results.",
+      "url": "https://aaes.auburn.edu/wrc/step-by-step-guide-well-water/"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM), Drinking Water Branch (334-271-7773)",
+      "why": "State office for public water systems. It doesn't regulate home wells, but it can point you to a certified lab.",
+      "url": "https://adem.alabama.gov/water/drinking-water-branch"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock it draws from. We found no count of Alabama wells over the limit. The Auburn study covers only two coastal counties, and the wells weren't picked to stand for all wells. We found no Alabama advice on what to do at each level, so the levels in step 2 come from Washington State's health department. Only a test of your own well tells you.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || ARSENIC. Natural source: ADEM groundwater guide, part 2, https://adem.alabama.gov/moreInfo/pubs/GWpart2.pdf (no date; newest figures 2001). AUBURN 2022 to 2024: PMID 40018966, abstract only (studies-AL.json). COAL ASH: state fines named arsenic, by https://insideclimatenews.org/news/29122025/alabama-power-polluting-coal-ash-ponds/ (Dec 29, 2025). Steps 1, 2 and 5: checked Kentucky text (Minnesota, Washington, NSF), not reopened. NOT FOUND: any arsenic percent for Alabama wells as a whole; an Alabama price; Alabama advice by level. HUMAN CHECK: does every lab on Extension's list hold a drinking water certificate for arsenic? || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: Extension's list gives certification type (germs or chemicals), not tests by name; step 3 changed."
+}

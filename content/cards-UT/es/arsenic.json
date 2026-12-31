@@ -1,0 +1,56 @@
+{
+  "where_it_comes_from": "El arsénico es natural en alguna roca de Utah, y las minas y fundiciones viejas dejaron más en algunos lugares. En los registros públicos que usamos, unos 341 de 1,775 pozos de Utah tenían más de 10 ppb en su prueba más nueva, cerca de 1 de cada 5. Nosotros hicimos la cuenta, y muchas de las pruebas son viejas. En los registros de la EPA de los últimos cinco años, ocho sistemas de agua de Utah pasaron el límite de arsénico: Hinckley, Deseret-Oasis, Webb Well Water Users, Batemans Mosida Farms, Oak Haven, y tres de la Nación Navajo, en Aneth, Red Mesa y Mexican Water. El más nuevo es Webb Well, en la primavera de 2026.",
+  "most_at_risk": "Las personas que toman por muchos años agua sin tratar de un pozo privado. El estado no regula los pozos de las casas en Utah, así que una familia puede tomar de uno por años sin saberlo. Hay algunas pruebas de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto.",
+  "what_you_can_do": [
+    {
+      "step": "¿Más de 10 ppb? Use agua embotellada para tomar, cocinar y preparar fórmula hasta que el agua tenga tratamiento. Los bebés, los niños pequeños y las personas embarazadas deben cambiar hoy. Con más de 50 ppb, nadie debe tomarla ni cocinar con ella, desde ahora. Con más de 500 ppb, tampoco se bañe ni limpie con ella, y llame a la oficina estatal de salud ambiental al 801-538-6191.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no la traguen.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Nunca ha analizado el arsénico de su pozo? Pida a un laboratorio certificado arsénico, uranio y plomo por su nombre. Las pruebas anuales que recomienda el estado no incluyen el arsénico. La página de Utah State University tiene una lista de laboratorios certificados. ¿Renta? Pida al dueño la última prueba, o haga la suya.",
+      "cost": "varía; pregunte al laboratorio",
+      "source": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    },
+    {
+      "step": "Para tratar una sola llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Si el suyo es más alto, siga con agua embotellada y pida ayuda. Los suavizadores y los filtros sencillos de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    },
+    {
+      "step": "¿Ya tiene un filtro de arsénico debajo del fregadero? Quizá no quite el uranio. El tipo que se usó en un estudio de casas tribales de las Dakotas no lo quita, así que analice también el uranio. Cambie el cartucho a tiempo, más o menos una vez al año en ese tipo. Use esa llave también para el hielo y la cocina. Para la fórmula del bebé, use agua embotellada hasta analizar el uranio y el nitrato.",
+      "cost": "varía",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10967367/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lista de laboratorios de agua certificados, de Utah State University",
+      "why": "Elija un laboratorio para un pozo o una llave, y pregunte antes el precio.",
+      "url": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    },
+    {
+      "name": "Línea Wellcare (888-395-1033)",
+      "why": "Preguntas sobre un pozo de casa, y qué significa un resultado.",
+      "url": "https://www.watersystemscouncil.org/download/wellcare-hotline/"
+    },
+    {
+      "name": "División de agua potable de Utah (801-536-4200)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://deq.utah.gov/division-drinking-water"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque un filtro certificado para arsénico.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El arsénico puede ser alto en un pozo y bajo en otro cercano, porque depende de qué tan hondo es y de qué roca saca el agua. Solo una prueba de su propio pozo se lo dice. Los pozos que contamos no se eligieron al azar, y muchos no son de casas. Los niveles del paso 1 vienen del departamento de salud del estado de Washington, porque no encontramos consejos de Utah. Un sistema nombrado aquí tuvo una infracción en algún momento de los últimos cinco años. Eso no dice cómo está su agua hoy. La EPA marca una infracción terminada como resuelta. Eso no muestra si el agua mejoró.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Old well tests counted in site-data/UT wells-grid.json (squares with 3 or more tested wells; shares are rounded, so counts say about). "
+}

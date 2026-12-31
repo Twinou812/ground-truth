@@ -1,0 +1,169 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. In California they are found in many lakes, and as mats on river bottoms, as on the Eel, Russian and Klamath rivers. Toxins can reach a home's tap when the water comes from a lake. Clear Lake is the best studied case. In 2021, one beach there had more than 160,000 ppb of microcystins. The danger level is 20. Scientists tested homes that pump their own lake water. The toxin was in the tap water of 22 of 31 homes, and 18 were at or over EPA's advice level of 0.3 ppb. All 31 had some kind of filter. In 15 homes with wells near the shore, none was found. The 17 public water systems on the lake tested often and adjusted their treatment to keep toxins below that level.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "California's water board and CDC warn about this. In 2013 a dog became fatally ill after swimming in Clear Lake, and tests found the toxin in the lake water. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:27005635",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds. California counted 214 illnesses in people and animals from freshwater blooms from 2018 to 2025. Many cases are never reported.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289",
+        "https://oehha.ca.gov/sites/default/files/media/2026-07/FINAL%20FHAB%20illness%20tracking%202026%20factsheet.pdf"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "Lake and river signs in California: Caution",
+      "value": "0.8",
+      "unit": "ppb",
+      "note": "For microcystins, the most common toxin. Stay away from scum. Keep pets out of the water.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "Lake and river signs in California: Warning",
+      "value": "6",
+      "unit": "ppb",
+      "note": "For microcystins. No swimming. Keep pets away. Clean fish well and throw out the guts.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "Lake and river signs in California: Danger",
+      "value": "20",
+      "unit": "ppb",
+      "note": "For microcystins. Stay out of the water and away from the spray. Don't eat fish from it.",
+      "source": "https://waterboards.ca.gov/rwqcb2/water_issues/programs/SWAMP/CCHAB%20Appendix%20A_Triggers_1%2025%2016.pdf"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: young children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Above this for 10 days, babies and children under 6 shouldn't drink it. We suggest that people who are pregnant, on dialysis or have liver disease don't either.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "For cylindrospermopsin, another toxin, the two levels are 0.7 and 3 ppb.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "California legal limit or advice level for tap water",
+      "value": "none",
+      "unit": "",
+      "note": "The state has been working on advice levels since 2021 but has not set them. Its health scientists suggested a much lower number for microcystins, 0.03 ppb.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/NotificationLevels.html"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you go to a lake or river, look at the state's bloom map, and read the signs at the shore. The map shows only places that someone reported or tested. If the water looks foamy, scummy or like paint, or you see mats on the bottom or shore, stay out and keep children and dogs out.",
+      "cost": "free",
+      "source": "https://mywaterquality.ca.gov/habs/resources/reports-map/"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. It doesn't work. The state says boiling or filtering will not make the lake water OK to drink. That includes camping filters.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/swamp/docs/2025/clear-lake-HABs-advisory.pdf"
+    },
+    {
+      "step": "Did your water system send a do-not-drink notice for algae toxins? Read who it covers. Those people should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. So should pets. Showers, baths and washing dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Most Clear Lake homes with filters still had the toxin. Adding chlorine can let more out. Ask your county for a test. Afterward, flush the pipes and change the filters before you use the water.",
+      "cost": "cost of bottled water; test prices vary",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Fish: check the sign. Danger: don't eat fish from there. Warning or Caution: throw out the guts and rinse the fillets with tap or bottled water before you cook them. Don't eat shellfish at any of the three.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/swamp/docs/2025/clear-lake-HABs-advisory.pdf"
+    },
+    {
+      "step": "Saw a bloom, or did a person or dog get sick? Report it. Call 1-844-729-6466 or email CyanoHAB.reports@waterboards.ca.gov. A photo helps. Your report can put a warning up for others.",
+      "cost": "free",
+      "source": "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "California harmful algal bloom hotline (1-844-729-6466)",
+      "why": "Report a bloom, or a person or animal that got sick near one. Free call.",
+      "url": "https://waterboards.ca.gov/water_issues/programs/swamp/docs/2026/hab-advisory-north-coast-20260826.pdf"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Free, day and night. Call 911 for trouble breathing or a seizure.",
+      "url": "https://calpoison.org/contact"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State Water Board SAFER program (916-445-5615)",
+      "why": "If you pump your own lake water and have no safe water at home. Ask about bottled water and joining a public system.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "honest_limits": "This app doesn't show live advisories, and blooms can change in a day. The state map depends on reports and tests, so a lake that isn't on it may still have a bloom. The sign levels are advice that lake managers choose to follow, not a law. We found no California rule that makes water systems test for these toxins and no statewide list of results. The Clear Lake study is from 2021, a very bad year, and covered 46 homes that agreed to take part. It tells us nothing about other lakes or other years. The count of 214 illnesses is only what was reported and checked.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "CALIFORNIA VERSION of the finished OR algae card, written 2026-12-26 by an AI helper. Health text is from that card (second reader checked it the same day) except the two California lines. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. CLEAR LAKE: MMWR, October 2022, PMID 36227773, full text read: 46 homes; 31 with lake intakes: 22 with microcystins, 18 at or over 0.3 ug/L, highest 3.9; 15 wells within 50 feet: none, though some had algae cells under the microscope; 160,378 ug/L at a beach in September 2021; county 'Do Not Drink' advisory September 15 to November 16, 2021. Slides of April 2024 by the same team say 15, not 18; the published paper is used. The team's fact sheet gives 45% and 56%. The Lake County health office's phone was not found on a page we read; the card says 'your county'. The study group offered free tests in July 2024 (cal-watch.org, seen in a news story); its grant was for five years from 2020, so it is not on the card. HUMAN CHECK: is it still testing? DOG: PMID 27005635, 'became fatally ill after swimming in Clear Lake'. ILLNESSES: 214 human and animal, 2018 to 2025, state fact sheet, spring 2026; 'many are never reported' is ours. SIGNS: triggers from the state network's appendix, January 2016; 20 ug/L confirmed in the MMWR. The current page (mywaterquality.ca.gov) refuses automated reading. HUMAN CHECK that the numbers and the map link still stand. The map link was named on the state's page (updated Oct 2, 2026), not opened. FISH and BOILING: state Clear Lake advisory, August 21, 2025: 'Boiling or filtering will not make the water safe'. TAP LEVELS: state page updated August 31, 2026: levels for four cyanotoxins 'initiated', none issued. OEHHA's suggestions of May 2021: microcystins 0.03, cylindrospermopsin 0.3, anatoxin-a 4, saxitoxins 0.5 ug/L (June 2022). HOTLINE: 1-844-729-6466 on state sheets of Aug 26, 2026, spring 2026 and May 2022. RIVERS: north coast advisory of August 26, 2026. FILTERS: some home units are certified for microcystins (NSF/ANSI 53, formerly NSF P477, per the OR card), but the state says filtering won't make lake water fit, so the card doesn't suggest one. DO-NOT-DRINK STEP: the link is the state's page on kinds of notice: no drinking or cooking even if boiled, showers fine; the pets, formula and CPAP list is from the OR card's source. The dialysis line is ours. PHONES NOBODY HAS CALLED: 1-844-729-6466, 1-800-222-1222, 1-888-426-4435, 916-445-5615. || FROM THE OR CARD: HEALTH: PMID 26995270 (abstract only); PMID 36422978 (one dog, SW England, 45 minutes); PMID 16606468: 1.7 (1.0 to 2.8) for any symptom, 2.1 (1.1 to 4.0) respiratory; only 37% finished the follow-up; self-reported. PMID 33332289: 421 events, all harmful algae, salt water too. PMID 9516222: 116 of 130 patients got sick, 101 met the case definition, 50 died; CDC-led study. PMID 42784297: liver OR 2.13 (1.29 to 3.53), two estimates; 'about twice as common' is a plain reading of odds. It wasn't registered in advance. The cancer question is left out: no human review was read that settles it. HUMAN CHECK: a clinician or toxicologist, and a vet, should read the health section. PHONES NOBODY HAS CALLED: 971-673-0482, 971-673-0405, 1-800-222-1222, 1-888-426-4435.  || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): Reread: Clear Lake paper (full text: 22 of 31, 18 of 31, 0 of 15, 17 systems, 160,378; 'Chlorination or other treatment could lyse cyanobacteria cells, releasing cyanotoxins'; residents told to flush, have systems inspected and change filters 'before any household use'); state Clear Lake advisory (boiling, fish, 'wash your children and dog immediately'); trigger sheet (0.8, 6, 20; it has no words on fish, those are from the Clear Lake advisory). The report step now links the state sheet that prints the hotline number; the page linked before shows only the email. The notice step now links CDC: the state's notice page says plain do-not-drink water poses no added risk if boiled, and that reads against step 3. No source read says whether showering in private lake water during a bloom is all right: HUMAN CHECK with Lake County."
+}

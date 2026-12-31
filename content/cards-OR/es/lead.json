@@ -1,0 +1,100 @@
+{
+  "where_it_comes_from": "El plomo normalmente entra al agua por las tuberías, las llaves, la soldadura y las piezas de latón de la casa, no por el río ni el acuífero. En Oregón, la soldadura con plomo se usaba mucho en las tuberías de cobre antes de 1985 (Portland dice que las casas construidas o con plomería instalada de 1970 a 1985 tienen más riesgo), y las llaves instaladas antes de 2014 pueden tener latón con plomo. Los sistemas de agua de Oregón no han reportado tuberías de plomo en la calle, entre unos 1.2 millones de líneas. Todavía no saben de qué material son unas 26,000 (2 por ciento). Eso no quiere decir que las llaves de Oregón no tengan plomo, porque la mayor parte del riesgo está dentro de los edificios. Las pruebas de Portland en casas de alto riesgo pasaron el nivel de acción en 2017 (17 ppb) y en 2021 (21 ppb). La ciudad agregó un nuevo tratamiento en 2022. En 2025 el resultado fue de 4.9 ppb, y ninguna de 98 casas pasó de 15. Los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria. La EPA la fijó en cero porque el plomo puede dañar la salud aun en niveles bajos. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "Nivel de acción de la EPA (agua pública)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Es un nivel de acción, no un nivel seguro. Si más de 1 de cada 10 muestras de casas en un sistema de agua pasan de este nivel, el sistema tiene que actuar. Baja a 10 ppb el 1 de noviembre de 2027 según la regla Lead and Copper Rule Improvements (mejoras a la regla de plomo y cobre), a menos que un caso pendiente en la corte cambie eso.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Regla de Oregón para llaves de agua en escuelas",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Con 15 ppb o más, una escuela pública debe cerrar el paso a esa llave dentro de las 48 horas después de recibir el resultado, y arreglarla. Los centros de cuidado infantil deben bloquear una llave que pase de 15 ppb.",
+      "source": "https://oregon.public.law/rules/oar_333-061-0400"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño del pozo es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar fórmula de bebé. Hervir el agua no quita el plomo. Si el agua estuvo quieta por horas, deje correr la llave de 30 segundos a 2 minutos, o hasta que salga más fría. Limpie la rejilla (aireador) de la llave cada pocos meses.",
+      "cost": "gratis",
+      "source": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "step": "¿Está embarazada o prepara fórmula para un bebé? Dejar correr el agua ayuda, pero puede no bastar. Hasta que una prueba muestre poco plomo en su llave, use un filtro certificado para reducir el plomo (NSF/ANSI 53). Cambie el cartucho a tiempo y nunca le pase agua caliente.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "En Portland, pida un kit gratis para analizar el plomo en el agua. La ciudad lo da a residentes, proveedores de cuidado infantil y escuelas. Pídalo en el sitio web de la ciudad o llame al 503-823-7525, de lunes a viernes, de 8:30 a.m. a 4:30 p.m. Si otra compañía le manda la factura de agua, pregúntele si tiene una prueba gratis.",
+      "cost": "gratis",
+      "source": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "step": "Fuera de Portland o con un pozo, use un laboratorio acreditado. La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Pregunte cómo tomar la muestra. Si se encuentra plomo, use un filtro certificado y pregunte a un plomero qué piezas debe cambiar.",
+      "cost": "unos $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pregunte al médico o a la clínica de su hijo por una prueba de plomo en la sangre. Los niños con Oregon Health Plan (el seguro médico público del estado) deben tenerla a los 12 y a los 24 meses. Si su hijo tiene de 2 a 5 años y no hay constancia de una prueba, pídala ahora. ¿Preguntas? Llame al programa estatal de plomo al 971-673-0440.",
+      "cost": "varía",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/LEADPOISONING/MEDICALPROVIDERSLABORATORIES/Documents/Lead-Screening-Protocol-2026.pdf"
+    },
+    {
+      "step": "Pida a la escuela de su hijo los resultados de plomo. Las escuelas públicas de Oregón deben analizar la mayoría de las llaves para tomar o cocinar al menos una vez cada seis años. Deben poner los resultados en el sitio web de la escuela y tener una copia en papel en la oficina principal. Los centros de cuidado infantil con licencia también deben hacer la prueba cada seis años y publicar un resumen.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/ode/schools-and-districts/grants/pages/office-of-school-facilities/healthy-and-safe-schools/lead-in-water.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Portland Water Bureau, Water Quality Line (línea de calidad del agua de Portland; 503-823-7525)",
+      "why": "Prueba gratis de plomo en el agua para personas en Portland, y preguntas sobre la calidad del agua.",
+      "url": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "name": "LeadLine (línea de ayuda sobre plomo), zona de Portland (503-988-4000)",
+      "why": "Ayuda con el plomo en la casa y para conseguir una prueba para un niño.",
+      "url": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), Lead Poisoning Prevention Program (programa de prevención del envenenamiento por plomo; 971-673-0440)",
+      "why": "Programa estatal para preguntas sobre el plomo y las pruebas de sangre de los niños.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/LEADPOISONING/MEDICALPROVIDERSLABORATORIES/Documents/Lead-Screening-Protocol-2026.pdf"
+    },
+    {
+      "name": "Su sistema de agua, y la lista estatal de tuberías de la calle",
+      "why": "Pregunte de qué material es su propia línea de servicio y cómo hacer analizar su agua. El número está en su factura de agua.",
+      "url": "https://yourwater.oregon.gov/servicelines.php"
+    },
+    {
+      "name": "Oregon Department of Education (departamento de educación de Oregón), pruebas de agua (971-208-0406)",
+      "why": "Pruebas de plomo en las llaves de escuelas públicas. Llame primero a su escuela.",
+      "url": "https://www.oregon.gov/ode/schools-and-districts/grants/pages/office-of-school-facilities/healthy-and-safe-schools/lead-in-water.aspx"
+    },
+    {
+      "name": "Laboratorios de agua potable acreditados en Oregón",
+      "why": "Lista y mapa del estado. Llame primero para confirmar el precio y que analiza agua de casas.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    }
+  ],
+  "honest_limits": "El plomo casi siempre viene de las tuberías de un edificio, así que el reporte de un sistema de agua o un mapa de su zona no le puede decir lo que sale de su propia llave. Solo una prueba del agua de su llave puede. Una sola prueba también puede no detectar el plomo que aparece y desaparece. Los números de Portland vienen de casas elegidas porque tienen más probabilidad de tener plomo, así que la mayoría de las casas probablemente tiene menos. '17', '21' y '4.9' ppb son el nivel que 9 de cada 10 de esas casas no pasaban, no el de la casa más alta. El conteo de tuberías de la calle es lo que los sistemas de agua reportaron al estado. La regla de las escuelas no cubre las escuelas privadas, según la leemos.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/lead.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

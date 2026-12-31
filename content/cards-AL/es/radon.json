@@ -1,0 +1,112 @@
+{
+  "id": "radon",
+  "name": "Radón (un gas dentro de las casas)",
+  "category": "home",
+  "what_it_is": "El radón es un gas radiactivo que se forma en la tierra y se puede acumular dentro de las casas. No se ve, no huele y no tiene sabor. La única manera de saber el nivel en su casa es hacer una prueba.",
+  "where_it_comes_from": "El radón se forma cuando el uranio natural de la tierra y la roca se descompone. Entra por grietas y huecos, sótanos y el espacio debajo de la casa. El estado dice que 15 condados de Alabama tienen el mayor potencial de radón: Calhoun, Clay, Cleburne, Colbert, Coosa, Franklin, Jackson, Jefferson, Lauderdale, Lawrence, Limestone, Madison, Morgan, Shelby y Talladega. Pero cualquier casa de cualquier condado lo puede tener. En registros viejos del estado, hasta 2005, cerca del 25% al 35% de las pruebas en los condados de Madison, Colbert y Lauderdale pasaron de 4. Eso cuenta solo las casas donde alguien hizo la prueba, así que la proporción de todas las casas podría ser distinta.",
+  "health": [
+    {
+      "statement": "Respirar radón por muchos años sí aumenta el riesgo de cáncer de pulmón. En EE. UU. es la segunda causa principal de cáncer de pulmón, después de fumar.",
+      "certainty": "strong",
+      "who_studied": "La EPA, que calcula unas 21,000 muertes por cáncer de pulmón al año (podrían ser de 8,000 a 45,000), un número que también usan los CDC. Trece estudios europeos de 7,148 personas con cáncer de pulmón y 14,208 sin él encontraron que el riesgo subía de forma constante cuando subía el radón en la casa. Siete estudios de Norteamérica apuntaron a lo mismo.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "El radón es mucho más peligroso para las personas que fuman. Con 4 pCi/L toda la vida, la EPA calcula que unas 62 de cada 1,000 personas que fuman podrían tener cáncer de pulmón, y unas 7 de cada 1,000 que nunca fumaron.",
+      "certainty": "strong",
+      "who_studied": "Los cálculos de riesgo de la EPA, que salen de un modelo, no de contar casos. Los estudios europeos también encontraron un riesgo mucho más alto en las personas que fuman.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "No se sabe si los niños tienen más riesgo de cáncer que los adultos con el mismo nivel de radón. Puede que reciban una dosis más grande porque respiran más rápido.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay suficientes datos para saberlo.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que fuman o fumaban, y las que pasan mucho tiempo en un edificio con mucho radón, sobre todo en el piso más bajo o en un sótano.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para arreglar una casa",
+      "value": "4",
+      "unit": "pCi/L o más",
+      "note": "Es un consejo, no una línea segura. La EPA dice que no se conoce ningún nivel seguro, y que se piense en arreglar una casa que tenga entre 2 y 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Promedio dentro de las casas de EE. UU.",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "El aire de afuera tiene en promedio 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida al estado una prueba de radón. En enero de 2026 daba una gratis por casa mientras hubiera; usted pagaba el envío. Pídala en la página de radón del estado o llame al 800-582-1866. ¿Ya no hay? Muchas bibliotecas públicas prestan gratis un medidor de radón (64 en noviembre de 2026). Las ferreterías venden pruebas. Pregunte si el precio incluye el laboratorio.",
+      "cost": "gratis mientras haya, más el envío de regreso; el precio en tiendas varía",
+      "source": "https://www.alabamapublichealth.gov/blog/2026/01/nr-12.html"
+    },
+    {
+      "step": "Ponga la prueba en el piso más bajo donde vive su familia y siga las instrucciones. El invierno es la mejor época, porque las ventanas y puertas están cerradas. Al terminar, séllela y mándela por correo de inmediato.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "¿Vive en el norte de Alabama, sobre piedra caliza con cuevas? Una sola prueba en verano puede no detectarlo. El estado encontró casas con nivel bajo en verano y muy por encima de 4 en invierno. Si la prueba de verano da bajo, haga otra cuando use la calefacción. Importa más cerca de Huntsville, Florence y Muscle Shoals.",
+      "cost": "el precio de otra prueba",
+      "source": "https://www.alabamapublichealth.gov/radiation/assets/alkarst.pdf"
+    },
+    {
+      "step": "Si una prueba corta da 4 o más, haga una segunda. Si el promedio de las dos es de 4 o más, haga arreglar el problema. Entre 2 y 4, piense en arreglarlo. ¿Renta? Dé el resultado por escrito al dueño y guarde una copia.",
+      "cost": "varía",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Para arreglarlo, un contratista por lo general pone un tubo y un ventilador que sacan el radón afuera. Pídale revisar que el humo de calentadores de gas, petróleo o leña siga saliendo afuera. Compare precios. Haga otra prueba después. Abrir ventanas no basta: el radón suele volver unas 12 horas después de cerrarlas. Solo sellar grietas no ha demostrado funcionar bien.",
+      "cost": "unos $500 a $2,500, dice el estado; unos $1,200 para una casa promedio",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Escoja bien al contratista. Alabama no tiene una licencia estatal para quien mide o arregla el radón. Pida ver un certificado nacional, de NRPP o NRSB. Pregunte al programa de radón del estado cómo encontrar personas certificadas: 800-582-1866. Pida referencias y más de un precio.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/radon/fixing-problems.html"
+    },
+    {
+      "step": "No fume adentro. El radón y el tabaco juntos son mucho peores que cada uno por separado. Para recibir ayuda gratis para dejar de fumar, llame al 1-855-DÉJELO-YA (1-855-335-3569).",
+      "cost": "gratis",
+      "source": "https://cdc.gov/tobacco/campaign/tips/spanish/dejar-fumar/llamar-linea-dejar-fumar/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Office of Radiation Control: programa estatal de radón (800-582-1866 dentro de Alabama, o 334-290-6244)",
+      "why": "Pruebas, qué significa su resultado y cómo encontrar contratistas certificados.",
+      "url": "https://www.alabamapublichealth.gov/radon/contact.html"
+    },
+    {
+      "name": "Página del estado sobre pruebas de radón",
+      "why": "El formulario para pedir una prueba, la lista de bibliotecas con medidores gratis y dónde venden pruebas.",
+      "url": "https://www.alabamapublichealth.gov/radon/radon-testing.html"
+    },
+    {
+      "name": "National Radon Helpline (línea nacional de ayuda sobre el radón; 1-800-557-2366)",
+      "why": "Hable con una persona sobre el radón. Si necesita ayuda para arreglar una casa, llame al 1-800-644-6999. No sabemos si atienden en español.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Su código postal no puede decirle el nivel en su casa, y tampoco la prueba de un vecino. La EPA tiene un mapa del radón por condado, pero dice que no se use para decidir si hacer la prueba, porque se han encontrado casas con mucho radón en todas las zonas. El radón sube y baja con la temporada y el clima, así que una sola prueba corta puede no mostrar el promedio del año. Los números de personas que podrían tener cáncer son cálculos, no una predicción para usted. No pudimos confirmar que el estado todavía tenga pruebas gratis hoy, así que llame primero. Las ofertas pasadas salieron cada enero. El estudio del norte de Alabama fue pequeño y usó casas de voluntarios en 2004. No encontramos una cuenta más nueva de cuántas casas de Alabama pasan de 4.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

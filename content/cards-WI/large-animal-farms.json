@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise hundreds or thousands of animals in one place. In Wisconsin most of the big ones are dairy farms. Manure is often kept in pits or ponds and then spread on fields. It holds germs and nitrogen, and it gives off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "The state gives water permits to farms with 1,000 animal units or more. We found no list we could match to ZIP codes, so this report has no count for your area. That doesn't mean there are none. In 2021, federal scientists worked out that germs from cattle manure in home wells might make up to 230 people sick a year in Kewaunee County.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "Smell or gas at a neighbor's home",
+      "value": "none found",
+      "unit": "",
+      "note": "We found no number for how much smell or gas is allowed at a home near a farm.",
+      "source": "https://dnr.wisconsin.gov/topic/cafo"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Manure in a creek, a ditch or a lake, or a pit that is spilling? Stay out of the water. Call the state spill line at any hour: 1-800-943-0003. Write down the place and time and take a photo from the road or your own land.",
+      "cost": "free",
+      "source": "https://dnr.wisconsin.gov/topic/CAFO/ManureSpills.html"
+    },
+    {
+      "step": "On a well? Test for germs and nitrate every year, and both after a flood. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger. If your well water turns brown or smells of manure, stop using it and call 1-800-943-0003.",
+      "cost": "varies by county; often a fee",
+      "source": "https://www.dhs.wisconsin.gov/water/manure.htm"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "https://dnr.wisconsin.gov/contact/TollFree.html"
+    },
+    {
+      "step": "Want to know the rules for a farm near you? The state's page on large farms explains who needs a permit and how people can comment on one. Questions: 1-888-936-7463.",
+      "cost": "free",
+      "source": "https://dnr.wisconsin.gov/topic/cafo"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State Department of Natural Resources (1-888-936-7463)",
+      "why": "Ask about a farm's permit. Open 7 a.m. to 10 p.m. every day.",
+      "url": "https://dnr.wisconsin.gov/topic/cafo"
+    },
+    {
+      "name": "State spill line, day or night (1-800-943-0003)",
+      "why": "If anyone is in danger, call 911 first.",
+      "url": "https://dnr.wisconsin.gov/topic/Spills"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Ask how to get a home well tested, and the price.",
+      "url": "https://www.dhs.wisconsin.gov/lh-depts/index.htm"
+    }
+  ],
+  "honest_limits": "This report doesn't show large farms near you, because we found no list we could match to ZIP codes. A farm with a permit hasn't broken a rule just by having one. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. Most studies here are about hog farms in North Carolina, not dairy farms. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Wisconsin card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Built from the South Carolina card. Kewaunee figure: https://doi.org/10.1289/EHP7815 , a model."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces y cangrejos de las aguas de Nueva Jersey tienen químicos que no se ven, no huelen y no saben a nada. Los principales son los PCB y la dioxina (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Por eso el estado tiene consejos para las aguas dulces de toda Nueva Jersey, y más estrictos para los Pinelands. Los PCB y la dioxina vinieron de fábricas viejas y siguen en el lodo de los ríos, como en la parte baja del río Passaic y en Newark Bay. Los químicos PFAS llevaron a consejos para otras aguas.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Nueva Jersey, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. La guía de Nueva Jersey de 2026 también toma en cuenta los PFAS.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Pescado sin consejo propio, para bebés, niños y personas embarazadas, que amamantan o podrían tener un bebé",
+      "value": "1",
+      "unit": "comida al mes como máximo",
+      "note": "Consejo del estado en la guía de 2026. Es un consejo, no una ley. Una comida son 8 onzas.",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "label": "Pescado sin consejo propio, para los demás",
+      "value": "1",
+      "unit": "comida a la semana como máximo",
+      "note": "Algunas aguas tienen un límite más bajo o dicen que no se coma nada, así que mire la guía.",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "label": "Cangrejos azules de la zona de Newark Bay",
+      "value": "ninguno, para nadie",
+      "unit": "",
+      "note": "El estado dice que tampoco los pesque ahí. La zona incluye las partes con marea de los ríos Passaic y Hackensack, Arthur Kill y Kill Van Kull.",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/crab-do-not-eat-english-1.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la guía del pescado del estado y busque su río, lago o bahía. De algunas aguas dice que nadie coma ciertos peces, o ninguno. ¿No la puede abrir? Llame al 609-940-4080 y pregunte.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "step": "Nunca coma ni pesque cangrejos azules de la zona de Newark Bay: Newark Bay, las partes con marea de los ríos Passaic y Hackensack, Arthur Kill y Kill Van Kull. De la parte con marea del Passaic, no coma ningún pescado ni marisco. Cocinarlos no los hace seguros.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/crab-do-not-eat-english-1.pdf"
+    },
+    {
+      "step": "¿Está embarazada, amamanta, podría tener un bebé o da de comer a un niño? De agua dulce, el límite usual del estado es una comida a la semana de trucha o sunfish, y una al mes de lobina (bass), pickerel o bullhead. No coma carpa. Del mar, no coma striped bass, bluefish ni anguila que pesque.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "step": "Los demás: de agua dulce, una comida a la semana de trucha, lobina o pickerel, y una al mes de carpa. Del mar, una al mes de striped bass o de bluefish chico, y seis al año de bluefish de más de 6 libras. Los Pinelands y otras aguas tienen límites más estrictos.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "step": "¿Langosta? El estado dice que nadie coma la parte verde de adentro (green gland o tomalley). Ahí se juntan los químicos. Quítesela también a los cangrejos.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/wp-content/uploads/dsr/fish-advisories-2026.pdf"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/dsr/fish-advisories-studies/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina estatal de consejos sobre el pescado (609-940-4080)",
+      "why": "Pregunte por un agua o un pez que no vea en la guía.",
+      "url": "https://dep.nj.gov/dsr/fish-advisories-studies/"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://dep.nj.gov/dsr/fish-advisories-studies/"
+    },
+    {
+      "name": "Programa estatal de salud ambiental (609-826-4984)",
+      "why": "Pregunte sobre la contaminación y su salud.",
+      "url": "https://www.nj.gov/health/ceohs/environmental-occupational/key-contacts/"
+    }
+  ],
+  "honest_limits": "La guía del estado de 2026 dice que nadie coma algunos o todos los tipos de pescado o cangrejo de una lista de aguas. Este informe nombra esas aguas para los códigos postales cercanos. Leímos la guía el 29 de diciembre de 2026 y nosotros determinamos los códigos postales, así que se nos puede pasar un lugar. De muchas aguas más, la guía dice que no coman nada solo las embarazadas, las mujeres que podrían tener un bebé y los niños. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que los hayan analizado. Esta tarjeta es sobre peces que usted pesca, no de la tienda. Aquí no revisamos si se puede nadar.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Limits read from the state's 2026 guide (updated November 2026)."
+}

@@ -1,0 +1,93 @@
+{
+  "where_it_comes_from": "El plomo normalmente entra al agua por las tuberías, las llaves, la soldadura y las piezas de latón de la casa, no por el lago ni el acuífero. Las casas construidas antes de 1986 tienen más probabilidad de tener plomería con plomo. Nevada dice que algunos edificios construidos después de 1982 y antes de que el estado prohibiera el plomo en 1989 podrían tener soldadura con plomo, y que las llaves y tuberías hechas antes de 2014 podían tener más plomo. Las principales compañías de agua de Las Vegas y de Reno dicen que no tienen tuberías de plomo en la calle. No encontramos un conteo de todo el estado. En 2025, 9 de cada 10 casas analizadas por el Las Vegas Valley Water District tenían 2.1 ppb o menos, y la más alta tenía 11. En la lista del estado del tercer trimestre de 2026, cuatro sistemas de agua pasaban el nivel de acción del plomo: el pueblo de McGill, en el condado de White Pine (21 ppb), un parque de casas móviles (42 ppb) y dos lugares de trabajo.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria. La EPA la fijó en cero porque el plomo puede dañar la salud aun en niveles bajos. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "Nivel de acción de la EPA (agua pública)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Es un nivel de acción, no un nivel seguro. Si más de 1 de cada 10 muestras de casas en un sistema de agua pasan de este nivel, el sistema tiene que actuar. Baja a 10 ppb el 1 de noviembre de 2027 según la regla Lead and Copper Rule Improvements (mejoras a la regla de plomo y cobre), a menos que un caso pendiente en la corte cambie eso.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño del pozo es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar fórmula de bebé. Hervir el agua no quita el plomo. Si el agua estuvo quieta por horas, deje correr la llave hasta que salga lo más fría posible. Limpie la rejilla (aireador) de la llave cada pocos meses.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "¿Está embarazada o prepara fórmula para un bebé? Dejar correr el agua puede no bastar. Hasta que una prueba muestre poco plomo en su llave, use un filtro certificado para reducir el plomo (NSF/ANSI 53). Cámbielo a tiempo y nunca le pase agua caliente. Si tiene pozo, use agua embotellada para la fórmula hasta analizar el nitrato. Un filtro para plomo quizá no lo quite.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "¿Vive en McGill, o su reporte muestra que su sistema de agua pasa el nivel de acción del plomo? Use agua embotellada, o un filtro certificado para plomo, para tomar, cocinar y preparar fórmula hasta que una prueba nueva salga baja. Luego llame a su oficina de agua y pida el resultado más nuevo y el plan de arreglo. También puede llamar al estado al 775-687-9521.",
+      "cost": "varía",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-pws-docs/2026_Q3_PWS_Non-Compliance_Summary.pdf"
+    },
+    {
+      "step": "Analice su propia llave. El estado dice que una prueba de plomo en un laboratorio cuesta de $30 a $50, más o menos. Pregunte si el laboratorio está certificado por Nevada para agua potable y cómo tomar la muestra. Si se encuentra plomo, use un filtro certificado y pregunte a un plomero qué piezas debe cambiar.",
+      "cost": "unos $30-$50",
+      "source": "https://ndep.nv.gov/water/drinking-water/information-for-consumers/lead-faq"
+    },
+    {
+      "step": "Pida al médico de su hijo una prueba de plomo en la sangre. Los niños con Nevada Medicaid o Nevada Check Up deben tenerla a los 12 y 24 meses, o al menos una vez antes de los 6 años si faltó. Una lista de preguntas no cuenta como prueba. Para otros niños, la ley solo la recomienda, así que quizá usted tenga que pedirla.",
+      "cost": "varía",
+      "source": "https://www.nnph.org/files/phd/epi-news/2023/Vol%2043%20No%2022%2010-13-2023%20Childhood%20Lead.pdf"
+    },
+    {
+      "step": "Pida a la escuela o guardería de su hijo su prueba estatal de plomo. En un programa que terminó en 2025, Nevada revisó el agua en más de 480 escuelas públicas, 26 escuelas chárter y más de 250 centros de cuidado infantil. Los resultados de los centros están por condado en la página del estado. Pregunte qué pasó el límite, y qué se cambió y se volvió a analizar.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/lead/lead-childcare/testing-results/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP, división de protección ambiental de Nevada), Bureau of Safe Drinking Water (oficina estatal de agua potable; 775-687-9521)",
+      "why": "Pida los resultados de plomo de su sistema de agua, y ayuda para entender su propia prueba.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Nevada Childhood Lead Poisoning Prevention Program (programa de prevención del envenenamiento infantil por plomo; 702-895-5067)",
+      "why": "Preguntas sobre el plomo y los niños en todo Nevada. De lunes a viernes, de 8 a 5.",
+      "url": "https://nvclppp.org/"
+    },
+    {
+      "name": "Línea estatal de pruebas de plomo en escuelas y guarderías (775-365-9337)",
+      "why": "Llame o mande un texto sobre pruebas de plomo en una escuela o centro de cuidado infantil. De lunes a viernes, de 6:30 a.m. a 5 p.m.",
+      "url": "https://ndep.nv.gov/lead"
+    },
+    {
+      "name": "Las Vegas Valley Water District (distrito de agua del valle de Las Vegas), calidad del agua (702-258-3215)",
+      "why": "Preguntas sobre el plomo en el agua del distrito. Henderson, North Las Vegas y Boulder City tienen sus propias oficinas de agua.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Truckee Meadows Water Authority (compañía de agua de la zona de Reno), calidad del agua (775-834-8118)",
+      "why": "Preguntas sobre el plomo en el agua de la zona de Reno.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    },
+    {
+      "name": "Laboratorios certificados por Nevada para agua potable",
+      "why": "La lista es una imagen, así que llame al estado si no la puede leer. Pregunte al laboratorio el precio y cómo tomar la muestra.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    }
+  ],
+  "honest_limits": "El plomo casi siempre viene de las tuberías de un edificio, así que el reporte de un sistema de agua o un mapa de su zona no le puede decir lo que sale de su propia llave. Solo una prueba del agua de su llave puede. Una sola prueba también puede no detectar el plomo que aparece y desaparece. Los números de Las Vegas (2.1), McGill y el parque de casas móviles son el nivel que 9 de cada 10 llaves analizadas no pasaban, no el de la llave más alta. El nivel de acción no es una línea entre lo que hace daño y lo que no. No encontramos ninguna página que diga por qué el plomo de McGill está alto. La noticia del estado sobre las escuelas no dice cuántas tenían una llave por encima del límite. En los registros de la EPA, muchas de las infracciones de plomo de Nevada son por una lista de tuberías entregada tarde, no por una prueba del agua.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/lead.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

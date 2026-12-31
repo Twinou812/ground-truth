@@ -1,0 +1,56 @@
+{
+  "where_it_comes_from": "Arsenic in Illinois wells comes mostly from natural minerals in the ground. In the public records we use, 240 of 2,414 Illinois wells were over 10 ppb, about 1 in 10. We counted that ourselves. Many of the tests are old, and the wells weren't picked at random. In the last five years, 16 community water systems broke the arsenic limit (Ground Truth counted them in EPA's file on December 30, 2026).",
+  "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. The state says it can't make you test your well, so the testing is up to you. The state says unborn babies, young children, older people and people who are already sick are at the greatest risk.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it. Over 500 ppb, don't bathe or clean with it either, and call the state's environmental health office: 217-782-5830.",
+      "cost": "cost of bottled water",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Test your well for arsenic by name. The usual germ test doesn't show it. The state says to test for metals every 3 years, and to use a lab certified by Illinois EPA for arsenic in drinking water. Call 217-782-5830 for help picking a lab.",
+      "cost": "varies by lab",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "step": "Got a result and don't know what it means? The state health department explains well tests for free: 217-782-5830. Renting? Ask the owner, in writing, for past tests.",
+      "cost": "free",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "step": "To treat the water at one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). Higher than that? Stay on bottled water and get advice. Softeners and simple carbon filters don't remove it. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environmental health office (217-782-5830)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Ask how to get a home well tested, and the price.",
+      "url": "https://dph.illinois.gov/contact-us/regional-health-departments.html"
+    },
+    {
+      "name": "State drinking water office (217-785-0561)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up a certified filter.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and what it draws from. Only a test of your own well tells you. The state uses 10 ppb as a guide for home wells, but no law makes an owner meet it. The other levels in step 2 come from Washington State's health department, because we found no Illinois advice for them. When EPA's record says 'archived', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Illinois card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked OH card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Well count from public/data/IL/wells-grid.json, share over 10 ppb times wells, rounded per square: 240 of 2,414. 16 systems from water-systems.json."
+}

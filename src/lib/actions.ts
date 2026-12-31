@@ -8,7 +8,7 @@ import { leadKept } from "./lead";
 import { leadActionLevel, MILES_NEARBY, MIN_HOUSING_UNITS, type Report } from "./lookup";
 import { highShare } from "./ratings";
 import type { PfasResult, WaterLimit, WaterSystem, WellAsk } from "./types";
-import { currentViolations, isEcoli, isGerms, isPipeList, isStaffing, olderOpen } from "./violations";
+import { currentViolations, isEcoli, isGerms, isPipeList, isStaffing, olderOpen, stateLines } from "./violations";
 
 export interface Action {
   key: string; // i18n key
@@ -82,13 +82,18 @@ export function pickActions(r: Report): Action[] {
       // About staff, not water: it ranks with the pipe list, after things that were measured.
       add({ key: many ? "act_staff_if" : "act_staff", params: { system: system.name }, card: null, priority: 4 });
     } else if (now) {
-      const run = now.kind === "now" ? (now.limit ? "_over" : "_run") : "_violation";
+      const run = now.kind === "now" ? (now.limit ? "_over" : "_run") : now.disputed ? "_disputed" : "_violation";
       add({
         key: `act_water${run}${many ? "_if" : ""}`,
         params: { what: now.contaminant, system: system.name, ...(now.end ? { date: now.end } : {}) },
         card: cardFor(now.contaminant),
         priority: 2,
       });
+    }
+    // Over a limit through the newest report of the state's own, and not in EPA's file. A system with advice of its own has it said there.
+    const st = stateLines(system).find((l) => l.now);
+    if (!now && st?.end && !r.advice?.[system.pwsid]) {
+      add({ key: many ? "act_water_state_if" : "act_water_state", params: { what: st.contaminant, system: system.name, date: st.end }, card: cardFor(st.contaminant), priority: 2 });
     }
     // Open in EPA's file since before the five years above: worth asking about, after what is newer or was measured.
     const old = olderOpen(system)[0];
@@ -120,7 +125,9 @@ export function pickActions(r: Report): Action[] {
   if (r.local?.cards.includes("radon")) add({ key: "act_radon", card: "radon", priority: 8 });
 
   // What the state's own files say to do here, like Oklahoma's free yard tests for lead in Ottawa County.
-  r.notes?.forEach((x, i) => x.action && add({ key: `note_${i}`, text: x.action, card: null, priority: x.action.priority, ...(x.section === "water" || x.section === "well" ? { water: true as const } : {}) }));
+  // With system numbers, only where one of those is listed: Jackson's advice shouldn't lead the report of a town with its own water.
+  const listed = new Set([...r.water.map((w) => w.system.pwsid), ...[...(r.waterOthers ?? []), ...(r.unplaced ?? []), ...(r.nowhere ?? [])].map((x) => x.pwsid)]);
+  r.notes?.forEach((x, i) => x.action && (!x.action.systems || x.action.systems.some((p) => listed.has(p))) && add({ key: `note_${i}`, text: x.action, card: null, priority: x.action.priority, ...(x.section === "water" || x.section === "well" ? { water: true as const } : {}) }));
 
   const housing = r.hazards?.housing;
   const pre80 = housingShown(housing) ? (housing?.built_before_1980 ?? null) : null;
@@ -182,9 +189,9 @@ export function pfasOver(p?: PfasResult | null) {
   return !!p && Math.max(p.pfoa_max_ppt ?? 0, p.pfos_max_ppt ?? 0) > 4;
 }
 
-/** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. */
-export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null, notice?: unknown) {
-  return !!notice || !!s.over?.length || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
+/** What gives a system the "Worth a closer look" mark. A system that has it is always shown, never just named. One that a notice or our own advice names always has it: "nothing flagged" over that would contradict the page. */
+export function needsLook(s: WaterSystem, newestQuarter: string | null, limit?: WaterLimit | null, pfas?: PfasResult | null, notice?: unknown, advice?: unknown) {
+  return !!notice || !!advice || !!s.over?.length || leadAbove(s) || currentViolations(s.violations_5y, newestQuarter).length > 0 || olderOpen(s).length > 0 || stateLines(s).some((l) => l.now) || !!s.history?.serious_violator || !!limit || pfasOver(pfas);
 }
 
 /** Above today's lead action level, from the number itself (the level drops in 2027), or a newer low number that doesn't settle an older high one. */
@@ -235,8 +242,8 @@ export function cardFor(contaminant: string): string | null {
 }
 
 /** The science cards that go with a system's record: everything it lists, the older violations under "Show all" too. */
-export function cardsFor(s: Pick<WaterSystem, "violations_5y" | "older">): string[] {
-  return [...new Set([...s.violations_5y, ...olderOpen(s), ...(s.older?.past ?? [])].flatMap((v) => cardFor(v.contaminant) ?? []))];
+export function cardsFor(s: Pick<WaterSystem, "violations_5y" | "older" | "state_reports">): string[] {
+  return [...new Set([...s.violations_5y, ...olderOpen(s), ...(s.older?.past ?? []), ...(s.state_reports?.violations ?? [])].flatMap((v) => cardFor(v.contaminant) ?? []))];
 }
 
 /** Housing-age shares are shown only when enough homes were counted. Old data

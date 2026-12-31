@@ -1,0 +1,157 @@
+{
+  "id": "winter-storms",
+  "name": "Tormentas de invierno y frío extremo",
+  "category": "climate",
+  "what_it_is": "Una ventisca (blizzard) es viento fuerte con nieve que no deja ver la carretera, ni siquiera su propio granero. En Wyoming, una tormenta puede cerrar caminos y dejar sin luz por días. Los mayores peligros son el propio frío, los gases de calentadores y generadores, y quedarse sin combustible, comida o medicinas antes de que llegue la ayuda.",
+  "where_it_comes_from": "Aire frío del norte, terreno abierto y viento fuerte. Lo sienten más las casas lejos del pueblo, al final de un camino largo o con calefacción de propano, porque quizá no pasen los quitanieves ni los camiones de combustible. Aquí las tormentas pueden llegar tarde. El 18 de mayo de 2026, la nieve cerró la Interestatal 80 de Rock Springs a Laramie. Hubo conductores atorados por horas, y más de 5,600 clientes se quedaron sin luz cerca de Rawlins, Sinclair y Wamsutter. El hospital de Rawlins abrió sus puertas a quienes necesitaban oxígeno o luz.",
+  "health": [
+    {
+      "statement": "Enfriarse demasiado (hipotermia) es una emergencia médica y sí mata. Las señales en adultos son temblores, mucho cansancio, confusión, manos torpes, pérdida de memoria, hablar arrastrando las palabras y sueño. Un bebé puede tener la piel roja y fría, y muy poca energía. Una temperatura del cuerpo de menos de 95°F necesita atención médica de inmediato.",
+      "certainty": "strong",
+      "who_studied": "Guía de salud pública de los CDC sobre el clima de invierno, actualizada en agosto de 2026. Una cuenta federal de certificados de defunción de 2006 a 2010 muestra que sí hay muertes por hipotermia.",
+      "sources": [
+        "https://www.cdc.gov/winter-weather/prevention/index.html",
+        "PMID:25073563"
+      ]
+    },
+    {
+      "statement": "Los gases de generadores, parrillas y calentadores que queman combustible sí matan a personas después de las tormentas. El gas es el monóxido de carbono. No se ve ni se huele. Las señales son dolor de cabeza, mareo, debilidad, malestar del estómago, vómito, dolor de pecho y confusión. Se puede sentir como gripe. Una persona dormida puede morir sin despertar.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, que dicen que más de 400 personas mueren así cada año en EE. UU., sin contar incendios. Una revisión de 28 artículos encontró 1,888 personas intoxicadas y 75 muertes después de desastres en EE. UU. de 1991 a 2009. Los generadores causaron la mayoría de las muertes, y las parrillas de carbón fueron una fuente importante en tormentas de invierno. Después de una tormenta de hielo en Kentucky en 2009, también lo fueron los calentadores de propano y de queroseno.",
+      "sources": [
+        "https://www.cdc.gov/carbon-monoxide/about/index.html",
+        "PMID:22897556",
+        "PMID:21563718"
+      ]
+    },
+    {
+      "statement": "Después de una nevada muy grande, el escape del carro probablemente es una de las causas principales de esta intoxicación. La nieve puede tapar el tubo y empujar los gases hacia adentro.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio que comparó las llamadas a un centro de envenenamientos de Connecticut después de una nevada de 2013 y de una tormenta de 2011 que cortó la luz. Los carros fueron la fuente más común después de la nieve, y los generadores después del apagón. El consejo de limpiar el tubo es del Servicio Nacional de Meteorología.",
+      "sources": [
+        "PMID:24745638",
+        "https://www.weather.gov/safety/winter-during"
+      ]
+    },
+    {
+      "statement": "El frío probablemente mata a más personas en EE. UU. que las olas de calor, las inundaciones y las tormentas.",
+      "certainty": "moderate",
+      "who_studied": "Una cuenta federal de certificados de defunción de 2006 a 2010. El clima causó unas 2,000 muertes al año: 63 por ciento por frío y 31 por ciento por calor. Otras maneras de contar dan otras respuestas. No es una cuenta de Wyoming.",
+      "sources": [
+        "PMID:25073563"
+      ]
+    }
+  ],
+  "most_at_risk": "Los adultos mayores sin suficiente comida, ropa o calefacción, los bebés que duermen en cuartos fríos, las personas que trabajan o pasan mucho tiempo afuera, y las que toman alcohol o usan drogas. Con los gases: los bebés, los adultos mayores y las personas con enfermedad del corazón, anemia o problemas para respirar. También quien necesita luz para el oxígeno u otra máquina, y las casas adonde no llega el quitanieves.",
+  "limits": [
+    {
+      "label": "Temperatura del cuerpo que necesita atención médica de inmediato",
+      "value": "95",
+      "unit": "°F o menos",
+      "note": "Los CDC dicen 'menos de 95'. No espere un termómetro si la persona está confundida o con mucho sueño. Llame al 911.",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "label": "Distancia mínima de un generador a ventanas, puertas o rejillas",
+      "value": "20",
+      "unit": "pies, solo afuera",
+      "note": "Nunca en una casa, sótano, garaje o cobertizo, ni con la puerta abierta.",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "label": "Días extra antes de un corte, si un profesional de salud escribe que es un peligro",
+      "value": "15",
+      "unit": "días",
+      "note": "Es para las compañías que regula el estado. Es un retraso, no una prohibición. Las cooperativas, ciudades y tribus pueden tener sus propias reglas.",
+      "source": "https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de una tormenta, junte más combustible, comida, agua, medicinas y cosas de bebé. Sugerimos lo de una semana o más. Tenga cobijas, linterna y un radio meteorológico de pilas. Llene temprano el tanque de propano. En un rancho, lleve los animales a un refugio, con comida y agua cerca. Pregunte ya a su tribu o condado cómo llegan a las casas cuando cierran los caminos.",
+      "cost": "varía",
+      "source": "https://www.ready.gov/winter-weather"
+    },
+    {
+      "step": "Nunca use un generador dentro de la casa, el sótano, el garaje o un cobertizo. Téngalo afuera, a más de 20 pies de ventanas, puertas y rejillas. Nunca caliente la casa con una parrilla, una estufa de campamento ni un horno de gas. Use un calentador de combustible solo si es para interiores y hay aire fresco. Ponga una alarma de monóxido de carbono de pilas cerca de donde duerme.",
+      "cost": "gratis; una alarma cuesta dinero",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "step": "¿Suena la alarma, o hay dolor de cabeza, mareo o vómito? Saque a todos al aire fresco de inmediato. Luego llame al 911. No vuelva a entrar hasta que los bomberos digan que sí. Quite la nieve de la salida de aire de la calefacción, para que los gases salgan de la casa. Hágalo solo cuando sea seguro salir.",
+      "cost": "gratis",
+      "source": "https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+    },
+    {
+      "step": "¿Alguien tiembla, está confundido, torpe o con mucho sueño? Llame al 911. Lleve a la persona adentro y quítele la ropa mojada. Caliente primero el pecho, el cuello, la cabeza y la ingle, con cobijas secas. Dele algo tibio solo si está despierta, y nada de alcohol. Aunque parezca muerta, empiece la reanimación (CPR) y siga hasta que responda o llegue la ayuda.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "La piel roja o adolorida puede ser la primera señal de congelación (frostbite). Luego se pone dormida, como cera, blanca o amarilla grisácea. Busque atención médica. Mientras tanto, entre a un cuarto caliente y ponga esa parte en agua tibia, no caliente. No la frote. No le ponga almohadilla eléctrica, lámpara de calor, estufa ni fuego. No camine con los pies congelados si no es necesario.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "¿Se quedó atorado en el carro? No salga de él. Primero quite la nieve del tubo de escape. Prenda el motor unos 10 minutos cada hora, con una ventana un poco abierta. Amarre una tela de color vivo al carro. Mueva brazos y piernas para calentarse. Llame al 911. Antes de viajar, revise wyoroad.info, y quédese en casa si el camino está cerrado.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/safety/winter-during"
+    },
+    {
+      "step": "¿Usa oxígeno u otra máquina que necesita luz? Pida hoy a su proveedor un respaldo que funcione sin ella, y pregunte cuánto dura. Avise a su compañía de luz y a los bomberos que usted depende de ella. Anote a quién llamar. Si el respaldo se está acabando, llame al 911 antes de que se acabe.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.fda.gov/media/80782/download"
+    },
+    {
+      "step": "¿Medicina en el refrigerador, y un día o más sin luz? Los CDC dicen que la tire, a menos que la etiqueta diga que puede estar sin frío. Si su vida depende de ella, no la deje: úsela solo hasta conseguir una nueva. Llame de inmediato a un farmacéutico o a su clínica y pregunte.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+    },
+    {
+      "step": "¿Está atrasado con la calefacción, o le queda poco propano? Llame a la ayuda de energía del estado, LIEAP, antes de quedarse sin nada: 1-800-246-4221. Puede pedirla del 1 de octubre de 2026 al 30 de abril de 2027 si sus ingresos son bajos. En una crisis, pida la ayuda rápida. En la reserva Wind River, pregunte si su tribu tiene su propio programa.",
+      "cost": "gratis si califica",
+      "source": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc"
+    },
+    {
+      "step": "¿Aviso de corte? Las reglas del estado dicen que una compañía regulada debe avisar 7 días antes, y dar 15 más si un profesional de salud escribe que el corte es un peligro. No puede cortar por falta de pago del 24 de diciembre al 2 de enero. También protege a algunas casas cuando el pronóstico baja de 32°F. Un plan de pagos justo lo detiene. Usted sigue debiendo. ¿Luz de una cooperativa o ciudad? Llame y pregunte.",
+      "cost": "gratis con la compañía; la clínica puede cobrar",
+      "source": "https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está muy frío, confundido, desmayado, atrapado o enfermo por los gases.",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "name": "2-1-1 de Wyoming (marque 2-1-1, o mande su código postal por texto al 898211)",
+      "why": "Ayuda local con refugio, comida, renta y cuentas. Contestan entre semana. No encontramos que atiendan de noche.",
+      "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/"
+    },
+    {
+      "name": "Estado de los caminos, WYDOT (marque 5-1-1, o wyoroad.info)",
+      "why": "Caminos cerrados y consejos para viajar.",
+      "url": "https://www.wyoroad.info/"
+    },
+    {
+      "name": "Centro de envenenamientos (800-222-1222)",
+      "why": "Gases de un calentador, generador o carro, cuando nadie está en peligro en este momento. Si alguien está enfermo, llame primero al 911.",
+      "url": "https://www.cdc.gov/hurricanes/media/pdfs/338199-A_NCEH_PUB_HurricaneKeyMsgs-English-508.pdf"
+    },
+    {
+      "name": "Programa de ayuda para energía de Wyoming, LIEAP (1-800-246-4221)",
+      "why": "Ayuda con las cuentas de calefacción. Pídala del 1 de octubre de 2026 al 30 de abril de 2027.",
+      "url": "https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc"
+    },
+    {
+      "name": "Wyoming Public Service Commission, la comisión de servicios públicos (307-777-7427)",
+      "why": "Si una compañía de luz o gas que ella regula no sigue las reglas de corte. Llame primero a la compañía.",
+      "url": "https://psc.wyo.gov/about-us/contact-us"
+    }
+  ],
+  "honest_limits": "Un pronóstico es para una zona. No puede decirle qué tan fría se pondrá su casa, ni cuándo limpiarán su camino. Las reglas de corte cubren a las compañías que regula el estado. Las cooperativas, ciudades y tribus pueden tener las suyas, así que pregunte. No encontramos una regla para los vendedores de propano. No encontramos una lista de lugares para calentarse de todo el estado. No encontramos un teléfono de ayuda para energía de las tribus Eastern Shoshone o Northern Arapaho, ni un número directo de emergencias de ellas. Las reglas, el dinero y los teléfonos cambian, así que llame antes de que llegue la nieve. Esta tarjeta no es consejo médico ni legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. May 2026 storm: https://cowboystatedaily.com/2026/05/18/snowstorm-shuts-down-southern-wyoming-motorists-stranded-on-i-80-for-hours/ . Shutoff: PSC rules chapter 3 section 9, https://www.law.cornell.edu/regulations/wyoming/023-3-Wyo-Code-R-SS-3-9 . LIEAP: https://dfs.wyo.gov/assistance-programs/home-utilities-energy-assistance/low-income-energy-assistanc ."
+}

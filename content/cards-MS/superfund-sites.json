@@ -1,0 +1,50 @@
+{
+  "where_it_comes_from": "Old factories, landfills, waste dumps, wood-treating plants and similar places, often from decades ago. In December 2026 EPA's site data showed nine Mississippi places on the national list: American Creosote Works (Louisville), Chemfax (Gulfport), Hercules (Hattiesburg), Kerr-McGee Chemical (Columbus), Mississippi Phosphates (Pascagoula), Picayune Wood Treating (Picayune), Rockwell International Wheel & Trim (Grenada), Sonford Products (Flowood) and Southeastern Wood Preserving (Canton). EPA has taken five others off the list.",
+  "honest_limits": "Being near a Superfund site doesn't tell you whether pollution reaches your home, yard, air or water. That depends on the chemicals, the ground, groundwater flow and the cleanup stage. Only the site's own documents and testing can answer that. Sites not on the national list may not show up here. Mississippi also oversees polluted sites that no federal program handles, and we did not find a public list of them on the state's page. So seeing nothing here does not mean nothing is there.",
+  "what_you_can_do": [
+    {
+      "step": "Look up the site on EPA's 'Search for Superfund Sites Where You Live' page (pick Mississippi, then the site). Its page shows the cleanup stage, documents and contacts.",
+      "cost": "free",
+      "source": "https://www.epa.gov/superfund/search-superfund-sites-where-you-live"
+    },
+    {
+      "step": "Call EPA Region 4 (covers Mississippi) toll-free at 800-241-1754 (or 404-562-9900 if that doesn't work from your phone) and ask for the Superfund community involvement program. Ask: what is in the soil and water, does it reach homes or wells, and are there use limits (like no digging or no fishing)?",
+      "cost": "free",
+      "source": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "step": "Ask the state too. The Mississippi Department of Environmental Quality (MDEQ) oversees polluted sites that no federal program handles. Call 601-961-5318 or 601-961-5217 and ask what is on file near you.",
+      "cost": "free",
+      "source": "https://www.mdeq.ms.gov/water/groundwater-assessment-and-remediation/uncontrolled-sites/"
+    },
+    {
+      "step": "Check whether health scientists at ATSDR (part of CDC) wrote a health assessment for the site. You can browse them by state.",
+      "cost": "free",
+      "source": "https://wwwn.cdc.gov/TSP/PHA/PHALanding.aspx"
+    },
+    {
+      "step": "Speak up when EPA asks for public comment on listing or on its cleanup plan. EPA must respond to comments. Local groups can apply for a Technical Assistance Grant (up to $50,000 at first) to hire their own expert.",
+      "cost": "free",
+      "source": "https://epa.gov/superfund/technical-assistance-grant-tag-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "EPA Region 4 Superfund community involvement (800-241-1754)",
+      "why": "Questions about a Superfund site in Mississippi.",
+      "url": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "name": "MDEQ Groundwater Assessment and Remediation (601-961-5318 or 601-961-5217)",
+      "why": "State office for polluted sites that no federal program handles.",
+      "url": "https://www.mdeq.ms.gov/water/groundwater-assessment-and-remediation/uncontrolled-sites/"
+    },
+    {
+      "name": "ATSDR public health assessments",
+      "why": "Health reviews of what people near a site may be exposed to.",
+      "url": "https://wwwn.cdc.gov/TSP/PHA/PHALanding.aspx"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Mississippi overlay written 2026-12-25. 1) Site list: read from EPA's public map layer 'Superfund National Priorities List (NPL) Sites with Status Information', filtered to Mississippi, on 2026-12-25 (the same layer the app's pipeline uses). It returned 14 rows: 9 'NPL Site' (Chemfax, American Creosote Works, Picayune Wood Treating, Sonford Products, Kerr-McGee Chemical Corp - Columbus, Southeastern Wood Preserving, Mississippi Phosphates, Rockwell International Wheel & Trim, Hercules) and 5 'Deleted NPL Site' (Flowood Site in Flowood; Newsom Brothers/Old Reichhold in Columbia; Walcotte Chemical Co. Warehouses in Greenville; Davis Timber in Hattiesburg; Red Panther Chemical in Clarksdale). No proposed sites. EPA's own state table (https://www.epa.gov/superfund/national-priorities-list-npl-sites-state) was opened, but the tool cut it off at California, so the count of 9 was NOT cross-checked there. A human should check it. EPA's Mississippi reuse page (updated Feb 27, 2026) agrees on Mississippi Phosphates, Rockwell, Sonford and Southeastern as listed and Davis, Flowood and Newsom as deleted: https://www.epa.gov/node/154431 . Hercules was added Dec 20, 2022: https://www.epa.gov/newsreleases/epa-adds-hercules-inc-site-hattiesburg-mississippi-superfund-national-priorities-list . Chemfax was partly deleted per an EPA release title (not read); it still shows as listed. Off the list does not mean every use of the land is allowed; EPA site pages say what limits remain. 'Rockets Fireworks', named in the request, was not found on the national list or in searches; not on the card. 2) Region 4 toll-free 800-241-1754 (from inside the region) and 404-562-9900: https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts . 3) MDEQ page says it manages 'uncontrolled sites' that no federal program can handle and gives 601-961-5318 or 601-961-5217; no public list or map was found on it: https://www.mdeq.ms.gov/water/groundwater-assessment-and-remediation/uncontrolled-sites/ . 4) Kept from the base: ATSDR and Technical Assistance Grant steps, all health statements and labels. 5) Tribal land: no Superfund site on Mississippi Band of Choctaw Indians land was found in what we read; not checked further. || SECOND READER, 2026-12-26: EPA says its toll-free numbers 'generally only work from the states in the specific region', so the regular number was added. EPA's state table still would not show Mississippi (cut off), so the count of nine rests on EPA's map data alone."
+}

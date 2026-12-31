@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap, a damaged casing or a bad seal. Floods and well repairs are common times for this. In 1994, the year after a big flood, a federal study tested 583 South Dakota home wells. It found coliform in 40 of every 100, and E. coli in about 8. Town water is treated, but germs can still get in when a pipe breaks or pressure drops. The state counts four public water systems over the E. coli limit in 2025.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in South Dakota.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "The state calls a sample with coliform unsafe, and says to boil the water before you drink it until a new test is good. Bottled water is the better choice for a baby.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. After the state's test of a new well, the owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there's a water notice? Ask which kind, because the wrong step can hurt you. Call your water system (the number is on your bill), then the state at 605-773-3754, weekdays 8 to 5 Central. On a tribal system, call your tribe, then EPA: 1-800-227-8917. We found no statewide list of notices, and this app can't show live ones.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/publicnotification.aspx"
+    },
+    {
+      "step": "'Boil water'? Boil it hard for 1 minute, or 3 minutes above 6,500 feet, in the highest Black Hills. Use it to drink, cook, make ice, brush teeth and wash food, even with a filter. For a baby, ready-to-feed formula is best. If you have none, mix with bottled water, or boiled if that's all there is. Give small children a sponge bath.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "A 'do not drink' notice is different. Don't boil. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. Boiling makes nitrate, arsenic and uranium stronger, and it doesn't remove lead or algae toxins.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well, test for coliform every year, and after heavy rain, snowmelt, a flood, a repair, or a change in color, taste or smell. Order a clean bottle from the state lab: 605-773-3368. Don't rinse it, keep the sample cold, and send it right away. Ask how fast it must arrive.",
+      "cost": "$20 for coliform, $22 for E. coli (September 2026)",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "step": "Well test positive? Use bottled water until the well is disinfected and a new test is clean. If you have none, boil it for 1 minute (3 above 6,500 feet). Don't give a baby boiled well water unless a test shows nitrate, arsenic and uranium are low. Boiling makes all three stronger.",
+      "cost": "varies",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/PrivateWellSampling.aspx"
+    },
+    {
+      "step": "Then find how germs get in, like a cracked cap or a septic system close by. Have a well driller or pump contractor disinfect the well. The power must be off first, and no one should use the water until the bleach is flushed out, away from the septic tank. Test again before you drink it.",
+      "cost": "varies",
+      "source": "https://extension.sdstate.edu/restoring-and-sampling-private-wells-south-dakota"
+    },
+    {
+      "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. If electric parts were under water, call a professional. Use bottled water, and don't wash with the well water either, until a test is clean. Boiling or bleach won't take out fuel or farm chemicals.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR), Drinking Water Program (605-773-3754)",
+      "why": "Ask about a notice on a water system the state oversees, or how to read a well test. Weekdays, 8 to 5 Central.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8, water systems on tribal lands (1-800-227-8917)",
+      "why": "EPA, not the state, oversees most tribal water systems. Call your tribe's water office first, then ask EPA for the drinking water program. We found no after-hours number.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "South Dakota Public Health Laboratory (605-773-3368, or 1-800-738-2301 inside South Dakota)",
+      "why": "Bottles and germ tests for home wells. County Extension offices have bottles too.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    },
+    {
+      "name": "DANR Water Rights Program (605-773-3352)",
+      "why": "Find a licensed well driller, or the record of how your well was built.",
+      "url": "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrilling.aspx"
+    },
+    {
+      "name": "SDSU Extension, well cleaning steps (605-688-4792)",
+      "why": "In English. How to flush, disinfect and test a flooded well. Use plain, unscented bleach, never with ammonia.",
+      "url": "https://extension.sdstate.edu/restoring-and-sampling-private-wells-south-dakota"
+    },
+    {
+      "name": "Spills and leaks, state line (605-773-3296 weekdays; 605-773-3231 nights and weekends)",
+      "why": "If fuel, manure or sewage may be reaching drinking water. If someone is in danger, call 911 first.",
+      "url": "https://danr.sd.gov/Agriculture/Inspection/Spills/default.aspx"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one clean test doesn't mean the well stays clean. A standard E. coli test doesn't tell you whether the dangerous kinds of E. coli are there. Area data says nothing about your own well; only testing does. The home well numbers are from 1994. We found no newer count. We found no public list of boil or do-not-drink notices in force, from the state or from any tribe. If this app shows no notice, that does not mean there is none. When EPA's record says a violation is 'returned', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) 605-773-3754 is the DANR Drinking Water Program, on its program page, the 2025 compliance report and the 2020 permitting guide; weekdays 8 to 5 Central is from the 2021 Public Notification Handbook. (b) State lab 605-773-3368 and 1-800-738-2301 (in state only) and prices: https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/ , 'Content last updated: September 22, 2026', read again today; shipping and turnaround are not on it. Bottle order form: test-a-private-well page, updated October 5, 2026. (c) The state's test of a new well covers bacteria, nitrate, sodium, sulfate and conductivity: https://danr.sd.gov/OfficeOfWater/DrinkingWater/NewWellSamplingProgram.aspx (read by the source helper). (d) EPA Region 8 1-800-227-8917: EPA contact list updated May 27, 2026; no after-hours number on it. (e) 2025 compliance report (May 9, 2026): 13 violations of a legal limit: nitrate 1, gross alpha 5, combined radium 3, E. coli 4. It names no system and doesn't say if tribal systems are in it. The PDF tables came through scrambled: HUMAN CHECK. (f) EPA violation records pulled December 28, 2026 by the source helper. (g) EPA's old hotline number, the operators' weekend line and staff members' own lines are left out on purpose. || GERMS. 1994: CDC stacks 5541: 40.1 and 8.4 percent. 2025: four E. coli limit violations at four systems. NOTICES: the state page has rules for systems, no list of notices. BOIL: the state's Public Notification Handbook (December 8, 2021): 'let it boil for one minute'; CDC adds 3 minutes above 6,500 feet. That only the highest Black Hills are above 6,500 feet is general knowledge: CHECK. POSITIVE WELL: the state page says 'the water should be boiled before being used for drinking purposes'; we put bottled water first, and warn about nitrate, arsenic and uranium. FLOOD: EPA sheet; SDSU Extension (updated July 16, 2024): 'If electrical components are submerged, seek professional help.' SDSU's page has owners do the bleach job themselves (2 quarts to 10 gallons, 8 to 24 hours); CDC says a contractor should, so the card says contractor. 'Never with ammonia' is the general safety line from the checked cards. Health text: base card, with Texas swapped out as in the checked Nevada card. EPA orders at tribal systems (2019, 2025) are closed or old and are left out. SPILLS: spills page and 2020 guide agree. || SECOND READER, December 28, 2026: Step 2 left a parent with no ready-to-feed formula with nothing to do. CDC allows formula mixed with bottled or boiled water in a boil notice; added. 'Shower but don't swallow' was cut for length; CDC still says it. Step 4: 'don't rinse' and 'send right away' aren't on the linked state page (it links to a PDF nobody read); SDSU says 'chilled during transport'. 583 wells, 40.1 and 8.4 percent: match. SDSU phone and steps match."
+}

@@ -1,0 +1,175 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"forever chemicals\")",
+  "category": "water",
+  "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied.",
+  "where_it_comes_from": "PFAS get into water from factories that make or use them and from some firefighting foams. They have also been used in food packaging, carpets, clothing and other products. Most people take in some PFAS from food too, so water may be only part of the total. In Colorado, 13 of 158 water systems had a test over EPA's limit of 4 parts per trillion (ppt) for PFOA or PFOS in the federal records we use. The highest was 22 ppt of PFOS at Snake River Water District in Keystone, in October 2023. One high test is not a violation, because the limit is a yearly average, and it doesn't apply yet. Near Colorado Springs, foam used at an air base got into the water of Security, Widefield and Fountain.",
+  "health": [
+    {
+      "statement": "PFAS likely raise cholesterol, a fat in the blood.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies, a national science group, reviewed the human studies in 2022 and rated the evidence for this link \"sufficient.\" A 2025 review of 74 studies also found the link in adults, but not in pregnant women. Another 2025 review, by scientists at consulting firms, was less sure, because studies that followed people over time did not show it clearly. A 2020 review by scientists who studied one highly exposed community found no link with heart disease itself.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "PFOA likely raises the risk of kidney cancer in people with high exposure for years. Expert groups do not fully agree on how strong the proof in people is.",
+      "certainty": "moderate",
+      "who_studied": "A study of 32,254 adults whose water was polluted by a chemical plant, or who worked there, found more kidney cancer with more PFOA, but chance could not be ruled out. That research grew out of a lawsuit settlement paid for by the company that ran the plant, and a science panel chosen under the settlement ran it. The National Academies (2022) rated the kidney cancer link \"sufficient.\" The World Health Organization's cancer agency (IARC) said in 2023 that PFOA causes cancer, based mostly on animal studies and on changes seen in exposed people. It called the direct proof in people \"limited\" and PFOS only \"possibly\" cancer-causing. A 2025 review of three blood-test studies (1,011 patients) found no clear link.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "PFOA and PFOS in the mother's blood are likely linked with slightly lower birth weight.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated slower growth before and after birth \"sufficient.\" A 2023 review of 21 studies found babies weighed about 2 ounces (59 grams) less for each tenfold rise in the mother's PFOA. Some scientists think part of this may come from normal body changes in pregnancy and not from PFAS. In a town with very high PFAS in its water, boys weighed slightly less and girls slightly more.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "PFAS may also be linked with testicular cancer, high blood pressure in pregnancy, changes in liver tests, thyroid disease and ulcerative colitis (a bowel disease). This is not settled.",
+      "certainty": "low",
+      "who_studied": "The National Academies (2022) rated these links \"limited or suggestive.\" The science panel that studied the highly exposed community found a \"probable link\" in 2012 between PFOA and most of them. In 2020, former panel members said the evidence overall was still limited.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drank water high in PFAS for years, such as people living near a polluted site, and people who work where PFAS are made. Pregnancy, early childhood and older age are times when the body may be more sensitive. PFAS can pass to a baby before birth and in breast milk. Even so, ATSDR says the benefits of breastfeeding outweigh the possible risks from PFAS, based on what is known now.",
+  "limits": [
+    {
+      "label": "EPA legal limit for PFOA (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Set in 2024. Systems must meet it by April 26, 2029. In May 2026 EPA proposed letting systems ask for two more years, to April 2031. That was not final when we checked on December 25, 2026. The limit is a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "EPA legal limit for PFOS (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Same dates and same yearly average as PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "EPA health goal for PFOA and PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "A goal, not enforceable. EPA lists heart, immune and liver effects and some cancers as the reasons.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for PFHxS, PFNA and GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt for each one, in the 2024 rule. EPA proposed in May 2026 to drop these three limits. That was not final when we checked on December 25, 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "EPA limit for a mix of four PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "A score, called a Hazard Index, that adds up PFHxS, PFNA, GenX and PFBS. Over 1 is over the limit. EPA proposed in May 2026 to drop this one too. Not final when we checked.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "Colorado limit",
+      "value": "none",
+      "unit": "",
+      "note": "The state's PFAS page lists the same limits as EPA's: 4 ppt for PFOA and 4 for PFOS, and 10 each for PFNA, PFHxS and GenX. EPA proposed in 2026 to drop some of them.",
+      "source": "https://cdphe.colorado.gov/pfas-water"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA does not regulate private wells. Use the public water limits as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "On a home well? The state offers free PFAS tests for private wells. Its page tells how to ask for one. Do it first if you live near an airport, a fire training site, a military base, a landfill or a factory. Over 4 ppt of PFOA or PFOS? Drink bottled water or water from a certified filter.",
+      "cost": "varies by lab",
+      "source": "https://cdphe.colorado.gov/pfas-water"
+    },
+    {
+      "step": "On town or rural water, ask your water system for its newest PFOA and PFOS results, its yearly average, and what it plans to do. Water systems must have their first federal tests done by April 2027.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "step": "Don't boil water to get rid of PFAS. EPA says heating or boiling can't remove them. You can still bathe and shower. EPA says only a small amount gets in through the skin.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "If you breastfeed, ATSDR and CDC advise most mothers to keep going, and to bring questions to their doctor. Mixing formula with water high in PFAS? Use other water or a certified filter (next step). On a well, use bottled water until nitrate is tested too. Ready-to-feed formula needs no water.",
+      "cost": "free",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "To lower PFAS at home, look for a filter certified to NSF/ANSI 53 or NSF/ANSI 58 \"for PFAS reduction.\" Reverse osmosis, activated carbon and ion exchange filters can all work. Change the filter on schedule, because an old one can let more PFAS through.",
+      "cost": "about $20 to more than $1,000, plus new filters",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "Don't expect a filter to promise zero. NSF says a certified filter must bring PFAS below 20 ppt. EPA says certification doesn't yet show that a filter gets down to its limit of 4 ppt, but that lowering PFAS still helps.",
+      "cost": "free",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for PFAS test results, the yearly average, and the plan for lowering it.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State health line, ToxCall (303-692-2606)",
+      "why": "Ask what a PFAS result means for your health.",
+      "url": "https://cdphe.colorado.gov/pfas-water"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about PFAS. ATSDR also has a sheet to take to your doctor. A blood test can show some PFAS in your blood, but it can't tell you if you will get sick.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce PFOA and PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "A PFAS test shows the water on the day it was taken, and only for the PFAS that the lab looked for. The highest result is not the average, and neither one is a test of your own tap. No result on record does not mean there is no PFAS. Most of these tests are from 2023 to 2025, so ask your water system for newer ones. Most studies compare groups of people, so they can't say what will happen to you. Federal rules may change: two EPA proposals and a court case about these limits were still open when we checked on December 25, 2026. We didn't look at results for home wells.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

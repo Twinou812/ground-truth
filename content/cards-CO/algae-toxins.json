@@ -1,0 +1,147 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in summer and fall, but not only then. They can turn up in still water that gets sun, like lakes, reservoirs, ponds and slow river bends. The state says these algae occur naturally in Colorado, and trouble starts when they multiply fast. Toxins can get into tap water when a water system draws from a lake or river with a bloom. Nitrogen and phosphorus from fields, manure and yards help them grow.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC warns about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur, and cattle and other animals that drink from a pond or lake. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "EPA advice for tap water, microcystins: babies and preschool children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Advice for 10 days of drinking. EPA says people who are pregnant, on dialysis or have liver disease may also need care.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: babies and preschool children",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Does the water look like spilled paint, pea soup or grass clippings, or have scum on it? Stay out, and keep children, dogs and farm animals out. Look for warning signs before anyone goes in. No sign doesn't mean no bloom, because the state says only some waters are checked.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water company send a do-not-drink notice for algae toxins? Read who it covers. Those people, and pets, should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. Showers, baths and dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake, pond or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Adding chlorine can let more toxin out. Ask the state's health line what to do next: 303-692-2606. Afterward, flush the pipes and change the filters before you use the water.",
+      "cost": "cost of bottled water; test prices vary",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Do cattle or other animals drink from a pond or lake with a bloom? Move them to clean water, and fence off the bloom if you can. These toxins can kill pets and livestock. Call a vet if an animal was exposed. Going fishing? Rinse the fish with clean water and eat only the fillet.",
+      "cost": "varies",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "step": "Saw a bloom? Tell whoever runs the lake or park, so they can put up a sign. For health questions, call the state's health line, 303-692-2606, or write to cdphe_toxcall@state.co.us.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/toxic-algae"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health line, ToxCall (303-692-2606)",
+      "why": "Ask about toxic algae and your health.",
+      "url": "https://cdphe.colorado.gov/toxic-algae"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://poisonhelp.hrsa.gov/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "State drinking water program (303-692-3556)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://cdphe.colorado.gov/dwinfo"
+    }
+  ],
+  "honest_limits": "This app doesn't show today's warnings, and blooms can change in a day. The state posts recent blooms for some lakes only. So a lake that isn't there may still have a bloom. A warning for a lake is about swimming and animals, not about tap water. We didn't look for toxin tests of treated tap water in Colorado, so ask your water system if it uses a lake or river and if it tests.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

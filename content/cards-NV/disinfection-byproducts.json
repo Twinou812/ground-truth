@@ -1,0 +1,151 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Disinfection byproducts (TTHM and HAA5)",
+  "category": "water",
+  "what_it_is": "These are chemicals that form when chlorine or similar germ killers meet bits of leaves, soil and other natural matter in the water. Two groups are tested: total trihalomethanes (TTHM) and five haloacetic acids (HAA5). Chlorine is added for a good reason: it kills germs that can make people sick fast.",
+  "where_it_comes_from": "They form at the treatment plant and keep forming in the pipes. TTHM tends to be higher where water has sat longer in the pipes, when the water is warm, and when there is more natural matter in it. That is why results can differ from one part of town to another and from season to season. Most of the water in the Las Vegas Valley comes from Lake Mead, and its levels run near the limit. In 2025 the Las Vegas Valley Water District's highest test spot had a yearly average of 72 ppb for TTHM. The limit is 80. One single sample was 83. For HAA5 the highest yearly average was 44, and the limit is 60. In the Reno area, Truckee Meadows reported 34 ppb for TTHM and 29 for HAA5. EPA's records show six TTHM violations at three Nevada water systems since July 2021, and none for HAA5.",
+  "health": [
+    {
+      "statement": "Disinfecting water does prevent serious illness. Water treated with chlorine is far better than water with no germ control, even with some byproducts in it.",
+      "certainty": "strong",
+      "who_studied": "EPA says illnesses spread by water dropped dramatically across the country after disinfection became routine in the early 1900s. CDC says water systems add it to kill germs and keep people from getting sick. Researchers who study the harms of byproducts say the same.",
+      "sources": [
+        "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf",
+        "https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html",
+        "PMID:40440853"
+      ]
+    },
+    {
+      "statement": "Drinking water high in TTHM for many years may raise the risk of bladder cancer, and perhaps bowel (colorectal) cancer. The increase seen is modest, and it hasn't been proved that TTHM is the cause.",
+      "certainty": "low",
+      "who_studied": "A 2025 review covered 29 reports from North America, Europe and Taiwan. Bladder cancer was about a third more common in people with the most TTHM in their water than in those with the least, and bowel cancer about 15 percent more common. The bladder cancer link showed up above 41 ppb, which is below today's limit. The reviewers called the evidence limited. An older study that pooled 2,806 patients found the link in men but not in women. Another 2025 review said studies that followed people over time have not settled it.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:15097021",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "TTHM and HAA5 during pregnancy may be linked with babies being a little smaller than expected. Studies don't agree, and the difference found is small.",
+      "certainty": "low",
+      "who_studied": "A 2021 review of 16 reports found the odds of a small baby were about 7 percent higher with more TTHM and 12 percent higher with more HAA5. A 2010 review found little or no link with low birth weight or early birth. When a water company in England improved its treatment, birth results did not clearly change overall. But the areas where one byproduct dropped the most had fewer low-weight births.",
+      "sources": [
+        "PMID:33035558",
+        "PMID:20375841",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause birth defects, miscarriage or stillbirth.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of 31 studies found some birth defects were more common where TTHM was high, and called for stricter limits. A 2018 review found that only 12 of 32 studies showed any link with pregnancy problems, though it noted a slightly higher risk of pregnancy loss. The study in England, with 429,599 live births, found no clear drop in stillbirths after byproducts were lowered.",
+      "sources": [
+        "PMID:40440853",
+        "PMID:29676755",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause other cancers, such as cancer of the uterus or prostate.",
+      "certainty": "unknown",
+      "who_studied": "A U.S. study of 53,100 women found slightly more cancer of the uterus with more TTHM. A U.S. study of 10,501 older women found more at the highest levels, and in women who had levels over half the limit for decades. A U.S. study of 40,403 men found no link with prostate cancer.",
+      "sources": [
+        "PMID:42485040",
+        "PMID:35622390",
+        "PMID:41423865"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limit for many years. The limits are set with a lifetime of drinking in mind, not one glass or one month. EPA says some people who drink water over the TTHM limit for many years may have problems with their liver, kidneys or nervous system. A water system notice posted by EPA suggests that people who are pregnant, have a baby, are older or have a weak immune system ask their doctor about drinking the water.",
+  "limits": [
+    {
+      "label": "EPA legal limit for TTHM (public water)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "A yearly average at each test spot: the last four quarterly tests there, added up and divided by four. The rule calls it 0.080 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for HAA5 (public water)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "Also a yearly average at each test spot. The rule calls it 0.060 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "none",
+      "unit": "",
+      "note": "There is no single goal for either group. Some of the chemicals in each group have their own goals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep using your tap water unless your water system tells you not to. EPA's model notice for these violations says it is not an emergency and that no other water source is needed. If you are pregnant, have a baby or have a health problem, ask your doctor.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2026-06/pn_tthm_haa5_mcl_both.pdf"
+    },
+    {
+      "step": "Call your water system. Ask for the newest TTHM and HAA5 results, which test spot was high, its yearly average, whether your home is near that spot, and what they are doing about it.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf"
+    },
+    {
+      "step": "Don't boil water to fix this. Boiling pushes TTHM out of the water and into the air you breathe, and in studies it did little to lower HAA5. But if you get a boil notice, always boil. Germs can make you sick right away. Open a window while you do.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Let drinking water stand in a clean pitcher in the refrigerator. TTHM slowly leaves the water. In one study, storage alone cut it by about 30 percent within two days. It did nothing for HAA5. Chlorine fades too, so use the water within a day or two.",
+      "cost": "free",
+      "source": "PMID:16889815"
+    },
+    {
+      "step": "Air out the bathroom. Some TTHM gets into the air in a hot shower. Open a window or run the fan, and keep showers shorter.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "For drinking water, a carbon filter works better. Look for one certified to NSF/ANSI 53 for TTHM reduction, and change it on schedule. In one study a filter pitcher, plus time in the refrigerator, cut TTHM by about 92 percent and haloacetic acids by about 66 percent.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for results by test spot, the yearly average at each one, and the plan to bring them down.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Las Vegas Valley Water District, water quality (702-258-3215)",
+      "why": "Ask for the TTHM average at the test spot nearest your home. Henderson, North Las Vegas and Boulder City have their own water offices.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Truckee Meadows Water Authority, Reno area, water quality (775-834-8118)",
+      "why": "Ask for TTHM and HAA5 results by test spot in the Reno area.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "State office that oversees public water systems.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce TTHM.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "One high quarter means levels were high at that test spot on that day. By itself it is usually not a violation, because the limit is an average of four quarters. It can still pull the average up for the next year, and one very high result can put the average over the limit early. A violation means the yearly average was over at one or more test spots. It does not mean every home had that level. Yours could be lower or higher. Some systems test only once a year or less. If one of their results is over the limit, they must start testing every quarter. The studies had to guess how much people drank over decades, and fewer looked at HAA5 than at TTHM. There are also other byproducts that these two tests don't measure. The Las Vegas 72 is the highest spot, not every home. It covers the Las Vegas Valley Water District only. We didn't read the reports for Henderson, North Las Vegas or Boulder City. All six violations are marked 'returned' in EPA's records, which means the paperwork is closed, not that we know the water got better.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || BYPRODUCTS. Complete card, copied from the second-read Oregon card. Local parts: the last sentences of where_it_comes_from, contacts 2 to 4, the end of honest_limits. LAS VEGAS rows, read today: 'Total Trihalomethanes ppb 80 N/A 1.4 83 72' and 'Haloacetic Acids ppb 60 N/D 53 44'; footnote 12: 'the highest locational running annual average reported in 2025'. The report doesn't say if the 83 came from the same spot as the 72. About 90 percent of the district's water comes from Lake Mead. RENO: 'TTHMs 80 34 ND 56' and 'HAA5 60 29 ND 43'; 34 and 29 are read as the highest yearly averages. EPA ROWS, live December 26, 2026, health-based after June 30, 2021: TTHM six rows at NV0001160 (0.0805 to 0.101 mg/L, 2023 and early 2024), NV0001177 (0.086, 2023) and NV0003028 (0.089, July 2025), all status R; HAA5 none. The state's third quarter 2026 list has no byproduct table. || SECOND READER, Dec 27, 2026: no change. Las Vegas (72, 83, 44) and Reno (34, 29) numbers reopened and agree. Health text and limits are word for word the checked Oregon card. The six TTHM rows in EPA's data were not rerun."
+}

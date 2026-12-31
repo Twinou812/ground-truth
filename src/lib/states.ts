@@ -60,7 +60,15 @@ export function tribalOverseer(pwsid: string): { by: "nnepa" } | { by: "epa"; re
   return r && Number(r[1]) >= 1 && Number(r[1]) <= 10 ? { by: "epa", region: Number(r[1]) } : null;
 }
 
+/** The line on whose record "no violations" is. EPA runs the drinking water rules in Wyoming and for most systems on tribal land, and
+ * Navajo Nation EPA for its own, so no state reported those. For a list with both kinds, the line that is true of all of them. */
+export const whoseCopy = (pwsids: string[]) => (pwsids.some((id) => id.startsWith("WY") || tribalOverseer(id)) ? "violations_copy_epa" : "violations_copy");
+
 /** Very small systems often list an owner's own phone, so the app shows none. */
 export const tooSmall = (people: number) => people <= 500;
+/** Numbers in EPA's file that aren't shown, because nothing shows they are the system's own. (757) 274-7904, a Virginia number, stands for the City of Jackson's two
+ * systems in Mississippi; neither the city's pages nor JXN Water's have it (looked for on December 28, 2026). (383) 672-4110, for White House Utility District in
+ * Tennessee, starts with an area code that no place we know of has, and (713) 648-5547, for Gleason, Tennessee, starts with Houston's (seen on December 30, 2026). */
+export const NOT_SHOWN = new Set(["7572747904", "3836724110", "7136485547"]);
 /** The line in place of a phone number. */
 export const noPhone = (people: number) => (people === 0 ? "water_no_phone_none" : tooSmall(people) ? "water_no_phone_small" : "water_no_phone");

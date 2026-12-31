@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de luz y plantas de metal) con 10 o más trabajadores de tiempo completo deben informar si usan más de cierta cantidad de un químico de la lista. Los números son en su mayoría cálculos anuales de las propias compañías. Para 2025, 60 instalaciones de Wyoming informaron unos 18.3 millones de libras emitidas en sus propios terrenos. Esa suma la hicimos nosotros con el archivo de la EPA. Cuatro sobresalen. Una planta de Cheyenne que hace explosivos y químicos para fertilizante informó 7.0 millones de libras, casi todo compuestos de nitrato. Una planta de fosfato cerca de Rock Springs informó 2.8 millones, más de la mitad fluoruro de hidrógeno. Una planta de luz de carbón cerca de Wheatland informó 2.7 millones, casi todo bario, un metal de la ceniza de carbón. Una planta de luz cerca de Gillette informó 1.5 millones.",
+  "what_you_can_do": [
+    {
+      "step": "¿Un incendio, una explosión, un olor fuerte a químicos o alguien herido? Primero aléjese, luego llame al 911. Después avise a la línea de derrames del estado: 307-777-7501. También está la línea nacional de derrames, 800-424-8802.",
+      "cost": "gratis",
+      "source": "https://deq.wyoming.gov/spill-and-complaints/"
+    },
+    {
+      "step": "Para olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame al estado, 307-777-7501. Pida un número de queja o un nombre, para poder volver a llamar.",
+      "cost": "gratis",
+      "source": "https://deq.wyoming.gov/spill-and-complaints/"
+    },
+    {
+      "step": "¿Peces muertos, una capa de aceite en el agua o un color raro en un arroyo o río? No deje entrar a niños, perros ni ganado. Tome una foto desde la orilla. Repórtelo al 307-777-7501.",
+      "cost": "gratis",
+      "source": "https://deq.wyoming.gov/spill-and-complaints/"
+    },
+    {
+      "step": "¿Vive en la reserva Wind River? Quizás el estado no sea la oficina correcta. Llame a la oficina ambiental de las tribus, 307-332-3164. La EPA también atiende en el 800-227-8917.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ust/underground-storage-tank-ust-tribal-contacts"
+    },
+    {
+      "step": "¿Le preocupa un niño, un embarazo o un químico cerca de usted? Hable con su médico o clínica. Usted también puede llamar a los médicos de salud ambiental infantil de esta región, al 877-800-5554, de 8 a 4:30. Si alguien no puede respirar, llame al 911.",
+      "cost": "pregunte si cuesta algo",
+      "source": "https://denverhealth.org/services/community-health/pediatric-environmental-health-specialty-unit"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Derrames y quejas, departamento ambiental del estado (307-777-7501)",
+      "why": "Un derrame, un olor, humo o polvo. Llame primero al 911 si alguien está en peligro.",
+      "url": "https://deq.wyoming.gov/spill-and-complaints/"
+    },
+    {
+      "name": "Wind River Environmental Quality Commission, la oficina ambiental de las tribus de Wind River (307-332-3164)",
+      "why": "La oficina ambiental de las tribus Eastern Shoshone y Northern Arapaho.",
+      "url": "https://www.epa.gov/ust/underground-storage-tank-ust-tribal-contacts"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que hacen las propias compañías. No muestran cuándo ocurrieron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas, y algunas van a basureros o pozos hondos en el terreno de la planta. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico, escurrimiento agrícola, la mayoría de los pozos de petróleo y gas ni muchos químicos, así que un lugar sin instalaciones del TRI también puede tener contaminación. Las libras no miden el peligro: una libra de un químico puede importar mucho más que una libra de otro.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. Totals added up from EPA's TRI basic file for 2025, pulled December 25, 2026: https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present (60 facilities, 18.26 million lb on-site). The plants are not named on the card; the map names them. RE-CHECK on a data refresh."
+}

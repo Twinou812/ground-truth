@@ -1,3 +1,4 @@
+require("./strict.cjs"); // a line with a false in it fails the test
 // Fake-browser smoke test of the built site with sample data.
 // Run: npm run build, serve out/ on port 8765 (python3 -m http.server 8765 -d out), then
 // node tests/smoke.cjs  (set the jsdom path below to wherever jsdom is installed)

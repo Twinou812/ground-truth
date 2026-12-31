@@ -1,0 +1,140 @@
+{
+  "id": "pesticides-near-homes",
+  "name": "Fumigación agrícola cerca de las casas (pesticidas)",
+  "category": "air",
+  "what_it_is": "Los pesticidas son químicos que matan insectos, malas hierbas, moho y otras plagas. En los campos se rocían, se aplican en polvo o se meten en la tierra como gases llamados fumigantes. A veces se salen del campo con el viento, el polvo o el vapor. En inglés eso se llama 'drift' (deriva).",
+  "where_it_comes_from": "La agricultura usa cerca del 91% de los pesticidas que se reportan en California. En 2023 el total fue de unos 176 millones de libras, 3% menos que en 2022. La mitad se usó en cinco condados: Fresno, Kern, Tulare, San Joaquin y Monterey. Ese total también cuenta productos más suaves: unos 68 millones de libras fueron azufre y aceites. La deriva es más probable con viento fuerte, con aire quieto que atrapa el vapor cerca del suelo, cuando se rocía desde aviones y cuando el gas fumigante se sale de la tierra. También hay pesticidas de las casas, los jardines, los parques y los campos de golf.",
+  "health": [
+    {
+      "statement": "La deriva sí enferma a algunas personas de inmediato. Las señales comunes son ojos irritados o llorosos, dolor de cabeza, mareo, tos y malestar del estómago. La mayoría de los casos son leves y se pasan.",
+      "certainty": "strong",
+      "who_studied": "Científicos federales y estatales contaron 2,945 personas que se enfermaron por la deriva agrícola en 11 estados de 1998 a 2006. La mayoría estaba en California. Cerca del 92% de los casos fueron leves. Los trabajadores del campo tuvieron la tasa más alta. Los fumigantes causaron el 45% de los casos. Es probable que el número real sea más alto, porque muchas personas nunca lo reportan.",
+      "sources": [
+        "PMID:21642048"
+      ]
+    },
+    {
+      "statement": "Los pesticidas de los campos probablemente entran en las casas cercanas y se quedan en el polvo.",
+      "certainty": "moderate",
+      "who_studied": "Dos estudios analizaron el polvo de las alfombras en casi 600 casas de California, la mayoría a principios de los años 2000. Las casas a menos de unas 2.5 millas de un uso agrícola más fuerte muchas veces tenían más de los mismos pesticidas. Midieron el polvo, no lo que entró en las personas ni la salud de nadie.",
+      "sources": [
+        "PMID:36493610",
+        "PMID:39326242"
+      ]
+    },
+    {
+      "statement": "Estar cerca de algunos insecticidas agrícolas durante el embarazo puede afectar el aprendizaje del niño. También puede aumentar un poco la posibilidad de autismo. No sabemos si los pesticidas son la causa.",
+      "certainty": "low",
+      "who_studied": "El estudio CHAMACOS siguió a familias de trabajadores del campo en el Valle de Salinas. Entre 329 niños, los hijos de las madres con más de un tipo de insecticida en la orina sacaron, a los 7 años, unos 7 puntos menos de coeficiente intelectual (IQ) que los hijos de las madres con menos. Los niveles de los propios niños no mostraron una relación clara. Un estudio del Valle Central de 2,961 niños con autismo encontró posibilidades de 10% a 16% más altas cuando se usaron ciertos pesticidas a menos de unas 1.2 millas de la casa durante el embarazo. Un estudio más pequeño de California encontró posibilidades más altas. En una revisión de 2026 de estudios sobre problemas de atención, la relación se debilitó en la prueba más cuidadosa.",
+      "sources": [
+        "PMID:21507776",
+        "PMID:28557711",
+        "PMID:30894343",
+        "PMID:24954055",
+        "PMID:43169192"
+      ]
+    },
+    {
+      "statement": "Los científicos no están de acuerdo sobre si la fumigación agrícola cerca de la casa aumenta la posibilidad de que un bebé nazca antes de tiempo, pequeño o con un defecto de nacimiento.",
+      "certainty": "contested",
+      "who_studied": "Dos estudios grandes revisaron nacimientos en el Valle de San Joaquín. Uno, con más de 500,000 nacimientos, encontró de 5% a 9% más problemas, pero solo en el 5% de las madres que vivían cerca del uso más fuerte de todos. El otro comparó 27,913 nacimientos antes de tiempo con 197,461 a tiempo y no encontró más riesgo de nacer antes de tiempo.",
+      "sources": [
+        "PMID:28851866",
+        "PMID:28926371"
+      ]
+    },
+    {
+      "statement": "Vivir o trabajar por años cerca de campos tratados con el herbicida paraquat puede aumentar el riesgo de la enfermedad de Parkinson, una enfermedad del cerebro que afecta el movimiento.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 829 personas con Parkinson y 824 sin la enfermedad en tres condados del centro de California. Las que vivían cerca de la fumigación todos los años tenían cerca del doble de posibilidades. Usó mapas y registros, no lo que respiró cada persona.",
+      "sources": [
+        "PMID:38309714"
+      ]
+    }
+  ],
+  "most_at_risk": "Los trabajadores del campo, y las familias que viven o van a la escuela junto a los campos. Las mujeres embarazadas, los bebés y los niños pequeños. Las personas con asma u otros problemas de los pulmones. Los trabajadores también pueden llevar pesticidas a la casa en la ropa y los zapatos.",
+  "limits": [
+    {
+      "label": "Regla de California cerca de escuelas y guarderías (child care centers) con licencia: aviones, rociadoras con ventilador, polvos y fumigantes",
+      "value": "1/4",
+      "unit": "de milla de distancia, de lunes a viernes, de 6 a.m. a 6 p.m.",
+      "note": "Para la mayoría de las otras rociadoras de tierra son solo 25 pies, y las rociadoras pequeñas de mochila o de mano casi nunca tienen una distancia fija. No se permite usar fumigantes si la escuela o la guardería va a estar abierta en las próximas 36 horas. La regla no cubre las noches, los fines de semana ni los días sin clases, y una escuela puede aceptar por escrito otras reglas. Cubre las escuelas públicas. A partir del 31 de diciembre de 2026, también cubre las escuelas privadas con 6 alumnos o más.",
+      "source": "https://law.cornell.edu/regulations/california/3-CCR-6691"
+    },
+    {
+      "label": "Regla de California para un fumigante común, el 1,3-dicloropropeno (1,3-D)",
+      "value": "100 a 500",
+      "unit": "pies de distancia de casas y escuelas",
+      "note": "La distancia depende del método, de la cantidad y de la época del año. Se mide desde la pared del edificio, no desde el patio.",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/02/1-3_dichloropropene_field_fumigation_requirements_2026.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Lo rociaron, o se siente enfermo cerca de una fumigación? Vaya de inmediato a donde haya aire limpio. Llame al 911 si hay desmayo, convulsiones, dificultad para respirar, molestia en el pecho, pupilas muy chiquitas o tanta debilidad que no puede caminar, o si tiene duda. Quítese la ropa, y lávese la piel y el cabello con agua y jabón. Enjuáguese los ojos con un chorro suave de agua limpia por 15 minutos. No provoque el vómito si no se lo indican. Luego llame a Poison Control (centro de envenenamiento), 1-800-222-1222.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure"
+    },
+    {
+      "step": "¿Le pasó en el trabajo? Avise a su patrón de inmediato. Su patrón debe asegurarse de que lo lleven al médico enseguida. No maneje usted. No tiene que pagar la atención. Pregunte qué rociaron, y dígaselo al médico. La ley prohíbe que lo despidan o lo castiguen por esto. Beneficios: 1-800-736-7401.",
+      "cost": "gratis",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/09/psis_a9.pdf"
+    },
+    {
+      "step": "Regístrese en SprayDays, el sistema gratis de avisos del estado, en spraydays.cdpr.ca.gov. Dé una dirección y un número de celular o un correo electrónico, sin su nombre. Recibe un mensaje 48 horas antes de que se piense usar fumigantes, o 24 horas antes de otros pesticidas restringidos, en los campos de su milla cuadrada o de las de al lado. Funciona en inglés, español y otros 14 idiomas. Agregue la escuela de sus hijos y su trabajo.",
+      "cost": "gratis",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/03/spraydays_first_annual_status_update.pdf"
+    },
+    {
+      "step": "Cuando haya una fumigación planeada o usted la vea: no se acerque, cierre las ventanas y las puertas, y mantenga adentro a los niños y las mascotas. Meta los juguetes y la ropa tendida antes de que empiece. Limpie seguido los marcos de las ventanas y los pisos con un trapo húmedo. ¿Trabaja en el campo? Quítese los zapatos en la puerta, y lave la ropa de trabajo aparte de la de su familia.",
+      "cost": "gratis",
+      "source": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "step": "Repórtelo lo más pronto que pueda: 1-87PestLine, 1-877-378-5463. La llamada llega al comisionado de agricultura de su condado (county agricultural commissioner), la oficina que lo investiga. Puede pedir que no den a conocer su nombre. Anote la fecha, la hora, el lugar, el viento y el olor. Tome fotos desde un lugar seguro, y guarde los papeles del médico.",
+      "cost": "gratis",
+      "source": "https://www.cdpr.ca.gov/report-a-pesticide-incident/"
+    },
+    {
+      "step": "¿Le llegó una cuenta médica por la deriva agrícola, y no estaba trabajando? Si el condado encuentra que alguien no cumplió las reglas, esa persona o compañía debe pagar algunos costos que el seguro o Medi-Cal no pagan. Usted tiene que haber recibido atención de inmediato, así que no espere para ver a un médico. Puede tardar meses.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/05/reimbursing_medical_costs_of_persons_injured_in_pesticide_incidents.pdf"
+    },
+    {
+      "step": "Pida a la escuela de sus hijos la lista anual de pesticidas. Los campos a menos de 1/4 de milla de una escuela pública o de una guardería (child care center) con licencia deben mandarla a más tardar el 30 de abril. A partir del 31 de diciembre de 2026, las reglas del estado para escuelas también cuentan a las escuelas privadas con 6 alumnos o más. Luego pregunte qué hace la escuela cuando fumigan cerca. Las reglas no mencionan el cuidado de niños en la casa de una familia.",
+      "cost": "gratis",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/11/pesticide_use_near_schools_and_child_day_care_centers.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "1-87PestLine: línea para reportar pesticidas (1-877-378-5463)",
+      "why": "Reporte la deriva, un olor fuerte a pesticida o personas que se enfermaron. La llamada llega al comisionado de agricultura de su condado.",
+      "url": "https://www.cdpr.ca.gov/report-a-pesticide-incident/"
+    },
+    {
+      "name": "Poison Control: centro de envenenamiento (1-800-222-1222)",
+      "why": "Consejos gratis de primeros auxilios después de que lo rociaron.",
+      "url": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "name": "National Pesticide Information Center: centro nacional de información sobre pesticidas (1-800-858-7378)",
+      "why": "Preguntas sobre un pesticida y la salud.",
+      "url": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "name": "Cal/OSHA: seguridad en el trabajo (833-579-0927)",
+      "why": "Si pasó en el trabajo. Hay intérpretes. ¿Lo castigan por reclamar? Labor Commissioner (comisionado laboral): 833-526-4636.",
+      "url": "https://dir.ca.gov/DOSH/HeatIllnessInfo.html"
+    },
+    {
+      "name": "SprayDays California",
+      "why": "Avisos antes de la fumigación agrícola, y un mapa de lo que está planeado en los próximos días.",
+      "url": "https://spraydays.cdpr.ca.gov"
+    }
+  ],
+  "honest_limits": "Las libras no son una dosis. Un número grande de libras en su zona no le dice lo que usted respiró, y un producto suave puede pesar mucho más que uno fuerte. Las libras de su zona cuentan 124 pesticidas que el estado escogió porque son más dañinos o pasan al aire con más facilidad. Se usan en la agricultura, con un promedio de 2022 a 2024. No incluyen las casas, los parques ni los campos de golf. SprayDays también tiene huecos. Solo cubre los pesticidas 'restringidos' (restricted) en la agricultura. Muestra lo que está planeado, no lo que pasó, y solo la milla cuadrada, no el campo. La mayoría de los estudios de salud de esta tarjeta usan mapas y registros de fumigación cercana. Pueden mostrar una relación, no comprobar la causa, y no le pueden decir su propio riesgo. No todos los estudios encuentran daño: uno de 294 niños del Valle de Salinas no encontró relación entre los fumigantes cerca de la casa y señales de asma o pulmones más débiles.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the California English card (cards-CA/pesticides-near-homes.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

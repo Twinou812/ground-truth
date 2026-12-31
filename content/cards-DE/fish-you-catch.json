@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "Fish you catch (PCBs, mercury and PFAS)",
+ "category": "water",
+ "what_it_is": "Some fish in Delaware waters hold chemicals you can't see, smell or taste. The main ones are PCBs, old factory chemicals that build up in fat. In big bluefish, mercury counts too. It is a metal that builds up in the meat.",
+ "where_it_comes_from": "PCBs came from old factories and sank into the mud of rivers and bays. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Delaware's chart names 24 waters. Its lowest limit is one meal a year, at five places: the lower parts of Shellpot Creek, White Clay Creek and Little Mill Creek, the Christina River, and the C&D Canal.",
+ "health": [
+  {
+   "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+   "certainty": "moderate",
+   "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+   "certainty": "moderate",
+   "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Delaware fish, because fish also has fats that are good for you.",
+   "certainty": "low",
+   "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+ "limits": [
+  {
+   "label": "The strictest limit for everyone: five places, like the C&D Canal and the Christina River",
+   "value": "1",
+   "unit": "meal a year at most",
+   "note": "State advice, from a chart file dated August 27, 2025. It is for any fish you catch there. It is advice, not a law.",
+   "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  },
+  {
+   "label": "Waters that aren't on the chart",
+   "value": "1",
+   "unit": "meal a week at most",
+   "note": "A meal is 8 ounces for an adult and 3 for a child. Other waters on the chart have limits from 2 to 24 meals a year.",
+   "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Before you eat your catch, look up the water on the state's chart. At the C&D Canal, the Christina River, and the lower parts of Shellpot, White Clay and Little Mill creeks, it says no more than one meal a year of any fish. Questions? Call the state on a weekday: 302-739-9939.",
+   "cost": "free",
+   "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  },
+  {
+   "step": "Pregnant, breastfeeding, may become pregnant, or feeding a child? The state says none at all of some fish. That means any fish from the Delaware River above the C&D Canal, and striped bass and big bluefish from the bay, the Inland Bays and the ocean. From the lower river and bay, it also means catfish and American eel.",
+   "cost": "free",
+   "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  },
+  {
+   "step": "Count your meals. For waters that aren't on the chart, the state says no more than one meal a week. Cut off the skin and fat, and let the fat drip away when you cook. That lowers PCBs. It doesn't lower mercury.",
+   "cost": "free",
+   "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  },
+  {
+   "step": "Caught a fish with sores or lumps? Don't eat it. Wash your hands after you touch it.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State fish advice line (302-739-9939)",
+   "why": "Ask which fish are safer to eat, and how often.",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/consumption-advisories/"
+  },
+  {
+   "name": "Your doctor or clinic",
+   "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "We read the state's chart, in a file dated August 27, 2025, on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. Pennsylvania, New Jersey and Maryland share some of these waters and have advice of their own, which can differ. When it does, we'd follow the stricter one. This card is about fish you catch, not fish from a store.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Delaware card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT or NH card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read from copies Jonathan saved; no script may ask a delaware.gov site for anything. The spill line (800-662-8802) and the radon helpline (800-464-4357) were seen in web search results for the state's own pages, December 30, 2026. State chart, file dated August 27, 2025, all 34 rows read."
+}

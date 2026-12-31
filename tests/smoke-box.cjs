@@ -1,3 +1,4 @@
+require("./strict.cjs"); // a line with a false in it fails the test
 // Page check for ZIP codes of post office boxes: the built site on port 8765, run like tests/smoke-states.cjs.
 // It takes its examples from the lists the site was built with.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");

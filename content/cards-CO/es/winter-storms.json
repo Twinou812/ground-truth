@@ -1,0 +1,135 @@
+{
+  "id": "winter-storms",
+  "name": "Tormentas de invierno y frío extremo",
+  "category": "climate",
+  "what_it_is": "Una ventisca (blizzard) es viento fuerte con nieve que no deja ver la carretera, ni siquiera su propio granero. En Colorado, una tormenta puede cerrar caminos y pasos de montaña y dejar sin luz por días. Los mayores peligros son el propio frío, los gases de calentadores y generadores, y quedarse sin combustible, comida o medicinas antes de que llegue la ayuda.",
+  "where_it_comes_from": "El aire frío del norte, la nieve de las montañas, el campo abierto y el viento fuerte. Las casas lejos del pueblo, al final de un camino largo o con calefacción de propano lo sienten más, porque los quitanieves y los camiones de combustible quizás no lleguen. En los valles, el aire frío también puede quedarse por días y mantener el humo cerca del suelo.",
+  "health": [
+    {
+      "statement": "Enfriarse demasiado (hipotermia) es una emergencia médica y sí mata. Las señales en adultos son temblores, mucho cansancio, confusión, manos torpes, pérdida de memoria, hablar arrastrando las palabras y sueño. Un bebé puede tener la piel roja y fría, y muy poca energía. Una temperatura del cuerpo de menos de 95°F necesita atención médica de inmediato.",
+      "certainty": "strong",
+      "who_studied": "Guía de salud pública de los CDC sobre el clima de invierno, actualizada en agosto de 2026. Una cuenta federal de certificados de defunción de 2006 a 2010 muestra que sí hay muertes por hipotermia.",
+      "sources": [
+        "https://www.cdc.gov/winter-weather/prevention/index.html",
+        "PMID:25073563"
+      ]
+    },
+    {
+      "statement": "Los gases de generadores, parrillas y calentadores que queman combustible sí matan a personas después de las tormentas. El gas es el monóxido de carbono. No se ve ni se huele. Las señales son dolor de cabeza, mareo, debilidad, malestar del estómago, vómito, dolor de pecho y confusión. Se puede sentir como gripe. Una persona dormida puede morir sin despertar.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, que dicen que más de 400 personas mueren así cada año en EE. UU., sin contar incendios. Una revisión de 28 artículos encontró 1,888 personas intoxicadas y 75 muertes después de desastres en EE. UU. de 1991 a 2009. Los generadores causaron la mayoría de las muertes, y las parrillas de carbón fueron una fuente importante en tormentas de invierno. Después de una tormenta de hielo en Kentucky en 2009, también lo fueron los calentadores de propano y de queroseno.",
+      "sources": [
+        "https://www.cdc.gov/carbon-monoxide/about/index.html",
+        "PMID:22897556",
+        "PMID:21563718"
+      ]
+    },
+    {
+      "statement": "Después de una nevada muy grande, el escape del carro probablemente es una de las causas principales de esta intoxicación. La nieve puede tapar el tubo y empujar los gases hacia adentro.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio que comparó las llamadas a un centro de envenenamientos de Connecticut después de una nevada de 2013 y de una tormenta de 2011 que cortó la luz. Los carros fueron la fuente más común después de la nieve, y los generadores después del apagón. El consejo de limpiar el tubo es del Servicio Nacional de Meteorología.",
+      "sources": [
+        "PMID:24745638",
+        "https://www.weather.gov/safety/winter-during"
+      ]
+    },
+    {
+      "statement": "El frío probablemente mata a más personas en EE. UU. que las olas de calor, las inundaciones y las tormentas.",
+      "certainty": "moderate",
+      "who_studied": "Una cuenta federal de certificados de defunción de 2006 a 2010. El clima causó unas 2,000 muertes al año: 63 por ciento por frío y 31 por ciento por calor. Otras maneras de contar dan otras respuestas. No es una cuenta de Colorado.",
+      "sources": [
+        "PMID:25073563"
+      ]
+    }
+  ],
+  "most_at_risk": "Los adultos mayores sin suficiente comida, ropa o calefacción, los bebés que duermen en cuartos fríos, las personas que trabajan o pasan mucho tiempo afuera, y las que toman alcohol o usan drogas. Con los gases: los bebés, los adultos mayores y las personas con enfermedad del corazón, anemia o problemas para respirar. También quien necesita luz para el oxígeno u otra máquina, y las casas adonde no llega el quitanieves.",
+  "limits": [
+    {
+      "label": "Temperatura del cuerpo que necesita atención médica de inmediato",
+      "value": "95",
+      "unit": "°F o menos",
+      "note": "Los CDC dicen 'menos de 95'. No espere un termómetro si la persona está confundida o con mucho sueño. Llame al 911.",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "label": "Distancia mínima de un generador a ventanas, puertas o rejillas",
+      "value": "20",
+      "unit": "pies, solo afuera",
+      "note": "Nunca en una casa, sótano, garaje o cobertizo, ni con la puerta abierta.",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de una tormenta, junte más combustible, comida, agua, medicinas y cosas de bebé. Sugerimos lo de una semana o más. Tenga cobijas, linterna y un radio meteorológico de pilas. Llene temprano el tanque de propano. En un rancho, lleve los animales a un refugio, con comida y agua cerca. Pregunte ya a su tribu o condado cómo llegan a las casas cuando cierran los caminos.",
+      "cost": "varía",
+      "source": "https://www.ready.gov/winter-weather"
+    },
+    {
+      "step": "Nunca use un generador dentro de la casa, el sótano, el garaje o un cobertizo. Téngalo afuera, a más de 20 pies de ventanas, puertas y rejillas. Nunca caliente la casa con una parrilla, una estufa de campamento ni un horno de gas. Use un calentador de combustible solo si es para interiores y hay aire fresco. Ponga una alarma de monóxido de carbono de pilas cerca de donde duerme.",
+      "cost": "gratis; una alarma cuesta dinero",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "step": "¿Suena la alarma, o hay dolor de cabeza, mareo o vómito? Saque a todos al aire fresco de inmediato. Luego llame al 911. No vuelva a entrar hasta que los bomberos digan que sí. Quite la nieve de la salida de aire de la calefacción, para que los gases salgan de la casa. Hágalo solo cuando sea seguro salir.",
+      "cost": "gratis",
+      "source": "https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+    },
+    {
+      "step": "¿Alguien tiembla, está confundido, torpe o con mucho sueño? Llame al 911. Lleve a la persona adentro y quítele la ropa mojada. Caliente primero el pecho, el cuello, la cabeza y la ingle, con cobijas secas. Dele algo tibio solo si está despierta, y nada de alcohol. Aunque parezca muerta, empiece la reanimación (CPR) y siga hasta que responda o llegue la ayuda.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "¿Se quedó atorado en el carro? No salga de él. Primero quite la nieve del tubo de escape. Prenda el motor unos 10 minutos cada hora, con una ventana un poco abierta. Amarre una tela de color vivo al carro. Mueva brazos y piernas para calentarse. Llame al 911. Antes de viajar, revise cotrip.org, y quédese en casa si el camino está cerrado.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/safety/winter-during"
+    },
+    {
+      "step": "¿Usa oxígeno u otra máquina que necesita luz? Pida hoy a su proveedor un respaldo que funcione sin ella, y pregunte cuánto dura. Avise a su compañía de luz y a los bomberos que usted depende de ella. Anote a quién llamar. Si el respaldo se está acabando, llame al 911 antes de que se acabe.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.fda.gov/media/80782/download"
+    },
+    {
+      "step": "¿Está atrasado con la calefacción, o le queda poco propano? Llame antes de quedarse sin nada. La ayuda del estado para la calefacción, LEAP, recibe solicitudes del 1 de noviembre al 30 de abril: 1-866-432-8435. Llame al 2-1-1 para otra ayuda cerca.",
+      "cost": "gratis",
+      "source": "https://cdhs.colorado.gov/leap"
+    },
+    {
+      "step": "¿Aviso de corte con frío? El estado dice que una compañía que regula debe esperar cualquier día en que el pronóstico de la mañana diga que habrá 32 grados o menos en las próximas 24 horas. Llame a la compañía, pida un plan de pagos, y diga si alguien en casa está enfermo. Usted sigue debiendo. ¿Cooperativa, luz de la ciudad o propano? Llame y pregunte.",
+      "cost": "gratis",
+      "source": "https://puc.colorado.gov/press-release/be-prepared-for-extreme-winter-weather"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está muy frío, confundido, desmayado, atrapado o enfermo por los gases.",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "name": "2-1-1 Colorado (marque 2-1-1)",
+      "why": "Ayuda local con refugio, comida, renta y cuentas.",
+      "url": "https://www.211colorado.org/"
+    },
+    {
+      "name": "Estado de los caminos (cotrip.org)",
+      "why": "Revise antes de manejar, y quédese en casa si el camino está cerrado.",
+      "url": "https://www.cotrip.org/"
+    },
+    {
+      "name": "Control de envenenamientos, Poison Control (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://poisonhelp.hrsa.gov/"
+    },
+    {
+      "name": "Comisión de servicios públicos, Public Utilities Commission (303-894-2070, u 800-456-0858 fuera de Denver)",
+      "why": "Si una compañía de luz o gas que la comisión regula no sigue las reglas. Llame primero a la compañía.",
+      "url": "https://puc.colorado.gov/"
+    }
+  ],
+  "honest_limits": "Un pronóstico es para una zona. No le dice qué tan fría se pondrá su casa ni cuándo limpiarán su camino. La regla de cortes en días fríos cubre a las compañías que regula el estado. Las cooperativas y la luz de la ciudad tienen las suyas, así que pregunte. No encontramos una regla para los vendedores de propano ni una lista de lugares para calentarse en todo el estado. Las reglas, el dinero y los teléfonos cambian, así que llame antes de que llegue la nieve. Esta tarjeta no es consejo médico ni legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

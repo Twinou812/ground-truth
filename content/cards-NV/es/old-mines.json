@@ -1,0 +1,96 @@
+{
+  "id": "old-mines",
+  "name": "Entradas de minas viejas",
+  "category": "climate",
+  "what_it_is": "Nevada tiene muchísimos hoyos de minas viejas que nadie usa. Algunos son tiros que bajan derecho. Otros son túneles, tajos o terreno hueco. Pueden ser difíciles de ver, y el suelo a su alrededor se puede hundir.",
+  "where_it_comes_from": "En Nevada se ha excavado para sacar plata, oro y otros metales desde los años 1800, y muchas minas simplemente se abandonaron. El estado calcula que hay unos 300,000 restos de minas viejas, y que unos 35,000 son un peligro real. Para fines de febrero de 2025 había registrado 26,080 peligros y asegurado 21,349, cerca de 8 de cada 10. Asegurado muchas veces quiere decir una cerca y letreros, no un hoyo rellenado.",
+  "health": [
+    {
+      "statement": "Las minas viejas sí matan y dejan heridas graves. El peligro principal es caer por un tiro. También ha habido muertes por falta de aire, por derrumbes y por ahogamiento.",
+      "certainty": "strong",
+      "who_studied": "La tabla del propio estado sobre accidentes en minas viejas de Nevada desde 1961. La mayoría de las caídas que incluye fueron de 20 a 200 pies. Solo tiene accidentes que alguien reportó.",
+      "sources": [
+        "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+      ]
+    },
+    {
+      "statement": "Las muertes ahora son raras. El estado dijo que 2024 fue el duodécimo año seguido sin una muerte reportada en sus minas viejas. La última muerte en su tabla es de marzo de 2011. Después de esa no aparece ninguna.",
+      "certainty": "moderate",
+      "who_studied": "El informe de 2024 de la oficina estatal de minerales. No leímos sus informes de 2025 ni de 2026.",
+      "sources": [
+        "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+      ]
+    },
+    {
+      "statement": "No se sabe si un montón cualquiera de desechos viejos de mina cerca de una casa hace daño. Algunos desechos viejos de Nevada tienen arsénico, plomo o mercurio, y solo una prueba de la tierra lo puede decir.",
+      "certainty": "unknown",
+      "who_studied": "El plan estatal de 2018 para los molinos viejos cerca del río Carson, que fija límites en la tierra para esos tres metales. No encontramos un estudio de personas que viven cerca de minas viejas en todo Nevada.",
+      "sources": [
+        "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños y adolescentes que exploran, los excursionistas, los cazadores y las personas en vehículos todoterreno, sobre todo de noche o fuera del camino. Los perros también se caen: cerca de una docena de los casos de la tabla del estado son de perros. Los nuevos vecinos de pueblos mineros viejos quizá no sepan qué hay en su terreno.",
+  "limits": [
+    {
+      "label": "Plazo del dueño para asegurar una entrada de peligro alto, después de la carta del estado",
+      "value": "60",
+      "unit": "días",
+      "note": "Peligro moderado: 120 días. Peligro bajo: 180 días.",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No entre, y siga con vida. Nunca entre en una mina vieja, ni unos pasos, ni para ayudar a una persona o a una mascota. Si alguien cayó, llame al 911 y mantenga a todos lejos del borde.",
+      "cost": "gratis",
+      "source": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "step": "¿Va de excursión, a acampar o a manejar fuera del camino? Tenga cerca a los niños y a los perros con correa, quédese en caminos y senderos conocidos, y no explore de noche. No se acerque a mirar un hoyo, porque el borde se puede romper.",
+      "cost": "gratis",
+      "source": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "step": "¿Encontró un hoyo abierto sin cerca? Regrese por donde vino. Desde lejos, marque el lugar en el mapa de su teléfono y anote lo que vio. Luego llame a la Nevada Division of Minerals al 775-684-7040. ¿Hay una cerca rota o falta un letrero? Dígalo también.",
+      "cost": "gratis",
+      "source": "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Commissions/20250529_CMR_E-Packet_(R)_Redacted.pdf"
+    },
+    {
+      "step": "No toque las cercas, los letreros, las puertas ni los tapones. Son lo que evita que caiga la siguiente persona.",
+      "cost": "gratis",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    },
+    {
+      "step": "¿La entrada está en su propio terreno? Quédese lejos del borde, porque el suelo se puede hundir. Usted tiene que asegurarla, aunque el estado todavía no le haya escrito. El estado dice que lo más fácil son postes de metal y alambre de púas. Pregunte antes de rellenar un hoyo: la oficina estatal de vida silvestre debe revisarlo primero, porque ahí pueden vivir murciélagos y otros animales.",
+      "cost": "varía",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    },
+    {
+      "step": "No nade en un tajo o tiro inundado, y no tome agua de una mina. Hay personas que se han ahogado ahí. Si tiene un pozo de casa en una zona minera vieja, pida un análisis de arsénico, por su nombre.",
+      "cost": "gratis; la prueba del pozo varía",
+      "source": "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien cayó, está atrapado o está perdido cerca de una mina.",
+      "url": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "name": "Nevada Division of Minerals: división de minerales del estado (775-684-7040)",
+      "why": "Avise de un hoyo de mina abierto, o pregunte por uno en su terreno. Es la oficina principal.",
+      "url": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection: división de protección ambiental de Nevada (775-687-4670)",
+      "why": "Desechos viejos de mina o de molino cerca de una casa, sobre todo cerca del río Carson.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site"
+    }
+  ],
+  "honest_limits": "No encontramos ningún mapa público de Nevada con estas entradas, así que su informe no le puede decir si hay una cerca de usted. El estado dice que ha registrado solo una fracción. 'Asegurado' no quiere decir que ya no existe: las cercas se caen. Los totales son de febrero de 2025. Una hoja anterior del estado, de 2022, decía que unas 50,000 eran peligrosas. Usamos la cuenta más nueva. No encontramos una línea solo para reportar una mina abierta, así que damos la oficina principal.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/old-mines.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

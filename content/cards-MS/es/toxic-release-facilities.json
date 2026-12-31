@@ -1,0 +1,65 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de electricidad y plantas de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En Misisipi, una revisión periodística de los datos de la EPA encontró que dos plantas reportaron las mayores cantidades de 2017 a 2021: Tronox en Hamilton y Chemours en DeLisle, cada una con más de 72 millones de libras en esos cinco años. La nota no dijo cuánto de eso fue al aire, al agua o a la tierra. Un número grande, por sí solo, no muestra que alguien haya sufrido daño. Las emisiones reportadas en todo el estado bajaron 17% en ese tiempo.",
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI deja fuera los negocios pequeños, el tráfico y muchos químicos. También deja fuera los sitios de perforación y fracturación (fracking) de gas natural, aunque la EPA agregó las plantas que procesan gas en 2021. Un mapa del estado muestra unos 25,200 puntos de pozos de petróleo y de gas en Misisipi. Por eso, un lugar sin instalaciones del TRI todavía puede tener contaminación.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un olor fuerte a químicos o a gas, o una persona herida, aléjese y llame primero al 911. Si hay un derrame o una fuga que pueda llegar a la tierra, al agua o al aire, llame al State Warning Point (centro de avisos del estado) al 1-800-222-6362. Contesta las 24 horas.",
+      "cost": "gratis",
+      "source": "https://www.mdeq.ms.gov/about-mdeq/emergency-response-division/"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Si hay olores, humo, polvo o basura tirada que no son una emergencia, anote la fecha, la hora y lo que nota. Luego llame a la línea de quejas del Mississippi Department of Environmental Quality (MDEQ, la agencia ambiental de Misisipi) al 1-888-786-0661, o al 601-961-5171. Esté listo para explicar cómo llegar al lugar. No tiene que dar su nombre, pero MDEQ solo puede decirle lo que encontró si deja su nombre y sus datos de contacto. No encontramos un formulario de quejas en línea.",
+      "cost": "gratis",
+      "source": "https://www.mdeq.ms.gov/about-mdeq/compliance-enforcement/"
+    },
+    {
+      "step": "Pida el número de su queja y revísela en enSearch, los registros gratis del estado en línea. Ahí también puede buscar una instalación por nombre, ciudad o condado, y ver permisos, inspecciones y órdenes del estado desde 2011.",
+      "cost": "gratis",
+      "source": "https://opcgis.deq.state.ms.us/ensearchonline/"
+    },
+    {
+      "step": "Vea si una planta cercana está pidiendo un permiso. MDEQ publica los permisos que están abiertos a comentarios del público, y usted puede apuntarse a su lista de correo electrónico. Cada aviso dice cómo comentar y cuál es el último día. Preguntas: 601-961-5171.",
+      "cost": "gratis",
+      "source": "https://www.mdeq.ms.gov/how-do-i/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State Warning Point: centro de avisos del estado, 24 horas (1-800-222-6362)",
+      "why": "Derrames y fugas de cualquier contaminante. Lo opera la Mississippi Emergency Management Agency (agencia de emergencias). Si hay personas en peligro, llame primero al 911. La línea federal es el National Response Center (centro nacional de respuesta), 1-800-424-8802.",
+      "url": "https://www.mdeq.ms.gov/about-mdeq/emergency-response-division/"
+    },
+    {
+      "name": "Línea de quejas de MDEQ, agencia ambiental de Misisipi (1-888-786-0661)",
+      "why": "Reporte contaminación, basura tirada o una posible infracción. Fuera del horario de oficina, deje un mensaje.",
+      "url": "https://www.mdeq.ms.gov/about-mdeq/contact-mdeq/"
+    },
+    {
+      "name": "Mississippi State Oil and Gas Board: junta de petróleo y gas (601-576-4917)",
+      "why": "Oficina del estado que pone las reglas para los pozos de petróleo y de gas y para los desechos de los campos petroleros. Llame si hay un problema en un pozo.",
+      "url": "https://www.ms.gov/Agencies/mississippi-state-oil-and-gas-board"
+    },
+    {
+      "name": "Mississippi Band of Choctaw Indians, Office of Environmental Protection (oficina ambiental de la tribu choctaw de Misisipi)",
+      "why": "La oficina ambiental de la propia tribu, para las tierras tribales. No pudimos encontrar su teléfono directo. La página de contacto de la tribu pone el 601-663-7532 para preguntas generales.",
+      "url": "https://www.choctaw.org/contact-us/"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Mississippi English overlay (cards-MS/toxic-release-facilities.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

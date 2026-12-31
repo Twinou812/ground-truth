@@ -1,0 +1,90 @@
+{
+  "where_it_comes_from": "Our map file shows no data centers in Rhode Island. It comes from OpenStreetMap, which volunteers build, so it can miss some. We didn't confirm any state rule written just for data centers. Plans change fast, so ask your town's planning office what has been proposed.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of data centers in Rhode Island.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers would use in Rhode Island, or the effect on any one town's supply, because we found no statewide number.",
+      "certainty": "unknown",
+      "who_studied": "We found no study of data centers and water in Rhode Island. A data center that buys city water uses the town's supply, so ask the water company.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in Rhode Island.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Go to your town's planning board and zoning meetings. Ask if anyone has proposed a data center, if the town is writing rules for them, how to get the meeting notices, and when people can speak.",
+      "cost": "free",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "step": "Ask the developer and your town, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "step": "Ask for the papers. Rhode Island's Access to Public Records Act lets people see public records. If an office turns you down, you can complain to the state Attorney General's open government unit: 401-274-4400.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://riag.ri.gov/about-our-office/divisions-and-units/civil-division/government-litigation/open-government"
+    },
+    {
+      "step": "Worried about water? Ask the water company if the project will use its water, and how much on a hot day. If your well drops, write down the date, take a photo and call the state's well program: 401-222-6867.",
+      "cost": "free",
+      "source": "https://health.ri.gov/private-wells/testing-your-well-water"
+    },
+    {
+      "step": "Power costs worry you? Ask the state's utility office how a new large customer would change your bill: 401-780-9700. For smoke or dust, call the state's environmental office on weekdays: 401-222-1360.",
+      "cost": "free",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your town's planning office",
+      "why": "Zoning, meetings and what is planned near you.",
+      "url": "https://www.ri.gov/towns/"
+    },
+    {
+      "name": "State utility office (401-780-9700)",
+      "why": "Ask about power prices and what customers pay for.",
+      "url": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "name": "State Attorney General, open government unit (401-274-4400)",
+      "why": "If a town or state office won't show you a public record.",
+      "url": "https://riag.ri.gov/about-our-office/divisions-and-units/civil-division/government-litigation/open-government"
+    },
+    {
+      "name": "State environmental office, DEM (401-222-1360)",
+      "why": "Report smoke, dust or a strong smell from a business.",
+      "url": "https://dem.ri.gov/contact-us"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. AI runs in data centers, so the maker of the AI that wrote this has a stake in the topic. We didn't check if it uses one in Rhode Island. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Rhode Island card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. No state data center rule confirmed."
+}

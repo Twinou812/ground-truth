@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in Rhode Island waters hold chemicals you can't see, smell or taste. The main ones are mercury (a metal that builds up in the meat), PCBs and dioxins (old factory chemicals that build up in fat) and PFAS ('forever chemicals').",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Dioxins and PCBs came from an old chemical plant on the Woonasquatucket River, now the Centredale Manor Superfund site. PFAS and mercury led to the advice for the Pawcatuck River and a pond beside it in Westerly.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Rhode Island fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. Rhode Island has PFAS advice of its own for part of the Pawcatuck River and one pond.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish from the Woonasquatucket River below the dam at Cricket Field, and from Grills Preserve Pond in Westerly",
+      "value": "none",
+      "unit": "",
+      "note": "State advice for everyone: eat none. It is advice, not a law.",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "label": "Native fish (perch, bass, pickerel) from the Pawcatuck River downstream of Burdickville Road",
+      "value": "1",
+      "unit": "meal a month at most",
+      "note": "State advice, because of PFAS and mercury. Never eat the organs. There is no advice yet for stocked trout there.",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish page. Its table has only three rows, for the Woonasquatucket River, the Pawcatuck River and Grills Preserve Pond. For any other lake or river there is only general advice. Questions? Call the state: 401-222-7746.",
+      "cost": "free",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "Pregnant, planning a pregnancy or breastfeeding, or feeding a child under 6? The state says to skip fish known to have a lot of mercury. From fresh water, those are eel, chain pickerel, largemouth bass, white perch and yellow perch. Trout and sunfish are better choices.",
+      "cost": "free",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "Fish from the sea? The state sends you to federal advice, which lists good choices and ones to skip. If a lake or river isn't in the state's table, that does not mean its fish were tested.",
+      "cost": "free",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "Digging clams or picking mussels? The state says to take shellfish only from waters it has approved. Find out which areas are open before you go, because that can change. Ask the state's environmental help line: 401-222-4700.",
+      "cost": "free",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environmental health program (401-222-7746)",
+      "why": "Ask about eating fish you catch.",
+      "url": "https://health.ri.gov/environmental-contaminants/environmental-health-risk-assessment-program"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "honest_limits": "We read the state's fish page on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. The state expects results for Upper Melville Pond in Portsmouth in 2027. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Rhode Island card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

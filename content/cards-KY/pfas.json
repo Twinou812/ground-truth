@@ -1,0 +1,190 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"forever chemicals\")",
+  "category": "water",
+  "what_it_is": "PFAS are a large group of human-made chemicals that help products resist water, oil and stains. They are nicknamed \"forever chemicals\" because they break down very slowly, and some stay in the body for years. PFOA and PFOS are two of the best studied.",
+  "where_it_comes_from": "PFAS get into water from factories that make or use them and from some firefighting foams. They have also been used in food packaging, carpets, clothing and other products. Most people take in some PFAS from food too, so water may be only part of the total. Near polluted sites, drinking water can be the main source. In Kentucky, the state tested treated water once at 81 water plants in 2019 and found some PFAS at 41 of them. Plants on rivers and lakes had it more often (31 of 43) than plants on wells (10 of 38). All ten plants on the Ohio River had some. The highest PFOA was 23.2 parts per trillion (ppt) and the highest PFOS was 18.9, both at one Greenup County plant with wells beside the river. In 2023 the state tested 113 more plants. Going by the results it has, the state says fewer than 1 in 10 community water plants have had one over the new federal limits, and very few go over again and again. PFAS were also in all 98 fish samples the state tested from creeks and lakes in 2021 and 2022.",
+  "health": [
+    {
+      "statement": "PFAS likely raise cholesterol, a fat in the blood.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies, a national science group, reviewed the human studies in 2022 and rated the evidence for this link \"sufficient.\" A 2025 review of 74 studies also found the link in adults, but not in pregnant women. Another 2025 review, by scientists at consulting firms, was less sure, because studies that followed people over time did not show it clearly. A 2020 review by scientists who studied one highly exposed community found no link with heart disease itself.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "PFOA likely raises the risk of kidney cancer in people with high exposure for years. Expert groups do not fully agree on how strong the proof in people is.",
+      "certainty": "moderate",
+      "who_studied": "A study of 32,254 adults whose water was polluted by a chemical plant, or who worked there, found more kidney cancer with more PFOA, but chance could not be ruled out. That research grew out of a lawsuit settlement paid for by the company that ran the plant, and a science panel chosen under the settlement ran it. The National Academies (2022) rated the kidney cancer link \"sufficient.\" The World Health Organization's cancer agency (IARC) said in 2023 that PFOA causes cancer, based mostly on animal studies and on changes seen in exposed people. It called the direct proof in people \"limited\" and PFOS only \"possibly\" cancer-causing. A 2025 review of three blood-test studies (1,011 patients) found no clear link.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "PFOA and PFOS in the mother's blood are likely linked with slightly lower birth weight.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated slower growth before and after birth \"sufficient.\" A 2023 review of 21 studies found babies weighed about 2 ounces (59 grams) less for each tenfold rise in the mother's PFOA. Some scientists think part of this may come from normal body changes in pregnancy and not from PFAS. In a town with very high PFAS in its water, boys weighed slightly less and girls slightly more.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "PFAS may also be linked with testicular cancer, high blood pressure in pregnancy, changes in liver tests, thyroid disease and ulcerative colitis (a bowel disease). This is not settled.",
+      "certainty": "low",
+      "who_studied": "The National Academies (2022) rated these links \"limited or suggestive.\" The science panel that studied the highly exposed community found a \"probable link\" in 2012 between PFOA and most of them. In 2020, former panel members said the evidence overall was still limited.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drank water high in PFAS for years, such as people living near a polluted site, and people who work where PFAS are made. Pregnancy, early childhood and older age are times when the body may be more sensitive. PFAS can pass to a baby before birth and in breast milk. Even so, ATSDR says the benefits of breastfeeding outweigh the possible risks from PFAS, based on what is known now.",
+  "limits": [
+    {
+      "label": "EPA legal limit for PFOA (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Set in 2024. Systems must meet it by April 26, 2029. In May 2026 EPA proposed letting systems ask for two more years, to April 2031. That was not final when we checked on December 25, 2026. The limit is a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "EPA legal limit for PFOS (public water)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Same dates and same yearly average as PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "EPA health goal for PFOA and PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "A goal, not enforceable. EPA lists heart, immune and liver effects and some cancers as the reasons.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for PFHxS, PFNA and GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt for each one, in the 2024 rule. EPA proposed in May 2026 to drop these three limits. That was not final when we checked on December 25, 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "EPA limit for a mix of four PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "A score, called a Hazard Index, that adds up PFHxS, PFNA, GenX and PFBS. Over 1 is over the limit. EPA proposed in May 2026 to drop this one too. Not final when we checked.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "Kentucky limit",
+      "value": "none",
+      "unit": "",
+      "note": "We found no Kentucky limit of its own. The state's page lists the federal ones.",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Pages/PFAS.aspx"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA does not regulate private wells. Use the public water limits as a yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your water company for its newest PFOA and PFOS results, its yearly average, and what it plans to do. The state's page also has its 2019 and 2023 results by plant. Those were single tests, so newer ones from your company count more. Water systems must have their first federal tests done by April 26, 2027.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Pages/PFAS.aspx"
+    },
+    {
+      "step": "Don't boil water to get rid of PFAS. EPA says heating or boiling can't remove them. You can still bathe and shower. EPA says only a small amount gets in through the skin.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "If you breastfeed, ATSDR and CDC advise most mothers to keep going, and to bring questions to their doctor. Mixing formula with water high in PFAS? Use other water or a certified filter (next step). On a well, use bottled water until nitrate is tested too. Ready-to-feed formula needs no water.",
+      "cost": "free",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "To lower PFAS at home, look for a filter certified to NSF/ANSI 53 or NSF/ANSI 58 \"for PFAS reduction.\" Reverse osmosis, activated carbon and ion exchange filters can all work. Change the filter on schedule, because an old one can let more PFAS through.",
+      "cost": "about $20 to more than $1,000, plus new filters",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "Don't expect a filter to promise zero. NSF says a certified filter must bring PFAS below 20 ppt. EPA says certification doesn't yet show that a filter gets down to its limit of 4 ppt, but that lowering PFAS still helps.",
+      "cost": "free",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    },
+    {
+      "step": "On a private well near a factory, airport, base, landfill or the Ohio River? No agency tests it for you, and we found no free state PFAS test. The state says testing can be expensive, so ask a certified lab for the price. Over 4 ppt of PFOA or PFOS? Drink other or filtered water, and write to PFAS@ky.gov.",
+      "cost": "varies; ask the lab",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Documents/PFASandPrivateWellsHandout.pdf"
+    },
+    {
+      "step": "Do you eat fish you catch? For PFAS, the state says to follow its mercury limits. Adults: predator fish once a month, panfish and bottom feeders once a week. Children 6 and under and women who may have a baby: predator fish 6 times a year, panfish and bottom feeders once a month. Some waters are stricter, so check the list.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/Fish-Advisories.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for PFAS test results, the yearly average, and the plan and date for lowering it.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Kentucky Division of Water (DOW), main office (502-564-3410)",
+      "why": "State office for public water systems. Ask for PFAS results for your water plant, and for its list of labs certified for PFAS.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Pages/PFAS.aspx"
+    },
+    {
+      "name": "Kentucky Department for Environmental Protection, PFAS (email: PFAS@ky.gov)",
+      "why": "Write if a test finds high PFAS in your well. The state says some areas may have money to help homes connect to public water.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Documents/PFASandPrivateWellsHandout.pdf"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "ATSDR, through CDC-INFO (800-232-4636)",
+      "why": "Health questions about PFAS. ATSDR also has a sheet to take to your doctor. A blood test can show some PFAS in your blood, but it can't tell you if you will get sick.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce PFOA and PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "A PFAS test shows the water on the day it was taken, and only for the PFAS that the lab looked for. The highest result is not the average, and neither one is a test of your own tap. No result on record does not mean there is no PFAS. Most studies compare groups of people, so they can't say what will happen to you. Many looked at people who also took in PFAS from food and other sources. The best known community studies looked at people with far more PFOA in their blood than most Americans. They were paid for under a lawsuit settlement. Federal rules may change: two EPA proposals and a court case about these limits were still open when we checked on December 25, 2026. In its 2019 and 2023 rounds the state tested each plant once, and the limits are yearly averages, so one high test is not a violation. The 2019 tests are seven years old, and plants may have changed wells or added filters since. The state's fish tests were from only a few creeks and 13 lakes. We found no PFAS tests of home wells in Kentucky.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED: 502-564-3410 is the Division of Water's main line (Water Referral Directory, 'REVISED MAR 2026'). 1-800-928-2380: the state's algae page calls it a 24-hour hotline for after hours and weekends. State lab list: revised April 28, 2025; it doesn't clearly say which lab does what, so none is named, and no Kentucky price for metals was found. EPA's Safe Drinking Water Hotline number is left off because EPA's own page no longer shows it. || PFAS. Whole card, from the checked Oregon copy of states/shared-cards/pfas.json. Local: end of where_it_comes_from, the Kentucky limit row, steps 1, 6 and 7, contacts 2 and 3, end of honest_limits. Boiling and bathing were joined into one step. 2019: state report, 81 plants, 41 with some PFAS, surface 31 of 43, groundwater 10 of 38, all ten Ohio River plants (studies row on the 2019 report). That row places both top values (23.2 PFOA, 18.9 PFOS) at a Greenup County plant on wells beside the river; the source writer could not see the plant's name in his copy. HUMAN CHECK. GenX up to 29.7 is left off. 2023: 113 more plants; a count of 45 with some PFAS came from a tool and is not printed. STATE PAGE (stored November 21, 2026), read again today: 'less than 10% of community drinking water treatment plants have had a result above the newly established MCLs'. The source file read the same line as 'repeatedly' over: HUMAN CHECK the exact sentence. The page's contact is one staff member, not printed. BY PLANT: the 2019 report has a table by plant and the 2023 results are a spreadsheet, both linked from that page. FIRST TESTS by April 26, 2027 and limits from April 26, 2029: https://eec.ky.gov/Environmental-Protection/Water/Protection/DocsRegForum/02-PFASImplementationUpdate.pdf (read by the source writer). WELLS: state handout, April 2024: 'PFAS testing can be expensive'; labs report down to about 2 to 4 ppt; PFAS@ky.gov 'if you find high levels'; NSF/ANSI 53 for carbon, 58 for reverse osmosis; 'In certain areas, funding may be available'. The list of places in step 6 and the 4 ppt line are ours, from EPA's limit. FISH: state fish page (undated), 8-ounce meals for a 150-pound person: general public 1 meal a month of predatory fish, 1 a week of panfish and bottom feeders; women of childbearing age and children 6 and younger 6 a year and 1 a month; PFAS: 'follow existing statewide fish consumption guidance for mercury and any site-specific advisories'. Stricter waters, such as Little Bayou Creek, Metropolis Lake, Town Branch and parts of Drakes Creek and Mud River, are for PCBs or mercury. FISH TESTS: 98 samples, 2021 and 2022, first report. NOT PRINTED: Henderson (2021 to 2023 headlines only; nothing current read); single plants over 4 ppt, since one test years ago can mislead. || SHARED CARD NOTES: Shared card written 2026-12-25 for any state. It is a WHOLE card with no base card behind it. All pages were read 2026-12-25 through a fetch tool that summarizes and often returns a stored copy (dates given where shown), so a person should open each link once. RULE STATUS: EPA's extension page and rescission page (both last updated Oct 8, 2026) call both May 2026 rules proposed, comment period closed July 20, 2026. EPA's main PFAS page was last updated May 18, 2026. Federal Register 91 FR 29413 (May 20, 2026) is the rescission proposal; the extension proposal is 91 FR 29425 (2026-10086, not opened, only EPA's summary, hearing slides and FAQ). EPA's July 2026 hearing slides show 'Fall 2026 Final Extensions Rule'. Smart Water Magazine, Dec 1, 2026, says no final rule had appeared and that the D.C. Circuit, which heard arguments Sept 18, 2026, had not ruled; Harvard's tracker (eelp.law.harvard.edu) shows no final rule or merits decision either. Four searches found nothing newer. RECHECK BEFORE LAUNCH AND MONTHLY: a final rule could come any day. The extension is not automatic; systems with PFOA or PFOS at or above 12 ppt would have to take extra steps. The federal exemption is for systems in places without primacy for the PFAS rule; others go to their own primacy agency. Monitoring is due by April 2027 and EPA says systems must share results with the public from 2027. HEALTH LABELS: 'moderate' is our reading of the National Academies' 'sufficient evidence of an association', which is about association, not proof of cause. Kidney cancer is a real conflict: National Academies 'sufficient'; IARC 'limited' evidence in humans (kidney and testis) with PFOA in Group 1 because of sufficient animal evidence and strong mechanistic evidence in exposed humans, PFOS Group 2B with 'inadequate' human evidence (full text of PMID 38043561 read); PMID 24007715 kidney HR 1.10 (0.98 to 1.24) per log unit, quartiles 1.0/1.23/1.48/1.58, trend p 0.18; PMID 40809024 (2025) mRR 0.98 (0.64 to 1.50) highest vs lowest, 3 studies, and it has a published correction (PMID 41278303, not read). Another meta-analysis (PMID 37878255) found RR 1.74 at high exposure but says cause can't be concluded. A reviewer may prefer 'contested'. CHOLESTEROL: PMID 40801989 says evidence is insufficient for cause and that long-term studies trend to no effect. ANTIBODIES: PMID 36764183 authors work mostly at a consulting firm (Ramboll); its funding was not read. PMID 38982538: 'moderate to no evidence' on antibody titers, and suggestive evidence for infections. BIRTH WEIGHT: PMID 37458883 minus 58.6 g per tenfold PFOA, minus 54.8 g PFOS; PMID 32950793 says it may be reverse causality or confounding; PMID 35206572 is Ronneby, Sweden (boys minus 54 g, girls plus 47 g). C8 FUNDING: PMID 20049206 says the C8 Health Project was 'created, authorized, and funded as part of the settlement agreement'; PMID 24007715 full text says a pretrial settlement required the company to fund it and also created the Science Panel. 'Probable link' list from PMID 32950793: high cholesterol, thyroid disease, kidney and testicular cancer, pregnancy-induced hypertension, ulcerative colitis (not liver tests, hence 'most of them'). The panel's own website was not read. The state names are left out of public text on purpose. Blood: project geometric mean 32.9 ng/mL PFOA, about 500% higher than the national sample. The National Academies' blood cut-offs (2 and 20 ng/mL) are left out because we give no test thresholds. BREASTFEEDING: ATSDR page (Nov 12, 2024) and ATSDR clinician FAQ (June 5, 2025). FILTERS: EPA home filter page (Aug 3, 2026) gives cost and says standards don't yet show removal to EPA's levels; EPA's other page (Nov 12, 2026) says the same 'as of April 2024'; the below 20 ppt figure is from NSF's page, undated. Check whether NSF has moved to a lower number. BOILING and SHOWERING: EPA Q&A, April 2024. EPA's page on PFAS in private wells (https://www.epa.gov/cleanups/pfas-private-wells) was not read because the fetch budget ran out; a state overlay should add a well testing step. HUMAN CHECK: a clinician or toxicologist should read the health section. || SECOND READER, 2026-12-26 (see CHECK-OR-CARDS-1.md): all PubMed abstracts reread. PMID 40801989 authors are at J.S. Held and CTEH, PMID 36764183 mostly at Ramboll; now said on the card. || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): state page has BOTH sentences: 'Based on currently available data, less than 10% of community drinking water treatment plants have had a result above the newly established MCLs.' and 'As additional data are gathered, very few water treatment plants repeatedly exceed the MCLs.' The 2019 report puts 23.2 PFOA and 18.9 PFOS at one Greenup County plant on the Ohio River alluvial aquifer; it doesn't name it there. Fish: 'All other fish' is 1 meal a week for women and young children, not printed."
+}

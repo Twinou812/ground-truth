@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Rhode Island tienen químicos que no se ven, no se huelen y no saben a nada. Los principales son el mercurio (un metal que se junta en la carne), los PCB y las dioxinas (químicos viejos de fábricas que se juntan en la grasa) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se junta en los peces. Las dioxinas y los PCB vinieron de una vieja planta de químicos en el río Woonasquatucket, hoy el sitio Superfund Centredale Manor. Los PFAS y el mercurio llevaron al consejo para el río Pawcatuck y un estanque junto a él en Westerly.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene de los peces de Rhode Island, porque el pescado también tiene grasas que son buenas para usted.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para hacer sus consejos sobre el pescado en 2026. Rhode Island tiene su propio consejo por PFAS para una parte del río Pawcatuck y un estanque.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Peces del río Woonasquatucket más abajo de la presa de Cricket Field, y de Grills Preserve Pond en Westerly",
+      "value": "ninguno",
+      "unit": "",
+      "note": "Consejo del estado para todos: no coma ninguno. Es un consejo, no una ley.",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "label": "Peces nativos (perca, lobina, lucio) del río Pawcatuck, río abajo de Burdickville Road",
+      "value": "1",
+      "unit": "comida al mes, cuando más",
+      "note": "Consejo del estado, por los PFAS y el mercurio. Nunca coma los órganos. Todavía no hay consejo para la trucha que se siembra ahí.",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pesca, abra la página del estado sobre el pescado. Su tabla tiene solo tres renglones: el río Woonasquatucket, el río Pawcatuck y Grills Preserve Pond. Para cualquier otro lago o río solo hay consejos generales. ¿Preguntas? Llame al estado: 401-222-7746.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "¿Está embarazada, planea estarlo o amamanta, o da de comer a un niño menor de 6 años? El estado dice que evite los peces que se sabe que tienen mucho mercurio. De agua dulce, son la anguila, el lucio de cadena, la lobina negra, la perca blanca y la perca amarilla. La trucha y los peces luna son mejores opciones.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "¿Pescado de mar? El estado lo manda a los consejos federales, que dicen cuáles son buenas opciones y cuáles evitar. Si un lago o río no está en la tabla del estado, eso no quiere decir que sus peces se analizaron.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "¿Saca almejas o mejillones? El estado dice que los tome solo de aguas que aprobó. Averigüe qué zonas están abiertas antes de ir, porque eso puede cambiar. Pregunte a la línea de ayuda ambiental del estado: 401-222-4700.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Programa estatal de salud ambiental (401-222-7746)",
+      "why": "Pregunte sobre comer lo que pesca.",
+      "url": "https://health.ri.gov/environmental-contaminants/environmental-health-risk-assessment-program"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "honest_limits": "Leímos la página del estado sobre el pescado el 30 de diciembre de 2026, y nosotros emparejamos los códigos postales, así que puede faltar un lugar. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que se analizaran. El estado espera resultados de Upper Melville Pond, en Portsmouth, en 2027. Esta tarjeta es sobre el pescado que usted pesca, no el de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Rhode Island card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

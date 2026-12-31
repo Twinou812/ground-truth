@@ -1,0 +1,151 @@
+{
+  "id": "tcp-123",
+  "name": "1,2,3-TCP (left over from old farm fumigants)",
+  "category": "water",
+  "what_it_is": "1,2,3-TCP (trichloropropane) is a human-made chemical. It breaks down very slowly in groundwater, so it can stay in well water for many years after its use stopped. California has its own limit for it. EPA has none.",
+  "where_it_comes_from": "In farm areas, it came mostly from soil fumigants, gases put in the ground to kill tiny worms that eat roots. It was an unwanted leftover in products used mostly from the 1950s to the 1990s. It was also used as a cleaning and degreasing solvent, so it turns up at some old industrial sites. Most of it is in the San Joaquin Valley. In a 2019 federal study, about 1 in 6 of the wells sampled there (16%) were over California's limit. Across the state, about 8% of the home wells sampled had some. In 2025 the state counted 173 violations of this limit at 50 water systems.",
+  "health": [
+    {
+      "statement": "Drinking 1,2,3-TCP for many years may raise the risk of cancer. This rests on animal tests, not on studies of people.",
+      "certainty": "low",
+      "who_studied": "In 2-year studies by the National Toxicology Program, a U.S. government science group, rats and mice given 1,2,3-TCP by mouth got tumors in many parts of the body. The program called this \"clear evidence\" in animals. The doses were millions of times higher than a person would get from water at California's limit. We found no study of cancer in people who drank it. California lists it as a cause of cancer. The federal government says it is \"reasonably anticipated\" to be one.",
+      "sources": [
+        "PMID:12692652",
+        "PMID:7665008",
+        "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/123TCP.html",
+        "https://oehha.ca.gov/water/chemicals/123-trichloropropane",
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    },
+    {
+      "statement": "At California's limit, the extra risk may be small: about 7 more cancer cases for every 1 million people who drink the water all their lives.",
+      "certainty": "low",
+      "who_studied": "This is an estimate by California's health scientists, worked out from the animal tests. It is not a count of real cases. At higher levels, the estimated risk goes up.",
+      "sources": [
+        "https://oehha.ca.gov/water/chemicals/123-trichloropropane"
+      ]
+    },
+    {
+      "statement": "Large amounts may harm the liver and kidneys. These amounts are far above what is found in tap water.",
+      "certainty": "low",
+      "who_studied": "Rats and mice given high doses had liver and kidney damage. A 2023 report describes two young men with severe liver injury after they breathed it in. Both got better after long treatment.",
+      "sources": [
+        "PMID:12692652",
+        "PMID:37124800",
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    },
+    {
+      "statement": "We don't know whether 1,2,3-TCP in water harms a pregnancy or a baby.",
+      "certainty": "unknown",
+      "who_studied": "A state health department sheet from 2018 said there were no health studies of people. It also said babies and young children may be more sensitive to the cancer risk than older people. We looked again in December 2026 and found no study of people drinking it.",
+      "sources": [
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "People who have drunk water over the limit for many years, above all those on a private well in or near farm land in the San Joaquin Valley. No one has to test a home well for you. Babies and young children may be more sensitive.",
+  "limits": [
+    {
+      "label": "California legal limit (public water)",
+      "value": "0.005",
+      "unit": "ppb",
+      "note": "The same as 5 ppt, a tiny amount. In force since December 14, 2017. It is judged on a yearly average, so one high test is not a violation by itself.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA has no limit for 1,2,3-TCP. The violations in this app come from EPA's list. We found no violation of this limit there that began after June 2021. So the app can show nothing even when a system is over the state's limit.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "California health goal",
+      "value": "0.0007",
+      "unit": "ppb",
+      "note": "The level the state's scientists tie to about 1 extra cancer case per 1 million people over a lifetime. It is a goal, not a rule.",
+      "source": "https://oehha.ca.gov/water/chemicals/123-trichloropropane"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No limit applies to a home well. Use California's public water limit as a yardstick.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Find out if your water has it. Ask your water system: \"Is our 1,2,3-TCP over the state limit? What was the last yearly average? When will it be fixed?\" It's also in the yearly water report. Don't rely on the violations in this app for this one.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "Is your system over the limit? State sources don't agree. The notice sent to customers says it isn't an emergency and bottled water isn't needed, since the risk builds over many years. The state's Central Coast water board says to use other water to drink, cook and even shower. What you can do today: filter your drinking water and cut down on steam (next two steps).",
+      "cost": "free",
+      "source": "https://pixleypud.specialdistrict.org/files/b457695a9/Q2+2026+-+123+TCP+Notice.pdf"
+    },
+    {
+      "step": "A pitcher with a carbon filter can help with water for drinking, cooking and ice. University of California tests found common ones took out over 98% for their whole rated life. Look for the NSF/ANSI mark and change the filter on time. It doesn't take out nitrate or germs. On a well, use bottled water for baby formula until nitrate is tested.",
+      "cost": "about $160 a year for a family of four",
+      "source": "https://www.ucanr.edu/node/159688"
+    },
+    {
+      "step": "Lower what you breathe. Some 1,2,3-TCP leaves hot water with the steam. Take shorter, cooler showers and run a fan or open a window. Wash dishes in cooler water. For the same reason, don't boil water to get rid of it. If you get a boil notice for germs, do boil, with a window open.",
+      "cost": "free",
+      "source": "https://static1.squarespace.com/static/5e83c5f78f0db40cb837cfb5/t/617750df5e675c02a9584380/1635209439835/Copy%2Bof%2BDraft%2B2020%2B123-TCP%2BFactsheet_HL%2B9_23%2B-%2BGoogle%2BDocs.pdf"
+    },
+    {
+      "step": "On a private well? Ask about a free test before you pay. The state's line keeps a list of 11 free programs. Many test only for nitrate, so ask for 1,2,3-TCP by name. If you pay a lab, ask for a test that can see down to 0.005 ppb. One nonprofit paid about $107 a test in 2023, at a discount.",
+      "cost": "free in some areas; about $107 or more",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "step": "Is your well over the limit? Use other water, or a carbon pitcher, to drink, cook and make ice. Above about 0.2 ppb a pitcher may not be enough, so use bottled water. Ask about free bottled water where you live (phone numbers below). In nine Valley counties, lower-income homes may get it.",
+      "cost": "free if you qualify; bottled water costs vary",
+      "source": "https://www.waterboards.ca.gov/centralcoast/water_issues/programs/ilp/docs/123tcp_factsheet_2022.pdf"
+    },
+    {
+      "step": "To treat every tap, homes use two large carbon tanks in a row where the water comes in. In a 2023 pilot project, all the working systems got below the limit. Fix germs in the well first. Test the water often, because carbon wears out. Ask about joining a nearby water system too.",
+      "cost": "about $9,800 to $15,700 to install, plus upkeep",
+      "source": "https://static1.squarespace.com/static/5e83c5f78f0db40cb837cfb5/t/6490a6fe3dd9fe5406f902f3/1687201534796/CWC+123-TCP+Treatment+Pilot+Final+Report+-+English.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for the newest 1,2,3-TCP results, the yearly average and the plan to fix it.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State Water Board SAFER program (916-445-5615)",
+      "why": "Ask which free well test programs cover your address, and where to get help if you have no safe water at home. Email: SAFER@waterboards.ca.gov.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "name": "Valley Water Collaborative (209-750-3867)",
+      "why": "Well tests and free water for homes on wells near Modesto and Turlock. Ask if your test includes 1,2,3-TCP.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Kaweah Water Foundation (559-325-4463)",
+      "why": "The same help for wells in north Tulare County.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Self-Help Enterprises (559-802-1284)",
+      "why": "Leave a message. Bottled water for lower-income homes in Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus and Tulare counties.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Community Water Center (831-288-0450)",
+      "why": "Well tests in Monterey, San Benito, Santa Cruz, Tulare, Fresno and Kern counties, and bottled water in the first three.",
+      "url": "https://www.communitywatercenter.org/cc-safe-water-resources"
+    }
+  ],
+  "honest_limits": "This card can't tell you if 1,2,3-TCP is in your own tap. A test of a town's well may be from before the water is treated or mixed. The cancer estimate comes from animals at high doses, so the true risk to people could be lower or higher. State sources don't agree on what to do over the limit (see step 2). The Central Coast water board also advises treating the whole house, not one tap. The pitcher tests were done by university researchers, not by a certifying group, and we found no filter label that promises 1,2,3-TCP by name. A pitcher does nothing for shower vapor.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW card for California, written 2026-12-26 by an AI helper. No base card behind it. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. LIMITS: state table (stored copy Nov 12, 2026): MCL 0.005 ug/L, effective 2017-12-14; PHG 0.0007 (2009). Running yearly average: state utility training slides, https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/123-tcp/123tcp_utility_training.pdf . EPA ROWS: SOURCES-EXTRA-WATER.md section 2 (asked live today): 0 health-based rows for code 2414 begun after June 30, 2021; 40 older ones. 'EPA has none': the state's California and EPA comparison table shows no federal limit (https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/ccr/mcls_epa_vs_dwp.pdf ). 2025 COUNT: 173 violations at 50 systems, state yearly report https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/acr-2025_final.pdf  (Table 19), read by the source writer and again by me. A violation is per quarter, so a system can have several. WHERE: PMID 30959299 (USGS, abstract): 6.5% of 1,237 wells had it; about 8% of domestic and 5% of public-supply wells; over the limit in 16% of USGS wells and 18% of state-regulated sources in the San Joaquin Valley. The 16% covers all well types sampled. FUMIGANT YEARS, vapor, 'use an alternative source' and 'treatment at individual taps not advised': Central Coast water board sheet, 2022 (https://www.waterboards.ca.gov/centralcoast/water_issues/programs/ilp/docs/123tcp_factsheet_2022.pdf). Its phone numbers are named county staff, so left out. 'Unwanted leftover' and 'manufactured by Shell Oil and Dow Chemical': Community Water Center sheet; company names left out on purpose. HEALTH: PMID 12692652 (NTP report 384) and 7665008: rats 3 to 30, mice 6 to 60 mg/kg by stomach tube, 5 days a week, 'clear evidence' in both sexes of both. 'Millions of times higher' is our math: 2 liters at 5 ng/L for a 70 kg adult is 0.00000014 mg/kg a day; the lowest rat dose is about 20 million times that. State page (updated Sept 1, 2026): 'causes cancer in laboratory animals (US EPA, 2009)', 'reasonably anticipated to be a human carcinogen (NTP, 2014)', on the Prop 65 list since 1992. Risk at the MCL 0.000007 and at the PHG 0.000001: OEHHA page. A 2010 paper by a consulting firm (PMID 20303376) argues for much higher safe levels (200 to 280 ug/L for cancer); it is not on the card. HUMAN CHECK: a toxicologist may want it mentioned. LIVER CASES: PMID 37124800, breathing at work without protection. NO STUDIES OF PEOPLE: New Jersey Department of Health sheet, Dec 2018; plus our PubMed searches on Dec 26, 2026 (27 hits for the chemical with 'human' or 'epidemiology' since 2010; none on people drinking it). NOTICE: the state's template (t2_123tcp_mcl_notice2018_rev.docx) would not open in our tool. The words are from Pixley Public Utility District's notice of June 26, 2026, which uses it: 'You do not need to use an alternative (e.g., bottled) water supply', 'Although this is not an emergency'. That well was at 0.051 ug/L, ten times the limit. PITCHER: University of California article (undated) on Hauptman and others, PLOS Water 2024: 'over 98% of TCP throughout their service life', $160 a year for a family of four against over $1,000 for bottled water (2022 prices), filters were NSF/ANSI-certified. Funding: University of California, Rotary, two scholarship groups (Dryad page). The paper itself was not read. 98% off 0.051 gives 0.001, under the limit; at more than about 0.25 ppb a 98% cut would not reach it. SHOWER: Community Water Center sheet (references of 2020). BOILING: no page says it outright; our reading of the vapor facts, and many of these wells also have nitrate, which boiling makes stronger. PILOT: Community Water Center final report, June 2023: 9 systems, 8 running, 78% of sites had coliform bacteria before; $9,752, $10,560, $15,728 by tank size, before well repairs; $107 a month lab cost for 1,2,3-TCP with a nonprofit discount; carbon life unknown. PHONES (state list, updated March 25, 2026, stored copy Oct 28, 2026; well testing page updated June 30, 2026, says 11 programs). Community Water Center: the state list gives 831-500-2162 with a staff member's name; changed by the second reader to 831-288-0450, the group's own Central Coast office line (its resources page and its bottled water program page). Whether Valley Water Collaborative and Kaweah test for 1,2,3-TCP is from SOURCES-EXTRA-WATER.md, so the card says 'ask'. PHONES NOBODY HAS CALLED: 916-445-5615, 209-750-3867, 559-325-4463, 559-802-1284, 831-288-0450. HUMAN CHECK: a clinician or toxicologist should read the health section. || SECOND READER, 2026-12-26 (CHECK-CA-CARDS-2.md): Reread: Pixley notice ('This is not an immediate risk', 'You do not need to use an alternative (e.g., bottled) water supply'); Central Coast board sheet ('Use an alternative source of water for drinking, cooking, making ice', showering too; 'Treatment systems that treat water only at individual taps are not advised'); Community Water Center sheet (cooler, shorter showers; avoid washing dishes with hot water that makes excess steam; bottled water to drink, cook, make ice). The fan, the window and the boiling line are ours. 'Above about 0.2 ppb' is ours: a 98% cut of 0.25 ppb leaves 0.005. The USGS study found up to 2.7 ppb. A pitcher does not take out nitrate, so formula on an untested well needs bottled water. HUMAN CHECK: a toxicologist, on the pitcher against the Central Coast board's advice."
+}

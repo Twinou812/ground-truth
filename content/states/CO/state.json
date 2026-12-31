@@ -1,0 +1,907 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   800,
+   816
+  ]
+ ],
+ "water_lookup": "https://echo.epa.gov/",
+ "water_office": {
+  "phone": "3036923556",
+  "en": "the state's drinking water program",
+  "es": "al programa estatal de agua potable"
+ },
+ "links": {
+  "boil": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+  "radon": "https://cdphe.colorado.gov/hm/testing-your-home-radon",
+  "pfas": "https://cdphe.colorado.gov/pfas-water"
+ },
+ "fish_list": {
+  "url": "https://cdphe.colorado.gov/fish-consumption"
+ },
+ "must_have": {
+  "tribal": [
+   "080890001",
+   "080890010"
+  ],
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "81089"
+   ],
+   "basis": {
+    "en": "the city's lead warning and the lead test in EPA's file",
+    "es": "el aviso de plomo de la ciudad y la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Walsenburg, in Huerfano County",
+    "es": "Consejo sobre el agua para Walsenburg, en el condado de Huerfano"
+   },
+   "action": {
+    "en": "If your water is from Walsenburg: use a filter certified to remove lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. Ask the city for a test: 719-831-6673.",
+    "es": "Si su agua viene de Walsenburg: use un filtro certificado para quitar plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Pida una prueba a la ciudad: 719-831-6673.",
+    "priority": -1,
+    "systems": [
+     "CO0128900"
+    ]
+   },
+   "en": "Is your water from Walsenburg? The city's warning of July 3, 2026 says more than 1 in 10 of the 20 taps it tested from January to June 2026 had too much lead. EPA's file has the number: 18 parts per billion (ppb). The action level is 15. The city says to use cold water, let it run, and use a filter certified to remove lead. Boiling doesn't help. Until your own tap is tested, we'd use that filter, or bottled water, to drink, cook and mix formula. Want a test? Call 719-831-6673.",
+   "es": "¿Su agua viene de Walsenburg? El aviso de la ciudad del 3 de julio de 2026 dice que más de 1 de cada 10 de las 20 llaves que analizó de enero a junio de 2026 tenía demasiado plomo. El archivo de la EPA da el número: 18 partes por mil millones (ppb). El nivel de acción es 15. La ciudad dice que use agua fría, la deje correr y use un filtro certificado para quitar plomo. Hervirla no ayuda. Hasta que analicen su propia llave, nosotros usaríamos ese filtro, o agua embotellada, para tomar, cocinar y preparar fórmula. ¿Quiere una prueba? Llame al 719-831-6673.",
+   "url": "https://www.walsenburg.org/water-and-sewer-department/page/drinking-water-warning",
+   "link": {
+    "en": "Read the city's warning",
+    "es": "Leer el aviso de la ciudad (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Montrose"
+   ],
+   "about": [
+    "CO0115288"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Fruitland Domestic Water Company, in Montrose County",
+    "es": "Consejo sobre el agua para Fruitland Domestic Water Company, en el condado de Montrose"
+   },
+   "en": "Is your water from Fruitland Domestic Water Company? In its newest lead test in EPA's file, for July to December 2025, 1 in 10 taps tested had 17 parts per billion (ppb) or more. The action level is 15. It was 6 in the six months before, and 22 in the six months before that. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours. We found no phone number for the company, so ask the state: 303-692-3556. EPA's file also shows a violation of the rule that protects well water from germs, still open since February 24, 2024. It doesn't say that germs were found.",
+   "es": "¿Su agua viene de Fruitland Domestic Water Company? En su prueba de plomo más nueva del archivo de la EPA, de julio a diciembre de 2025, 1 de cada 10 llaves analizadas tenía 17 partes por mil millones (ppb) o más. El nivel de acción es 15. Era 6 en los seis meses anteriores, y 22 en los seis meses antes de esos. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro. No encontramos el teléfono de la compañía, así que pregunte al estado: 303-692-3556. El archivo de la EPA también muestra una violación de la regla que protege de gérmenes el agua de pozo, todavía abierta desde el 24 de febrero de 2024. No dice que se hayan encontrado gérmenes.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "80435"
+   ],
+   "basis": {
+    "en": "EPA's tests for PFAS",
+    "es": "las pruebas de PFAS de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Snake River Water District, in Keystone",
+    "es": "Consejo sobre el agua para Snake River Water District, en Keystone"
+   },
+   "action": {
+    "en": "If your water is from Snake River Water District: use a filter certified for PFAS, or bottled water, to drink, cook and mix baby formula until you see newer tests. Boiling doesn't take PFAS out. This advice is ours, not an order from the state. Ask the district for its newest test: 970-468-0328.",
+    "es": "Si su agua viene de Snake River Water District: use un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que vea pruebas más nuevas. Hervir el agua no quita los PFAS. Este consejo es nuestro, no una orden del estado. Pida al distrito su prueba más nueva: 970-468-0328.",
+    "priority": -1,
+    "systems": [
+     "CO0159105"
+    ]
+   },
+   "en": "Is your water from Snake River Water District? In EPA's tests of treated water, one place averaged 17.5 parts per trillion of PFOS, a PFAS (forever chemical): 13.0 in April 2023 and 22.0 in October 2023. We worked out the average. The federal limit is 4, and it doesn't apply yet. The district plans a filter to take PFAS out. We found no newer number. Until you see one, we'd use a filter certified for PFAS, or bottled water, to drink, cook and mix formula. Boiling doesn't help. That is our careful choice, not an order from the state.",
+   "es": "¿Su agua viene de Snake River Water District? En las pruebas de la EPA del agua tratada, un lugar tenía en promedio 17.5 partes por billón de PFOS, un PFAS (químico eterno): 13.0 en abril de 2023 y 22.0 en octubre de 2023. Nosotros calculamos el promedio. El límite federal es 4, y todavía no se aplica. El distrito planea un filtro para quitar los PFAS. No encontramos un número más nuevo. Hasta que vea uno, nosotros usaríamos un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Es nuestra opción por precaución, no una orden del estado.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81030",
+    "81050",
+    "81067"
+   ],
+   "basis": {
+    "en": "violations in EPA's file",
+    "es": "las violaciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for six small water systems, in Otero County",
+    "es": "Consejo sobre el agua para seis sistemas de agua pequeños, en el condado de Otero"
+   },
+   "action": {
+    "en": "If your water is from Beehive, Cheraw, Eureka, North Holbrook, Patterson Valley or Riverside (small systems in Otero County): consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Beehive, Cheraw, Eureka, North Holbrook, Patterson Valley o Riverside (sistemas pequeños del condado de Otero): considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0145030",
+     "CO0145090",
+     "CO0145150",
+     "CO0145540",
+     "CO0145570",
+     "CO0145630"
+    ]
+   },
+   "en": "Is your water from Beehive, Cheraw, Eureka, North Holbrook, Patterson Valley or Riverside? EPA's file shows radium violations at Beehive, Eureka and Patterson Valley still open since July 1, 2026. At Cheraw, North Holbrook and Riverside it shows too much radium through June 2026, the newest quarter it has for them. That means the yearly average is over the limit of 5 picocuries per liter. The file's numbers: Beehive 9, Cheraw 6, Eureka 16, North Holbrook 10, Patterson Valley 28 and Riverside 9. Gross alpha, a test that adds up one kind of radiation, is over its limit of 15 too: 24 at Eureka and 25 at Patterson Valley. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene de Beehive, Cheraw, Eureka, North Holbrook, Patterson Valley o Riverside? El archivo de la EPA muestra violaciones por radio (Radium) en Beehive, Eureka y Patterson Valley todavía abiertas desde el 1 de julio de 2026. En Cheraw, North Holbrook y Riverside muestra demasiado radio hasta junio de 2026, el trimestre más nuevo que tiene de ellos. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. Los números del archivo: Beehive 9, Cheraw 6, Eureka 16, North Holbrook 10, Patterson Valley 28 y Riverside 9. La radiación alfa total (gross alpha), una prueba que suma un tipo de radiación, también pasa su límite de 15: 24 en Eureka y 25 en Patterson Valley. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81064"
+   ],
+   "basis": {
+    "en": "the newest violation in EPA's file",
+    "es": "la violación más nueva del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Pritchett, in Baca County",
+    "es": "Consejo sobre el agua para Pritchett, en el condado de Baca"
+   },
+   "action": {
+    "en": "If your water is from Pritchett: consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Pritchett: considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0105300"
+    ]
+   },
+   "en": "Is your water from Pritchett? EPA's file shows too much radium in its water through June 2026, the newest quarter it has for this system. That means the yearly average is over the limit of 5 picocuries per liter. The file's number is 6. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene de Pritchett? El archivo de la EPA muestra demasiado radio (Radium) en su agua hasta junio de 2026, el trimestre más nuevo que tiene de este sistema. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. El número del archivo es 6. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "80536"
+   ],
+   "basis": {
+    "en": "the newest violation in EPA's file",
+    "es": "la violación más nueva del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Consolidated Glacier View Meadows Association, in Larimer County",
+    "es": "Consejo sobre el agua para Consolidated Glacier View Meadows Association, en el condado de Larimer"
+   },
+   "action": {
+    "en": "If your water is from Consolidated Glacier View Meadows Association: consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Consolidated Glacier View Meadows Association: considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0135315"
+    ]
+   },
+   "en": "Is your water from Consolidated Glacier View Meadows Association? EPA's file shows too much radium in its water through June 2026, the newest quarter it has for this system. That means the yearly average is over the limit of 5 picocuries per liter. The file's number is 7. Gross alpha, a test that adds up one kind of radiation, is over its limit of 15 too: 17. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene de Consolidated Glacier View Meadows Association? El archivo de la EPA muestra demasiado radio (Radium) en su agua hasta junio de 2026, el trimestre más nuevo que tiene de este sistema. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. El número del archivo es 7. La radiación alfa total (gross alpha), una prueba que suma un tipo de radiación, también pasa su límite de 15: 17. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81052"
+   ],
+   "basis": {
+    "en": "the newest violation in EPA's file",
+    "es": "la violación más nueva del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for May Valley WA, in Prowers County",
+    "es": "Consejo sobre el agua para May Valley WA, en el condado de Prowers"
+   },
+   "action": {
+    "en": "If your water is from May Valley WA: consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de May Valley WA: considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0150800"
+    ]
+   },
+   "en": "Is your water from May Valley WA? EPA's file shows too much radium in its water through June 2026, the newest quarter it has for this system. That means the yearly average is over the limit of 5 picocuries per liter. The file's number is 20. Gross alpha, a test that adds up one kind of radiation, is over its limit of 15 too: 28. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene de May Valley WA? El archivo de la EPA muestra demasiado radio (Radium) en su agua hasta junio de 2026, el trimestre más nuevo que tiene de este sistema. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. El número del archivo es 20. La radiación alfa total (gross alpha), una prueba que suma un tipo de radiación, también pasa su límite de 15: 28. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81090"
+   ],
+   "basis": {
+    "en": "the newest violations in EPA's file",
+    "es": "las infracciones más nuevas del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Walsh, in Baca County",
+    "es": "Consejo sobre el agua para Walsh, en el condado de Baca"
+   },
+   "action": {
+    "en": "If your water is from Walsh: use bottled water for a baby and for formula, until a new test shows nitrate under 10. Boiling makes nitrate stronger. For radium, consider bottled water or a home system certified for it, for everyone, as the state says. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Walsh: use agua embotellada para un bebé y para la fórmula, hasta que una prueba nueva muestre menos de 10 de nitrato. Hervir el agua concentra el nitrato. Por el radio (Radium), considere para todos agua embotellada o un sistema en casa certificado, como dice el estado. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0105900"
+    ]
+   },
+   "en": "Is your water from the town of Walsh? EPA's file shows too much nitrate and too much radium in its water through June 2026, the newest quarter it has. The limits are 10 milligrams per liter for nitrate and 5 picocuries per liter for radium. The file's numbers are 11 for nitrate and 6 for radium. Nitrate can make a baby under 6 months very sick. Never give this water to a baby or mix formula with it until a new test is under the limit. Use bottled water. Boiling makes nitrate stronger. Radium is a slower risk: cancer, over many years. For that, the state says to consider bottled water, or a home system certified for radium.",
+   "es": "¿Su agua viene del pueblo de Walsh? El archivo de la EPA muestra demasiado nitrato y demasiado radio (Radium) en su agua hasta junio de 2026, el trimestre más nuevo que tiene. Los límites son 10 miligramos por litro para el nitrato y 5 picocuries por litro para el radio. Los números del archivo son 11 para el nitrato y 6 para el radio. El nitrato puede enfermar gravemente a un bebé de menos de 6 meses. No le dé esta agua a un bebé ni prepare fórmula con ella hasta que una prueba nueva salga por debajo del límite. Use agua embotellada. Hervir el agua concentra el nitrato. El radio es un riesgo más lento: cáncer, con los años. Para eso, el estado dice que considere agua embotellada, o un sistema en casa certificado para radio.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81044"
+   ],
+   "basis": {
+    "en": "a violation still open in EPA's file",
+    "es": "una violación todavía abierta en el archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Hasty Water Authority, in Bent County",
+    "es": "Consejo sobre el agua para Hasty Water Authority, en el condado de Bent"
+   },
+   "action": {
+    "en": "If your water is from Hasty Water Authority: consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Hasty Water Authority: considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0106200"
+    ]
+   },
+   "en": "Is your water from Hasty Water Authority? EPA's file shows a radium violation still open since July 1, 2026. That means the yearly average is over the limit of 5 picocuries per liter. The file's number is 6. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene de Hasty Water Authority? El archivo de la EPA muestra una violación por radio (Radium) todavía abierta desde el 1 de julio de 2026. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. El número del archivo es 6. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81047"
+   ],
+   "basis": {
+    "en": "a violation still open in EPA's file",
+    "es": "una violación todavía abierta en el archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Holly and A and B Water Association, in Prowers County",
+    "es": "Consejo sobre el agua para Holly y A and B Water Association, en el condado de Prowers"
+   },
+   "action": {
+    "en": "If your water is from Holly or A and B Water Association: consider bottled water, or a home system certified for radium, to drink and cook. That is the state's advice. We'd do it today for a baby's formula. Boiling doesn't take radium out. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Holly o de A and B Water Association: considere agua embotellada, o un sistema en casa certificado para radio (Radium), para tomar y cocinar. Es el consejo del estado. Nosotros lo haríamos hoy para la fórmula de un bebé. Hervir el agua no quita el radio. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0150100",
+     "CO0150600"
+    ]
+   },
+   "en": "Is your water from the town of Holly or A and B Water Association? EPA's file shows a radium violation at each still open since July 1, 2026. That means the yearly average is over the limit of 5 picocuries per liter. The file's numbers: Holly 7 and A and B 8. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says.",
+   "es": "¿Su agua viene del pueblo de Holly o de A and B Water Association? El archivo de la EPA muestra violaciones por radio (Radium) en los dos todavía abiertas desde el 1 de julio de 2026. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. Los números del archivo: Holly 7 y A and B 8. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Otero"
+   ],
+   "about": [
+    "CO0145120",
+    "CO0145180",
+    "CO0145330",
+    "CO0145480",
+    "CO0145660",
+    "CO0145690",
+    "CO0145750",
+    "CO0145780",
+    "CO0145810"
+   ],
+   "basis": {
+    "en": "violations in EPA's file",
+    "es": "las violaciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for nine small water systems in Otero County",
+    "es": "Consejo sobre el agua para nueve sistemas de agua pequeños del condado de Otero"
+   },
+   "en": "Is your water from one of nine small systems in Otero County that no ZIP code list can show? EPA's file shows radium violations at Fayette, Newdale Grand Valley, Valley, Vroman and West Grand Valley still open since July 1, 2026. At East End, Holbrook Center Soft, South Side and South Swink it shows too much radium through June 2026, the newest quarter it has for them. That means the yearly average is over the limit of 5 picocuries per liter. The file's numbers: Fayette 15, Newdale Grand Valley 6, Valley 16, Vroman 15, West Grand Valley 12, East End 8, Holbrook Center Soft 9, South Side 6 and South Swink 19. Gross alpha, a test that adds up one kind of radiation, is over its limit of 15 too: 17 at Valley and 16 at South Swink. Radium is a natural radioactive metal from rock. The state says it isn't an immediate risk. The risk of cancer builds over years. To lower it, the state says to consider bottled water, or a home treatment system certified for radium. Boiling doesn't take radium out. Showers, laundry and dishes are fine, the state says. Questions? State drinking water program: 303-692-3556.",
+   "es": "¿Su agua viene de uno de nueve sistemas pequeños del condado de Otero que ninguna lista por código postal puede mostrar? El archivo de la EPA muestra violaciones por radio (Radium) en Fayette, Newdale Grand Valley, Valley, Vroman y West Grand Valley todavía abiertas desde el 1 de julio de 2026. En East End, Holbrook Center Soft, South Side y South Swink muestra demasiado radio hasta junio de 2026, el trimestre más nuevo que tiene de ellos. Eso quiere decir que el promedio del año pasa del límite de 5 picocuries por litro. Los números del archivo: Fayette 15, Newdale Grand Valley 6, Valley 16, Vroman 15, West Grand Valley 12, East End 8, Holbrook Center Soft 9, South Side 6 y South Swink 19. La radiación alfa total (gross alpha), una prueba que suma un tipo de radiación, también pasa su límite de 15: 17 en Valley y 16 en South Swink. El radio es un metal radiactivo natural de la roca. El estado dice que no es un riesgo inmediato. El riesgo de cáncer se acumula con los años. Para bajarlo, el estado dice que considere agua embotellada, o un sistema de tratamiento en casa certificado para radio. Hervir el agua no quita el radio. Ducharse, lavar ropa y lavar platos está bien, dice el estado. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+   "url": "https://docs.google.com/document/d/1g1AA6br2znxBceJRHVSv_U59DD1VVqgSsjN3305V0ic",
+   "link": {
+    "en": "Read the state's page on radium",
+    "es": "Leer la hoja del estado sobre el radio (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "81058"
+   ],
+   "basis": {
+    "en": "a violation still open in EPA's file",
+    "es": "una violación todavía abierta en el archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Manzanola, in Otero County",
+    "es": "Consejo sobre el agua para Manzanola, en el condado de Otero"
+   },
+   "action": {
+    "en": "If your water is from Manzanola: use bottled water, or a reverse osmosis filter, to drink, cook and mix baby formula until you see a yearly average for uranium under the limit. Boiling makes uranium stronger. This advice is ours. Questions? State drinking water program: 303-692-3556.",
+    "es": "Si su agua viene de Manzanola: use agua embotellada, o un filtro de ósmosis inversa, para tomar, cocinar y preparar la fórmula del bebé hasta que vea un promedio del año de uranio por debajo del límite. Hervir el agua concentra el uranio. Este consejo es nuestro. ¿Preguntas? Programa estatal de agua potable: 303-692-3556.",
+    "priority": -1,
+    "systems": [
+     "CO0145450"
+    ]
+   },
+   "en": "Is your water from the town of Manzanola? EPA's file shows a uranium violation still open since July 1, 2026. That means the yearly average is over the limit of 30 parts per billion. The file's number is 48. Uranium is a natural metal from rock. Over years, too much can harm the kidneys. Until you see a yearly average under the limit, we'd use bottled water, or a reverse osmosis filter, to drink, cook and mix formula. Boiling makes uranium stronger. This advice is ours.",
+   "es": "¿Su agua viene del pueblo de Manzanola? El archivo de la EPA muestra una violación por uranio todavía abierta desde el 1 de julio de 2026. Eso quiere decir que el promedio del año pasa del límite de 30 partes por mil millones. El número del archivo es 48. El uranio es un metal natural de la roca. Con los años, demasiado puede dañar los riñones. Hasta que vea un promedio del año por debajo del límite, nosotros usaríamos agua embotellada, o un filtro de ósmosis inversa, para tomar, cocinar y preparar fórmula. Hervirla concentra el uranio. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0128900"
+   ],
+   "en": "What to do about lead is in the box above. In the six months before, lead was 5 ppb in EPA's file. The city says a study of the cause was due to the state by December 31, 2026, and that a long-term fix may take a couple of years. Ask what it found. EPA's file also shows that the city's list of its pipes was still late.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. En los seis meses anteriores, el plomo era de 5 ppb en el archivo de la EPA. La ciudad dice que un estudio de la causa debía llegar al estado antes del 31 de diciembre de 2026, y que un arreglo definitivo puede tardar un par de años. Pregunte qué encontró. El archivo de la EPA también muestra que la lista de tuberías de la ciudad seguía atrasada.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0159105"
+   ],
+   "en": "What to do about PFAS is in the box above. The district says its water is safe under today's guidance, and that people who are pregnant or have a baby may want to take more care. It says work on the treatment plant will take the next two years.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. El distrito dice que su agua es segura según las guías de hoy, y que las personas embarazadas o con un bebé quizás quieran cuidarse más. Dice que la obra en la planta de tratamiento tomará los próximos dos años.",
+   "url": "https://snakeriverwater.colorado.gov/news-article/pfas-update-for-keystone-srwd",
+   "link": {
+    "en": "Read the district's PFAS page",
+    "es": "Leer la página del distrito sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0145030",
+    "CO0145090",
+    "CO0145150",
+    "CO0145540",
+    "CO0145570",
+    "CO0145630"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0105300"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0135315"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0150800"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0105900"
+   ],
+   "en": "What to do about nitrate and radium is in the box above. Ask the town for the newest numbers, and what the plan is to bring them under the limits.",
+   "es": "Qué hacer sobre el nitrato y el radio (Radium) está en el recuadro de arriba. Pida al pueblo los números más nuevos, y pregunte cuál es el plan para bajarlos del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0106200"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit. EPA's file also shows a lead and copper rule violation open since September 18, 2025. It doesn't say which step was missed.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite. El archivo de la EPA también muestra una violación de la regla del plomo y el cobre abierta desde el 18 de septiembre de 2025. No dice qué paso faltó.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0150100",
+    "CO0150600"
+   ],
+   "en": "What to do about radium is in the box above. Ask the people who run it for the newest number, and what the plan is to bring it under the limit.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. Pida a quienes lo manejan el número más nuevo, y pregunte cuál es el plan para bajarlo del límite.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0145450"
+   ],
+   "en": "What to do about uranium is in the box above. EPA's file also shows two violations of the rule that protects well water from germs, open since August 2, 2024. It doesn't say that germs were found. Ask the town what is left to do.",
+   "es": "Qué hacer sobre el uranio está en el recuadro de arriba. El archivo de la EPA también muestra dos violaciones de la regla que protege de gérmenes el agua de pozo, abiertas desde el 2 de agosto de 2024. No dice que se hayan encontrado gérmenes. Pregunte al pueblo qué falta por hacer.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0101025"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 5.3 parts per trillion of PFOA and 10.6 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 720-641-3085.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 5.3 partes por billón de PFOA y 10.6 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 720-641-3085.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0101150"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 7.1 parts per trillion of PFOA and 5.0 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 303-255-7775.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 7.1 partes por billón de PFOA y 5.0 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 303-255-7775.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0101157"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 6.8 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 303-637-0344.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 6.8 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 303-637-0344.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0118040"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 4.8 parts per trillion of PFOA. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 303-841-2058.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 4.8 partes por billón de PFOA. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 303-841-2058.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0118076"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 5.6 parts per trillion of PFOA and 5.1 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 303-858-9909.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 5.6 partes por billón de PFOA y 5.1 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 303-858-9909.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0121125"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 6.1 parts per trillion of PFOA. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 719-597-5080.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 6.1 partes por billón de PFOA. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 719-597-5080.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0126325"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 4.2 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 970-641-8330.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 4.2 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 970-641-8330.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0135477"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 4.8 parts per trillion of PFOA. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 970-532-2096.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 4.8 partes por billón de PFOA. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 970-532-2096.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0145600"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 4.1 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 719-469-2666.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 4.1 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 719-469-2666.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0157400"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 7.5 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 970-729-3419.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 7.5 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 970-729-3419.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0203002"
+   ],
+   "en": "In EPA's tests, the highest result in this system's treated water was 4.6 parts per trillion of PFOA. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 303-790-4830.",
+   "es": "En las pruebas de la EPA, el resultado más alto en el agua tratada de este sistema fue de 4.6 partes por billón de PFOA. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 303-790-4830.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0121900"
+   ],
+   "en": "In EPA's tests, one place in Widefield's treated water averaged 11.85 parts per trillion of PFOS: 15.8 in May 2023 and 7.9 in January 2024. We worked out the average. PFOA averaged up to 10.25. Both are PFAS (forever chemicals). The federal limit is 4 for each, and it doesn't apply yet. The district says it has a plant that takes these chemicals out. Ask for the newest test of the water that reaches your home: 719-390-7111.",
+   "es": "En las pruebas de la EPA, un lugar del agua tratada de Widefield tenía en promedio 11.85 partes por billón de PFOS: 15.8 en mayo de 2023 y 7.9 en enero de 2024. Nosotros calculamos el promedio. El PFOA llegó a un promedio de 10.25. Los dos son PFAS (químicos eternos). El límite federal es 4 para cada uno, y todavía no se aplica. El distrito dice que tiene una planta que quita estos químicos. Pida la prueba más nueva del agua que llega a su casa: 719-390-7111.",
+   "url": "https://www.wwsdonline.com/safe-water",
+   "link": {
+    "en": "Read the district's page on its water",
+    "es": "Leer la página del distrito sobre su agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0130100"
+   ],
+   "en": "EPA's file doesn't say which metal the gross alpha here comes from. Ask for the newest gross alpha, radium and uranium results, and what the plan is: 303-838-1800.",
+   "es": "El archivo de la EPA no dice de qué metal viene el alfa total (gross alpha) de aquí. Pida los resultados más nuevos de alfa total, radio (Radium) y uranio, y pregunte cuál es el plan: 303-838-1800.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "CO0160550"
+   ],
+   "en": "EPA's file shows a lead and copper rule violation still open here since July 1, 2025. It doesn't say which step was missed, or that lead was found. Ask what is left to do, or call the state: 303-692-3556.",
+   "es": "El archivo de la EPA muestra aquí una violación de la regla del plomo y el cobre todavía abierta desde el 1 de julio de 2025. No dice qué paso faltó, ni que se haya encontrado plomo. Pregunte qué falta por hacer, o llame al estado: 303-692-3556.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Otero"
+   ],
+   "en": "EPA's file shows a violation of the germ rule still open since January 14, 2023 at East End Water Association, a small system in Otero County. It doesn't say that germs are in the water now, or which step is missing. No ZIP code list can show this system. If it's yours, ask what is left to do, or call the state: 303-692-3556.",
+   "es": "El archivo de la EPA muestra una violación de la regla de los gérmenes todavía abierta desde el 14 de enero de 2023 en East End Water Association, un sistema pequeño del condado de Otero. No dice que haya gérmenes en el agua ahora, ni qué paso falta. Ninguna lista por código postal puede mostrar este sistema. Si es el suyo, pregunte qué falta por hacer, o llame al estado: 303-692-3556.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Rio Grande"
+   ],
+   "en": "EPA's file shows a violation of the germ rule still open since September 1, 2025 at Pacheco Trailer Park. It doesn't say that germs are in the water now, or which step is missing. At South Fork Heights Apartments it shows two open: the rule that protects well water from germs, since April 27, 2025, and the lead and copper rule, since July 1, 2026. No ZIP code list can show these two. If one is yours, ask what is left to do, or call the state: 303-692-3556.",
+   "es": "El archivo de la EPA muestra una violación de la regla de los gérmenes todavía abierta desde el 1 de septiembre de 2025 en Pacheco Trailer Park. No dice que haya gérmenes en el agua ahora, ni qué paso falta. En South Fork Heights Apartments muestra dos abiertas: la regla que protege de gérmenes el agua de pozo, desde el 27 de abril de 2025, y la regla del plomo y el cobre, desde el 1 de julio de 2026. Ninguna lista por código postal puede mostrar estos dos. Si uno es el suyo, pregunte qué falta por hacer, o llame al estado: 303-692-3556.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Teller"
+   ],
+   "en": "EPA's file shows a lead and copper rule violation still open at two small systems in Teller County: Divide South, since March 25, 2025, and Woodland West Water Users Association, since January 1, 2026. It doesn't say which step was missed, or that lead was found. No ZIP code list can show these two. If one is yours, ask what is left to do, or call the state: 303-692-3556.",
+   "es": "El archivo de la EPA muestra una violación de la regla del plomo y el cobre todavía abierta en dos sistemas pequeños del condado de Teller: Divide South, desde el 25 de marzo de 2025, y Woodland West Water Users Association, desde el 1 de enero de 2026. No dice qué paso faltó, ni que se haya encontrado plomo. Ninguna lista por código postal puede mostrar estos dos. Si uno es el suyo, pregunte qué falta por hacer, o llame al estado: 303-692-3556.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. Colorado has 1,060 systems where people live. EPA's map has an outline for 732 of them, and only 254 of those were given to EPA. It worked out the other 478 by computer. So a system listed here may not be yours, and yours may be missing. No bill and no system? You may be on a well.",
+   "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo del agua, o pregunte al dueño de su casa. Colorado tiene 1,060 sistemas donde vive gente. El mapa de la EPA tiene un contorno para 732, y solo 254 de esos se los dieron a la EPA. Los otros 478 los calculó por computadora. Así que un sistema de esta lista puede no ser el suyo, y el suyo puede faltar. ¿Sin recibo y sin sistema? Puede que tenga un pozo.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries"
+  },
+  {
+   "section": "water",
+   "en": "The state posts newer water test results than the ones here. We haven't read them, as of December 30, 2026. For your system's newest results, ask the number on your bill, or the state's drinking water program: 303-692-3556.",
+   "es": "El estado publica resultados de pruebas del agua más nuevos que los de aquí. No los hemos leído, al 30 de diciembre de 2026. Para los resultados más nuevos de su sistema, llame al número de su recibo, o al programa estatal de agua potable: 303-692-3556.",
+   "url": "https://cdphe.colorado.gov/dwinfo",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Want to know if the pipe to your home is lead? Each water system must keep a list of its pipes. The list shows what the pipes are made of, not what comes out of your tap. Ask your water company about your address.",
+   "es": "¿Quiere saber si la tubería que llega a su casa es de plomo? Cada sistema de agua debe tener una lista de sus tuberías. La lista muestra de qué son las tuberías, no qué sale de su llave. Pregunte a su compañía de agua por su dirección.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "section": "well",
+   "en": "The state doesn't check home wells, so testing is up to the owner. It offers free PFAS (forever chemicals) tests for home wells, and help with a free check of the well. Its own lab stopped testing water for metals and other chemicals in December 2024. It still tests for germs. The state's page lists other certified labs. Wellcare hotline: 888-395-1033.",
+   "es": "El estado no revisa los pozos de las casas, así que le toca al dueño hacer las pruebas. Ofrece pruebas gratis de PFAS (químicos eternos) para pozos de casas, y ayuda con una revisión gratis del pozo. Su propio laboratorio dejó de analizar metales y otros químicos en el agua en diciembre de 2024. Todavía analiza gérmenes. La página del estado tiene una lista de otros laboratorios certificados. Línea Wellcare: 888-395-1033.",
+   "url": "https://cdphe.colorado.gov/drinking-water-private-wells",
+   "link": {
+    "en": "Open the state's page on home wells",
+    "es": "Abrir la página estatal sobre los pozos (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "This report shows some of the state's cleanup records: places with cleanup work, voluntary cleanups, land with limits on its use, and closed landfills. In a voluntary cleanup, the state reviews the plan but doesn't watch over the work. We left out places with no usable map point. The state says that having no file doesn't mean a place is clean. To ask about an address, call the records office: 303-692-3331.",
+   "es": "Este informe muestra parte de los registros de limpieza del estado: lugares con trabajos de limpieza, limpiezas voluntarias, terrenos con límites de uso y basureros cerrados. En una limpieza voluntaria, el estado revisa el plan pero no vigila el trabajo. Dejamos fuera los lugares sin un punto útil en el mapa. El estado dice que no tener un expediente no significa que un lugar esté limpio. Para preguntar por una dirección, llame a la oficina de registros: 303-692-3331.",
+   "url": "https://cdphe.colorado.gov/hm/records-review",
+   "link": {
+    "en": "Open the state's records page",
+    "es": "Abrir la página estatal de registros (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Leaking fuel tanks, like the ones under gas stations, aren't in this report. Another state office keeps that list, and we haven't read it. Ask about an address at the Division of Oil and Public Safety: 303-318-8525, weekdays 8 to 5.",
+   "es": "Los tanques de combustible con fugas, como los de las gasolineras, no están en este informe. Otra oficina del estado lleva esa lista, y no la hemos leído. Pregunte por una dirección en la División de Petróleo y Seguridad Pública (Division of Oil and Public Safety): 303-318-8525, entre semana de 8 a 5.",
+   "url": "https://ops.colorado.gov/petroleum",
+   "link": {
+    "en": "Open the state's page on fuel tanks",
+    "es": "Abrir la página estatal sobre los tanques (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Oil and gas wells aren't in this report. Colorado has many, and the state has a map of them. Look up your address there before you buy, rent or dig, or call the state's Energy and Carbon Management Commission: 303-894-2100.",
+   "es": "Los pozos de petróleo y gas no están en este informe. Colorado tiene muchos, y el estado tiene un mapa. Busque ahí su dirección antes de comprar, rentar o excavar, o llame a la comisión estatal de energía (Energy and Carbon Management Commission): 303-894-2100.",
+   "url": "https://ecmc.colorado.gov/",
+   "link": {
+    "en": "Open the commission's site",
+    "es": "Abrir el sitio de la comisión (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Adams",
+    "Arapahoe",
+    "Boulder",
+    "Broomfield",
+    "Denver",
+    "Douglas",
+    "Jefferson"
+   ],
+   "en": "EPA lists this county as not meeting two limits for ozone (smog). It rates the problem \"severe\" under the 2008 limit, and \"serious\" under the stricter 2015 limit. That is from EPA's list of November 30, 2026. Ozone is a gas that builds up on hot, sunny days and can make it hard to breathe. Check AirNow before you exercise outside in summer.",
+   "es": "La EPA tiene a este condado en la lista de los que no cumplen dos límites de ozono (smog). Califica el problema de \"severo\" (severe) con el límite de 2008, y de \"serio\" (serious) con el límite de 2015, que es más estricto. Eso es de la lista de la EPA del 30 de noviembre de 2026. El ozono es un gas que se acumula en días de calor y sol y puede dificultar la respiración. Mire AirNow antes de hacer ejercicio afuera en verano.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Larimer",
+    "Weld"
+   ],
+   "en": "EPA lists part of this county as not meeting two limits for ozone (smog). It may not be your part. It rates the problem \"severe\" under the 2008 limit, and \"serious\" under the stricter 2015 limit. That is from EPA's list of November 30, 2026. Ozone is a gas that builds up on hot, sunny days and can make it hard to breathe. Check AirNow before you exercise outside in summer.",
+   "es": "La EPA tiene a una parte de este condado en la lista de los que no cumplen dos límites de ozono (smog). Puede no ser su parte. Califica el problema de \"severo\" (severe) con el límite de 2008, y de \"serio\" (serious) con el límite de 2015, que es más estricto. Eso es de la lista de la EPA del 30 de noviembre de 2026. El ozono es un gas que se acumula en días de calor y sol y puede dificultar la respiración. Mire AirNow antes de hacer ejercicio afuera en verano.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "Outdoor burning may need a state permit, and your county or fire department may ban it that day. Ask before you light anything. For smoke, dust or a strong smell from a business, call the state: 303-692-3150. A fire out of control? Call 911.",
+   "es": "Para quemar afuera puede necesitar un permiso del estado, y su condado o los bomberos pueden prohibirlo ese día. Pregunte antes de prender nada. Por humo, polvo o un olor fuerte de un negocio, llame al estado: 303-692-3150. ¿Un fuego fuera de control? Llame al 911.",
+   "url": "https://cdphe.colorado.gov/apcd/outdoor-burning",
+   "link": {
+    "en": "Read the state's burning rules",
+    "es": "Leer las reglas del estado para quemar (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Do you rent? A legal aid group says Colorado law makes most landlords keep a home safe to live in. That covers running water, working heat from October to April, and mold that could hurt your health. Tell the owner in writing, and keep a copy. Get legal help before you hold back rent: call 2-1-1 to find it.",
+   "es": "¿Renta su casa? Un grupo de ayuda legal dice que la ley de Colorado obliga a la mayoría de los dueños a mantener la casa segura para vivir. Eso cubre agua corriente, calefacción que funcione de octubre a abril, y moho que pueda dañar su salud. Avise al dueño por escrito y guarde una copia. Busque ayuda legal antes de dejar de pagar renta: llame al 2-1-1.",
+   "url": "https://www.coloradolegalservices.org/housing/unsafe-housing-conditions/",
+   "link": {
+    "en": "Read about renters' rights",
+    "es": "Leer sobre los derechos de quien renta"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying or renting? The state says a seller or landlord has to give you a radon brochure. Radon is a radioactive gas, and about half of Colorado homes have too much. Ask for the last radon test. If there isn't one, get a test before you sign.",
+   "es": "¿Va a comprar o rentar? El estado dice que quien vende o renta tiene que darle un folleto sobre el radón. El radón es un gas radiactivo, y cerca de la mitad de las casas de Colorado tienen demasiado. Pida la última prueba de radón. Si no hay, haga una antes de firmar.",
+   "url": "https://cdphe.colorado.gov/hm/radon-and-real-estate",
+   "link": {
+    "en": "Read the state's page on radon and home sales",
+    "es": "Leer la página estatal sobre el radón y las casas (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Ground Truth uses data gathered by CDPHE, the state's health and environment department, but Ground Truth is not affiliated with CDPHE, and CDPHE has not verified that the information is used appropriately.",
+   "es": "Ground Truth usa datos reunidos por CDPHE, el departamento estatal de salud y medio ambiente, pero Ground Truth no está afiliado a CDPHE, y CDPHE no ha verificado que la información se use de forma adecuada.",
+   "url": "https://cdphe.colorado.gov/dwinfo"
+  },
+  {
+   "section": "fish",
+   "en": "Check your lake or river before you eat your catch. The state has special advice for 41 lakes and rivers. We have not read those 41 sheets, and some may say not to eat a fish at all. So if this report names no warning, that doesn't mean there is none. Find your water on the state's map. Questions? Call 303-692-2606.",
+   "es": "Busque su lago o río antes de comer lo que pesque. El estado tiene consejos especiales para 41 lagos y ríos. No hemos leído esas 41 hojas, y algunas pueden decir que no se coma un pescado. Así que si este informe no nombra ningún aviso, eso no significa que no haya. Busque su lago o río en el mapa del estado. ¿Preguntas? Llame al 303-692-2606.",
+   "url": "https://cdphe.colorado.gov/fish-consumption",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "The state's fish page names three lakes where some fish have PFOS, one of the PFAS (forever chemicals): Barr Lake, Chatfield Reservoir and Runyon Lake. Each has its own advice on which fish, and how much. Open the state's page before you eat fish from them. Cooking doesn't take PFOS out.",
+   "es": "La página estatal del pescado nombra tres lagos donde algunos peces tienen PFOS, uno de los PFAS (químicos eternos): Barr Lake, Chatfield Reservoir y Runyon Lake. Cada uno tiene su propio consejo sobre qué peces y cuánto. Abra la página del estado antes de comer pescado de ahí. Cocinarlo no quita el PFOS.",
+   "url": "https://cdphe.colorado.gov/fish-consumption",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "For lakes and rivers with no advice of their own, the state's general table sets meal limits because of mercury. The strictest row is for northern pike, smallmouth bass and walleye: one meal a week. If you are pregnant, two meals a month. For children 6 and under, six meals a year. We read the table on December 30, 2026. Cooking doesn't take mercury out.",
+   "es": "Para los lagos y ríos sin consejo propio, la tabla general del estado pone límites de comidas por el mercurio. La fila más estricta es para el lucio (northern pike), la lobina de boca chica (smallmouth bass) y el walleye: una comida a la semana. Si está embarazada, dos comidas al mes. Para niños de 6 años o menos, seis comidas al año. Leímos la tabla el 30 de diciembre de 2026. Cocinarlo no quita el mercurio.",
+   "url": "https://cdphe.colorado.gov/fish-consumption",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  }
+ ]
+}

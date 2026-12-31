@@ -1,0 +1,65 @@
+{
+  "where_it_comes_from": "Car and truck exhaust, power plants, factories, diesel engines, burning wood or trash, wildfire smoke and dust. In South Dakota, wildfire smoke brings the worst days. Adding up all its monitors, the state counted 31 smoky readings over the daily limit in 2021, on six days, and 56 in 2023, on 15 days. Over the whole year the air is usually much cleaner. In the state's 2025 review, every monitor's average was under EPA's yearly limit of 9. Watertown was highest at 8.0, and Rapid City had 7.4. EPA had not made its final call on that limit yet. Strong wind also lifts dust in Rapid City. That dust is mostly coarser than the fine kind on this card.",
+  "what_you_can_do": [
+    {
+      "step": "Check the air each day at AirNow (website or free app). On bad days, keep windows shut and do hard exercise indoors. Hot, with no A/C? Don't shut yourself in. EPA says heat is the more immediate danger for most people. Go somewhere cool with clean air, like a library.",
+      "cost": "free",
+      "source": "https://www.epa.gov/wildfires/protect-yourself-heat-and-smoke"
+    },
+    {
+      "step": "Live far from a monitor? Most of the state does. Look at AirNow's fire and smoke map, and trust your eyes and nose. If you can see or smell smoke, treat it as a bad air day, even if the number for your area looks fine.",
+      "cost": "free",
+      "source": "https://www.airnow.gov/"
+    },
+    {
+      "step": "On smoky days, pick one room to keep clean and sleep in. Shut the windows and doors, but don't block your way out. Don't smoke, burn candles or fry food there. Run an air cleaner with a HEPA filter if you have one. If that room gets too hot, leave it and go somewhere cool.",
+      "cost": "free",
+      "source": "https://www.epa.gov/indoor-air-quality-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire"
+    },
+    {
+      "step": "Make a box fan air cleaner: tape a 20 x 20 inch MERV 13 furnace filter to a box fan (2012 or newer, with a UL or ETL mark). Change the filter when it looks dirty. Have a working smoke alarm, and don't use an extension cord. Don't leave children alone with it. Unplug it when you go out.",
+      "cost": "about $35-60",
+      "source": "https://epa.gov/sciencematters/do-it-yourself-air-cleaners-making-cleaner-air-more-accessible"
+    },
+    {
+      "step": "Never burn tires, oil, rubber, shingles, railroad ties, treated wood, coated wire, pesticide containers or anything with asbestos. The state says not to. For what you may burn, start three hours after sunrise or later, and be done three hours before sunset. Wind should blow away from homes. Tell your fire department first. In the Black Hills, you need a state permit.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Environment/AirQuality/OpenBurning/default.aspx"
+    },
+    {
+      "step": "Smoke or dust that keeps coming from one place? Write down the address, the date, the time and what you see. Then call the state's Air Quality Program at 605-773-3151 and ask how to report it. For a fire out of control, call 911. On a reservation, call the tribe's environmental office, or EPA at 800-227-8917.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/Environment/AirQuality/OpenBurning/default.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "AirNow (EPA)",
+      "why": "Today's air quality and forecast for your area, fire and smoke map, email alerts.",
+      "url": "https://www.airnow.gov/"
+    },
+    {
+      "name": "DANR Air Quality Program (605-773-3151)",
+      "why": "Smoke, dust and burning questions outside the reservations. DANR is the South Dakota Department of Agriculture and Natural Resources.",
+      "url": "https://danr.sd.gov/Environment/AirQuality/OpenBurning/default.aspx"
+    },
+    {
+      "name": "Oglala Sioux Tribe, Environmental Protection (605-867-5236)",
+      "why": "Smoke, dust or dumping on the Pine Ridge Reservation. For another tribe, call its main office and ask for the environmental office.",
+      "url": "https://www.oglala.gov/programs/"
+    },
+    {
+      "name": "EPA Region 8 (800-227-8917)",
+      "why": "Air questions on a reservation, if you can't reach the tribe's office.",
+      "url": "https://epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "If you have heart or lung disease, ask what to do on bad air days.",
+      "url": "https://www.epa.gov/node/62913/"
+    }
+  ],
+  "honest_limits": "Air data for your area comes from monitors or models, often miles away. It is not a measurement of the air in your home or on your street. Air near a busy highway or a burning pile can be much worse than the area number. The health findings are about long-term averages across many people; they can't tell you your own risk. South Dakota has 10 state air sites, in 10 of its 66 counties, and nine of them measure fine particles. The state's list names no tribal monitor. A tribe may run its own; we didn't find one. So for most ranches, small towns and reservation homes, the nearest monitor is far away. When officials judge if a place meets a limit, they may leave out some smoke days. A place can 'meet the limit' and still have had very bad days.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota overlay written 2026-12-28 by an AI helper. Nobody has called any number. WHERE: smoke-day counts (31 times on six days in 2021; 56 times on 15 days in 2023) and 8.0 / 7.4 come from the state's 5-year monitor review, 2025 (danr.sd.gov .../5yearAssess2025.pdf), through studies-SD.json row danr-fine-dust-smoke-2020-2024, read once from tables: CHECK against the PDF. Monitors: 10 sites, 10 counties, same PDF and SOURCES-EXTRA-GAPS.md section 9; nine of the ten measure fine dust (Black Hawk only coarse), our count from that table. 66 counties = general knowledge. BURNING: DANR open burning page (copy of Dec 24, 2026); Black Hills permit page wildlandfire.sd.gov. 605-773-3151 is printed as the Air Quality Program on the burning page; that it takes smoke complaints is our reading, so the card says 'ask'. OGLALA 605-867-5236 is Environmental Protection on oglala.gov/programs. EPA 800-227-8917 is Region 8's toll-free line. General steps (AirNow, fan, clean room) reused from the checked Kentucky and Nevada cards. LEFT OUT: ethanol plant pollution total (an advocacy report); Rapid City's own dust rules (not read); N95 step (the only checked source is a California agency). SECOND READER (AI, 2026-12-28): Read again against the state's 5-year review: 31 on six days (2021) and 56 on 15 days (2023) are readings the state blames on wildfires, added over all monitors, so the words now say so; 'far away' was not in the text read. Design values 8.0 (highest) and 7.4 match; all are under 9, and 'The EPA has not yet made the final designations for this new standard.' BURNING: the page's hours are 'between three hours after sunrise and three hours before sunset'; 'middle of the day' was too loose. The page advises telling the fire department, and says burns in the Black Hills district need a permit. It has no complaint line."
+}

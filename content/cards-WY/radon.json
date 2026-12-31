@@ -1,0 +1,122 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. Wyoming's geological survey says homes with high radon have been found in all 23 counties. In a study from 1992, the share of home tests over 4 was very different from place to place: 10 percent in Natrona County, and 51 percent in Lincoln County.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Order a free test kit from the state, while they last, at health.wyo.gov/radon. No internet, or none left? Call the state's radon program: 307-777-6015. On the Wind River Reservation, ask if the kits are for you too: the page doesn't say.",
+      "cost": "free",
+      "source": "https://health.wyo.gov/consider-radon-testing-for-your-wyoming-home-3/"
+    },
+    {
+      "step": "Many Wyoming libraries lend a radon monitor, the state says. Laramie, Natrona, Campbell, Albany, Goshen, Lincoln and Park counties have one or more on the list. Use it to get an idea. For a decision about repairs, use a kit or a certified tester.",
+      "cost": "free",
+      "source": "https://health.wyo.gov/publichealth/cancer-and-chronic-disease-prevention-unit/cancer/radon/radonmonitorlibrarylendingprogram/"
+    },
+    {
+      "step": "No free kit left? Buy one at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed. Between 2 and 4, think about fixing it.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that send the radon outside. Ask them to check that gas, oil or wood heaters still vent outside. Get more than one price. Test again after. Opening windows isn't enough: radon is usually back about 12 hours after they close. Sealing cracks alone hasn't been shown to work well.",
+      "cost": "varies; EPA says about as much as other common home repairs",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check the contractor before you pay. Ask to see a certificate from NRPP or NRSB, the two national programs the state points to. The state's radon page links to both lists. For help, call 1-800-644-6999.",
+      "cost": "free",
+      "source": "https://health.wyo.gov/publichealth/cancer-and-chronic-disease-prevention-unit/cancer/radon/find-a-professional/"
+    },
+    {
+      "step": "Buying a home? We found no Wyoming form that makes a seller tell you about radon. Ask for a test result, or test before you buy. Renting? Test it yourself, and give the landlord the result in writing. We found no state rule that makes a landlord fix radon.",
+      "cost": "varies",
+      "source": "https://wyoleg.gov/statutes/compress/title01.pdf"
+    },
+    {
+      "step": "Don't smoke inside. Radon and smoking together are much worse than either one alone. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Wyoming radon program, Department of Health (307-777-6015)",
+      "why": "Free kits, and what your result means.",
+      "url": "https://health.wyo.gov/publichealth/cancer-and-chronic-disease-prevention-unit/cancer/radon/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "EPA Region 8, Wyoming's drinking water office (1-800-227-8917)",
+      "why": "If you live on the Wind River Reservation and don't know who to ask about radon. Ask for the radon program.",
+      "url": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. The 1992 numbers are old, and they come from homes that were tested, not from every home. The state's map of county averages is a picture without a date that we could read, so we don't quote it.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. All 23 counties: https://main.wsgs.wyo.gov/hazards/radon . 1992 study: https://pubs.usgs.gov/fs/FS-079-98/pdf/fs07998.pdf . One search result says Wyoming licenses radon contractors and two say it doesn't, so the card says neither."
+}

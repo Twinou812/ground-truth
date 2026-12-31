@@ -1,0 +1,112 @@
+{
+  "where_it_comes_from": "El plomo normalmente entra al agua por las tuberías, las llaves, la soldadura y las piezas de latón de la casa, no por el río ni el acuífero. Los sistemas de agua de California han reportado 0 tuberías de plomo entre la calle y la casa, de unos 10 millones de líneas. Todavía no saben de qué material son unas 695,000 (7 por ciento), y unas 12,500 son tuberías viejas de acero galvanizado que se deben cambiar. Ese conteo termina en el edificio. No dice nada de las tuberías, la soldadura ni las llaves de adentro, donde está la mayor parte del riesgo. El estado advierte que las llaves y piezas hechas antes de 2010 pueden tener más plomo, y la soldadura con plomo se permitió hasta 1986. Los pozos privados pueden recoger plomo de las piezas del pozo y de la plomería de la casa.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Meta (MCLG), no obligatoria. La EPA la fijó en cero porque el plomo puede dañar la salud aun en niveles bajos.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "Nivel de acción de la EPA (agua pública)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "En partes por mil millones (ppb). Es un nivel de acción, no un nivel seguro. Si más de 1 de cada 10 muestras de casas en un sistema de agua pasan de este nivel, el sistema tiene que actuar. Baja a 10 ppb el 1 de noviembre de 2027 según la regla Lead and Copper Rule Improvements (mejoras a la regla de plomo y cobre), a menos que un caso pendiente en la corte cambie eso. California prepara su propia versión de esa regla, prevista para la misma fecha.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de California",
+      "value": "0.2",
+      "unit": "ppb",
+      "note": "No es un límite legal. Es el nivel que los científicos del estado fijaron para proteger la salud. Un límite legal puede ser más alto.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Nivel de California para centros de cuidado infantil",
+      "value": "5.5",
+      "unit": "ppb",
+      "note": "Si pasa de este nivel, un centro con licencia debe dejar de usar esa llave y dar agua segura. Es más estricto que los 15 ppb que se usan para los sistemas de agua. Cubre centros en edificios de antes de 2010, no el cuidado infantil en la casa de alguien.",
+      "source": "https://ab2370assistance.owp.csus.edu/apis/teamResource/download-static-files/team_resources/Fact%20Sheet%20for%20Providers%202026_06_08/pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño del pozo es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use solo agua fría de la llave para tomar, cocinar y preparar fórmula de bebé. Hervir el agua no quita el plomo. Si el agua estuvo quieta por horas, deje correr la llave hasta que salga lo más fría posible. Limpie la rejilla (aireador) de la llave cada pocos meses.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "¿Está embarazada o prepara fórmula para un bebé? Dejar correr el agua puede no bastar. Hasta que una prueba muestre poco plomo en su llave, use un filtro certificado para reducir el plomo (NSF/ANSI 53). Cámbielo a tiempo y nunca le pase agua caliente. Si tiene pozo, use agua embotellada para la fórmula hasta analizar el nitrato. Un filtro para plomo quizá no lo quite.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Pregunte a su compañía de agua si analiza gratis el plomo en las llaves. En el East Bay (Oakland y alrededores), cualquier cliente de EBMUD, también los inquilinos, puede pedir una prueba gratis al año: 1-866-403-2683. En San Francisco cuesta $25 por llave, o nada si usted tiene WIC: 650-652-3100.",
+      "cost": "de gratis a $25",
+      "source": "https://www.ebmud.com/water/about-your-water/water-quality/lead-information/lead-sample-voucher-program"
+    },
+    {
+      "step": "En cualquier otro lugar, o si tiene pozo, use un laboratorio acreditado por el estado. La EPA dice que una prueba de plomo normalmente cuesta de $20 a $100. Si se encuentra plomo, use un filtro certificado y pregunte a un plomero qué piezas debe cambiar. El estado dice que las llaves y piezas hechas antes de 2010 pueden tener más plomo.",
+      "cost": "unos $20-$100",
+      "source": "https://www.waterboards.ca.gov/lead-copper-rule/docs/faq-lsli.pdf"
+    },
+    {
+      "step": "Pida al médico de su hijo una prueba de plomo en la sangre. Desde el 6 de julio de 2026, los niños con Medi-Cal, WIC o programas parecidos deben tenerla a los 12 y 24 meses, y hasta los 6 años si faltó alguna. Con otros niños, el médico debe preguntar por casas viejas o remodeladas, y hacer la prueba si usted dice que sí o no sabe.",
+      "cost": "varía",
+      "source": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "step": "¿Su hijo va a un centro de cuidado infantil con licencia en un edificio de antes de 2010? El centro debe analizar sus llaves de agua para tomar cada cinco años y decir los resultados a los padres. Si pasa de 5.5 ppb, debe cerrar esa llave de inmediato y dar agua segura. Pida ver el resultado más nuevo.",
+      "cost": "gratis",
+      "source": "https://codes.findlaw.com/ca/health-and-safety-code/hsc-sect-1597-16/"
+    },
+    {
+      "step": "Pregunte en la escuela de su hijo cuándo analizó sus llaves por última vez. La gran ronda estatal de pruebas en escuelas terminó en julio de 2019, así que esos resultados son viejos. No encontramos hoy ninguna regla de California que obligue a las escuelas a repetir las pruebas cada cierto tiempo, pero el estado las anima a hacerlo, y pueden pedir ayuda a su compañía de agua. Una nueva regla federal empezaría las pruebas en escuelas en noviembre de 2027.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/leadsamplinginschools.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "Pregunte de qué material es su propia línea de servicio y si ofrece una prueba de plomo. El número está en su factura. El enlace es el conteo estatal de tuberías de la calle.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/lead-copper-rule/service-line-data.html"
+    },
+    {
+      "name": "Servicio al cliente de EBMUD (1-866-403-2683)",
+      "why": "Vale gratis cada año para una prueba de plomo, para sus clientes en el East Bay, inquilinos y dueños.",
+      "url": "https://www.ebmud.com/water/about-your-water/water-quality/lead-information/lead-sample-voucher-program"
+    },
+    {
+      "name": "San Francisco Public Utilities Commission (comisión de servicios públicos de San Francisco), división de calidad del agua (650-652-3100)",
+      "why": "Pruebas de plomo para llaves en San Francisco: $25 por llave, gratis para personas con WIC.",
+      "url": "https://www.sfpuc.gov/lead"
+    },
+    {
+      "name": "Los Angeles Department of Water and Power (agua y electricidad de Los Ángeles), línea de calidad del agua (213-367-3182)",
+      "why": "Preguntas sobre la calidad del agua en la ciudad de Los Ángeles. No ofrece pruebas de plomo gratis. Dice que los laboratorios privados cobran unos $50.",
+      "url": "https://www.ladwp.com/who-we-are/water-system/water-quality/water-quality-faqs"
+    },
+    {
+      "name": "Departamento de Salud Pública de California (CDPH), prevención del envenenamiento por plomo en la niñez (510-620-5600)",
+      "why": "Preguntas sobre el plomo y las pruebas de sangre de los niños.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "name": "Mapa de laboratorios acreditados por el estado",
+      "why": "Encuentre un laboratorio cerca de usted. Pida la prueba de plomo en agua de la llave, el precio y cómo tomar la muestra.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "El plomo casi siempre viene de las tuberías de un edificio, así que el reporte de un sistema de agua o un mapa de su zona no le puede decir lo que sale de su propia llave. Solo una prueba del agua de su llave puede. Una sola prueba también puede no detectar el plomo que aparece y desaparece. '0 tuberías de plomo' es lo que los sistemas de agua le dijeron al estado, y 287 de 4,309 sistemas no habían reportado cuando se contó. No quiere decir que no hay plomo en su agua. Si esta app muestra una infracción de plomo para su sistema, lea de qué tipo es. En California, la mayoría son por una lista de tuberías atrasada o sin terminar, no por una prueba del agua. La regla de cuidado infantil deja fuera a los centros en edificios más nuevos y a todo el cuidado infantil en la casa de alguien. En la primera ronda del estado, cerca de 1 de cada 4 centros tenía una llave por encima del nivel que se usaba entonces (5 ppb), informó el medio KQED en 2023.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/lead.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

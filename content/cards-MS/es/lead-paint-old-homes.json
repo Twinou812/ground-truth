@@ -1,0 +1,83 @@
+{
+  "where_it_comes_from": "Las casas construidas antes de 1978 probablemente tienen algo de pintura con plomo, muchas veces debajo de capas más nuevas. El polvo se junta en las repisas de las ventanas, los pisos, los porches y las escaleras, y lijar o raspar pintura vieja durante reparaciones lo esparce. En Misisipi, el departamento de salud del estado contó 845 casos de niños menores de 6 años con un nivel confirmado de plomo en la sangre de 5 µg/dL o más, de 2017 a 2021. Un niño con un nivel alto en dos años cuenta dos veces. Eso fue más o menos 1 caso por cada 200 niños que se hicieron la prueba. Los CDC ahora marcan a los niños desde 3.5, así que hoy las mismas pruebas marcarían a más niños. En esos años las pruebas bajaron a la mitad, así que probablemente no se detectó a algunos niños con plomo.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde el nacimiento o la infancia en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la mejor manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos. Los CDC dicen que una prueba de plomo en la sangre es la mejor manera de saberlo.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "honest_limits": "Solo podemos adivinar a partir del año en que se construyeron las casas de su zona. Eso no le dice si su casa tiene pintura con plomo ni si se está pelando. Solo una inspección de la pintura o una evaluación de riesgos puede decirlo sobre su casa, y solo una prueba de sangre puede decirlo sobre su hijo. El plomo también viene de la tierra, de tuberías viejas de agua, de algunas especias importadas, de trastes de barro y de algunos remedios, que esta tarjeta no cubre. Los números de Misisipi que damos aquí son de 2017 a 2021. Solo cuentan a los niños que se hicieron la prueba, y el informe del estado que leímos no da los números por condado.",
+  "what_you_can_do": [
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Pregunte al médico de su hijo sobre una prueba de plomo en la sangre. A los niños con Medicaid de Misisipi se les debe hacer la prueba a los 12 meses y otra vez a los 24 meses. A un niño de 24 meses a 6 años al que nunca le hicieron la prueba también se le debe hacer. Si tiene otro seguro o no tiene seguro, pregunte cuánto cuesta, o llame al programa de plomo del estado al 601-576-7447 para arreglar una prueba.",
+      "cost": "gratis con Medicaid",
+      "source": "https://medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment/lead-screening"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa construida antes de 1978? Le deben dar un formulario de divulgación sobre el plomo, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato de renta. Los compradores tienen 10 días para hacer revisar la casa.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo. El departamento ambiental de Misisipi (MDEQ) certifica a los inspectores de plomo y a las empresas de renovación. Busque una en la lista en línea de MDEQ antes de contratar. Mantenga a los niños y a las mujeres embarazadas lejos hasta que termine la limpieza.",
+      "cost": "gratis buscar; el costo del trabajo varía",
+      "source": "https://opcgis.deq.state.ms.us/ensearchonline/mississippi-lead-based-paint-certifications.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Department of Health (departamento de salud del estado): prevención del envenenamiento por plomo y casas sanas (601-576-7447)",
+      "why": "Arregle una prueba de plomo y pida ayuda después de un resultado alto. Los documentos del programa dicen que visita la casa para buscar plomo cuando el nivel confirmado de un niño es de 15 µg/dL o más. Si es menor, da consejos por teléfono y por correo, así que pídalos.",
+      "url": "https://msdh.ms.gov/leadfree"
+    },
+    {
+      "name": "Mississippi Department of Environmental Quality (MDEQ, el departamento ambiental del estado): programa de pintura con plomo (601-961-5171)",
+      "why": "Certifica a los inspectores de plomo y a las empresas de renovación. Su guía de 2018 dice que solo se libran de esto los dueños que trabajan en la casa donde viven, y no si un niño de ahí tiene un nivel alto de plomo. Así que si usted renta y ve que los trabajadores del dueño lijan o raspan pintura vieja, llame y pregunte.",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2018/02/Lead-Program-Common-Questions-2.6.18.pdf"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-LEAD)",
+      "why": "Preguntas sobre el plomo, y si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://www.epa.gov/lead/forms/nlic"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Mississippi English overlay (cards-MS/lead-paint-old-homes.json); see its reviewer_notes for sources. AI translation, not yet read by a native speaker."
+}

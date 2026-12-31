@@ -1,0 +1,139 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (mercury, PFOS and PCBs)",
+  "category": "water",
+  "what_it_is": "Some fish in Alabama waters hold chemicals you can't see, smell or taste. The main ones are mercury (a metal that builds up in the meat), PCBs (old factory chemicals that build up in fat) and PFOS (one of the PFAS, or 'forever chemicals'). The state health department puts out a free booklet each year that says which fish to limit, and where.",
+  "where_it_comes_from": "Mercury is the most common reason for fish advice in Alabama, mostly for largemouth bass. Big, old fish that eat other fish usually hold the most. In 2025 the state tested 386 fish from 34 places in the Mobile and Tombigbee river basins and on the coast. Most of those places already had mercury advice. Alabama gives advice when mercury is above 0.33 parts per million. The highest fish that year was a largemouth bass from the Magnolia River in Baldwin County, at 2.551. That is one fish, not an average. In Baldwin County, the 2026 booklet says to eat no largemouth bass from parts of the Bon Secour, Fish, Magnolia and Styx rivers, or from Lake Shelby. PCBs were made in Anniston from 1929 to 1971, and they last for decades. The 2026 PCB advice covers Choccolocco Creek and parts of the Coosa River, Logan Martin Lake and Lay Lake. The PFOS advice covers a few places by Wheeler Reservoir, on the Tennessee River.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury",
+        "https://www.epa.gov/mercury/health-effects-exposures-mercury"
+      ]
+    },
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found the link in school-age children, but the studies were very different from each other. The federal health agency ATSDR also says babies of mothers who ate fish with PCBs did worse on some tests of movement and memory.",
+      "sources": [
+        "PMID:38615789",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=140&toxid=26"
+      ]
+    },
+    {
+      "statement": "Experts list PCBs as a cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "The World Health Organization's cancer agency calls PCBs a known cause. The U.S. health department says they can reasonably be expected to be one. This is about PCBs in general. We found no study that counts cancers from eating Alabama fish.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=140&toxid=26"
+      ]
+    },
+    {
+      "statement": "Eating fish that is low in mercury likely helps a child's brain grow. So the goal is to pick better fish, not to give up fish.",
+      "certainty": "moderate",
+      "who_studied": "EPA and FDA's joint advice on eating fish.",
+      "sources": [
+        "https://www.epa.gov/node/66731"
+      ]
+    },
+    {
+      "statement": "We don't know how much harm PFOS in fish does to people.",
+      "certainty": "unknown",
+      "who_studied": "The state's 2026 booklet says how PFOS harms people is 'not well understood.' Minnesota's health department says that cutting off the fat or cooking doesn't lower PFOS or mercury. For what studies say about PFAS in general, see the PFAS card.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf",
+        "https://health.state.mn.us/communities/environment/fish/faq.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before and after birth, children under 14, and anyone who is pregnant, nursing or planning a baby. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "One meal of fish, as the state counts it",
+      "value": "8",
+      "unit": "ounces, raw",
+      "note": "Half a pound for an adult. Give young children smaller portions.",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "label": "Mercury level at which Alabama gives fish advice",
+      "value": "0.33",
+      "unit": "ppm",
+      "note": "Parts per million in the fish itself. This is advice, not a law about what you may eat.",
+      "source": "https://adem.alabama.gov/sites/default/files/2026-07/ADEMFishTissueMonitoringProgram2025AnnualReport.pdf"
+    },
+    {
+      "label": "Low-mercury fish for children under 14, or if you're pregnant, nursing or planning a baby",
+      "value": "12",
+      "unit": "ounces a week",
+      "note": "The most the state advises, about 2 meals of different kinds. Less for small children.",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Look up your water before you eat the catch. The state's 2026 booklet splits Alabama into six areas and lists each water from A to Z. Find the water, the spot, then your kind of fish. 'Do Not Eat Any' means none. '1 meal/month' means 8 ounces, once that month. Can't open it? Call 1-800-338-8374 or 334-206-5973.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Pregnant, nursing, planning a baby, or feeding a child under 14? The state says no king mackerel, shark, swordfish or tilefish, and at most 6 ounces a week of white (albacore) tuna. Up to 12 ounces a week of other low-mercury fish is fine, less for small children. Follow the advice for your water too. For everyone: no king mackerel over 39 inches.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Places where no one should eat any kind of fish, for PCBs or PFOS (2026): Choccolocco Creek, from south of Oxford to Logan Martin Lake, and Baker's Creek where it meets Wheeler Reservoir, in Morgan County. From Logan Martin Lake, eat no striped bass. Some other fish there and nearby are limited to 1 meal a month, so check the list.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Places where no one should eat any kind of fish, for mercury (2026). Mobile County: Chickasaw Creek, Cold Creek Swamp and the Mobile River at Cold Creek. Baldwin: parts of the Blackwater and Perdido rivers, Cowpen Creek and Polecat Creek. Escambia: parts of the Blackwater and Sepulga rivers, Big Escambia, Little Escambia and Murder creeks. The booklet shows which part. More in the next step.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Eat no fish of any kind, for mercury, from parts of these waters too: Yellow River (Covington), Pea River south of Elba (Coffee), Persimmon Creek (Butler), Binion Creek (Tuscaloosa), Bear Creek Reservoir (Franklin) and Lewis Smith Lake at Clear Creek (Winston). Largemouth bass has limits in many more waters, often 'none,' from the Tennessee River to the coast. Check the booklet first.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Clean it well. Cut off the head, guts, skin and all the fat. Broil, bake, poach or boil it so the fat drips away. Don't fry it, and don't use the cooking liquid. That lowers PCBs, but doesn't take them all out. It doesn't lower mercury or PFOS. For those, all you can do is follow the limits.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Fish is good food, so pick better ones instead of giving it up. Choose smaller, younger fish. Eat different kinds from different waters, and spread your fish meals out. Taking home oysters or clams? Call 251-432-7618 first to hear if the beds are closed for germs.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Department of Public Health (ADPH), fish advice (1-800-338-8374 or 334-206-5973)",
+      "why": "Which fish are fine to eat, where, and how often.",
+      "url": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "name": "State map of fish advice (ADEM)",
+      "why": "Find your lake or river on a map. If it doesn't open, use the booklet.",
+      "url": "https://aldem.maps.arcgis.com/apps/MapSeries/index.html?appid=a363906f419b423b857bb8a4a04750dd"
+    },
+    {
+      "name": "Alabama State Warning Point, day and night (800-843-0699)",
+      "why": "Report a lot of dead fish. Don't eat them.",
+      "url": "https://adem.alabama.gov/emergency-response"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from waters on the list.",
+      "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in one stretch of water. It can't tell you what is in the fish in your hand. If your water or fish isn't on the list, that only means the state has given no advice for it. It doesn't mean the fish were checked. Mercury and PFOS stay in the meat however you clean or cook it. This card names only some waters, and the booklet changes every summer. It is about eating fish, not about tap water or swimming.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || FISH, new card, shape of New York's. BOOKLET: https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf , 'Released June 2026', read four times by tool. COMPARE EVERY MEAL LIMIT WITH THE BOOKLET ONCE BEFORE LAUNCH. PFOS AND PCB ROWS as read: Baker's Creek embayment, Morgan: all species none (PFOS). Fox Creek embayment, Lawrence: largemouth bass 1 a month (mercury, PFOS). Wheeler Reservoir, miles 296 and 296 to 303: largemouth bass 1 a month (PFOS). Choccolocco Creek: all species none (PCBs), three rows. Striped bass none: Coosa River between Riverside and Logan Martin Dam, and Logan Martin Reservoir (three rows). 1 a month (PCBs): striped bass from Logan Martin Dam down through Lay; largemouth bass in Lay's lower forebay; blue catfish, channel catfish and spotted bass in Logan Martin near Riverside; blue catfish near Ragland. BASS IN BALDWIN: booklet read and https://www.fox10tv.com/2026/06/23/adph-issues-2026-fish-consumption-guidelines-following-mercury-testing/ agree. MERCURY 'none' LIST is long; one tool read also shows waters marked 'all species' for mercury in the south (for example Chickasaw Creek, Cold Creek Swamp, Blackwater, Perdido and Yellow rivers). NOT PRINTED because the tool's grouping wasn't clear. HUMAN CHECK: add them to step 3 if the booklet says so. COOKING: booklet: 'Cleaning and cooking a fish to remove fat will lower the amount of PCBs, chlordane or other pesticides'; 'Don't panfry or deep fry'; nothing on mercury or PFOS. Mercury not lowered: Wisconsin DNR, 'trimming, skinning and cooking do not reduce mercury levels in fish' and 'reduce (not eliminate)' PCBs (https://dnr.wisconsin.gov/topic/Fishing/consumption/questions ). The brief asked us to say cooking doesn't cut PFAS; no page read says so, so the card says not to count on it. GROUP: the booklet says babies, children under 14, and women who are nursing, pregnant or plan to be. PCBS MADE 1929 TO 1971: PMC4617226, see studies-AL.json. MERCURY TESTS: ADEM 2025 report. HEALTH: mercury and 'low-mercury fish helps' from the checked New York and Nevada cards; PCB review PMID 38615789 from New York's; cancer listing: ATSDR ToxFAQs, read December 28. 'Eat different kinds from different waters' is ours. Tribal waters: nothing read. Catch rules (license, size) aren't here. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: PFOS AND MERCURY SETTLED: Minnesota: 'There is no method of cooking or cleaning fish that will reduce the amount of mercury in a meal'; 'As with mercury, removing the fat when cleaning or cooking does not reduce the amount of PFOS'. SOUTH SETTLED: three reads of the booklet show 18 rows 'All species, Do Not Eat Any' for mercury; steps 4 and 5 now name them all (17 waters). A PERSON MUST STILL COMPARE THEM WITH THE BOOKLET. King mackerel over 39 inches: none for anyone."
+}

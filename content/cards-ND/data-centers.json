@@ -1,0 +1,75 @@
+{
+ "where_it_comes_from": "Our map file shows 13 data center buildings in North Dakota (Ground Truth counted them on December 30, 2026). It comes from OpenStreetMap, which volunteers build, so it can miss some. We didn't look for a state rule written just for data centers, or for plans to build one. Plans change fast, so ask your city or county what has been proposed.",
+ "health": [
+  {
+   "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+   "certainty": "unknown",
+   "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of data centers in North Dakota.",
+   "sources": [
+    "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+   ]
+  },
+  {
+   "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+   "certainty": "unknown",
+   "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+   "sources": [
+    "PMID:29470452"
+   ]
+  },
+  {
+   "statement": "We don't know how much water data centers use in North Dakota, or the effect on any one town's supply, because we have no statewide number.",
+   "certainty": "unknown",
+   "who_studied": "We found no study of data centers and water in North Dakota. A data center that buys city water uses the town's supply, so ask the water company.",
+   "sources": [
+    "https://www.openstreetmap.org/copyright"
+   ]
+  },
+  {
+   "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+   "certainty": "contested",
+   "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in North Dakota.",
+   "sources": [
+    "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+   ]
+  }
+ ],
+ "limits": [],
+ "what_you_can_do": [
+  {
+   "step": "Go to your city council's or county board's meetings. Ask if anyone has proposed a data center, if there are rules for them, how to get the meeting notices, and when people can speak.",
+   "cost": "free",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "Ask the developer and your town, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+   "cost": "free",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "Ask to see the plans and permits for a project. Ask your town in writing, say what you want and keep a copy. If you are turned down, ask for the reason in writing and how to appeal.",
+   "cost": "free to ask; copies may cost",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "Worried about water? Ask the water company if the project will use its water, and how much on a hot day. If your well drops, write down the date, take a photo and ask the state's well office what to do: 701-328-5210.",
+   "cost": "free",
+   "source": "https://deq.nd.gov/publications/WQ/1_GW/PrivateWells/PrivateWellSampling.pdf"
+  },
+  {
+   "step": "Power costs worry you? Ask your electric company, in writing, how a new large customer would change your bill. For smoke, noise or dust, start with your city or county office.",
+   "cost": "free",
+   "source": "https://www.usa.gov/local-governments"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your town office",
+   "why": "Zoning, meetings and what is planned near you.",
+   "url": "https://www.usa.gov/local-governments"
+  }
+ ],
+ "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. AI runs in data centers, so the maker of the AI that wrote this has a stake in the topic. We didn't check if it uses one in North Dakota. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "North Dakota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE or MN card. The Spanish is an AI translation and no Spanish speaker has read it. 13 buildings: facilities.json."
+}

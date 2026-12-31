@@ -1,0 +1,894 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      832,
+      838
+    ]
+  ],
+  "water_lookup": "https://dww.deq.idaho.gov/IDPDWW/",
+  "water_office": {
+    "phone": "2083730140",
+    "en": "the state's drinking water program",
+    "es": "al programa estatal de agua potable"
+  },
+  "links": {
+    "boil": "https://www.deq.idaho.gov/water-quality/drinking-water/drinking-water-faqs/",
+    "radon": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/what-radon",
+    "pfas": "https://www.deq.idaho.gov/water-quality/drinking-water/pfas-and-idaho-drinking-water/"
+  },
+  "fish_list": {
+    "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+    "read": "2026-12-29"
+  },
+  "must_have": {
+    "tribal": [
+      "101600001",
+      "101600002",
+      "101600003",
+      "101600010",
+      "101611104",
+      "101611105",
+      "101612108",
+      "101612109",
+      "101612110"
+    ],
+    "files": [
+      "local-facts.json",
+      "local-sites.json",
+      "lands.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. In Idaho, EPA worked out most of its water maps by computer, and many small systems aren't on them at all. So a system listed here may not be yours, and yours may be missing. No bill and no system? You may be on a well.",
+      "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. En Idaho, la EPA hizo casi todos sus mapas del agua por computadora, y muchos sistemas pequeños no están en ellos. Así que un sistema de esta lista quizás no sea el suyo, y el suyo puede faltar. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Search the state's list of water systems",
+        "es": "Buscar en la lista de sistemas de agua del estado (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83805"
+      ],
+      "heading": {
+        "en": "Water advice for Mission Creek Water Association, in Boundary County",
+        "es": "Consejo sobre el agua para Mission Creek Water Association, en el condado de Boundary"
+      },
+      "en": "Is your water from Mission Creek Water Association? The state's records show uranium in its two wells at about 39 parts per billion (ppb) on November 2, 2026. The limit is 30. Homes there have a filter at one tap. All 22 samples from those taps in early December 2026 were clean. So drink, cook and mix baby formula only with water from the tap that has the uranium filter. No filter, or it's overdue for a change? Use bottled water, and tell the association. Boiling makes uranium stronger.",
+      "es": "¿Su agua viene de Mission Creek Water Association? Los registros del estado muestran uranio en sus dos pozos, unas 39 partes por mil millones (ppb) el 2 de noviembre de 2026. El límite es 30. Las casas de ahí tienen un filtro en una llave. Las 22 muestras de esas llaves, de principios de diciembre de 2026, salieron limpias. Tome, cocine y prepare la fórmula del bebé solo con agua de la llave que tiene el filtro para uranio. ¿No tiene filtro, o ya le toca cambio? Use agua embotellada y avise a la asociación. Hervir el agua hace más fuerte el uranio.",
+      "action": {
+        "en": "If your water is from Mission Creek Water Association: drink, cook and mix baby formula only with water from the tap that has the uranium filter. No filter? Use bottled water, and ask the association for one. The wells were over the uranium limit in November 2026. Boiling makes it stronger.",
+        "es": "Si su agua viene de Mission Creek Water Association: tome, cocine y prepare la fórmula del bebé solo con agua de la llave que tiene el filtro para uranio. ¿No tiene filtro? Use agua embotellada y pida uno a la asociación. Los pozos pasaban el límite de uranio en noviembre de 2026. Hervir el agua lo hace más fuerte.",
+        "priority": -1,
+        "systems": [
+          "ID1110019"
+        ]
+      },
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1110019"
+      ],
+      "en": "What to do about uranium is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer con el uranio en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83686"
+      ],
+      "heading": {
+        "en": "Water advice for Indian Village, in Canyon County",
+        "es": "Consejo sobre el agua para Indian Village, en el condado de Canyon"
+      },
+      "en": "Is your water from Indian Village? The state's records show arsenic at 11.9 parts per billion (ppb) in its main well on December 16, 2026. The limit is 10. Its backup well had 8.5. Ask the people who run it for the newest test, and if there is a filter. Until you see it stay under 10, bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de Indian Village? Los registros del estado muestran arsénico, 11.9 partes por mil millones (ppb), en su pozo principal el 16 de diciembre de 2026. El límite es 10. El pozo de respaldo tuvo 8.5. Pida la prueba más nueva a quienes lo manejan, y pregunte si hay un filtro. Hasta ver que se queda por debajo de 10, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Indian Village: use bottled water to drink, cook and mix baby formula until you see a new test with arsenic under 10 parts per billion. Don't boil it: that makes arsenic stronger. Ask the people who run it, or call the state: 208-373-0140.",
+        "es": "Si su agua viene de Indian Village: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva con menos de 10 partes por mil millones de arsénico. No la hierva: eso hace más fuerte el arsénico. Pregunte a quienes lo manejan, o llame al estado: 208-373-0140.",
+        "priority": -1,
+        "systems": [
+          "ID3140193"
+        ]
+      },
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID3140193"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83633"
+      ],
+      "heading": {
+        "en": "Water advice for King Hill Domestic Water and Sewer, in Elmore County",
+        "es": "Consejo sobre el agua para King Hill Domestic Water and Sewer, en el condado de Elmore"
+      },
+      "en": "Is your water from King Hill Domestic Water and Sewer? The state's records show arsenic at 14.2 parts per billion (ppb) on June 1, 2026, and 8.2 on July 13, 2026, the newest test we found. The limit is 10, as a yearly average, and the year was still over it. Ask the people who run it for the newest test, and if there is a filter. Until you see it stay under 10, bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de King Hill Domestic Water and Sewer? Los registros del estado muestran arsénico, 14.2 partes por mil millones (ppb), el 1 de junio de 2026, y 8.2 el 13 de julio de 2026, la prueba más nueva que encontramos. El límite es 10, como promedio del año, y el año todavía lo pasaba. Pida la prueba más nueva a quienes lo manejan, y pregunte si hay un filtro. Hasta ver que se queda por debajo de 10, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from King Hill Domestic Water and Sewer: use bottled water to drink, cook and mix baby formula until you see a new test with arsenic under 10 parts per billion. Don't boil it: that makes arsenic stronger. Ask the people who run it, or call the state: 208-373-0140.",
+        "es": "Si su agua viene de King Hill Domestic Water and Sewer: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva con menos de 10 partes por mil millones de arsénico. No la hierva: eso hace más fuerte el arsénico. Pregunte a quienes lo manejan, o llame al estado: 208-373-0140.",
+        "priority": -1,
+        "systems": [
+          "ID4200026"
+        ]
+      },
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID4200026"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "counties": [
+        "Kootenai"
+      ],
+      "about": [
+        "ID1280322"
+      ],
+      "heading": {
+        "en": "Water advice for Fernan Estates, in Kootenai County",
+        "es": "Consejo sobre el agua para Fernan Estates, en el condado de Kootenai"
+      },
+      "en": "Is your water from Fernan Estates? The state's records show arsenic at 22.6 parts per billion (ppb) in one well on December 15, 2026. The limit is 10. The other well had 1.8, and the mix of the two had 8.6 in January 2026. We found no newer test of the mix. Ask the people who run it for the newest test, and if there is a filter. Until you see it stay under 10, bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de Fernan Estates? Los registros del estado muestran arsénico, 22.6 partes por mil millones (ppb), en un pozo el 15 de diciembre de 2026. El límite es 10. El otro pozo tuvo 1.8, y la mezcla de los dos tuvo 8.6 en enero de 2026. No encontramos una prueba más nueva de la mezcla. Pida la prueba más nueva a quienes lo manejan, y pregunte si hay un filtro. Hasta ver que se queda por debajo de 10, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1280322"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "counties": [
+        "Elmore"
+      ],
+      "about": [
+        "ID4200023"
+      ],
+      "heading": {
+        "en": "Water advice for Hammett Haven Apartments, in Elmore County",
+        "es": "Consejo sobre el agua para Hammett Haven Apartments, en el condado de Elmore"
+      },
+      "en": "Is your water from Hammett Haven Apartments? The state's records show arsenic at 16.5 parts per billion (ppb) on October 20, 2026. The limit is 10. Ask the people who run it for the newest test, and if there is a filter. Until you see it stay under 10, bottled water is the careful choice to drink, cook and mix baby formula. Don't boil it: that makes arsenic stronger. The risk builds over years.",
+      "es": "¿Su agua viene de Hammett Haven Apartments? Los registros del estado muestran arsénico, 16.5 partes por mil millones (ppb), el 20 de octubre de 2026. El límite es 10. Pida la prueba más nueva a quienes lo manejan, y pregunte si hay un filtro. Hasta ver que se queda por debajo de 10, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. No la hierva: eso hace más fuerte el arsénico. El riesgo crece con los años.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID4200023"
+      ],
+      "en": "What to do about arsenic is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer con el arsénico en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83860"
+      ],
+      "heading": {
+        "en": "Water advice for Cedar Springs Community Water, in Bonner County",
+        "es": "Consejo sobre el agua para Cedar Springs Community Water, en el condado de Bonner"
+      },
+      "en": "Is your water from Cedar Springs Community Water? The state's records show E. coli, a sign of human or animal waste, in June 2026, and other germs again in September and October 2026. The test on December 14, 2026 was clean. The records also show repairs and checks not finished. They don't show if a boil notice still stands. Ask the people who run it. Until you hear that none does, take the water for drinking, cooking, brushing teeth and formula and boil it hard for 1 minute first.",
+      "es": "¿Su agua viene de Cedar Springs Community Water? Los registros del estado muestran E. coli, señal de desechos humanos o de animales, en junio de 2026, y otros gérmenes otra vez en septiembre y octubre de 2026. La prueba del 14 de diciembre de 2026 salió limpia. Los registros también muestran arreglos y revisiones sin terminar. No muestran si sigue un aviso de hervir. Pregunte a quienes lo manejan. Hasta que le digan que no hay ninguno, hierva el agua a borbotones por 1 minuto antes de tomar, cocinar, cepillarse los dientes o preparar fórmula.",
+      "action": {
+        "en": "If your water is from Cedar Springs Community Water: ask if a boil water notice still stands. Germs were found several times in 2026, and the newest test was clean. Until you hear that none does, boil the water hard for 1 minute first. Can't reach them? Call the state: 208-373-0140.",
+        "es": "Si su agua viene de Cedar Springs Community Water: pregunte si sigue un aviso de hervir el agua. En 2026 se encontraron gérmenes varias veces, y la prueba más nueva salió limpia. Hasta que le digan que no hay ninguno, hierva antes el agua a borbotones por 1 minuto. ¿No contestan? Llame al estado: 208-373-0140.",
+        "priority": -1,
+        "systems": [
+          "ID1090101"
+        ]
+      },
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1090101"
+      ],
+      "en": "What to do about germs is in the box above. EPA's file still shows problems open here, on germ checks and on lead and copper paperwork. Ask what is left to do.",
+      "es": "Lea qué hacer con los gérmenes en el recuadro de arriba. El archivo de la EPA todavía muestra problemas abiertos aquí, sobre revisiones de gérmenes y trámites de plomo y cobre. Pregunte qué falta por hacer.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "83702",
+        "83703",
+        "83704",
+        "83713",
+        "83714"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Garden City customers, in Ada County",
+        "es": "Consejo para clientes del agua de Garden City, en el condado de Ada"
+      },
+      "en": "Is your water from Garden City? In EPA's tests, PFOS, a forever chemical, was 28.2 parts per trillion (ppt) at Well 4 in April 2024 and 22.8 in October 2024. The federal limit is 4, but it doesn't apply yet. No PFOS was found at the city's other seven wells. Ask the city if Well 4 is in use, if it has a filter, and for the newest test: 208-472-2949. Until you know, bottled water or a filter certified to reduce PFAS is the careful choice for baby formula, and if you are pregnant or nursing. Boiling doesn't help.",
+      "es": "¿Su agua viene de Garden City? En pruebas de la EPA, el PFOS, un químico eterno, estaba en 28.2 partes por billón (ppt) en el pozo 4 en abril de 2024 y en 22.8 en octubre de 2024. El límite federal es 4, pero todavía no se aplica. No se encontró PFOS en los otros siete pozos. Pregunte a la ciudad si usa el pozo 4, si tiene filtro, y pida la prueba más nueva: 208-472-2949. Hasta saberlo, el agua embotellada o un filtro certificado para reducir PFAS es lo más prudente para la fórmula, y si está embarazada o amamanta. Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Garden City: ask if Well 4 is in use, and for the newest PFAS (forever chemicals) test: 208-472-2949. Until you know, use bottled water, or a filter certified to reduce PFAS, for baby formula, and if you are pregnant or nursing. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Garden City: pregunte si se usa el pozo 4, y pida la prueba más nueva de los PFAS (químicos eternos): 208-472-2949. Hasta saberlo, use agua embotellada, o un filtro certificado para reducir PFAS, para la fórmula del bebé, y si está embarazada o amamanta. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "ID4010066"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID4010066"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here are from 2024. They don't show if a filter was added, or a well shut, since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí son de 2024. No muestran si después se puso un filtro o se cerró un pozo.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID4010022",
+        "ID4010097"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "en": "Ask for the newest PFAS (forever chemicals) test, and if your area gets water from the well that had it. In EPA's tests, one or more samples here were over the federal limit of 4 parts per trillion. That limit is a yearly average and doesn't apply yet, so one test isn't a violation.",
+      "es": "Pida la prueba más nueva de los PFAS (químicos eternos), y pregunte si a su zona llega agua del pozo que los tuvo. En las pruebas de la EPA, una o más muestras de aquí pasaron el límite federal de 4 partes por billón. Ese límite es un promedio del año y todavía no se aplica, así que una prueba no es una infracción.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID6030058"
+      ],
+      "advice": true,
+      "en": "The state's records show nitrate at 11.6 parts per million here on March 31, 2026, over the limit of 10. Two newer tests were under it: 7.4 in July and 6.2 on October 7, 2026. Nitrate can go up again, above all in spring. Mixing formula for a baby? Ask the people who run it for the newest test first. Never boil water to fix nitrate: it gets stronger.",
+      "es": "Los registros del estado muestran nitrato aquí, 11.6 partes por millón, el 31 de marzo de 2026, por encima del límite de 10. Dos pruebas más nuevas salieron por debajo: 7.4 en julio y 6.2 el 7 de octubre de 2026. El nitrato puede volver a subir, sobre todo en primavera. ¿Prepara fórmula para un bebé? Pida antes la prueba más nueva a quienes lo manejan. Nunca hierva el agua para quitar el nitrato: lo hace más fuerte.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID7330014"
+      ],
+      "en": "This system has a new well. The state's records show nitrate there at 2.4 parts per million in January 2026, well under the limit of 10. The violations listed here are from its old wells, which were over the limit through 2024. Mixing formula for a baby? Ask if the old wells are still used.",
+      "es": "Este sistema tiene un pozo nuevo. Los registros del estado muestran ahí 2.4 partes por millón de nitrato en enero de 2026, muy por debajo del límite de 10. Las infracciones de esta lista son de sus pozos viejos, que pasaron el límite hasta 2024. ¿Prepara fórmula para un bebé? Pregunte si todavía se usan los pozos viejos.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID4010139"
+      ],
+      "en": "The state's records show arsenic going up and down here in 2026: 15.2 parts per billion in February, 11.2 in April, 5.4 in July and 8.7 in October. The limit is 10, as a yearly average. Ground Truth worked out that these four average about 10. Ask the people who run it for the newest test and what they plan to do.",
+      "es": "Los registros del estado muestran que aquí el arsénico subió y bajó en 2026: 15.2 partes por mil millones en febrero, 11.2 en abril, 5.4 en julio y 8.7 en octubre. El límite es 10, como promedio del año. Ground Truth calculó que las cuatro dan un promedio de cerca de 10. Pida la prueba más nueva a quienes lo manejan, y pregunte qué piensan hacer.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID3140067"
+      ],
+      "en": "The state's records show gross alpha, a count of natural radiation in the water, at 25.2 in February 2026, 10.8 in May and 6 in August. The limit is 15 picocuries per liter, as a yearly average. Uranium was 24 parts per billion on November 5, near its limit of 30. Radium was 1.07 picocuries on August 19, under its limit of 5. Ask the people who run it for the newest tests.",
+      "es": "Los registros del estado muestran alfa total, una medida de la radiación natural del agua, en 25.2 en febrero de 2026, 10.8 en mayo y 6 en agosto. El límite es 15 picocurios por litro, como promedio del año. El uranio estaba en 24 partes por mil millones el 5 de noviembre, cerca de su límite de 30. El radio estaba en 1.07 picocurios el 19 de agosto, bajo su límite de 5. Pida las pruebas más nuevas a quienes lo manejan.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      },
+      "newer_under": [
+        "alpha"
+      ]
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID6210014"
+      ],
+      "advice": true,
+      "en": "The state's records show E. coli, a sign of human or animal waste, in June 2026 and one more germ test that failed on July 22, 2026. The test on December 1, 2026 was clean. The records don't show if people were told to boil water, or when that ended. If you never heard that a notice ended, call the city: 208-852-1817.",
+      "es": "Los registros del estado muestran E. coli, señal de desechos humanos o de animales, en junio de 2026, y otra prueba de gérmenes que salió mal el 22 de julio de 2026. La prueba del 1 de diciembre de 2026 salió limpia. Los registros no muestran si se pidió hervir el agua, ni cuándo terminó eso. Si nunca oyó que un aviso terminó, llame a la ciudad: 208-852-1817.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID5130001"
+      ],
+      "en": "Germs showed up in one test in February 2026. Tests in October and November 2026 were clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 208-373-0140.",
+      "es": "Hubo gérmenes en una prueba en febrero de 2026. Las pruebas de octubre y noviembre de 2026 salieron limpias, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID6030002"
+      ],
+      "en": "Germs showed up in tests in May and on November 9, 2026. Repeat tests on November 11 and December 15 were clean, the state's records show. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 208-373-0140.",
+      "es": "Hubo gérmenes en pruebas de mayo y del 9 de noviembre de 2026. Las pruebas repetidas del 11 de noviembre y del 15 de diciembre salieron limpias, según los registros del estado. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID6210001"
+      ],
+      "en": "The state's records show no germs found here in 2025 or 2026, but some tests were missed and some repairs weren't finished. EPA's file still lists a germ rule problem as open. Ask the people who run it what is left to fix, or call the state: 208-373-0140.",
+      "es": "Los registros del estado no muestran gérmenes aquí en 2025 ni en 2026, pero faltaron algunas pruebas y algunos arreglos no se terminaron. El archivo de la EPA todavía muestra abierto un problema con la regla de gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID7100024"
+      ],
+      "advice": true,
+      "en": "Germs showed up in tests here in August, October and November 2026. The test on December 1, 2026 was clean, the state's records show. If you never heard whether a boil notice was given or ended, ask the people who run it, or call the state: 208-373-0140.",
+      "es": "Hubo gérmenes en pruebas de aquí en agosto, octubre y noviembre de 2026. La prueba del 1 de diciembre de 2026 salió limpia, según los registros del estado. Si nunca oyó si se dio un aviso de hervir o si terminó, pregunte a quienes lo manejan, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1110008",
+        "ID1050004",
+        "ID6390018"
+      ],
+      "en": "EPA marks the arsenic violation here as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run it for the newest arsenic test, and compare it with the limit of 10 parts per billion. You can look it up on the state's page too.",
+      "es": "La EPA marca como archivada la infracción de arsénico de aquí. Eso cierra el trámite. No muestra que el agua mejoró. Pida la prueba más nueva de arsénico a quienes lo manejan, y compárela con el límite de 10 partes por mil millones. También puede buscarla en la página del estado.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1090212",
+        "ID1280206",
+        "ID2310006",
+        "ID2310007",
+        "ID4200045",
+        "ID4430103",
+        "ID5070004",
+        "ID5240033",
+        "ID5420042",
+        "ID6060035",
+        "ID6060049",
+        "ID6060119",
+        "ID6060121",
+        "ID6210001",
+        "ID6210021",
+        "ID7100024",
+        "ID7220008",
+        "ID7220063"
+      ],
+      "en": "The groundwater rule is about keeping germs out of wells. EPA's file shows a problem here still open. It doesn't say germs were found. It can mean a repair or a step wasn't finished on time. Ask what is left to do, or call the state: 208-373-0140.",
+      "es": "La regla del agua subterránea trata de que no entren gérmenes en los pozos. El archivo de la EPA muestra aquí un problema todavía abierto. No dice que se encontraron gérmenes. Puede ser un arreglo o un paso que no se terminó a tiempo. Pregunte qué falta por hacer, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1280054",
+        "ID2290018"
+      ],
+      "en": "EPA's file shows a lead and copper rule problem still open here. It is about a step the rule asks for, and it doesn't say lead was found. Ask what is missing, and for the newest lead test.",
+      "es": "El archivo de la EPA muestra aquí un problema con la regla de plomo y cobre todavía abierto. Es por un paso que pide la regla, y no dice que se encontró plomo. Pregunte qué falta, y pida la prueba más nueva de plomo.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID7100061"
+      ],
+      "advice": true,
+      "en": "EPA's file shows E. coli, a sign of human or animal waste, here through July 2025, and marks it as archived. That closes the paperwork. It doesn't show that the water got better, or that a boil notice ended. If you never heard that one did, ask the people who run it, or call the state: 208-373-0140.",
+      "es": "El archivo de la EPA muestra E. coli aquí, señal de desechos humanos o de animales, hasta julio de 2025, y la marca como archivada. Eso cierra el trámite. No muestra que el agua mejoró ni que un aviso de hervir terminó. Si nunca oyó que terminó, pregunte a quienes lo manejan, o llame al estado: 208-373-0140.",
+      "url": "https://dww.deq.idaho.gov/IDPDWW/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID7300057"
+      ],
+      "en": "In the newest test in EPA's file, for the period that ended June 30, 2026, 1 in 10 taps here had 4.04 parts per million of copper or more, about three times the action level of 1.3. Copper comes from pipes, so your tap may differ. Too much can upset your stomach. Run the cold tap until it feels colder before you drink, use only cold water for formula, and ask what is being done.",
+      "es": "En la prueba más nueva del archivo de la EPA, del período que terminó el 30 de junio de 2026, 1 de cada 10 llaves de aquí tenía 4.04 partes por millón de cobre o más, unas tres veces el nivel de acción de 1.3. El cobre viene de los tubos, así que su llave puede ser distinta. Demasiado puede caerle mal al estómago. Deje correr el agua fría hasta que salga más fría antes de tomar, use solo agua fría para la fórmula, y pregunte qué se está haciendo.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID1110021"
+      ],
+      "en": "In the newest test in EPA's file, for the period that ended June 30, 2026, 1 in 10 taps here had 1.67 parts per million of copper or more. The action level is 1.3. Copper comes from pipes, so your tap may differ. Too much can upset your stomach. Run the cold tap until it feels colder before you drink, use only cold water for formula, and ask what is being done.",
+      "es": "En la prueba más nueva del archivo de la EPA, del período que terminó el 30 de junio de 2026, 1 de cada 10 llaves de aquí tenía 1.67 partes por millón de cobre o más. El nivel de acción es 1.3. El cobre viene de los tubos, así que su llave puede ser distinta. Demasiado puede caerle mal al estómago. Deje correr el agua fría hasta que salga más fría antes de tomar, use solo agua fría para la fórmula, y pregunte qué se está haciendo.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "ID3140193"
+      ],
+      "en": "EPA's file gives copper here as 63 parts per million for 2024. The action level is 1.3. A number that high is probably a typing or unit mistake, but we can't tell what the right one is. Ask the people who run it for the real result.",
+      "es": "El archivo de la EPA da 63 partes por millón de cobre aquí para 2024. El nivel de acción es 1.3. Un número tan alto es probablemente un error al escribirlo o en la unidad, pero no podemos saber cuál es el correcto. Pida el resultado real a quienes lo manejan.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "101600001",
+        "101600002",
+        "101600003",
+        "101600010",
+        "101611104",
+        "101611105",
+        "101612108",
+        "101612109",
+        "101612110"
+      ],
+      "en": "This is a system on tribal land. EPA checks it, not the state. Call the tribe's water office first. No answer? Call EPA's Northwest office and ask for the drinking water program: 800-424-4372.",
+      "es": "Este es un sistema en tierras tribales. Lo revisa la EPA, no el estado. Llame primero a la oficina de agua de la tribu. ¿No contestan? Llame a la oficina de la EPA para el noroeste y pida el programa de agua potable: 800-424-4372.",
+      "url": "https://www.epa.gov/superfund/epa-regional-superfund-community-involvement-contacts"
+    },
+    {
+      "section": "well",
+      "en": "About 3 in 10 people in Idaho drink from a private well, the state says, and no one checks it but the owner. Test for bacteria and nitrate every year, and for metals like arsenic, uranium and lead every 3 to 5 years. The state's lab can tell you the price: 208-334-2235. Not sure what a result means? Call 800-445-8647. The state says free tests are planned for 2027.",
+      "es": "Cerca de 3 de cada 10 personas en Idaho toman de un pozo privado, dice el estado, y nadie lo revisa más que el dueño. Analice las bacterias y el nitrato cada año, y metales como arsénico, uranio y plomo cada 3 a 5 años. El laboratorio del estado le dice el precio: 208-334-2235. ¿No sabe qué significa un resultado? Llame al 800-445-8647. El estado dice que planea pruebas gratis para 2027.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Elmore"
+      ],
+      "en": "Do you have a home well near Mountain Home Air Force Base? The state says the military found PFAS, the forever chemicals in some firefighting foam, at the base. We found no public results for home wells nearby. That doesn't mean there are none. Ask the state what is known about your area: 208-373-0120.",
+      "es": "¿Tiene un pozo cerca de la base aérea Mountain Home? El estado dice que el ejército encontró en la base PFAS, los químicos eternos de algunas espumas contra incendios. No encontramos resultados públicos de pozos de casas cercanas. Eso no quiere decir que no haya. Pregunte al estado qué se sabe de su zona: 208-373-0120.",
+      "url": "https://www.deq.idaho.gov/water-quality/drinking-water/pfas-and-idaho-drinking-water/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Ada"
+      ],
+      "en": "Do you have a home well near Gowen Field, by the Boise airport? The state says the military found PFAS, the forever chemicals in some firefighting foam, there. We found no public results for home wells nearby. That doesn't mean there are none. Ask the state what is known about your area: 208-373-0120.",
+      "es": "¿Tiene un pozo cerca de Gowen Field, junto al aeropuerto de Boise? El estado dice que el ejército encontró ahí PFAS, los químicos eternos de algunas espumas contra incendios. No encontramos resultados públicos de pozos de casas cercanas. Eso no quiere decir que no haya. Pregunte al estado qué se sabe de su zona: 208-373-0120.",
+      "url": "https://www.deq.idaho.gov/water-quality/drinking-water/pfas-and-idaho-drinking-water/"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Bingham",
+        "Bonneville",
+        "Butte",
+        "Jefferson"
+      ],
+      "en": "The Idaho National Laboratory sits over the aquifer many homes here drink from. The state says old waste ponds, injection wells and buried waste there polluted some groundwater. It tests water at more than 100 places, from the lab to the Magic Valley. To ask what was found near you, call its Idaho Falls office: 208-528-2650.",
+      "es": "El Idaho National Laboratory está sobre el acuífero del que toman muchas casas de aquí. El estado dice que viejos estanques de desechos, pozos de inyección y desechos enterrados contaminaron ahí parte del agua subterránea. Analiza el agua en más de 100 lugares, desde el laboratorio hasta Magic Valley. Para saber qué se encontró cerca de usted, llame a su oficina de Idaho Falls: 208-528-2650.",
+      "url": "https://www.deq.idaho.gov/idaho-national-laboratory-oversight/"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Shoshone",
+        "Kootenai",
+        "Benewah"
+      ],
+      "en": "Old mining left lead and other metals in dirt and river mud in the Silver Valley and along the Coeur d'Alene River. Keep shoes at the door, wash children's hands before they eat, and keep them off bare dirt and river mud. Before you dig, ask if you need a permit. Soil tests, a home visit and blood lead tests for children cost nothing: 208-783-0707.",
+      "es": "Las viejas minas dejaron plomo y otros metales en la tierra y en el lodo del río en Silver Valley y a lo largo del río Coeur d'Alene. Deje los zapatos en la puerta, lave las manos de los niños antes de comer, y que no jueguen en tierra pelada ni en el lodo del río. Antes de excavar, pregunte si necesita un permiso. Las pruebas de tierra, una visita a la casa y las pruebas de plomo en la sangre para niños no cuestan nada: 208-783-0707.",
+      "url": "https://cdabasin.idaho.gov"
+    },
+    {
+      "section": "nearby",
+      "en": "The state's list of old mines is a table by county with no map points, so this report can't show the ones near you. Its map of cleanup places is run by another company, and we haven't asked to use it. To ask about a place near your home, call your state environment office. The page has the numbers.",
+      "es": "La lista de minas viejas del estado es una tabla por condado sin puntos en un mapa, así que este informe no puede mostrar las que están cerca de usted. Su mapa de lugares de limpieza es de otra compañía, y no hemos pedido usarlo. Para preguntar por un lugar cerca de su casa, llame a la oficina ambiental del estado de su región. La página tiene los números.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Ada"
+      ],
+      "en": "On November 10, 2026 Boise's city council voted for a 6-month pause on new large data centers, those of 100,000 square feet or more or 20 megawatts or more. Meta has been building one in Kuna. A state law now limits how new ones may use water for cooling. To speak up, ask your city or county when it meets next.",
+      "es": "El 10 de noviembre de 2026, el concejo de Boise aprobó una pausa de 6 meses para los centros de datos grandes nuevos, de 100,000 pies cuadrados o más o de 20 megavatios o más. Meta ha estado construyendo uno en Kuna. Una ley estatal limita ahora cómo los nuevos pueden usar agua para enfriar. Para opinar, pregunte a su ciudad o condado cuándo es la próxima reunión.",
+      "url": "https://idahocapitalsun.com/2026/11/10/boise-city-council-approves-6-month-moratorium-on-large-data-center-construction/"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Bannock"
+      ],
+      "en": "In 2026 Bannock County set a 180-day pause on new data centers. It covers land outside city limits, so Pocatello makes its own choice. To speak up, ask the county or your city when it meets next.",
+      "es": "En 2026, el condado de Bannock puso una pausa de 180 días para los centros de datos nuevos. Cubre el terreno fuera de las ciudades, así que Pocatello decide por su cuenta. Para opinar, pregunte al condado o a su ciudad cuándo es la próxima reunión.",
+      "url": "https://idahoconservation.org/blog/bannock-county-sets-a-180-day-data-center-moratorium"
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat? Call 2-1-1 or your Community Action Agency. Winter help opens in October for homes with a child under 6, an older person or someone with a disability, and in November for others. Crisis help runs all year. A power or gas company the state regulates must write 7 days before a shutoff.",
+      "es": "¿Está atrasado con la calefacción? Llame al 2-1-1 o a su Community Action Agency (agencia de ayuda). La ayuda de invierno abre en octubre para casas con un niño menor de 6 años, una persona mayor o alguien con una discapacidad, y en noviembre para los demás. La ayuda para una crisis hay todo el año. Una compañía de luz o gas que regula el estado debe avisar por escrito 7 días antes de un corte.",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/financial-assistance/home-heating-and-utility-assistance/about-heating-assistance",
+      "link": {
+        "en": "Read about heat help",
+        "es": "Leer sobre la ayuda para la calefacción (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "From December through March, a power or gas company the state regulates can't cut off a home that can't pay in full, if a child, someone 62 or older, or someone infirm lives there. You have to tell the company, and you still owe the bill. Co-ops and city power have their own rules. Problems? Call the state: 800-432-0369.",
+      "es": "De diciembre a marzo, una compañía de luz o gas que regula el estado no puede cortar el servicio a una casa que no puede pagar todo, si vive ahí un niño, alguien de 62 años o más, o una persona enferma o débil. Usted tiene que decírselo a la compañía, y sigue debiendo la factura. Las cooperativas y la luz de la ciudad tienen sus propias reglas. ¿Problemas? Llame al estado: 800-432-0369.",
+      "url": "https://adminrules.idaho.gov/rules/current/31/312101.pdf",
+      "link": {
+        "en": "Read the shutoff rules (PDF)",
+        "es": "Leer las reglas de corte (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "air",
+      "en": "Much of Idaho is far from an air monitor. There, the number above comes from a computer model, and it can miss smoke near you. If you see or smell smoke, treat it as a bad air day. In September 2026 EPA said no Idaho monitor was over its yearly limit of 9, and that it plans to find the whole state meets it. That isn't final.",
+      "es": "Gran parte de Idaho está lejos de un monitor del aire. Ahí, el número de arriba viene de un modelo de computadora, y puede no captar humo cerca de usted. Si ve o huele humo, trátelo como un día de aire malo. En septiembre de 2026 la EPA dijo que ningún monitor de Idaho pasó su límite anual de 9, y que piensa decidir que todo el estado lo cumple. Todavía no es final.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/r10_idaho_120-day-letter-2026.pdf",
+      "link": {
+        "en": "Read EPA's letter (PDF)",
+        "es": "Leer la carta de la EPA (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "Idaho's seller form asks about hazardous materials, water in the basement, the foundation and plumbing. The part we read doesn't name radon, past floods or well tests. So ask about those in writing, and keep the answer. In the Silver Valley, ask if the yard was tested and cleaned up.",
+      "es": "El formulario del vendedor de Idaho pregunta por materiales peligrosos, agua en el sótano, los cimientos y las tuberías. La parte que leímos no nombra el radón, las inundaciones pasadas ni las pruebas del pozo. Pregunte por eso por escrito, y guarde la respuesta. En Silver Valley, pregunte si el patio se analizó y se limpió.",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH25/SECT55-2508/",
+      "link": {
+        "en": "Read the seller form in the law",
+        "es": "Leer el formulario en la ley (en inglés)"
+      }
+    },
+    {
+      "section": "moving",
+      "en": "If you rent, state law covers waterproofing, plumbing, heating, smoke detectors and anything that makes a home a danger to your health. Tell the owner in writing, and list each problem. If it isn't fixed in 3 days, the law lets you go to court. Get legal help before you hold back rent. Call 2-1-1 to find it. On tribal land, other rules may apply.",
+      "es": "Si renta, la ley del estado cubre la protección contra el agua, las tuberías, la calefacción, los detectores de humo y todo lo que haga la casa un peligro para su salud. Avise al dueño por escrito y ponga cada problema. Si no lo arregla en 3 días, la ley le permite ir a la corte. Busque ayuda legal antes de dejar de pagar renta. Llame al 2-1-1 para encontrarla. En tierras tribales pueden valer otras reglas.",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title6/T6CH3/SECT6-320/",
+      "link": {
+        "en": "Read the law",
+        "es": "Leer la ley (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "For bass from any Idaho water, the state says 2 meals a month at most if you are pregnant, nursing or planning a baby, or for a child under 15, because of mercury. For everyone else it says 8. A meal is 8 ounces of raw fish for an adult and 2 1/4 ounces for a child. Some waters have limits of their own. Look yours up on the state's map, or call 800-445-8647.",
+      "es": "Para la lobina (bass) de cualquier agua de Idaho, el estado dice 2 comidas al mes como máximo si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años, por el mercurio. Para los demás dice 8. Una comida son 8 onzas de pescado crudo para un adulto y 2 1/4 onzas para un niño. Algunas aguas tienen límites propios. Busque la suya en el mapa del estado, o llame al 800-445-8647.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Kootenai",
+        "Benewah",
+        "Shoshone"
+      ],
+      "en": "In Lake Coeur d'Alene, the Coeur d'Alene River and its chain of lakes, fish can hold lead, arsenic and mercury. Eat fillets, not whole fish. Adults: 4 bass meals a month at most from the north part of the lake or the river, 3 from the south, 2 from the middle. Pregnant women and children under 6: 2 at most, and 1 from the middle for a young child. The state says young children should eat no whole bullhead from the middle of the lake.",
+      "es": "En el lago Coeur d'Alene, el río Coeur d'Alene y su cadena de lagos, el pescado puede tener plomo, arsénico y mercurio. Coma filetes, no pescado entero. Adultos: 4 comidas de lobina (bass) al mes como máximo de la parte norte del lago o del río, 3 de la parte sur, 2 de la del medio. Embarazadas y niños menores de 6 años: 2 como máximo, y 1 de la parte del medio para un niño pequeño. El estado dice que los niños pequeños no deben comer bullhead entero de la parte del medio.",
+      "url": "https://healthandwelfare.idaho.gov/news/fish-advisory-coeur-dalene-basin-revised-after-high-levels-mercury-found-some-species",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Twin Falls"
+      ],
+      "en": "From Salmon Falls Creek Reservoir, the state says eat no walleye and no bass if you are pregnant, nursing or planning a baby, or for a child under 15, and 2 perch meals a month at most. Everyone else: 2 meals a month of walleye, 3 of bass and 8 of perch.",
+      "es": "De Salmon Falls Creek Reservoir, el estado dice que no coma walleye ni lobina (bass) si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años, y 2 comidas de perca al mes como máximo. Todos los demás: 2 comidas al mes de walleye, 3 de lobina y 8 de perca.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Bonner"
+      ],
+      "en": "The state's meal limits here, per month: Lake Pend Oreille, lake trout 1 and 5, whitefish 4 and 14; Priest Lake, lake trout 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: Lake Pend Oreille, trucha de lago (lake trout) 1 y 5, whitefish 4 y 14; Priest Lake, trucha de lago 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Washington",
+        "Adams"
+      ],
+      "en": "The state's meal limits here, per month: Brownlee Reservoir, carp, catfish and perch 2 and 8, crappie 3 and 10; Hells Canyon Reservoir, carp and catfish 2 and 8. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: Brownlee Reservoir, carpa, bagre y perca 2 y 8, crappie 3 y 10; Hells Canyon Reservoir, carpa y bagre 2 y 8. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Bannock",
+        "Bingham",
+        "Power"
+      ],
+      "en": "The state's meal limits here, per month: American Falls Reservoir, Utah sucker 2 and 8; Portneuf River, all trout 3 and 10. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: American Falls Reservoir, Utah sucker 2 y 8; río Portneuf, toda la trucha 3 y 10. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Owyhee"
+      ],
+      "en": "The state's meal limits here, per month: Jordan Creek, redband trout 2 and 8; Shoofly Reservoir, cutthroat trout 2 and 8; Grasmere Reservoir, cutthroat trout 3 and 10. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: Jordan Creek, trucha redband 2 y 8; Shoofly Reservoir, trucha cutthroat 2 y 8; Grasmere Reservoir, trucha cutthroat 3 y 10. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Cassia"
+      ],
+      "en": "The state's meal limits here, per month: Oakley Reservoir, walleye 2 and 8, yellow perch 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: Oakley Reservoir, walleye 2 y 8, perca amarilla 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Franklin"
+      ],
+      "en": "The state's meal limits here, per month: Weston Reservoir, yellow perch 3 and 10; Glendale Reservoir, crappie and perch 3 and 10, bluegill 4 and 14; Bear River, carp 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: Weston Reservoir, perca amarilla 3 y 10; Glendale Reservoir, crappie y perca 3 y 10, bluegill 4 y 14; río Bear, carpa 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Caribou"
+      ],
+      "en": "The state's meal limits here, per month: Portneuf River, all trout 3 and 10; Chesterfield Reservoir, rainbow trout 4 and 14; Bear River, carp 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: río Portneuf, toda la trucha 3 y 10; Chesterfield Reservoir, trucha arcoíris 4 y 14; río Bear, carpa 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Bear Lake"
+      ],
+      "en": "The state's meal limits here, per month: Bear River, carp 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: río Bear, carpa 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Bonneville",
+        "Jefferson",
+        "Madison"
+      ],
+      "en": "The state's meal limits here, per month: South Fork of the Snake River, brown trout 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: South Fork del río Snake, trucha café (brown trout) 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Boise",
+        "Gem",
+        "Payette"
+      ],
+      "en": "The state's meal limits here, per month: Payette River, sucker 4 and 14. The first number is if you are pregnant, nursing or planning a baby, or for a child under 15. The second is for everyone else.",
+      "es": "Los límites del estado aquí, por mes: río Payette, sucker 4 y 14. El primer número es si está embarazada, amamanta o planea un bebé, o para un niño menor de 15 años. El segundo es para los demás.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "On December 29, 2026 we read all of the state's fish sheets and found none that tells everyone to eat no fish. The sheets are from 2020 and 2021, and the state's page was updated in November 2026. We matched the waters to counties ourselves. A lake or river that isn't named here may not have been tested.",
+      "es": "El 29 de diciembre de 2026 leímos todas las hojas del estado sobre el pescado y no encontramos ninguna que diga a todos que no coman. Las hojas son de 2020 y 2021, y la página del estado se actualizó en noviembre de 2026. Nosotros relacionamos las aguas con los condados. Un lago o río que no se nombra aquí quizás no se ha analizado.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories",
+      "link": {
+        "en": "Open the state's fish page",
+        "es": "Abrir la página del estado sobre el pescado"
+      }
+    }
+  ]
+}

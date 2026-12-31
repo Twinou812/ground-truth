@@ -1,0 +1,100 @@
+{
+  "where_it_comes_from": "Lead usually gets into water from pipes, faucets, solder and brass parts in the home, not from the river or aquifer. In Oregon, lead solder was often used on copper pipe before 1985 (Portland says homes built or plumbed from 1970 to 1985 are most at risk), and faucets put in before 2014 may have leaded brass. Oregon water systems have reported no lead pipes in the street, out of about 1.2 million lines. They don't yet know what about 26,000 (2 percent) are made of. That doesn't mean Oregon taps are free of lead, because most of the risk is inside buildings. Portland's tests of high-risk homes went over the action level in 2017 (17 ppb) and 2021 (21 ppb). The city added new treatment in 2022. In 2025 the result was 4.9 ppb, and none of 98 homes was over 15. Private wells can pick up lead from well parts and home plumbing.",
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Goal (MCLG), not enforceable. EPA set it at zero because lead can harm health even at low levels.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "label": "EPA action level (public water)",
+      "value": "15",
+      "unit": "ppb",
+      "note": "Action level, not a safe level. If more than 1 in 10 home samples in a water system are above it, the system must act. Drops to 10 ppb on November 1, 2027 under the Lead and Copper Rule Improvements, unless a pending court case changes that.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Oregon rule for school taps",
+      "value": "15",
+      "unit": "ppb",
+      "note": "At 15 ppb or more, a public school must block the tap within 48 hours of getting the result and fix it. Child care centers must block a faucet that is over 15 ppb.",
+      "source": "https://oregon.public.law/rules/oar_333-061-0400"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The well owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Use only cold tap water for drinking, cooking and baby formula. Boiling does not remove lead. If the water has sat for hours, run the tap for 30 seconds to 2 minutes, or until it gets colder. Clean the little screen (aerator) on the faucet every few months.",
+      "cost": "free",
+      "source": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "step": "Pregnant, or mixing formula for a baby? Running the tap helps, but it may not be enough. Until a test shows your tap is low, use a filter certified to reduce lead (NSF/ANSI 53). Change the cartridge on time, and never run hot water through it.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "In Portland, get a free lead-in-water test kit. The city gives it to residents, child care providers and schools. Order it on the city's website or call 503-823-7525, Monday to Friday, 8:30 a.m. to 4:30 p.m. If another company sends your water bill, ask that company if it has a free test.",
+      "cost": "free",
+      "source": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "step": "Outside Portland or on a well, use an accredited lab. EPA says a lead test usually costs $20 to $100. Ask how to take the sample. If lead is found, use a certified filter, and ask a plumber which parts to change.",
+      "cost": "about $20-$100",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+    },
+    {
+      "step": "Ask your child's doctor or clinic about a blood lead test. Children on the Oregon Health Plan must have one at 12 and 24 months. If yours is 2 to 5 and has no record of a test, ask for one now. Questions? Call the state lead program at 971-673-0440.",
+      "cost": "varies",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/LEADPOISONING/MEDICALPROVIDERSLABORATORIES/Documents/Lead-Screening-Protocol-2026.pdf"
+    },
+    {
+      "step": "Ask your child's school for its lead results. Oregon public schools must test most drinking and cooking taps at least once every six years. They must put the results on the school website and keep a paper copy in the main office. Licensed child care centers must test every six years too, and post a summary.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/ode/schools-and-districts/grants/pages/office-of-school-facilities/healthy-and-safe-schools/lead-in-water.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Portland Water Bureau, Water Quality Line (503-823-7525)",
+      "why": "Free lead-in-water test for people in Portland, and water quality questions.",
+      "url": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "name": "LeadLine, Portland area (503-988-4000)",
+      "why": "Help with lead in the home and getting a child tested.",
+      "url": "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/lead"
+    },
+    {
+      "name": "Oregon Health Authority (OHA) Lead Poisoning Prevention Program (971-673-0440)",
+      "why": "State program for questions about lead and children's blood tests.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/LEADPOISONING/MEDICALPROVIDERSLABORATORIES/Documents/Lead-Screening-Protocol-2026.pdf"
+    },
+    {
+      "name": "Your water system, and the state's list of street pipes",
+      "why": "Ask what your own service line is made of and how to get your water tested. The number is on your water bill.",
+      "url": "https://yourwater.oregon.gov/servicelines.php"
+    },
+    {
+      "name": "Oregon Department of Education, water testing (971-208-0406)",
+      "why": "Lead tests in public school taps. Call your school first.",
+      "url": "https://www.oregon.gov/ode/schools-and-districts/grants/pages/office-of-school-facilities/healthy-and-safe-schools/lead-in-water.aspx"
+    },
+    {
+      "name": "Accredited drinking water labs in Oregon",
+      "why": "State list and map of labs. Call first to check the price and that it tests water from homes.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    }
+  ],
+  "honest_limits": "Lead almost always comes from the pipes in a building, so a water system's report or a map of your area can't tell you what comes out of your own tap. Only a test of your tap can. One test can also miss lead that comes and goes. The Portland numbers come from homes picked because they are more likely to have lead, so most homes are likely lower. '17', '21' and '4.9' ppb are the level that 9 in 10 of those homes were at or below, not the highest home. The street pipe count is what water systems reported to the state. The school rule doesn't cover private schools, as we read it.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) Domestic Well Safety Program 541-952-9254: OHA Lower Umatilla news release of July 16, 2026, its questions page and the landlord testing page all print it. (b) Test advice and prices, OHA testing-recommendations page (undated): coliform and E. coli every year $20 to $40, nitrate every year $20 to $40, arsenic every 3 to 5 years $25 to $45, sample to the lab within 24 hours, results usually 1 to 3 business days, arsenic up to 10 business days or longer. (c) Labs: OHA labs page links the accredited lab search and a map (https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24, not opened). It says to call labs directly to confirm what they test. (d) OSU Extension Well Water Program 541-713-5009 on https://wellwater.oregonstate.edu (stored copy Oct 22, 2026). The same number was listed under one staff member's name on a 2022 event page, so it may be one person's desk. (f) EPA Region 10 tribal drinking water, general program line 206-553-6253, https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators (stored copy Dec 16, 2026). (e) OHA Drinking Water Services 971-673-0405, on OHA's Lower Umatilla questions page and in SOURCES-EXTRA.md. || LEAD. PORTLAND: 4.9 ppb (90th percentile), 0 of 98 homes over 15 in 2025, from the city's 2026 report (https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report). 2021: city news, November 29, 2021 (https://www.portland.gov/water/news/2021/11/29/elevated-lead-levels-some-homes-underscore-need-new-corrosion-control): 21 ppb, 14 of 104 homes over; 'most recently exceeded ... in the fall of 2017, when the lead-in-water results were 17 ppb'. The page does not use the words 90th percentile for 21 and 17; 14 of 104 homes over 15 fits it. The city's test results page says levels were also above in 1992; other years over the limit may exist and the full table (https://yourwater.oregon.gov/leadcopper.php?pwsno=00657) was not opened. So the card says 'went over in 2017 and 2021', not 'only'. New treatment: April 2022 (city). LEADLINE 503-988-4000 is printed on the city's lead page read today, which settles the doubt in SOURCES-EXTRA.md. Its hours and languages weren't on that page. 'Most homes are likely lower' is our reading of the sampling rule, not a quote. STREET PIPES: https://yourwater.oregon.gov/servicelines.php read today: 1,241 of 1,279 systems reported; lead 0; galvanized needing replacement 4; unknown 26,088; total 1,245,320 (the parts add up). SCHOOLS: OAR 333-061-0400 read at oregon.public.law (stored copy Oct 26, 2026): school districts, education service districts and public charter schools; every six years from July 1, 2020; 15 ppb or more; block access within 48 hours. ODE page (stored copy Nov 11, 2026): results published within ten business days in three ways. Private schools: not in the rule's definition. CHILD CARE: OAR 414-305-0820 (https://oregon.public.law/rules/oar_414-305-0820), certified centers: 'no more than 15 parts per billion', every 6 years, summary posted. Home-based care has its own rules (414-210-0820, 414-360-0820), seen by title only, so the card says 'centers'. CHILDREN: 2026 screening protocol: Oregon Health Plan children 'must be blood tested at 12 and 24 months', later test up to 72 months; 971-673-0440 voice and text; follow-up starts at 3.5 (left out of the public text to avoid giving a cut-off as advice). FEDERAL RULE: OHA page www.oregon.gov/lcrr (stored copy Nov 14, 2026) says the new federal rule takes effect November 1, 2027 and Oregon 'intends to adopt' it. The 10 ppb line and the court case are in the base card's note; recheck. PHONES NOBODY HAS CALLED: 503-823-7525, 503-988-4000, 971-673-0440, 971-208-0406. || SECOND READER, 2026-12-26 (see CHECK-OR-CARDS-1.md): filter step added (EPA page: infants are most at risk, use a certified filter, no hot water; 'may not be enough' is our reading, since the city says flushing cuts lead by up to 90 percent, not all). Blood test: the protocol says 24 to 72 months if there is no record of a test."
+}

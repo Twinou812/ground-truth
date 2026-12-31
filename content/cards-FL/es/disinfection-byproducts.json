@@ -1,0 +1,148 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Subproductos de la desinfección (TTHM y HAA5)",
+  "category": "water",
+  "what_it_is": "Son químicos que se forman cuando el cloro u otros desinfectantes parecidos se juntan con restos de hojas, tierra y otra materia natural en el agua. Se analizan dos grupos: los trihalometanos totales (TTHM) y cinco ácidos haloacéticos (HAA5). El cloro se agrega por una buena razón: mata gérmenes que pueden enfermar a la gente muy rápido.",
+  "where_it_comes_from": "Se forman en la planta de tratamiento y se siguen formando en las tuberías. Los TTHM suelen ser más altos donde el agua lleva más tiempo en las tuberías, cuando el agua está tibia, y cuando tiene más materia natural. Por eso los resultados pueden cambiar de una parte del pueblo a otra y de una estación a otra. En el archivo de la EPA, 64 sistemas de agua comunitarios de Florida han tenido una infracción de TTHM en los últimos cinco años y 39 han tenido una de HAA5 (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+  "health": [
+    {
+      "statement": "Desinfectar el agua sí previene enfermedades graves. El agua tratada con cloro es mucho mejor que el agua sin ningún control de gérmenes, aun con algunos subproductos.",
+      "certainty": "strong",
+      "who_studied": "La EPA dice que las enfermedades que se transmiten por el agua bajaron de forma drástica en todo el país después de que desinfectar se volvió rutina a principios de los años 1900. Los CDC dicen que los sistemas de agua agregan el desinfectante para matar gérmenes y evitar que la gente se enferme. Los investigadores que estudian los daños de los subproductos dicen lo mismo.",
+      "sources": [
+        "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf",
+        "https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html",
+        "PMID:40440853"
+      ]
+    },
+    {
+      "statement": "Tomar agua con muchos TTHM por muchos años puede aumentar el riesgo de cáncer de vejiga, y tal vez de cáncer de intestino (colorrectal). El aumento que se ha visto es modesto, y no se ha probado que los TTHM sean la causa.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2025 abarcó 29 informes de América del Norte, Europa y Taiwán. El cáncer de vejiga fue cerca de una tercera parte más común en las personas con más TTHM en el agua que en las que tenían menos, y el cáncer de intestino cerca de 15 por ciento más común. La relación con el cáncer de vejiga apareció por encima de 41 ppb, que está por debajo del límite de hoy. Los autores dijeron que la evidencia es limitada. Un estudio más antiguo que juntó a 2,806 pacientes encontró la relación en hombres, pero no en mujeres. Otra revisión de 2025 dijo que los estudios que siguieron a las personas a lo largo del tiempo no han resuelto la pregunta.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:15097021",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "Los TTHM y los HAA5 durante el embarazo pueden estar relacionados con bebés un poco más pequeños de lo esperado. Los estudios no están de acuerdo, y la diferencia que encontraron es pequeña.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2021 de 16 informes encontró que la probabilidad relativa de tener un bebé pequeño era cerca de 7 por ciento más alta con más TTHM y 12 por ciento más alta con más HAA5. Una revisión de 2010 encontró poca o ninguna relación con el bajo peso al nacer o el parto antes de tiempo. Cuando una empresa de agua en Inglaterra mejoró su tratamiento, los resultados de los nacimientos no cambiaron con claridad en general. Pero las zonas donde más bajó uno de los subproductos tuvieron menos bebés con bajo peso.",
+      "sources": [
+        "PMID:33035558",
+        "PMID:20375841",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "No se sabe si los subproductos causan defectos de nacimiento, pérdida del embarazo o muerte del bebé antes de nacer.",
+      "certainty": "unknown",
+      "who_studied": "Una revisión de 2025 de 31 estudios encontró que algunos defectos de nacimiento eran más comunes donde los TTHM eran altos, y pidió límites más estrictos. Una revisión de 2018 encontró que solo 12 de 32 estudios mostraron alguna relación con problemas del embarazo, aunque señaló un riesgo un poco más alto de pérdida del embarazo. El estudio de Inglaterra, con 429,599 bebés nacidos vivos, no encontró una baja clara en las muertes antes de nacer después de reducir los subproductos.",
+      "sources": [
+        "PMID:40440853",
+        "PMID:29676755",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "Los niveles altos también pueden estar relacionados con el cáncer de útero. Solo dos estudios lo han mirado, y no pueden probar la causa.",
+      "certainty": "low",
+      "who_studied": "En un estudio de 10,501 mujeres mayores en Iowa, este cáncer fue cerca del doble de común con la mayor cantidad de TTHM que con la menor. También fue más común en mujeres cuya agua pasó la mitad del límite de EE. UU. por 36 años o más. Un estudio de 53,100 mujeres en California encontró un poco más con niveles más altos de TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "No se sabe si los subproductos causan otros tipos de cáncer, como el de próstata.",
+      "certainty": "unknown",
+      "who_studied": "Un estudio en EE. UU. de 40,403 hombres no encontró relación con el cáncer de próstata.",
+      "sources": [
+        "PMID:41423865"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que toman por muchos años agua que pasa el límite. Los límites se fijan pensando en toda una vida de tomar el agua, no en un vaso ni en un mes. La EPA dice que algunas personas que toman por muchos años agua que pasa el límite de TTHM pueden tener problemas del hígado, los riñones o el sistema nervioso. Un aviso de un sistema de agua publicado por la EPA sugiere que las personas embarazadas, con un bebé, mayores o con las defensas débiles pregunten a su médico si deben tomar el agua.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA para los TTHM (agua pública)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "Es un promedio anual en cada punto de muestreo: se suman las últimas cuatro pruebas trimestrales de ese punto y se dividen entre cuatro. La regla lo escribe como 0.080 mg/L. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para los HAA5 (agua pública)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "También es un promedio anual en cada punto de muestreo. La regla lo escribe como 0.060 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "none",
+      "unit": "",
+      "note": "No hay una sola meta para ninguno de los dos grupos. Algunos de los químicos de cada grupo tienen su propia meta.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Siga usando el agua de la llave a menos que su sistema de agua le diga que no lo haga. El aviso modelo de la EPA para estas infracciones dice que no es una emergencia y que no se necesita otra fuente de agua. Si está embarazada, tiene un bebé o tiene un problema de salud, pregunte a su médico.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/system/files/documents/2026-06/pn_tthm_haa5_mcl_both.pdf"
+    },
+    {
+      "step": "Llame a su compañía de agua. Pida los resultados más nuevos de TTHM y HAA5, qué punto de prueba salió alto, su promedio del año, si su casa está cerca, y qué están haciendo. ¿No contestan? Llame a la oficina estatal de agua potable: 850-245-2118. ¿Agua de la ciudad o del condado? Vaya a la reunión de su junta.",
+      "cost": "gratis",
+      "source": "https://floridadep.gov/water/source-drinking-water"
+    },
+    {
+      "step": "No hierva el agua para arreglar esto. Al hervirla, los TTHM pasan al aire que usted respira, y en los estudios los HAA5 casi no bajaron. Pero si recibe un aviso de hervir, hiérvala siempre a borbotones por 1 minuto. Los gérmenes pueden enfermarle enseguida. Abra una ventana mientras lo hace.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Deje reposar el agua para tomar en una jarra limpia en el refrigerador. Los TTHM salen poco a poco del agua. En un estudio, solo guardarla los bajó cerca de 30 por ciento en un plazo de dos días. No hizo nada con los HAA5. El cloro también se va perdiendo, así que use el agua en uno o dos días.",
+      "cost": "gratis",
+      "source": "PMID:16889815"
+    },
+    {
+      "step": "Ventile el baño. Parte de los TTHM pasa al aire en una ducha caliente. Abra una ventana o prenda el extractor, y tome duchas más cortas.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Para el agua de tomar, un filtro de carbón funciona mejor. Busque uno certificado con la norma NSF/ANSI 53 para reducir TTHM (\"TTHM reduction\") y cámbielo a tiempo. En un estudio, una jarra con filtro, más un tiempo en el refrigerador, bajó los TTHM cerca de 92 por ciento y los ácidos haloacéticos cerca de 66 por ciento.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida sus resultados más nuevos de TTHM y HAA5.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Oficina estatal de agua potable, en DEP (850-245-2118)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://floridadep.gov/water/source-drinking-water"
+    },
+    {
+      "name": "Comisión estatal de servicios públicos, PSC, ayuda al consumidor (1-800-342-3552)",
+      "why": "Si una compañía privada de luz, gas o agua no sigue las reglas. La luz de una ciudad o cooperativa tiene su propia junta.",
+      "url": "https://www.floridapsc.com/contact-information"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para TTHM.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Un trimestre alto significa que los niveles fueron altos en ese punto y ese día. Por sí solo casi nunca es una infracción, porque el límite es un promedio de cuatro trimestres. Una infracción significa que el promedio del año pasó el límite en uno o más puntos. No significa que todas las casas tuvieron ese nivel. El suyo puede ser menor o mayor. Algunos sistemas analizan solo una vez al año o menos. Los estudios tuvieron que calcular cuánta agua tomó la gente por décadas, y menos estudios miraron los HAA5 que los TTHM. También hay otros subproductos que estas dos pruebas no miden. Nuestra cuenta de infracciones no dice cuántas personas toman esa agua.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

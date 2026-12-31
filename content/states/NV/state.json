@@ -1,0 +1,570 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      889,
+      891
+    ],
+    [
+      893,
+      895
+    ],
+    [
+      897,
+      898
+    ]
+  ],
+  "water_lookup": "https://ndwis.ndep.nv.gov/DWW/",
+  "water_office": {
+    "phone": "7756879521",
+    "en": "Nevada's Bureau of Safe Drinking Water",
+    "es": "a la Oficina de Agua Potable Segura de Nevada"
+  },
+  "links": {
+    "radon": "https://extension.unr.edu/radon/pub.aspx?PubID=6652",
+    "pfas": "https://ndep.nv.gov/water/pfas-in-nevada/"
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "In Nevada, a water problem marked 'returned to compliance' in EPA's record isn't always gone. Some systems with that mark were still over a limit on the state's own list for the third quarter of 2026. So this report names the systems on that list too. Water systems run by tribes answer to EPA, not the state, and aren't on it.",
+      "es": "En Nevada, que el registro de la EPA diga que un sistema volvió a cumplir no siempre quiere decir que el problema se acabó. Algunos sistemas con esa marca seguían por encima de un límite en la lista del estado del tercer trimestre de 2026. Por eso este informe también nombra los sistemas de esa lista. Los sistemas de agua de las tribus responden a la EPA, no al estado, y no están en ella.",
+      "url": "https://ndep.nv.gov/uploads/water-drinking-pws-docs/2026_Q3_PWS_Non-Compliance_Summary.pdf",
+      "link": {
+        "en": "See the state's list",
+        "es": "Ver la lista del estado"
+      }
+    },
+    {
+      "section": "water",
+      "counties": [
+        "Clark"
+      ],
+      "en": "Is your water from the Las Vegas Valley Water District? About 90 percent comes from Lake Mead. In 2025, chemicals left by the chlorine (trihalomethanes) reached a yearly average of 72 ppb at the highest spot. The limit is 80. Henderson, North Las Vegas and Boulder City print their own reports.",
+      "es": "¿Su agua es del Las Vegas Valley Water District? Cerca del 90 por ciento viene del lago Mead. En 2025, los químicos que deja el cloro (trihalometanos) llegaron a un promedio anual de 72 ppb en el punto más alto. El límite es 80. Henderson, North Las Vegas y Boulder City publican sus propios informes.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
+      "link": {
+        "en": "Read the 2025 water report",
+        "es": "Leer el informe del agua de 2025"
+      }
+    },
+    {
+      "section": "well",
+      "en": "Nobody checks a home well in Nevada but its owner. In a study of 174 homes with wells, mostly in the north, about 1 in 5 had arsenic over the limit for public water. Treatment lowered it, but not always enough. Test the water before and after your filter.",
+      "es": "En Nevada nadie revisa el pozo de una casa, solo el dueño. En un estudio de 174 casas con pozo, casi todas en el norte, más o menos 1 de cada 5 tenía arsénico por encima del límite del agua pública. Los filtros lo bajaban, pero no siempre lo suficiente. Mande analizar el agua antes y después de su filtro.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2022.158277",
+      "link": {
+        "en": "See the study",
+        "es": "Ver el estudio"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Churchill"
+      ],
+      "en": "Around Fallon, home wells can hold a lot of arsenic, and some hold uranium. A federal health study of tap water at 76 homes in 2002 found arsenic from 2 to 874 ppb. The limit for public water is 10. That was before the city's arsenic plant, and it mixed town water and wells. In another older federal study, about 1 in 6 home wells deeper than 50 feet passed a limit for radioactivity. Ask the lab for all three: arsenic, uranium and radioactivity.",
+      "es": "Cerca de Fallon, los pozos de las casas pueden tener mucho arsénico, y algunos tienen uranio. Un estudio federal de salud del agua de la llave de 76 casas en 2002 encontró de 2 a 874 ppb de arsénico. El límite para el agua pública es 10. Eso fue antes de la planta de arsénico de la ciudad, y mezcló agua de la ciudad y de pozos. En otro estudio federal, también viejo, más o menos 1 de cada 6 pozos de casas de más de 50 pies de profundidad pasaba un límite de radiactividad. Pida al laboratorio las tres cosas: arsénico, uranio y radiactividad.",
+      "url": "https://extension.unr.edu/small-business-education/pub.aspx?PubID=2989",
+      "link": {
+        "en": "Read the university's page on wells here",
+        "es": "Leer la página de la universidad sobre los pozos de aquí"
+      }
+    },
+    {
+      "section": "well",
+      "zips": [
+        "89048",
+        "89060",
+        "89061"
+      ],
+      "en": "In the south of the Pahrump Valley, 3 of 47 wells tested between 2012 and 2015 had nitrate over the limit for public water, and 2 more were close. Waste from septic tanks and manure was a main source. Nitrate is dangerous for babies. Test for it every year, and before a baby comes home.",
+      "es": "En el sur del valle de Pahrump, 3 de 47 pozos analizados entre 2012 y 2015 tenían nitrato por encima del límite del agua pública, y 2 más estaban cerca. Los desechos de tanques sépticos y el estiércol eran una fuente principal. El nitrato es peligroso para los bebés. Haga la prueba cada año, y antes de que llegue un bebé a la casa.",
+      "url": "https://pvtimes.com/news/nitrates-found-in-wells-in-southern-part-of-valley/",
+      "link": {
+        "en": "Read the news story",
+        "es": "Leer la noticia"
+      }
+    },
+    {
+      "section": "well",
+      "zips": [
+        "89447"
+      ],
+      "en": "Do you have a well near Yerington, close to the old Anaconda copper mine? In 2019, many wells off the mine's land had uranium over the limit. The mine added some, and some is natural. Test for uranium and arsenic. Until you know, use bottled water for drinking and baby formula. Don't boil the water to fix it: that makes both stronger. The mine's owner used to pay for bottled water for some homes. Ask the state if it still does: 775-687-4670.",
+      "es": "¿Tiene un pozo cerca de Yerington, junto a la vieja mina de cobre Anaconda? En 2019, muchos pozos fuera del terreno de la mina tenían uranio por encima del límite. Una parte viene de la mina y otra es natural. Mande buscar uranio y arsénico. Hasta que lo sepa, use agua embotellada para tomar y preparar fórmula. No hierva el agua para arreglarla: eso concentra más los dos. El dueño de la mina pagaba agua embotellada para algunas casas. Pregunte al estado si todavía lo hace: 775-687-4670.",
+      "url": "https://thenevadaindependent.com/article/what-anaconda-left-behind-a-groundwater-plume",
+      "link": {
+        "en": "Read the 2019 news story",
+        "es": "Leer la noticia de 2019"
+      },
+      "action": {
+        "en": "If you have a well near the Anaconda mine, test it for uranium and arsenic, and ask the state about bottled water: 775-687-4670.",
+        "es": "Si tiene un pozo cerca de la mina Anaconda, mande buscar uranio y arsénico, y pregunte al estado por agua embotellada: 775-687-4670.",
+        "priority": 3
+      }
+    },
+    {
+      "section": "well",
+      "zips": [
+        "89408"
+      ],
+      "en": "If your well is near the Truckee Canal at Fernley, its water may depend on the canal. When the canal was empty for repairs in 2023, some wells near it went dry. Measure how deep the water is once a year.",
+      "es": "Si su pozo está cerca del canal Truckee en Fernley, su agua puede depender del canal. Cuando el canal estuvo vacío por reparaciones en 2023, algunos pozos cercanos se secaron. Mida una vez al año a qué profundidad está el agua.",
+      "url": "https://www.fernleyreporter.com/article/4215,truckee-canal-outage-to-end-nov-1-yet-water-woes-persist-for-fernley-well-owners-nbsp",
+      "link": {
+        "en": "Read the 2023 news story",
+        "es": "Leer la noticia de 2023"
+      }
+    },
+    {
+      "section": "well",
+      "zips": [
+        "89441",
+        "89436"
+      ],
+      "en": "In Spanish Springs, a 2006 federal study found nitrate rising in the wells that supply homes. Septic tanks at about 2,000 homes were the main source. Some homes have joined the sewer since. If you still have your own well, test it for nitrate every year.",
+      "es": "En Spanish Springs, un estudio federal de 2006 encontró que el nitrato iba subiendo en los pozos que dan agua a las casas. La fuente principal eran los tanques sépticos de unas 2,000 casas. Algunas casas ya se conectaron al drenaje. Si todavía tiene su propio pozo, mande buscar nitrato cada año.",
+      "url": "https://pubs.usgs.gov/sir/2006/5206/SIR2006-5206.pdf",
+      "link": {
+        "en": "See the study",
+        "es": "Ver el estudio"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Douglas"
+      ],
+      "en": "In parts of the Carson Valley, including Johnson Lane and the airport area, almost every well tested had arsenic over the limit for public water, a federal report said in 2024. In some other wells in the valley, nitrate was too high. Ask the lab for both.",
+      "es": "En partes del valle de Carson, como Johnson Lane y la zona del aeropuerto, casi todos los pozos analizados tenían arsénico por encima del límite del agua pública, según un informe federal de 2024. En algunos otros pozos del valle había demasiado nitrato. Pida al laboratorio los dos.",
+      "url": "https://pubs.usgs.gov/publication/ofr20241045/full",
+      "link": {
+        "en": "See the report",
+        "es": "Ver el informe"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Lyon",
+        "Churchill",
+        "Storey",
+        "Carson City"
+      ],
+      "en": "Don't eat any fish from the Carson River between Dayton and Lahontan Dam, which takes in Lahontan Reservoir, or from any water in the Lahontan Valley around Fallon. That is the state's advice, because of mercury from old mills. The advice starts at Dayton, downstream of Carson City. Taking off the skin doesn't help.",
+      "es": "No coma ningún pescado del río Carson entre Dayton y la presa Lahontan, lo que incluye el lago Lahontan, ni de ningún agua del valle Lahontan, alrededor de Fallon. Es el consejo del estado, por el mercurio de los viejos molinos de mineral. El consejo empieza en Dayton, río abajo de Carson City. Quitar la piel no ayuda.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/",
+      "link": {
+        "en": "See the state's fish advice",
+        "es": "Ver los consejos del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the Carson River between Dayton and Lahontan Dam",
+              "es": "del río Carson entre Dayton y la presa Lahontan"
+            },
+            "zips": [
+              "89403",
+              "89406",
+              "89429",
+              "89496"
+            ]
+          },
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "any water in the Lahontan Valley",
+              "es": "de ningún agua del valle Lahontan"
+            },
+            "zips": [
+              "89406",
+              "89496"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Washoe",
+        "Carson City"
+      ],
+      "en": "Because of mercury, the state says not to eat white bass from Little Washoe Lake or Big Washoe Lake.",
+      "es": "Por el mercurio, el estado dice que no se coma lobina blanca (white bass) de los lagos Little Washoe y Big Washoe.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/",
+      "link": {
+        "en": "See the state's fish advice",
+        "es": "Ver los consejos del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "white bass",
+              "es": "lobina blanca (white bass)"
+            },
+            "from": {
+              "en": "Little Washoe Lake or Big Washoe Lake",
+              "es": "de los lagos Little Washoe y Big Washoe"
+            },
+            "zips": [
+              "89704"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Pershing"
+      ],
+      "en": "Because of mercury, the state says not to eat walleye or wipers from Rye Patch Reservoir, and to eat no more than one 8-ounce meal a week of any other fish from it.",
+      "es": "Por el mercurio, el estado dice que no se coman walleye ni wipers de la presa Rye Patch, y que de cualquier otro pescado de ahí no se coma más de una porción de 8 onzas por semana.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/",
+      "link": {
+        "en": "See the state's fish advice",
+        "es": "Ver los consejos del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "walleye or wipers",
+              "es": "walleye ni wipers"
+            },
+            "from": {
+              "en": "Rye Patch Reservoir",
+              "es": "de la presa Rye Patch"
+            },
+            "zips": [
+              "89418",
+              "89419"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Humboldt"
+      ],
+      "en": "Because of mercury, the state says not to eat walleye from Chimney Reservoir.",
+      "es": "Por el mercurio, el estado dice que no se coma walleye de la presa Chimney.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/",
+      "link": {
+        "en": "See the state's fish advice",
+        "es": "Ver los consejos del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "walleye",
+              "es": "walleye"
+            },
+            "from": {
+              "en": "Chimney Reservoir",
+              "es": "de la presa Chimney"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "White Pine"
+      ],
+      "en": "Because of mercury, the state says not to eat largemouth bass or northern pike from Comins Lake.",
+      "es": "Por el mercurio, el estado dice que no se coman lobina negra (largemouth bass) ni lucio (northern pike) del lago Comins.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/",
+      "link": {
+        "en": "See the state's fish advice",
+        "es": "Ver los consejos del estado sobre el pescado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "largemouth bass or northern pike",
+              "es": "lobina negra (largemouth bass) ni lucio (northern pike)"
+            },
+            "from": {
+              "en": "Comins Lake",
+              "es": "del lago Comins"
+            },
+            "zips": [
+              "89301"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Lyon",
+        "Storey",
+        "Carson City"
+      ],
+      "en": "Old silver and gold mills left mercury, arsenic and lead in some soil along the Carson River and near Virginia City, Silver City and Dayton. It is a Superfund site. Before you dig, build a garden or move dirt, ask the state if your lot is in the risk area: 775-687-4670. In 2023 it offered homeowners free yard tests. Ask if it still does.",
+      "es": "Los viejos molinos de plata y oro dejaron mercurio, arsénico y plomo en parte del suelo a lo largo del río Carson y cerca de Virginia City, Silver City y Dayton. Es un sitio Superfund. Antes de cavar, hacer un jardín o mover tierra, pregunte al estado si su terreno está en la zona de riesgo: 775-687-4670. En 2023 ofreció a los dueños de casa análisis gratis del suelo del patio. Pregunte si todavía lo hace.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site",
+      "link": {
+        "en": "See the state's page",
+        "es": "Ver la página del estado"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "89011",
+        "89015",
+        "89002",
+        "89014"
+      ],
+      "en": "Old chemical plants in Henderson left perchlorate and other chemicals in the ground. The state has been cleaning it up for years. It isn't on EPA's Superfund list, so it isn't in that part of this report. Henderson's tap water comes from Lake Mead, not from under the site. Questions: 702-668-3900.",
+      "es": "Las viejas plantas químicas de Henderson dejaron perclorato y otros químicos en el suelo. El estado lleva años limpiándolo. No está en la lista Superfund de la EPA, así que no sale en esa parte del informe. El agua de la llave de Henderson viene del lago Mead, no de debajo del sitio. Preguntas: 702-668-3900.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/black-mountain-industrial-bmi-complex/just-for-residents",
+      "link": {
+        "en": "See the state's page for residents",
+        "es": "Ver la página del estado para vecinos"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "89003"
+      ],
+      "en": "A closed site near Beatty holds buried radioactive waste. In October 2015, rain reached metal waste in one trench, and it burst and burned. In September 2025 state inspectors found the cover in good condition. In 2025 a yearly test of well water at Beatty found no radioactive hydrogen (tritium). We found no other results for wells near the site. If you have one, ask the state: 775-687-7550.",
+      "es": "Un sitio cerrado cerca de Beatty tiene desechos radiactivos enterrados. En octubre de 2015, la lluvia llegó a unos desechos de metal en una zanja, que reventaron y se quemaron. En septiembre de 2025 los inspectores del estado encontraron la cubierta en buen estado. En 2025, una prueba anual del agua de un pozo en Beatty no encontró hidrógeno radiactivo (tritio). No encontramos otros resultados de pozos cerca del sitio. Si tiene uno, pregunte al estado: 775-687-7550.",
+      "url": "https://www.dpbh.nv.gov/regulatory/radiation-control-programs/radiation-producing-machines-program-rpm/beatty-llrw/beatty-llrw-background/",
+      "link": {
+        "en": "See the state's page",
+        "es": "Ver la página del estado"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "White Pine",
+        "Nye",
+        "Lander",
+        "Lincoln",
+        "Eureka"
+      ],
+      "en": "Open-air nuclear tests dropped radioactive dust on this county. If you or a family member lived or worked here for at least a year between January 21, 1951 and November 6, 1962, or for all of June 30 to July 31, 1962, and later got one of certain cancers, a federal law may pay $100,000. The last day to file is December 31, 2027. Free help: 702-992-6887.",
+      "es": "Las pruebas nucleares al aire libre dejaron caer polvo radiactivo en este condado. Si usted o un familiar vivió o trabajó aquí al menos un año entre el 21 de enero de 1951 y el 6 de noviembre de 1962, o todo el tiempo del 30 de junio al 31 de julio de 1962, y después tuvo uno de ciertos cánceres, una ley federal puede pagar $100,000. El último día para pedirlo es el 31 de diciembre de 2027. Ayuda gratis: 702-992-6887.",
+      "url": "https://www.unlv.edu/medicine/nevada-resep",
+      "link": {
+        "en": "Get free help with a claim",
+        "es": "Pida ayuda gratis con el reclamo"
+      },
+      "action": {
+        "en": "If you or family lived here in the 1950s or early 1960s and later had cancer, ask about the $100,000 federal payment for nuclear test fallout. It's free to ask: 702-992-6887. Claims close December 31, 2027.",
+        "es": "Si usted o su familia vivió aquí en los años 50 o a principios de los 60 y después tuvo cáncer, pregunte por el pago federal de $100,000 por las pruebas nucleares. Preguntar es gratis: 702-992-6887. El plazo termina el 31 de diciembre de 2027.",
+        "priority": 3
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "89025",
+        "89027",
+        "89034",
+        "89040",
+        "89021",
+        "89007"
+      ],
+      "en": "Open-air nuclear tests dropped radioactive dust on this part of Clark County. The law draws a line on a map, so ask if your place counts. If you or a family member lived or worked here for at least a year between January 21, 1951 and November 6, 1962, or for all of June 30 to July 31, 1962, and later got one of certain cancers, a federal law may pay $100,000. The last day to file is December 31, 2027. Free help: 702-992-6887.",
+      "es": "Las pruebas nucleares al aire libre dejaron caer polvo radiactivo en esta parte del condado de Clark. La ley marca una zona en el mapa, así que pregunte si su lugar cuenta. Si usted o un familiar vivió o trabajó aquí al menos un año entre el 21 de enero de 1951 y el 6 de noviembre de 1962, o todo el tiempo del 30 de junio al 31 de julio de 1962, y después tuvo uno de ciertos cánceres, una ley federal puede pagar $100,000. El último día para pedirlo es el 31 de diciembre de 2027. Ayuda gratis: 702-992-6887.",
+      "url": "https://www.unlv.edu/medicine/nevada-resep",
+      "link": {
+        "en": "Get free help with a claim",
+        "es": "Pida ayuda gratis con el reclamo"
+      },
+      "action": {
+        "en": "If you or family lived here in the 1950s or early 1960s and later had cancer, ask about the $100,000 federal payment for nuclear test fallout. It's free to ask: 702-992-6887. Claims close December 31, 2027.",
+        "es": "Si usted o su familia vivió aquí en los años 50 o a principios de los 60 y después tuvo cáncer, pregunte por el pago federal de $100,000 por las pruebas nucleares. Preguntar es gratis: 702-992-6887. El plazo termina el 31 de diciembre de 2027.",
+        "priority": 3
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "Nevada has many thousands of old mine openings, and the state publishes no map of them that we could find. By early 2025 it had listed about 26,000 dangerous ones and fenced or closed about 8 in 10. Stay out, and keep children and dogs close. If someone falls in, call 911 and don't go in after them. To ask about an opening: 775-684-7040.",
+      "es": "Nevada tiene muchos miles de entradas de minas viejas, y no encontramos ningún mapa del estado que las muestre. Para principios de 2025 tenía en su lista unas 26,000 peligrosas, y había cercado o cerrado más o menos 8 de cada 10. No entre, y tenga cerca a los niños y a los perros. Si alguien se cae, llame al 911 y no entre a buscarlo. Para preguntar por una entrada: 775-684-7040.",
+      "url": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml",
+      "link": {
+        "en": "See the state's safety page",
+        "es": "Ver la página de seguridad del estado"
+      }
+    },
+    {
+      "section": "home",
+      "zips": [
+        "89030",
+        "89032"
+      ],
+      "en": "Homes in Windsor Park, in North Las Vegas, have been damaged by sinking ground. Nearby, 93 new homes are being built for the families. By December 11, 2026, 38 were finished. If you own a home there, ask the state Housing Division where you stand.",
+      "es": "En Windsor Park, en North Las Vegas, el hundimiento del suelo ha dañado las casas. Cerca de ahí se construyen 93 casas nuevas para las familias. Para el 11 de diciembre de 2026 había 38 terminadas. Si es dueño de una casa ahí, pregunte a la División de Vivienda del estado cómo va su caso.",
+      "url": "https://www.ktnv.com/neighborhoods/north-las-vegas/a-new-beginning-windsor-park-families-prepare-to-leave-sinking-homes-behind",
+      "link": {
+        "en": "Read the news story",
+        "es": "Leer la noticia"
+      }
+    },
+    {
+      "section": "home",
+      "zips": [
+        "89005",
+        "89002",
+        "89015",
+        "89012"
+      ],
+      "en": "Some soil near Boulder City and southeast Henderson has natural asbestos in it. Breathing asbestos dust can cause disease years later. The only air tests we found ran for about three months in 2014, and scientists disagree on what it means for people who live here. Keep dust down: stay on paved or wet ground on windy days, and wet the soil before you dig.",
+      "es": "Parte del suelo cerca de Boulder City y del sureste de Henderson tiene asbesto natural. Respirar polvo de asbesto puede causar enfermedades años después. Las únicas pruebas del aire que encontramos duraron unos tres meses en 2014, y los científicos no están de acuerdo sobre lo que significa para la gente que vive aquí. Levante poco polvo: en días de viento camine por suelo pavimentado o mojado, y moje la tierra antes de cavar.",
+      "url": "https://www.unlv.edu/sciences/research/natural-asbestos",
+      "link": {
+        "en": "Read the university's page",
+        "es": "Leer la página de la universidad"
+      }
+    },
+    {
+      "section": "climate",
+      "zips": [
+        "89506"
+      ],
+      "en": "Around Swan Lake in Lemmon Valley, the lake has no way out, so flood water can stay a long time. A new flood map adds about 42 homes. We couldn't tell if it is final. Before you buy, or renew flood insurance, ask the county if your lot is on it: 311 or 775-328-2003.",
+      "es": "El lago Swan, en Lemmon Valley, no tiene salida, así que el agua de una inundación puede quedarse mucho tiempo. Un mapa nuevo agrega unas 42 casas a la zona de inundación. No pudimos saber si ya es definitivo. Antes de comprar, o de renovar el seguro contra inundaciones, pregunte al condado si su terreno está en el mapa: 311 o 775-328-2003.",
+      "url": "https://www.washoecounty.gov/csd/engineering_capitalprojects/drainage_and_flooding/washoe-county-fema-programs/swan_lake_remapping/index.php",
+      "link": {
+        "en": "See the county's page",
+        "es": "Ver la página del condado"
+      }
+    },
+    {
+      "section": "climate",
+      "zips": [
+        "89408"
+      ],
+      "en": "In 2008 the Truckee Canal broke and flooded 590 properties in Fernley. Work to make a break less likely was finished in May 2024, but only one part of the 31-mile canal got a new lining, as far as we could find. Ask for flood insurance prices even if your home isn't in a flood zone.",
+      "es": "En 2008 el canal Truckee se rompió e inundó 590 propiedades en Fernley. En mayo de 2024 terminaron obras para que otra rotura sea menos probable, pero solo una parte del canal de 31 millas recibió un revestimiento nuevo, hasta donde pudimos ver. Pregunte el precio del seguro contra inundaciones aunque su casa no esté en una zona de inundación.",
+      "url": "https://www.usbr.gov/mp/mpr-news/docs/factsheets/truckee-canal-fact-sheet.pdf",
+      "link": {
+        "en": "Read the federal fact sheet",
+        "es": "Leer la hoja federal (en inglés)"
+      }
+    },
+    {
+      "section": "climate",
+      "counties": [
+        "Clark"
+      ],
+      "en": "Flash floods here come mostly from July through September, even on a sunny day, when it rains in the hills. Never drive or walk into moving water, and stay out of washes, channels and storm drains.",
+      "es": "Aquí las inundaciones repentinas llegan sobre todo de julio a septiembre, incluso en un día de sol, cuando llueve en los cerros. Nunca maneje ni camine por agua en movimiento, y no entre en arroyos secos, canales ni drenajes.",
+      "url": "https://regionalflood.org/programs-services/public-information/flash-flood-safety",
+      "link": {
+        "en": "See flash flood safety",
+        "es": "Ver consejos sobre inundaciones repentinas"
+      }
+    },
+    {
+      "section": "climate",
+      "en": "Nevada is one of the three states with the most big earthquakes in the last 150 years. When the ground shakes, drop, cover and hold on, and don't run outside. Bricks can fall by the doors of old brick buildings. The fire rating in this report is FEMA's. We found no state fire map by address.",
+      "es": "Nevada es uno de los tres estados con más terremotos grandes en los últimos 150 años. Cuando tiemble, agáchese, cúbrase y agárrese, y no salga corriendo. En los edificios viejos de ladrillo pueden caer ladrillos junto a las puertas. La calificación de incendios de este informe es de FEMA. No encontramos un mapa estatal de incendios por dirección.",
+      "url": "https://nbmg.unr.edu/Geohazards/Earthquakes/Preparedness.html",
+      "link": {
+        "en": "See how to get ready",
+        "es": "Ver cómo prepararse"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Clark"
+      ],
+      "en": "Smog (ozone) is the main air problem in the Las Vegas area, mostly from April through September. EPA rates it 'Serious' against its limit. For blowing dust from a lot or a building site, call the county dust line: 702-385-3878. The county also had 220 cases of Valley fever in 2025, from a fungus in the soil. If you have a cough or fever for more than a week, ask your doctor for a Valley fever test.",
+      "es": "El smog (ozono) es el mayor problema del aire en la zona de Las Vegas, sobre todo de abril a septiembre. La EPA lo califica de 'Serio' frente a su límite. Si se levanta polvo de un terreno o una construcción, llame a la línea del condado: 702-385-3878. El condado también tuvo 220 casos de fiebre del valle en 2025, por un hongo de la tierra. Si tiene tos o fiebre por más de una semana, pida a su médico una prueba de fiebre del valle.",
+      "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints",
+      "link": {
+        "en": "Report dust",
+        "es": "Reportar polvo"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Washoe"
+      ],
+      "en": "Air here is good on most days. Wildfire smoke and summer ozone can bring bad ones. In 2021 the county had 35 days that were unhealthy for at least some people. In 2023 it had none. For smells, smoke or dust from a business, call Northern Nevada Public Health: 775-784-7200.",
+      "es": "Aquí el aire es bueno la mayoría de los días. El humo de incendios y el ozono del verano pueden traer días malos. En 2021 el condado tuvo 35 días dañinos al menos para algunas personas. En 2023 no tuvo ninguno. Si hay olores, humo o polvo de un negocio, llame a Northern Nevada Public Health: 775-784-7200.",
+      "url": "https://nnph.org/files/air-quality/reports/trends/Trends-2015-24.pdf",
+      "link": {
+        "en": "See the county's air report",
+        "es": "Ver el informe del aire del condado"
+      }
+    },
+    {
+      "section": "air",
+      "not_counties": [
+        "Clark",
+        "Washoe"
+      ],
+      "en": "For smells, smoke or dust from a business or a mine, call the state (NDEP): 775-687-4670. For a chemical spill: 1-888-331-6337. If someone is in danger, call 911 first.",
+      "es": "Si hay olores, humo o polvo de un negocio o una mina, llame al estado (NDEP): 775-687-4670. Si hay un derrame químico: 1-888-331-6337. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://serc.nv.gov/resources/report-a-spill",
+      "link": {
+        "en": "Report a spill",
+        "es": "Reportar un derrame"
+      }
+    }
+  ],
+  "fish_list": {"url": "https://www.ndow.org/blog/mercury-in-fish/", "read": "2026-12-29"},
+  "must_have": {
+    "tribal": [
+      "090400302",
+      "093200067",
+      "093200161",
+      "093200162",
+      "093200163",
+      "093200164",
+      "093200165",
+      "093200166",
+      "093200168",
+      "093200169",
+      "093200171",
+      "093200172",
+      "093200359",
+      "093200360",
+      "093200362",
+      "093200364",
+      "093200366",
+      "093200369",
+      "093200372",
+      "093200373",
+      "093200376",
+      "093200379"
+    ],
+    "files": [
+      "local-facts.json"
+    ]
+  }
+}

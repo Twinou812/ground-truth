@@ -1,0 +1,120 @@
+{
+  "where_it_comes_from": "A news list from October 2026 names three smaller data centers running now, in Marshall and McCracken counties. There may be others. Much bigger ones are planned. One is being built now in Hawesville, in Hancock County, where an aluminum smelter used to be. Its steel frame started going up in November 2026. It isn't running yet. Its first part is due in the second half of 2027. Anthropic, the company behind the AI that wrote this card, has leased it for 20 years. The same list names plans in Barren, Bell, Boyd, Carroll, Christian, Fayette, Greenup, Jefferson, Mason, McCracken, Mercer, Oldham, Pike and Simpson counties. Plans change fast, and some may never be built.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. In Hawesville, the developer's state filing of August 2026 said its air permit for backup generators was still to come. We found no study of neighbors of Kentucky data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: the noise study for the Hawesville site was not finished in August 2026. The state commission told the developer to file it, with a study of the air, within 30 days of finishing them. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452",
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf",
+        "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers will use in Kentucky, or the effect on any one town's supply, because we found no statewide number and plans are still changing.",
+      "certainty": "unknown",
+      "who_studied": "The Hawesville developer's own filing with the state, August 2026. It says cooling will run in a closed loop, without water from the Ohio River or town drinking water. It says the old smelter used 550,000 gallons a day, and that its own allowed amount is that or less. It gives no daily number for the data center. We couldn't tell where the water would come from. These are the company's words, not measurements. The news list of other planned sites gives no water use.",
+      "sources": [
+        "https://psc.ky.gov/pscecf/2026-00115/mkurtz%40bkllawfirm.com/08142026011725/TeraWulf_Energy_Plan__Attachments.pdf",
+        "https://www.newsfromthestates.com/article/see-where-data-center-developers-are-looking-build-kentucky"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. The Kentucky Public Service Commission approved the Hawesville power contract on August 21, 2026. The company says other people's bills won't rise. That is its claim. An order by the governor on August 6, 2026 says developers must show they can meet their needs without raising rates for existing customers. We found no study of data centers and household bills in Kentucky.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115",
+        "https://kaco.org/articles/beshear-issues-executive-order-establishing-framework-for-data-centers/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed and depend on the site. Kentucky gives large data centers a break on the state sales tax. Since June 2025, projects in any county can qualify.",
+      "certainty": "contested",
+      "who_studied": "A June 2025 notice from the Kentucky Department of Revenue, and a news report from April 2026 that says the tax break lasts 50 years. We found no state count of the jobs created or the tax given up.",
+      "sources": [
+        "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202025%20-%20Jun.pdf",
+        "https://www.wvxu.org/2026-04-15/kentucky-data-center-regulations-stripped-from-bill-as-legislative-session-closes"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Hawesville data center, power for its computers",
+      "value": "401",
+      "unit": "megawatts at most",
+      "note": "Being built, not running yet. Leased to Anthropic for 20 years, announced July 6, 2026. The whole site may draw up to 482 megawatts, by the developer's own state filing.",
+      "source": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf/"
+    },
+    {
+      "label": "Least a company must spend to get the state sales tax break",
+      "value": "$25 million",
+      "unit": "or more",
+      "note": "In counties under 50,000 people. It is $100 million in counties from 50,000 to 100,000 people, and $450 million in larger ones. This is a tax rule, not a health limit.",
+      "source": "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%202025%20-%20Jun.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your county fiscal court, city council and planning meetings. Zoning and land deals are decided there. You have a right to attend. A board doesn't have to let you speak, so ask first. A special meeting needs only 24 hours' notice.",
+      "cost": "free",
+      "source": "https://www.ag.ky.gov/Press%20Release%20Attachments/2025%20Open%20Records%20Open%20Meetings%20Guide.pdf"
+    },
+    {
+      "step": "Ask the developer and your county, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? The governor's August 2026 order says developers must file an energy plan and answer questions from local people. Ask when and where they will do that.",
+      "cost": "free",
+      "source": "https://kaco.org/articles/beshear-issues-executive-order-establishing-framework-for-data-centers/"
+    },
+    {
+      "step": "Ask for the papers. People who live in Kentucky can write to the state, county or city for public records. The office must answer within five business days. Looking is free, and copies often cost about 10 cents a page. If it says no, you can appeal to the Attorney General.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://www.ag.ky.gov/Press%20Release%20Attachments/2025%20Open%20Records%20Open%20Meetings%20Guide.pdf"
+    },
+    {
+      "step": "Speak up about power costs. The Public Service Commission decides power contracts for the companies it covers, not city-owned ones. Call 1-800-772-4636 and ask how to comment on a case. Hawesville's papers are online under case 2026-00115. Look there for the noise and air studies when they are done.",
+      "cost": "free",
+      "source": "https://psc.ky.gov/Case/ViewCaseFilings/2026-00115"
+    },
+    {
+      "step": "Smoke, dust or a strong smell? Write down the date, time and what you noticed. Use the state's online complaint form. You can leave out your name. For a spill or chemical release, call 800-928-2380. If anyone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Kentucky Public Service Commission (1-800-772-4636)",
+      "why": "Power contracts and bills. Weekdays, 8 to 5. It doesn't cover city-owned or TVA power companies.",
+      "url": "https://psc.ky.gov/Home/Complaints"
+    },
+    {
+      "name": "Your county fiscal court and city council",
+      "why": "Zoning, land deals and local pauses. In 2026 Nelson County passed a one-year pause, and Mason County rezoned more than 2,000 acres.",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2026/07/09/kentucky-counties-weigh-data-center-growth-as-moratoriums-spread"
+    },
+    {
+      "name": "Kentucky Division for Air Quality",
+      "why": "Online form for smoke, dust and smells. To check on a complaint you made, call 502-782-6592.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    },
+    {
+      "name": "Kentucky environmental emergency line (800-928-2380)",
+      "why": "A spill or a chemical release. Call 911 first if anyone is in danger.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Air/Pages/Air-Pollution-Complaints.aspx"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. Anthropic has a 20-year lease on the data center being built in Hawesville, Hancock County. The developer, TeraWulf, announced it on July 6, 2026, and said it is worth about $19 billion in rent. News reports from that day are the source, and they are linked on this card. Ground Truth takes no side for or against data centers. Much about data centers in Kentucky is not public or keeps changing. The water, noise and power facts here are mostly the company's own words, and nobody can measure a place that isn't running. We read a news list of planned sites, not a state list. A state bill on data centers failed in April 2026. We haven't read the governor's order itself, so we can't say how much force it has. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky overlay written 2026-12-26 by an AI helper. Second reader: December 27, 2026 (see CHECK-KY-CARDS-2.md). NOBODY HAS CALLED ANY NUMBER. THIS CARD AGES FAST: recheck in January 2027. DISCLOSURE FOR THE OWNER: Claude, made by Anthropic, wrote this card, and Anthropic is the tenant of the largest project on it. The owner has decided such a line stays (Dec 26, 2026). It stands at the start of honest_limits, and is repeated in where_it_comes_from and in the first limit, with the date and source. Please don't drop it silently. The news came from TeraWulf; no page of Anthropic's own was read. (1) LEASE: https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf/ , July 6, 2026, read again today: 'The lease will run for 20 years', 'approximately $19 billion of contracted lease revenue over its initial term', 'up to 401MW of IT capacity', first part second half of 2027, all by early 2028. Second source https://spectrumnews1.com/ky/louisville/news/2026/07/06/ai-company-anthropic-commits-to-long-term-hawesville-campus (read by the source writer). A web search on December 26 showed no headline saying the lease had changed; the newer stories were not opened. (2) POWER, WATER, NOISE, GENERATORS: the developer's energy plan filed August 14, 2026, read by the source writer: 482 MW (whole site), 401 (computers); closed loop; 'at or below' the smelter's 550,000 gallons a day; air permit and noise study still to come. Power is sold by Kenergy, bought on the regional market through Big Rivers. HUMAN CHECK: where the water comes from. (3) Commission order of August 21, 2026: seen on the case page, order itself not opened. (4) OTHER SITES: https://www.newsfromthestates.com/article/see-where-data-center-developers-are-looking-build-kentucky , July 7, updated October 22, 2026. Running: Marshall (150 and 25 megawatts) and McCracken (60). 'Smaller' means next to the planned ones. The Wolfe County one was reported shutting down in July and is left off. TeraWulf also plans a site on the Boyd and Greenup county line; nothing read ties Anthropic to it. (5) TAX: House Bill 775, in force June 27, 2025; 50 years from WVXU, April 15, 2026, which also says House Bill 593 failed. (6) GOVERNOR: Executive Order 2026-494, from the county association's page; the order itself was not read. (7) LOCAL: https://spectrumnews1.com/ky/louisville/news/2026/07/09/kentucky-counties-weigh-data-center-growth-as-moratoriums-spread , July 9, 2026 (Nelson, Mason; London drafted a two-year pause). (8) MEETINGS AND RECORDS: Attorney General's 2025 guide, read today: residents only (KRS 61.872), five business days (KRS 61.880), ten cents a page 'reasonable', no duty to take public comment, 24 hours for special meetings. (9) 1-800-772-4636: commission complaints page. How the public comments on a power case was not read: call. Health statements 1, 2 and 4 are word for word from the checked West Virginia and base cards; the IARC, noise and Columbia citations were not read again. 'We found no study' rests on the Kentucky studies job of December 26, which did not search for data centers by name in every database. SECOND READER, December 27, 2026: LEASE read at both sources: DatacenterDynamics, 'The lease will run for 20 years', 'up to 401MW of IT capacity', 'second half of 2027', 'fully operational by early 2028'; Spectrum News, 'announced a 20-year lease with AI company Anthropic at its Justified Data campus in Hancock County', 'designed for 401 megawatts of critical IT load'. The developer's own state filing (a third source) says it too, and '482 MW data center currently being constructed'. BUILDING: DatacenterDynamics, November 20, 2026, 'First structural steel is going up', still names Anthropic as tenant: https://www.datacenterdynamics.com/en/news/terawulf-starts-construction-at-kentucky-data-center-campus/ . COMMISSION ORDER, August 21, 2026, as described on the case page: approves the contract; the developer must file its noise assessment and air modeling within 30 days of finishing. GOVERNOR'S ORDER: the county association page says 'Engage openly with local leaders and residents, answering questions'. It names no required meeting, so 'meet with people locally' is gone. The headline about the order's force was never read, so it is gone too. The filing says water use is 'at or below the amount historically authorized'. The Mason County plan is Meta's, by the same news list; not on the card."
+}

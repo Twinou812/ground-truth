@@ -1,0 +1,1262 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   630,
+   641
+  ],
+  [
+   644,
+   658
+  ]
+ ],
+ "water_lookup": "https://echo.epa.gov/",
+ "water_office": {
+  "phone": "5737515331",
+  "free": "8003614827",
+  "en": "the state's Public Drinking Water Branch",
+  "es": "a la oficina estatal de agua potable"
+ },
+ "links": {
+  "boil": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+  "radon": "https://health.mo.gov/prevention/environmental-factors/radon",
+  "pfas": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas"
+ },
+ "fish_list": {
+  "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "65650"
+   ],
+   "basis": {
+    "en": "the state's list of boil water orders",
+    "es": "la lista estatal de órdenes de hervir el agua"
+   },
+   "heading": {
+    "en": "Water advice for Flemington Public Water System, in Polk County",
+    "es": "Consejo sobre el agua para Flemington Public Water System, en el condado de Polk"
+   },
+   "action": {
+    "en": "If your water is from Flemington Public Water System: boil it hard for three to five minutes before you drink, cook, brush teeth or mix formula. The state's list has a boil order for E. coli there since October 26, 2026. Ask if it has ended: 800-361-4827.",
+    "es": "Si su agua viene de Flemington Public Water System: hiérvala a borbotones de tres a cinco minutos antes de tomar, cocinar, cepillarse los dientes o preparar fórmula. La lista del estado tiene ahí una orden de hervir por E. coli desde el 26 de octubre de 2026. Pregunte si ya terminó: 800-361-4827.",
+    "priority": -1,
+    "systems": [
+     "MO5010903"
+    ]
+   },
+   "en": "Is your water from Flemington Public Water System? It is on the state's list of boil water orders, since October 26, 2026, for E. coli, a sign of human or animal waste. The list was last changed on December 1, 2026, so the order may have ended since. Ask the people who run your water, or the state: 800-361-4827. Until they say it ended, don't use the water as it comes. First boil it hard for three to five minutes, as the state says. Do that for drinking, cooking, brushing teeth, ice and baby formula.",
+   "es": "¿Su agua viene de Flemington Public Water System? Está en la lista estatal de órdenes de hervir el agua, desde el 26 de octubre de 2026, por E. coli, señal de desechos humanos o de animales. La lista se cambió por última vez el 1 de diciembre de 2026, así que la orden puede haber terminado. Pregunte a quienes manejan su agua, o al estado: 800-361-4827. Hasta que le digan que terminó, no use el agua como sale. Primero hiérvala a borbotones de tres a cinco minutos, como dice el estado. Hágalo para tomar, cocinar, cepillarse los dientes, hacer hielo y preparar fórmula.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "64836"
+   ],
+   "basis": {
+    "en": "the state's list of boil water orders",
+    "es": "la lista estatal de órdenes de hervir el agua"
+   },
+   "heading": {
+    "en": "Water advice for Sunset Mobile Home Park, in Jasper County",
+    "es": "Consejo sobre el agua para Sunset Mobile Home Park, en el condado de Jasper"
+   },
+   "action": {
+    "en": "If your water is from Sunset Mobile Home Park: boil it hard for three to five minutes before you drink, cook, brush teeth or mix formula. The state's list has a boil order for E. coli there since September 15, 2026. Ask if it has ended: 800-361-4827.",
+    "es": "Si su agua viene de Sunset Mobile Home Park: hiérvala a borbotones de tres a cinco minutos antes de tomar, cocinar, cepillarse los dientes o preparar fórmula. La lista del estado tiene ahí una orden de hervir por E. coli desde el 15 de septiembre de 2026. Pregunte si ya terminó: 800-361-4827.",
+    "priority": -1,
+    "systems": [
+     "MO5048021"
+    ]
+   },
+   "en": "Is your water from Sunset Mobile Home Park? It is on the state's list of boil water orders, since September 15, 2026, for E. coli, a sign of human or animal waste. The list was last changed on December 1, 2026, so the order may have ended since. Ask the people who run your water, or the state: 800-361-4827. Until they say it ended, don't use the water as it comes. First boil it hard for three to five minutes, as the state says. Do that for drinking, cooking, brushing teeth, ice and baby formula.",
+   "es": "¿Su agua viene de Sunset Mobile Home Park? Está en la lista estatal de órdenes de hervir el agua, desde el 15 de septiembre de 2026, por E. coli, señal de desechos humanos o de animales. La lista se cambió por última vez el 1 de diciembre de 2026, así que la orden puede haber terminado. Pregunte a quienes manejan su agua, o al estado: 800-361-4827. Hasta que le digan que terminó, no use el agua como sale. Primero hiérvala a borbotones de tres a cinco minutos, como dice el estado. Hágalo para tomar, cocinar, cepillarse los dientes, hacer hielo y preparar fórmula.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Benton"
+   ],
+   "en": "The state's list has a boil water order at Cole Camp Lakeside Resort since October 24, 2026, for E. coli, a sign of human or animal waste. The order is only for that place, not the towns around it. The list was last changed on December 1, 2026. Going there? Ask first, or call the state: 800-361-4827.",
+   "es": "La lista del estado tiene una orden de hervir el agua en Cole Camp Lakeside Resort desde el 24 de octubre de 2026, por E. coli, señal de desechos humanos o de animales. La orden es solo para ese lugar, no para los pueblos de alrededor. La lista se cambió por última vez el 1 de diciembre de 2026. ¿Va a ir? Pregunte antes, o llame al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Taney"
+   ],
+   "en": "The state's list has a boil water order at Ozark Beach Resort since December 6, 2024, for E. coli, a sign of human or animal waste. The order is only for that place, not the towns around it. The list was last changed on December 1, 2026. Going there? Ask first, or call the state: 800-361-4827.",
+   "es": "La lista del estado tiene una orden de hervir el agua en Ozark Beach Resort desde el 6 de diciembre de 2024, por E. coli, señal de desechos humanos o de animales. La orden es solo para ese lugar, no para los pueblos de alrededor. La lista se cambió por última vez el 1 de diciembre de 2026. ¿Va a ir? Pregunte antes, o llame al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Lawrence"
+   ],
+   "en": "The state's list has boil water orders at two places in Lawrence County: Fellowship Baptist Church, since July 9, 2026, for E. coli, a sign of human or animal waste, and Country Junction, since October 8, 2026, because the germ killer in the water was missing. Each order is only for that place, not the towns around it. The list was last changed on December 1, 2026. Going there? Ask first, or call the state: 800-361-4827.",
+   "es": "La lista del estado tiene órdenes de hervir el agua en dos lugares del condado de Lawrence: Fellowship Baptist Church, desde el 9 de julio de 2026, por E. coli, señal de desechos humanos o de animales, y Country Junction, desde el 8 de octubre de 2026, porque faltaba el desinfectante en el agua. Cada orden es solo para ese lugar, no para los pueblos de alrededor. La lista se cambió por última vez el 1 de diciembre de 2026. ¿Va a ir? Pregunte antes, o llame al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "64477"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Plattsburg, in Clinton County",
+    "es": "Consejo sobre el agua para Plattsburg, en el condado de Clinton"
+   },
+   "action": {
+    "en": "If your water is from Plattsburg: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask the city for the newest test: 816-539-2148.",
+    "es": "Si su agua viene de Plattsburg: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida a la ciudad la prueba más nueva: 816-539-2148.",
+    "priority": -1,
+    "systems": [
+     "MO1010648"
+    ]
+   },
+   "en": "Is your water from Plattsburg? In its newest lead test in EPA's file, for a test period that runs from January 2026 to December 2028, 1 in 10 taps tested had 15.5 parts per billion (ppb) or more. The action level is 15. In the three years before, it was 1.1. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Plattsburg? En su prueba de plomo más nueva del archivo de la EPA, de un periodo que va de enero de 2026 a diciembre de 2028, 1 de cada 10 llaves analizadas tenía 15.5 partes por mil millones (ppb) o más. El nivel de acción es 15. En los tres años anteriores era 1.1. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "65076"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Cole County Public Water Supply District 5, in Cole County",
+    "es": "Consejo sobre el agua para Cole County Public Water Supply District 5, en el condado de Cole"
+   },
+   "action": {
+    "en": "If your water is from Cole County Public Water Supply District 5: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask the people who run it for the newest test, or call the state: 800-361-4827.",
+    "es": "Si su agua viene de Cole County Public Water Supply District 5: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida a quienes lo manejan la prueba más nueva, o llame al estado: 800-361-4827.",
+    "priority": -1,
+    "systems": [
+     "MO3024164"
+    ]
+   },
+   "en": "Is your water from Cole County Public Water Supply District 5? In its newest lead test in EPA's file, for a test period that runs from January 2024 to December 2026, 1 in 10 taps tested had 15.1 parts per billion (ppb) or more. The action level is 15. In the three years before, it was 3.6. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Cole County Public Water Supply District 5? En su prueba de plomo más nueva del archivo de la EPA, de un periodo que va de enero de 2024 a diciembre de 2026, 1 de cada 10 llaves analizadas tenía 15.1 partes por mil millones (ppb) o más. El nivel de acción es 15. En los tres años anteriores era 3.6. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Jefferson"
+   ],
+   "about": [
+    "MO6048100"
+   ],
+   "basis": {
+    "en": "the lead tests in EPA's file",
+    "es": "las pruebas de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Leonards Mobile Home Park, in Jefferson County",
+    "es": "Consejo sobre el agua para Leonards Mobile Home Park, en el condado de Jefferson"
+   },
+   "en": "Is your water from Leonards Mobile Home Park? In EPA's file, for July to December 2025, 1 in 10 taps tested had 197.8 parts per billion (ppb) of lead or more. The action level is 15. For January to June 2026 it was 10.6, which is under it. Lead can come and go. Until your tap is tested, we'd use a filter certified for lead, or bottled water, to drink, cook and mix formula. Boiling doesn't help. EPA's file also shows a lead and copper rule violation open since March 31, 2026. It doesn't say which step was missed. Ask the state: 800-361-4827.",
+   "es": "¿Su agua viene de Leonards Mobile Home Park? En el archivo de la EPA, de julio a diciembre de 2025, 1 de cada 10 llaves analizadas tenía 197.8 partes por mil millones (ppb) de plomo o más. El nivel de acción es 15. De enero a junio de 2026 era 10.6, por debajo de ese nivel. El plomo puede ir y venir. Hasta que analicen su llave, nosotros usaríamos un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. El archivo también muestra una violación de la regla del plomo y el cobre abierta desde el 31 de marzo de 2026. No dice qué paso faltó. Pregunte al estado: 800-361-4827.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Christian"
+   ],
+   "en": "Is your water from Twin Ridges Park in Christian County? In EPA's file, for July to December 2025, 1 in 10 taps tested had 27.1 parts per billion of lead or more. For January to June 2026 it was 5.4. The action level is 15. No ZIP code list can show this system. Ask for a test of your own tap, or call the state: 800-361-4827.",
+   "es": "¿Su agua viene de Twin Ridges Park, en el condado de Christian? En el archivo de la EPA, de julio a diciembre de 2025, 1 de cada 10 llaves analizadas tenía 27.1 partes por mil millones de plomo o más. De enero a junio de 2026 era 5.4. El nivel de acción es 15. Ninguna lista por código postal puede mostrar este sistema. Pida una prueba de su propia llave, o llame al estado: 800-361-4827.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "63435"
+   ],
+   "basis": {
+    "en": "the state's tests for PFAS",
+    "es": "las pruebas de PFAS del estado"
+   },
+   "heading": {
+    "en": "Water advice for Canton, in Lewis County",
+    "es": "Consejo sobre el agua para Canton, en el condado de Lewis"
+   },
+   "action": {
+    "en": "If your water is from Canton: use a filter certified for PFAS, or bottled water, to drink, cook and mix baby formula until you see newer tests. Boiling doesn't take PFAS out. This advice is ours, not an order from the state. Ask the city for its newest test: 573-288-4413.",
+    "es": "Si su agua viene de Canton: use un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que vea pruebas más nuevas. Hervir el agua no quita los PFAS. Este consejo es nuestro, no una orden del estado. Pida a la ciudad su prueba más nueva: 573-288-4413.",
+    "priority": -1,
+    "systems": [
+     "MO2010134"
+    ]
+   },
+   "en": "Is your water from Canton? In the state's tests of treated water, PFOA, a PFAS (forever chemical), averaged 21 parts per trillion: 23 in July 2022, then 21 and 19 in August 2022. We worked out the average. The federal limit is 4, and it doesn't apply yet. We found nothing newer. Until you see a newer number, we'd use a filter certified for PFAS, or bottled water, to drink, cook and mix formula. Boiling doesn't help. That is our careful choice, not an order from the state.",
+   "es": "¿Su agua viene de Canton? En las pruebas del estado del agua tratada, el PFOA, un PFAS (químico eterno), tenía un promedio de 21 partes por billón: 23 en julio de 2022, y luego 21 y 19 en agosto de 2022. Nosotros calculamos el promedio. El límite federal es 4, y todavía no se aplica. No encontramos nada más nuevo. Hasta que vea un número más nuevo, nosotros usaríamos un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Es nuestra opción por precaución, no una orden del estado.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "65582"
+   ],
+   "basis": {
+    "en": "the state's tests for PFAS",
+    "es": "las pruebas de PFAS del estado"
+   },
+   "heading": {
+    "en": "Water advice for Vienna, in Maries County",
+    "es": "Consejo sobre el agua para Vienna, en el condado de Maries"
+   },
+   "action": {
+    "en": "If your water is from Vienna: use a filter certified for PFAS, or bottled water, to drink, cook and mix baby formula until you see newer tests. Boiling doesn't take PFAS out. This advice is ours, not an order from the state. Ask the city for its newest test: 573-422-3549.",
+    "es": "Si su agua viene de Vienna: use un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que vea pruebas más nuevas. Hervir el agua no quita los PFAS. Este consejo es nuestro, no una orden del estado. Pida a la ciudad su prueba más nueva: 573-422-3549.",
+    "priority": -1,
+    "systems": [
+     "MO3010822"
+    ]
+   },
+   "en": "Is your water from Vienna? In the state's tests of treated water, PFOS, a PFAS (forever chemical), was 20 parts per trillion in both samples of November 4, 2024. The federal limit is 4, and it doesn't apply yet. We found nothing newer. Until you see a newer number, we'd use a filter certified for PFAS, or bottled water, to drink, cook and mix formula. Boiling doesn't help. That is our careful choice, not an order from the state.",
+   "es": "¿Su agua viene de Vienna? En las pruebas del estado del agua tratada, el PFOS, un PFAS (químico eterno), era de 20 partes por billón en las dos muestras del 4 de noviembre de 2024. El límite federal es 4, y todavía no se aplica. No encontramos nada más nuevo. Hasta que vea un número más nuevo, nosotros usaríamos un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Es nuestra opción por precaución, no una orden del estado.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO5010903"
+   ],
+   "en": "The state's list has a boil order here. What to do is in the box above.",
+   "es": "La lista del estado tiene una orden de hervir aquí. Qué hacer está en el recuadro de arriba.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO5048021"
+   ],
+   "en": "The state's list has a boil order here. What to do is in the box above.",
+   "es": "La lista del estado tiene una orden de hervir aquí. Qué hacer está en el recuadro de arriba.",
+   "url": "https://dnr.mo.gov/water/alerts-hazards/boil-orders",
+   "link": {
+    "en": "Open the state's boil order list",
+    "es": "Abrir la lista estatal de órdenes de hervir (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO1010648"
+   ],
+   "en": "What to do about lead is in the box above. Ask for the newest test, and what your own pipe is made of.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pida la prueba más nueva, y pregunte de qué es su propia tubería.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3024164"
+   ],
+   "en": "What to do about lead is in the box above. Ask for the newest test, and what your own pipe is made of.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pida la prueba más nueva, y pregunte de qué es su propia tubería.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO2010134"
+   ],
+   "en": "What to do about PFAS is in the box above. The same tests had PFOS, another PFAS, at an average of 5.7. They are from 2022, so ask what has changed since.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. Las mismas pruebas tenían PFOS, otro PFAS, con un promedio de 5.7. Son de 2022, así que pregunte qué ha cambiado.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3010822"
+   ],
+   "en": "What to do about PFAS is in the box above. The same treated water had up to 9.4 of PFHxS, another PFAS. One well had 22 of PFOS before treatment, in October 2024. Ask if that well is still used.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. La misma agua tratada tenía hasta 9.4 de PFHxS, otro PFAS. Un pozo tenía 22 de PFOS antes del tratamiento, en octubre de 2024. Pregunte si todavía se usa ese pozo.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3010720"
+   ],
+   "en": "In the state's tests, treated water from Well 5 had 12 parts per trillion of PFOS in May 2024 and 10 in December 2024. That averages 11, by our math. Treated water from Well 2 had 9.3, then none was found. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-451-2000.",
+   "es": "En las pruebas del estado, el agua tratada del pozo 5 tenía 12 partes por billón de PFOS en mayo de 2024 y 10 en diciembre de 2024. El promedio es 11, según nuestro cálculo. El agua tratada del pozo 2 tenía 9.3, y luego no se encontró. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-451-2000.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3010130"
+   ],
+   "en": "In the state's records, tests tied to Well 8 had 10.3 and 9.8 parts per trillion of PFOS. The state lists them as well water before treatment, so your tap may differ. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-346-3600.",
+   "es": "En los registros del estado, las pruebas ligadas al pozo 8 tenían 10.3 y 9.8 partes por billón de PFOS. El estado las tiene como agua del pozo antes del tratamiento, así que su llave puede ser distinta. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-346-3600.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3010712"
+   ],
+   "en": "In the state's records, one test tied to Well 4 had 9.9 parts per trillion of PFOS, and another found none. In EPA's tests PFHxS, another PFAS, averaged 14.2 at one place, by our math. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-265-7013.",
+   "es": "En los registros del estado, una prueba ligada al pozo 4 tenía 9.9 partes por billón de PFOS, y en otra no se encontró. En las pruebas de la EPA el PFHxS, otro PFAS, tenía un promedio de 14.2 en un lugar, según nuestro cálculo. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-265-7013.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO4010002"
+   ],
+   "en": "In the state's 2022 tests of treated water, PFOA was 7.8, 7.2 and 9.4 parts per trillion. That averages 8.1, by our math. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-722-3156.",
+   "es": "En las pruebas del estado de 2022 del agua tratada, el PFOA era de 7.8, 7.2 y 9.4 partes por billón. El promedio es 8.1, según nuestro cálculo. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-722-3156.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO2010440"
+   ],
+   "en": "In the state's 2022 tests of treated water, PFOA was up to 5.6 parts per trillion and PFOS up to 4.4. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-655-4301.",
+   "es": "En las pruebas del estado de 2022 del agua tratada, el PFOA llegó a 5.6 partes por billón y el PFOS a 4.4. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-655-4301.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO6048106"
+   ],
+   "en": "In a test of this system's treated water from March 2025, PFOS was 5.9 parts per trillion. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 800-361-4827.",
+   "es": "En una prueba del agua tratada de este sistema de marzo de 2025, el PFOS era de 5.9 partes por billón. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 800-361-4827.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO5010446"
+   ],
+   "en": "In tests of this system's water, PFOA was 6.2 parts per trillion once. The other tests found none. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 417-682-5554.",
+   "es": "En las pruebas del agua de este sistema, el PFOA era de 6.2 partes por billón una vez. En las otras no se encontró. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 417-682-5554.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO3024159"
+   ],
+   "en": "In tests of this system's water, PFOA was 5.8 parts per trillion once. The other tests found none. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-619-1848.",
+   "es": "En las pruebas del agua de este sistema, el PFOA era de 5.8 partes por billón una vez. En las otras no se encontró. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-619-1848.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO4024368"
+   ],
+   "en": "In the state's records, the newest tests of treated water here, from November 2024, had 4.4 and 4.9 parts per trillion of PFOS. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-783-3460.",
+   "es": "En los registros del estado, las pruebas más nuevas del agua tratada de aquí, de noviembre de 2024, tenían 4.4 y 4.9 partes por billón de PFOS. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-783-3460.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO6010719"
+   ],
+   "en": "In 2024 tests of this system's water, PFOA was up to 4.9 parts per trillion. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 636-477-6600.",
+   "es": "En las pruebas de 2024 del agua de este sistema, el PFOA llegó a 4.9 partes por billón. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 636-477-6600.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO5010754"
+   ],
+   "en": "In tests of this system's water, one result for PFOS was 4.3 parts per trillion. This system has more than one source, so this may not be the water at your home. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 417-831-8881.",
+   "es": "En las pruebas del agua de este sistema, un resultado de PFOS era de 4.3 partes por billón. Este sistema tiene más de una fuente, así que quizás esta no sea el agua de su casa. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 417-831-8881.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO2024499"
+   ],
+   "en": "In EPA's tests of this system's treated water, the highest result for PFOA was 6.3 parts per trillion. PFOA and PFOS are PFAS (forever chemicals). The federal limit is 4 for each, as a yearly average, and it doesn't apply yet. One high test isn't a violation. Ask for the newest test, and what the plan is: 573-221-6615.",
+   "es": "En las pruebas de la EPA del agua tratada de este sistema, el resultado más alto de PFOA fue de 6.3 partes por billón. El PFOA y el PFOS son PFAS (químicos eternos). El límite federal es 4 para cada uno, como promedio del año, y todavía no se aplica. Una prueba alta no es una violación. Pida la prueba más nueva, y pregunte cuál es el plan: 573-221-6615.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "MO4061660"
+   ],
+   "en": "What to do about radium is in the box above. EPA's file has 9.18 picocuries per liter as the average for July 2025 to June 2026. The limit is 5. It also shows a violation of the rule that protects well water from germs, open since September 3, 2022. It doesn't say that germs were found. Ask what the plan is, or call the state: 800-361-4827.",
+   "es": "Qué hacer sobre el radio (Radium) está en el recuadro de arriba. El archivo de la EPA tiene 9.18 picocuries por litro como promedio de julio de 2025 a junio de 2026. El límite es 5. También muestra una violación de la regla que protege de gérmenes el agua de pozo, abierta desde el 3 de septiembre de 2022. No dice que se hayan encontrado gérmenes. Pregunte cuál es el plan, o llame al estado: 800-361-4827.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "Camden"
+   ],
+   "en": "The state found PFAS (forever chemicals) at a small system in Camden County that no ZIP code list can show: 5-81 Motel and Campground. In late 2025, its two wells each had up to 19 parts per trillion of PFOS before any treatment. The federal limit is 4, and it doesn't apply yet. If you live there, ask what comes out of the tap, or call the state: 800-361-4827.",
+   "es": "El estado encontró PFAS (químicos eternos) en un sistema pequeño del condado de Camden que ninguna lista por código postal puede mostrar: 5-81 Motel and Campground. A fines de 2025, sus dos pozos tenían hasta 19 partes por billón de PFOS cada uno antes de cualquier tratamiento. El límite federal es 4, y todavía no se aplica. Si vive ahí, pregunte qué sale de la llave, o llame al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "counties": [
+    "St. Francois"
+   ],
+   "en": "The state found PFAS (forever chemicals) at Farmington Assisted Living Center, a small system in St. Francois County that no ZIP code list can show. In late 2022, its treated water averaged 6.5 parts per trillion of PFOS, by our math. The federal limit is 4, and it doesn't apply yet. If someone you love lives there, ask for the newest test, or call the state: 800-361-4827.",
+   "es": "El estado encontró PFAS (químicos eternos) en Farmington Assisted Living Center, un sistema pequeño del condado de St. Francois que ninguna lista por código postal puede mostrar. A fines de 2022, su agua tratada tenía un promedio de 6.5 partes por billón de PFOS, según nuestro cálculo. El límite federal es 4, y todavía no se aplica. Si un ser querido vive ahí, pida la prueba más nueva, o llame al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Does your child's school have its own well? This report covers systems that serve homes, not schools or workplaces. The state has tested many of those for PFAS (forever chemicals) too. Treated water at Hickory County R-I Schools had 14 parts per trillion of PFOS in late 2024. Ask the school for its newest test. The state's page has a map.",
+   "es": "¿La escuela de su hijo tiene su propio pozo? Este informe cubre los sistemas que sirven a casas, no a escuelas ni trabajos. El estado también analizó PFAS (químicos eternos) en muchos de esos. El agua tratada de las escuelas Hickory County R-I tenía 14 partes por billón de PFOS a fines de 2024. Pida a la escuela su prueba más nueva. La página del estado tiene un mapa.",
+   "url": "https://dnr.mo.gov/contaminant-spotlight/perfluoroalkyl-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Open the state's PFAS page",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. Missouri has 1,434 systems where people live. EPA's map has a usable outline for 1,255 of them, and only 309 of those were given to EPA. It worked out the other 946 by computer. So a system listed here may not be yours, and yours may be missing. No bill and no system? You may be on a well.",
+   "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo del agua, o pregunte al dueño de su casa. Missouri tiene 1,434 sistemas donde vive gente. El mapa de la EPA tiene un contorno útil para 1,255, y solo 309 de esos se los dieron a la EPA. Los otros 946 los calculó por computadora. Así que un sistema de esta lista puede no ser el suyo, y el suyo puede faltar. ¿Sin recibo y sin sistema? Puede que tenga un pozo.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries"
+  },
+  {
+   "section": "water",
+   "en": "The state may have newer results for nitrate, arsenic, radium, uranium and lead than the ones here, which come from EPA's file of October 13, 2026. We haven't read the state's own viewer, as of December 30, 2026. The state's page links to it. For your system's newest results, call the number on your bill, or the state: 800-361-4827.",
+   "es": "El estado puede tener resultados más nuevos de nitrato, arsénico, radio (Radium), uranio y plomo que los de aquí, que vienen del archivo de la EPA del 13 de octubre de 2026. No hemos leído el buscador del estado, al 30 de diciembre de 2026. La página del estado tiene el enlace. Para los resultados más nuevos de su sistema, llame al número de su recibo, o al estado: 800-361-4827.",
+   "url": "https://dnr.mo.gov/water/hows-water/monitoring-data/drinking-water",
+   "link": {
+    "en": "Open the state's drinking water page",
+    "es": "Abrir la página estatal del agua potable (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Want to know if the pipe to your home is lead? Each water system must keep a list of its pipes. We found no map of them for all of Missouri. The list shows what the pipes are made of, not what comes out of your tap. Ask your water company about your address.",
+   "es": "¿Quiere saber si la tubería que llega a su casa es de plomo? Cada sistema de agua debe tener una lista de sus tuberías. No encontramos un mapa para todo Missouri. La lista muestra de qué son las tuberías, no qué sale de su llave. Pregunte a su compañía de agua por su dirección.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "section": "well",
+   "en": "The state says to test a home well at least once a year, and any time the water looks, smells or tastes different. The state's health lab offers tests for germs and chemicals. The state doesn't test home wells for radium or other radioactive metals, and says to think about that test every three years. Questions? Call the state's health line: 866-628-9891.",
+   "es": "El estado dice que analice el pozo de su casa al menos una vez al año, y cada vez que el agua cambie de aspecto, olor o sabor. El laboratorio estatal de salud ofrece pruebas de gérmenes y químicos. El estado no analiza en los pozos el radio (Radium) ni otros metales radiactivos, y dice que piense en esa prueba cada tres años. ¿Preguntas? Llame a la línea de salud del estado: 866-628-9891.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water",
+   "link": {
+    "en": "Open the state's page on home wells",
+    "es": "Abrir la página estatal sobre los pozos (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state's own cleanup sites and its fuel tanks, like the ones under gas stations, aren't in this report. The state has a map of them called E-Start. It shows which sites are active and which are closed. It asks you to accept its terms first. To ask about an address, call: 573-751-3176 for cleanup sites, or 573-751-6822 for fuel tanks.",
+   "es": "Los lugares de limpieza del estado y sus tanques de combustible, como los de las gasolineras, no están en este informe. El estado tiene un mapa que se llama E-Start. Muestra cuáles lugares están activos y cuáles cerrados. Primero le pide aceptar sus condiciones. Para preguntar por una dirección, llame al 573-751-3176 por lugares de limpieza, o al 573-751-6822 por tanques.",
+   "url": "https://dnr.mo.gov/waste-recycling/data-e-services/environmental-site-tracking-research-tool-e-start",
+   "link": {
+    "en": "Read about E-Start",
+    "es": "Leer sobre E-Start (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Oil and gas wells aren't in this report. The state keeps those records. Old water wells that nobody uses are a risk too: a child or a pet can fall in, and dirt can get into the groundwater. Found one? The state's Well Installation Section can tell you how to close it: 573-368-2165.",
+   "es": "Los pozos de petróleo y gas no están en este informe. El estado guarda esos registros. Los pozos de agua viejos que nadie usa también son un peligro: un niño o una mascota puede caer, y la suciedad puede llegar al agua subterránea. ¿Encontró uno? La oficina estatal de pozos (Well Installation Section) le dice cómo cerrarlo: 573-368-2165.",
+   "url": "https://dnr.mo.gov/land-geology/hazards/abandoned-wells",
+   "link": {
+    "en": "Read the state's page on old wells",
+    "es": "Leer la página estatal sobre los pozos viejos (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "St. Louis city",
+    "St. Louis",
+    "St. Charles",
+    "Jefferson"
+   ],
+   "en": "This place is in the St. Louis area, which doesn't meet a limit for ozone (smog). EPA rates the problem \"serious\" under the 2015 limit. That is from EPA's list of November 30, 2026. Ozone is a gas that builds up on hot, sunny days and can make it hard to breathe. Check AirNow before you exercise outside in summer.",
+   "es": "Este lugar está en la zona de St. Louis, que no cumple un límite de ozono (smog). La EPA califica el problema de \"serio\" (serious) con el límite de 2015. Eso es de la lista de la EPA del 30 de noviembre de 2026. El ozono es un gas que se acumula en días de calor y sol y puede dificultar la respiración. Mire AirNow antes de hacer ejercicio afuera en verano.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Franklin"
+   ],
+   "en": "Part of this county, Boles Township, is in the St. Louis area that doesn't meet a limit for ozone (smog). It may not be your part. EPA rates the problem \"serious\" under the 2015 limit. That is from EPA's list of November 30, 2026. Ozone is a gas that builds up on hot, sunny days and can make it hard to breathe. Check AirNow before you exercise outside in summer.",
+   "es": "Una parte de este condado, Boles Township, está en la zona de St. Louis que no cumple un límite de ozono (smog). Puede no ser su parte. La EPA califica el problema de \"serio\" (serious) con el límite de 2015. Eso es de la lista de la EPA del 30 de noviembre de 2026. El ozono es un gas que se acumula en días de calor y sol y puede dificultar la respiración. Mire AirNow antes de hacer ejercicio afuera en verano.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Dent",
+    "Iron",
+    "Reynolds"
+   ],
+   "en": "EPA lists part of this county as not meeting the 2008 limit for lead in the air. That is from EPA's list of November 30, 2026. It may not be your part. Lead in dust can harm young children. Wash hands and toys often, take shoes off at the door, and ask your child's doctor for a blood lead test.",
+   "es": "La EPA tiene a una parte de este condado en la lista de los que no cumplen el límite de 2008 para el plomo en el aire. Eso es de la lista de la EPA del 30 de noviembre de 2026. Puede no ser su parte. El plomo en el polvo puede dañar a los niños pequeños. Lave seguido las manos y los juguetes, deje los zapatos en la puerta, y pida al médico de su hijo una prueba de plomo en la sangre.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Jefferson"
+   ],
+   "en": "EPA lists part of this county as not meeting two limits for lead in the air, from 1978 and 2008. The older one is for Herculaneum. That is from EPA's list of November 30, 2026. It may not be your part. Lead in dust can harm young children. Wash hands and toys often, take shoes off at the door, and ask your child's doctor for a blood lead test.",
+   "es": "La EPA tiene a una parte de este condado en la lista de los que no cumplen dos límites para el plomo en el aire, de 1978 y de 2008. El más viejo es para Herculaneum. Eso es de la lista de la EPA del 30 de noviembre de 2026. Puede no ser su parte. El plomo en el polvo puede dañar a los niños pequeños. Lave seguido las manos y los juguetes, deje los zapatos en la puerta, y pida al médico de su hijo una prueba de plomo en la sangre.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "New Madrid"
+   ],
+   "en": "EPA lists part of this county as not meeting the 2010 limit for sulfur dioxide, a sharp-smelling gas from burning coal and from some factories. That is from EPA's list of November 30, 2026. It may not be your part. The gas can make asthma worse. If you have asthma and the air bothers you, go inside and call your doctor.",
+   "es": "La EPA tiene a una parte de este condado en la lista de los que no cumplen el límite de 2010 para el dióxido de azufre, un gas de olor fuerte que viene de quemar carbón y de algunas fábricas. Eso es de la lista de la EPA del 30 de noviembre de 2026. Puede no ser su parte. El gas puede empeorar el asma. Si tiene asma y el aire le molesta, entre a la casa y llame a su médico.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "Burning trash? The state lets a home burn its own household trash if the building has four homes or fewer. Your city or county may ban it. Never burn tires or treated wood. The smoke is bad to breathe. For smoke, dust or a strong smell from a business, call the state: 573-751-4817.",
+   "es": "¿Quema basura? El estado deja que una casa queme su propia basura si el edificio tiene cuatro viviendas o menos. Su ciudad o condado puede prohibirlo. Nunca queme llantas ni madera tratada. El humo hace daño al respirarlo. Por humo, polvo o un olor fuerte de un negocio, llame al estado: 573-751-4817.",
+   "url": "https://dnr.mo.gov/document-search/facts-open-burning-under-missouri-regulations-pub2047/pub2047",
+   "link": {
+    "en": "Read the state's burning rules",
+    "es": "Leer las reglas del estado para quemar (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Missouri produces more lead than any other state, the state says, and about 65 in 100 homes were built before 1978, when lead paint was banned. Old mine waste can also leave lead in yards. Ask your child's doctor for a blood lead test. Questions? Call the state's health line: 866-628-9891.",
+   "es": "Missouri produce más plomo que ningún otro estado, dice el estado, y cerca de 65 de cada 100 casas son de antes de 1978, cuando se prohibió la pintura con plomo. Los desechos de minas viejas también pueden dejar plomo en los patios. Pida al médico de su hijo una prueba de plomo en la sangre. ¿Preguntas? Llame a la línea de salud del estado: 866-628-9891.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/lead-poisoning",
+   "link": {
+    "en": "Read the state's page on lead",
+    "es": "Leer la página estatal sobre el plomo (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Missouri asks everyone who uses its data to show this statement. These are the state's own words: \"The data made available here has been modified for use from its original source, which is the State of Missouri. THE STATE OF MISSOURI MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF MISSOURI EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.\"",
+   "es": "Missouri pide a todos los que usan sus datos que muestren esta declaración. Son las palabras del estado, y solo están en inglés: \"The data made available here has been modified for use from its original source, which is the State of Missouri. THE STATE OF MISSOURI MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF MISSOURI EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.\"",
+   "url": "https://mo.gov/data-policy",
+   "link": {
+    "en": "Read the state's data policy",
+    "es": "Leer la política de datos del estado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "63016",
+    "63020",
+    "63023",
+    "63025",
+    "63030",
+    "63050",
+    "63051",
+    "63601",
+    "63626",
+    "63628",
+    "63630",
+    "63653"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "carp, sunfish, redhorse or other suckers",
+       "es": "carpa, sunfish, redhorse ni otros suckers"
+      },
+      "from": {
+       "en": "the Big River or lower Flat River",
+       "es": "del río Big ni del bajo río Flat"
+      },
+      "zips": [
+       "63016",
+       "63020",
+       "63023",
+       "63025",
+       "63030",
+       "63050",
+       "63051",
+       "63601",
+       "63626",
+       "63628",
+       "63630",
+       "63653"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   },
+   "en": "Do you fish in the Big River, or in Flat River from Highway B down to the Big River? The state says no one should eat carp, sunfish, redhorse or other suckers from there, because of lead. Sunfish here means longear sunfish, green sunfish, bluegill, warmouth and rock bass. The state names St. Francois and Jefferson counties. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río Big, o en el río Flat desde la Highway B hasta el río Big? El estado dice que nadie coma carpa, sunfish, redhorse ni otros suckers de ahí, por el plomo. Sunfish aquí quiere decir longear sunfish, green sunfish, bluegill, warmouth y rock bass. El estado nombra los condados de St. Francois y Jefferson. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "63620",
+    "63650"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "sunfish",
+       "es": "sunfish"
+      },
+      "from": {
+       "en": "Big Creek near Glover",
+       "es": "de Big Creek cerca de Glover"
+      },
+      "zips": [
+       "63620",
+       "63650"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in Big Creek near Glover, from Hogan to Chloride? The state says no one should eat sunfish from there, because of lead. That means longear sunfish, green sunfish, bluegill, warmouth and rock bass. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en Big Creek cerca de Glover, de Hogan a Chloride? El estado dice que nadie coma sunfish de ahí, por el plomo. Eso quiere decir longear sunfish, green sunfish, bluegill, warmouth y rock bass. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "63629",
+    "63633",
+    "63638",
+    "63665"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "suckers or other bottom-feeding fish",
+       "es": "suckers ni otros peces del fondo"
+      },
+      "from": {
+       "en": "Adair, Sweetwater or Logan Creek",
+       "es": "de los arroyos Adair, Sweetwater ni Logan"
+      },
+      "zips": [
+       "63629",
+       "63633",
+       "63638",
+       "63665"
+      ],
+      "short": {
+       "en": "bottom-feeding fish",
+       "es": "peces del fondo"
+      }
+     }
+    ]
+   },
+   "en": "Do you fish in Adair, Sweetwater or Logan Creek in Reynolds County? The state says no one should eat suckers or other bottom-feeding fish from Adair Creek down to Susie Creek, because of lead. We couldn't find Susie Creek on the federal map, so we show this for Logan Creek all the way to the county line. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en los arroyos Adair, Sweetwater o Logan del condado de Reynolds? El estado dice que nadie coma suckers ni otros peces del fondo desde Adair Creek hasta Susie Creek, por el plomo. No encontramos Susie Creek en el mapa federal, así que mostramos esto para Logan Creek hasta el límite del condado. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "65336"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "largemouth or smallmouth bass",
+       "es": "lobina (largemouth o smallmouth bass)"
+      },
+      "from": {
+       "en": "Lake Buteo",
+       "es": "del lago Buteo"
+      },
+      "zips": [
+       "65336"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in Lake Buteo at Knob Noster State Park? The state says no one should eat largemouth or smallmouth bass from there, because of mercury. It says to eat any other fish from the lake no more than once a month. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el lago Buteo, en el parque estatal Knob Noster? El estado dice que nadie coma lobina de boca grande ni de boca chica (largemouth y smallmouth bass) de ahí, por el mercurio. De los otros peces del lago, dice que no coma más de una vez al mes. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "63005",
+    "63010",
+    "63012",
+    "63014",
+    "63017",
+    "63019",
+    "63028",
+    "63031",
+    "63034",
+    "63043",
+    "63044",
+    "63045",
+    "63048",
+    "63052",
+    "63055",
+    "63068",
+    "63070",
+    "63073",
+    "63090",
+    "63102",
+    "63104",
+    "63111",
+    "63118",
+    "63125",
+    "63129",
+    "63137",
+    "63138",
+    "63146",
+    "63147",
+    "63301",
+    "63303",
+    "63304",
+    "63330",
+    "63332",
+    "63336",
+    "63341",
+    "63343",
+    "63347",
+    "63353",
+    "63357",
+    "63373",
+    "63386",
+    "63389",
+    "63401",
+    "63430",
+    "63433",
+    "63435",
+    "63448",
+    "63459",
+    "63461",
+    "63467",
+    "63471",
+    "63627",
+    "63670",
+    "63673",
+    "63701",
+    "63703",
+    "63748",
+    "63755",
+    "63775",
+    "63780",
+    "63830",
+    "63834",
+    "63845",
+    "63851",
+    "63869",
+    "63873",
+    "63877",
+    "64017",
+    "64022",
+    "64035",
+    "64036",
+    "64050",
+    "64054",
+    "64058",
+    "64067",
+    "64068",
+    "64072",
+    "64077",
+    "64079",
+    "64088",
+    "64092",
+    "64096",
+    "64097",
+    "64098",
+    "64105",
+    "64116",
+    "64117",
+    "64120",
+    "64150",
+    "64152",
+    "64153",
+    "64161",
+    "64421",
+    "64437",
+    "64446",
+    "64451",
+    "64473",
+    "64482",
+    "64484",
+    "64496",
+    "64501",
+    "64503",
+    "64504",
+    "64505",
+    "64633",
+    "64639",
+    "64668",
+    "65016",
+    "65023",
+    "65024",
+    "65039",
+    "65041",
+    "65043",
+    "65046",
+    "65059",
+    "65061",
+    "65067",
+    "65069",
+    "65080",
+    "65101",
+    "65109",
+    "65203",
+    "65233",
+    "65236",
+    "65246",
+    "65250",
+    "65254",
+    "65274",
+    "65279",
+    "65287",
+    "65322",
+    "65330",
+    "65339",
+    "65344",
+    "65347",
+    "65349"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "sturgeon eggs",
+       "es": "huevas de esturión"
+      },
+      "from": {
+       "en": "the Missouri or Mississippi River",
+       "es": "del río Missouri ni del Mississippi"
+      },
+      "zips": [
+       "63005",
+       "63010",
+       "63012",
+       "63014",
+       "63017",
+       "63019",
+       "63028",
+       "63031",
+       "63034",
+       "63043",
+       "63044",
+       "63045",
+       "63048",
+       "63052",
+       "63055",
+       "63068",
+       "63070",
+       "63073",
+       "63090",
+       "63102",
+       "63104",
+       "63111",
+       "63118",
+       "63125",
+       "63129",
+       "63137",
+       "63138",
+       "63146",
+       "63147",
+       "63301",
+       "63303",
+       "63304",
+       "63330",
+       "63332",
+       "63336",
+       "63341",
+       "63343",
+       "63347",
+       "63353",
+       "63357",
+       "63373",
+       "63386",
+       "63389",
+       "63401",
+       "63430",
+       "63433",
+       "63435",
+       "63448",
+       "63459",
+       "63461",
+       "63467",
+       "63471",
+       "63627",
+       "63670",
+       "63673",
+       "63701",
+       "63703",
+       "63748",
+       "63755",
+       "63775",
+       "63780",
+       "63830",
+       "63834",
+       "63845",
+       "63851",
+       "63869",
+       "63873",
+       "63877",
+       "64017",
+       "64022",
+       "64035",
+       "64036",
+       "64050",
+       "64054",
+       "64058",
+       "64067",
+       "64068",
+       "64072",
+       "64077",
+       "64079",
+       "64088",
+       "64092",
+       "64096",
+       "64097",
+       "64098",
+       "64105",
+       "64116",
+       "64117",
+       "64120",
+       "64150",
+       "64152",
+       "64153",
+       "64161",
+       "64421",
+       "64437",
+       "64446",
+       "64451",
+       "64473",
+       "64482",
+       "64484",
+       "64496",
+       "64501",
+       "64503",
+       "64504",
+       "64505",
+       "64633",
+       "64639",
+       "64668",
+       "65016",
+       "65023",
+       "65024",
+       "65039",
+       "65041",
+       "65043",
+       "65046",
+       "65059",
+       "65061",
+       "65067",
+       "65069",
+       "65080",
+       "65101",
+       "65109",
+       "65203",
+       "65233",
+       "65236",
+       "65246",
+       "65250",
+       "65254",
+       "65274",
+       "65279",
+       "65287",
+       "65322",
+       "65330",
+       "65339",
+       "65344",
+       "65347",
+       "65349"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in the Missouri or Mississippi River? The state says no one should eat sturgeon eggs from there, because of PCBs and an old bug killer, chlordane. It also sets limits: one meal a month of shovelnose sturgeon or buffalo, and one a week of catfish over 17 inches or carp over 21. Fishing from the other bank? That state may have its own advice. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río Missouri o en el Mississippi? El estado dice que nadie coma huevas de esturión de ahí, por los PCB y un insecticida viejo, el clordano. También pone límites: una comida al mes de esturión (shovelnose sturgeon) o buffalo, y una a la semana de bagre de más de 17 pulgadas o carpa de más de 21. ¿Pesca en la otra orilla? Ese estado puede tener sus propios consejos. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "counties": [
+    "Madison"
+   ],
+   "en": "Do you fish in the St. Francis River, the Little St. Francis River or Fredericktown City Lake? The state has a special warning about lead in suckers, carp and other bottom-feeding fish there. It says how to cut and cook them. Read it before you eat any. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río St. Francis, el río Little St. Francis o el lago Fredericktown City Lake? El estado tiene un aviso especial por el plomo en los suckers, la carpa y otros peces del fondo de ahí. Dice cómo cortarlos y cocinarlos. Léalo antes de comer. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "counties": [
+    "Jackson"
+   ],
+   "en": "In the Blue River from Minor Park to the Missouri River, and in Indian Creek, the state says to eat carp and catfish no more than once a month, because of PCBs and an old bug killer, chlordane. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "En el río Blue desde Minor Park hasta el río Missouri, y en Indian Creek, el estado dice que no coma carpa ni bagre más de una vez al mes, por los PCB y un insecticida viejo, el clordano. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "counties": [
+    "St. Louis"
+   ],
+   "en": "In Simpson Park Lake, the state says to eat buffalo fish over 16 inches no more than once a month. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "En el lago Simpson Park Lake, el estado dice que no coma buffalo de más de 16 pulgadas más de una vez al mes. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "counties": [
+    "Henry"
+   ],
+   "en": "In Montrose Lake, the state says to eat flathead catfish over 24 inches no more than once a week, because of PCBs. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "En el lago Montrose, el estado dice que no coma bagre flathead de más de 24 pulgadas más de una vez a la semana, por los PCB. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "counties": [
+    "Greene"
+   ],
+   "en": "In Lake Springfield, the state says to eat catfish and carp no more than once a month, because of PCBs. The state last changed its list in March 2024. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "En el lago Springfield, el estado dice que no coma bagre ni carpa más de una vez al mes, por los PCB. El estado cambió su lista por última vez en marzo de 2024. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "Pregnant, nursing, or could get pregnant? Or feeding a child under 13? For all Missouri waters, the state says no more than one meal a month of walleye or bass over 12 inches, or of catfish over 30 inches, and one meal a week of other fish you catch. The reason is mercury. Cooking doesn't take it out. For everyone, the state says not to eat fish eggs.",
+   "es": "¿Está embarazada, da pecho o podría embarazarse? ¿O le da de comer a un niño menor de 13 años? Para todas las aguas de Missouri, el estado dice que no más de una comida al mes de walleye o lobina (bass) de más de 12 pulgadas, o de bagre de más de 30, y una a la semana de otros peces que pesque. La razón es el mercurio. Cocinarlo no lo quita. A todos, el estado les dice que no coman huevas de pescado.",
+   "url": "https://health.mo.gov/prevention/environmental-factors/missouri-fish-advisory",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos del estado sobre el pescado (en inglés)"
+   }
+  }
+ ]
+}

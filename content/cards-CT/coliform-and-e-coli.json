@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap or a bad seal. In Connecticut, testing an older home well is up to its owner. City water is treated, but pipe breaks, floods and storms can lead to boil notices. In EPA's file, 10 community water systems here have had an E. coli violation since December 2021, and all are marked resolved (Ground Truth counted them on December 29, 2026).",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In North Carolina, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people used wells. The estimate is about 29,400 visits a year.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems, from 2007 to 2013. It is a model estimate, not a count of patients.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "If a test finds any coliform bacteria, find how they get in, disinfect the well and test again.",
+      "source": "https://portal.ct.gov/dph/knowledge-base/articles/environmental-health/drinking-water/educational-materials"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA has no limits for private wells. Connecticut requires tests of newly built wells. After that, the owner is the one who tests.",
+      "source": "https://portal.ct.gov/dph/environmental-health/private-well-water-program/publications-and-fact-sheets"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there is a notice about your water? Call your water company (the number is on your bill). If you can't reach it, call the state's drinking water office on a weekday: 860-509-7333. Ask which kind it is: 'boil' or 'do not drink.' The steps are different. For the most urgent notices, EPA says systems must tell you within 24 hours.",
+      "cost": "free",
+      "source": "https://www.epa.gov/dwreginfo/public-notification-rule"
+    },
+    {
+      "step": "'Boil water' notice: boil hard for 1 minute (3 minutes is fine too), then let it cool. Do this for drinking, cooking, ice, brushing teeth and pets, even with a filter. For a baby, use ready-to-feed formula if you can. Give small children a sponge bath. Boiling kills germs. It doesn't take out lead, nitrate, metals, algae toxins or fuel.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "'Do not drink' notice, or water that smells like fuel: don't boil it. Boiling doesn't help, and it makes nitrate and arsenic stronger. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. If the notice says 'do not use,' don't wash with it either.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well? The state says to do a basic test every year, and germs are part of it. Test again after a flood, or if the water changes. Use a certified lab, and ask how fast the sample must get there.",
+      "cost": "varies by lab",
+      "source": "https://portal.ct.gov/dph/knowledge-base/articles/environmental-health/drinking-water/educational-materials"
+    },
+    {
+      "step": "Test found germs? Use bottled water until a new test finds no coliform. If you have none, boil hard for 1 minute. Boiling makes nitrate and arsenic stronger, so don't give boiled well water to a baby unless a test shows both are low.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Then find how germs get in, like a cracked cap or a septic tank close by. Call your local health department, or hire a well contractor to check the well and disinfect it. Test again after, and once more a few months later, because germs can come back.",
+      "cost": "varies",
+      "source": "https://portal.ct.gov/dph/knowledge-base/articles/environmental-health/drinking-water/educational-materials"
+    },
+    {
+      "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. Don't drink the water or wash with it. Call a well contractor. Have the well disinfected and tested before you use it. Boiling won't take out farm chemicals or fuel.",
+      "cost": "varies",
+      "source": "https://portal.ct.gov/dph/knowledge-base/articles/environmental-health/drinking-water/educational-materials"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if a boil notice is on, and when it ends.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State Drinking Water Section (860-509-7333)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://portal.ct.gov/dph/communications/crisis-and-emergency-risk-communication/boil-water-notices-and-advisories"
+    },
+    {
+      "name": "Your local health department",
+      "why": "It handles wells and septic systems in your town. The state's page finds yours.",
+      "url": "https://portal.ct.gov/dph/about/ohla/find-your-lhd"
+    },
+    {
+      "name": "State Private Well Program (860-509-8401)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://portal.ct.gov/dph/environmental-health/private-well-water-program/publications-and-fact-sheets"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one good test doesn't mean the well stays that way. A standard E. coli test doesn't tell you whether the dangerous kinds are there. Area data says nothing about your own well; only testing does. We found no public list of today's boil notices for the whole state, so this app can't show them. Two of the studies here were done in North Carolina, not Connecticut.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Connecticut card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked IN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. E. coli violations counted in site-data/CT/site/water-systems.json: 10 systems, 11 violations, all Resolved. The state's page on boil notices has no list. QUESTION FOR THE DRINKING WATER SECTION (860-509-7333): is there one public list of boil notices?"
+}

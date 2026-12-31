@@ -1,0 +1,90 @@
+{
+  "where_it_comes_from": "Nuestro archivo de mapas no muestra ningún centro de datos en Rhode Island. Viene de OpenStreetMap, que hacen voluntarios, así que pueden faltar algunos. No confirmamos ninguna regla estatal hecha solo para centros de datos. Los planes cambian rápido, así que pregunte a la oficina de planeación de su pueblo qué se ha propuesto.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como carcinógeno humano conocido en 2012, basándose sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos ningún estudio de vecinos de centros de datos en Rhode Island.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usarían los centros de datos en Rhode Island, ni el efecto en el agua de un pueblo, porque no encontramos un número estatal.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos ningún estudio sobre centros de datos y agua en Rhode Island. Un centro de datos que compra agua de la ciudad usa el agua del pueblo, así que pregunte a la compañía de agua.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de la Universidad de Columbia sobre estudios de EE. UU. encontró evidencia mixta y dijo que el aumento de la demanda no fue la causa principal de las subidas recientes de precios. No encontramos ningún estudio sobre centros de datos y los recibos de las casas en Rhode Island.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones de la junta de planeación y de zonificación de su pueblo. Pregunte si alguien ha propuesto un centro de datos, si el pueblo está escribiendo reglas, cómo recibir los avisos de las reuniones y cuándo puede hablar la gente.",
+      "cost": "gratis",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su pueblo: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "step": "Pida los documentos. La ley de Rhode Island (Access to Public Records Act) deja que la gente vea los documentos públicos. Si una oficina se los niega, puede quejarse con la unidad de gobierno abierto del fiscal general del estado: 401-274-4400.",
+      "cost": "preguntar es gratis; las copias pueden costar",
+      "source": "https://riag.ri.gov/about-our-office/divisions-and-units/civil-division/government-litigation/open-government"
+    },
+    {
+      "step": "¿Le preocupa el agua? Pregunte a la compañía de agua si el proyecto usará su agua, y cuánta en un día de calor. Si baja su pozo, anote la fecha, tome una foto y llame al programa estatal de pozos: 401-222-6867.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/private-wells/testing-your-well-water"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? Pregunte a la oficina estatal de servicios públicos cómo cambiaría su recibo con un cliente nuevo muy grande: 401-780-9700. Por humo o polvo, llame entre semana a la oficina estatal del medio ambiente: 401-222-1360.",
+      "cost": "gratis",
+      "source": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de planificación de su pueblo",
+      "why": "Zonificación, reuniones y qué se planea cerca de usted.",
+      "url": "https://www.ri.gov/towns/"
+    },
+    {
+      "name": "Oficina estatal de servicios públicos (401-780-9700)",
+      "why": "Pregunte por los precios de la luz y qué pagan los clientes.",
+      "url": "https://ripuc.ri.gov/consumer-information/how-file-complaint"
+    },
+    {
+      "name": "Fiscal general del estado, unidad de gobierno abierto (401-274-4400)",
+      "why": "Si una oficina del pueblo o del estado no le muestra un documento público.",
+      "url": "https://riag.ri.gov/about-our-office/divisions-and-units/civil-division/government-litigation/open-government"
+    },
+    {
+      "name": "Oficina estatal del medio ambiente, DEM (401-222-1360)",
+      "why": "Reporte humo, polvo o un olor fuerte de un negocio.",
+      "url": "https://dem.ri.gov/contact-us"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA hecha por la empresa Anthropic. La IA funciona en centros de datos, así que quien hizo la IA que escribió esto tiene un interés en el tema. No revisamos si usa alguno en Rhode Island. Ground Truth no está a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta a menudo tiene que decir 'no se sabe.' Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Rhode Island card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. No state data center rule confirmed."
+}

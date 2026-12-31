@@ -1,0 +1,151 @@
+{
+  "id": "tcp-123",
+  "name": "1,2,3-TCP (resto de viejos fumigantes agrícolas)",
+  "category": "water",
+  "what_it_is": "El 1,2,3-TCP (tricloropropano) es un químico hecho por el ser humano. Se descompone muy lentamente en el agua subterránea, así que puede quedarse en el agua de los pozos muchos años después de que dejó de usarse. California tiene su propio límite para él. La EPA no tiene ninguno.",
+  "where_it_comes_from": "En las zonas agrícolas vino sobre todo de fumigantes del suelo, gases que se ponían en la tierra para matar gusanos diminutos que comen raíces. Era un resto no deseado en productos que se usaron sobre todo de los años 1950 a los 1990. También se usó como solvente para limpiar y quitar grasa, así que aparece en algunos sitios industriales viejos. La mayor parte está en el Valle de San Joaquín. En un estudio federal de 2019, cerca de 1 de cada 6 pozos analizados ahí (16%) pasaba el límite de California. En todo el estado, cerca del 8% de los pozos de casa analizados tenía algo. En 2025 el estado contó 173 infracciones de este límite en 50 sistemas de agua.",
+  "health": [
+    {
+      "statement": "Tomar 1,2,3-TCP durante muchos años puede aumentar el riesgo de cáncer. Esto se basa en pruebas con animales, no en estudios de personas.",
+      "certainty": "low",
+      "who_studied": "En estudios de 2 años del Programa Nacional de Toxicología (National Toxicology Program), un grupo científico del gobierno de EE. UU., las ratas y los ratones que recibieron 1,2,3-TCP por la boca tuvieron tumores en muchas partes del cuerpo. El programa lo llamó \"evidencia clara\" en animales. Las dosis eran millones de veces más altas que lo que recibiría una persona con agua en el límite de California. No encontramos ningún estudio de cáncer en personas que lo tomaron. California lo tiene en su lista de causas de cáncer. El gobierno federal dice que \"se anticipa razonablemente\" que lo sea.",
+      "sources": [
+        "PMID:12692652",
+        "PMID:7665008",
+        "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/123TCP.html",
+        "https://oehha.ca.gov/water/chemicals/123-trichloropropane",
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    },
+    {
+      "statement": "En el límite de California, el riesgo adicional puede ser pequeño: cerca de 7 casos más de cáncer por cada 1 millón de personas que toman el agua toda la vida.",
+      "certainty": "low",
+      "who_studied": "Es un cálculo de los científicos de salud de California, hecho a partir de las pruebas con animales. No es un conteo de casos reales. A niveles más altos, el riesgo calculado sube.",
+      "sources": [
+        "https://oehha.ca.gov/water/chemicals/123-trichloropropane"
+      ]
+    },
+    {
+      "statement": "Las cantidades grandes pueden dañar el hígado y los riñones. Esas cantidades están muy por encima de lo que se encuentra en el agua de la llave.",
+      "certainty": "low",
+      "who_studied": "Las ratas y los ratones que recibieron dosis altas tuvieron daño en el hígado y los riñones. Un informe de 2023 describe a dos hombres jóvenes con daño grave del hígado después de respirarlo. Los dos mejoraron después de un tratamiento largo.",
+      "sources": [
+        "PMID:12692652",
+        "PMID:37124800",
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    },
+    {
+      "statement": "No se sabe si el 1,2,3-TCP en el agua daña el embarazo o al bebé.",
+      "certainty": "unknown",
+      "who_studied": "Una hoja de 2018 de un departamento de salud estatal dijo que no había estudios de salud en personas. También dijo que los bebés y los niños pequeños pueden ser más sensibles al riesgo de cáncer que las personas mayores que ellos. Buscamos otra vez en diciembre de 2026 y no encontramos ningún estudio de personas que lo toman.",
+      "sources": [
+        "https://www.nj.gov/health/ceohs/documents/dwf_tcp.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que han tomado por muchos años agua que pasa el límite, sobre todo las que tienen un pozo privado en tierras agrícolas del Valle de San Joaquín o cerca de ellas. Nadie está obligado a analizar el pozo de su casa por usted. Los bebés y los niños pequeños pueden ser más sensibles.",
+  "limits": [
+    {
+      "label": "Límite legal de California (agua pública)",
+      "value": "0.005",
+      "unit": "ppb",
+      "note": "Es lo mismo que 5 ppt, una cantidad diminuta. Vigente desde el 14 de diciembre de 2017. Se juzga con un promedio anual, así que una sola prueba alta no es una infracción. \"ppb\" quiere decir partes por mil millones; \"ppt\", partes por billón.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no tiene límite para el 1,2,3-TCP. Las infracciones de esta aplicación vienen de la lista de la EPA. No encontramos ahí ninguna infracción de este límite que empezara después de junio de 2021. Por eso la aplicación puede no mostrar nada aunque un sistema pase el límite del estado.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "Meta de salud de California",
+      "value": "0.0007",
+      "unit": "ppb",
+      "note": "El nivel que los científicos del estado relacionan con cerca de 1 caso más de cáncer por cada 1 millón de personas en toda la vida. Es una meta, no una norma.",
+      "source": "https://oehha.ca.gov/water/chemicals/123-trichloropropane"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "Ningún límite se aplica al pozo de una casa. Use el límite de California para el agua pública como guía.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Averigüe si su agua lo tiene. Pregunte a su sistema de agua: \"¿Nuestro 1,2,3-TCP pasa el límite del estado? ¿Cuál fue el último promedio anual? ¿Cuándo se va a arreglar?\". También está en el informe anual del agua. Para este químico, no se guíe por las infracciones de esta aplicación.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ccr"
+    },
+    {
+      "step": "¿Su sistema pasa el límite? Las fuentes del estado no están de acuerdo. El aviso que reciben los clientes dice que no es una emergencia y que no necesita agua embotellada, porque el riesgo se acumula en muchos años. La junta estatal del agua de la Costa Central dice que use otra agua para beber, cocinar y hasta ducharse. Lo que puede hacer hoy: filtre el agua de beber y evite el vapor (los dos pasos siguientes).",
+      "cost": "gratis",
+      "source": "https://pixleypud.specialdistrict.org/files/b457695a9/Q2+2026+-+123+TCP+Notice.pdf"
+    },
+    {
+      "step": "Una jarra con filtro de carbón puede ayudar con el agua para beber, cocinar y hacer hielo. Pruebas de la Universidad de California encontraron que las jarras comunes quitaban más del 98% durante toda la vida útil indicada. Busque la marca NSF/ANSI y cambie el filtro a tiempo. No quita nitrato ni gérmenes. Si tiene pozo, use agua embotellada para la fórmula del bebé hasta analizar el nitrato.",
+      "cost": "unos $160 al año para una familia de cuatro",
+      "source": "https://www.ucanr.edu/node/159688"
+    },
+    {
+      "step": "Reduzca lo que respira. Parte del 1,2,3-TCP sale del agua caliente con el vapor. Tome duchas más cortas y menos calientes, y prenda un ventilador o abra una ventana. Lave los platos con agua menos caliente. Por la misma razón, no hierva el agua para quitarlo. Si recibe un aviso de hervir el agua por gérmenes, sí hiérvala, con una ventana abierta.",
+      "cost": "gratis",
+      "source": "https://static1.squarespace.com/static/5e83c5f78f0db40cb837cfb5/t/617750df5e675c02a9584380/1635209439835/Copy%2Bof%2BDraft%2B2020%2B123-TCP%2BFactsheet_HL%2B9_23%2B-%2BGoogle%2BDocs.pdf"
+    },
+    {
+      "step": "¿Tiene pozo privado? Pregunte por una prueba gratis antes de pagar. La línea del estado tiene una lista de 11 programas gratuitos. Muchos solo analizan nitrato, así que pida el 1,2,3-TCP por su nombre. Si paga un laboratorio, pida una prueba que pueda ver hasta 0.005 ppb. Una organización sin fines de lucro pagó unos $107 por prueba en 2023, con descuento.",
+      "cost": "gratis en algunas zonas; unos $107 o más",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "step": "¿Su pozo pasa el límite? Use otra agua, o una jarra de carbón, para beber, cocinar y hacer hielo. Por encima de unos 0.2 ppb, una jarra puede no bastar, así que use agua embotellada. Pregunte por agua embotellada gratis donde usted vive (vea los teléfonos de abajo). En nueve condados del Valle, los hogares de menos ingresos pueden recibirla.",
+      "cost": "gratis si califica; el agua embotellada varía",
+      "source": "https://www.waterboards.ca.gov/centralcoast/water_issues/programs/ilp/docs/123tcp_factsheet_2022.pdf"
+    },
+    {
+      "step": "Para tratar todas las llaves, las casas usan dos tanques grandes de carbón, uno tras otro, donde entra el agua. En un proyecto piloto de 2023, todos los sistemas en uso bajaron del límite. Arregle primero los gérmenes del pozo. Analice el agua seguido, porque el carbón se gasta. Pregunte también si puede conectarse a un sistema de agua cercano.",
+      "cost": "unos $9,800 a $15,700 por instalarlo, más el mantenimiento",
+      "source": "https://static1.squarespace.com/static/5e83c5f78f0db40cb837cfb5/t/6490a6fe3dd9fe5406f902f3/1687201534796/CWC+123-TCP+Treatment+Pilot+Final+Report+-+English.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pida los resultados más recientes de 1,2,3-TCP, el promedio anual y el plan para arreglarlo.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Programa SAFER de la Junta Estatal del Agua (State Water Board; 916-445-5615)",
+      "why": "Pregunte qué programas gratuitos de análisis de pozos cubren su dirección y dónde pedir ayuda si no tiene agua segura en casa. Correo: SAFER@waterboards.ca.gov.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html"
+    },
+    {
+      "name": "Valley Water Collaborative (209-750-3867)",
+      "why": "Análisis de pozos y agua gratis para casas con pozo cerca de Modesto y Turlock. Pregunte si su prueba incluye el 1,2,3-TCP.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Kaweah Water Foundation (559-325-4463)",
+      "why": "La misma ayuda para pozos en el norte del condado de Tulare.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Self-Help Enterprises (559-802-1284)",
+      "why": "Deje un mensaje. Agua embotellada para hogares de menos ingresos en los condados de Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus y Tulare.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Community Water Center (831-288-0450)",
+      "why": "Análisis de pozos en los condados de Monterey, San Benito, Santa Cruz, Tulare, Fresno y Kern, y agua embotellada en los tres primeros.",
+      "url": "https://www.communitywatercenter.org/cc-safe-water-resources"
+    }
+  ],
+  "honest_limits": "Esta tarjeta no puede decirle si hay 1,2,3-TCP en su propia llave. Una prueba del pozo de un pueblo puede ser de antes de tratar o mezclar el agua. El cálculo de cáncer viene de animales con dosis altas, así que el riesgo real para las personas podría ser más bajo o más alto. Las fuentes del estado no están de acuerdo en qué hacer cuando se pasa el límite (vea el paso 2). La junta del agua de la Costa Central también aconseja tratar toda la casa, no una sola llave. Las pruebas de las jarras las hicieron investigadores universitarios, no un grupo que certifica, y no encontramos ninguna etiqueta de filtro que prometa el 1,2,3-TCP por su nombre. Una jarra no hace nada con el vapor de la ducha.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/tcp-123.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

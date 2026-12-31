@@ -1,0 +1,148 @@
+{
+  "id": "water-after-a-wildfire",
+  "name": "El agua después de un incendio forestal",
+  "category": "water",
+  "what_it_is": "Cuando un incendio pasa por un pueblo, las tuberías de agua pueden recibir químicos dañinos. El más conocido es el benceno, que también está en el humo y la gasolina. Muchas veces no se ve, no se huele y no se siente en el sabor, aun en niveles que importan. En Paradise, California, la mayoría de las casas que quedaron en pie después del incendio de 2018 no tenía un nivel alto. Solo una prueba puede decirlo.",
+  "where_it_comes_from": "El fuego derrite las tuberías y los medidores de plástico. Sale tanta agua que las tuberías pierden presión y pueden succionar humo y plástico derretido. Los químicos se meten en las paredes de los tubos y vuelven a salir durante semanas o meses. Después de los incendios de septiembre de 2020, Oregón buscó benceno en 1,763 muestras de sistemas de agua quemados o dañados. Lo encontró en 103. De esas, 31 pasaron el límite legal: 20 en Detroit, 5 en Echo Mountain, cerca de Otis, 3 en Talent, 2 en el parque de casas móviles Whispering Pines y 1 en Lyons y Mehama. Gates y Phoenix no tenían, pero una muestra de Gates pasó el límite de cloruro de vinilo, otro químico que puede causar cáncer. En Paradise, California, después de un incendio de 2018, se encontró benceno en el 29% de las conexiones a edificios quemados y en el 2% de las conexiones a casas en pie. Hasta octubre de 2022, Oregón también había analizado 113 pozos de casas dañados por los incendios de 2020. Ninguno tenía demasiado benceno, pero 29 tenían bacterias coliformes y 4 tenían E. coli.",
+  "health": [
+    {
+      "statement": "El benceno sí causa cáncer de la sangre (leucemia) en personas que respiran mucho durante años.",
+      "certainty": "strong",
+      "who_studied": "La agencia del cáncer de la Organización Mundial de la Salud dice que el benceno causa cáncer. Una revisión de 15 estudios de trabajadores encontró leucemia más seguido en los expuestos al benceno, y más con más exposición. Estas personas lo respiraron en el trabajo durante años. Eso es mucho más que unas semanas de agua de la llave después de un incendio.",
+      "sources": [
+        "PMID:20584305",
+        "PMID:29107678"
+      ]
+    },
+    {
+      "statement": "Es probable que cantidades más bajas de benceno, respiradas durante años, bajen el número de células de la sangre que produce el cuerpo.",
+      "certainty": "moderate",
+      "who_studied": "Científicos del gobierno compararon a 250 trabajadores que respiraban benceno con 140 que no. Los glóbulos blancos y las plaquetas estaban más bajos, incluso en trabajadores con niveles por debajo del límite legal para los lugares de trabajo en EE. UU.",
+      "sources": [
+        "PMID:15576619"
+      ]
+    },
+    {
+      "statement": "El benceno puede aumentar el riesgo de leucemia en los niños.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 29 estudios encontró un tipo de leucemia infantil un poco más seguido cuando las madres estuvieron cerca de solventes, pintura o gasolina en el embarazo. Una revisión con un estudio suizo encontró más leucemia en niños que vivían muy cerca de gasolineras, pero se basó en pocos niños. Ninguna midió el benceno en el agua.",
+      "sources": [
+        "PMID:25333868",
+        "PMID:34652533"
+      ]
+    },
+    {
+      "statement": "No se sabe cuánto daño hace tomar agua contaminada por un incendio, o lavarse con ella, durante días o semanas.",
+      "certainty": "unknown",
+      "who_studied": "Los científicos han analizado el agua después de los incendios, pero no encontramos ningún estudio que siguiera la salud de las personas que la usaron. Lo más parecido es un estudio de una agencia de salud de EE. UU. con unos 155,000 infantes de marina y marineros. Su base tuvo solventes, entre ellos benceno, en el agua durante décadas. Años después, algunos tipos de cáncer de la sangre eran de 1.2 a 1.7 veces tan comunes en ellos como en infantes de marina de una base sin esos solventes en el agua. Era otra mezcla de químicos, y muchas veces fueron meses o años de uso.",
+      "sources": [
+        "PMID:34423333",
+        "PMID:39446420"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que regresan pronto a una zona quemada, antes de que se analice el agua. Las casas donde se quemó un edificio en la misma línea de agua, las que estuvieron vacías por meses y las que tienen tubos de plástico derretidos. Las casas con pozo privado, porque ninguna compañía de agua las analiza. Los bebés y las personas embarazadas deben tener más cuidado hasta que una prueba salga limpia.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA y de Oregón para el benceno (agua pública)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "Las infracciones de esta aplicación siguen este límite. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "label": "Cuándo repetir la prueba, para casas",
+      "value": "1",
+      "unit": "ppb",
+      "note": "Es el consejo de Oregón para las casas después de un incendio. Con más de 1 ppb de benceno, tome una segunda muestra. Si esa también pasa de 1, llame a su compañía de agua.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "label": "Meta de salud de la EPA para el benceno",
+      "value": "0",
+      "unit": "ppb",
+      "note": "Una meta, no una norma.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Pozos privados y las tuberías de su propia casa",
+      "value": "none",
+      "unit": "",
+      "note": "Nadie las revisa por usted. Use 1 ppb como guía.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Primero, averigüe si hay un aviso para su dirección. Mire la lista del estado en yourwater.oregon.gov/advisories.php y llame al número de su recibo de agua. Si el fuego llegó a su zona y no puede averiguarlo, use agua embotellada. Hasta saberlo, no hierva el agua de la llave y lávese solo con agua fría o apenas tibia.",
+      "cost": "gratis; el agua embotellada varía",
+      "source": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "step": "Conozca los avisos. Hervir el agua (\"boil water\"): hiérvala 1 minuto. Pero si se quemaron casas en su línea de agua, use agua embotellada hasta saber que revisaron el benceno. No beber (\"do not drink\"), diga o no \"do not boil\": solo agua embotellada. No la hierva, porque puede pasar benceno al aire. Duchas cortas con agua apenas tibia y el extractor del baño prendido. Nada de baños de tina ni jacuzzis. No usar (\"do not use\"): no la use para nada.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/publicnotices/do-not-drink-notice-template-wildfire.pdf"
+    },
+    {
+      "step": "Durante un aviso, un filtro o una jarra de casa no arregla el agua. El aviso del estado dice que tampoco sirve filtrarla, agregar cloro ni dejarla reposar. Use agua embotellada para beber, cocinar, preparar fórmula, hacer hielo y cepillarse los dientes, y para las mascotas. Lave la ropa con agua fría. Use una máquina lavaplatos con secado al aire.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/publicnotices/do-not-drink-notice-template-wildfire.pdf"
+    },
+    {
+      "step": "Cuando se levante el aviso, enjuague sus propias tuberías antes de usar el agua. Abra las ventanas. Deje correr cada llave de agua fría unos 5 minutos, también las de afuera. Luego deje correr cada llave de agua caliente hasta que salga fría. Deje correr el agua del refrigerador varios minutos y cambie su filtro. Tire el hielo viejo y las siguientes tres tandas.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "step": "Analice el agua de su llave si se quemaron sus tubos, su medidor o un edificio en su línea de agua. Primero enjuague las tuberías. Luego deje el agua sin usar 72 horas si puede, al menos 8. Use agua fría de una llave de cocina sin filtro. Tire las primeras dos tazas y luego llene los frascos. Pida a un laboratorio acreditado en Oregón la lista completa \"EPA 524.2\". ¿Benceno de más de 1 ppb, o algo por encima de su límite legal? Use agua embotellada, enjuague las tuberías, repita la prueba y llame a su compañía de agua.",
+      "cost": "varía; pregunte el precio al laboratorio",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "step": "¿Va a reconstruir, o se quemó el lote de al lado? Pregunte por escrito a su compañía de agua si la línea entre la tubería principal y su medidor se analizó o se reemplazó. Hágalo antes de conectar una casa o un remolque. Una línea vieja de plástico puede seguir soltando químicos.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/post-wildfire-VOC-sampling-guidance.pdf"
+    },
+    {
+      "step": "¿Tiene pozo privado? No tome ni hierva el agua hasta analizarla. Si los cables o la bomba se ven quemados, no los toque. Llame a un contratista de pozos con licencia. Corte la electricidad de la bomba antes de buscar tubos, tanques y tapas derretidos. Analice las bacterias, el nitrato, el arsénico y el plomo. Si se quemaron piezas o el fuego fue fuerte cerca, agregue la lista completa 524.2.",
+      "cost": "prueba de bacterias, unos $20 a $40; pregunte los otros precios al laboratorio",
+      "source": "https://cdc.gov/environmental-health-services/php/water/private-wells-after-a-wildfire.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua (el número está en su recibo de agua)",
+      "why": "Pregunte qué aviso cubre su dirección, qué analizaron, cuánto tiempo reposó el agua antes y los resultados de su calle.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), Drinking Water Services (servicios de agua potable; 971-673-0405)",
+      "why": "Oficina estatal que supervisa los sistemas públicos de agua. Pregunte por un aviso, o qué tuvo que analizar su sistema después del incendio.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/Pages/Program-Information.aspx"
+    },
+    {
+      "name": "OHA Domestic Well Safety Program (programa de pozos de casa; 541-952-9254)",
+      "why": "Para pozos de casas. Pregunte qué analizar después de un incendio y si hay ahora alguna prueba gratis o dinero para reparaciones.",
+      "url": "https://www.oregon.gov/oha/ph/healthyenvironments/drinkingwater/sourcewater/domesticwellsafety/pages/wildfireimpacted-domestic-well-testing.aspx"
+    },
+    {
+      "name": "Laboratorios de agua potable acreditados en Oregón (sitio web)",
+      "why": "Lista y mapa del estado. Llame primero y pregunte: \"¿Hacen la prueba EPA 524.2 para casas?\" y \"¿Cuánto cuesta?\".",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "Well Abandonment, Repair and Replacement Fund, Oregon Water Resources Department (fondo del estado para reparar pozos; 503-779-5763)",
+      "why": "Puede pagar la reparación o el reemplazo de un pozo de casa dañado por un incendio forestal, si ya no da suficiente agua. Es para dueños de ingresos bajos a moderados que viven ahí, no tienen otra propiedad y ya eran dueños antes del incendio. El dinero es limitado y se da por orden de llegada.",
+      "url": "https://www.oregon.gov/owrd/programs/gwwl/warrf/pages/default.aspx"
+    },
+    {
+      "name": "Centro de control de envenenamientos (Poison control; 1-800-222-1222)",
+      "why": "Si alguien se siente mal después de usar el agua. Gratis, de día y de noche. Llame al 911 si a alguien le cuesta respirar o se desmaya.",
+      "url": "https://www.ohsu.edu/oregon-poison-center/contact-us"
+    }
+  ],
+  "honest_limits": "Esta aplicación no muestra los avisos en vivo. Cuando se declara limpio un sistema de agua, eso cubre sus tuberías, no las de su casa ni las de su terreno. Los expertos no están de acuerdo en cómo analizar. El consejo de Oregón de 2020 para las casas dice que analice el benceno después de dejar reposar el agua al menos 8 horas, y señala que algunos investigadores piden 72. El resumen de 2022 del estado sobre los incendios de 2020 dice que analizar solo el benceno \"no es un buen indicador\" de una contaminación más amplia, y su consejo para los sistemas de agua dice que 72 horas es la mejor espera. Por eso sugerimos la espera más larga y la lista completa. Incluso una prueba limpia muestra solo ese día. Los conteos del estado son de justo después de los incendios de 2020, no del agua de hoy. No encontramos un precio para la prueba completa en un laboratorio de Oregón.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/water-after-a-wildfire.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

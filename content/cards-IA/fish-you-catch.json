@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "Fish you catch (mercury, PCBs and PFAS)",
+ "category": "water",
+ "what_it_is": "Some fish in Iowa lakes and rivers hold chemicals you can't see, smell or taste. The state's advice is about two. Mercury is a metal that builds up in the meat, and big fish hold the most. PCBs are old factory chemicals that build up in fat. The state says that in nearly all cases, Iowa fish are safe to eat.",
+ "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. Some of it is natural, and some comes from burning coal and other fuels. PCBs came from old factories. PFAS come from factories, some firefighting foams, and waste. The state's page has no advice about PFAS in fish.",
+ "health": [
+  {
+   "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+   "certainty": "moderate",
+   "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+   "certainty": "moderate",
+   "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Iowa fish, because fish also has fats that are good for you.",
+   "certainty": "low",
+   "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+ "limits": [
+  {
+   "label": "Channel catfish of any size, from McKinley Lake in Union County",
+   "value": "1",
+   "unit": "serving a week at most, for everyone",
+   "note": "State advice, because of PCBs, read on December 30, 2026. The same goes for common carp over 20 inches from Pool 15 of the Mississippi River, at Davenport. It is advice, not a law.",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "label": "Muskellunge from any water, if you are or might become pregnant, are breastfeeding, or are under 12",
+   "value": "0",
+   "unit": "servings",
+   "note": "State advice, because of mercury. For these same people, 1 serving a week at most of northern pike, walleye over 19 inches, or largemouth or smallmouth bass over 13 inches. The state's chart has the other kinds.",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Before you eat your catch, look it up on the state's page. It names two waters with a limit for everyone: McKinley Lake in Union County, and Pool 15 of the Mississippi River at Davenport. Questions? Call the state on a weekday: 515-725-8200.",
+   "cost": "free",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "Are you pregnant, could you become pregnant, are you breastfeeding, or feeding a child under 12? The state says to eat no muskellunge. Its best choices are bluegill, crappie, trout, yellow perch, and smaller walleye, bass and catfish: 2 to 3 servings a week for you, and 2 for a child.",
+   "cost": "free",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "Count your servings. Keep the smaller fish and let the big ones go, because big fish hold more mercury. Cutting off skin and fat lowers PCBs, but it doesn't lower mercury.",
+   "cost": "free",
+   "source": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "step": "Caught a fish with sores or lumps? Don't eat it. Wash your hands after you touch it.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State natural resources department (515-725-8200)",
+   "why": "It gives the fish advice. Ask if your lake was tested.",
+   "url": "https://www.iowadnr.gov/fishadvice"
+  },
+  {
+   "name": "Your doctor or clinic",
+   "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "We read the state's page on December 30, 2026. It had no date on it. We matched its two waters to ZIP codes ourselves, from Census maps, so a match can miss a place. If your lake isn't named, that does not mean its fish are safe or were tested. Illinois shares the Mississippi River and has its own advice. When two states differ, we'd follow the stricter one. This card is about fish you catch, not fish from a store.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Iowa card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE, MN or ND card. The Spanish is an AI translation and no Spanish speaker has read it. State fish page saved by hand on 2026-12-30, chart read by eye."
+}

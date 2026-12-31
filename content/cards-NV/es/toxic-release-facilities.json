@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, refinerías, plantas de electricidad y plantas de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de ciertas cantidades fijas de un químico de la lista. Los números son, en su mayoría, cálculos anuales hechos por las propias compañías. En Nevada, un número muy grande de 'tierra' (land) casi siempre es de una mina. La EPA cuenta un químico como emitido cuando va al aire o al agua, o a un lugar para desechos en la tierra. Así que también cuentan los metales en la roca y los desechos que una mina deja en su propio terreno. Eso no es lo mismo que el humo en un pueblo. El mercurio es un metal que sí va al aire. Las minas de oro y plata de Nevada reportaron 4,832 libras en 2007 y 472 libras en 2025. No bajó todos los años. En 2021 subió de golpe a 3,198 libras, y la tabla del estado no dice por qué.",
+  "what_you_can_do": [
+    {
+      "step": "Si hay un incendio, una explosión, un olor fuerte a químicos o a gas, o alguien está herido, aléjese primero y luego llame al 911. Después, reporte un derrame de químicos al estado al 1-888-331-6337.",
+      "cost": "gratis",
+      "source": "https://serc.nv.gov/resources/report-a-spill"
+    },
+    {
+      "step": "Mire primero el número del aire. Lo que un lugar echa al aire tiene más probabilidad de llegar a un vecino que la roca que se queda en su propio terreno. Luego vea si el número de 'tierra' es de una mina. Un número grande es una razón para preguntar, no una prueba de que usted lo respira.",
+      "cost": "gratis",
+      "source": "https://epa.gov/toxics-release-inventory-tri-program/tri-and-estimating-potential-risk"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    },
+    {
+      "step": "Si hay olores, humo o polvo y no es una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame. Polvo en el condado de Clark: 702-385-3878. Condado de Washoe: 775-784-7200. En el resto del estado: 775-687-4670. En tierras tribales, llame a la oficina ambiental de su tribu.",
+      "cost": "gratis",
+      "source": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints"
+    },
+    {
+      "step": "¿Vive cerca de una mina, un molino de mineral o desechos viejos de mina? No deje entrar el polvo. Límpiese los zapatos en un tapete, trapee los pisos con agua, lave las manos y los juguetes de los niños, lave las verduras del jardín, y no deje que los niños suban a los montones de desechos. Científicos federales de salud dieron este consejo a familias cerca de una fundición de cobre en el suroeste.",
+      "cost": "gratis",
+      "source": "https://atsdr.cdc.gov/HAC/pha/AsarcoHaydenSmelterSite/Asarco_EI_Summary_of_Findings_2019_FS_508.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea estatal de derrames, Nevada Division of Environmental Protection: división de protección ambiental de Nevada (1-888-331-6337)",
+      "why": "Derrames de químicos y de petróleo. Llame primero al 911 si hay personas en peligro. La línea federal es el National Response Center, 1-800-424-8802.",
+      "url": "https://serc.nv.gov/resources/report-a-spill"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection, NDEP: división de protección ambiental de Nevada (Carson City 775-687-4670, Las Vegas 702-668-3900)",
+      "why": "Fábricas y minas, sus permisos, y el mercurio de las minas.",
+      "url": "https://ndep.nv.gov/land/mercury/air-emmissions"
+    },
+    {
+      "name": "Condado de Clark: línea de quejas por polvo (702-385-3878, 702-385-DUST)",
+      "why": "Polvo que sale de una obra o de un lote vacío. Diga el lugar, la hora y de dónde viene. Contestan dentro de 24 horas, o el siguiente día hábil si llama un viernes. Fuera de la zona telefónica de Las Vegas: 1-866-407-6965.",
+      "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no le dicen qué llegó a su casa. Muchas emisiones están permitidas por los permisos. La distancia, por sí sola, no quiere decir que haya daño. El TRI también deja fuera los negocios pequeños, el tráfico y muchos químicos, así que un lugar sin instalaciones del TRI todavía puede tener contaminación. Las propias minas reportan al estado sus números de mercurio. Cubren los equipos que calientan, no el polvo de los tajos ni de los montones de desechos. No encontramos un total de la EPA para todo Nevada más nuevo que el de más o menos 2014. Para 2023, la EPA dice que las minas de metales fueron el 45% de todas las emisiones del país. Esa no es la parte de Nevada, y no la encontramos.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/toxic-release-facilities.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

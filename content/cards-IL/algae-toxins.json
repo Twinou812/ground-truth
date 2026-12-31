@@ -1,0 +1,142 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are mostly a summer problem, but not only then. The state says they grow fast in warm, shallow, still water with a lot of sun. Toxins can get into tap water when a water system draws from a lake or river with a bloom. Nitrogen and phosphorus from fields, manure, sewage and yards help them grow.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC warns about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "EPA advice for tap water, microcystins: babies and preschool children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Advice for 10 days of drinking. EPA says people who are pregnant, on dialysis or have liver disease may also need care.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: babies and preschool children",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Does the water look like green or blue paint, pea soup or foam, or have scum on it? Stay out, and keep children, dogs and farm animals out. The state says to treat every bloom as if it could be dangerous. No sign doesn't mean no bloom.",
+      "cost": "free",
+      "source": "https://epa.illinois.gov/topics/water-quality/monitoring/algal-bloom.html"
+    },
+    {
+      "step": "Did your dog or child go in? Wash them with clean tap water right away, and don't let the dog lick its fur. If a dog vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life. If a person feels sick, call a doctor or poison control.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water company send a do-not-drink notice for algae toxins? Read who it covers. Those people, and pets, should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. Showers, baths and dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake, pond or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. Adding chlorine can let more toxin out. The state says never to drink untreated lake or river water, bloom or not.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Caught fish in water with a bloom? The state says to wait a week or two after the bloom is gone before you eat fish from there. Throw out the guts. To report a bloom, use the form on the state's page or call 217-782-3362.",
+      "cost": "free",
+      "source": "https://epa.illinois.gov/topics/water-quality/monitoring/algal-bloom.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Illinois EPA, lakes and rivers (217-782-3362)",
+      "why": "Report a bloom, or ask if one was tested.",
+      "url": "https://epa.illinois.gov/topics/water-quality/monitoring/algal-bloom.html"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://www.poison.org/"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for its newest test results.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State drinking water office (217-785-0561)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lead-service-line-information.html"
+    }
+  ],
+  "honest_limits": "This app doesn't show today's warnings, and blooms can change in a day. The state has a map of blooms it has confirmed. Many Illinois lakes, ponds and streams are never tested, so a lake that isn't on the map may still have a bloom. A warning for a lake is about swimming and pets, not about tap water.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Illinois card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked OH card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State algae page read December 30, 2026."
+}

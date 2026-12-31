@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Manantiales, sumideros y agua en tierra de cuevas",
+  "category": "water",
+  "what_it_is": "Partes de Pensilvania están sobre karst: piedra caliza llena de grietas, cuevas y sumideros. Un sumidero es un hoyo o hundimiento donde el suelo se asentó o se lavó y la lluvia baja directo. En el karst, esa agua puede correr rápido bajo tierra y salir en un manantial o un pozo casi sin limpiarse en el camino.",
+  "where_it_comes_from": "En el karst, la lluvia no se filtra despacio por una tierra que quita algunos gérmenes. La lluvia, el estiércol, los desechos sépticos, el aceite y la basura pueden bajar por un sumidero y saltarse ese filtro. Por eso un manantial o un pozo puede verse claro y frío y tener gérmenes. El estado nombra 14 condados donde los sumideros son comunes: Adams, Berks, Bucks, Centre, Chester, Cumberland, Dauphin, Franklin, Lancaster, Lebanon, Lehigh, Montgomery, Northampton y York. El suelo también puede abrirse bajo un patio, un camino o una casa, muchas veces después de lluvia fuerte o donde hay una fuga de agua.",
+  "health": [
+    {
+      "statement": "Tomar agua de manantial o de pozo que nadie trata sí enferma a la gente a veces, con diarrea, vómito y cólicos. Algunos brotes han causado muertes.",
+      "certainty": "strong",
+      "who_studied": "Científicos de los CDC revisaron 248 brotes en EE. UU. relacionados con agua subterránea sin tratar, de 1971 a 2008. Al menos 23,478 personas se enfermaron y 13 murieron. En 172 de los brotes pudieron buscar las causas. Las aguas negras humanas fueron la fuente principal de los gérmenes. En 45 de ellos, los gérmenes se habían movido rápido por roca como el karst. En 36, antes hubo lluvia fuerte o una inundación.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de un manantial en tierra de cuevas probablemente lleva gérmenes, aunque se vea clara.",
+      "certainty": "moderate",
+      "who_studied": "Científicos de la Universidad de Kentucky analizaron Royal Spring, en Georgetown, cerca de una vez por semana durante un año. Encontraron E. coli en casi todas las muestras, de 12 a 1,733 por cada 100 mililitros. Buscaron un tipo peligroso de E. coli (O157:H7) y no lo encontraron. En Irlanda, diez años de pruebas en 132 fuentes de agua encontraron que los pozos y manantiales en karst tenían más probabilidad de tener E. coli que los de roca que guarda poca agua.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "El Cryptosporidium, un parásito que causa diarrea, puede viajar de un sumidero a un manantial y a un pozo. El cloro no lo mata bien.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 2011 tomó 36 muestras de agua de un solo sistema de karst: un sumidero, un manantial y un pozo unidos bajo tierra. El parásito estaba en el 78 por ciento de ellas, en cantidades pequeñas. El estudio analizó el agua, no a personas. El resumen que leímos no dice dónde está el sistema.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de manantial en zonas de granjas también puede llevar herbicidas y fertilizante. No sabemos si las cantidades encontradas en un estudio de Kentucky dañan a quien las toma por años, y no encontramos un estudio así de los manantiales de Pensilvania.",
+      "certainty": "unknown",
+      "who_studied": "En 2004, científicos federales tomaron 48 muestras de manantiales y arroyos a lo largo de Sinking Creek, en el condado de Breckinridge. La atrazina, un herbicida que se usa en el maíz, estaba en todas. Dos muestras de manantial pasaron el límite para agua potable. El nitrato quedó por debajo de su límite. Un estudio de la Universidad de Kentucky de 71,768 nacimientos encontró más partos prematuros en los condados con más atrazina en el agua pública. Comparó condados, no lo que tomó cada madre, así que no puede probar una causa.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias cuya agua viene de un manantial, un pozo poco profundo o una cisterna en zonas de piedra caliza, porque ninguna agencia la analiza por ellas. Los bebés, los niños pequeños, las personas mayores y las que tienen las defensas bajas, porque los mismos gérmenes les pegan más fuerte. Las personas que llenan garrafones en un manantial al lado del camino.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA para la E. coli y los coliformes totales",
+      "value": "0",
+      "unit": "",
+      "note": "La meta es que no haya nada. Los sistemas públicos tienen que analizarlos. Un manantial al lado del camino no tiene esa regla.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para el nitrato (agua pública)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL, medido como nitrógeno. Por encima de esto, nadie debe tomarla, y menos un bebé. Vea la tarjeta del nitrato.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para la atrazina (agua pública)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, como promedio anual. La atrazina es un herbicida que se usa en el maíz. 'ppb' quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Manantiales, pozos privados y cisternas",
+      "value": "none",
+      "unit": "",
+      "note": "Ni la EPA ni el estado les ponen límites ni los analizan. Use los niveles de arriba como guía.",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/private-wells"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Se abre el suelo, o su casa se agrieta o se inclina? Saque a todos, no deje que otros se acerquen y llame al 911. Si hay una tubería de gas o de agua cerca del hoyo, llame también a esa compañía. No llene el hoyo usted mismo. Pregunte primero a su municipio y a un ingeniero.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dcnr/conservation/geology/geologic-hazards/sinkholes"
+    },
+    {
+      "step": "No tome agua de un manantial al lado del camino, aunque sea clara y fría y su familia siempre la haya usado. El agua puede cambiar rápido, así que una buena prueba no lo resuelve. Use agua de la llave, o embotellada si no confía en su llave.",
+      "cost": "gratis, o lo que cueste el agua embotellada",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "step": "¿No hay agua en la llave y solo tiene un manantial? Si está turbia, deje que se asiente o cuélela con un trapo limpio. Luego hiérvala a borbotones por 1 minuto. Hervir mata los gérmenes. No quita combustible, metales, nitrato ni químicos agrícolas. Para un bebé, use fórmula lista para tomar o agua embotellada. Si huele a combustible, no la use para nada.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "¿Su casa usa un manantial, un pozo o una cisterna? Analice gérmenes y nitrato cada año, después de una inundación y cuando el agua salga con lodo o cambie. Si sale con lodo después de llover, deje de tomarla hasta que una prueba nueva salga bien. El laboratorio de Penn State cobra $70 por los dos (WD04).",
+      "cost": "$70 en el laboratorio de Penn State",
+      "source": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "step": "Nunca eche basura, animales muertos, aceite, pintura, químicos agrícolas ni aguas negras en un sumidero. Pueden acabar en su propio pozo, en el de un vecino o en el agua de un pueblo. Tampoco deje entrar animales ni su escurrimiento.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/residents/my-water/sinkholes"
+    },
+    {
+      "step": "¿Vio un derrame, aguas negras o basura entrando a un sumidero? Llame a la línea de emergencia del estado, de día o de noche: 1-800-541-2050. Avise a los vecinos con pozos y manantiales que no usen el agua hasta que el estado diga más. Si alguien está en peligro, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "Pregunte por escrito a su seguro de casa si cubre los sumideros. Muchas pólizas no los cubren si no lo agrega. El seguro estatal contra daños de minas no cubre los sumideros de piedra caliza.",
+      "cost": "preguntar es gratis",
+      "source": "https://dep.pa.gov/msi"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Pennsylvania Geological Survey, los geólogos del estado (717-702-2017)",
+      "why": "Preguntas sobre sumideros y la roca de su zona.",
+      "url": "https://www.pa.gov/agencies/dcnr/conservation/geology/geologic-hazards/sinkholes"
+    },
+    {
+      "name": "Quejas al departamento ambiental del estado (866-255-5158)",
+      "why": "Un derrame, un mal olor, o agua o aire sucio. Si no puede esperar, la línea de emergencia contesta de día y de noche: 1-800-541-2050. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Laboratorio agrícola de Penn State, que analiza pozos de casa",
+      "why": "Análisis de agua por correo para pozos de casa. Los precios y los paquetes están en su página.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing"
+    },
+    {
+      "name": "Departamento de salud del estado, salud ambiental (717-787-3350)",
+      "why": "Preguntas sobre un riesgo para la salud donde vive.",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health"
+    }
+  ],
+  "honest_limits": "No encontramos una lista de pruebas de los manantiales al lado del camino en Pensilvania, así que no podemos decir qué tan malo es alguno. Los estudios de manantiales de esta tarjeta son de Kentucky y otros lugares con el mismo tipo de roca, no de Pensilvania. Esta aplicación no puede decirle si su casa o su pozo está sobre una cueva, ni a dónde va el agua de un sumidero cercano. Un pozo que hoy sale bien puede salir mal después de una tormenta. Las minas viejas también pueden hundir el suelo, y ese es otro problema con su propia oficina estatal. Vea la tarjeta de la minería de carbón.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. The 14 counties are from the state geologists' page. Health findings are kept from Kentucky and Ireland and say so. QUESTION: does the state publish roadside spring tests? Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

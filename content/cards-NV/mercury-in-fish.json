@@ -1,0 +1,127 @@
+{
+  "id": "mercury-in-fish",
+  "name": "Mercury in fish you catch",
+  "category": "water",
+  "what_it_is": "Mercury is a metal. In water, tiny living things change it into a form called methylmercury, which gets into fish. Big, old fish that eat other fish usually hold the most. You can't see, smell or taste it, and cleaning or cooking the fish doesn't take it out.",
+  "where_it_comes_from": "Along the Carson River, most of it is left from the silver and gold rush of the 1800s. The state says about 250 Comstock mills used mercury to pull gold and silver out of rock, and that an estimated 14 million pounds were lost to the land and water. The river still carries it from the Dayton area down to Lahontan Reservoir. It has been a federal Superfund cleanup site since 1990. Today's gold and silver mines also put some mercury in the air: about 472 pounds in 2025, down from more than 4,800 in 2007. It isn't a steady drop: 2021 had about 3,200. We didn't find out where the mercury in the state's other listed lakes came from.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Fish in Lahontan Reservoir did hold much more mercury than the level EPA uses for fish advice.",
+      "certainty": "strong",
+      "who_studied": "U.S. Geological Survey scientists, in a study published in 2007. Fish there had more than 1 part per million. EPA's level is 0.3. The study measured fish, not people.",
+      "sources": [
+        "PMID:17533833"
+      ]
+    },
+    {
+      "statement": "Eating fish that is low in mercury likely helps a child's brain grow. So the goal is to pick better fish, not to give up fish.",
+      "certainty": "moderate",
+      "who_studied": "EPA and FDA's joint advice on eating fish.",
+      "sources": [
+        "https://www.epa.gov/node/66731"
+      ]
+    },
+    {
+      "statement": "We don't know whether people who ate fish from the Carson River got sick from it. We found no study of them.",
+      "certainty": "unknown",
+      "who_studied": "We found studies of birds only. Government scientists saw signs of harm to the nerves, liver, kidneys and immune system in young fish-eating birds on the lower river. That doesn't tell us what happens in people.",
+      "sources": [
+        "PMID:12211695",
+        "PMID:17994274"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, nursing babies and small children. That means anyone who is pregnant, could get pregnant or is nursing should take the most care. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "EPA's level for mercury in fish",
+      "value": "0.3",
+      "unit": "ppm",
+      "note": "Parts per million, in the fish itself. States use it to help decide on fish advice. It is not a law about what you may eat.",
+      "source": "PMID:17533833"
+    },
+    {
+      "label": "One meal of fish for an adult, as the state counts it",
+      "value": "8",
+      "unit": "ounces",
+      "note": "About the size of two decks of cards. EPA's adult serving is half that, 4 ounces. Give children less.",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't eat any fish from the Carson River between Dayton and Lahontan Dam, or from any water in the Lahontan Valley, around Fallon. The state gives this advice for everyone, not only for children. Catch and release is fine. An older state sheet also says to take care with how many ducks and geese you eat from there.",
+      "cost": "free",
+      "source": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+    },
+    {
+      "step": "Four more places have a 'do not eat' list. Little and Big Washoe Lakes: no white bass. Rye Patch Reservoir: no wipers or walleye, and no more than one 8-ounce meal a week of any other fish. Chimney Reservoir: no walleye. Comins Lake, near Ely: no largemouth bass or northern pike.",
+      "cost": "free",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "Pregnant, nursing, or feeding a child? The state says to limit fish you catch, but gives no number. The careful choice is none at all from the waters above. Pick small fish from other waters, or store fish on EPA and FDA's 'best choices' list. A serving is 4 ounces for an adult, 1 for ages 1 to 3, and 2 for ages 4 to 7.",
+      "cost": "free",
+      "source": "https://www.epa.gov/node/66731"
+    },
+    {
+      "step": "Do you fish Topaz Lake, on the California line? California's health agency says children and women 18 to 49 should eat no bass from it, and at most one serving a week of its trout, because of mercury. On tribal waters, like Pyramid Lake or Duck Valley, ask the tribe before you eat your catch. Tribes set their own fish advice.",
+      "cost": "free",
+      "source": "https://oehha.ca.gov/media/downloads/advisories/topazlakereport022620.pdf"
+    },
+    {
+      "step": "Going somewhere else? Look up your water before you eat the catch, on the wildlife department's mercury page. It links to lists for the west, east and south of the state. Some waters have a monthly limit. Can't find yours? Ask the wildlife office (775-688-1506 in the west, 775-777-2300 in the east) before you eat a lot from one place.",
+      "cost": "free",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "Taking the skin off doesn't lower mercury, the state says. It is in the meat. What helps: smaller fish, smaller portions, and spreading your fish meals over the month. Count the fish you buy too.",
+      "cost": "free",
+      "source": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "step": "Already ate a lot of fish from the Carson River or Lahontan, and you are pregnant or nursing, or it was for a small child? Don't panic. Stop eating it, and ask your doctor or clinic about a mercury test.",
+      "cost": "varies; ask your clinic",
+      "source": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Department of Wildlife, Western Region, Reno (775-688-1506)",
+      "why": "Which fish to skip in the Carson River, Lahontan, Washoe Lakes, Rye Patch and Chimney.",
+      "url": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+    },
+    {
+      "name": "Nevada Department of Wildlife, Eastern Region (775-777-2300)",
+      "why": "Which fish to skip, around Elko and Ely.",
+      "url": "https://www.eregulations.com/nevada/fishing/eastern-region-regulations"
+    },
+    {
+      "name": "Nevada Department of Wildlife, mercury page",
+      "why": "The state's fish advice by water, with links to each region's list.",
+      "url": "https://www.ndow.org/blog/mercury-in-fish/"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (775-687-4670)",
+      "why": "Questions about the Carson River mercury cleanup, or digging in your yard near the river or an old mill.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "If you are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in one water. It can't tell you what is in the fish in your hand. Many waters may never have been tested, so no advice doesn't mean the fish were checked. The state's 2026 fishing rules for the south, with Lake Mead and Lake Mohave, say nothing about mercury. We couldn't open the state's separate list for the south. This card is about eating fish. It isn't about tap water, and we found no state page on swimming in the lower Carson River. The 14 million pounds is an old estimate, and the state's sheet is from 2012. The mines' numbers are what the mines report. They don't tell us how much ends up in a lake.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. MERCURY IN FISH, new complete card. FISH ADVICE: Nevada 2026 fishing rules, western region, updated September 23, 2026 (read by the source helper): Carson River from Dayton to Lahontan Dam and 'all waters in Lahontan Valley', 'no consumption of any fish'; Washoe Lakes; Rye Patch; Chimney. Eastern region, same date, read twice today: only Comins Lake. Southern region, same date, read today: nothing on mercury. The wildlife page (undated, reopened today) agrees on all five. It also has 8 meals a month for brown trout from the Carson River near Bryant Creek, in Douglas County (source helper only), and links three regional lists we couldn't open. HUMAN CHECK: open the southern list, Lake Mead and Lake Mohave first. The tool also returned '(775) 777-2300' as the Eastern Region office. PREGNANT, NURSING, CHILDREN: the page says they 'should limit their consumption', with no number. 'None at all from the waters above' is OUR careful reading for them: ask the state. MERCURY SOURCE: state sheet, June 2012, 'approximately 250 Comstock mills', 'An estimated 14,000,000 pounds of mercury was lost'; waterfowl line from the same sheet; its phones are staff members', so not printed. Mining years 1859 to 1890: PMID 12211695. Superfund since 1990. AIR: state table, https://ndep.nv.gov/uploads/air-nmcp-docs/NMCP_AnnualEmissions_ADA.pdf , 472 (2025) and 4,832 (2007), read by the source helper. HEALTH: first statement word for word from the New York fish card; EPA's mercury page reopened today. 0.3 and 'above 1': abstract of PMID 17533833 (bass; 2007). Birds: PMID 12211695 and 17994274, abstracts. Certainty labels are our judgment. EPA fish page updated January 12, 2026: child servings. The mercury test line is ours: A CLINICIAN SHOULD READ IT. No reading for tap water was looked up. || SECOND READER, Dec 27, 2026: the only wildlife phone was for Elko, though the worst waters are near Fallon and Reno. Added the Western Region office, 775-688-1506, from the state's 2026 western fishing rules (updated September 23, 2026). Added Topaz Lake (California's OEHHA report of February 2020: black bass 0 servings for women 18 to 49 and children, trout and suckers 1; the state's own page doesn't list the lake) and a line on tribal waters (USGS SIR 2026-5019: 'advisories on Tribal lands are determined by the Tribes'; Pyramid Lake is our example). Added EPA's 4 ounce adult serving, half of the state's meal. Added the 2021 jump in mine emissions (3,198 pounds). All five state advisories reopened on two pages and agree. The waterfowl line in step 1 is from a 2012 sheet, not from the page cited there. The southern list still not read."
+}

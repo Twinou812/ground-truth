@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The state has mapped the chance of high radon in only 14 areas: Santa Barbara, Ventura, Monterey, San Luis Obispo, Santa Cruz, San Mateo, Santa Clara, Orange and Tulare counties, western Placer County, the Lake Tahoe area, southern Los Angeles County, the Palos Verdes area, and an area of Amador, Calaveras and Tuolumne counties. In the parts marked 'high', the state expects more than 20 in 100 homes to be at or over the level where EPA says to fix a home. In 'low' parts it is under 5 in 100, but not zero. Everywhere else is not mapped. That means the state hasn't mapped it, not that radon is low. The state asks everyone in California to test.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Test your home. It is the only way to know, wherever you live. The state's partner lab, Alpha Energy, sells a short test to people in California for $14.95. Order it from the state's radon test page. Most larger hardware stores sell kits too. Ask if the price includes the lab. We found no free kits, so ask the state radon line: 1-800-745-7236.",
+      "cost": "about $15",
+      "source": "https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Radon/Radon-Testing.aspx"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. The colder months are best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Read your result. First short test at 4 or more? The state says to test again now, and over 8, with another short test. If the second test is 4 or more, fix the home. From 2 to 4: think about testing again, and about fixing it. Under 2: test again every few years, or after building work. No level is known to be safe.",
+      "cost": "free",
+      "source": "https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Radon/Radon-Testing.aspx"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. In California, anyone paid to test for or fix radon must be certified (NRPP or NRSB). Ask to see it. Get more than one price, and test again after. Don't count on only opening windows or sealing cracks.",
+      "cost": "varies",
+      "source": "https://www.cdph.ca.gov/ceh/drsem/emb/radon/radon/"
+    },
+    {
+      "step": "Renting or buying? Ask if the home was ever tested, and ask for the result in writing. We found no California rule that makes a landlord or a seller test. But the form most home sellers fill in asks if they know of radon gas. Read that answer. You can test a home you rent and show your landlord.",
+      "cost": "free to ask",
+      "source": "https://www.epsten.com/civil-code-2014-1102-6-transfer-disclosure-statement/"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669). In Spanish, call 1-855-335-3569.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "California Department of Public Health, Indoor Radon Program (1-800-745-7236)",
+      "why": "Questions about radon, test kits, and certified people who test and fix homes. Email: radonprogram@cdph.ca.gov.",
+      "url": "https://www.cdph.ca.gov/ceh/drsem/emb/radon/radon/"
+    },
+    {
+      "name": "California Geological Survey radon maps",
+      "why": "See if your area is one of the 14 that are mapped. The map is for areas, not for one house.",
+      "url": "https://maps.conservation.ca.gov/cgs/radon/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999. We don't know if they answer in Spanish.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. Most of California has no radon map at all. Where there is a map, it shows the chance for an area, and some homes in 'low' areas are still high. The state has a list of home test results by ZIP code, but it is from 2016, and the state says it isn't fit for statistics or maps, so this app doesn't show it. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card, complete, written 2026-12-26 by an AI helper. NOBODY HAS CALLED ANY NUMBER. what_it_is, health, most_at_risk, limits and the quit-smoking step are word for word from the earlier state radon cards (checked by their authors 2026-12-25 and 26, not reopened). CALIFORNIA SOURCES read 2026-12-26 through a tool that summarizes stored copies: 1) MAPS: the state layer holds 14 study areas (counted live by the notes' author: https://gis.conservation.ca.gov/server/rest/services/CGS/RadonPotentialZones/MapServer/0 ). CONFLICT: the layer's own description page, https://maps.conservation.ca.gov/cgs/metadata/RadonPotential-ZonesService-Metadata.html , lists only ten studies (1995 to 2015); western Placer (2020) and western Tulare (2016) have their own state reports, seen by title. The Tulare report covers only the west of the county. High over 20 percent, moderate 5 to 19.9, low under 5, unknown = not enough tests. The layer also has 'Very High' at Lake Tahoe, not defined. SHOW 'NOT MAPPED' EVERYWHERE ELSE, NEVER 'LOW'. 2) PHONE, EMAIL, CERTIFICATION: state radon page updated October 24, 2025, read twice (HSC 106780; NRPP or NRSB). 3) KIT: state test page updated March 9, 2023: Alpha Energy, $14.95 for California residents, 'Discounted test kits'; larger hardware stores. THE PRICE IS OLD: a person should open the order page and call the line to ask about free kits and Spanish. That corrects the notes, which found no cheap kit. 4) WHAT TO DO AT EACH LEVEL: same test page (short: 4 to 8 retest now, over 8 fix; long: fix at 4, consider 2 to 4). EPA advises a second short test when the first is high: state's version used. 'After building work' is general EPA-type advice, not read today. 5) FIXING: pipe and fan, windows and cracks: EPA consumer guide, https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf (from the earlier card). No price or help with money was found. 6) SALES AND RENTALS: the hazard form (Civil Code 1103.2) lists six zones and no radon. The other sale form (Civil Code 1102.6) is said to ask the seller about radon among other hazards; its text is not on the page the tool read, so it is not on the card: CHECK, it would help buyers. 'We found no rule' is an honest gap, not proof. 7) Helpline 1-800-557-2366 and 1-800-644-6999, quit lines 1-800-784-8669 and 1-855-335-3569: from the earlier cards. SECOND READER, Dec 26 (step numbers above may be off): RADON LEVELS CORRECTED, state test page read twice today: for a first short test, 2 to 4 'consider retesting now', 4 to 8 'Retest Now', over 8 'Retest Now with a short-term test kit to confirm results' (the draft said to fix at once). Second test: 2 to 4 consider fixing, 4 or more fix. See CHECK-CA-CARDS-3.md. SECOND READER, Dec 26 (step numbers above may be off): the seller's form, Civil Code 1102.6, section C, item 1, does ask about 'radon gas'. Read on a law firm's copy (2014 version), because public copies of the code leave the form out. CHECK the current form. See CHECK-CA-CARDS-3.md."
+}

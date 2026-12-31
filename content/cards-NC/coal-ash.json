@@ -1,0 +1,95 @@
+{
+  "id": "coal-ash",
+  "name": "Coal ash",
+  "category": "industry",
+  "what_it_is": "Coal ash is what is left when a power plant burns coal. It holds small amounts of metals like arsenic, lead, boron and chromium. For many years plants mixed it with water and kept it in ponds. Some of it was also used as fill dirt under roads, parking lots and buildings.",
+  "where_it_comes_from": "In 2014, North Carolina passed a law on coal ash ponds. Under a 2020 court order, more than 80 million tons are being dug up and moved into lined landfills at six power plants: Allen, Belews Creek, Cliffside, Marshall, Mayo and Roxboro. The state also lists places where ash was used as fill. We count 70 on its list. No one had to report a fill before 1994, so older ones may be missing.",
+  "health": [
+    {
+      "statement": "People who live near coal plants likely have more lung and heart illness. Most of that comes from what the plants put in the air. We know much less about ash in the ground.",
+      "certainty": "moderate",
+      "who_studied": "A review of 113 papers in the North Carolina Medical Journal in 2018. The authors said North Carolina needs more studies of its own.",
+      "sources": [
+        "PMID:30228133"
+      ]
+    },
+    {
+      "statement": "Drinking water with a lot of arsenic, one of the metals in ash, for many years does cause cancer.",
+      "certainty": "strong",
+      "who_studied": "The state health department and EPA. This is about arsenic from any source. See the arsenic card.",
+      "sources": [
+        "https://epi.dph.ncdhhs.gov/oee/docs/ProtectYourselfArsenicWellWater.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on a well close to an ash pond or fill, children who play in dirt that may have ash in it, and workers who dig or haul ash.",
+  "limits": [
+    {
+      "label": "Homes with wells near an ash pond",
+      "value": "half a mile",
+      "unit": "",
+      "note": "State law made the power company give a permanent water supply by October 2018 to homes with wells within this distance, with some exceptions. It covers ponds, not fills.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.211.html"
+    },
+    {
+      "label": "EPA limit for arsenic in public water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "Use it as a yardstick for a home well.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "On a well near a plant or a fill? Ask your county health department for the metals panel, and ask if it covers arsenic, lead, chromium and boron. If a result is over a limit, use bottled water for drinking, cooking and baby formula, and call 919-707-5900. Don't boil it. That makes metals stronger.",
+      "cost": "varies by county; often a fee",
+      "source": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "step": "Live within half a mile of an old ash pond and still use a well? Ask the state's environment office for your area if your home should have been given a new water supply or a filter.",
+      "cost": "free",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.211.html"
+    },
+    {
+      "step": "Found gray, powdery dirt? Don't dig in it or let children play there. Wash hands, and leave shoes at the door. Tell the state where it is, so someone can look.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-structural-fills"
+    },
+    {
+      "step": "Look up fills near you on the state's map. Buying land or a home? Ask the seller in writing if ash was ever used as fill there.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-structural-fills"
+    },
+    {
+      "step": "Follow the cleanup. The state's page has the plans and permits for each power plant, and tells when people can comment.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/news/key-issues/coal-ash-excavation"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment department, regional offices",
+      "why": "Ask about an ash pond or a fill near you. The page has the phone number for each of the seven offices.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "State health department, wells and health (919-707-5900)",
+      "why": "Ask what a well test means, what a chemical can do to your health, and which treatment works.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "name": "Your county health department",
+      "why": "It can come and test your well, for a fee that changes by county. It also handles septic systems.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "name": "State line for spills, nights and weekends (1-800-858-0368)",
+      "why": "If anyone is in danger, call 911 first. On a weekday, call the regional office.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    }
+  ],
+  "honest_limits": "A fill or a plant near you doesn't tell you whether ash reaches your yard, air or water. Metals like arsenic also come from natural rock here, so a high well test doesn't prove that ash did it. In a study of 39 homes in Stokes County, four were over the arsenic limit, and the researchers thought coal ash was an unlikely source. We have no test results for the fills on the state's list.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "North Carolina card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. New card, no other state has it. State coal ash pages; G.S. 130A-309.211(c1) (effective text; the law has an editor's note on how it applies). Stokes County study: PMID 31419714. The step about gray dirt is ordinary care with soil, not a state page's words."
+}

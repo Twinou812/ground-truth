@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radón (un gas dentro de las casas)",
+  "category": "home",
+  "what_it_is": "El radón es un gas radiactivo que se forma en la tierra y se puede acumular dentro de las casas. No se ve, no huele y no tiene sabor. La única manera de saber el nivel en su casa es hacer una prueba.",
+  "where_it_comes_from": "El radón se forma cuando el uranio natural de la tierra y la roca se descompone. Entra por grietas y huecos, sótanos y el espacio debajo de la casa. En Oregón, la mayor preocupación conocida del estado es el noroeste, incluidos la garganta del río Columbia (Columbia Gorge) y el valle de Willamette. Dice que la roca debajo del este de Oregón también puede ser de alto riesgo, pero allí se han analizado pocas casas. El estado le da un nivel de riesgo de radón a cada código postal que tiene suficientes pruebas. Aun así, dice que se debe hacer la prueba en todas las casas. Un código postal que llama 'bajo' tenía una casa con más de 11 veces el nivel en que la EPA dice que hay que arreglar la casa. Las casas construidas después del 1 de abril de 2013 en los condados de Baker, Clackamas, Hood River, Multnomah, Polk, Washington y Yamhill deben construirse de una manera que ayuda a que no entre el radón. Haga la prueba en esas también.",
+  "health": [
+    {
+      "statement": "Respirar radón por muchos años sí aumenta el riesgo de cáncer de pulmón. En EE. UU. es la segunda causa principal de cáncer de pulmón, después de fumar.",
+      "certainty": "strong",
+      "who_studied": "La EPA, que calcula unas 21,000 muertes por cáncer de pulmón al año (podrían ser de 8,000 a 45,000), un número que también usan los CDC. Trece estudios europeos de 7,148 personas con cáncer de pulmón y 14,208 sin él encontraron que el riesgo subía de forma constante cuando subía el radón en la casa. Siete estudios de Norteamérica apuntaron a lo mismo.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "El radón es mucho más peligroso para las personas que fuman. Con 4 pCi/L toda la vida, la EPA calcula que unas 62 de cada 1,000 personas que fuman podrían tener cáncer de pulmón, y unas 7 de cada 1,000 que nunca fumaron.",
+      "certainty": "strong",
+      "who_studied": "Los cálculos de riesgo de la EPA, que salen de un modelo, no de contar casos. Los estudios europeos también encontraron un riesgo mucho más alto en las personas que fuman.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "No se sabe si los niños tienen más riesgo de cáncer que los adultos con el mismo nivel de radón. Puede que reciban una dosis más grande porque respiran más rápido.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay suficientes datos para saberlo.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que fuman o fumaban, y las que pasan mucho tiempo en un edificio con mucho radón, sobre todo en el piso más bajo o en un sótano.",
+  "limits": [
+    {
+      "label": "Nivel de la EPA para arreglar una casa",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "Es un consejo, no una línea segura. La EPA dice que no se conoce ningún nivel seguro, y que se piense en arreglar una casa que tenga entre 2 y 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Promedio dentro de las casas de EE. UU.",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "El aire de afuera tiene en promedio 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vea si puede recibir una prueba gratis. El estado manda por correo una prueba corta gratis por casa a las personas que viven en códigos postales donde se han analizado pocas casas. En 2026 había 239. La lista se rehace cada diciembre. Escriba a radon.program@oha.oregon.gov con su nombre, la dirección de su casa y su dirección postal, o llame al 971-673-0440 y pregunte si su código postal está en la lista. La prueba es para la casa donde vive la mayor parte del tiempo.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "step": "¿No está en la lista gratis? La American Lung Association (asociación del pulmón) vende una prueba corta por $18 y una larga por $30. El envío y el laboratorio están incluidos. Llame al 503-718-6141. El estado dice que la mayoría de las ferreterías venden pruebas por $15 a $25. Pregunte si ese precio incluye el laboratorio.",
+      "cost": "unos $15-$30",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "step": "Ponga la prueba en el piso más bajo donde vive su familia y siga las instrucciones. El invierno es la mejor época, porque las ventanas y puertas están cerradas. Al terminar, séllela y mándela por correo de inmediato. Si una prueba corta da 4 o más, haga una segunda. Si el promedio de las dos es de 4 o más, mande arreglar el problema.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Para arreglarlo, un contratista por lo general instala un tubo y un ventilador que sacan el radón de debajo de la casa y lo mandan afuera. Oregón no tiene reglas del estado para quienes arreglan el radón, así que el estado sugiere contratar a alguien certificado en eso. Pida más de un precio, y haga otra prueba después. El estado no tiene dinero para ayudar a los dueños de casa a pagar. Dice que algunos programas federales de vivienda (HUD) y algunas cuentas de ahorro para la salud (health savings accounts) pueden ayudar. No confíe solo en abrir las ventanas o sellar grietas.",
+      "cost": "varía",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-Mitigation.aspx"
+    },
+    {
+      "step": "¿Renta, compra o vende? Oregón no obliga al arrendador ni al vendedor a hacer una prueba de radón. El formulario del estado para la mayoría de las ventas de casas sí le pregunta al vendedor si alguna vez se hizo una prueba o un arreglo de radón, así que léalo y pida el resultado. Los inquilinos pueden hacer la prueba en su propia vivienda y mostrársela al arrendador.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-FAQs.aspx"
+    },
+    {
+      "step": "No fume adentro. Para recibir ayuda gratis para dejar de fumar en español, llame al 1-855-DÉJELO-YA (1-855-335-3569). En inglés, llame al 1-800-784-8669.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Radon Awareness Program: programa de radón de la autoridad de salud del estado (971-673-0440)",
+      "why": "Pruebas gratis por código postal, el nivel de riesgo de su código postal y listas de personas que miden y arreglan casas. Correo electrónico: radon.program@oha.oregon.gov.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Program-Information.aspx"
+    },
+    {
+      "name": "American Lung Association: asociación del pulmón (503-718-6141)",
+      "why": "Compre una prueba corta o larga por teléfono.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "name": "National Radon Helpline: línea nacional de ayuda sobre el radón (1-800-557-2366)",
+      "why": "Hable con una persona sobre el radón. Si necesita ayuda para arreglar una casa, llame al 1-800-644-6999. No sabemos si atienden en español.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Su código postal no puede decirle el nivel en su casa, y tampoco la prueba de un vecino. Los niveles de riesgo del estado vienen de pruebas que las personas decidieron hacer, así que no son una muestra pareja, y algunos se basan en pocas casas. 'Sin asignar' quiere decir que hay muy pocas pruebas, no que el riesgo sea bajo. El radón sube y baja con la temporada y el clima, así que una sola prueba corta puede no mostrar el promedio del año. Los números de personas que podrían tener cáncer son cálculos, no una predicción para usted.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Oregon English card (cards-OR/radon.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

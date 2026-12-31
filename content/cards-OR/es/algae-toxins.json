@@ -1,0 +1,148 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxinas de algas verdeazuladas",
+  "category": "water",
+  "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+  "where_it_comes_from": "Las floraciones son más comunes en los meses cálidos, pero no solo entonces. Las toxinas pueden llegar al agua de la llave cuando un sistema de agua toma agua de un lago o río con una floración. Eso pasó en Salem en 2018. Toxinas del lago Detroit llegaron al agua de la llave de la ciudad, y se les dijo a los niños pequeños y a otras personas con mayor riesgo que no la tomaran. Los registros del estado muestran dos avisos de no tomar el agua: del 29 de mayo al 2 de junio, y del 6 de junio al 3 de julio. Después de eso, Oregón hizo su propia regla de pruebas. En 2026, 65 sistemas de agua que usan lagos o ríos tenían que hacer pruebas cada dos semanas de mayo a octubre. En 2025 las pruebas encontraron toxinas 41 veces en el agua antes del tratamiento, y ninguna vez en el agua ya tratada. Los pozos normalmente no se ven afectados.",
+  "health": [
+    {
+      "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+      "certainty": "strong",
+      "who_studied": "La autoridad de salud de Oregón y los CDC advierten sobre esto. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+      "sources": [
+        "https://www.oregon.gov/oha/ERD/Pages/Recreational-advisory-issued-for-Detroit-Reservoir-11.16.2026.aspx",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+      "certainty": "moderate",
+      "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+      "certainty": "strong",
+      "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+  "limits": [
+    {
+      "label": "Consejo de Oregón para el agua de la llave, microcistinas: niños pequeños y otras personas con mayor riesgo",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, los niños menores de 6 años y otras personas con mayor riesgo no deben tomar el agua de la llave. Es igual al nivel recomendado por la EPA para 10 días. La página del estado lo escribe como ug/L. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Consejo de Oregón para el agua de la llave, microcistinas: todas las personas",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Consejo de Oregón para el agua de la llave, cilindrospermopsina: niños pequeños y otras personas con mayor riesgo",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "La cilindrospermopsina es otra toxina que producen las algas verdeazuladas.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Consejo de Oregón para el agua de la llave, cilindrospermopsina: todas las personas",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Por encima de este nivel, nadie debe tomar el agua de la llave.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de ir a un lago o río, mire la lista y el mapa de avisos del estado, en inglés y español. Solo cubre algunos lugares, así que si no hay un aviso no quiere decir que no haya una floración. Si el agua tiene espuma o nata, o parece pintura, no entre y no deje entrar a niños ni perros. Si tiene dudas, no entre.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HealthyEnvironments/Recreation/HarmfulAlgaeBlooms/Pages/Blue-GreenAlgaeAdvisories.aspx"
+    },
+    {
+      "step": "¿Su perro entró al agua? Enjuáguelo de inmediato con agua limpia de la llave y no deje que se lama el pelo. Si vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. La atención rápida puede salvarle la vida.",
+      "cost": "enjuagarlo es gratis; el veterinario varía",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Nunca hierva el agua para quitar estas toxinas. Hervirla no las quita, y puede romper las algas y soltar más. Los filtros para acampar y la mayoría de los filtros de casa tampoco las quitan.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "¿Su sistema de agua mandó un aviso de no tomar el agua por toxinas de algas? Lea a quién cubre. Esas personas deben usar agua embotellada para tomar, cocinar, preparar fórmula de bebé, cepillarse los dientes y llenar máquinas CPAP o nebulizadores. Las mascotas también. Ducharse, bañarse y lavar los platos está bien, pero cuide que los niños pequeños no traguen el agua. ¿Está en diálisis? Llame a su clínica de inmediato.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/TREATMENT/Documents/algae/FAQ-Cyanotoxin-HA-All.pdf"
+    },
+    {
+      "step": "¿Saca el agua de su casa de un lago o río? Cuando haya una floración, use agua embotellada u otra fuente para tomar y cocinar. El estado dice que solo se sabe que funcionan los equipos de ósmosis inversa y los de carbón certificados para quitar microcistinas (NSF P477, o NSF/ANSI 53 para microcistinas).",
+      "cost": "varía",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/TREATMENT/Documents/algae/FAQ-Cyanotoxin-HA-All.pdf"
+    },
+    {
+      "step": "No coma pescado ni mariscos de agua con una floración activa. El estado dice que no se conocen los riesgos.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), preguntas de salud sobre floraciones de algas (971-673-0482)",
+      "why": "Pregunte por un aviso, o reporte que una persona o un animal se enfermó.",
+      "url": "https://www.oregon.gov/oha/ERD/Pages/Recreational-advisory-issued-for-Detroit-Reservoir-11.16.2026.aspx"
+    },
+    {
+      "name": "Centro de control de envenenamientos (Poison control; 1-800-222-1222)",
+      "why": "Si alguien se siente mal después de tragar o tocar agua con una floración. Llame al 911 si le cuesta respirar o tiene una convulsión.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (centro de envenenamiento de animales; 1-888-426-4435)",
+      "why": "Ayuda para una mascota enferma si no puede comunicarse con un veterinario. Cobran una tarifa.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Su sistema de agua (el número está en su factura de agua)",
+      "why": "Pregunte si usa un lago o río, si analiza estas toxinas y cuál fue el resultado más reciente.",
+      "url": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "name": "OHA Drinking Water Services (servicios de agua potable; 971-673-0405)",
+      "why": "Oficina estatal para los sistemas públicos de agua. Su sitio web tiene la lista de avisos de no tomar el agua vigentes hoy.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    }
+  ],
+  "honest_limits": "Esta aplicación no muestra los avisos en vivo, y las floraciones pueden cambiar en un día. El estado dice que solo se revisa una parte de los lagos y ríos de Oregón. La regla para el agua de la llave cubre dos toxinas y solo algunos sistemas de agua. No cubre las casas que sacan su propia agua. El conteo de 2025 es de pruebas, no de personas que se enfermaron. Un aviso para un lago trata de nadar, no del agua de la llave. En noviembre de 2026 el estado puso uno en el embalse Detroit (Detroit Reservoir), el lago que está arriba del río del que toma agua Salem. El 30 de noviembre lo bajó a una precaución: las toxinas estaban por debajo del nivel guía para personas, pero todavía por encima del nivel guía para perros. Esos avisos no dicen nada sobre el agua de la llave de Salem. Revisamos la lista del estado el 26 de diciembre de 2026, pero no pudimos leer su tabla de lagos.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/algae-toxins.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

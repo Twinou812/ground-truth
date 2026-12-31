@@ -1,0 +1,148 @@
+{
+  "id": "disinfection-byproducts",
+  "name": "Disinfection byproducts (TTHM and HAA5)",
+  "category": "water",
+  "what_it_is": "These are chemicals that form when chlorine or similar germ killers meet bits of leaves, soil and other natural matter in the water. Two groups are tested: total trihalomethanes (TTHM) and five haloacetic acids (HAA5). Chlorine is added for a good reason: it kills germs that can make people sick fast.",
+  "where_it_comes_from": "They form at the treatment plant and keep forming in the pipes. TTHM tends to be higher where water has sat longer in the pipes, when the water is warm, and when there is more natural matter in it. That is why results can differ from one part of town to another and from season to season. In EPA's records for the last five years, sixteen Montana systems went over a limit. Among them are Harlem, Helena, Chinook, Colstrip, Philipsburg, South Chester, Valley View in Richland County, Hartland Colony and Fort Belknap Agency. Water from rivers and reservoirs tends to make more of them than well water, because it holds more natural matter.",
+  "health": [
+    {
+      "statement": "Disinfecting water does prevent serious illness. Water treated with chlorine is far better than water with no germ control, even with some byproducts in it.",
+      "certainty": "strong",
+      "who_studied": "EPA says illnesses spread by water dropped dramatically across the country after disinfection became routine in the early 1900s. CDC says water systems add it to kill germs and keep people from getting sick. Researchers who study the harms of byproducts say the same.",
+      "sources": [
+        "https://www.epa.gov/system/files/documents/2024-05/202404-dbpr-101-final.pdf",
+        "https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html",
+        "PMID:40440853"
+      ]
+    },
+    {
+      "statement": "Drinking water high in TTHM for many years may raise the risk of bladder cancer, and perhaps bowel (colorectal) cancer. The increase seen is modest, and it hasn't been proved that TTHM is the cause.",
+      "certainty": "low",
+      "who_studied": "A 2025 review covered 29 reports from North America, Europe and Taiwan. Bladder cancer was about a third more common in people with the most TTHM in their water than in those with the least, and bowel cancer about 15 percent more common. The bladder cancer link showed up above 41 ppb, which is below today's limit. The reviewers called the evidence limited. An older study that pooled 2,806 patients found the link in men but not in women. Another 2025 review said studies that followed people over time have not settled it.",
+      "sources": [
+        "PMID:39837568",
+        "PMID:15097021",
+        "PMID:40043398"
+      ]
+    },
+    {
+      "statement": "TTHM and HAA5 during pregnancy may be linked with babies being a little smaller than expected. Studies don't agree, and the difference found is small.",
+      "certainty": "low",
+      "who_studied": "A 2021 review of 16 reports found the odds of a small baby were about 7 percent higher with more TTHM and 12 percent higher with more HAA5. A 2010 review found little or no link with low birth weight or early birth. When a water company in England improved its treatment, birth results did not clearly change overall. But the areas where one byproduct dropped the most had fewer low-weight births.",
+      "sources": [
+        "PMID:33035558",
+        "PMID:20375841",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause birth defects, miscarriage or stillbirth.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of 31 studies found some birth defects were more common where TTHM was high, and called for stricter limits. A 2018 review found that only 12 of 32 studies showed any link with pregnancy problems, though it noted a slightly higher risk of pregnancy loss. The study in England, with 429,599 live births, found no clear drop in stillbirths after byproducts were lowered.",
+      "sources": [
+        "PMID:40440853",
+        "PMID:29676755",
+        "PMID:25244706"
+      ]
+    },
+    {
+      "statement": "High levels may also be linked with cancer of the uterus. Only two studies have looked, and they can't prove the cause.",
+      "certainty": "low",
+      "who_studied": "In a study of 10,501 older women in Iowa, this cancer was about twice as common with the most TTHM as with the least. It was also more common in women whose water was over half the U.S. limit for 36 years or more. A study of 53,100 women in California found slightly more with higher TTHM.",
+      "sources": [
+        "PMID:35622390",
+        "PMID:42485040"
+      ]
+    },
+    {
+      "statement": "We don't know whether byproducts cause other cancers, such as prostate cancer.",
+      "certainty": "unknown",
+      "who_studied": "A U.S. study of 40,403 men found no link with prostate cancer.",
+      "sources": [
+        "PMID:41423865"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink water over the limit for many years. The limits are set with a lifetime of drinking in mind, not one glass or one month. EPA says some people who drink water over the TTHM limit for many years may have problems with their liver, kidneys or nervous system. A water system notice posted by EPA suggests that people who are pregnant, have a baby, are older or have a weak immune system ask their doctor about drinking the water.",
+  "limits": [
+    {
+      "label": "EPA legal limit for TTHM (public water)",
+      "value": "80",
+      "unit": "ppb",
+      "note": "A yearly average at each test spot: the last four quarterly tests there, added up and divided by four. The rule calls it 0.080 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for HAA5 (public water)",
+      "value": "60",
+      "unit": "ppb",
+      "note": "Also a yearly average at each test spot. The rule calls it 0.060 mg/L.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal",
+      "value": "none",
+      "unit": "",
+      "note": "There is no single goal for either group. Some of the chemicals in each group have their own goals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep using your tap water unless your water system tells you not to. EPA's model notice for these violations says it is not an emergency and that no other water source is needed. If you are pregnant, have a baby or have a health problem, ask your doctor.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2026-06/pn_tthm_haa5_mcl_both.pdf"
+    },
+    {
+      "step": "Ask your water system for the newest TTHM and HAA5 results, which test spot was high, its yearly average, and if your home is near it. The number is on your bill. You can also look up its tests in the state's water report tool. No answer? Call the state: 406-444-4400.",
+      "cost": "free",
+      "source": "https://svc.mt.gov/deq/pwsreport"
+    },
+    {
+      "step": "Don't boil water to fix this. Boiling pushes TTHM out of the water and into the air you breathe, and in studies it did little to lower HAA5. But if you get a boil notice, always boil hard for 1 minute, or 3 minutes above 6,500 feet. Germs can make you sick right away. Open a window while you do.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "Let drinking water stand in a clean pitcher in the refrigerator. TTHM slowly leaves the water. In one study, storage alone cut it by about 30 percent within two days. It did nothing for HAA5. Chlorine fades too, so use the water within a day or two.",
+      "cost": "free",
+      "source": "PMID:16889815"
+    },
+    {
+      "step": "Air out the bathroom. Some TTHM gets into the air in a hot shower. Open a window or run the fan, and keep showers shorter.",
+      "cost": "free",
+      "source": "https://www.epa.gov/system/files/documents/2024-11/hwc-community-meeting-question-compilation-2024-11.pdf"
+    },
+    {
+      "step": "For drinking water, a carbon filter works better. Look for one certified to NSF/ANSI 53 for TTHM reduction, and change it on schedule. In one study a filter pitcher, plus time in the refrigerator, cut TTHM by about 92 percent and haloacetic acids by about 66 percent.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for results by test spot, the yearly average at each one, and the plan to bring them down.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State drinking water program (406-444-4400)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://deq.mt.gov/water/Programs/dw"
+    },
+    {
+      "name": "EPA drinking water questions (web form)",
+      "why": "General questions about drinking water, testing, treatment and federal limits. Use the form on this page. EPA lists no phone number for it now.",
+      "url": "https://epa.gov/safewaterhotline"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters that are certified to reduce TTHM.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "One high quarter means levels were high at that test spot on that day. By itself it is usually not a violation, because the limit is an average of four quarters. A violation means the yearly average was over at one or more test spots. It does not mean every home had that level. Yours could be lower or higher. Some systems test only once a year or less. The studies had to guess how much people drank over decades, and fewer looked at HAA5 than at TTHM. There are also other byproducts that these two tests don't measure. The systems named here had a violation at some time in the last five years. That doesn't say what their water is like today. Look at the newest yearly report from your water system.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Sixteen systems counted from water-systems.json (TTHM 9, HAA5 9, two on both lists), violations since Dec 25, 2021."
+}

@@ -1,0 +1,161 @@
+{
+  "id": "earthquakes-and-tsunamis",
+  "name": "Terremotos y tsunamis",
+  "category": "climate",
+  "what_it_is": "Un terremoto (temblor) es un movimiento repentino en lo profundo de la tierra que sacude todo lo que está encima. Puede romper casas, tuberías de agua y de drenaje, y líneas de gas, incluso lejos. Un tsunami es una serie de olas grandes y rápidas que pueden llegar a la costa después de un terremoto grande bajo el mar.",
+  "where_it_comes_from": "Dos pedazos enormes de la corteza de la tierra se deslizan uno junto al otro debajo de California, y muchas grietas (fallas) cruzan el estado. Los científicos del gobierno federal dicen que, en 30 años, la probabilidad de un terremoto de magnitud 6.7 o más es de cerca de 60% en la zona de Los Ángeles y de 72% en la zona de la bahía de San Francisco. Ese es el tamaño del terremoto de Northridge de 1994. La costa tiene un segundo peligro. El estado tiene registros de más de 80 tsunamis, casi todos pequeños. El peor llegó en 1964 por un terremoto en Alaska y mató a 12 personas en California. Inundó 29 cuadras de Crescent City. Una ola que viene de lejos tarda de 4 a 15 horas en llegar, así que normalmente hay tiempo para un aviso oficial. Una ola de un terremoto cerca de la costa puede llegar en minutos. Frente a los condados de Del Norte, Humboldt y Mendocino, la falla de Cascadia podría causar un terremoto de magnitud 9, y ahí la gente quizás tenga solo 5 minutos. El estado tiene mapas de las zonas de tsunami en 20 condados, algunos alrededor de la bahía de San Francisco.",
+  "health": [
+    {
+      "statement": "La mayoría de las muertes en los terremotos son por edificios que se caen. En un terremoto de 1994 en Los Ángeles, la mayoría de las personas hospitalizadas se habían caído o algo las había golpeado.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de terremotos en todo el mundo entre 1980 y 2009 encontró que la causa principal de muerte eran las heridas por edificios que se caen. Después del terremoto de Northridge de 1994 en Los Ángeles, los investigadores revisaron registros de forenses y de hospitales y encontraron a 171 personas: 33 que murieron y 138 que fueron hospitalizadas. Las personas mayores salieron heridas más seguido.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "La mayoría de las muertes en los tsunamis son por ahogamiento. Los niños, las personas mayores y las mujeres tienen más probabilidad de morir.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de los tsunamis de 1900 a 2009. Casi 9 de cada 10 de esas muertes fueron en un solo evento, el tsunami del océano Índico de 2004, así que dice menos sobre lugares con buenos avisos.",
+      "sources": [
+        "PMID:23857277"
+      ]
+    },
+    {
+      "statement": "Después de un desastre grande, las enfermedades probablemente se pueden contagiar cuando muchas personas tienen que vivir muy juntas sin agua limpia ni baños. El miedo a los gérmenes de los cadáveres es casi siempre un error.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2007 de científicos de la Organización Mundial de la Salud sobre brotes de enfermedades después de desastres naturales en todo el mundo. Trata de desastres de muchos tipos, no solo de terremotos.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Los terremotos pueden aumentar la probabilidad de un ataque al corazón después.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 de 26 estudios sobre 12 terremotos. Los ataques al corazón o las muertes del corazón subieron después de nueve de ellos, pero no claramente después de tres, incluido el de Loma Prieta en California. Estos estudios no pueden comprobar la causa.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Muchos sobrevivientes probablemente quedan con estrés por mucho tiempo, como pesadillas, miedo o problemas para dormir. Es común, y hay ayuda.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2016 de 46 artículos con 76,101 sobrevivientes de terremotos encontró que más o menos 1 de cada 4 tenía trastorno de estrés postraumático. Los estudios variaban mucho, de cerca de 1% a 83%, y muchos eran de terremotos con muchas muertes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que están en la playa o en lugares bajos cerca de la costa. Las personas que no pueden caminar rápido o subir, como algunas personas mayores o con discapacidad, y quienes cuidan a niños pequeños. Las personas en casas viejas, en edificios de ladrillo, o en casas sobre suelo blando o laderas empinadas. Las personas que necesitan electricidad para un equipo médico, medicinas que se guardan frías o un tratamiento frecuente. Cualquier persona sin agua guardada, porque las tuberías pueden tardar mucho en arreglarse.",
+  "limits": [
+    {
+      "label": "Agua que hay que guardar",
+      "value": "1",
+      "unit": "galón al día por cada persona",
+      "note": "Para 3 días por lo menos, y 2 semanas si puede. Guarde más para mascotas, para personas embarazadas o enfermas, y en lugares calurosos.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Primera ola después de un terremoto cerca de la costa de California",
+      "value": "minutos",
+      "unit": "",
+      "note": "Quizás solo 5 minutos en la costa del extremo norte (Del Norte, Humboldt, Mendocino). Si tiembla 20 segundos o más cerca de la costa, salga en cuanto pueda hacerlo con seguridad.",
+      "source": "https://www.caloes.ca.gov/wp-content/uploads/Preparedness/Documents/CalOES_FactSheet_Cascadia_v2023_06_22-final.pdf"
+    },
+    {
+      "label": "Ola de un terremoto muy grande y lejano",
+      "value": "4 a 15",
+      "unit": "horas",
+      "note": "Normalmente hay tiempo para un aviso oficial.",
+      "source": "https://www.conservation.ca.gov/cgs/Documents/Publications/CGS-Notes/CGS-Note-55.pdf"
+    },
+    {
+      "label": "Hervir el agua para matar gérmenes",
+      "value": "1",
+      "unit": "minuto con burbujas grandes, a hervor fuerte",
+      "note": "La EPA dice 3 minutos si vive a más de 5,000 pies de altura.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "label": "Cloro (blanqueador) común para matar gérmenes, si no puede hervir el agua",
+      "value": "8",
+      "unit": "gotas de cloro al 6% en un galón de agua clara",
+      "note": "Revuelva y espere 30 minutos. Con cloro al 8.25%, use 6 gotas. Agua turbia: fíltrela con un trapo limpio y use el doble. Use solo cloro común sin perfume y sin limpiadores agregados.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando la tierra tiemble: agáchese sobre las manos y las rodillas, cúbrase la cabeza y el cuello, métase debajo de una mesa fuerte si puede, y agárrese hasta que pare. En la cama, quédese ahí y cúbrase la cabeza con una almohada. Afuera, quédese afuera, lejos de edificios y cables. Si va manejando, pare en un lugar abierto. Después, espere que vuelva a temblar.",
+      "cost": "gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "Cerca de la costa, un terremoto fuerte, o uno que dura 20 segundos o más, es su aviso. No espere una sirena. Cuando deje de temblar, camine de inmediato tierra adentro o cuesta arriba. Si el mar hace un ruido fuerte o de pronto se retira, váyase también. ¿No puede llegar lejos? Suba al tercer piso o más arriba de un edificio fuerte de concreto. Quédese ahí hasta que las autoridades digan que ya pasó: pueden llegar más olas por horas.",
+      "cost": "gratis",
+      "source": "https://conservation.ca.gov/cgs/tsunami/preparedness"
+    },
+    {
+      "step": "¿Huele a gas o ve una línea de gas rota? Saque a todos. No toque los apagadores de luz, los fósforos (cerillos) ni los encendedores: una chispa puede causar una explosión. Si es seguro, cierre la válvula del gas afuera; solo un profesional debe abrirla otra vez. Llame al 911 y a la compañía de gas desde lejos. ¿No hay luz? Los generadores, las estufas de campamento y los asadores se quedan afuera, a 20 pies o más de puertas y ventanas. Sus gases pueden matar.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Después de un terremoto grande, no confíe en el agua de la llave hasta que las autoridades digan que se puede tomar. Use primero agua embotellada, sobre todo para la fórmula del bebé. ¿No tiene? Hiérvala 1 minuto, o 3 minutos a más de 5,000 pies de altura, o use cloro (blanqueador) común (vea las cantidades en esta tarjeta). Hervir o echar cloro no quita combustible, químicos, nitrato ni arsénico, y hervirla concentra más el nitrato y el arsénico.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Guarde agua desde ahora: 1 galón al día por cada persona, para 3 días por lo menos, o dos semanas si puede. Agregue unas botellas cada semana, y guárdelas en un lugar fresco y oscuro. Agregue comida, medicinas, una linterna, un radio, zapatos fuertes y cosas para el bebé. ¿Necesita luz para un aparato médico? Pida a su proveedor un equipo de reserva.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "Baje MyShake, la aplicación gratis del estado. Le puede avisar unos segundos antes del temblor (la ubicación debe estar prendida). Funciona en español. Luego busque su dirección en myhazards.caloes.ca.gov y en el mapa de tsunami del estado. Cerca de la costa, practique la caminata para salir. ¿No puede caminar rápido? Pregunte desde ahora quién lo puede ayudar.",
+      "cost": "gratis",
+      "source": "https://earthquake.ca.gov/mobile-application/"
+    },
+    {
+      "step": "Haga su casa más segura. La ley de California dice que todo calentador de agua de una casa debe estar sujeto para que no se caiga. ¿Renta? Pida a su arrendador (landlord) que lo haga. La ley prohíbe desalojarlo para hacer ese trabajo. Sujete los muebles altos. ¿Es dueño de una casa de antes de 1980 con cimientos elevados? En algunos códigos postales, un programa paga hasta $3,000 para atornillarla, y más con ingresos bajos: EarthquakeBraceBolt.com.",
+      "cost": "varía",
+      "source": "https://california.public.law/codes/ca_health_and_safety_code_section_19211"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, o hay un incendio o una fuga de gas. Guarde el teléfono para emergencias. Si está atrapado, mande un mensaje de texto o golpee un tubo o una pared en vez de gritar.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Mapas de tsunami de California (servicio geológico del estado)",
+      "why": "Vea si un lugar está en una zona de tsunami. Acerque el mapa y toque su lugar.",
+      "url": "https://www.conservation.ca.gov/cgs/tsunami/maps"
+    },
+    {
+      "name": "EQ Zapp (servicio geológico del estado)",
+      "why": "Zonas de fallas, suelo blando y deslizamientos, por dirección.",
+      "url": "https://www.conservation.ca.gov/cgs/geohazards/eq-zapp"
+    },
+    {
+      "name": "MyShake y Earthquake Warning California: alertas de terremoto del estado",
+      "why": "La aplicación gratis de alertas. El sitio tiene una versión en español.",
+      "url": "https://earthquake.ca.gov/"
+    },
+    {
+      "name": "Guía del estado para prepararse para terremotos (California Office of Emergency Services)",
+      "why": "Un folleto gratis en español, y también en inglés, chino, filipino, vietnamita, coreano y hmong.",
+      "url": "https://www.earthquake.ca.gov/wp-content/uploads/sites/7/2025/02/OES_Earthquake-Readiness-Guide-English.pdf"
+    },
+    {
+      "name": "2-1-1",
+      "why": "Refugio y ayuda local después de un desastre. Pida un intérprete.",
+      "url": "https://www.oag.ca.gov/system/files/media/Know-Your-Rights-Habitability-English.pdf"
+    }
+  ],
+  "honest_limits": "Nadie puede decir qué día va a haber un terremoto. Las probabilidades a 30 años son cálculos para toda una región, no para su calle. El estado no ha revisado todas las zonas para ver fallas, suelo blando y deslizamientos, y puede que sus mapas no muestren todas las fallas. Los mapas muestran zonas, no su casa. Una casa fuera de las zonas marcadas también puede temblar fuerte. Solo un ingeniero o un contratista que conozca este trabajo puede revisar su edificio. Las alertas dan segundos cuando mucho, y si usted está muy cerca del terremoto, el temblor puede llegar primero. Los mapas de tsunami del estado se hicieron para ayudar a planear evacuaciones. Si de verdad viene una ola, aléjese lo más que pueda y siga a las autoridades, no la línea del mapa.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the California English card (cards-CA/earthquakes-and-tsunamis.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

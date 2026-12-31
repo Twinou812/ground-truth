@@ -1,0 +1,139 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. At Lake Mead and Lake Mohave, the National Park Service says they show up mostly in late summer and early fall. The state keeps an online map of lakes and rivers with their bloom status. Toxins can get into tap water when a water system draws from a lake with a bloom. That has happened in other states. About 90 percent of the Las Vegas Valley Water District's water comes from Lake Mead. We found no notice and no published test result for these toxins in Nevada tap water, so we can't say either way. Wells are not usually affected.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "CDC and Nevada's environmental agency warn about this. Nevada says most exposures kill the pet, even with good care. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "EPA advice for tap water, microcystins: young children",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Above this for 10 days, babies and children under 6 shouldn't drink it. We suggest that people who are pregnant, on dialysis or have liver disease don't either.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA advice for tap water, microcystins: everyone else",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "For cylindrospermopsin, another toxin, the two levels are 0.7 and 3 ppb.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you go to a lake or river, look at the state's bloom map (it's called the Nevada HAB Dashboard) and read the signs at the shore. A lake with no warning may just not have been checked. If the water looks foamy, scummy or like paint, stay out and keep children and dogs out. Never drink from it.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "Did your dog go in? Put on gloves and rinse it with clean tap water right away. Don't let it lick its fur or eat dead fish. If it vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Signs can start in 15 minutes or take days. Fast care gives it the best chance.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "Did a person swallow or touch it? Rinse off with clean water. If someone feels sick, call a doctor right away, or poison control: 1-800-222-1222. Call 911 for trouble breathing or a seizure.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can let more out. Don't count on a camping filter either.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "step": "Did your water system send a do-not-drink notice for algae toxins? Read who it covers. Those people should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. So should pets. Showers, baths and washing dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Do you pump your home's water from a lake or river? In a bloom, use bottled water to drink, cook, mix formula and brush teeth, even if you have a filter. In one lake study in another state, most homes with filters still had the toxin.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7141a3.htm"
+    },
+    {
+      "step": "Saw a bloom? Don't eat fish from that water, because the risk isn't well known. Report the bloom to the state: 888-331-6337. At Lake Mead or Lake Mohave, call the park: 702-293-8998. Your report can put a warning up for others.",
+      "cost": "free",
+      "source": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection, bloom reports (888-331-6337)",
+      "why": "Report a bloom, or ask about one. The page also links the state's map.",
+      "url": "https://ndep.nv.gov/water/rivers-streams-lakes/water-quality-monitoring/harmful-algal-bloom-program"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "Lake Mead National Recreation Area (702-293-8998)",
+      "why": "Report algae, or someone who got sick, at Lake Mead or Lake Mohave.",
+      "url": "https://www.nps.gov/lake/planyourvisit/safety.htm"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was. Las Vegas Valley Water District: 702-258-3215.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    }
+  ],
+  "honest_limits": "This app doesn't show live advisories, and blooms can change in a day. We could not read the state's live map, so check it yourself. The state's page doesn't say that every lake is checked, and it doesn't put into words what its watch, warning and danger levels mean. They are in a picture. A warning for a lake is about swimming, not about tap water. We found no Nevada rule or list of results on these toxins in tap water. That doesn't mean there is none. The study of homes with filters was done in 2021 at one lake, with 46 homes.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. ALGAE TOXINS, complete card (pattern: Oregon; health statements word for word except the first 'who studied', their sources not reopened). STATE PAGE reopened today: 888-331-6337 to report; 1-800-222-1222; 'most exposures are fatal even with proper veterinary care'; signs '15 minutes to several days'; 'Don't boil the water ... boiling can release more toxins'; 'Never drink recreational water'; weekly email updates. Sick or dead wildlife: 775-688-1500 (not on the card). Illness reports: stateepi@health.nv.gov (not on the card). PARK PAGE, August 20, 2026: source helper. LAS VEGAS 'about 90 percent': Water District report for 2025; whether it tests for these toxins was not found. HUMAN CHECK 702-258-3215. TAP WATER in other states: Salem, 2018 (Oregon card). EPA LEVELS and the study of homes with filters (Clear Lake, 2021, CDC): checked text from the California card. The do-not-drink step is the checked Oregon and California text. 'We suggest' in the limits is ours. The camping filter line is ours. HUMAN CHECK 888-331-6337: which lakes had warnings in 2026? Lahontan and Washoe Lake turned up in searches, pages not read. || SECOND READER, Dec 27, 2026: the state page says to wear gloves when you rinse a dog, to keep pets from dead fish, and to call a doctor at once if exposed. The card had left these out. The line on eating fish follows the checked Oregon card (Oregon Health Authority questions page: risks unknown); the Nevada page cited in that step doesn't cover it. State page, park page and both phones reopened and agree. Levels (watch, warning, danger) still only in a picture."
+}

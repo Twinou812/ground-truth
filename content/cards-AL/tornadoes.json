@@ -1,0 +1,143 @@
+{
+  "id": "tornadoes",
+  "name": "Tornadoes",
+  "category": "climate",
+  "what_it_is": "A tornado is a column of air that spins very fast and reaches from a storm to the ground. It can tear apart homes and throw cars and boards. It can come at any hour and give only a few minutes of warning.",
+  "where_it_comes_from": "Tornadoes come from strong thunderstorms. The National Weather Service counts about 56 a year in Alabama over the latest 30 years on its list, and about 36 a year since 1950. They can come in any month, but the peak times are March, April and May, and then November and early December. The storms of April 25 to 28, 2011 were the deadliest in our sources. They killed 338 people in five southern states, and 247 of them were in Alabama.",
+  "health": [
+    {
+      "statement": "Tornadoes do kill, mostly by injuring the body. In the storms of April 2011, about 1 in 5 of the people who died had head injuries.",
+      "certainty": "strong",
+      "who_studied": "CDC, which looked at the 338 deaths from the storms of April 2011 in five southern states. Injury was the main cause. About 22% had head injuries, and about one third were 65 or older.",
+      "sources": [
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6128a3.htm"
+      ]
+    },
+    {
+      "statement": "A mobile home is much more dangerous than other homes in a tornado. People in one are about 15 to 20 times more likely to be killed.",
+      "certainty": "strong",
+      "who_studied": "The National Weather Service, from earlier research. It says 54% of tornado deaths at home happen in mobile or manufactured homes, though they are only 6% of U.S. homes.",
+      "sources": [
+        "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+      ]
+    },
+    {
+      "statement": "Generators do kill people after storms. Their exhaust has carbon monoxide, a gas you can't see or smell.",
+      "certainty": "strong",
+      "who_studied": "CDC's safety advice for after a tornado. In Alabama, a federal report on Hurricane Sally in 2020 counted one death in Baldwin County from generator fumes.",
+      "sources": [
+        "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html",
+        "https://www.nhc.noaa.gov/data/tcr/AL192020_Sally.pdf"
+      ]
+    },
+    {
+      "statement": "In the month after a strong tornado, more older adults may need the hospital.",
+      "certainty": "low",
+      "who_studied": "A University of Michigan study of Medicare records after the tornadoes of April 27, 2011. Hospital stays for people 65 and older in the hardest hit ZIP codes were about 4% higher across four states, and about 9% higher in Alabama. Records can't say why each person went in.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7075393/"
+      ]
+    },
+    {
+      "statement": "We don't know how much a helmet helps in a tornado, because no research has shown it. The National Weather Service still says to wear one. It never replaces shelter, so don't lose time looking for one.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says it has found no research that shows helmets prevent head injuries in tornadoes, and the National Weather Service in Birmingham, which tells people to use a bicycle or motorcycle helmet.",
+      "sources": [
+        "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html",
+        "https://www.weather.gov/bmx/sps_torsafetyrules"
+      ]
+    }
+  ],
+  "most_at_risk": "People in mobile homes, older adults, people with no basement or strong building nearby, people who are asleep or can't hear the warning, and people who need more time or help to move.",
+  "limits": [
+    {
+      "label": "Tornado watch",
+      "value": "get ready",
+      "unit": "",
+      "note": "A tornado could form. In a mobile home, this is the time to leave if storms are coming your way.",
+      "source": "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+    },
+    {
+      "label": "Tornado warning",
+      "value": "take shelter now",
+      "unit": "",
+      "note": "Go to your safe place right away. Don't wait to see it.",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "label": "Space between a generator and any door, window or vent",
+      "value": "20",
+      "unit": "feet or more",
+      "note": "Always outside. Never in a garage.",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Have two ways to get warnings, and one that wakes you up. Turn on the emergency alerts on your phone. Get a NOAA weather radio with batteries, and keep it by the bed. Don't count on sirens. They are made for people outdoors, and you may not hear them inside.",
+      "cost": "phone alerts are free; ask a store the price of a radio",
+      "source": "https://www.weather.gov/bmx/countynotificationinfo"
+    },
+    {
+      "step": "Live in a mobile home? Decide now where you will go, like a sturdy building nearby (not a gym or a mall, where a wide roof can fall in) or a public shelter. Ask your county emergency office which shelters open. Leave during a tornado watch, when storms are coming your way. After the warning, it may be too late.",
+      "cost": "free",
+      "source": "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+    },
+    {
+      "step": "Pick your safe place today and practice: the basement, or a small inside room on the lowest floor with no windows, like a closet or bathroom. Keep sturdy shoes, a flashlight, your medicines and a bike or motorcycle helmet for each person there.",
+      "cost": "free, if you use what you have",
+      "source": "https://www.weather.gov/bmx/sps_torsafetyrules"
+    },
+    {
+      "step": "Tornado warning? Go to your safe place right away, even if you don't see or hear it. Stay away from windows. Get low, and cover your head and neck. In a mobile home, and can't reach a strong building? As a last resort, get out, lie flat in a ditch that isn't filling with water, and cover your head.",
+      "cost": "free",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "step": "In a car? Don't try to outrun it. Drive to the closest sturdy building. Can't reach one? Get down in the car and cover your head and neck. Or leave it and lie flat in a ditch or other low spot. Never stop under a bridge or overpass. The wind can be stronger there.",
+      "cost": "free",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "step": "Afterward, wear sturdy shoes and gloves, because nails and glass are everywhere. Stay far from fallen wires, and call the power company. Smell gas? Leave, don't touch light switches or light a flame, and call 911 and the gas company from far away. Run generators and grills only outside, at least 20 feet from doors, windows and vents.",
+      "cost": "free",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    },
+    {
+      "step": "Thinking of a storm shelter at home? Alabama can take up to $3,000, or half the cost, whichever is less, off your state income tax. It must be for your main home and meet the state's rules, so check before you buy: 205-280-2200. Apply by December 31 of the year you put it in. The money each year is limited.",
+      "cost": "ask the price; the credit can cover up to half",
+      "source": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is hurt or trapped, a gas smell, or a fire.",
+      "url": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    },
+    {
+      "name": "Your county emergency management agency",
+      "why": "How to sign up for county alerts, and which shelters open. This National Weather Service page lists what counties use.",
+      "url": "https://www.weather.gov/bmx/countynotificationinfo"
+    },
+    {
+      "name": "2-1-1 Connects Alabama (dial 2-1-1)",
+      "why": "Shelter, food and other local help, day and night.",
+      "url": "https://bhamnow.com/2021/02/09/feb-11-is-2-1-1-day-how-the-3-digit-number-from-united-way-helps-thousands-in-alabama"
+    },
+    {
+      "name": "Legal Services Alabama, disaster line (877-393-2333)",
+      "why": "Free legal help after a disaster: a denied FEMA claim, insurance, a bad contractor, or a landlord. Weekdays, 8:30 to 4:30.",
+      "url": "https://legalservicesalabama.org/disaster-relief"
+    },
+    {
+      "name": "Alabama storm shelter tax credit (205-280-2200)",
+      "why": "Rules and how to apply. Ask if there is money left this year.",
+      "url": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+    }
+  ],
+  "honest_limits": "Nobody can tell you whether a tornado will hit your home. FEMA's National Risk Index rates a whole county or census tract, not your street. Warnings are good but not perfect. We found no single list of open shelters for all of Alabama, and not every county shares how its alerts work, so call your county before the season. The Weather Service page doesn't say which years its averages end in, and we can't say how much of the rise is just better counting. Our death counts are from 2011, the worst year in our sources. They don't tell you what a normal year is like. We don't know if the shelter tax credit still has money this year.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Second reader: December 28, 2026, see CHECK-AL-CARDS-2.md. NOBODY HAS CALLED ANY NUMBER. Pages came through a web tool that summarizes, often from a stored copy, and quotes short pieces. NEW CARD ID for the app, complete, written from the sources below. Category was 'home'; the second reader changed it to 'climate', as on the heat card and the other states' earthquake cards. The app's heading for that group is 'Heat and flooding': widen it. DEATHS: CDC, MMWR July 20, 2012 (mm6128a3), read today: 338 deaths in Alabama, Arkansas, Georgia, Mississippi and Tennessee, 247 (73.1 percent) in Alabama; injury the main cause, 21.9 percent with head injuries; 46.7 percent were in single-family homes and 26.6 percent in mobile homes; about one third older adults. The report covers the storms of April 25 to 28. We didn't find a ranking of states by tornado deaths to cite, so the card doesn't claim one. AVERAGES: National Weather Service Birmingham, https://www.weather.gov/bmx/tornadodb_main , State column: 10 year 60.0, 20 year 64.05, 30 year 56.3, since 1950 35.7; the page names a preliminary date of September 13, 2026, but not the years. The older page's 37 (1981 to 2010) was dropped. PEAK MONTHS: the same office's 2013 booklet, https://www.weather.gov/media/bmx/aware/swaw_2013/2013_booklet.pdf . MOBILE HOMES: National Weather Service one-pager, undated: '72% of all tornado fatalities occur in homes', '54% of the housing fatalities', 6 percent of housing, '15-20 times'. HELMETS: CDC says 'these helmets should not be considered an alternative to seeking appropriate shelter'. STUDY: PMC7075393, row umich-tornadoes-older-adults-2011; intensive care and deaths in the hospital did not go up across the four states. SIRENS: 'Sirens are outdoor warning systems and may not be heard indoors.' STEP 2: gyms and malls: CDC, 'Long-span buildings ... are especially dangerous'. STEP 4, last resort in a mobile home: CDC ('lie flat in the nearest ditch, ravine, or culvert and shield your head with your hands') and the National Weather Service in Birmingham ('get into the nearest ditch, low spot or underground culvert. Lie flat, covering your head') say the same. The national one-pager gives driving to a sturdy building, seat belt on, or 'a protected area outside shielded from potential debris or flooding'. The water line is from the one-pager. Culverts are left off because they flood (our choice). STEP 3: shoes, flashlight and medicines in the safe place are our own words, from CDC's after-tornado advice. STEP 5: CDC and https://weather.gov/safety/tornado-during : get down in the car and cover your head, or go to a ditch or ravine. 'Stay buckled' and 'below the windows' were on no page read, so they were cut. STEP 6: CDC says to shut the gas main from outside if you can; the gas company (Spire, January 2025) says to leave at once and call, so the card says leave and call. Grills are from the checked quake cards. STEP 7: state emergency agency page: up to $3,000 or 50 percent, installed on or after January 1, 2026, $2 million a year for the state, apply in the same calendar year; it can't take your tax below zero. It pays nothing to someone who owes no state tax. LEGAL LINE: read today, dates not given. 2-1-1: news page of February 2021."
+}

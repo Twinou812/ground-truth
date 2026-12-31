@@ -1,0 +1,112 @@
+{
+ "where_it_comes_from": "Los gérmenes pueden llegar a un pozo o manantial desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un mal sello. Nuevo Hampshire dice que los pozos cavados, poco hondos, tienen más probabilidad de tenerlos. El agua de la ciudad se trata, pero las tuberías rotas, las inundaciones y las tormentas pueden llevar a avisos de hervir. En el archivo de la EPA, 36 sistemas comunitarios de aquí han tenido una infracción de la regla de coliformes (gérmenes) desde diciembre de 2021, y 15 de ellos por E. coli. Ninguna sigue abierta (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). Una infracción puede ser un paso que faltó, no gérmenes en el agua.",
+ "health": [
+  {
+   "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+   "certainty": "strong",
+   "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+   "certainty": "strong",
+   "who_studied": "Las normas de agua potable de la EPA.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "En Carolina del Norte, los gérmenes en pozos privados probablemente causaron casi todas las visitas a emergencias por enfermedades del estómago ligadas al agua, aunque solo cerca de un tercio de la gente usaba pozos. El cálculo es de unas 29,400 visitas al año.",
+   "certainty": "moderate",
+   "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios, de 2007 a 2013. Es un cálculo hecho con un modelo, no una cuenta de pacientes.",
+   "sources": [
+    "PMID:27203131"
+   ]
+  },
+  {
+   "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+   "certainty": "moderate",
+   "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+   "sources": [
+    "PMID:27854523"
+   ]
+  }
+ ],
+ "limits": [
+  {
+   "label": "Meta de salud de la EPA",
+   "value": "0",
+   "unit": "",
+   "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Lo que debe mostrar un análisis de pozo",
+   "value": "absent",
+   "unit": "",
+   "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "label": "Pozos privados",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA no tiene límites para los pozos privados, y en Nuevo Hampshire nadie revisa el pozo o manantial de una casa si el dueño no lo pide.",
+   "source": "https://www.des.nh.gov/water/drinking-water"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo). También puede abrir la lista estatal de avisos del agua, o llamar al estado entre semana: 603-271-3503. Pregunte de qué tipo es: 'hervir' o 'no tomar'. Los pasos son diferentes.",
+   "cost": "gratis",
+   "source": "https://www4.des.state.nh.us/Advisories/Drinking_Water/"
+  },
+  {
+   "step": "Aviso de hervir ('boil water'): hierva el agua a borbotones por 1 minuto (3 también está bien) y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+   "cost": "gratis",
+   "source": "https://www.cdc.gov/water-emergency/about/index.html"
+  },
+  {
+   "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+   "cost": "lo que cueste el agua embotellada",
+   "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+  },
+  {
+   "step": "¿Usa un pozo o manantial? Los CDC dicen que analice los gérmenes cada año. Hágalo otra vez después de una inundación, o si el agua cambia. Pida a un laboratorio acreditado lo que el estado llama Standard Analysis. Cubre las bacterias. ¿Preguntas? Llame al estado entre semana: 603-271-3503.",
+   "cost": "pregunte primero al laboratorio",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+   "cost": "varía",
+   "source": "https://www.cdc.gov/water-emergency/about/index.html"
+  },
+  {
+   "step": "Luego busque cómo entran los gérmenes, como una tapa rota o un tanque séptico cercano. Un contratista de pozos puede revisar y desinfectar el pozo. Los manantiales son más difíciles, y pueden necesitar una luz UV todo el tiempo. Haga otra prueba después, y una más adelante, porque los gérmenes pueden volver.",
+   "cost": "varía",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. No tome el agua ni se lave con ella. Llame a un especialista en pozos. Pida que desinfecten y analicen el pozo antes de usarlo. Hervir no quita los químicos agrícolas ni el combustible.",
+   "cost": "varía",
+   "source": "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Su sistema de agua (el número está en su recibo de agua)",
+   "why": "Pregunte si hay un aviso de hervir, y cuándo termina.",
+   "url": "https://www.epa.gov/ccr"
+  },
+  {
+   "name": "Departamento de medio ambiente del estado (603-271-3503, de lunes a viernes, 8 a.m. a 4 p.m.)",
+   "why": "Revisa el agua potable pública y responde preguntas sobre los pozos de las casas. Para su propio sistema, llámelo primero.",
+   "url": "https://www.des.nh.gov/water/drinking-water"
+  }
+ ],
+ "honest_limits": "Los gérmenes de un pozo van y vienen, así que una buena prueba no quiere decir que el pozo siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba. El estado tiene una lista de los avisos de hervir y de no tomar el agua. La leímos el 30 de diciembre de 2026, y tenía cuatro. Puede cambiar cualquier día, así que ábrala usted. Dos de los estudios de aquí se hicieron en Carolina del Norte, no en Nuevo Hampshire.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "New Hampshire card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read December 30, 2026 from copies Jonathan saved; no script may ask nh.gov or nh.us."
+}

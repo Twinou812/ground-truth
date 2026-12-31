@@ -1,0 +1,135 @@
+{
+  "id": "winter-storms",
+  "name": "Winter storms and deep cold",
+  "category": "climate",
+  "what_it_is": "A blizzard is strong wind with blowing snow, so thick you can't see the road or even your own barn. In Utah a storm can close roads and canyons and knock out power. Heavy snow in the mountains can also slide as an avalanche. The biggest dangers at home are the cold itself, bad fumes from heaters and generators, and running out of fuel, food or medicine before help can reach you.",
+  "where_it_comes_from": "Cold air from the north, mountain snow, open land and strong wind. Homes far from town, at the end of a long road or heated with propane feel it most, because plows and fuel trucks may not get through. In the valleys, cold air can also sit for days and hold smoke near the ground.",
+  "health": [
+    {
+      "statement": "Getting too cold (hypothermia) is a medical emergency and does kill. Signs in adults are shivering, being very tired, confusion, fumbling hands, memory loss, slurred speech and sleepiness. A baby may have bright red, cold skin and very low energy. A body temperature under 95°F needs medical help right away.",
+      "certainty": "strong",
+      "who_studied": "CDC public health guidance on winter weather, updated in August 2026. A federal count of death certificates from 2006 to 2010 shows that people do die of it.",
+      "sources": [
+        "https://www.cdc.gov/winter-weather/prevention/index.html",
+        "PMID:25073563"
+      ]
+    },
+    {
+      "statement": "Fumes from generators, grills and fuel-burning heaters do kill people after storms. The gas is carbon monoxide. You can't see or smell it. Signs are headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion. It can feel like the flu. People who are asleep can die without waking up.",
+      "certainty": "strong",
+      "who_studied": "CDC, which says more than 400 people in the U.S. die this way each year, not counting fires. A review of 28 papers found 1,888 people poisoned and 75 deaths after U.S. disasters from 1991 to 2009. Generators were behind most of the deaths, and charcoal grills were a major source in winter storms. After a 2009 ice storm in Kentucky, propane and kerosene heaters were sources too.",
+      "sources": [
+        "https://www.cdc.gov/carbon-monoxide/about/index.html",
+        "PMID:22897556",
+        "PMID:21563718"
+      ]
+    },
+    {
+      "statement": "After a very big snowfall, car exhaust is likely a top cause of this poisoning. Snow can block the pipe and push the fumes inside.",
+      "certainty": "moderate",
+      "who_studied": "One study that compared calls to a poison center in Connecticut after a 2013 snowstorm and after a 2011 storm that cut the power. Cars were the most common source after the snow, and generators after the outage. The advice to clear the pipe is from the National Weather Service.",
+      "sources": [
+        "PMID:24745638",
+        "https://www.weather.gov/safety/winter-during"
+      ]
+    },
+    {
+      "statement": "Cold likely kills more people in the U.S. than heat waves, floods and storms do.",
+      "certainty": "moderate",
+      "who_studied": "A federal count of death certificates from 2006 to 2010. Weather was behind about 2,000 deaths a year: 63 percent from cold and 31 percent from heat. Other ways of counting give other answers. It is not a count for Utah.",
+      "sources": [
+        "PMID:25073563"
+      ]
+    }
+  ],
+  "most_at_risk": "Older adults without enough food, clothing or heat, babies who sleep in cold rooms, people who work or stay outside for long, and people who drink alcohol or use drugs. For bad fumes: babies, older adults, and people with heart disease, anemia or breathing problems. Also anyone who needs power for oxygen or another machine, and homes that a plow can't reach.",
+  "limits": [
+    {
+      "label": "Body temperature that needs medical help right away",
+      "value": "95",
+      "unit": "°F or lower",
+      "note": "CDC says 'below 95'. Don't wait for a thermometer if the person is confused or very sleepy. Call 911.",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "label": "Least distance from a generator to any window, door or vent",
+      "value": "20",
+      "unit": "feet, outside only",
+      "note": "Never in a house, basement, garage or shed, even with the door open.",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before a storm, stock extra fuel, food, water, medicine and baby supplies. We suggest enough for a week or more. Keep blankets, a flashlight and a battery weather radio. Fill the propane tank early. On a ranch, move animals to shelter, with feed and water close by. Ask your tribe or county now how it reaches homes when roads close.",
+      "cost": "varies",
+      "source": "https://www.ready.gov/winter-weather"
+    },
+    {
+      "step": "Never run a generator in a house, basement, garage or shed. Keep it outside, more than 20 feet from windows, doors and vents. Never heat your home with a grill, a camp stove or a gas oven. Use a fuel heater only if it is made for indoors and has fresh air. Put a battery carbon monoxide alarm near where you sleep.",
+      "cost": "free; an alarm costs money",
+      "source": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+    },
+    {
+      "step": "The alarm sounds, or people have headaches, feel dizzy or throw up? Get everyone outside to fresh air at once. Then call 911. Don't go back in until the fire crew says you can. Keep snow away from the furnace's outside vent, so the fumes can leave the house. Clear it only when it is safe to go out.",
+      "cost": "free",
+      "source": "https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+    },
+    {
+      "step": "Shivering, confused, clumsy or very sleepy? Call 911. Get the person inside and take off wet clothes. Warm the chest, neck, head and groin first, with dry blankets. Give a warm drink only if they are awake, and no alcohol. Even if they seem dead, start CPR, and keep on until they respond or help comes.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "step": "Stuck in the car? Stay in it. Clear snow from the exhaust pipe first. Run the engine about 10 minutes each hour, with a window open a little. Tie a bright cloth to the car. Move your arms and legs to keep warm. Call 911. Before any trip, check udottraffic.utah.gov, and stay home if the road is closed.",
+      "cost": "free",
+      "source": "https://www.weather.gov/safety/winter-during"
+    },
+    {
+      "step": "On oxygen or another machine that needs power? Ask your supplier today for a backup that works without it, and how long it lasts. Tell your power company and your fire department that you depend on it. Write down who to call. If the backup is running low, call 911 before it runs out.",
+      "cost": "free to ask",
+      "source": "https://www.fda.gov/media/80782/download"
+    },
+    {
+      "step": "Behind on heat, or low on propane? Call before you run out. The state's heating help is called HEAT: 866-205-4357. Ask if you qualify and what papers to bring. Call 2-1-1 for other help near you.",
+      "cost": "free",
+      "source": "https://murray.utah.gov/652/HEAT"
+    },
+    {
+      "step": "Shutoff notice in cold weather? A state rule can stop it from November 15 to March 15, but you must act. You need a shutoff notice, approval for the HEAT program, a request for help from the Salvation Army, and to keep paying part of the bill. You still owe the rest. Co-op, city power or propane? Call and ask.",
+      "cost": "free",
+      "source": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R982-408-1"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is very cold, confused, passed out, trapped, or sick from fumes.",
+      "url": "https://www.cdc.gov/winter-weather/prevention/index.html"
+    },
+    {
+      "name": "2-1-1 Utah (dial 2-1-1)",
+      "why": "Local help with shelter, food, rent and bills.",
+      "url": "https://211utah.org/"
+    },
+    {
+      "name": "Road conditions (udottraffic.utah.gov)",
+      "why": "Check before you drive, and stay home if the road is closed.",
+      "url": "https://www.udottraffic.utah.gov/"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Call if someone swallowed something harmful or feels sick after contact.",
+      "url": "https://poisonhelp.hrsa.gov/"
+    },
+    {
+      "name": "Utah Division of Public Utilities (801-530-7622 or 800-874-0904)",
+      "why": "If a power or gas company it regulates won't follow the rules. Call the company first.",
+      "url": "https://commerce.utah.gov/dpu/customer-service/faqs/utility-complaint-procedure/"
+    }
+  ],
+  "honest_limits": "A forecast is for an area. It can't tell you how cold your house will get, or when your road will be plowed. The winter shutoff rule has steps, and it may not cover co-ops, city power or propane, so ask. We didn't find a list of warming places for the whole state. This card doesn't show avalanche warnings. Rules, money and phone numbers change, so call before the snow comes. This card is not medical or legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Shutoff rule: Utah Admin. Code R982-408-1. HEAT phone: Murray city page."
+}

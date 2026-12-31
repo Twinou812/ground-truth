@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Granjas grandes de cerdos, ganado y aves",
+  "category": "industry",
+  "what_it_is": "Algunas granjas crían miles de animales en un solo lugar. Los desechos de los cerdos muchas veces se guardan en estanques abiertos, llamados lagunas, y después se rocían en los campos. Los desechos tienen gérmenes y nitrógeno, y sueltan gases como el amoníaco y el sulfuro de hidrógeno, que huele a huevo podrido. Las granjas también producen comida y dan trabajo. Esta tarjeta es sobre vivir cerca de una.",
+  "where_it_comes_from": "Las granjas grandes que tienen muchas vacas, gallinas u otros animales en un solo lugar producen mucho estiércol. Muchas veces se guarda y luego se esparce en los campos. No encontramos una lista estatal de estas granjas con sus lugares, así que este informe no tiene una cuenta para su zona. Tampoco leímos las reglas del estado para ellas.",
+  "health": [
+    {
+      "statement": "Vivir muy cerca de una granja grande de cerdos probablemente va junto con más dolores de cabeza, nariz que escurre, dolor de garganta, tos, diarrea y ardor de ojos.",
+      "certainty": "moderate",
+      "who_studied": "Entrevistas en 155 casas de Carolina del Norte, unas cerca de una granja de unos 6,000 cerdos, otras cerca de granjas de ganado y otras sin granjas grandes cerca. La gente dijo cómo se sentía; no se examinó a nadie.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "El olor y el gas de las granjas de cerdos pueden subir un poco la presión por poco tiempo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 101 adultos que vivían cerca de granjas de cerdos en el este de Carolina del Norte. Se sentaron afuera dos veces al día por unas dos semanas, calificaron el olor y se midieron la presión.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "Después de un huracán, las zonas con muchas granjas de cerdos pueden tener más enfermedades del estómago. Los estudios no coinciden del todo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de visitas a emergencias en Carolina del Norte. Después del huracán Florence, en 2018, las visitas subieron cerca de 15 por ciento en códigos postales con mucha lluvia y más de 10 granjas de cerdos. Después del huracán Matthew, en 2016, casi no cambiaron.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Cantidades muy pequeñas de desechos de cerdo sí llegan a algunas casas cercanas. No sabemos qué significa eso para la salud.",
+      "certainty": "unknown",
+      "who_studied": "Investigadores limpiaron superficies dentro y alrededor de casas de Carolina del Norte y buscaron una señal de gérmenes de cerdo. La encontraron en 44 de cada 100 casas cerca de granjas grandes de cerdos, y en 1 de cada 100 casas de ciudad. Apareció más afuera que adentro.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con asma u otro problema de los pulmones, los niños y las personas mayores cerca de una granja o de un campo donde se rocía. Las familias con un pozo poco profundo cerca. Los trabajadores de la granja, que son los que más respiran esto.",
+  "limits": [
+    {
+      "label": "Olor o gas en la casa de un vecino",
+      "value": "no encontramos ninguno",
+      "unit": "",
+      "note": "No encontramos un número de cuánto olor o gas se permite en una casa cerca de una granja.",
+      "source": "https://floridadep.gov/comm/comm/content/districts"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Desechos en un arroyo, una laguna que se desborda, o riego bajo la lluvia? No entre al agua. Anote el lugar y la hora, y tome una foto desde el camino o su propio terreno. Luego llame entre semana a la agencia ambiental del estado: 850-245-2118. Su página tiene la oficina de su zona. ¿Alguien en peligro? Llame al 911.",
+      "cost": "gratis",
+      "source": "https://floridadep.gov/comm/comm/content/districts"
+    },
+    {
+      "step": "¿Usa un pozo? Analice los gérmenes y el nitrato cada año, y después de una inundación. Para un bebé, use agua embotellada hasta tener un resultado de nitrato. No hierva agua con nitrato. Eso lo hace más fuerte. ¿Preguntas? Llame al departamento de salud de su condado.",
+      "cost": "unos $20 a $30 por cada muestra; pregunte antes",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "step": "En un día de olor fuerte, cierre las ventanas, prenda el aire acondicionado si tiene, y lleve adentro los juegos de los niños y el ejercicio fuerte. Si tiene asma, tenga su medicina a la mano. ¿Le falta el aire y no se le pasa? Llame al 911.",
+      "cost": "gratis",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Lleve un diario de los días malos: fecha, hora, viento, a qué olía y cómo se sintió. Llévelo a su médico. También ayuda cuando llame al estado.",
+      "cost": "gratis",
+      "source": "https://floridadep.gov/comm/comm/content/districts"
+    },
+    {
+      "step": "¿Quiere saber las reglas de una granja cercana? Llame a la agencia ambiental del estado y pida la oficina de su zona: 850-245-2118. Pregunte si la granja necesita un permiso, si lo tiene, y cuándo la revisaron por última vez.",
+      "cost": "gratis",
+      "source": "https://floridadep.gov/comm/comm/content/districts"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Agencia ambiental del estado, DEP (850-245-2118)",
+      "why": "Reporte agua sucia, aire malo o un olor fuerte. Su página tiene la oficina de su zona.",
+      "url": "https://floridadep.gov/comm/comm/content/districts"
+    },
+    {
+      "name": "Centro Nacional de Respuesta, de día o de noche (1-800-424-8802)",
+      "why": "Para derrames de petróleo y químicos. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://www.epa.gov/emergency-response/national-response-center"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Puede decirle cómo analizar los gérmenes y el nitrato de un pozo. En casi todos los condados también se encarga de los permisos sépticos.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/county-contact-information/"
+    }
+  ],
+  "honest_limits": "Este informe no tiene mapa ni cuenta de las granjas grandes de animales de Florida, porque no encontramos una lista estatal con sus lugares. Así que no ver nada aquí no quiere decir que no haya una granja cerca. Que haya una granja cerca no quiere decir que rompió una regla ni que dañó a sus vecinos. Muchos estudios preguntaron a la gente cómo se siente, o compararon lugares, así que pueden mostrar una relación pero no probar una causa. Los estudios de aquí son de Carolina del Norte. No encontramos una agencia que mida todo el tiempo el aire en las casas cerca de estas granjas.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State rules and lists for these farms were not researched."
+}

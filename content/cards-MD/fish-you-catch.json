@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish and crabs in Maryland waters hold chemicals you can't see, smell or taste. The main ones are PCBs, old factory chemicals that build up in fat; mercury, a metal that builds up in the meat; and PFOS, one of the PFAS (forever chemicals).",
+  "where_it_comes_from": "PCBs came from old factories and electrical gear. They sit in river mud and move up into bottom fish, eels and crabs. Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. PFOS comes from some firefighting foams, factories and sewage. In the state's table, most of the 'Avoid' lines are for PCBs, and a few are for PFOS.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from Maryland fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. Maryland's table has its own limits for PFOS.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Fish marked 'Avoid' in Maryland's table, like big channel catfish from the Anacostia or Potomac River: everyone",
+      "value": "none",
+      "unit": "",
+      "note": "State advice, mostly because of PCBs: eat none. It goes by the water, the kind of fish and its size. It is advice, not a law.",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Location.pdf"
+    },
+    {
+      "label": "Striped bass (rockfish) under 28 inches from the ocean: adults",
+      "value": "1",
+      "unit": "meal a month at most",
+      "note": "State advice because of PCBs. A meal is 8 ounces for an adult and 3 ounces for a child of 6 or younger. For those children it is one meal every other month.",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Location.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, find your water in the state's fish table or on its map. Some fish are marked 'Avoid' for everyone, like big catfish from the Potomac or Anacostia River, and eel from the Patapsco. Questions? Call the state: 410-537-3000.",
+      "cost": "free",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/fishconsumptionadvisory.aspx"
+    },
+    {
+      "step": "Pregnant, could be, or nursing, or feeding a child of 6 or younger? The table has its own columns for you, often with lower limits. A child's meal is 3 ounces, not 8. The state also has a leaflet for women and children, in English and Spanish.",
+      "cost": "free",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/fishconsumptionadvisory.aspx"
+    },
+    {
+      "step": "Count your meals. The table gives meals a month for each fish and each water, and spaces them out. Smaller fish of the same kind often have a higher limit, so check the size too.",
+      "cost": "free",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Location.pdf"
+    },
+    {
+      "step": "Crabbing? In the Back, Middle and Patapsco Rivers and Baltimore Harbor, the state says no one should eat the 'mustard,' the yellow-green part inside. Fish with sores, or many dead fish? Don't eat them, and call the state: 877-620-8367.",
+      "cost": "free",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Location.pdf"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/fishconsumptionadvisory.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State fish advice (410-537-3000)",
+      "why": "Ask about a fish, a crab or a water that isn't in the table.",
+      "url": "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/fishconsumptionadvisory.aspx"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://mde.maryland.gov/programs/marylander/fishandshellfish/pages/fishconsumptionadvisory.aspx"
+    }
+  ],
+  "honest_limits": "We read the state's fish table, dated May 18, 2026, on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. Only the 'Avoid' lines for everyone are matched to places. The table has limits for many more waters. If this report says nothing about your river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Maryland card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State table dated May 18, 2026, read December 30, 2026."
+}

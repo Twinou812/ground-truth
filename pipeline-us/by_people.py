@@ -14,6 +14,7 @@ Nothing is ever cut out of an outline and no water system loses a ZIP area by th
 the ZIP area's people, and lost Kongiganak, Mertarvik, Diomede, Golovin, Nelson Lagoon and Chenega.
 People are the Census survey's count for each town and tract, shared out by land (zip_state.py). That is an estimate, good enough to tell a town from an empty
 valley. Which state a ZIP area goes to isn't decided here but in zip_state.py.
+Where the survey gives some tracts no count at all (NO_SURVEY), theirs is the 2020 Census's, as FEMA's table by tract has it.
 """
 import csv, json, os, subprocess, sys
 from pathlib import Path
@@ -29,7 +30,12 @@ FEWEST = 50          # with fewer people than this in the whole ZIP area, nothin
 # Towns on the Census Bureau's map that its survey gives no count of their own. Their people are in the count of each tract, so they are placed with the rest of the
 # tract. Any other town without a count stops the build by name: counted as 0, it emptied old Louisville on December 27, 2026, and six reports there said
 # "Hardly anyone lives in this ZIP code".
-NO_COUNT = {"2148000": "Louisville, Kentucky, inside its old city limits. The survey counts it with most of Jefferson County, as 2148006"}
+NO_COUNT = {"2148000": "Louisville, Kentucky, inside its old city limits. The survey counts it with most of Jefferson County, as 2148006",
+            "3608026": "Brentwood, New York. No count of the town, its tracts or its ZIP area (NO_SURVEY)",
+            "3683294": "Wyandanch, New York. The same"}
+# Counties where the survey left out whole tracts. Their people are the 2020 Census's count instead. A tract without a count anywhere else is only named.
+NO_SURVEY = {"36103": "Suffolk County, New York. The Census Bureau found a fault in how it collected 2020's answers in Brentwood and Wyandanch, and left both towns and the "
+                      "areas inside them out of the 2019-2023 and 2020-2024 surveys (its errata note 148). Read as 0, that took about 74,000 people off the map"}
 
 
 def groups(geom, reach):
@@ -58,6 +64,30 @@ def placed(tr, parts, pop):
     print(f"    people by the survey in these {len(want):,} tracts: {all_:,}, placed on the map: {here:,.0f} ({here / all_ if all_ else 1:.1%})")
     if empty or here < .9 * all_:
         sys.exit(f"STOP: people are missing from the map. Tracts that lost nearly all of theirs: {', '.join(empty[:20]) or 'none'}")
+
+
+def fill(tracts, pop, census):
+    """Tracts the survey has no count for. In the counties of NO_SURVEY they get the 2020 Census's. census: a function that reads {tract: people}, asked only when needed."""
+    none = [t for t in tracts if t not in pop and t[5:7] != "99"]         # 99: a tract that is all water
+    if not none:
+        return pop
+    c = census()
+    mine = [t for t in none if t[:5] in NO_SURVEY]
+    if lost := [t for t in mine if t not in c]:
+        sys.exit(f"STOP: neither the survey nor FEMA's table has a count for {', '.join(lost)}")
+    for f in sorted({t[:5] for t in mine}):
+        ts = [t for t in mine if t[:5] == f]
+        print(f"    {len(ts)} tracts in county {f} have no count in the survey, so the 2020 Census's is used, {sum(c[t] for t in ts):,} people: {', '.join(ts)}")
+    if rest := [f"{t} ({c[t]:,} in 2020)" for t in none if t not in mine and c.get(t, 0) >= FEWEST]:
+        print(f"    LOOK: {len(rest)} more tracts have no count in the survey, and nobody is placed there: {', '.join(rest[:20])}")
+    return {**pop, **{t: c[t] for t in mine}}
+
+
+def census_2020():
+    """People by tract in 2020, from FEMA's table. It is on this machine for the ratings."""
+    from common import raw, zread
+    t = zread(raw("NRI_Table_CensusTracts.zip")[0], "NRI_Table_CensusTracts.csv", dtype={"TRACTFIPS": str}, low_memory=False, usecols=["TRACTFIPS", "POPULATION"])
+    return {g.zfill(11): int(n) for g, n in zip(t.TRACTFIPS, t.POPULATION) if n == n}
 
 
 def pieces(zc, tr, pl, pop):
@@ -170,9 +200,12 @@ def sources(zc, cty, crs):
     with open(raw("acsdt5y2024-b01003.dat")[0], encoding="utf-8", newline="") as f:
         for r_ in csv.DictReader(f, delimiter="|"):
             if r_["GEO_ID"][:9] in ("1400000US", "1600000US") or r_["GEO_ID"].startswith("860Z200US"):       # tracts, towns, and the ZIP areas' own counts
-                pop[r_["GEO_ID"][9:]] = max(0, int(float(r_["B01003_E001"] or 0)))
+                n = float(r_["B01003_E001"] or -1)
+                if n >= 0 or r_["GEO_ID"][:9] != "1400000US":        # a tract whose count is blank, or one of the survey's codes below 0 for "no count", has none
+                    pop[r_["GEO_ID"][9:]] = max(0, int(n))
     assert any(len(k) == 11 for k in pop) and any(len(k) == 7 for k in pop), "the survey file has no tracts or no towns"
-    return layer("cb_2024_us_tract_500k"), layer("cb_2024_us_place_500k"), pop
+    tr = layer("cb_2024_us_tract_500k")
+    return tr, layer("cb_2024_us_place_500k"), fill(tr.GEOID, pop, census_2020)
 
 
 def tell(rows):

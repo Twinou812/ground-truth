@@ -1,0 +1,85 @@
+{
+  "where_it_comes_from": "Nuestro archivo muestra 14 centros de datos en Wisconsin. Viene de OpenStreetMap, un mapa hecho por voluntarios, así que puede faltar alguno o mostrar uno que no funciona. Hay más planeados, en lugares como Mount Pleasant y Port Washington. No encontramos una cuenta del estado para compararlo.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como causa conocida de cáncer en 2012, sobre todo por estudios de trabajadores muy expuestos, como mineros. No encontramos estudios de vecinos de centros de datos de Wisconsin.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan los centros de datos en Wisconsin, ni el efecto en el agua de un pueblo, porque no encontramos un número para todo el estado.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos un estudio de Wisconsin. Pida la cantidad prevista a la empresa y a la oficina de agua del pueblo.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de la Universidad de Columbia sobre estudios de Estados Unidos encontró evidencia mixta y dijo que el aumento de la demanda no era la causa principal de las alzas recientes. No encontramos un estudio de centros de datos y recibos de luz en Wisconsin.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del gobierno de su ciudad, pueblo o condado, y a las de planificación y zonificación. Los gobiernos locales deciden sobre la construcción. Pregunte al secretario qué está planeado, cuándo puede hablar la gente y cómo recibir aviso antes.",
+      "cost": "gratis",
+      "source": "https://psc.wi.gov/Pages/AboutPSC/The-Public-Service-Commission-and-Data-Centers-.aspx"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su pueblo: ¿Cuánta agua, y de dónde? ¿Cuánto ruido en la casa más cercana? ¿Cada cuánto van a probar los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Pida los papeles. La ley de registros públicos de Wisconsin dice que cualquiera tiene derecho a ver casi todos los registros del gobierno. Pida los planes a su pueblo, y los permisos de aire y agua al estado.",
+      "cost": "pedir es gratis; las copias pueden costar",
+      "source": "https://docs.legis.wisconsin.gov/statutes/statutes/19/ii/35"
+    },
+    {
+      "step": "¿Le preocupa su pozo? Analícelo y anote el nivel del agua antes de que empiece la obra. Para preguntas sobre un resultado, llame al departamento de salud del estado: 608-266-1120.",
+      "cost": "varía",
+      "source": "https://www.dhs.wisconsin.gov/water/private.htm"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? La Comisión de Servicios Públicos del estado no da permisos a los centros de datos, pero tiene que aprobar las tarifas que les cobran las compañías. Pregunte cómo opinar en un caso: 1-800-225-7729. Por humo o un olor fuerte, llame al Departamento de Recursos Naturales: 1-888-936-7463.",
+      "cost": "gratis",
+      "source": "https://psc.wi.gov/Pages/AboutPSC/The-Public-Service-Commission-and-Data-Centers-.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de su ciudad, pueblo o condado",
+      "why": "Pregunte qué hay planeado y cuándo puede hablar la gente.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Comisión de Servicios Públicos del estado (1-800-225-7729)",
+      "why": "Si una compañía de luz o gas que ella regula no arregla un problema. Llame primero a la compañía.",
+      "url": "https://psc.wi.gov/Pages/ForConsumers/LogAComplaint.aspx"
+    },
+    {
+      "name": "Departamento de Recursos Naturales del estado (1-888-936-7463)",
+      "why": "Reporte humo, un mal olor o polvo que no sea una emergencia. Abre de 7 a.m. a 10 p.m. todos los días.",
+      "url": "https://dnr.wisconsin.gov/contact/TollFree.html"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA hecha por la compañía Anthropic. Las compañías como Anthropic usan centros de datos. No investigamos qué centros de datos de Wisconsin puede usar Anthropic. Ground Truth no está a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces dice 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Wisconsin card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

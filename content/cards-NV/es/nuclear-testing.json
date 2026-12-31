@@ -1,0 +1,130 @@
+{
+  "id": "nuclear-testing",
+  "name": "Pruebas nucleares y lluvia radiactiva",
+  "category": "air",
+  "what_it_is": "De 1951 a 1992 el gobierno de EE. UU. hizo 928 pruebas nucleares en el sitio de pruebas de Nevada, al noroeste de Las Vegas. La mayoría fueron bajo tierra. Las primeras, al aire libre, hasta 1962, mandaron polvo radiactivo, llamado lluvia radiactiva (fallout), por Nevada y mucho más lejos. A las personas que vivían bajo ese polvo se les suele llamar 'downwinders'.",
+  "where_it_comes_from": "El viento llevó el polvo. La lluvia y su propio peso lo dejaron caer en el pasto, las vacas y las cabras lo comieron, y el yodo radiactivo llegó a la leche. La mayoría de la gente lo recibió al tomar leche fresca. Ese yodo ya no existe: la mitad desaparecía 8 días después de cada prueba, y casi todo a los 80 días. Una ley federal ahora paga $100,000 a algunas personas que vivían entonces en ciertos lugares y después tuvieron ciertos cánceres. El último día para presentar el reclamo es el 31 de diciembre de 2027.",
+  "health": [
+    {
+      "statement": "El yodo radiactivo de las pruebas probablemente aumentó el riesgo de cáncer de tiroides en las personas que eran niños entonces, sobre todo las que tomaban mucha leche fresca. Aun así, pocas de las personas que lo recibieron tienen este cáncer.",
+      "certainty": "moderate",
+      "who_studied": "La página del Instituto Nacional del Cáncer sobre este yodo, y una revisión de 2000 de científicos federales y universitarios. La revisión dijo que solo la zona cercana al sitio de pruebas había mostrado un aumento de tumores de la tiroides, y que las pruebas sobre el cáncer por sí solo eran débiles.",
+      "sources": [
+        "https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/i-131",
+        "PMID:11705004"
+      ]
+    },
+    {
+      "statement": "Los niños que recibieron más lluvia radiactiva cerca del sitio de pruebas probablemente tuvieron más bultos en la tiroides y más de una enfermedad de la tiroides llamada tiroiditis, hasta 30 años después.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de escolares de tres estados, incluido el condado de Lincoln, Nevada. Los revisaron en los años 1960 y otra vez en 1985 y 1986, a unos 2,500. En el grupo con la dosis más alta, los tumores de la tiroides fueron unas 7.5 veces más frecuentes que en el grupo de comparación, contando juntos los cánceres y los benignos. Los cánceres fueron demasiado pocos para contarlos aparte.",
+      "sources": [
+        "PMID:17028502",
+        "PMID:2211123"
+      ]
+    },
+    {
+      "statement": "La lluvia radiactiva también puede haber causado un número pequeño de casos extra de leucemia y otros cánceres en el país. Ninguna prueba puede mostrar si el cáncer de una persona vino de ahí.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2020 de un científico jubilado del Instituto Nacional del Cáncer. Sus números se calcularon a partir de dosis estimadas, no contando pacientes.",
+      "sources": [
+        "PMID:32118680"
+      ]
+    },
+    {
+      "statement": "No conocemos ningún daño hoy por la lluvia radiactiva vieja ni por el agua potable cerca del sitio. El agua subterránea debajo del propio sitio está contaminada, y se ha encontrado algo de hidrógeno radiactivo (tritio) justo después de su límite. En 2025, cuatro pozos más lejanos no mostraron nada.",
+      "certainty": "unknown",
+      "who_studied": "Una revisión anual del Desert Research Institute, del sistema universitario de Nevada, en cuatro pozos, en Amargosa Valley, Beatty, Sarcobatus Flats y Tecopa. Buscó una sola vez una sola sustancia (tritio). El Departamento de Energía, que está a cargo del sitio, dice que el agua subterránea contaminada no afectará el agua pública. Ese es su propio pronóstico. Hace años, una noticia informó que se encontró tritio en un pozo de prueba justo fuera del sitio. El nivel estaba dentro del límite para el agua potable, y el agua pública más cercana estaba a unas 14 millas. No pudimos leer los números de hoy de ese pozo.",
+      "sources": [
+        "https://cemp.dri.edu/wp-content/uploads/2026/08/CompleteStationTestingMethodology2001to2025_508c.pdf",
+        "https://www.energy.gov/em/articles/em-nevada-well-drilling-underway-groundwater-analysis-nnss",
+        "https://www.reviewjournal.com/news/substance-from-nuclear-blasts-outside-test-site"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que eran niños entre 1951 y 1962, que hoy tienen más de 60 años, sobre todo si vivían en Nevada, Utah, Colorado, Idaho o Montana y tomaban leche de una vaca o cabra de la casa. Las personas que trabajaron en el sitio de pruebas. Mudarse a Nevada ahora no lo pone en este grupo.",
+  "limits": [
+    {
+      "label": "Último día para pedir los $100,000",
+      "value": "31 de diciembre de 2027",
+      "unit": "",
+      "note": "La ley no acepta reclamos después de ese día. Se paga una sola vez.",
+      "source": "https://www.justice.gov/civil/reca"
+    },
+    {
+      "label": "Límite legal de la EPA para el tritio (agua pública)",
+      "value": "20,000",
+      "unit": "picocurios por litro",
+      "note": "El tritio es hidrógeno radiactivo. Los cuatro pozos cerca del sitio en 2025 estaban todos por debajo de 258, lo mínimo que la prueba puede ver.",
+      "source": "https://cemp.dri.edu/wp-content/uploads/2026/08/CompleteStationTestingMethodology2001to2025_508c.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Primero, revise el lugar. Haber vivido entonces en Las Vegas, Henderson, Reno o Elko NO cuenta. En Nevada solo cuentan los condados de White Pine, Nye, Lander, Lincoln y Eureka, y el noreste del condado de Clark (Moapa, Mesquite, Overton, Logandale, Riverside). Lo que importa es dónde estaba usted entonces, no dónde vive ahora. También cuentan algunos lugares de otros estados.",
+      "cost": "gratis",
+      "source": "https://www.unlv.edu/medicine/nevada-resep"
+    },
+    {
+      "step": "Luego, revise las fechas. Debe haber estado ahí por lo menos 1 año entre el 21 de enero de 1951 y el 6 de noviembre de 1962, o todo el tiempo del 30 de junio al 31 de julio de 1962. Las personas que participaron en las pruebas al aire libre en el sitio también pueden calificar, con otras reglas.",
+      "cost": "gratis",
+      "source": "https://www.justice.gov/civil/reca"
+    },
+    {
+      "step": "Después, revise el cáncer. Están en la lista: tiroides, seno (mama), pulmón, colon, ovario, vejiga, cerebro, estómago, esófago, garganta (faringe), intestino delgado, páncreas, vías biliares, vesícula biliar, glándula salival, hígado (con algunos límites), mieloma múltiple, la mayoría de las leucemias y los linfomas que no son de Hodgkin. Debe haber empezado ahí, no haberse extendido ahí. No están: piel, próstata, riñón, hueso. ¿Leucemia, y tenía 20 años o menos entonces? Las páginas oficiales no coinciden, así que llame y pregunte.",
+      "cost": "gratis",
+      "source": "https://www.justice.gov/civil/media/1410716/dl"
+    },
+    {
+      "step": "¿Cree que usted o su familia podrían calificar? Pida ayuda gratis a Nevada RESEP, de UNLV: 702-992-6887. Ayudan con el reclamo y dan un examen gratis a quienes califican. No necesita abogado. Los exámenes son cada mes en Las Vegas, y a veces en Caliente, Ely y Winnemucca. Llame pronto, porque la fecha límite es el 31 de diciembre de 2027.",
+      "cost": "gratis",
+      "source": "https://www.unlv.edu/medicine/nevada-resep"
+    },
+    {
+      "step": "Empiece a juntar sus papeles ahora, porque pueden tardar. Necesita una prueba de que estuvo ahí (registros de la escuela, de impuestos, del trabajo, de la iglesia o para votar), una prueba médica del cáncer y un acta de nacimiento. ¿Lo hace en línea? Puede subir copias simples, y le avisarán si necesitan más. ¿Por correo? Las copias deben estar certificadas por la oficina que las hizo. El sello de un notario no basta.",
+      "cost": "gratis en línea; las copias certificadas cuestan un poco",
+      "source": "https://www.justice.gov/civil/media/1410716/dl"
+    },
+    {
+      "step": "¿Murió alguien de su familia de uno de estos cánceres? Quizá ustedes puedan reclamar, en este orden: el esposo o la esposa (casados al menos un año antes de la muerte), luego los hijos, los padres, los nietos y los abuelos. Los hermanos no están en la lista. Llame al Departamento de Justicia al 1-800-729-7327 o a UNLV y pregunte qué papeles necesita.",
+      "cost": "gratis",
+      "source": "https://www.govinfo.gov/content/pkg/COMPS-707/pdf/COMPS-707.pdf"
+    },
+    {
+      "step": "¿Puede ver o sentir un bulto en el cuello? Vaya al médico. Si era niño entonces, dígale dónde vivía y si tomaba leche fresca. El Instituto Nacional del Cáncer tiene una calculadora gratis en línea sobre la lluvia radiactiva y el cáncer de tiroides, y una línea telefónica: 1-800-4-CANCER (1-800-422-6237).",
+      "cost": "gratis; la consulta varía",
+      "source": "https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/i-131"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada RESEP, de la universidad UNLV (702-992-6887)",
+      "why": "Ayuda gratis con los reclamos, y exámenes gratis para quienes califican. Pregunte si atienden en español; su página no lo dice.",
+      "url": "https://www.unlv.edu/medicine/nevada-resep"
+    },
+    {
+      "name": "Departamento de Justicia de EE. UU., reclamos por radiación (1-800-729-7327)",
+      "why": "Formularios y reglas para reclamar. También puede hacerlo en línea. Contestan de lunes a viernes, de 9 a 5, hora del Este. Eso es de 6 a.m. a 2 p.m. en casi todo Nevada.",
+      "url": "https://www.justice.gov/civil/reca"
+    },
+    {
+      "name": "National Cancer Institute: Instituto Nacional del Cáncer (1-800-4-CANCER, 1-800-422-6237)",
+      "why": "Preguntas sobre la lluvia radiactiva y el cáncer de tiroides.",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/i-131"
+    },
+    {
+      "name": "Community Environmental Monitoring Program, CEMP: programa de monitoreo ambiental de la comunidad",
+      "why": "Lecturas de radiación en vivo de estaciones alrededor del sitio de pruebas, y resultados de pozos.",
+      "url": "https://cemp.dri.edu"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Un bulto en el cuello, o preocupación por su tiroides.",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/i-131"
+    }
+  ],
+  "honest_limits": "La lista de lugares y cánceres de la ley la escribió el Congreso. No estar en ella no prueba que usted no estuvo expuesto, y estar en ella no prueba que la lluvia radiactiva causó un cáncer. En 2026 se propuso un proyecto de ley para cubrir todo Nevada. Una propuesta no es la ley. No sabemos cuánto tardan los reclamos. La revisión de pozos cubre cuatro pozos, una sustancia, una vez al año. Si tiene un pozo de casa cerca del sitio, esos resultados no son los suyos. Esta tarjeta no cubre a quienes trabajaron en minas de uranio, ni los desechos de bombas en otros estados. No es consejo legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/nuclear-testing.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

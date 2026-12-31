@@ -11,7 +11,16 @@ const ROWS = [
   ["TX", "76837", ["radium"], [/93 pCi\/L/]],
   ["TX", "78611", ["radium"], [/Council Creek Village: 39 pCi\/L/i, /nothing newer|nada más nuevo/, /115 pCi\/L/]],
   ["TX", "79706", ["nitrate", "arsenic", "uranium"], [/Margies/i, /512\) 239-4691/]],
+  ["MO", "63601", ["radium"], [/Clubb Villa/i, /9\.18 pCi\/L/, /2026/]],
+  ["FL", "33982", ["radium"], [/North Charlotte/i, /6\.498 pCi\/L/, /2026/]],
+  ["ME", "04681", ["alpha"], [/Stonington/i, /15\.9 pCi\/L/, /2026/]],
+  ["ME", "04988", ["arsenic"], [/Unity by the Stream/i, /26 ppb/]],
+  ["ME", "04578", ["uranium"], [/Whippoorwill Hill/i, /34/]],
+  ["GA", "31539", ["alpha"], [/Hazlehurst/i, /17 pCi\/L/, /2026/]],
+  ["GA", "31773", ["arsenic"], [/Sugar Mill/i, /11 ppb/]],
   ["NM", "88007", ["uranium"], [/48 ppb/, /only bottled water|solo agua embotellada/]],
+  ["SC", "29054", ["radium"], [/Gilbert/i, /6\.2 pCi\/L/]],
+  ["WI", "53048", ["radium"], [/Lomira/i, /18\.55 pCi\/L/]],
   ["AZ", "86322", ["nitrate", "arsenic"], [/Krazy K/i, /still open|todavía abierto/]],
 ];
 const DO = { nitrate: [/baby under 6 months.*Boiling makes nitrate/, /bebé de menos de 6 meses.*Hervir el agua concentra/], arsenic: [/Boiling doesn't take arsenic/, /Hervir el agua no quita el arsénico/], uranium: [/Boiling doesn't take uranium/, /Hervir el agua no quita el uranio/], radium: [/Boiling doesn't take radium/, /Hervir el agua no quita el radio/], alpha: [/isn't one substance.*Boiling doesn't take these metals/, /no es una sola sustancia.*Hervir el agua no quita estos metales/] };

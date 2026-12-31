@@ -1,0 +1,118 @@
+{
+ "id": "sewage-and-septic",
+ "name": "Homes with no sewer or a failing septic tank",
+ "category": "water",
+ "what_it_is": "Where there is no city sewer, a home needs its own system. A septic tank holds the solids, and the rest of the water soaks away through buried lines in the soil. If the soil can't take the water, waste comes up in the yard or backs up into the house. A 'straight pipe' carries waste out of the house and onto the ground with no treatment.",
+ "where_it_comes_from": "Many Minnesota homes outside the cities use a septic system. Systems can fail when they are old, too small, never pumped, flooded, or in soil that won't take the water. High groundwater can make them fail too. City sewers fail as well, and heavy rain or melting snow can make them back up or spill.",
+ "health": [
+  {
+   "statement": "Raw sewage does carry germs and parasites that can make people sick, with diarrhea, fever, cramps, vomiting or a liver illness.",
+   "certainty": "strong",
+   "who_studied": "The Alabama Department of Public Health, in its advice for people with sewage in the yard.",
+   "sources": [
+    "https://www.alabamapublichealth.gov/onsite/sewage.html"
+   ]
+  },
+  {
+   "statement": "Hookworm, a tiny gut worm, does spread when people walk barefoot on soil with infected human waste in it. It can cause a rash, belly pain, tiredness and low iron, though many people feel nothing. Medicine clears it, and treatment takes one to three days.",
+   "certainty": "strong",
+   "who_studied": "The U.S. Centers for Disease Control and Prevention (CDC).",
+   "sources": [
+    "https://www.cdc.gov/sth/about/hookworm.html"
+   ]
+  },
+  {
+   "statement": "Hookworm is likely rare now, even in warm southern places where it was once common. We found no recent Minnesota study.",
+   "certainty": "moderate",
+   "who_studied": "In 2017, a small study reported hookworm genes in 19 of 55 people in Lowndes County, Alabama. The amounts were very low, and no eggs were seen. The homes were picked because their sanitation was poor. A bigger team then tested 704 children in Lowndes, Wilcox and Perry counties from 2019 to 2022 and found none. In state Medicaid records from 2010 to 2018, visits for worms were uncommon. We found no newer test of adults.",
+   "sources": [
+    "PMID:29016326",
+    "PMID:37987581",
+    "PMID:35073505"
+   ]
+  },
+  {
+   "statement": "We don't know whether a straight pipe at home makes a child more likely to have stomach germs.",
+   "certainty": "unknown",
+   "who_studied": "University of North Carolina scientists tested stool from 488 children from 2019 to 2021. About 1 in 4 had at least one germ. Children in homes with poor sanitation didn't have them more often than others. The study was too small to rule out a difference, and it didn't ask how dirty each yard was.",
+   "sources": [
+    "PMID:37987604"
+   ]
+  }
+ ],
+ "most_at_risk": "Children who play on the ground, babies, older adults, pregnant people, and anyone with a weak immune system. Families with a well close to a failing tank or a straight pipe. People who clean up a backup.",
+ "limits": [
+  {
+   "label": "EPA health goal for E. coli in drinking water",
+   "value": "0",
+   "unit": "",
+   "note": "E. coli points to waste from people or animals.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Sewage in a yard",
+   "value": "none",
+   "unit": "",
+   "note": "We found no health limit for a yard and no agency that tests yards. Treat any sewage as something to stay away from.",
+   "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Keep children and pets away from wet or smelly ground. Wear shoes outside, every time. Wash hands with soap after the bathroom and before you eat, and wash garden food well. If anyone has diarrhea, a rash, belly pain or is very tired, tell a doctor or nurse that there is sewage near your home.",
+   "cost": "free",
+   "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+  },
+  {
+   "step": "Watch for the signs: slow drains, sewage smell, or wet or very green spots over the drain field. Ask your town office if it has the plans for your system, and who can help.",
+   "cost": "varies by town; often a fee",
+   "source": "https://www.epa.gov/septic/resolving-septic-system-malfunctions"
+  },
+  {
+   "step": "Can't pay for a repair? Ask your town office, and dial 2-1-1 to ask who can help in Minnesota. We didn't confirm a state program. Ask before you sign anything.",
+   "cost": "free",
+   "source": "https://www.211.org/"
+  },
+  {
+   "step": "Keep it working. Have the tank pumped every 3 to 5 years, spread out laundry, and keep roof water, cars and trees off the field. Don't flush wipes, grease, medicine or chemicals.",
+   "cost": "varies",
+   "source": "https://www.epa.gov/septic/how-care-your-septic-system"
+  },
+  {
+   "step": "Sewage backing up inside? Stop running water. Keep children out, and wear rubber boots and waterproof gloves to clean. In a town, call the sewer company first. The block may be in its pipe. Ask any contractor for the price before you agree.",
+   "cost": "varies",
+   "source": "https://www.epa.gov/septic/how-care-your-septic-system"
+  },
+  {
+   "step": "On a well near a failing system? Test for germs and nitrate now, and every year. An accredited lab sends you the bottles, and some counties help with the cost. Until you know, use bottled water for a baby. Boiling for 1 minute kills germs, but it makes nitrate stronger.",
+   "cost": "ask the lab first",
+   "source": "https://www.health.state.mn.us/communities/environment/water/wells/waterquality/tips.html"
+  },
+  {
+   "step": "After heavy rain, stay out of rivers and lakes near older cities, and keep dogs out. Ask your sewer company or town if its pipes carry rain and sewage together. Wash well if you touch the water.",
+   "cost": "free",
+   "source": "https://www.epa.gov/npdes/combined-sewer-overflows-csos"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "National Response Center (800-424-8802)",
+   "why": "Report a chemical or oil spill, day or night. In danger? Call 911 first.",
+   "url": "https://nrc.uscg.mil/"
+  },
+  {
+   "name": "211 (dial 2-1-1)",
+   "why": "Free. Ask who near you can help with bills, food, housing or a cooling center.",
+   "url": "https://www.211.org/"
+  },
+  {
+   "name": "Minnesota Duty Officer (800-422-0798)",
+   "why": "Report a spill, day or night. In danger? Call 911 first.",
+   "url": "https://dps.mn.gov/divisions/bca/bca-divisions/investigative-services/additional-investigative-services/mn-duty-officer-program"
+  }
+ ],
+ "honest_limits": "This card can't tell you if a yard near you has sewage on it. We found no count of how many septic systems in the state are failing today. This app doesn't show sewer overflow points in Minnesota. The findings about hookworm come from Alabama, not from Minnesota. This card is not legal advice.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Minnesota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH or DE card. The Spanish is an AI translation and no Spanish speaker has read it. The health department's pages were read in Chrome; no script may ask health.state.mn.us, pca.state.mn.us or LakeFinder for anything."
+}

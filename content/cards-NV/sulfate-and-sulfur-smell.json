@@ -1,0 +1,109 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in wells and pipes with little oxygen. If only the hot water smells, the cause is usually a metal rod inside the water heater. Two other natural metals, iron and manganese, can turn water rusty or dark and leave stains. In a 2022 study of 174 Nevada homes with wells, about 8 in 100 were over a guideline for iron and 6 in 100 for manganese. On the state's list for the third quarter of 2026, eight small systems were over a limit for taste, color or smell: three for manganese, two for smell, two for pH (how acidic or alkaline water is) and one for iron.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nevada limit for sulfate (public water)",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Set for taste, not health. It is higher than EPA's taste level of 250.",
+      "source": "https://www.law.cornell.edu/regulations/nevada/NAC-445A-455"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nevada limit for manganese (public water)",
+      "value": "0.1",
+      "unit": "mg/L",
+      "note": "Set for color and stains, not health. For iron, the limit is 0.6 mg/L.",
+      "source": "https://www.law.cornell.edu/regulations/nevada/NAC-445A-455"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "For bottle-fed babies under 6 months, this is the level for 10 days of drinking. It is also the lifetime advice level for everyone. Advice, not a legal limit. Staining and taste start lower, at about 0.05 mg/L.",
+      "source": "https://oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/gw/FeMnInGroundwater.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Strong rotten egg smell in the house, not just at the tap? It could be a gas leak. Leave right away, and don't touch switches or light anything. From a safe place, call 911 and your gas company. For Southwest Gas: 877-860-6020, day or night. If the smell comes only from running water, go on to the next steps.",
+      "cost": "free",
+      "source": "https://swgas.com/1409225429965/Natural-Gas-Smells-Bad-for-a-Reason-2026.pdf"
+    },
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Use bottled water or ready-to-feed formula until you have a manganese result. If it is over 0.3 mg/L, keep using other water for formula. Don't boil it, because that can make manganese stronger. Bathing is fine.",
+      "cost": "cost of bottled water",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. Ask the lab about iron, manganese and sulfate too if your water has stains or tastes bitter or salty.",
+      "cost": "varies, ask the lab",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "On city or town water, ask your water company for its newest manganese, iron and sulfate results. If manganese is over 0.3 mg/L, don't mix baby formula with it. If you buy a filter for manganese, the label must name manganese. Many carbon pitchers only fix taste. Test again before you use the water for formula.",
+      "cost": "free to ask; filter price varies",
+      "source": "https://waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/mn-faq.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorinating the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Smell, stains or metals in public water, and help reading a well test.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District, well water tests (702-759-1000)",
+      "why": "Ask about a free test for home wells in southern Nevada, and what it includes.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "Ask for coliform, nitrate, sulfate, iron or manganese by name, and the price. The list is a picture, so call the state if you can't read it.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "EPA Region 9 tribal drinking water contacts",
+      "why": "EPA, not the state, oversees public water systems on tribal lands. Call your tribe's water office first. This page lists EPA's contacts.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Water can look clear and still have manganese or arsenic, a well can smell fine and still have germs, and a smelly well can be fine to drink from. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal health limit for manganese, so the violations in this app say nothing about it. One small Washoe County system on the state's list was at 0.42 mg/L, over EPA's advice level of 0.3. The state lists it for color and stains, so the list alone may not tell people about formula. We found no map of smelly or high-sulfate wells in Nevada, and the state's list shows no sulfate numbers.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || SULFATE AND SMELL. LIMITS: NAC 445A.455 at law.cornell.edu: sulfate 500, manganese 0.1, iron 0.6, odor 3.0. The university's 2012 guide prints 250 for sulfate, which is EPA's number; the state rule is used. STATE LIST, secondary table (8 rows): iron 1 (NV0004137, 1.6), manganese 3 (0.2, 0.42, 0.2), odor 2 (Dovetail Ranch 104, Mels Diner 12), pH 2 (9.27, 9.69). 0.42 is Grandview Terrace Water District, Washoe, 328 people: not named because it is under 500. HUMAN CHECK 775-687-9521: have these homes been told about baby formula? 2022 STUDY: PMID 36029812, 8% iron, 6% manganese, mixed guidelines. The 0.3 mg/L advice level is cited to a state sheet from the northwest that quotes EPA, as on the checked card. Formula advice under 0.3: some states start lower (0.05 to 0.2). The card says bottled until tested. Coliform and nitrate for a smelly well: Minnesota page (base card source); iron, manganese and sulfate added by us. Steps 2, 4, 6: second-read cards. || SECOND READER, Dec 27, 2026: the card said a system was over 0.3 mg/L manganese but gave its families no step unless the water looked brown. Step 5 now does. NAC 445A.455 (sulfate 500, manganese 0.1, iron 0.6, odor 3) and the 8 rows on the state list reopened and agree. December 26, 2026, late: gas leak step added first, after Kentucky's second reader found it missing. 'Leave the area immediately', 911 and 877-860-6020 day or night: Southwest Gas sheet of 2026. Don't touch switches: from Kentucky's card (LG&E). Nobody has called the number."
+}

@@ -1,0 +1,108 @@
+{
+  "where_it_comes_from": "La mayoría de los centros de datos de Colorado está alrededor de Denver, Aurora y Colorado Springs. Una persona del concejo de Denver dijo en mayo de 2026 que hay unos 60 en el estado. En 2026, la legislatura estatal vio dos proyectos de ley sobre centros de datos y no aprobó ninguno. Algunos lugares hicieron una pausa. En mayo, el concejo de Denver votó por un año sin centros nuevos. La pausa del condado de Larimer dura hasta el 25 de febrero de 2027, fuera de sus ciudades. Los planes cambian rápido, y algunos quizás nunca se construyan.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los motores de respaldo en los centros de datos de Colorado, ni un estudio de salud de las personas que viven cerca.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos pruebas públicas de ruido en sitios de Colorado, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Algunos centros de datos usan mucha agua para enfriar, y otros poca. No encontramos un número público de cuánta usa ninguno en Colorado.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos a nadie que lo haya publicado sobre Colorado.",
+      "sources": [
+        "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. No encontramos ningún estudio sobre las facturas de los hogares en Colorado.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio.",
+      "certainty": "contested",
+      "who_studied": "Noticias de 2026. No encontramos una cuenta del estado de los empleos creados ni de los impuestos pagados.",
+      "sources": [
+        "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Pausa del condado de Larimer para nuevos centros de datos",
+      "value": "1",
+      "unit": "año",
+      "note": "Hasta el 25 de febrero de 2027. Cubre solo el terreno fuera de ciudades y pueblos.",
+      "source": "https://www.larimer.gov/planning/temp-moratorium-data-centers"
+    },
+    {
+      "label": "Pausa de Denver para nuevos centros de datos",
+      "value": "2",
+      "unit": "años",
+      "note": "Aprobada en mayo de 2026, según una noticia. No detuvo los que ya funcionan o ya tenían permiso. No encontramos un límite estatal del ruido ni del agua para enfriar hecho para centros de datos.",
+      "source": "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del concejo de su ciudad, de la comisión del condado y de planeación, o mande un comentario por escrito. Las ciudades y los condados deciden cómo se usa el terreno, así que esos votos cuentan. Confirme la fecha antes de ir.",
+      "cost": "gratis",
+      "source": "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+    },
+    {
+      "step": "Pregunte a su ciudad o sistema de agua cuánta agua usa al año cada centro de datos, y de dónde viene. Si se planea uno cerca de su pozo, pregunte al condado qué derecho de agua necesitaría.",
+      "cost": "gratis",
+      "source": "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto funcionarán los generadores? ¿Quién paga las líneas eléctricas nuevas? ¿Qué pasa con el terreno si se van?",
+      "cost": "gratis",
+      "source": "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? La Public Utilities Commission (comisión de servicios públicos) decide las tarifas de las compañías que regula. Llame al 303-894-2070 y pregunte cómo comentar sobre un contrato grande de luz. Fuera de Denver, llame al 800-456-0858. ¿Su luz es de una cooperativa o de la ciudad? Pregunte a su junta o concejo.",
+      "cost": "gratis",
+      "source": "https://puc.colorado.gov/"
+    },
+    {
+      "step": "¿Ruido, humo, polvo o luces fuertes? Lleve un registro con la fecha, la hora y lo que notó. Por ruido y luces, llame a su ciudad o condado. Por humo o polvo, llame al estado: 303-692-3150. Por un derrame de combustible, llame al 1-877-518-5608.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/apcd/submitcomplaint"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El concejo de su ciudad o la comisión del condado",
+      "why": "Deciden dónde puede ir un centro de datos y qué debe cumplir.",
+      "url": "https://www.kunc.org/news/2026-08-10/local-governments-in-colorado-enact-moratoriums-on-data-center-development"
+    },
+    {
+      "name": "Comisión de servicios públicos, Public Utilities Commission (303-894-2070, u 800-456-0858 fuera de Denver)",
+      "why": "Comente sobre las tarifas de luz y los contratos grandes.",
+      "url": "https://puc.colorado.gov/"
+    },
+    {
+      "name": "Quejas al estado sobre el aire (303-692-3150)",
+      "why": "Reporte humo, polvo o un olor fuerte.",
+      "url": "https://cdphe.colorado.gov/apcd/submitcomplaint"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de Colorado no es público o sigue cambiando. Nuestro mapa viene de una lista pública con 27 puntos, y puede faltarle alguno. Las promesas de las compañías no son mediciones, y nadie puede medir un lugar que no está funcionando. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta se escribió con ayuda de Claude, una inteligencia artificial de la empresa Anthropic. Anthropic le compra mucha capacidad de cómputo a Amazon, Google, Microsoft y otras compañías. Según las noticias, Amazon y Google han puesto, cada una, miles de millones de dólares en Anthropic. Microsoft también acordó poner dinero. No encontramos ningún registro público que relacione a Anthropic con un centro de datos en Colorado, al 30 de diciembre de 2026. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

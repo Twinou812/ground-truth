@@ -1,0 +1,123 @@
+{
+  "id": "sewage-and-septic",
+  "name": "Casas sin alcantarillado o con una fosa séptica que falla",
+  "category": "water",
+  "what_it_is": "Donde no hay alcantarillado de la ciudad, una casa necesita su propio sistema. Una fosa séptica (tanque séptico) guarda los sólidos, y el resto del agua se va por líneas enterradas en el suelo. Si el suelo no puede absorber el agua, las aguas negras salen al patio o regresan a la casa. Un 'straight pipe' (tubo directo) saca las aguas negras de la casa y las deja en el suelo sin ningún tratamiento.",
+  "where_it_comes_from": "Las casas sin drenaje de la ciudad cerca usan un sistema séptico. Puede fallar cuando es viejo, es muy pequeño, nunca se vacía, se inunda, o está en tierra que no absorbe el agua. Los drenajes de las ciudades también fallan. El estado dice que 21 ciudades y pueblos todavía tienen lugares donde los drenajes combinados, en los que la lluvia y las aguas negras van por los mismos tubos, se pueden derramar en ríos y bahías con lluvia fuerte.",
+  "health": [
+    {
+      "statement": "Las aguas negras sí llevan gérmenes y parásitos que pueden enfermar a la gente, con diarrea, fiebre, cólicos, vómito o una enfermedad del hígado.",
+      "certainty": "strong",
+      "who_studied": "El Departamento de Salud Pública de Alabama, en sus consejos para personas con aguas negras en el patio.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/onsite/sewage.html"
+      ]
+    },
+    {
+      "statement": "El anquilostoma (hookworm), un gusano diminuto del intestino, sí se transmite cuando la gente camina descalza en tierra con desechos humanos infectados. Puede causar sarpullido, dolor de barriga, cansancio y falta de hierro, aunque muchas personas no sienten nada. Se quita con medicina, y el tratamiento dura de uno a tres días.",
+      "certainty": "strong",
+      "who_studied": "Los Centros para el Control y la Prevención de Enfermedades (CDC) de EE. UU.",
+      "sources": [
+        "https://www.cdc.gov/sth/about/hookworm.html"
+      ]
+    },
+    {
+      "statement": "La uncinaria probablemente es rara hoy, incluso en lugares cálidos del Sur donde antes era común. No encontramos un estudio reciente de Nueva Jersey.",
+      "certainty": "moderate",
+      "who_studied": "En 2017, un estudio pequeño informó genes de anquilostoma en 19 de 55 personas del condado de Lowndes, Alabama. Las cantidades eran muy bajas y no se vieron huevos. Las casas se eligieron porque tenían mal saneamiento. Después, un equipo más grande analizó a 704 niños de los condados de Lowndes, Wilcox y Perry de 2019 a 2022 y no encontró ninguno. En los registros estatales de Medicaid de 2010 a 2018, las visitas por gusanos fueron poco comunes. No encontramos un análisis más nuevo de adultos.",
+      "sources": [
+        "PMID:29016326",
+        "PMID:37987581",
+        "PMID:35073505"
+      ]
+    },
+    {
+      "statement": "No se sabe si un tubo directo en casa hace más probable que un niño tenga gérmenes del estómago.",
+      "certainty": "unknown",
+      "who_studied": "Científicos de la Universidad de Carolina del Norte analizaron heces de 488 niños de 2019 a 2021. Cerca de 1 de cada 4 tenía por lo menos un germen. Los niños de casas con mal saneamiento no los tenían más a menudo que los demás. El estudio era muy pequeño para descartar una diferencia, y no preguntó qué tan sucio estaba cada patio.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños que juegan en el suelo, los bebés, las personas mayores, las embarazadas y cualquiera con las defensas débiles. Las familias con un pozo cerca de una fosa que falla o de un tubo directo. Las personas que limpian cuando las aguas negras regresan a la casa.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA para la E. coli en el agua potable",
+      "value": "0",
+      "unit": "",
+      "note": "La E. coli señala desechos de personas o animales.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Aguas negras en un patio",
+      "value": "none",
+      "unit": "",
+      "note": "No encontramos un límite de salud para un patio ni una agencia que analice patios. Aléjese de cualquier agua negra.",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No deje que los niños ni las mascotas se acerquen a tierra mojada o que huele mal. Use zapatos afuera, siempre. Lávese las manos con jabón después del baño y antes de comer, y lave bien lo que cosecha. Si alguien tiene diarrea, sarpullido, dolor de barriga o mucho cansancio, dígale al médico o la enfermera que hay aguas negras cerca de su casa.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    },
+    {
+      "step": "Fíjese en las señales: desagües lentos, olor a aguas negras, o manchas mojadas o muy verdes sobre el campo de drenaje. Llame primero al departamento de salud local. Da los permisos para arreglar un sistema séptico, y puede pedir que use a un profesional con licencia. Pregunte antes por los cobros.",
+      "cost": "varía por pueblo; muchas veces cobran",
+      "source": "https://dep.nj.gov/dwq/wastewater/septic-systems/homeowner-guidance/"
+    },
+    {
+      "step": "¿No puede pagar una reparación? No encontramos una página del estado con ayuda para arreglar sistemas sépticos de casa. Pregunte al departamento de salud local qué conoce, y marque 2-1-1. Pregunte antes de firmar algo.",
+      "cost": "preguntar es gratis",
+      "source": "https://nj211.org/"
+    },
+    {
+      "step": "Manténgalo en buen estado. Vacíe el tanque cada 3 a 5 años, reparta los días de lavar ropa, y no deje que el agua del techo, los carros ni los árboles lleguen al campo de drenaje. No tire por el baño toallitas, grasa, medicinas ni químicos.",
+      "cost": "varía",
+      "source": "https://dep.nj.gov/wp-content/uploads/dwq/pdf/septicmn.pdf"
+    },
+    {
+      "step": "¿Las aguas negras regresan adentro? Deje de usar agua. No deje entrar a los niños, y use botas de goma y guantes impermeables para limpiar. En un pueblo, llame primero a la compañía del drenaje. El tapón puede estar en su tubo. Pregunte el precio a cualquier contratista antes de aceptar.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/septic/how-care-your-septic-system"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de un sistema que falla? Analice gérmenes y nitrato ahora, y los gérmenes cada año. Use un laboratorio certificado. Hasta saberlo, use agua embotellada para un bebé. Hervir por 1 minuto mata los gérmenes, pero hace más fuerte el nitrato.",
+      "cost": "varía por laboratorio",
+      "source": "https://dep.nj.gov/privatewells/testing/"
+    },
+    {
+      "step": "Después de una lluvia fuerte en una ciudad con drenajes combinados, no entre a los ríos ni a la bahía, y no deje entrar a los perros. La página del estado muestra dónde salen esos drenajes. Lávese bien si toca el agua.",
+      "cost": "gratis",
+      "source": "https://dep.nj.gov/dwq/combined-sewer-overflow/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud local",
+      "why": "Se encarga de los pozos y los sistemas sépticos de su pueblo. La página del estado tiene un mapa para encontrar el suyo.",
+      "url": "https://www.nj.gov/health/lh/community/"
+    },
+    {
+      "name": "Línea ambiental del estado, WARN DEP (877-927-6337)",
+      "why": "Aguas negras que se derraman en una calle o un río.",
+      "url": "https://dep.nj.gov/warndep/"
+    },
+    {
+      "name": "NJ 211 (marque 2-1-1)",
+      "why": "Ayuda local con refugio, comida, renta y cuentas, a cualquier hora.",
+      "url": "https://nj211.org/"
+    },
+    {
+      "name": "Personal estatal de pozos privados (609-292-2957)",
+      "why": "Pregunte qué significa una prueba de pozo y qué hacer después.",
+      "url": "https://dep.nj.gov/watersupply/contact-us/"
+    }
+  ],
+  "honest_limits": "Esta tarjeta no puede decirle si un patio cercano tiene aguas negras. No encontramos una cuenta de cuántos sistemas sépticos del estado fallan hoy. Esta aplicación no muestra cada punto de derrame. La página del estado tiene mapas. Lo que se sabe de la uncinaria viene de Alabama, no de Nueva Jersey. Esta tarjeta no es consejo legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Septic pages from dep.nj.gov/dwq. Pumping every 3 to 5 years is also what the state's homeowner guide says."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "valley-fever",
+  "name": "Valley fever",
+  "category": "air",
+  "what_it_is": "Valley fever is a lung infection. You get it by breathing in dust that carries a fungus that lives in the soil. You can't catch it from another person or from an animal.",
+  "where_it_comes_from": "The fungus grows in dry soil. Wind, digging, building and farm work can lift it into the air. California had nearly 12,500 cases in 2024, the most on record. In 2000 there were fewer than 1,000. The state names 12 counties with the most: Fresno, Kern, Kings, Madera, Merced, Monterey, San Joaquin, San Luis Obispo, Santa Barbara, Stanislaus, Tulare and Ventura. Researchers also count the Antelope Valley, in northern Los Angeles County, as a hot spot. Cases have been found all over the state, and you can get it on a visit. From 2020 to 2024, cases grew fastest in the northern San Joaquin Valley. Most people are probably infected in summer and early fall.",
+  "health": [
+    {
+      "statement": "Valley fever does make some people sick for weeks or months. The signs are cough, fever, tiredness, trouble breathing, headache and sore muscles or joints. Many people have to miss work or school.",
+      "certainty": "strong",
+      "who_studied": "The state and federal health departments, and a study of 215 people with Valley fever pneumonia in California and Arizona, published in 2026. About 1 in 3 were still sick after 85 days. About 1 in 100 were still sick after a year.",
+      "sources": [
+        "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx",
+        "https://www.cdc.gov/valley-fever/media/314949-A_FS_ValleyFever_Coccidioides_508.pdf",
+        "PMID:43135056"
+      ]
+    },
+    {
+      "statement": "Most people who breathe in the fungus never feel sick. In a small number, about 1 in 100, it does spread past the lungs to the skin, bones or brain. That can be deadly.",
+      "certainty": "strong",
+      "who_studied": "Reviews of many studies by doctors in California and Arizona. They say about 6 in 10 people have no signs, and it spreads in about 0.5% to 2%. The state says that over 1,000 Californians have been in the hospital with it each year, and about 1 in 10 of those have died.",
+      "sources": [
+        "PMID:35233706",
+        "PMID:18365998",
+        "PMID:43135056",
+        "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+      ]
+    },
+    {
+      "statement": "Valley fever does get mistaken for ordinary pneumonia. Antibiotics don't treat it, because it is a fungus.",
+      "certainty": "strong",
+      "who_studied": "State investigators looked at 7 sick workers at a California solar farm in 2024. All 7 were first told they had bacterial pneumonia and given antibiotics. It took about 21 days to get the right answer, and one died. In another study, about 1 in 4 people with pneumonia at clinics in Bakersfield, Fresno and the Antelope Valley had Valley fever.",
+      "sources": [
+        "PMID:43204514",
+        "PMID:43135056"
+      ]
+    },
+    {
+      "statement": "Some people likely get much sicker from it: people who are Black or Filipino, pregnant women, people with diabetes, people 60 and older, and people with a weak immune system. Scientists don't know why race matters here.",
+      "certainty": "moderate",
+      "who_studied": "A study of 380 adults in Kern County, California hospital records from 1997 to 2002, and two reviews. One review says many of the studies on race have weak points. The state gives the same list.",
+      "sources": [
+        "PMID:11229838",
+        "PMID:18214188",
+        "PMID:21193657",
+        "PMID:21810749",
+        "https://cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/ValleyFeverRiskGroupsFlyer.pdf"
+      ]
+    },
+    {
+      "statement": "Working in dirt and dust likely raises the risk a lot.",
+      "certainty": "moderate",
+      "who_studied": "Studies of outbreaks at California job sites. At two solar farms, 44 of 3,572 workers got sick. In a crew of 12 digging a pipe trench, 10 got sick, and none had worn a mask made for dust. At a solar farm in 2024, workers got sick at about 3.5 times the rate of the hardest hit county. These studies can't say which task or which day caused it.",
+      "sources": [
+        "PMID:26484688",
+        "PMID:19845993",
+        "PMID:43204514"
+      ]
+    }
+  ],
+  "most_at_risk": "To catch it: people who live, work or travel where it is common, most of all those who dig, build, farm or garden, or live next to a building site. To get very sick: adults 60 and older, people who are Black or Filipino, pregnant women (most of all late in pregnancy), people with diabetes, and people with a weak immune system from cancer, HIV, an organ transplant, an autoimmune illness, chemotherapy or steroids. Healthy adults and children can get it too. Dogs and cats can get it too.",
+  "limits": [
+    {
+      "label": "When to ask for a Valley fever blood test",
+      "value": "7 to 10",
+      "unit": "days or more of cough, fever, trouble breathing or tiredness",
+      "note": "If you were around dirt or dust where Valley fever is common. This is the state's advice, not a legal limit.",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "label": "Counties where building companies must train workers",
+      "value": "20",
+      "unit": "cases a year for every 100,000 people, or more",
+      "note": "State law since 2019. It covers construction, not farm work. The state's list has 11 counties: Fresno, Kern, Kings, Madera, Merced, Monterey, San Joaquin, San Luis Obispo, Santa Barbara, Tulare and Ventura. More can be added.",
+      "source": "PMID:43204514"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Sick for more than 7 to 10 days with a cough, fever, trouble breathing or tiredness? Ask a doctor for the Valley fever blood test. Say if you were around dirt or dust, and if you are pregnant. Not better after antibiotics? Ask again. A first test can miss it, so ask about another in a few weeks. If you can't breathe well, call 911.",
+      "cost": "varies; ask your clinic",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "step": "On windy, dusty days, stay inside with the windows and doors shut. In the car, keep the windows up and set the air to recirculate.",
+      "cost": "free",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Wet the soil before you dig, and stay upwind, so the dust blows away from you. Cover bare dirt around your home with grass, plants, gravel or wood chips. If you are pregnant or in another group that can get very sick, let someone else do the digging if you can.",
+      "cost": "free",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "If you can't avoid the dust, wear an N95 mask with the word NIOSH on it, and make it fit tight. Cloth masks, bandanas, surgical masks and KN95 masks don't protect as well from this dust. If you have heart or lung disease, ask your doctor before you use one.",
+      "cost": "varies",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Change out of dusty clothes. Don't shake them out. If someone else washes them, tell them first, so they don't breathe in the dust.",
+      "cost": "free",
+      "source": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverPrevention.aspx"
+    },
+    {
+      "step": "Work in the dirt? Ask your boss for wet soil, closed cabs, and N95 masks that fit. In 11 counties, building companies must train workers about Valley fever. If you get sick, tell the doctor what work you do. It may count as a work illness, and then benefits can pay for your care. Call 1-800-736-7401 to ask.",
+      "cost": "free",
+      "source": "https://www.dir.ca.gov/dosh/valley-fever-home.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your doctor or clinic",
+      "why": "Ask for a Valley fever blood test. COVID and flu tests, done with a nose or throat swab, don't find it.",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "name": "California Department of Public Health (916-558-1784)",
+      "why": "General questions about Valley fever. Your county health department can also help.",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/ValleyFeverBasics.aspx"
+    },
+    {
+      "name": "Cal/OSHA (833-579-0927)",
+      "why": "Too much dust at work and no protection. Interpreters are available. If you are punished for speaking up, call the Labor Commissioner at 833-526-4636.",
+      "url": "https://www.dir.ca.gov/dosh/valley-fever-home.html"
+    },
+    {
+      "name": "Division of Workers' Compensation (1-800-736-7401)",
+      "why": "Benefits if you got sick from your job.",
+      "url": "https://www.dir.ca.gov/dosh/valley-fever-home.html"
+    },
+    {
+      "name": "San Joaquin Valley Air Pollution Control District, 24 hours",
+      "why": "Dust blowing from a building site. San Joaquin, Stanislaus and Merced: 800-281-7003. Madera, Fresno and Kings: 800-870-1037. Tulare and the valley part of Kern: 800-926-5550.",
+      "url": "https://valleyair.org/complaints"
+    }
+  ],
+  "honest_limits": "This card can't tell you if the fungus is in the soil near you. We found no map that shows it street by street, and air monitors don't look for it. County numbers count where sick people live, not where they breathed it in. The true number is higher, because many people are never tested. Federal scientists think that in 2019 the real number across the country was 10 to 18 times the number reported. We don't have a full count for 2025. Partial numbers from that summer were running high. We found no study that says how much a mask lowers your risk. There is medicine for it. Doctors use it for people at high risk who get pneumonia from it, and when it has spread. Not everyone needs it, and a 2026 study could not tell how much it helps people with milder lung cases. Some of these medicines can harm a baby early in pregnancy, so tell the doctor if you are or could be pregnant.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW whole card, California, written 2026-12-26. State pages read that day through a tool that summarizes, often from stored copies; studies read in PubMed (abstracts, and full text for PMID 43204514 and 43135056). NOBODY HAS CALLED ANY NUMBER. A CLINICIAN SHOULD READ THIS CARD. 1) NUMBERS: CDPH basics page (read twice): 'nearly 12,500 cases in 2024', 'less than 1,000 cases in 2000', 12 counties, not contagious, blood test, 7-10 days, 'over 1,000 people have been hospitalized ... each year, of which about 1 in 10 have died'. OEHHA September 2026, https://oehha.ca.gov/sites/default/files/media/2026-09/05_ValleyFever.pdf : 4.3 per 100,000 in 2001 to 31.8 in 2024; northern San Joaquin Valley up 253% and Central Coast up 107% from 2020 to 2024; Kern 3,012 cases in 2023; reported cases peak September to November, infections mostly summer and early fall. 2025: the 'record again' headlines are from AUGUST 2025 and cover only part of the year (6,761 provisional to July 31, https://localnewsmatters.org/?p=162954 ). So 'record in 2025' in the notes file is not supported. CDPH's final 2025 count sits in a dashboard and Excel file the tool can't read. UPDATE from https://www.cdph.ca.gov/documents/cid/dcdc/valleyfeverdashboard_data.xlsx . 2) ANTELOPE VALLEY: study sites 'in regions of the US hyperendemic' include Kaiser Antelope Valley, Kaiser and Kern Medical in Bakersfield, UCSF Fresno (PMID 43135056). 3) HEALTH: 215 people followed: 78 (36%), 8 (4%) and 2 (1%) had persistent disease at days 85, 180 and 365. California sites: 24.8% of pneumonia (20.9 to 29.3), 23.4% with Arizona; 26% dropped out, so it may be low. 'Miss work or school': same paper cites about 75% of symptomatic patients with limited daily activities. 60% without symptoms: PMID 35233706, 18365998; spread 0.5 to 2% (35233706), about 1% (43135056). Solar farm outbreak: CDC's MMWR of December 17, 2026, PMID 43204514: 7 confirmed (all first diagnosed with bacterial pneumonia, 5 in hospital, 1 died), 6 probable, median 21 days to diagnosis; rate 1,499 per 100,000 person-years against 428 in the top county. The 1 in 10 deaths and the outbreak are about people sick enough for a hospital. RISK GROUPS: PMID 11229838 (Kern County, 380 adults: diabetes, smoking, low income, older age for severe lung disease; Black race, low income, pregnancy for spread), 18214188 (hospital rates: older age, Black race, male sex, HIV, pregnancy), 21193657 (review: 'most of the published studies are variably problematic'), 21810749 (pregnancy, later stages). Filipino: state flyer, CDC sheet, 35233706. The state says 60 and older, OEHHA says over 65. 'Weak immune system' list: state flyer. WORKERS: 26484688 (44 of 3,572; of 25 who often dug, 6 often used a mask), 19845993 (12-person crew, Camp Roberts, 10 with symptoms, 8 confirmed by blood test; 'none used respiratory protection'). Our word 'likely' and the label moderate are judgment. 4) FIRST TEST CAN MISS IT: in PMID 43135056, 24 of 116 cases were found only on a repeat test about three weeks later. The 911 line is ours. 5) TRAINING LAW: 'more than 20 cases per 100,000 person-years', in 2019 (43204514); the state's page lists 11 counties and says others may be added. Stanislaus is on the health list but not on the training list as read. HUMAN CHECK. 6) UNDERCOUNT: PMID 40459889, national, 2019. 7) TREATMENT: PMID 43135056, observational, 'not designed to definitively determine the impact of antifungal therapy'. 8) MASKS: the CDPH page ranks N95 above KN95, cloth, surgical and simple dust masks. 9) PETS: dogs can get it; the CDC sheet says animals can be infected; no pet advice was read, so none is on the card. 10) PHONE 916-558-1784 is under 'For General Public Information' on the CDPH page: HUMAN CHECK that it takes Valley fever questions, and in Spanish. CDPH also runs CouldBeValleyFever.org (not opened). 11) LEFT OUT: fallowed farmland and cases (PMID 42627914, Science Advances 2026: 65,657 cases, higher rates near land fallowed 1 to 4 years) and prisons (41939729). County rates per 100,000 would make a good local layer. SECOND READER, Dec 26 (step numbers above may be off): all 11 PubMed abstracts and three state pages read again; numbers fit. Added: pregnancy and medicine (PMID 21810749: azoles 'can be teratogenic ... particularly at high doses, early in pregnancy'), who gets treated (PMID 35233706), pets (state basics page). The 11 counties moved from the last step to the limits box. The heart and lung line on masks is general advice, not on the state's page. See CHECK-CA-CARDS-3.md."
+}

@@ -1,0 +1,947 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   50,
+   54
+  ],
+  [
+   56,
+   59
+  ]
+ ],
+ "water_office": {
+  "phone": "8028281535",
+  "en": "the state's drinking water office",
+  "es": "a la oficina estatal de agua potable"
+ },
+ "links": {
+  "boil": "https://anrapp.vermont.gov/drinkingwater/",
+  "radon": "https://www.healthvermont.gov/radon",
+  "pfas": "https://dec.vermont.gov/water/drinking-water/pfas"
+ },
+ "fish_list": {
+  "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "05672"
+   ],
+   "basis": {
+    "en": "the state's water search and its Health Department's advice",
+    "es": "la búsqueda estatal del agua y el consejo de su Departamento de Salud"
+   },
+   "heading": {
+    "en": "Water advice for Mountainside Resort, in Stowe",
+    "es": "Consejo sobre el agua para Mountainside Resort, en Stowe"
+   },
+   "action": {
+    "en": "If your water is from Mountainside Resort: the state's Health Department says to stop drinking water with this much PFAS. Use bottled water with no PFAS found, or another safe source, to drink, cook, brush teeth and mix baby formula. Boiling doesn't take PFAS out. Ask the people who run it for the newest test and the plan, or call the state: 802-828-1535.",
+    "es": "Si su agua viene de Mountainside Resort: el Departamento de Salud del estado dice que deje de tomar agua con esta cantidad de PFAS. Use agua embotellada sin PFAS, u otra fuente segura, para tomar, cocinar, cepillarse los dientes y preparar la fórmula del bebé. Hervir el agua no quita los PFAS. Pida a quienes lo manejan la prueba más nueva y el plan, o llame al estado: 802-828-1535.",
+    "priority": -1,
+    "systems": [
+     "VT0005165"
+    ]
+   },
+   "en": "Is your water from Mountainside Resort? The state's water search has four PFAS (forever chemical) tests from 2026. The average was about 8.3 parts per trillion for PFOS and 8.6 for PFOA. Ground Truth worked out both averages. The newest test, on December 3, 2026, had 8.32 and 7.56. Vermont's limit is 4 for each since January 1, 2026. The state's Health Department says to stop drinking water over that limit. It also says not to cook, brush teeth or mix baby formula with it. Use bottled water with no PFAS found in it, or water from a source you know is safe, or a treatment system. Boiling doesn't help. The state says you can still shower and bathe.",
+   "es": "¿Su agua viene de Mountainside Resort? La búsqueda estatal del agua tiene cuatro pruebas de PFAS (químicos eternos) de 2026. El promedio fue de cerca de 8.3 partes por billón de PFOS y 8.6 de PFOA. Ground Truth calculó los dos promedios. La prueba más nueva, del 3 de diciembre de 2026, tenía 8.32 y 7.56. El límite de Vermont es 4 para cada uno desde el 1 de enero de 2026. El Departamento de Salud del estado dice que deje de tomar el agua que pasa ese límite. También dice que no cocine, ni se cepille los dientes, ni prepare fórmula para bebé con ella. Use agua embotellada en la que no se hayan encontrado PFAS, o agua de una fuente que sepa que es segura, o un sistema de tratamiento. Hervirla no ayuda. El estado dice que todavía puede ducharse y bañarse.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/perfluoroalkyl-and-polyfluoroalkyl-substances-pfas-drinking-water",
+   "link": {
+    "en": "Read the state's page on PFAS in drinking water",
+    "es": "Leer la página estatal sobre los PFAS en el agua de tomar (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005165"
+   ],
+   "en": "What to do about PFAS is in the box above. The state's 2025 report also lists this system as over the older limit in all four quarters of 2025.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. El informe estatal de 2025 también pone a este sistema por encima del límite viejo en los cuatro trimestres de 2025.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005165",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0021207"
+   ],
+   "en": "The state has a newer lead test. On December 8, 2026, 1 in 10 taps had 3.3 parts per billion or more. On April 15, 2026, it was 118. Each time only five taps were tested, and lead can come and go. So ask for a test of your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene una prueba de plomo más nueva. El 8 de diciembre de 2026, 1 de cada 10 llaves tenía 3.3 partes por mil millones o más. El 15 de abril de 2026 era 118. Cada vez se analizaron solo cinco llaves, y el plomo puede ir y venir. Así que pida una prueba de su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0021207",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005542"
+   ],
+   "en": "The state has a newer lead test. In July 2026, 1 in 10 taps had 3.6 parts per billion or more. From tests in February and March it was 19.5. Lead can come and go. Ask for a test of your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene una prueba de plomo más nueva. En julio de 2026, 1 de cada 10 llaves tenía 3.6 partes por mil millones o más. En las pruebas de febrero y marzo era 19.5. El plomo puede ir y venir. Pida una prueba de su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005542",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005385"
+   ],
+   "en": "The state has a newer lead test. On September 30, 2026, 1 in 10 taps had 4.1 parts per billion or more. The 16.4 in EPA's file is from taps tested in September 2023. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene una prueba de plomo más nueva. El 30 de septiembre de 2026, 1 de cada 10 llaves tenía 4.1 partes por mil millones o más. El 16.4 del archivo de la EPA es de llaves analizadas en septiembre de 2023. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005385",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005404"
+   ],
+   "en": "The state's search shows when the high lead result was taken: five taps on June 25, 2026. Three years before, in June 2023, the number was 3.2. Ask when the next test is, and for one of your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "La búsqueda del estado muestra cuándo se tomó el resultado alto de plomo: cinco llaves el 25 de junio de 2026. Tres años antes, en junio de 2023, el número era 3.2. Pregunte cuándo es la próxima prueba, y pida una de su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005404",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005540"
+   ],
+   "en": "The state's search shows when the high lead result was taken: five taps on July 14, 2026. The number was also over 15 in December 2019 and twice in 2020. In 2024 the two results were 9.5 and 4.4, and in 2025 it was 1.0. Ask for a test of your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "La búsqueda del estado muestra cuándo se tomó el resultado alto de plomo: cinco llaves el 14 de julio de 2026. El número también pasó de 15 en diciembre de 2019 y dos veces en 2020. En 2024 los dos resultados fueron 9.5 y 4.4, y en 2025 fue 1.0. Pida una prueba de su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005540",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005557"
+   ],
+   "en": "The state's search shows when the high lead result was taken: five taps on August 23 and 24, 2026. In September 2023 it was 0. Ask when the next test is, and for one of your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "La búsqueda del estado muestra cuándo se tomó el resultado alto de plomo: cinco llaves el 23 y 24 de agosto de 2026. En septiembre de 2023 era 0. Pregunte cuándo es la próxima prueba, y pida una de su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005557",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005589"
+   ],
+   "first": true,
+   "en": "The state has newer radium tests than the violations below. On October 6, 2026, radium was 7.4 picocuries per liter, over the limit of 5. After a water softener was put in, two tests on November 6 found none and 0.6. The limit is a yearly average, so ask for the newest one. The high lead result in this record is from five taps on July 7, 2026. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene pruebas de radio (Radium) más nuevas que las infracciones de abajo. El 6 de octubre de 2026, el radio era de 7.4 picocurios por litro, más que el límite de 5. Después de poner un suavizador de agua, dos pruebas del 6 de noviembre encontraron nada y 0.6. El límite es un promedio del año, así que pida el más nuevo. El resultado alto de plomo de este historial es de cinco llaves el 7 de julio de 2026. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005589",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005384"
+   ],
+   "first": true,
+   "en": "The state has newer radium tests here: none found on August 4, 2026, and 0.7 picocuries per liter on October 20. The limit is 5, as a yearly average. The violations in EPA's file are from 2023 and 2024. Two low tests don't prove the problem is over, so ask for the newest yearly average. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene pruebas más nuevas de radio (Radium) aquí: nada el 4 de agosto de 2026, y 0.7 picocurios por litro el 20 de octubre. El límite es 5, como promedio del año. Las infracciones del archivo de la EPA son de 2023 y 2024. Dos pruebas bajas no demuestran que el problema terminó, así que pida el promedio del año más nuevo. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005384",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005397"
+   ],
+   "first": true,
+   "en": "The state has a newer radium test than the violations below: 0.4 picocuries per liter on October 7, 2026. The limit is 5, as a yearly average. One low test doesn't prove the problem is over, so ask the system for its newest yearly average. We read that test in the state's water search on December 30, 2026. EPA's file, read on December 22, 2026, gives the level behind each violation from July 2022 to December 2025: 7 picocuries per liter in three of the 14 quarters, and 6 in the other 11.",
+   "es": "El estado tiene una prueba de radio (Radium) más nueva que las infracciones de abajo: 0.4 picocurios por litro el 7 de octubre de 2026. El límite es 5, como promedio del año. Una prueba baja no demuestra que el problema terminó, así que pida al sistema su promedio del año más nuevo. Leímos esa prueba en la búsqueda estatal del agua el 30 de diciembre de 2026. El archivo de la EPA, leído el 22 de diciembre de 2026, da el nivel de cada infracción de julio de 2022 a diciembre de 2025: 7 picocurios por litro en tres de los 14 trimestres, y 6 en los otros 11.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005397",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005397"
+   ],
+   "first": true,
+   "en": "The state also has a newer lead test. It was low for the system on November 3, 2026, but 1 of the 10 taps had 134 parts per billion. The action level is 15. So test your own tap. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado también tiene una prueba de plomo más nueva. El plomo del sistema era bajo el 3 de noviembre de 2026, pero 1 de las 10 llaves tenía 134 partes por mil millones. El nivel de acción es 15. Así que analice su propia llave. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005397",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005331"
+   ],
+   "first": true,
+   "en": "The state's 2026 radium tests here go up and down around the limit of 5 picocuries per liter: 2.9 in April, 5.3 in September, 3.2 in October and 4.2 on November 19. The limit is a yearly average. These four average 3.9, which Ground Truth worked out. We read this in the state's water search on December 30, 2026.",
+   "es": "Las pruebas estatales de radio (Radium) de 2026 aquí suben y bajan cerca del límite de 5 picocurios por litro: 2.9 en abril, 5.3 en septiembre, 3.2 en octubre y 4.2 el 19 de noviembre. El límite es un promedio del año. El promedio de estas cuatro es 3.9, calculado por Ground Truth. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005331",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005532"
+   ],
+   "first": true,
+   "en": "The state has newer uranium tests here: 17 parts per billion on July 7 and on October 27, 2026. Vermont's limit is 20, stricter than the federal 30. Gross alpha was 16.68 picocuries per liter in May, 18.81 in July and 11.3 in October. Its limit is 15, as a yearly average. Ask for that average: 802-828-1535. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene pruebas más nuevas de uranio aquí: 17 partes por mil millones el 7 de julio y el 27 de octubre de 2026. El límite de Vermont es 20, más estricto que el federal de 30. El alfa total (Gross alpha) era de 16.68 picocurios por litro en mayo, 18.81 en julio y 11.3 en octubre. Su límite es 15, como promedio del año. Pida ese promedio: 802-828-1535. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005532",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0020031"
+   ],
+   "first": true,
+   "en": "The state has a newer uranium test here: 5 parts per billion on October 27, 2026. Vermont's limit is 20, stricter than the federal 30. The violations in EPA's file are from 2022 to 2024. One low test doesn't prove the problem is over, so ask for the newest results. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene una prueba más nueva de uranio aquí: 5 partes por mil millones el 27 de octubre de 2026. El límite de Vermont es 20, más estricto que el federal de 30. Las infracciones del archivo de la EPA son de 2022 a 2024. Una prueba baja no demuestra que el problema terminó, así que pida los resultados más nuevos. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0020031",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005493"
+   ],
+   "first": true,
+   "en": "The state's 2026 arsenic tests here go up and down: 4.3 parts per billion in May, 3.4 in August, 12.8 on November 16 and 4.8 on December 16. The limit is 10, as a yearly average. These four average 6.3, which Ground Truth worked out. Ask why November was high. We read this in the state's water search on December 30, 2026.",
+   "es": "Las pruebas estatales de arsénico de 2026 aquí suben y bajan: 4.3 partes por mil millones en mayo, 3.4 en agosto, 12.8 el 16 de noviembre y 4.8 el 16 de diciembre. El límite es 10, como promedio del año. El promedio de estas cuatro es 6.3, calculado por Ground Truth. Pregunte por qué noviembre salió alto. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005493",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005304"
+   ],
+   "first": true,
+   "en": "The state's 2025 report lists this system as over the older PFAS limit in the first three quarters of 2025. Since then, the state's search shows four tests with none found, from August 11 to November 24, 2026. We read this in the state's water search on December 30, 2026.",
+   "es": "El informe estatal de 2025 pone a este sistema por encima del límite viejo de PFAS en los primeros tres trimestres de 2025. Desde entonces, la búsqueda del estado muestra cuatro pruebas sin nada, del 11 de agosto al 24 de noviembre de 2026. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005304",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005016"
+   ],
+   "en": "The state's search has newer tests of this town water. On November 2, 2026, PFOA, one of the PFAS, was 1.14 parts per trillion in one test and 0.708 in another. Vermont's limit is 4. From June to September 2026, 1 in 10 taps had 1.5 parts per billion of lead or more. This is for town water, not for home wells. We read this in the state's water search on December 30, 2026.",
+   "es": "La búsqueda del estado tiene pruebas más nuevas del agua de este pueblo. El 2 de noviembre de 2026, el PFOA, uno de los PFAS, era de 1.14 partes por billón en una prueba y 0.708 en otra. El límite de Vermont es 4. De junio a septiembre de 2026, 1 de cada 10 llaves tenía 1.5 partes por mil millones de plomo o más. Esto es del agua del pueblo, no de los pozos de casas. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005016",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "VT0005163"
+   ],
+   "en": "The state has a newer lead test. In September 2026, 1 in 10 of 20 taps had 3.6 parts per billion or more. The 14.3 in EPA's file is from September 2023. We read this in the state's water search on December 30, 2026.",
+   "es": "El estado tiene una prueba de plomo más nueva. En septiembre de 2026, 1 de cada 10 de las 20 llaves tenía 3.6 partes por mil millones o más. El 14.3 del archivo de la EPA es de septiembre de 2023. Lo leímos en la búsqueda estatal del agua el 30 de diciembre de 2026.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/water-systems/VT0005163",
+   "link": {
+    "en": "Open this system's page in the state's water search",
+    "es": "Abrir la página de este sistema en la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "In most of Vermont we can't tell which water you drink. The state says about 4 in 10 homes use their own well or spring. We have a water system for 192 of the 265 ZIP code areas, and none for the other 73. Even where one is listed, your home may not be on it. A pin on the map works better here than a ZIP code. Do you get a water bill? The name on it is your system. No bill? Ask your landlord, or go to the part about wells.",
+   "es": "En casi todo Vermont no podemos saber qué agua toma usted. El estado dice que cerca de 4 de cada 10 casas usan su propio pozo o manantial. Tenemos un sistema de agua para 192 de las 265 zonas postales, y ninguno para las otras 73. Aunque haya uno en la lista, su casa puede no usarlo. Aquí funciona mejor un punto en el mapa que un código postal. ¿Recibe un recibo del agua? El nombre que trae es su sistema. ¿Sin recibo? Pregunte al dueño, o vaya a la parte sobre los pozos.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water",
+   "link": {
+    "en": "Open the state's page on home wells and springs",
+    "es": "Abrir la página estatal sobre pozos y manantiales (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Vermont has 404 systems where people live. EPA's map has a usable outline for 386. Of those, 344 were given to EPA, and it worked out the other 42 by computer. We compared them with the towns in EPA's own records on December 30, 2026 and took out pieces of three that were drawn in the wrong place.",
+   "es": "Vermont tiene 404 sistemas donde vive gente. El mapa de la EPA tiene un contorno útil para 386. De esos, 344 se los dieron a la EPA, y los otros 42 los calculó por computadora. Los comparamos con los pueblos de los propios registros de la EPA el 30 de diciembre de 2026 y quitamos partes de tres que estaban dibujadas en el lugar equivocado.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries"
+  },
+  {
+   "section": "water",
+   "en": "The test results and violations here come from EPA's file, which can be months behind. When it says \"returned to compliance\", the date is only the last day of that period. We checked all 46 of Vermont's nitrate, arsenic, uranium and radium ones. It doesn't show that the water got better. The state's own water search has newer results. Look up your system by name or number, or call 802-828-1535.",
+   "es": "Los resultados y las infracciones de aquí vienen del archivo de la EPA, que puede tener meses de atraso. Cuando dice \"returned to compliance\", la fecha es solo el último día de ese periodo. Revisamos las 46 de Vermont por nitrato, arsénico, uranio y radio (Radium). No muestra que el agua mejoró. La búsqueda estatal del agua tiene resultados más nuevos. Busque su sistema por nombre o número, o llame al 802-828-1535.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/",
+   "link": {
+    "en": "Open the state's water search",
+    "es": "Abrir la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "EPA's file has PFAS tests for only 34 of the 404 systems here, so for most this report can't say. The state tested far more. Look for yours in its water search, or ask your system. A result that names no PFAS there is only for the ones the lab looked for.",
+   "es": "El archivo de la EPA tiene pruebas de PFAS de solo 34 de los 404 sistemas de aquí, así que de la mayoría este informe no puede decir nada. El estado analizó muchos más. Busque el suyo en la búsqueda estatal del agua, o pregunte a su sistema. Un resultado sin PFAS ahí es solo para los que buscó el laboratorio.",
+   "url": "https://anrapp.vermont.gov/drinkingwater/",
+   "link": {
+    "en": "Open the state's water search",
+    "es": "Abrir la búsqueda estatal del agua (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Is the pipe to your home lead? Each water system where people live must keep a list of its pipes and let you see it. We found no statewide place to look up an address, so it isn't in this report. Ask your water system. The list shows what the pipes are made of, not what comes out of your tap. The state says to test for lead even if you have town water.",
+   "es": "¿La tubería que llega a su casa es de plomo? Cada sistema de agua donde vive gente debe tener una lista de sus tuberías y dejar que la vea. No encontramos un lugar estatal donde buscar una dirección, así que no está en este informe. Pregunte a su sistema de agua. La lista muestra de qué son las tuberías, no qué sale de su llave. El estado dice que analice el plomo aunque tenga agua del pueblo.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/lead-drinking-water",
+   "link": {
+    "en": "Read the state's page on lead in water",
+    "es": "Leer la página estatal sobre el plomo en el agua (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "zips": [
+    "05001",
+    "05009",
+    "05030",
+    "05031",
+    "05032",
+    "05034",
+    "05035",
+    "05036",
+    "05037",
+    "05038",
+    "05039",
+    "05040",
+    "05041",
+    "05042",
+    "05046",
+    "05048",
+    "05051",
+    "05053",
+    "05055",
+    "05056",
+    "05059",
+    "05060",
+    "05061",
+    "05062",
+    "05065",
+    "05067",
+    "05068",
+    "05069",
+    "05071",
+    "05072",
+    "05073",
+    "05076",
+    "05077",
+    "05081",
+    "05084",
+    "05086",
+    "05091",
+    "05141",
+    "05142",
+    "05143",
+    "05146",
+    "05148",
+    "05149",
+    "05151",
+    "05152",
+    "05153",
+    "05154",
+    "05155",
+    "05156",
+    "05158",
+    "05161",
+    "05250",
+    "05251",
+    "05252",
+    "05253",
+    "05255",
+    "05260",
+    "05261",
+    "05301",
+    "05340",
+    "05341",
+    "05342",
+    "05343",
+    "05344",
+    "05345",
+    "05346",
+    "05350",
+    "05351",
+    "05352",
+    "05353",
+    "05354",
+    "05355",
+    "05356",
+    "05358",
+    "05359",
+    "05360",
+    "05361",
+    "05362",
+    "05363",
+    "05439",
+    "05440",
+    "05441",
+    "05442",
+    "05443",
+    "05444",
+    "05445",
+    "05446",
+    "05447",
+    "05448",
+    "05450",
+    "05454",
+    "05455",
+    "05456",
+    "05457",
+    "05459",
+    "05461",
+    "05462",
+    "05463",
+    "05464",
+    "05468",
+    "05471",
+    "05472",
+    "05473",
+    "05476",
+    "05478",
+    "05481",
+    "05483",
+    "05486",
+    "05487",
+    "05488",
+    "05489",
+    "05491",
+    "05492",
+    "05494",
+    "05495",
+    "05602",
+    "05640",
+    "05641",
+    "05647",
+    "05648",
+    "05649",
+    "05650",
+    "05651",
+    "05652",
+    "05653",
+    "05654",
+    "05655",
+    "05656",
+    "05658",
+    "05660",
+    "05661",
+    "05663",
+    "05666",
+    "05667",
+    "05669",
+    "05670",
+    "05672",
+    "05673",
+    "05674",
+    "05675",
+    "05676",
+    "05677",
+    "05679",
+    "05680",
+    "05681",
+    "05682",
+    "05730",
+    "05731",
+    "05732",
+    "05733",
+    "05735",
+    "05737",
+    "05738",
+    "05739",
+    "05742",
+    "05743",
+    "05744",
+    "05746",
+    "05747",
+    "05748",
+    "05751",
+    "05753",
+    "05757",
+    "05758",
+    "05760",
+    "05761",
+    "05762",
+    "05763",
+    "05764",
+    "05766",
+    "05767",
+    "05768",
+    "05769",
+    "05772",
+    "05773",
+    "05774",
+    "05775",
+    "05776",
+    "05778",
+    "05819",
+    "05820",
+    "05821",
+    "05822",
+    "05824",
+    "05826",
+    "05827",
+    "05829",
+    "05830",
+    "05833",
+    "05836",
+    "05837",
+    "05839",
+    "05840",
+    "05841",
+    "05842",
+    "05843",
+    "05845",
+    "05846",
+    "05847",
+    "05853",
+    "05855",
+    "05857",
+    "05858",
+    "05859",
+    "05860",
+    "05862",
+    "05866",
+    "05867",
+    "05868",
+    "05871",
+    "05872",
+    "05873",
+    "05874",
+    "05875",
+    "05901",
+    "05902",
+    "05903",
+    "05904",
+    "05905",
+    "05906",
+    "05907"
+   ],
+   "action": {
+    "en": "Does your home have its own well or spring? Many here do. The state says to test it every year for germs, and every five years for arsenic, uranium, lead, nitrate and more. Order kits from the state lab: 802-338-4736, or 800-660-9997 in Vermont.",
+    "es": "¿Su casa tiene su propio pozo o manantial? Muchas aquí lo tienen. El estado dice que analice cada año los gérmenes, y cada cinco años el arsénico, el uranio, el plomo, el nitrato y más. Pida los kits al laboratorio del estado: 802-338-4736, o 800-660-9997 en Vermont.",
+    "priority": 3
+   },
+   "en": "On a well or spring? Test it. Nobody else checks it for you. The state says to test for germs every year. Every five years, get its Homeowner Testing Package. It covers arsenic, uranium, lead, nitrate, fluoride, manganese and gross alpha. PFAS and radon are separate tests. Order kits from the state lab: 802-338-4736, or 800-660-9997 in Vermont.",
+   "es": "¿Usa un pozo o un manantial? Analícelo. Nadie más lo revisa por usted. El estado dice que analice los gérmenes cada año. Cada cinco años, pida su paquete para dueños de casa (Homeowner Testing Package). Incluye arsénico, uranio, plomo, nitrato, fluoruro, manganeso y alfa total (Gross alpha). Los PFAS y el radón son pruebas aparte. Pida los kits al laboratorio del estado: 802-338-4736, o 800-660-9997 en Vermont.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water",
+   "link": {
+    "en": "Order a test from the state lab",
+    "es": "Pedir una prueba al laboratorio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "zips": [
+    "05033",
+    "05043",
+    "05045",
+    "05050",
+    "05052",
+    "05058",
+    "05070",
+    "05075",
+    "05079",
+    "05083",
+    "05088",
+    "05089",
+    "05101",
+    "05150",
+    "05201",
+    "05254",
+    "05257",
+    "05262",
+    "05401",
+    "05403",
+    "05404",
+    "05405",
+    "05408",
+    "05452",
+    "05458",
+    "05465",
+    "05474",
+    "05477",
+    "05482",
+    "05485",
+    "05664",
+    "05678",
+    "05701",
+    "05734",
+    "05736",
+    "05759",
+    "05765",
+    "05770",
+    "05777",
+    "05825",
+    "05828",
+    "05832",
+    "05850",
+    "05851"
+   ],
+   "en": "On a well or spring? Test it. Nobody else checks it for you. The state says to test for germs every year. Every five years, get its Homeowner Testing Package. It covers arsenic, uranium, lead, nitrate, fluoride, manganese and gross alpha. PFAS and radon are separate tests. Order kits from the state lab: 802-338-4736, or 800-660-9997 in Vermont.",
+   "es": "¿Usa un pozo o un manantial? Analícelo. Nadie más lo revisa por usted. El estado dice que analice los gérmenes cada año. Cada cinco años, pida su paquete para dueños de casa (Homeowner Testing Package). Incluye arsénico, uranio, plomo, nitrato, fluoruro, manganeso y alfa total (Gross alpha). Los PFAS y el radón son pruebas aparte. Pida los kits al laboratorio del estado: 802-338-4736, o 800-660-9997 en Vermont.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water",
+   "link": {
+    "en": "Order a test from the state lab",
+    "es": "Pedir una prueba al laboratorio del estado (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Well test back with arsenic over 0.010 milligrams per liter, the same as 10 parts per billion? The state says to stop drinking the water. Put in treatment, or drink bottled water, or get water from a place you know is safe. From 0.001 to 0.010, it says to think about treatment. Boiling doesn't take arsenic out. These words were written for home wells and springs.",
+   "es": "¿La prueba de su pozo salió con más de 0.010 miligramos por litro de arsénico, lo mismo que 10 partes por mil millones? El estado dice que deje de tomar el agua. Instale un tratamiento, o tome agua embotellada, o consiga agua de un lugar que sepa que es seguro. De 0.001 a 0.010, dice que piense en un tratamiento. Hervir el agua no quita el arsénico. Estas palabras se escribieron para pozos y manantiales de casas.",
+   "url": "https://www.healthvermont.gov/water/arsenic",
+   "link": {
+    "en": "Read the state's page on arsenic in water",
+    "es": "Leer la página estatal sobre el arsénico en el agua (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Well test back with uranium over 0.020 milligrams per liter, radium over 5 picocuries per liter, or gross alpha over 15? The state says to treat the water. It doesn't say you must stop drinking it, and says there is no immediate health risk. The harm comes over years. Vermont's number for uranium is stricter than the federal one. These words were written for home wells and springs.",
+   "es": "¿La prueba de su pozo salió con más de 0.020 miligramos por litro de uranio, más de 5 picocurios por litro de radio (Radium), o más de 15 de alfa total (Gross alpha)? El estado dice que trate el agua. No dice que deba dejar de tomarla, y dice que no hay un riesgo inmediato para la salud. El daño viene con los años. El número de Vermont para el uranio es más estricto que el federal. Estas palabras se escribieron para pozos y manantiales de casas.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/gross-alpha-radiation-uranium-and-radium-drinking-water",
+   "link": {
+    "en": "Read the state's page on uranium, radium and gross alpha",
+    "es": "Leer la página estatal sobre el uranio, el radio y el alfa total (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "PFAS (forever chemicals) aren't in the state's usual well test, so you have to ask for them. If your well has more than 4 parts per trillion of PFOA or PFOS, the state says to stop drinking the water. Don't cook, brush teeth or mix baby formula with it either. Use bottled water with no PFAS found, another safe source, or treatment. Questions? Call the state: 802-863-7220.",
+   "es": "Los PFAS (químicos eternos) no están en la prueba común de pozos del estado, así que hay que pedirlos. Si su pozo tiene más de 4 partes por billón de PFOA o PFOS, el estado dice que deje de tomar el agua. Tampoco cocine, ni se cepille los dientes, ni prepare fórmula para bebé con ella. Use agua embotellada sin PFAS, otra fuente segura, o un tratamiento. ¿Preguntas? Llame al estado: 802-863-7220.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/perfluoroalkyl-and-polyfluoroalkyl-substances-pfas-drinking-water",
+   "link": {
+    "en": "Read the state's page on PFAS in drinking water",
+    "es": "Leer la página estatal sobre los PFAS en el agua de tomar (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "zips": [
+    "05201",
+    "05257",
+    "05262"
+   ],
+   "action": {
+    "en": "Does your home near Bennington have its own well or spring? Ask if it was ever tested for PFAS (forever chemicals), because many wells here had them. The state's cleanup office can help: 802-828-1138. Test for germs every year too.",
+    "es": "¿Su casa cerca de Bennington tiene su propio pozo o manantial? Pregunte si alguna vez le analizaron los PFAS (químicos eternos), porque muchos pozos de aquí los tenían. La oficina estatal de limpieza puede ayudar: 802-828-1138. Analice también los gérmenes cada año.",
+    "priority": 3
+   },
+   "en": "On a well near Bennington? A study published in 2021 says Vermont and New York had found PFOA, one of the PFAS, in about 1,200 home wells around Bennington and Hoosick Falls, New York. We have no list of those wells. Has yours been tested for PFAS? If you don't know, ask the state's cleanup office: 802-828-1138.",
+   "es": "¿Tiene un pozo cerca de Bennington? Un estudio publicado en 2021 dice que Vermont y Nueva York habían encontrado PFOA, uno de los PFAS, en unos 1,200 pozos de casas alrededor de Bennington y de Hoosick Falls, Nueva York. No tenemos una lista de esos pozos. ¿Ya analizaron los PFAS en el suyo? Si no lo sabe, pregunte a la oficina estatal de limpieza: 802-828-1138.",
+   "url": "https://doi.org/10.1039/d0em00427h",
+   "link": {
+    "en": "Open the study",
+    "es": "Abrir el estudio (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "A bad test isn't the end. The state has a page on which treatment works for what, and one on loans and grants for wells and springs. A group called RCAP Solutions checks home wells in Vermont for free. This report has no results from your neighbors' wells. The state's tracking page has maps of well tests.",
+   "es": "Una mala prueba no es el final. El estado tiene una página sobre qué tratamiento sirve para qué, y otra sobre préstamos y ayudas para pozos y manantiales. Un grupo llamado RCAP Solutions revisa gratis los pozos de casas en Vermont. Este informe no tiene resultados de los pozos de sus vecinos. La página estatal de seguimiento tiene mapas de pruebas de pozos.",
+   "url": "https://www.healthvermont.gov/environment/tracking/drinking-water",
+   "link": {
+    "en": "Open the state's maps of well tests",
+    "es": "Abrir los mapas estatales de pruebas de pozos (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Do you fill jugs at a roadside spring? The state says they aren't a safe source for drinking or cooking. Nobody tests them on a schedule. If you have no other water, boil it for one minute to kill germs. Boiling doesn't take out chemicals.",
+   "es": "¿Llena garrafones en un manantial al lado del camino? El estado dice que no son una fuente segura para tomar ni cocinar. Nadie los analiza con regularidad. Si no tiene otra agua, hiérvala un minuto para matar los gérmenes. Hervirla no quita químicos.",
+   "url": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water",
+   "link": {
+    "en": "Open the state's page on home wells and springs",
+    "es": "Abrir la página estatal sobre pozos y manantiales (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state keeps its own list of contaminated sites, spills and fuel tanks, and none of those are in this report. The cleanup places here are only the federal ones, from EPA. So an empty map doesn't mean the ground is clean. You can search the state's database by town, or call 802-828-1138.",
+   "es": "El estado tiene su propia lista de sitios contaminados, derrames y tanques de combustible, y nada de eso está en este informe. Los lugares de limpieza de aquí son solo los federales, de la EPA. Así que un mapa vacío no quiere decir que la tierra esté limpia. Puede buscar por pueblo en la base de datos del estado, o llamar al 802-828-1138.",
+   "url": "https://anrweb.vt.gov/DEC/ERT/GlobalSearch.aspx",
+   "link": {
+    "en": "Search the state's cleanup database",
+    "es": "Buscar en la base de datos estatal de limpieza (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Heating oil, gas or a chemical spilled? Call the state on weekdays from 7:45 a.m. to 4:30 p.m.: 802-828-1138. At any other hour: 800-641-5005. If someone is in danger, call 911 first.",
+   "es": "¿Se derramó aceite de calefacción, gasolina o un químico? Llame al estado entre semana de 7:45 a.m. a 4:30 p.m.: 802-828-1138. A cualquier otra hora: 800-641-5005. Si alguien está en peligro, llame primero al 911.",
+   "url": "https://dec.vermont.gov/waste-management/spill-management",
+   "link": {
+    "en": "Open the state's spill page",
+    "es": "Abrir la página estatal de derrames (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Swimming in a lake or pond? Blue-green algae can make people sick and kill dogs. The state has a map of recent checks, made about weekly from early June to early October. It says blooms are most common in the north of Lake Champlain, like St. Albans Bay and Missisquoi Bay. Many ponds are never checked. If the water looks like green paint or pea soup, stay out.",
+   "es": "¿Va a nadar en un lago o una laguna? Las algas azul-verdes pueden enfermar a la gente y matar perros. El estado tiene un mapa de revisiones recientes, casi cada semana de principios de junio a principios de octubre. Dice que las floraciones son más comunes en el norte del lago Champlain, como en St. Albans Bay y Missisquoi Bay. Muchas lagunas nunca se revisan. Si el agua parece pintura verde o sopa de chícharos, no entre.",
+   "url": "https://www.healthvermont.gov/environment/swimming-water-safety/cyanobacteria-blue-green-algae",
+   "link": {
+    "en": "Open the state's algae page and map",
+    "es": "Abrir la página y el mapa estatal de algas (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "EPA lists no part of Vermont as failing a federal air limit now. We read its list, dated November 30, 2026, on December 30, 2026. That goes by averages over years at a few monitors. It doesn't mean every day or every street is clean. Wood smoke can sit in a valley on a cold night, and wildfire smoke can blow in from far away.",
+   "es": "La EPA no tiene hoy a ninguna parte de Vermont en la lista de los que no cumplen un límite federal del aire. Leímos su lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años en unos pocos monitores. No quiere decir que cada día ni cada calle estén limpios. El humo de leña puede quedarse en un valle en una noche fría, y el de incendios puede llegar de lejos.",
+   "url": "https://www.epa.gov/green-book",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "Burning trash outside is never allowed in Vermont. The smoke is bad to breathe. Natural wood and yard waste are allowed under the state's air rules, but your town may have its own rules, so ask the town fire warden first. Questions? Call the state: 802-661-8937.",
+   "es": "Quemar basura afuera nunca está permitido en Vermont. El humo hace daño al respirarlo. Las reglas estatales del aire permiten la madera natural y los restos de jardín, pero su pueblo puede tener sus propias reglas, así que pregunte antes al encargado de incendios (fire warden). ¿Preguntas? Llame al estado: 802-661-8937.",
+   "url": "https://dec.vermont.gov/air-quality/compliance/open-burning/backyard-burning",
+   "link": {
+    "en": "Read the state's page on burning",
+    "es": "Leer la página estatal sobre las quemas (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Vermont says dust from old lead paint is the main source of lead poisoning in children. If your home was built before 1978, act as if it has lead paint. The state says to test every child's blood at age 1 and again at age 2. Questions? Call the state: 802-863-7220, or 800-439-8550 in Vermont.",
+   "es": "Vermont dice que el polvo de pintura vieja con plomo es la fuente principal de envenenamiento por plomo en los niños. Si su casa es de antes de 1978, actúe como si tuviera pintura con plomo. El estado dice que se haga una prueba de sangre a cada niño a la edad de 1 año y otra a los 2. ¿Preguntas? Llame al estado: 802-863-7220, o 800-439-8550 en Vermont.",
+   "url": "https://www.healthvermont.gov/environment/healthy-homes/lead-hazards-and-lead-poisoning",
+   "link": {
+    "en": "Read the state's page on lead",
+    "es": "Leer la página estatal sobre el plomo (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Trouble paying for heat? Ask the state about Fuel Assistance: 800-479-6151. Almost out of fuel on a weekend or holiday? Call the crisis line: 866-331-7741. Renters can ask too. Not sure where to start? Dial 2-1-1. It's free.",
+   "es": "¿Le cuesta pagar la calefacción? Pregunte al estado por la ayuda para combustible (Fuel Assistance): 800-479-6151. ¿Casi sin combustible en fin de semana o día feriado? Llame a la línea de crisis: 866-331-7741. Quienes rentan también pueden preguntar. ¿No sabe por dónde empezar? Marque 2-1-1. Es gratis.",
+   "url": "https://dcf.vermont.gov/benefits/fuel",
+   "link": {
+    "en": "Open the state's heating help page",
+    "es": "Abrir la página estatal de ayuda para la calefacción (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "A problem with your power, gas or water company that it won't fix? Call the state's Department of Public Service: 800-622-4496. Call the company first, and write down who you talked to and when.",
+   "es": "¿Un problema con su compañía de luz, gas o agua que no quiere arreglar? Llame al Departamento de Servicios Públicos del estado: 800-622-4496. Llame primero a la compañía, y apunte con quién habló y cuándo.",
+   "url": "https://publicservice.vermont.gov/about-us/contact-vermont-department-public-service",
+   "link": {
+    "en": "Open the state's utility help page",
+    "es": "Abrir la página estatal de ayuda con los servicios (en inglés)"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying a home that isn't on public water? The seller must give you the state's guide to testing a well. That isn't a test. Ask for past results, and get your own before you sign. No Vermont law makes a seller test for radon or mold. For a home built before 1978, the seller must tell you what is known about lead paint.",
+   "es": "¿Va a comprar una casa que no usa agua pública? El vendedor debe darle la guía estatal para analizar un pozo. Eso no es una prueba. Pida los resultados anteriores, y haga la suya antes de firmar. Ninguna ley de Vermont obliga al vendedor a analizar el radón o el moho. En una casa de antes de 1978, el vendedor debe decirle lo que se sabe de la pintura con plomo.",
+   "url": "https://www.healthvermont.gov/environment/healthy-homes/real-estate-transactions",
+   "link": {
+    "en": "Read what sellers must give you",
+    "es": "Leer qué debe darle el vendedor (en inglés)"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Septic tank? The state keeps permits for many septic systems and wells online. Search for the address before you buy. No permit found doesn't mean there is a problem, because older systems may not have one. Ask the seller when the tank was last pumped.",
+   "es": "¿Tanque séptico? El estado tiene en línea permisos de muchos sistemas sépticos y pozos. Busque la dirección antes de comprar. Que no haya permiso no quiere decir que haya un problema, porque los sistemas viejos quizás no lo tengan. Pregunte al vendedor cuándo se vació el tanque por última vez.",
+   "url": "https://anrweb.vt.gov/DEC/WWDocs/Default.aspx",
+   "link": {
+    "en": "Search the state's septic permits",
+    "es": "Buscar los permisos sépticos del estado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "05260",
+    "05261"
+   ],
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "fish",
+       "es": "pescado"
+      },
+      "from": {
+       "en": "the Hoosic River",
+       "es": "del río Hoosic"
+      },
+      "zips": [
+       "05260",
+       "05261"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in the Hoosic River? The state says no one should eat any fish from there, because of PCBs, a group of old factory chemicals. This is on the state Health Department's fish page. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el río Hoosic? El estado dice que nadie coma ningún pescado de ahí, por los PCB, un grupo de químicos viejos de fábricas. Está en la página del Departamento de Salud del estado sobre el pescado. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+   "link": {
+    "en": "Open the state's page on eating fish",
+    "es": "Abrir la página estatal sobre comer pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "05352"
+   ],
+   "en": "Do you fish in the North Branch of the Hoosic River, in Stamford? The state says no one should eat fish from the Hoosic River, because of PCBs, old factory chemicals. Its page doesn't say if that takes in the North Branch. Ask before you eat your catch: 802-863-7220.",
+   "es": "¿Pesca en el North Branch del río Hoosic, en Stamford? El estado dice que nadie coma pescado del río Hoosic, por los PCB, químicos viejos de fábricas. Su página no dice si eso incluye el North Branch. Pregunte antes de comer lo que pescó: 802-863-7220.",
+   "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+   "link": {
+    "en": "Open the state's page on eating fish",
+    "es": "Abrir la página estatal sobre comer pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "05401",
+    "05403",
+    "05408",
+    "05440",
+    "05445",
+    "05446",
+    "05456",
+    "05458",
+    "05463",
+    "05468",
+    "05473",
+    "05474",
+    "05478",
+    "05482",
+    "05486",
+    "05488",
+    "05491",
+    "05734",
+    "05743",
+    "05760",
+    "05770"
+   ],
+   "en": "Do you eat lake trout from Lake Champlain? It may have PCBs, old factory chemicals. The state says no lake trout from there for children under 15, or for anyone who is pregnant, planning to be, or nursing. Everyone else: no more than one 8-ounce meal a month of lake trout over 25 inches long. This is on the state Health Department's fish page. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Come trucha de lago (lake trout) del lago Champlain? Puede tener PCB, químicos viejos de fábricas. El estado dice que no coman esa trucha los niños menores de 15 años, ni quien esté embarazada, planee estarlo o dé pecho. Los demás: no más de una comida de 8 onzas al mes de trucha de lago de más de 25 pulgadas. Está en la página del Departamento de Salud del estado sobre el pescado. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+   "link": {
+    "en": "Open the state's page on eating fish",
+    "es": "Abrir la página estatal sobre comer pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "05360",
+    "05361",
+    "05363"
+   ],
+   "en": "Do you fish in Grout Pond, or in Somerset, Harriman, Sherman or Searsburg Reservoir? Fish there may have more mercury. The state says no fish from these waters for children under 6, or for anyone who is pregnant, planning to be, or nursing. Everyone else: no more than two 8-ounce meals a month. This is on the state Health Department's fish page. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en Grout Pond, o en las represas Somerset, Harriman, Sherman o Searsburg? Los peces de ahí pueden tener más mercurio. El estado dice que no coman pescado de esas aguas los niños menores de 6 años, ni quien esté embarazada, planee estarlo o dé pecho. Los demás: no más de dos comidas de 8 onzas al mes. Está en la página del Departamento de Salud del estado sobre el pescado. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+   "link": {
+    "en": "Open the state's page on eating fish",
+    "es": "Abrir la página estatal sobre comer pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "05819",
+    "05824",
+    "05904",
+    "05906"
+   ],
+   "en": "Do you fish in Moore or Comerford Reservoir, on the Connecticut River? Fish there may have more mercury. The state says no fish from these waters for children under 6, or for anyone who is pregnant, planning to be, or nursing. Everyone else: no more than two 8-ounce meals a month. This is on the state Health Department's fish page. We read it on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en las represas Moore o Comerford, en el río Connecticut? Los peces de ahí pueden tener más mercurio. El estado dice que no coman pescado de esas aguas los niños menores de 6 años, ni quien esté embarazada, planee estarlo o dé pecho. Los demás: no más de dos comidas de 8 onzas al mes. Está en la página del Departamento de Salud del estado sobre el pescado. La leímos el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish",
+   "link": {
+    "en": "Open the state's page on eating fish",
+    "es": "Abrir la página estatal sobre comer pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "Pregnant, planning to be, nursing, or feeding a child under 6? For fish you catch anywhere in Vermont, the state says: no walleye, lake trout, chain pickerel, or smallmouth bass 16 inches or longer, because of mercury. One meal a month of largemouth bass, northern pike, smaller smallmouth bass, or yellow perch 10 inches or longer. Up to four a month of brook, brown or rainbow trout, brown bullhead, pumpkinseed, white perch or smaller yellow perch. At the limit? No other fish that month.",
+   "es": "¿Está embarazada, planea estarlo, da pecho, o le da de comer a un niño menor de 6 años? Para el pescado de cualquier lugar de Vermont, el estado dice: nada de walleye, trucha de lago (lake trout), chain pickerel, ni smallmouth bass de 16 pulgadas o más, por el mercurio. Una comida al mes de largemouth bass, northern pike, smallmouth bass más chico, o yellow perch de 10 pulgadas o más. Hasta cuatro al mes de trucha brook, brown o rainbow, brown bullhead, pumpkinseed, white perch o yellow perch más chico. ¿Llegó al límite? Nada de otro pescado ese mes.",
+   "url": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf",
+   "link": {
+    "en": "Open the state's fish guide",
+    "es": "Abrir la guía estatal del pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "For everyone else, age 6 and up, the state's guide goes by 8-ounce meals of fish you catch, because of mercury. Up to four a month of walleye, lake trout, chain pickerel, or smallmouth bass 16 inches or longer. Up to six of largemouth bass, northern pike, smaller smallmouth bass or bigger yellow perch. Up to eight of brook, brown or rainbow trout and other low-mercury fish. At the limit? No other fish that month. If a water isn't named here, that doesn't mean its fish were tested.",
+   "es": "Para los demás, de 6 años en adelante, la guía del estado cuenta comidas de 8 onzas de pescado que usted pesca, por el mercurio. Hasta cuatro al mes de walleye, trucha de lago (lake trout), chain pickerel, o smallmouth bass de 16 pulgadas o más. Hasta seis de largemouth bass, northern pike, smallmouth bass más chico o yellow perch más grande. Hasta ocho de trucha brook, brown o rainbow y otros peces con poco mercurio. ¿Llegó al límite? Nada de otro pescado ese mes. Si un lugar no está nombrado aquí, eso no quiere decir que sus peces se hayan analizado.",
+   "url": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf",
+   "link": {
+    "en": "Open the state's fish guide",
+    "es": "Abrir la guía estatal del pescado (en inglés)"
+   }
+  }
+ ]
+}

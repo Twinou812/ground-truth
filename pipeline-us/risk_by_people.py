@@ -1,6 +1,6 @@
 """FEMA's ratings for heat, floods, hurricanes and wildfire, from where a ZIP code area's people live and not from its empty land.
 
-usage, from the project's folder:  .venv/bin/python -I pipeline-us/risk_by_people.py release/public/data <state> [<state> ...] [--write] [--count]
+usage, from the project's folder:  .venv/bin/python -I pipeline-us/risk_by_people.py release/public/data <state> [<state> ...] [--write] [--count] [--keep-high]
 
 FEMA rates Census tracts. The builds gave a ZIP code area the rating of the tract with most of its land. 85338 (Goodyear, Arizona) is a suburb of Phoenix and a
 stretch of desert where hardly anyone lives, and by land it got the desert's "Very Low" for heat waves. FEMA's index is about expected losses to people, homes and
@@ -18,6 +18,8 @@ Two exceptions:
   States that came in before December 28, 2026 were made without --count.
 - FEMA gives some of its tracts no rating for a hazard, like coastal floods away from the coast. Where at least SOME of the people live in rated tracts, the rating
   comes from those, so a risk to a part of town isn't hidden. Otherwise it says that there is none.
+With --keep-high (New Jersey, December 29, 2026) a flood or wildfire rating that is high or very high by land stays as it is where a few people still live under one,
+but too few for the app to name them (under SAID). Without it such a ZIP code area would lose the rating without a word. "ratings_by_people" lists the ones kept.
 Only "nri" and "nri_by_land" in zcta-hazards.json change. Without --write it only prints. Running it again changes nothing. scripts/check-data.mjs asks for it.
 How it checks itself: it first works the ratings out by land from the same files. If fewer than SAME of them are what the file says, it stops: then the file comes from
 other data. Then it counts, for floods and wildfire, the people whose own tract is rated high or very high while the report says nothing of it. If there are more
@@ -83,10 +85,11 @@ def score(d, col):
 words = lambda x: "No Rating" if x == "Not Applicable" else x
 
 
-def change(rows, parts, nri, full=()):
+def change(rows, parts, nri, full=(), keep_high=None):
     """rows: the file's rows with the ratings by land. parts: zcta, tract, people, land. nri: FEMA's table by tract.
     Returns the new {zcta: nri}, how many ratings by land were the same as the file's, how many there were, the changes (with the share now under high or very high),
-    the ZIP areas that stay by land (never one in full), and for PARTS the people in high tracts who aren't told: {hazard: [by land, by people]}."""
+    the ZIP areas that stay by land (never one in full), and for PARTS the people in high tracts who aren't told: {hazard: [by land, by people]}.
+    keep_high: a list that gets [zcta, hazard] for each high rating kept by land, or None to keep none."""
     d = parts.join(nri, on="tract")
     by = dict(tuple(d.groupby("zcta")))
     out, same, all_, moved, stay, quiet = {}, 0, 0, [], set(), {k: [0, 0] for k in PARTS}
@@ -108,6 +111,9 @@ def change(rows, parts, nri, full=()):
                 p = shares(g, f"{c}_RISKR")
                 if k in PARTS and sum(p[ORDER.index(x) + 1 if x in ORDER else 0:]) > 0:
                     new[k]["people"] = p
+                if keep_high is not None and k in PARTS and v.get("rating") in HIGH and unsaid(g, f"{c}_RISKR", new[k]):
+                    keep_high.append([r["zcta"], k])
+                    new[k] = v
                 if new[k]["rating"] != v.get("rating"):
                     moved.append((r["zcta"], round(float(g.people.sum())), k, v.get("rating"), new[k]["rating"], sum(p[3:])))
             if k in PARTS:
@@ -117,7 +123,7 @@ def change(rows, parts, nri, full=()):
     return out, same, all_, moved, stay, quiet
 
 
-def one(folder, st, write, count=False):
+def one(folder, st, write, count=False, keep_high=False):
     import geopandas as gpd
     from by_people import pieces, sources
     from common import ALBERS, ROOT, counties, raw, raw_or_none, zread
@@ -149,10 +155,12 @@ def one(folder, st, write, count=False):
         print(f"  {'Tiny and full, so by their tracts' if count else 'LOOK: these stay by land, and the app will say that hardly anyone lives there'}: " + ", ".join(f"{q} (the survey counts {pop[q]:,}, placed here {n:.1f})" for q, n in full.items()))
     if count and not all(full.values()):
         sys.exit(f"STOP {st}: nothing was written. No one was placed in {', '.join(q for q, n in full.items() if not n)}, though the survey counts people there")
-    new, same, all_, moved, stay, quiet = change(j["rows"], parts, nri, full if count else ())
+    new, same, all_, moved, stay, quiet = change(j["rows"], parts, nri, full if count else (), kept := [] if keep_high else None)
     print(f"{st}: {len(j['rows']):,} ZIP areas, {found:.1%} of their tracts are in FEMA's table. By land, {same:,} of {all_:,} ratings are what the file says. By people, {len(moved):,} change in {len({m[0] for m in moved}):,} ZIP areas. {len(stay):,} stay by land")
     if found < .95 or all_ and same / all_ < SAME:
         sys.exit(f"STOP {st}: nothing was written. This file doesn't come from the same tracts or the same FEMA table")
+    if kept:
+        print("  high ratings kept by land, because too few people live under one for the report to say so: " + ", ".join(f"{q} {k}" for q, k in kept))
     for k in HAZ:
         m = [x for x in moved if x[2] == k]
         if m:
@@ -189,7 +197,7 @@ def one(folder, st, write, count=False):
             r["nri"] = new[r["zcta"]]
         if r["zcta"] in stay:
             r["nri_by_land"] = True
-    j["meta"]["ratings_by_people"] = {"fema_table_pulled": src["date_pulled"][:10]}
+    j["meta"]["ratings_by_people"] = {"fema_table_pulled": src["date_pulled"][:10], **({"high_kept_by_land": kept} if kept else {})}
     if NOTE not in j["meta"].get("notes", ""):
         j["meta"]["notes"] = j["meta"].get("notes", "") + NOTE
     tmp = p.with_name(p.name + ".new")
@@ -200,8 +208,8 @@ def one(folder, st, write, count=False):
 
 def main(argv):
     if argv[:1] == ["--one"]:
-        return one(Path(argv[1]), argv[2], "--write" in argv[3:], "--count" in argv[3:])
-    how = [a for a in ("--write", "--count") if a in argv]
+        return one(Path(argv[1]), argv[2], "--write" in argv[3:], "--count" in argv[3:], "--keep-high" in argv[3:])
+    how = [a for a in ("--write", "--count", "--keep-high") if a in argv]
     argv = [a for a in argv if a not in how]
     if len(argv) < 2:
         sys.exit(__doc__)

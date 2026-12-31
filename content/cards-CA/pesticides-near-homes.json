@@ -1,0 +1,140 @@
+{
+  "id": "pesticides-near-homes",
+  "name": "Farm spraying near homes (pesticides)",
+  "category": "air",
+  "what_it_is": "Pesticides are chemicals that kill bugs, weeds, mold and other pests. Farms spray them, dust them on, or put them into the soil as gases called fumigants. Sometimes they move off the field in wind, dust or vapor. That is called drift.",
+  "where_it_comes_from": "Farms use about 91% of the pesticides reported in California. In 2023 the total was about 176 million pounds, 3% less than in 2022. Half of it was used in five counties: Fresno, Kern, Tulare, San Joaquin and Monterey. That total also counts milder products: about 68 million pounds were sulfur and oils. Drift is more likely with strong wind, still air that traps vapor near the ground, spraying from planes, and fumigant gas that leaks out of the soil. Pesticides also come from homes, yards, parks and golf courses.",
+  "health": [
+    {
+      "statement": "Drift does make some people sick right away. The common signs are sore or watery eyes, headache, dizziness, cough and upset stomach. Most cases are mild and pass.",
+      "certainty": "strong",
+      "who_studied": "Federal and state scientists counted 2,945 people made sick by farm drift in 11 states from 1998 to 2006. Most were in California. About 92% of cases were mild. Farm workers had the highest rate. Fumigants caused 45% of the cases. The real number is likely higher, because many people never report it.",
+      "sources": [
+        "PMID:21642048"
+      ]
+    },
+    {
+      "statement": "Pesticides from fields likely get into homes nearby and stay in the dust.",
+      "certainty": "moderate",
+      "who_studied": "Two studies tested carpet dust in nearly 600 California homes, mostly from the early 2000s. Homes within about 2.5 miles of heavier farm use often had more of the same pesticides. They measured dust, not what got into people, and not anyone's health.",
+      "sources": [
+        "PMID:36493610",
+        "PMID:39326242"
+      ]
+    },
+    {
+      "statement": "Being around some farm insecticides during pregnancy may affect a child's learning. It may also slightly raise the chance of autism. We don't know that the pesticides are the cause.",
+      "certainty": "low",
+      "who_studied": "The CHAMACOS study followed farmworker families in the Salinas Valley. Among 329 children, those whose mothers had the most of one type of insecticide in their urine scored about 7 IQ points lower at age 7 than those whose mothers had the least. The children's own levels didn't show a clear link. A Central Valley study of 2,961 children with autism found 10% to 16% higher odds when certain pesticides were used within about 1.2 miles of home in pregnancy. A smaller California study found higher odds. In a 2026 review of studies on attention problems, the link got weaker in the most careful check.",
+      "sources": [
+        "PMID:21507776",
+        "PMID:28557711",
+        "PMID:30894343",
+        "PMID:24954055",
+        "PMID:43169192"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether farm spraying near home raises the chance of a baby born early, small or with a birth defect.",
+      "certainty": "contested",
+      "who_studied": "Two large studies looked at births in the San Joaquin Valley. One, with over 500,000 births, found 5% to 9% more problems, but only for the 5% of mothers near the very heaviest use. The other compared 27,913 early births with 197,461 on-time births and found no added risk of being born early.",
+      "sources": [
+        "PMID:28851866",
+        "PMID:28926371"
+      ]
+    },
+    {
+      "statement": "Living or working for years near fields treated with the weed killer paraquat may raise the risk of Parkinson's disease, a brain disease that affects movement.",
+      "certainty": "low",
+      "who_studied": "A study of 829 people with Parkinson's and 824 without it in three Central California counties. Those who lived near spraying every year had about twice the odds. It looked at maps and records, not at what each person breathed.",
+      "sources": [
+        "PMID:38309714"
+      ]
+    }
+  ],
+  "most_at_risk": "Farm workers, and families who live or go to school next to fields. Pregnant women, babies and young children. People with asthma or other lung problems. Workers can also carry pesticides home on their clothes and shoes.",
+  "limits": [
+    {
+      "label": "California rule near schools and licensed child care centers: planes, fan-driven sprayers, dusts and fumigants",
+      "value": "1/4",
+      "unit": "mile away, Monday to Friday, 6 a.m. to 6 p.m.",
+      "note": "For most other ground sprayers it is only 25 feet, and small backpack and hand sprayers mostly have no set distance. No fumigant if school or child care will be open in the next 36 hours. The rule doesn't cover nights, weekends or days with no class, and a school can agree in writing to other rules. It covers public schools. From December 31, 2026, it also covers private schools with 6 or more pupils.",
+      "source": "https://law.cornell.edu/regulations/california/3-CCR-6691"
+    },
+    {
+      "label": "California rule for one common fumigant, 1,3-dichloropropene (1,3-D)",
+      "value": "100 to 500",
+      "unit": "feet away from homes and schools",
+      "note": "The distance depends on the method, the amount and the season. It is measured from the wall of the building, not from the yard.",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/02/1-3_dichloropropene_field_fumigation_requirements_2026.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Got sprayed, or feel sick near spraying? Get to clean air right away. Call 911 for passing out, a seizure, trouble breathing, chest discomfort, tiny pupils or being too weak to walk, or if in doubt. Take off the clothes, then wash skin and hair with soap and water. Rinse eyes with gentle, clean running water for 15 minutes. Don't cause vomiting unless told to. Then call Poison Control, 1-800-222-1222.",
+      "cost": "free",
+      "source": "https://www.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure"
+    },
+    {
+      "step": "Did it happen at work? Tell your boss right away. Your boss must make sure you are taken to a doctor at once. Don't drive yourself. You don't have to pay for the care. Ask what was sprayed, and tell the doctor. It is against the law to fire or punish you for this. Benefits: 1-800-736-7401.",
+      "cost": "free",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/09/psis_a9.pdf"
+    },
+    {
+      "step": "Sign up for SprayDays, the state's free warning system, at spraydays.cdpr.ca.gov. Give an address and a cell number or email, no name. You get a message 48 hours before fumigants, or 24 hours before other restricted pesticides, are planned on farms in your square mile or the ones next to it. It works in English, Spanish and 14 other languages. Add your child's school and your work.",
+      "cost": "free",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2026/03/spraydays_first_annual_status_update.pdf"
+    },
+    {
+      "step": "When spraying is planned or you see it: stay away from it, shut windows and doors, and keep children and pets inside. Bring in toys and laundry before it starts. Wipe windowsills and floors often with a damp cloth. Work in the fields? Take your shoes off at the door, and wash work clothes apart from the family's.",
+      "cost": "free",
+      "source": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "step": "Report it as soon as you can: 1-87PestLine, 1-877-378-5463. It reaches your county agricultural commissioner, the office that looks into it. You can ask them to keep your name private. Write down the date, time, place, wind and smell. Take photos from a safe place, and keep your doctor's papers.",
+      "cost": "free",
+      "source": "https://www.cdpr.ca.gov/report-a-pesticide-incident/"
+    },
+    {
+      "step": "Got a medical bill from farm drift, and you were not at work? If the county finds that someone broke the rules, that person or company must pay some costs that insurance or Medi-Cal doesn't. You must have gotten care right away, so don't wait to see a doctor. It can take months.",
+      "cost": "free to ask",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/05/reimbursing_medical_costs_of_persons_injured_in_pesticide_incidents.pdf"
+    },
+    {
+      "step": "Ask your child's school for the yearly pesticide list. Farms within 1/4 mile of a public school or licensed child care center must send it by April 30. From December 31, 2026, the state's school rules also count private schools with 6 or more pupils. Then ask what the school does when spraying is close. The rules don't mention child care in a family's home.",
+      "cost": "free",
+      "source": "https://www.cdpr.ca.gov/wp-content/uploads/2025/11/pesticide_use_near_schools_and_child_day_care_centers.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "1-87PestLine (1-877-378-5463)",
+      "why": "Report drift, a strong pesticide smell, or people made sick. It goes to your county agricultural commissioner.",
+      "url": "https://www.cdpr.ca.gov/report-a-pesticide-incident/"
+    },
+    {
+      "name": "Poison Control (1-800-222-1222)",
+      "why": "Free first aid advice after a spraying.",
+      "url": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "name": "National Pesticide Information Center (1-800-858-7378)",
+      "why": "Questions about one pesticide and health.",
+      "url": "https://spraydays.cdpr.ca.gov/Home/CommunityHealth"
+    },
+    {
+      "name": "Cal/OSHA (833-579-0927)",
+      "why": "If it happened at work. Interpreters are available. Punished for speaking up? Labor Commissioner: 833-526-4636.",
+      "url": "https://dir.ca.gov/DOSH/HeatIllnessInfo.html"
+    },
+    {
+      "name": "SprayDays California",
+      "why": "Warnings before farm spraying, and a map of what is planned in the next few days.",
+      "url": "https://spraydays.cdpr.ca.gov"
+    }
+  ],
+  "honest_limits": "Pounds are not a dose. A big number of pounds in your area doesn't tell you what you breathed, and a mild product can weigh a lot more than a strong one. The pounds for your area count 124 pesticides that the state picked because they are more harmful or get into the air more easily. They are used on farms, averaged over 2022 to 2024. They leave out homes, parks and golf courses. SprayDays has gaps too. It covers only 'restricted' pesticides on farms. It shows what is planned, not what happened, and only the square mile, not the field. Most of the health studies here use maps and records of nearby spraying. They can show a link, not prove a cause, and they can't tell you your own risk. Not every study finds harm: one of 294 children in the Salinas Valley found no link between fumigants near home and asthma signs or weaker lungs.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW whole card, California, written 2026-12-26. State and EPA pages read that day through a tool that summarizes, often from stored copies; studies read in PubMed (abstracts; full text for PMID 21642048). NOBODY HAS CALLED ANY NUMBER. A CLINICIAN SHOULD READ STEP 3. 1) POUNDS: DPR's 2023 annual report, https://www.cdpr.ca.gov/wp-content/uploads/2025/08/2023_pur_annual_report.pdf : 176 million pounds, 91% production agriculture, sulfur 39.8 and oils 28.2 million, five counties 50%, 'not intended to serve as indicators of actual pesticide impacts'; 3% down: https://www.cdpr.ca.gov/2025/09/02/department-of-pesticide-regulation-releases-annual-pesticide-use-report/ . No 2024 report was found; CalEnviroScreen already uses 2024 data. CHECK BEFORE LAUNCH. Area pounds: https://oehha.ca.gov/calenviroscreen/fact-sheet/pesticide-use . 2) SPRAYDAYS: state status report (about 3,700 people signed up by the end of 2025). It says notices cover 'the corresponding one-square-mile section or ... surrounding adjacent sections', which fills the hole in the notes file. A four-day display window. The no-name sign-up was read on the form by the notes' author; the home page says 'anonymously'. HUMAN CHECK: sign up once with a test address. 3) FIRST AID: EPA page (skin, eyes 15 minutes, 911 for unconscious, trouble breathing, convulsions); 'weak or unable to walk' from the SprayDays health page. The state's page is stricter: 'remove yourself from the area immediately and call 911' for any exposure. The card gives 911 for serious signs, as EPA and SprayDays do. OWNER'S CHOICE. 'Day or night' for Poison Control is general knowledge. 4) REPORT: confidentiality and county investigation on the state page. What to write down and photos: ours. 5) MEDICAL BILLS: state handout on the reimbursement law: farm use only, not at work, sudden illness, 'sought immediate medical treatment', costs not covered by other programs, paid by the violator after a final order and appeals, up to 125% of Medi-Cal rates. The handout's only phone is a named lawyer's: left out. 6) SCHOOLS: 3 CCR 6691 read on Cornell's copy (1/4 mile for aircraft, airblast, sprinkler chemigation, dust, fumigants; 25 feet for ground rigs, soil injection, drip; none for bait, most granules, backpack sprayers; exceptions if no classes, or by written agreement). Private schools of six or more pupils: https://www.cdpr.ca.gov/?p=14022 , DPR 25-003, AB 1864, 'effective December 31, 2026'. The card changes meaning on that day: REWORD after launch. 'Family day care homes' are not named in the state's sheet, which says 'licensed child day care centers'. 7) 1,3-D: requirements revised January 1, 2026; 100 to 500 feet, some uses not allowed at all. 8) HEALTH: DRIFT 21642048: eyes 58%, nerve signs such as headache 53%, breathing 48%, stomach 42%; 92.2% low severity; 45% of cases from fumigants; 2,154 of 2,945 cases from California's program, which looks harder for cases than other states. Data are 20 years old and rules have tightened since. DUST 36493610 (598 homes, 6 of 9 insecticides, within 4 km), 39326242 (578 homes, 2001 to 2007, herbicides). LEARNING 21507776 (329 children, 7.0 points, highest against lowest fifth), 28557711 (283 children, 2.2 points per standard deviation of nearby use). AUTISM 30894343 (2,000 meters; 1.10 to 1.16; higher, about 30%, for autism with intellectual disability; a correction was published, BMJ 2019;365:l4032, not read), 24954055 (CHARGE, 970 children, 60% higher with organophosphates). ATTENTION 43169192 (1.72 overall; 1.20, 0.63 to 2.31, in the strict time-order check; prenatal 1.09, 0.50 to 2.37). BIRTH 28851866 (only the top 5%), 28926371 (all any-exposure ratios under 1.0; also 29614386, no added preeclampsia). LUNGS 29482188 (294 children, no harm seen). PARKINSON'S 38309714 (home duration 1.91, 1.30 to 2.83; the authors say 'further indication that paraquat ... increases the risk'; we say 'may' because it rests on maps and one study read here). ALSO READ, LEFT OUT: heart risk factors in women (38872348, 42926211), childhood nerve cancer (41057079, 199 cases), fumigants and IQ (28686950). Many studies cover pesticides whose use has since changed; California's chlorpyrifos phase-out was not read, so not stated. 9) TAKE-HOME pesticides on clothes: 36493610 and 39326242 adjust for jobs, and this is general knowledge; no source of its own. HUMAN CHECK. 10) No statewide distance rule for all farm pesticides near homes was found or read. SECOND READER, Dec 26 (step numbers above may be off): steps reordered: first aid is now first. Serious signs follow the SprayDays health page (weak or unable to walk, chest discomfort, pinpoint pupils, foam at the mouth, trouble breathing, passing out) and EPA (convulsions; no vomiting unless told). That page and the state's report page tell anyone exposed or with symptoms to call 911, so the card adds 'If in doubt, call.' New work step: state leaflet A-9, https://www.cdpr.ca.gov/wp-content/uploads/2025/09/psis_a9.pdf : 'make sure that you are taken to the doctor immediately', 'Do not drive yourself', 'You DO NOT have to pay', 'protected from being fired'. It prints 1-844-522-6734 for Cal/OSHA; the DIR page prints 833-579-0927, which the card uses. Private schools: DPR 25-003 also amends section 6692, the yearly notice; the wording now holds before and after December 31, 2026. All 12 PubMed abstracts read again; numbers fit. See CHECK-CA-CARDS-3.md."
+}

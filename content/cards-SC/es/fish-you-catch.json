@@ -1,0 +1,94 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Carolina del Sur tienen químicos que no se ven, no huelen y no saben a nada. Los principales son el mercurio (un metal que se junta en la carne) y los PCB (químicos viejos de fábricas que se juntan en la grasa). El estado también ha encontrado PFAS ('químicos eternos') en peces.",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Es la razón de casi todos los consejos del estado, sobre todo en los ríos lentos y oscuros de la llanura costera. Los PCB vinieron de fábricas viejas y siguen en el lodo de lagos como el Hartwell. Algunos peces del río Savannah también tienen cesio y estroncio radiactivos, dice el estado.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Carolina del Sur, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. En 2023 Carolina del Sur sugirió comer menos de cuatro tipos de pescado por los PFAS. Dice que no es un aviso formal.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Pescado de un agua con consejo del estado para uno o más peces, si está embarazada, puede quedar embarazada o amamanta, y para niños menores de 14 años",
+      "value": "ninguno",
+      "unit": "",
+      "note": "Consejo del estado: no coma ninguno de esa agua. Es un consejo, no una ley. De otras aguas dulces, una comida a la semana.",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "label": "Pescado de las aguas de la tabla del estado, para los demás",
+      "value": "varía",
+      "unit": "",
+      "note": "Depende del tipo de pez y del agua: ninguno, una comida al mes, una comida a la semana, o sin límite.",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la tabla del pescado del estado y busque su río o lago. De unas 30 aguas dice que nadie coma ciertos peces, casi siempre bowfin (mudfish) y lobina negra (largemouth bass). ¿No la puede abrir? Llame al 1-888-849-7241 y pregunte.",
+      "cost": "gratis",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    },
+    {
+      "step": "¿Está embarazada, puede quedar embarazada, amamanta o da de comer a un niño menor de 14 años? El estado dice que no coma pescado de un agua que tiene consejo para uno o más peces. Del mar, nada de king mackerel, tiburón, pez espada, tilefish ni cobia.",
+      "cost": "gratis",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "step": "¿El lago Hartwell? Por los PCB, el estado dice que nadie coma ningún pescado de Twelve Mile Creek ni del brazo Seneca River. Del resto del lago, nadie debe comer lobina híbrida ni lobina rayada (striped bass).",
+      "cost": "gratis",
+      "source": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea estatal sobre el pescado (1-888-849-7241)",
+      "why": "Pregunte por el pescado de su lago o río.",
+      "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories"
+    }
+  ],
+  "honest_limits": "La tabla del estado dice que nadie coma algunos o todos los tipos de pescado de una lista de ríos y lagos. Este informe nombra esas aguas para los códigos postales cercanos. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020, así que el estado puede haber cambiado sus consejos. La leímos el 30 de diciembre de 2026 y nosotros determinamos los códigos postales, así que se nos puede pasar un lugar. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que los hayan analizado. Esta tarjeta es sobre peces que usted pesca, no de la tienda. Aquí no revisamos si se puede nadar.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State table read whole, by eye. The file's own data says it was made in April 2020; no date is printed. 29 river stretches and lakes with a do-not-eat row, plus the sea."
+}

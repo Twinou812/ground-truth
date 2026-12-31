@@ -1,0 +1,121 @@
+{
+  "id": "legionnaires",
+  "name": "Enfermedad del legionario (una bacteria en la neblina de agua)",
+  "category": "water",
+  "what_it_is": "La enfermedad del legionario (Legionnaires' disease) es un tipo grave de neumonía. La causa Legionella, una bacteria que crece en agua tibia. Las personas se enferman cuando respiran gotitas de agua que la llevan.",
+  "where_it_comes_from": "La Legionella crece en agua tibia que no se mueve: jacuzzis, tanques de agua caliente, fuentes, los tubos de edificios grandes y las torres de enfriamiento. Una torre de enfriamiento es una máquina que enfría un edificio grande y echa neblina al aire. El estado contó 212 casos en Massachusetts en 2025, y otros 212 en 2026 hasta el 1 de diciembre. El estado dice que estas cuentas todavía pueden cambiar.",
+  "health": [
+    {
+      "statement": "Respirar una neblina de agua que lleva bacterias Legionella sí causa la enfermedad del legionario, una infección grave de los pulmones. Muere cerca de 1 de cada 10 personas que se enferman. Los antibióticos funcionan, y atenderse pronto ayuda.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, y el departamento de salud de la ciudad de Nueva York, que lleva la cuenta de cada caso.",
+      "sources": [
+        "https://www.cdc.gov/legionella/about/index.html",
+        "https://www.nyc.gov/health/legionnaires"
+      ]
+    },
+    {
+      "statement": "Una sola torre de enfriamiento sucia sí enferma a veces a muchas personas, hasta a personas que solo viven o pasan cerca.",
+      "certainty": "strong",
+      "who_studied": "Científicos de la ciudad y del estado compararon los genes de la bacteria en los pacientes y en las torres. En el sur del Bronx en 2015 se enfermaron 138 personas y murieron 16, y una torre fue la causa. En Central Harlem en 2025 se enfermaron 118 y murieron 7, y la bacteria coincidió con dos torres de una misma cuadra.",
+      "sources": [
+        "PMID:28141970",
+        "PMID:42334300"
+      ]
+    },
+    {
+      "statement": "Las personas de 50 años o más, las que fuman o vapean, y las que tienen una enfermedad de largo plazo o las defensas bajas sí se enferman mucho más. La mayoría de las personas sanas que la respiran no se enferman.",
+      "certainty": "strong",
+      "who_studied": "La ciudad revisó todos los casos que encontró de 2019 a 2022. Más de 9 de cada 10 personas tenían al menos una enfermedad de largo plazo. La diabetes fue la más común, con 31%. Más de la mitad había fumado. Los CDC nombran a los mismos grupos.",
+      "sources": [
+        "https://www.nyc.gov/assets/doh/downloads/pdf/cd/legionnaires-surveillance-report.pdf",
+        "https://www.cdc.gov/legionella/about/index.html",
+        "https://www.nyc.gov/health/legionnaires"
+      ]
+    },
+    {
+      "statement": "Vivir en un vecindario más pobre puede aumentar la posibilidad de tenerla. Los estudios no pueden decir por qué.",
+      "certainty": "low",
+      "who_studied": "Científicos de la ciudad revisaron 1,449 casos en la ciudad de Nueva York de 2002 a 2011. La tasa fue más alta en las zonas con más pobreza. También aparecieron más de lo esperado las personas que limpian, manejan, reparan, construyen o trabajan en seguridad. Dijeron que hacen falta más estudios.",
+      "sources": [
+        "PMID:25513657"
+      ]
+    },
+    {
+      "statement": "La bacteria se encuentra seguido en las regaderas de las casas. No sabemos cuántas personas se enferman por su propia regadera.",
+      "certainty": "unknown",
+      "who_studied": "Un estudio de 2019 analizó 68 regaderas de casas en Adelaide, Australia. Cerca de 6 de cada 10 tenían el tipo de Legionella que más enferma a las personas. Las regaderas que se usaban cada semana tenían menos bacterias de la familia Legionella en general. No vio quién se enfermó. No encontramos un estudio así para Massachusetts.",
+      "sources": [
+        "PMID:30813532"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas de 50 años o más, las que fuman, fumaban o vapean, las que tienen diabetes o una enfermedad de largo plazo del corazón, los pulmones, los riñones o el hígado, y las que tienen las defensas bajas por una enfermedad o una medicina. Para los pacientes de hospitales y hogares de ancianos es más peligrosa.",
+  "limits": [
+    {
+      "label": "Regla de Massachusetts para torres de enfriamiento",
+      "value": "no encontramos",
+      "unit": "",
+      "note": "No leímos todas las leyes del estado. Los hospitales y hogares de ancianos tienen obligaciones federales propias.",
+      "source": "https://www.mass.gov/info-details/legionellosis-legionnaires-disease"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Fiebre, escalofríos, tos, dolor de músculos o falta de aire? Si tiene 50 años o más, fuma o tiene una enfermedad de largo plazo, vea a un médico el mismo día. Diga: \"Me preocupa la enfermedad del legionario (Legionnaires' disease)\". Llame al 911 si le cuesta respirar o si alguien está confundido.",
+      "cost": "llamar es gratis; pregunte por la consulta",
+      "source": "https://www.cdc.gov/legionella/about/index.html"
+    },
+    {
+      "step": "Sepa qué no es un problema, en cualquier parte del estado. No se la contagia otra persona, ni da por tomar o cocinar con agua de la llave, ni por el aire acondicionado de su casa. Así que no lo apague en un día de calor por esto. El peligro es la neblina de agua que se respira.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/legionella/causes/index.html"
+    },
+    {
+      "step": "¿Estuvo fuera una semana o más, o hay una regadera o llave que nadie usa? Antes de usarla, abra toda el agua fría por 2 minutos. Luego deje correr la caliente hasta que se sienta tibia. Limpie las regaderas y los filtros de las llaves cuando vea sarro. Esto sirve en cualquier casa del estado.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    },
+    {
+      "step": "¿Usa un CPAP, un humidificador o un lavado de nariz? No le ponga agua directo de la llave. Use agua destilada, o agua que hirvió y dejó enfriar. Para un CPAP, la mayoría de los fabricantes dice destilada. Vacíe el humidificador todos los días y déjelo secar. Limpie la mascarilla, el tubo y el tanque como dice el fabricante. Si su médico le dijo agua estéril, use esa.",
+      "cost": "gratis si la hierve; el agua destilada cuesta un poco",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    },
+    {
+      "step": "¿Vive en un edificio grande, o va a entrar a un hospital u hogar de ancianos? Pregunte al dueño o al personal si hay un plan de agua contra la Legionella, y cuándo analizaron el agua. Si fuma, tiene 50 años o más, o tiene las defensas bajas, pregunte a su médico si debe evitar los jacuzzis.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/control-legionella/php/wmp/index.html"
+    },
+    {
+      "step": "¿Tiene su propio calentador de agua, en cualquier parte del estado? Los CDC dicen que de 130 a 140°F se mata la bacteria. Pero el agua tan caliente puede quemar la piel muy rápido. Si hay niños o personas mayores en casa, primero pida a un plomero que ponga válvulas mezcladoras. Vacíe el tanque como dice el fabricante. Inquilinos: pregunten al dueño. No lo cambien ustedes mismos.",
+      "cost": "subirlo es gratis; las válvulas cuestan más",
+      "source": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Dificultad para respirar, o alguien está confundido.",
+      "url": "https://www.cdc.gov/legionella/about/index.html"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Pregunte por una prueba de la enfermedad del legionario si tiene estas señales.",
+      "url": "https://www.mass.gov/info-details/legionellosis-legionnaires-disease"
+    },
+    {
+      "name": "La junta de salud de su pueblo o ciudad (Board of Health)",
+      "why": "Preguntas sobre un riesgo para la salud donde vive.",
+      "url": "https://www.mass.gov/info-details/protect-your-family-a-guide-to-water-quality-testing-for-private-wells"
+    },
+    {
+      "name": "CDC-INFO, información de los CDC (1-800-232-4636)",
+      "why": "Preguntas generales sobre la enfermedad, en inglés o español.",
+      "url": "https://www.cdc.gov/legionella/about/index.html"
+    }
+  ],
+  "honest_limits": "Este informe no puede decirle si la bacteria está en los tubos de su edificio o en una torre cercana. Una torre que pasó una prueba el mes pasado puede tener la bacteria hoy. La cuenta de casos es de todo Massachusetts, no de su pueblo, y no dice dónde se enfermó la gente. No encontramos una regla de Massachusetts que obligue a los dueños a registrar o analizar las torres de enfriamiento, pero no leímos todas las leyes del estado, así que puede haber una.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Massachusetts card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Case counts, preliminary, as of December 1, 2026: https://www.mass.gov/info-details/foodborne-and-waterborne-illness-data"
+}

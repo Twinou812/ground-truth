@@ -1,0 +1,100 @@
+{
+  "id": "fish-you-catch",
+  "name": "Pescado que usted pesca (mercurio, arsénico, PCB, dioxinas y PFOS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Colorado tienen químicos que no se ven, no huelen y no tienen sabor. El más común es el mercurio, un metal que se acumula en la carne. En tres lagos el estado también tiene consejos por el PFOS, uno de los PFAS, o químicos eternos.",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y algo viene de la roca y de minas viejas. Seres muy pequeños en el agua lo cambian al tipo que se acumula en los peces. Los peces grandes y viejos que comen otros peces tienen más, como el walleye, el lucio (northern pike) y la lobina de boca chica (smallmouth bass). El estado tiene una tabla general para todas las aguas. También tiene consejos especiales para 41 lagos y ríos. El PFOS, uno de los PFAS (químicos eternos), es la razón del consejo en Barr Lake, Chatfield Reservoir y Runyon Lake.",
+  "health": [
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Es probable que los PFAS bajen la cantidad de anticuerpos que el cuerpo produce después de algunas vacunas. Los anticuerpos ayudan a combatir los gérmenes. La baja que se ve en los estudios es pequeña.",
+      "certainty": "moderate",
+      "who_studied": "Las Academias Nacionales (2022) calificaron esta relación como \"suficiente\" en adultos y niños. Una revisión de 2023 de 14 informes, con unas 4,830 personas y dirigida por científicos de una empresa de consultoría, la encontró con más claridad en las vacunas contra la difteria, la rubéola y el tétanos. Una revisión de 2024 de 17 estudios encontró solo una baja pequeña y dijo que esa evidencia va de moderada a ninguna.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños de 6 años o menos, y las mujeres embarazadas o que podrían embarazarse. La tabla del estado tiene límites más estrictos para ellos. También las personas que pescan para dar de comer a su familia, porque comen los mismos peces más seguido.",
+  "limits": [
+    {
+      "label": "Lucio (northern pike), lobina de boca chica (smallmouth bass) y walleye: la mayoría de los adultos",
+      "value": 1,
+      "unit": "comida a la semana",
+      "note": "De la tabla general del estado, para lagos y ríos sin consejo propio. Es un consejo, no una ley.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "label": "Los mismos tres peces: embarazadas o que podrían estarlo",
+      "value": 2,
+      "unit": "comidas al mes",
+      "note": "De la tabla general del estado, para lagos y ríos sin consejo propio. Es un consejo, no una ley.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "label": "Los mismos tres peces: niños de 6 años o menos",
+      "value": 6,
+      "unit": "comidas al año",
+      "note": "De la tabla general del estado, para lagos y ríos sin consejo propio. Es un consejo, no una ley.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pesque, busque su lago o río en el mapa estatal del pescado. Los 41 con consejo especial pueden ser más estrictos que la tabla general, y algunos pueden decir que no se coma un pescado. ¿No puede abrirlo? Llame a la línea de salud del estado: 303-692-2606.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "¿Pesca en Barr Lake, Chatfield Reservoir o Runyon Lake? Algunos peces de ahí tienen PFOS. Lea el consejo de ese lago antes de comer alguno. Cocinarlo no quita el PFOS.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "¿Está embarazada, podría embarazarse, o da de comer a un niño de 6 años o menos? Use los límites más estrictos. En la tabla general, para el lucio (northern pike), la lobina de boca chica (smallmouth bass) y el walleye, son dos comidas al mes en el embarazo y seis comidas al año para un niño pequeño.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "¿Su lago o río no tiene consejo especial? La tabla general dice no más de una comida a la semana de lucio, lobina de boca chica o walleye para los demás adultos. Sin consejo especial, puede ser que nadie haya analizado los peces de ahí.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "Guarde los peces más chicos para comer, y suelte los grandes. Los peces grandes y viejos tienen más mercurio. Está en la carne, así que ninguna forma de limpiar o cocinar lo quita.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de salud del estado, ToxCall (303-692-2606)",
+      "why": "Pregunte por los peces de su lago o río, y qué significan los límites para su salud.",
+      "url": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "honest_limits": "Leímos solo la tabla general del estado, el 30 de diciembre de 2026. No hemos leído las hojas del estado para los 41 lagos y ríos con su propio consejo. Algunas pueden decir 'no comer'. Si este informe no dice nada de su lago o río, eso no significa que sus peces sean seguros ni que se hayan analizado. El mapa del estado es el que hay que seguir. Esta tarjeta es sobre el pescado que usted pesca, no el de una tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

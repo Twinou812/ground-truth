@@ -1,3 +1,4 @@
+require("./strict.cjs"); // a line with a false in it fails the test
 // Optional page check: a page that was open before an update says so, and so does a report from the copy saved on the device.
 // Run like tests/smoke.cjs, with out/ on 8765.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");

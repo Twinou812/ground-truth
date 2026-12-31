@@ -1,0 +1,96 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (mercury, lead and arsenic)",
+  "category": "water",
+  "what_it_is": "Some fish in Idaho waters hold chemicals you can't see, smell or taste. The main one is mercury, a metal that builds up in the meat. In the Coeur d'Alene Basin, old mining also left lead, arsenic and cadmium, and some of it gets into fish.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and some comes from rock and old mines. Small living things in the water change it into the kind that builds up in fish. The state says bass across Idaho often have more of it. It also gives meal limits for certain fish from about 20 lakes, reservoirs and rivers. Lead sits in the mud of the Coeur d'Alene River and Lake Coeur d'Alene. Bullhead live on the bottom, so the state's limits are stricter for bullhead eaten whole than for fillets.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Lead harms a child's growing brain, and there is no known safe level.",
+      "certainty": "strong",
+      "who_studied": "The state's health department and CDC. It isn't about fish: fish is one way among several to take in lead, along with paint, dirt and water.",
+      "sources": [
+        "https://healthandwelfare.idaho.gov/lead-poisoning",
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children under 15 (the age the state uses), and anyone who is pregnant, nursing or planning a baby. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Bass, if you are pregnant, nursing or planning a baby, and for children under 15",
+      "value": "2",
+      "unit": "meals a month at most",
+      "note": "It is advice, not a law. A meal is 8 ounces of raw fish for an adult and 2 1/4 ounces for a child.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "label": "Bass, for everyone else",
+      "value": "8",
+      "unit": "meals a month at most",
+      "note": "Some waters have a lower limit, so check the state's map.",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish page and look for your lake or river on its map. Can't open it? Call 800-445-8647 and ask.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "Pregnant, nursing, planning a baby, or feeding a child under 15? The state says 2 meals of bass a month at most, from any Idaho water. From Salmon Falls Creek Reservoir, it says eat no walleye and no bass.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "Everyone else: the state says 8 meals of bass a month at most. For some waters it is less, like 4 bass meals a month from the north part of Lake Coeur d'Alene, and 2 from the middle.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/news/fish-advisory-coeur-dalene-basin-revised-after-high-levels-mercury-found-some-species"
+    },
+    {
+      "step": "Fishing Lake Coeur d'Alene, the Coeur d'Alene River or its chain of lakes? Eat fillets, not whole fish. The state says young children should eat no whole bullhead from the middle of the lake. Throw out the skin, fat and insides, and pick smaller, younger fish.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/news/fish-advisory-coeur-dalene-basin-revised-after-high-levels-mercury-found-some-species"
+    },
+    {
+      "step": "Lead in your child's blood, or in your yard's dirt? The state's sheet says to eat even less whole bullhead than its limits. Ask 208-783-0707 about a free blood test if you live in the Coeur d'Alene Basin.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environmental health office (800-445-8647)",
+      "why": "Ask about fish from your lake or river, and about your health.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/fish-advisories"
+    },
+    {
+      "name": "Panhandle Health District, Kellogg (208-783-0707)",
+      "why": "Silver Valley and Coeur d'Alene Basin: free home visits, soil tests, clean soil, blood lead tests and digging permits.",
+      "url": "https://cdabasin.idaho.gov"
+    }
+  ],
+  "honest_limits": "The limits come from the state's page, read on December 29, 2026, and its sheets from 2020 and 2021, so ask if there are newer ones. No Idaho water has a 'do not eat' for everyone that we found. This report names some waters for the counties they are in. We matched those ourselves, so a match can miss a place. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Limits: DHW's fish page (updated Nov 2, 2026), its August 2021 pictures (all 18 read), and the June 18, 2020 Coeur d'Alene Basin advisory. The two Coeur d'Alene sources use different child ages (under 15 and under 6). ASK DHW which is current."
+}

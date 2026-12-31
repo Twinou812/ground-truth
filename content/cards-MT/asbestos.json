@@ -1,0 +1,115 @@
+{
+  "id": "asbestos",
+  "name": "Asbestos (Libby and old buildings)",
+  "category": "industry",
+  "what_it_is": "Asbestos is a mineral made of tiny fibers. You can't see them in the air. It does harm when it is broken or stirred up and people breathe it in. Around Libby, it came mixed with vermiculite, a shiny, flaky mineral used in attics, gardens and fill dirt.",
+  "where_it_comes_from": "A mine near Libby dug vermiculite until 1990. EPA says it was the source of more than 70 percent of all the vermiculite sold in the United States from 1919 to 1990. Homes all over the country may have some in the attic. Around Libby and Troy, it also got into yards, gardens and buildings. EPA and the state cleaned many properties, and some was left in place where it isn't being disturbed. In December 2025, big floods hit the area, and the state warned that they may have moved mine material. Asbestos was also used in old pipe wrap, floor tiles, siding and other building products everywhere.",
+  "health": [
+    {
+      "statement": "Breathing in asbestos fibers does cause lung cancer, scarring of the lungs (asbestosis), and mesothelioma, a rare cancer around the lungs or belly.",
+      "certainty": "strong",
+      "who_studied": "EPA, and the Lincoln County Asbestos Resource Program. EPA says there is no known safe level of asbestos exposure.",
+      "sources": [
+        "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+        "https://lcarp.org/asbestos-health-risks/"
+      ]
+    },
+    {
+      "statement": "Around Libby, more people than expected died of asbestosis and other lung disease from 1979 to 2011, men and women.",
+      "certainty": "strong",
+      "who_studied": "ATSDR, a federal health agency, looked at death records. It found 694 deaths with a cause tied to asbestos. The rise was still there after it left out former mine workers. It couldn't rule out that some people lived with a worker.",
+      "sources": [
+        "https://doi.org/10.1038/jes.2016.18"
+      ]
+    },
+    {
+      "statement": "Smoking and asbestos together raise the chance of lung cancer more than asbestos alone.",
+      "certainty": "strong",
+      "who_studied": "EPA and the Lincoln County Asbestos Resource Program both say so.",
+      "sources": [
+        "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation",
+        "https://lcarp.org/asbestos-faq/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who worked at the Libby mine or its plants, and their families, because dust came home on clothes. People who lived in or near Libby when the mine ran. Anyone who digs, remodels or tears down there today without checking first. People who smoke: smoking and asbestos together raise the risk of lung cancer more.",
+  "limits": [
+    {
+      "label": "Asbestos in the air you breathe",
+      "value": "None known",
+      "unit": "safe level",
+      "note": "EPA says there is no known safe level, so the goal is not to stir it up.",
+      "source": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation"
+    },
+    {
+      "label": "EPA limit for asbestos in public drinking water",
+      "value": "7",
+      "unit": "million long fibers per liter",
+      "note": "It counts fibers longer than 10 micrometers. It doesn't bind a home well.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "In Libby or Troy, call the county's asbestos hotline before any project: 406-291-5335. That means before you dig, grade, landscape, remodel, repair or tear down. The staff can look up your property and visit. A county rule covers this work, and it covers selling or dividing land too.",
+      "cost": "free",
+      "source": "https://lcarp.org/arp-hotline/"
+    },
+    {
+      "step": "Found shiny, flaky vermiculite in the dirt, an attic or a wall there? Stop. Don't touch it, sweep it or move it. Keep children and pets away, and call 406-291-5335.",
+      "cost": "free",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "Did the December 2025 flood leave mud or rock in your yard near Libby? Call 406-291-5335 before you clean it up. The state says that if it finds contaminated material in a private yard, it will pay to take it out and put in clean fill.",
+      "cost": "free",
+      "source": "https://deq.mt.gov/News/pressrelease-folder/news-article-deq-completes-libby-creek-stabilization"
+    },
+    {
+      "step": "Vermiculite insulation in an attic anywhere? Treat it as if it has asbestos, EPA says. Leave it alone. Don't store boxes up there or let children play there. Never take it out yourself: hire a trained asbestos contractor.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation"
+    },
+    {
+      "step": "Around Libby, keep dust down. Wet dirt before you dig, take your shoes off at the door, and clean with a wet rag or mop. Use a vacuum with a HEPA filter, not a broom.",
+      "cost": "free",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "Lived, worked or played in Lincoln County for 6 months or more before 2003? Libby's CARD clinic advised a lung screening for people like you. Ask your doctor, and tell them about the asbestos, even if you feel fine.",
+      "cost": "free to ask",
+      "source": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "step": "Smoke? Quitting is the best thing you can do for your lungs, above all if you breathed asbestos. For free help, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/index.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Lincoln County Asbestos Resource Program hotline (406-291-5335)",
+      "why": "Libby and Troy: call before you dig, remodel or tear down, or if you find vermiculite.",
+      "url": "https://lcarp.org/arp-hotline/"
+    },
+    {
+      "name": "Lincoln County Health Department (406-283-2442)",
+      "why": "General questions about asbestos, and about the county's rule.",
+      "url": "https://lcarp.org/asbestos-faq/"
+    },
+    {
+      "name": "State environment department, DEQ (406-444-2544)",
+      "why": "Ask about flood mud, and about the state's work in Libby.",
+      "url": "https://deq.mt.gov/News/pressrelease-folder/news-article-deq-completes-libby-creek-stabilization"
+    },
+    {
+      "name": "EPA's office for Montana (1-800-227-8917)",
+      "why": "Ask for the person who works on the Libby Asbestos site.",
+      "url": "https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0801744"
+    }
+  ],
+  "honest_limits": "Nobody can tell you by your ZIP code if there is asbestos in your yard, attic or walls. This report doesn't show which properties were cleaned or still have some. The county's program can look up yours. Being near asbestos doesn't mean you will get sick. It depends on how much you breathed, how often and for how long, and illness can take 10 to 30 years or more to show. This card is not medical advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. ARP pages read Dec 29, 2026: hotline, FAQ, property rule, flood page. The FAQ page shows two office numbers. 406-283-2442 is the right one: called December 31, 2026, the county health department answered. Don't use the other one, lower on that page: it isn't an office. CARD screening advice: check that the clinic still runs it. Study: PubMed, doi 10.1038/jes.2016.18."
+}

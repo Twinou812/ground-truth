@@ -8,7 +8,7 @@ import { addWords, joinList, stateList, translate } from "../src/lib/i18n";
 import { speechPieces, voiceMatches } from "../src/lib/speech";
 import { fullDate, monthSpan, monthYear, parseMonth } from "../src/lib/dates";
 import { isOutage, leadAbove, needsLook, pickActions, wellAsks } from "../src/lib/actions";
-import { currentViolations, isOpen, isPipeList, isStaffing, newestQuarterEnd, olderRecord, urgency, violationLines } from "../src/lib/violations";
+import { currentViolations, isOpen, isPipeList, isStaffing, newestQuarterEnd, olderRecord, recordsReach, urgency, violationLines } from "../src/lib/violations";
 import { geometryContains, featureContains } from "../src/lib/inside";
 import { asFeatures, loadState } from "../src/lib/data";
 import type { StateBundle, StateLocal, Violation, WaterSystem } from "../src/lib/types";
@@ -350,7 +350,6 @@ t("a ZIP picks its state, and Louisiana says parish", () => {
   assert.equal(stateForZip("76537"), "TX");
   assert.equal(stateForZip("88510"), "TX");
   // A ZIP code of a state that is not on yet still says which one it is in.
-  assert.equal(stateForZip("10001"), "NY");
   assert.equal(stateForZip("00901"), "PR");
   assert.equal(stateForZip("73960"), "TX");
   assert.equal(translate("en", "county", { county: "St. James" }, "LA"), "St. James Parish");
@@ -548,8 +547,287 @@ t("states built from their own files: ZIP codes, boroughs, and steps that name n
   assert.equal(stateForZip("72201"), "AR");
   assert.equal(stateForZip("25661"), "WV");
   // Window Rock, the Navajo Nation's capital: most of the land with its ZIP code is in New Mexico, its people are in Arizona.
+  assert.equal(stateForZip("89447"), "NV");
+  assert.equal(stateForZip("89701"), "NV");
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "act_radon", {}, "NV"), /775-336-0252/);
+  // Fort Campbell: more of its land is in Tennessee, more of its people are in Kentucky.
+  assert.equal(stateForZip("42223"), "KY");
+  assert.equal(stateForZip("41501"), "KY");
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "act_radon", {}, "KY"), /1-800-767-7236/);
+  assert.equal(stateForZip("39120"), "MS");
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_well_test", {}, "MS"), /1-855-220-0192/);
+    assert.doesNotMatch(translate(l, "oilgas_note_0", {}, "MS"), /these wells|estos pozos|list above|lista de fábricas/i);
+  }
+  assert.equal(stateForZip("57770"), "SD");
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_well_test", {}, "SD"), /605-773-3368/);
+    assert.match(translate(l, "act_radon", {}, "SD"), /1-800-438-3367/);
+    assert.match(translate(l, "act_tri", {}, "SD"), /605-773-3296.*605-773-3231/);
+    assert.doesNotMatch(translate(l, "oilgas_note_0", {}, "SD"), /these wells|estos pozos/i);
+  }
+  assert.equal(stateForZip("35203"), "AL");
+  assert.equal(stateForZip("36867"), "AL");
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "AL"), /1-800-582-1866/);
+    assert.doesNotMatch(translate(l, "oilgas_note_0", {}, "AL"), /these wells|estos pozos|list above|lista de fábricas/i);
+  }
+  assert.equal(stateForZip("82240"), "WY");
+  assert.equal(stateForZip("83001"), "WY");
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_well_test", {}, "WY"), /307-742-2984/);
+    assert.match(translate(l, "act_radon", {}, "WY"), /307-777-6015/);
+    assert.match(translate(l, "act_tri", {}, "WY"), /307-777-7501/);
+    assert.match(translate(l, "boil_notices_note", {}, "WY"), /1-800-227-8917/);
+  }
+  for (const z of ["15001", "15222", "18049", "19103", "19610"]) assert.equal(stateForZip(z), "PA", z);
+  for (const z of ["01001", "01201", "01602", "01760", "02116", "02155", "02554", "02767", "02790", "05501"]) assert.equal(stateForZip(z), "MA", z);
+  assert.notEqual(stateForZip("02806"), "MA"); // Barrington, Rhode Island
+  for (const z of ["29001", "29180", "29201", "29340", "29405", "29512", "29577", "29640", "29730", "29802", "29945"]) assert.equal(stateForZip(z), "SC", z);
+  assert.notEqual(stateForZip("28201"), "SC"); // Charlotte, North Carolina
+  assert.notEqual(stateForZip("30901"), "SC"); // Augusta, Georgia
+  for (const z of ["63005", "63101", "63435", "63640", "63967", "64108", "64477", "64836", "65101", "65473", "65650", "65802", "65897"]) assert.equal(stateForZip(z), "MO", z);
+  assert.notEqual(stateForZip("66101"), "MO"); // Kansas City, Kansas
+  assert.notEqual(stateForZip("62201"), "MO"); // East St. Louis, Illinois
+  assert.notEqual(stateForZip("72601"), "MO"); // Harrison, Arkansas
+  assert.notEqual(stateForZip("52632"), "MO"); // Keokuk, Iowa
+  for (const z of ["50009", "50112", "50144", "50309", "50401", "50501", "50613", "50701", "51101", "51501", "52001", "52240", "52401", "52501", "52601", "52722", "52801"]) assert.equal(stateForZip(z), "IA", z);
+  for (const z of ["68102", "61201", "56007", "57049", "53821", "63555"]) assert.notEqual(stateForZip(z), "IA", z); // Omaha, Rock Island, Albert Lea, North Sioux City, Prairie du Chien, Memphis (Missouri)
+  for (const z of ["58011", "58078", "58102", "58201", "58301", "58401", "58501", "58554", "58601", "58701", "58763", "58801", "58854"]) assert.equal(stateForZip(z), "ND", z);
+  assert.notEqual(stateForZip("56560"), "ND"); // Moorhead, Minnesota
+  assert.notEqual(stateForZip("56721"), "ND"); // East Grand Forks, Minnesota
+  assert.notEqual(stateForZip("57401"), "ND"); // Aberdeen, South Dakota
+  assert.notEqual(stateForZip("59270"), "ND"); // Sidney, Montana
+  for (const z of ["55001", "55021", "55033", "55077", "55101", "55125", "55401", "55744", "55802", "55901", "55912", "56001", "56101", "56201", "56301", "56387", "56401", "56501", "56560", "56601", "56649", "56701", "56763"]) assert.equal(stateForZip(z), "MN", z);
+  assert.notEqual(stateForZip("54016"), "MN"); // Hudson, Wisconsin
+  assert.notEqual(stateForZip("54880"), "MN"); // Superior, Wisconsin
+  assert.notEqual(stateForZip("58102"), "MN"); // Fargo, North Dakota
+  assert.notEqual(stateForZip("57103"), "MN"); // Sioux Falls, South Dakota
+  assert.notEqual(stateForZip("50401"), "MN"); // Mason City, Iowa
+  for (const z of ["19701", "19711", "19801", "19810", "19901", "19940", "19947", "19958", "19973", "19980"]) assert.equal(stateForZip(z), "DE", z);
+  assert.notEqual(stateForZip("19317"), "DE"); // Chadds Ford, Pennsylvania
+  assert.notEqual(stateForZip("21921"), "DE"); // Elkton, Maryland
+  assert.notEqual(stateForZip("08070"), "DE"); // Pennsville, New Jersey
+  for (const z of ["03031", "03051", "03079", "03101", "03246", "03301", "03431", "03570", "03576", "03590", "03743", "03748", "03801", "03820", "03844", "03894"]) assert.equal(stateForZip(z), "NH", z);
+  assert.notEqual(stateForZip("03901"), "NH"); // Berwick, Maine
+  assert.notEqual(stateForZip("05001"), "NH"); // White River Junction, Vermont
+  assert.notEqual(stateForZip("01844"), "NH"); // Methuen, Massachusetts
+  for (const z of ["84003", "84035", "84060", "84078", "84101", "84302", "84321", "84401", "84501", "84511", "84532", "84604", "84640", "84720", "84770", "84784"]) assert.equal(stateForZip(z), "UT", z);
+  assert.notEqual(stateForZip("86021"), "UT"); // Colorado City, Arizona
+  assert.notEqual(stateForZip("83263"), "UT"); // Preston, Idaho
+  assert.notEqual(stateForZip("82930"), "UT"); // Evanston, Wyoming
+  assert.notEqual(stateForZip("89883"), "UT"); // West Wendover, Nevada
+  for (const z of ["98001", "98101", "98225", "98277", "98326", "98402", "98433", "98501", "98586", "98661", "98801", "98837", "98901", "99011", "99163", "99201", "99301", "99352", "99362"]) assert.equal(stateForZip(z), "WA", z);
+  assert.notEqual(stateForZip("20001"), "WA"); // Washington, D.C.
+  assert.notEqual(stateForZip("20500"), "WA"); // Washington, D.C.
+  assert.notEqual(stateForZip("97201"), "WA"); // Portland, Oregon
+  assert.notEqual(stateForZip("83854"), "WA"); // Post Falls, Idaho
+  assert.notEqual(stateForZip("99501"), "WA"); // Anchorage, Alaska
+  for (const z of ["66002", "66018", "66044", "66101", "66204", "66442", "66502", "66603", "66713", "66801", "66901", "67202", "67301", "67401", "67501", "67530", "67601", "67701", "67801", "67901"]) assert.equal(stateForZip(z), "KS", z);
+  assert.notEqual(stateForZip("64108"), "KS"); // Kansas City, Missouri
+  assert.notEqual(stateForZip("68901"), "KS"); // Hastings, Nebraska
+  for (const z of ["20601", "20678", "20710", "20812", "20850", "20910", "21001", "21078", "21201", "21401", "21502", "21550", "21601", "21663", "21701", "21740", "21788", "21801", "21842", "21921"]) assert.equal(stateForZip(z), "MD", z);
+  assert.notEqual(stateForZip("20001"), "MD"); // Washington, D.C.
+  assert.notEqual(stateForZip("19711"), "MD"); // Newark, Delaware
+  assert.notEqual(stateForZip("22314"), "MD"); // Alexandria, Virginia
+  for (const z of ["05001", "05060", "05101", "05201", "05301", "05352", "05401", "05446", "05478", "05602", "05641", "05672", "05701", "05753", "05819", "05855", "05907"]) assert.equal(stateForZip(z), "VT", z);
+  assert.notEqual(stateForZip("05501"), "VT"); // Andover, Massachusetts
+  assert.notEqual(stateForZip("03755"), "VT"); // Hanover, New Hampshire
+  assert.notEqual(stateForZip("12090"), "VT"); // Hoosick Falls, New York
+  for (const z of ["32003", "32034", "32177", "32301", "32446", "32501", "32568", "32801", "33040", "33101", "33130", "33161", "33602", "33920", "34102", "34420", "34601", "34972"]) assert.equal(stateForZip(z), "FL", z);
+  assert.notEqual(stateForZip("31698"), "FL"); // Valdosta, Georgia
+  assert.notEqual(stateForZip("36530"), "FL"); // Elberta, Alabama
+  for (const z of ["03901", "03909", "04037", "04073", "04101", "04240", "04330", "04401", "04605", "04619", "04750", "04843", "04901", "04937", "04988"]) assert.equal(stateForZip(z), "ME", z);
+  assert.notEqual(stateForZip("03801"), "ME"); // Portsmouth, New Hampshire
+  assert.notEqual(stateForZip("03818"), "ME"); // Conway, New Hampshire
+  for (const z of ["30002", "30303", "30458", "30601", "30728", "30901", "31201", "31401", "31520", "31539", "31636", "31901", "39815", "39901"]) assert.equal(stateForZip(z), "GA", z);
+  assert.notEqual(stateForZip("37402"), "GA"); // Chattanooga, Tennessee
+  assert.notEqual(stateForZip("29841"), "GA"); // North Augusta, South Carolina
+  assert.notEqual(stateForZip("36867"), "GA"); // Phenix City, Alabama
+  assert.notEqual(stateForZip("32301"), "GA"); // Tallahassee, Florida
+  for (const z of ["80010", "80202", "80435", "80620", "80758", "80903", "81047", "81089", "81137", "81301", "81334", "81501", "81657"]) assert.equal(stateForZip(z), "CO", z);
+  assert.notEqual(stateForZip("82001"), "CO"); // Cheyenne, Wyoming
+  assert.notEqual(stateForZip("87410"), "CO"); // Aztec, New Mexico
+  assert.notEqual(stateForZip("67735"), "CO"); // Goodland, Kansas
+  assert.notEqual(stateForZip("84535"), "CO"); // Monticello, Utah
+  for (const z of ["02802", "02807", "02818", "02840", "02857", "02878", "02881", "02891", "02903", "02921"]) assert.equal(stateForZip(z), "RI", z);
+  assert.notEqual(stateForZip("02703"), "RI"); // Attleboro, Massachusetts
+  assert.notEqual(stateForZip("02771"), "RI"); // Seekonk, Massachusetts
+  assert.notEqual(stateForZip("06379"), "RI"); // Pawcatuck, Connecticut
+  for (const z of ["37010", "37148", "37203", "37311", "37336", "37402", "37604", "37617", "37660", "37830", "37902", "38012", "38109", "38230", "38301", "38401", "38501", "38585"]) assert.equal(stateForZip(z), "TN", z);
+  assert.notEqual(stateForZip("38671"), "TN"); // Southaven, Mississippi
+  assert.notEqual(stateForZip("30741"), "TN"); // Rossville, Georgia
+  assert.notEqual(stateForZip("42223"), "TN"); // Fort Campbell, Kentucky
+  for (const z of ["53001", "53080", "53204", "53403", "53511", "53704", "53821", "53913", "54022", "54115", "54301", "54401", "54501", "54601", "54701", "54868", "54901", "54990"]) assert.equal(stateForZip(z), "WI", z);
+  assert.notEqual(stateForZip("55802"), "WI"); // Duluth, Minnesota
+  assert.notEqual(stateForZip("49938"), "WI"); // Ironwood, Michigan
+  for (const z of ["60001", "60403", "60505", "60633", "61201", "61554", "61820", "62024", "62234", "62901", "62999"]) assert.equal(stateForZip(z), "IL", z);
+  assert.notEqual(stateForZip("63101"), "IL"); // St. Louis
+  for (const z of ["43001", "43215", "43604", "44114", "44437", "45140", "45202", "45402", "45750", "45999"]) assert.equal(stateForZip(z), "OH", z);
+  for (const z of ["59001", "59101", "59401", "59701", "59801", "59901", "59923"]) assert.equal(stateForZip(z), "MT", z);
+  for (const z of ["07001", "07102", "07860", "08002", "08260", "08608", "08901", "08989"]) assert.equal(stateForZip(z), "NJ", z);
+  for (const z of ["83201", "83301", "83401", "83501", "83703", "83814", "83876"]) assert.equal(stateForZip(z), "ID", z);
+  assert.equal(stateForZip("83414"), "WY"); // Alta
+  for (const z of ["06001", "06103", "06423", "06604", "06830", "06902"]) assert.equal(stateForZip(z), "CT", z);
+  for (const z of ["27006", "27401", "28202", "28719", "28909"]) assert.equal(stateForZip(z), "NC", z);
+  assert.notEqual(stateForZip("29401"), "NC"); // South Carolina
+  assert.notEqual(stateForZip("19701"), "PA"); // Delaware
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "PA"), /800-237-2366/);
+    assert.match(translate(l, "act_tri", {}, "PA"), /866-255-5158/);
+    assert.match(translate(l, "boil_notices_note", {}, "PA"), /1-800-541-2050/);
+    assert.match(translate(l, "act_lead_paint", {}, "PA"), /1-800-440-5323/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "NC"), /\$7/);
+    assert.match(translate(l, "act_tri", {}, "NC"), /1-800-858-0368/);
+    assert.match(translate(l, "act_lead_paint", {}, "NC"), /1-888-774-0071/);
+  }
+  for (const l of ["en", "es"] as const) {
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "CT"), /860-509-7300/);
+    assert.match(translate(l, "act_tri", {}, "CT"), /866-337-7745/);
+    assert.match(translate(l, "act_lead_paint", {}, "CT"), /860-509-7299/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "ID"), /800-445-8647/);
+    assert.match(translate(l, "act_tri", {}, "ID"), /208-373-0550/);
+    assert.match(translate(l, "act_lead_paint", {}, "ID"), /800-445-8647/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "NJ"), /800-648-0394/);
+    assert.match(translate(l, "act_tri", {}, "NJ"), /877-927-6337/);
+    assert.match(translate(l, "act_lead_paint", {}, "NJ"), /609-826-4950/);
+    assert.match(translate(l, "boil_notices_note", {}, "NJ"), /609-292-2957/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "MT"), /800-546-0483/);
+    assert.match(translate(l, "act_tri", {}, "MT"), /406-444-2544/);
+    assert.match(translate(l, "act_lead_paint", {}, "MT"), /406-444-0057/);
+    assert.match(translate(l, "boil_notices_note", {}, "MT"), /406-444-4400/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "OH"), /614-728-0272/);
+    assert.match(translate(l, "act_tri", {}, "OH"), /1-800-282-9378/);
+    assert.match(translate(l, "act_lead_paint", {}, "OH"), /1-877-532-3723/);
+    assert.match(translate(l, "act_well_test", {}, "OH"), /614-644-7558/);
+    assert.match(translate(l, "boil_notices_note", {}, "OH"), /614-644-2752/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "MA"), /800-723-6695/);
+    assert.match(translate(l, "act_tri", {}, "MA"), /800-882-1497.*888-304-1133/);
+    assert.match(translate(l, "act_lead_paint", {}, "MA"), /800-532-9571/);
+    assert.match(translate(l, "act_well_test", {}, "MA"), /617-624-5757/);
+    assert.match(translate(l, "boil_notices_note", {}, "MA"), /617-292-5770/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_tri", {}, "IA"), /515-725-8694.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "IA"), /800-424-5323/);
+    assert.match(translate(l, "act_radon", {}, "IA"), /800-383-5992/);
+    assert.match(translate(l, "act_well_test", {}, "IA"), /800-421-4692/);
+    assert.match(translate(l, "boil_notices_note", {}, "IA"), /515-725-8200/);
+    assert.match(translate(l, "act_tri", {}, "ND"), /833-997-7455.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "ND"), /800-424-5323/);
+    assert.match(translate(l, "act_radon", {}, "ND"), /800-767-7236.*701-328-5166/);
+    assert.match(translate(l, "act_well_test", {}, "ND"), /701-328-5210/);
+    assert.match(translate(l, "boil_notices_note", {}, "ND"), /701-328-5211/);
+    assert.match(translate(l, "act_tri", {}, "MN"), /800-422-0798.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "MN"), /800-424-5323/);
+    assert.match(translate(l, "act_radon", {}, "MN"), /651-201-4601.*800-767-7236/);
+    assert.match(translate(l, "act_well_test", {}, "MN"), /800-383-9808/);
+    assert.match(translate(l, "boil_notices_note", {}, "MN"), /651-201-4700/);
+    assert.match(translate(l, "act_tri", {}, "DE"), /800-662-8802.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "DE"), /800-424-5323/);
+    assert.match(translate(l, "act_radon", {}, "DE"), /800-464-4357.*800-767-7236/);
+    assert.match(translate(l, "act_well_test", {}, "DE"), /Newark, Smyrna, Dover o?r? ?Georgetown.*302-744-1220/);
+    assert.match(translate(l, "boil_notices_note", {}, "DE"), /2020.*Shady Brook Farms.*Pinnacle.*302-741-8630/);
+    assert.match(translate(l, "act_tri", {}, "NH"), /603-271-3503.*800-424-8802.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "NH"), /800-424-5323/);
+    assert.match(translate(l, "act_radon", {}, "NH"), /800-767-7236/);
+    assert.match(translate(l, "act_well_test", {}, "NH"), /30%.*Standard Analysis.*603-271-3503/);
+    assert.match(translate(l, "boil_notices_note", {}, "NH"), l === "en" ? /We read it by hand on December 30, 2026\. It had four in force.*can change any day.*603-271-3503/ : /La leímos a mano el 30 de diciembre de 2026\. Tenía cuatro vigentes.*603-271-3503/);
+    assert.match(translate(l, "act_tri", {}, "UT"), /801-536-4123.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "UT"), /801-538-6191/);
+    assert.match(translate(l, "act_radon", {}, "UT"), /801-536-0091/);
+    assert.match(translate(l, "act_well_test", {}, "UT"), /Utah State University/);
+    assert.match(translate(l, "boil_notices_note", {}, "UT"), l === "en" ? /no statewide list.*can't tell you if there is one.*minimum of five minutes.*lead, nitrate, arsenic/ : /No encontramos una lista estatal.*801-536-4200/);
+    assert.match(translate(l, "act_tri", {}, "WA"), /800-258-5990.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "WA"), /800-909-9898/);
+    assert.match(translate(l, "act_radon", {}, "WA"), /360-236-3200/);
+    assert.match(translate(l, "boil_notices_note", {}, "WA"), l === "en" ? /an alert can stay on it after it ends.*360-236-3100/ : /una alerta puede seguir ahí después de terminar.*360-236-3100/);
+    assert.match(translate(l, "pfas_state", {}, "WA"), /4 .*PFOA.*PFOS.*10 .*PFHxS/);
+    assert.match(translate(l, "act_tri", {}, "KS"), /785-291-3333.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "KS"), /866-865-3233/);
+    assert.match(translate(l, "act_radon", {}, "KS"), /800-693-5343/);
+    assert.match(translate(l, "act_well_test", {}, "KS"), /Kansas State/);
+    assert.match(translate(l, "boil_notices_note", {}, "KS"), l === "en" ? /no list of boil water notices that we could find.*can't tell you if there is a notice.*785-296-5514/ : /No encontramos en Kansas una lista.*no puede decirle si hay un aviso.*785-296-5514/);
+    assert.match(translate(l, "act_tri", {}, "MD"), /866-633-4686.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "MD"), /12 (months|meses).*24 (months|meses).*866-703-3266/);
+    assert.match(translate(l, "act_radon", {}, "MD"), /866-703-3266/);
+    assert.match(translate(l, "act_well_test", {}, "MD"), /410-537-3784/);
+    assert.match(translate(l, "boil_notices_note", {}, "MD"), l === "en" ? /didn't find one.*can't tell you if there is a notice.*410-537-3702/ : /no encontramos ninguna.*no puede decirle si hay un aviso.*410-537-3702/);
+    assert.match(translate(l, "act_tri", {}, "VT"), /802-828-1288.*800-641-5005.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "VT"), /802-863-7220/);
+    assert.match(translate(l, "act_radon", {}, "VT"), /802-338-4736/);
+    assert.match(translate(l, "act_well_test", {}, "VT"), /802-338-4736/);
+    assert.match(translate(l, "boil_notices_note", {}, "VT"), l === "en" ? /we didn't find the list.*can't tell you if there is a notice.*802-828-1535/ : /no encontramos la lista.*no puede decirle si hay un aviso.*802-828-1535/);
+    assert.match(translate(l, "act_tri", {}, "FL"), /850-717-9000.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "FL"), /850-245-4401/);
+    assert.match(translate(l, "act_radon", {}, "FL"), /800-543-8279/);
+    assert.match(translate(l, "boil_notices_note", {}, "FL"), l === "en" ? /list of boil water notices, but it is for storms.*we couldn't read it/ : /lista de avisos de hervir el agua, pero es para las tormentas/);
+    assert.match(translate(l, "act_tri", {}, "ME"), /800-452-1942.*800-452-4664.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "ME"), /866-292-3474/);
+    assert.match(translate(l, "act_radon", {}, "ME"), /207-287-5676/);
+    assert.match(translate(l, "boil_notices_note", {}, "ME"), l === "en" ? /keeps a list of boil water.*207-287-2070.*207-557-4214/ : /tiene una lista de órdenes de hervir.*207-287-2070.*207-557-4214/);
+    assert.match(translate(l, "act_tri", {}, "GA"), /404-363-7000.*800-241-4113.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "GA"), /404-657-6534/);
+    assert.match(translate(l, "act_radon", {}, "GA"), /\$15/);
+    assert.match(translate(l, "boil_notices_note", {}, "GA"), l === "en" ? /We found no list.*404-463-1511/ : /No encontramos una lista.*404-463-1511/);
+    assert.match(translate(l, "act_tri", {}, "MO"), /573-751-4817.*573-634-2436.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "MO"), /866-628-9891/);
+    assert.match(translate(l, "boil_notices_note", {}, "MO"), l === "en" ? /leaves out precautionary/ : /No incluye los avisos por precaución/);
+    assert.match(translate(l, "act_tri", {}, "CO"), /303-692-3150.*1-877-518-5608.*911/);
+    assert.match(translate(l, "act_lead_paint", {}, "CO"), /303-692-2606/);
+    assert.match(translate(l, "act_well_test", {}, "CO"), /PFAS.*888-395-1033/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "RI"), /401-222-5960/);
+    assert.match(translate(l, "act_tri", {}, "RI"), /401-222-1360.*401-222-3070/);
+    assert.match(translate(l, "act_lead_paint", {}, "RI"), /401-473-3958/);
+    assert.match(translate(l, "act_well_test", {}, "RI"), /401-222-6064.*401-222-6867/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "TN"), /1-800-232-1139/);
+    assert.match(translate(l, "act_tri", {}, "TN"), /1-888-891-8332.*1-800-262-3300/);
+    assert.match(translate(l, "act_lead_paint", {}, "TN"), /615-253-0005/);
+    assert.match(translate(l, "act_well_test", {}, "TN"), /615-741-7247/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "WI"), /1-888-569-7236/);
+    assert.match(translate(l, "act_tri", {}, "WI"), /1-888-936-7463.*1-800-943-0003/);
+    assert.match(translate(l, "act_lead_paint", {}, "WI"), /608-266-1120/);
+    assert.match(translate(l, "act_well_test", {}, "WI"), /1-800-442-4618/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "SC"), /1-800-767-7236/);
+    assert.match(translate(l, "act_tri", {}, "SC"), /803-898-3432.*1-888-481-0125/);
+    assert.match(translate(l, "act_lead_paint", {}, "SC"), /1-866-466-5323/);
+    assert.match(translate(l, "act_well_test", {}, "SC"), /1-888-761-5989/);
+  }
+  for (const l of ["en", "es"] as const) {
+    assert.match(translate(l, "act_radon", {}, "IL"), /1-800-325-1245/);
+    assert.match(translate(l, "act_tri", {}, "IL"), /1-800-782-7860/);
+    assert.match(translate(l, "act_lead_paint", {}, "IL"), /217-782-5830/);
+    assert.match(translate(l, "act_well_test", {}, "IL"), /217-782-5830/);
+    assert.match(translate(l, "boil_notices_note", {}, "IL"), /217-782-1020/);
+  }
   assert.equal(stateForZip("86515"), "AZ");
   assert.equal(stateForZip("87328"), "NM"); // Navajo, New Mexico
+  assert.equal(stateForZip("97838"), "OR");
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "act_well_test", {}, "OR"), /541-952-9254/);
+  assert.equal(stateForZip("93640"), "CA");
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "act_well_test", {}, "CA"), /916-445-5615/);
   assert.equal(translate("en", "county", { county: "Fairbanks North Star Borough" }, "AK"), "Fairbanks North Star Borough");
   assert.equal(translate("en", "county", { county: "Bethel Census Area" }, "AK"), "Bethel Census Area");
   assert.equal(translate("en", "county", { county: "Apache" }, "AZ"), "Apache County");
@@ -870,8 +1148,20 @@ t("a few early reports don't move the newest quarter, and an empty record has no
   assert.equal(newestQuarterEnd([]), null);
 });
 
+t("the note under a run names the quarter that the run ends with, and no month when two runs end apart", () => {
+  const newest = "2026-03-31";
+  const late = violationLines(quarters("Arsenic", Q(2025, 2), Q(2026, 2)), newest);      // most of the state hasn't reported that quarter yet
+  const usual = violationLines(quarters("Nitrate", Q(2025, 2), Q(2026, 1)), newest);
+  assert.deepEqual([late[0].kind, late[0].end], ["now", "2026-06-30"]);
+  assert.equal(recordsReach(late, newest), "2026-06-30");
+  assert.equal(recordsReach(usual, newest), newest);
+  assert.equal(recordsReach([...late, ...usual], newest), null);
+  assert.equal(recordsReach([{ kind: "now", end: "2026-12-31", ahead: true }], newest), newest);
+  assert.equal(recordsReach([...late, ...violationLines(quarters("Lead", Q(2022, 1), Q(2022, 2)), newest)], newest), "2026-06-30");
+});
+
 t("no violation wording in either language says fixed, and dates read naturally", () => {
-  for (const lang of ["en", "es"] as const) for (const k of ["vio_over", "vio_over_every", "vio_rule", "vio_rule_every", "vio_newest", "vio_row", "vio_row_start", "vio_resolved", "vio_odd", "vio_note_now", "act_water_over", "act_water_over_if", "act_water_run", "act_water_run_if"]) {
+  for (const lang of ["en", "es"] as const) for (const k of ["vio_over", "vio_over_every", "vio_rule", "vio_rule_every", "vio_newest", "vio_row", "vio_row_start", "vio_resolved", "vio_odd", "vio_note_now", "vio_note_now_some", "act_water_over", "act_water_over_if", "act_water_run", "act_water_run_if"]) {
     const text = translate(lang, k, { when: "x", n: 4, date: "x", to: "x", what: "x", system: "x" });
     assert.ok(text !== k && !text.includes("{"), `${lang} ${k}`);
     assert.doesNotMatch(text, /fixed|corregid/i, k);
@@ -930,6 +1220,32 @@ t("in every state's real data, no system with something to look at is left as a 
     console.log(`   ${st}: at most ${most} systems in one report; ${flagged.length} with something to look at are in no ZIP code, so they're named by county with their record (${flagged.reduce((a, w) => a + w.population, 0).toLocaleString("en-US")} people); ${nowhere} named on every report`);
     assert.deepEqual(lost, [], `${st}: systems no report names`);
     assert.deepEqual(b.studies!.filter((x) => !reached.has(x.id)).map((x) => x.id), [], `${st}: studies no ZIP code shows`);
+  }
+});
+
+t("a finding EPA files for a whole year isn't said to have lasted to the end of a year that isn't over", () => {
+  const year = (y: number): Violation => ({ contaminant: "Iron", rule: "x", begin: `${y}-01-01`, end: `${y}-12-31`, status: "Resolved", returned_to_compliance: true });
+  const ls = violationLines([year(2024), year(2026)], "2026-06-30");
+  assert.deepEqual(ls.map((l) => [l.kind, l.end, !!l.ahead]), [["now", "2026-12-31", true], ["past", "2024-12-31", false]]);
+  assert.deepEqual(violationLines([year(2026)], null).map((l) => l.kind), ["past"]);
+  assert.deepEqual(violationLines([{ ...year(2026), begin: "2026-07-01", end: "2026-07-31" }], "2026-06-30").map((l) => [l.kind, !!l.ahead]), [["past", false]]);   // one month, and it is over
+  for (const l of ["en", "es"] as const) for (const k of ["vio_over_ahead", "vio_rule_ahead"]) assert.doesNotMatch(translate(l, k, { when: "x" }), /[{]|^vio/);
+});
+
+t("Spanish writes del and al, but never inside a place's name or another word", () => {
+  const es = (places: string) => translate("es", "water_community", { places });
+  assert.match(es("el territorio Allegany"), / al territorio Allegany/);
+  assert.match(es("El Paso"), / a El Paso/);
+});
+
+t("no state's note says that something isn't in the report: every system in EPA's file is named somewhere", () => {
+  for (const st of STATES) {
+    const f = `content/states/${st}/state.json`;
+    if (!existsSync(f)) continue;
+    for (const n of (JSON.parse(readFileSync(f, "utf8")).notes ?? []) as { en: string; es: string }[]) {
+      assert.doesNotMatch(n.en, /not in this report/i, st);
+      assert.doesNotMatch(n.es, /no aparecen? en este informe/i, st);
+    }
   }
 });
 

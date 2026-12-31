@@ -1,0 +1,164 @@
+{
+  "id": "earthquakes-and-tsunamis",
+  "name": "Terremotos y tsunamis",
+  "category": "climate",
+  "what_it_is": "Un terremoto (temblor) es un movimiento repentino en lo profundo de la tierra que sacude todo lo que está encima. Puede romper casas, tuberías de agua y de drenaje, y líneas de gas, incluso lejos. Un tsunami es una serie de olas grandes y rápidas que pueden llegar a la costa después de un terremoto grande bajo el mar.",
+  "where_it_comes_from": "Frente a la costa de Oregón, un pedazo enorme de la corteza de la tierra está atorado contra otro. Es la zona de subducción de Cascadia. Su último gran terremoto fue el 26 de enero de 1700, de magnitud 9.0, más o menos. El estado dice que hay cerca de un 37% de probabilidad de uno de magnitud 7.1 o más en los próximos 50 años. En la costa podría temblar de cinco a siete minutos, y se siente menos tierra adentro. La primera ola podría llegar a la costa en 15 a 20 minutos, o hasta antes. Un tsunami también puede venir de un terremoto lejano, como uno en Alaska. Ese tarda 4 horas o más, así que normalmente hay tiempo para un aviso oficial. También puede haber terremotos más pequeños en otras partes de Oregón.",
+  "health": [
+    {
+      "statement": "La mayoría de las muertes en los terremotos son por edificios que se caen. En un terremoto de 1994 en Los Ángeles, la mayoría de las personas hospitalizadas se habían caído o algo las había golpeado.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de terremotos en todo el mundo entre 1980 y 2009 encontró que la causa principal de muerte eran las heridas por edificios que se caen. Después del terremoto de Northridge de 1994 en Los Ángeles, los investigadores revisaron registros de forenses y de hospitales y encontraron a 171 personas: 33 que murieron y 138 que fueron hospitalizadas. Las personas mayores salieron heridas más seguido.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "La mayoría de las muertes en los tsunamis son por ahogamiento. Los niños, las personas mayores y las mujeres tienen más probabilidad de morir.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de los tsunamis de 1900 a 2009. Casi 9 de cada 10 de esas muertes fueron en un solo evento, el tsunami del océano Índico de 2004, así que dice menos sobre lugares con buenos avisos.",
+      "sources": [
+        "PMID:23857277"
+      ]
+    },
+    {
+      "statement": "Después de un desastre grande, las enfermedades probablemente se pueden contagiar cuando muchas personas tienen que vivir muy juntas sin agua limpia ni baños. El miedo a los gérmenes de los cadáveres es casi siempre un error.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2007 de científicos de la Organización Mundial de la Salud sobre brotes de enfermedades después de desastres naturales en todo el mundo. Trata de desastres de muchos tipos, no solo de terremotos.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Los terremotos pueden aumentar la probabilidad de un ataque al corazón después.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 de 26 estudios sobre 12 terremotos. Los ataques al corazón o las muertes del corazón subieron después de nueve de ellos, pero no claramente después de tres, incluido el de Loma Prieta en California. Estos estudios no pueden comprobar la causa.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Muchos sobrevivientes probablemente quedan con estrés por mucho tiempo, como pesadillas, miedo o problemas para dormir. Es común, y hay ayuda.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2016 de 46 artículos con 76,101 sobrevivientes de terremotos encontró que más o menos 1 de cada 4 tenía trastorno de estrés postraumático. Los estudios variaban mucho, de cerca de 1% a 83%, y muchos eran de terremotos con muchas muertes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que están en la playa o en lugares bajos cerca de la costa. Las personas que no pueden caminar rápido o subir, como algunas personas mayores o con discapacidad, y quienes cuidan a niños pequeños. Las personas en casas viejas, en edificios de ladrillo, o en casas sobre suelo blando o laderas empinadas. Las personas que necesitan electricidad para un equipo médico, medicinas que se guardan frías o un tratamiento frecuente. Cualquier persona sin agua guardada, porque las tuberías pueden tardar mucho en arreglarse.",
+  "limits": [
+    {
+      "label": "Agua que hay que guardar",
+      "value": "1",
+      "unit": "galón al día por cada persona y mascota",
+      "note": "Son 14 galones cada uno para dos semanas. El estado dice que se espere al menos dos semanas sin ayuda después de un gran terremoto de Cascadia.",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em9285"
+    },
+    {
+      "label": "Primera ola después de un terremoto grande cerca de la costa de Oregón",
+      "value": "15 a 20",
+      "unit": "minutos, o menos",
+      "note": "El estado dice que podrían ser unos pocos minutos. Váyase en cuanto deje de temblar.",
+      "source": "https://oregon.gov/dogami/tsuclearinghouse/pages/faq-tsunami.aspx"
+    },
+    {
+      "label": "Hervir el agua para matar gérmenes",
+      "value": "1",
+      "unit": "minuto con burbujas grandes, a hervor fuerte",
+      "note": "La EPA dice 3 minutos si vive a más de 5,000 pies de altura.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "label": "Cuánto tiempo podrían faltar el agua y el drenaje en el valle de Willamette, según el estado",
+      "value": "1 mes a 1 año",
+      "unit": "",
+      "note": "De un informe del estado de 2013 sobre un terremoto de magnitud 9.0. Para la costa dice de 1 a 3 años. Puede que algunos lugares hayan hecho arreglos desde entonces.",
+      "source": "https://www.oregon.gov/dogami/tsuclearinghouse/resources/pdfs/Oregon_Resilience_Plan_Executive_Summary_Final.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando la tierra tiemble: agáchese sobre las manos y las rodillas, cúbrase la cabeza y el cuello, métase debajo de una mesa fuerte si puede, y agárrese hasta que pare. En la cama, quédese ahí y cúbrase la cabeza con una almohada. Afuera, quédese afuera, lejos de edificios y cables. Si va manejando, pare en un lugar abierto. Después, espere que vuelva a temblar.",
+      "cost": "gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "Cerca de la costa, un terremoto fuerte o largo es su aviso. No espere una sirena, un mensaje ni una orden oficial. Cuando deje de temblar, camine de inmediato tierra adentro y cuesta arriba, lo más alto y lejos que pueda. Vaya a pie si es posible. Un ruido fuerte que viene del mar, o agua que de pronto se retira, quiere decir lo mismo: váyase. ¿No puede llegar a un lugar alto? Vaya lo más lejos del mar que pueda. Si hay cerca un edificio fuerte de concreto y no hay tiempo, suba al tercer piso o más arriba. Quédese ahí hasta que las autoridades digan que ya pasó. Pueden llegar más olas por muchas horas, y la primera quizás no sea la más grande.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/safety/tsunami-during"
+    },
+    {
+      "step": "¿Vive, trabaja o estudia cerca de la costa? Busque el lugar hoy en el mapa de evacuación y practique la caminata. ¿No puede caminar rápido ni subir? Pregunte desde ahora a sus vecinos quién lo puede ayudar a salir. Si ese día necesita ayuda, el estado dice que amarre algo blanco, como una sábana o una toalla, a la perilla de su puerta de entrada. Si la ola viene de lejos, puede que oiga una sirena o reciba un aviso oficial. Entonces, salga cuando las autoridades se lo digan.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/PREPAREDNESS/PREPARE/Pages/PrepareforTsunami.aspx"
+    },
+    {
+      "step": "Guarde agua para dos semanas: 1 galón al día por cada persona y mascota, o sea 14 galones cada uno. Es mucho, así que empiece con unas botellas y agregue más cada semana. Guárdela en un lugar fresco y oscuro. Agregue comida, medicinas, una linterna, un radio, zapatos fuertes y cosas para el bebé.",
+      "cost": "varía",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em9285"
+    },
+    {
+      "step": "Después de un terremoto grande, no confíe en el agua de la llave hasta que las autoridades digan que se puede tomar. Las tuberías pueden estar rotas y puede entrar agua del drenaje. Use primero agua embotellada, sobre todo para la fórmula del bebé. Los cubos de hielo derretidos y el tanque de su calentador de agua también le pueden dar agua. Antes de vaciar el tanque, apague su electricidad o su gas, y tenga cuidado, porque el agua puede estar muy caliente. Trate esta agua antes de tomarla.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Para matar gérmenes, hierva el agua 1 minuto, o 3 minutos a más de 5,000 pies de altura. ¿No puede hervirla? Agregue 8 gotas de cloro (blanqueador) común sin perfume (6%) a un galón de agua clara, revuelva y espere 30 minutos. Si el cloro es de 8.25%, use 6 gotas. Si el agua está turbia, primero fíltrela con un trapo limpio y use el doble de cloro. Nunca use cloro con perfume ni con limpiadores agregados. Hervir o echar cloro no quita combustible, químicos, nitrato ni arsénico. Si su agua tenía un aviso de 'no tomar' por uno de esos, use agua embotellada. Hervirla concentra más el nitrato y el arsénico.",
+      "cost": "hervir es gratis; el cloro es barato",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "¿Huele a gas o ve una línea de gas rota? Saque a todos. No prenda ni apague luces, y no use fósforos (cerillos) ni encendedores, porque una chispa puede causar una explosión. Si lo puede hacer con seguridad, cierre la válvula del gas desde afuera. Luego déjela cerrada, porque solo un profesional la puede abrir otra vez. Llame al 911 y a la compañía de gas desde lejos.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "¿No hay luz? Nunca use un generador, una estufa de campamento ni un asador de carbón dentro de una casa, un sótano o un garaje. El gas que sueltan, el monóxido de carbono, no huele y puede matar. Téngalos afuera, al menos a 20 pies de puertas, ventanas y rejillas de aire. Use linternas, no velas.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Haga su casa más segura. Sujete el calentador de agua y los muebles altos a los postes de la pared, y quite las cosas pesadas de encima de las camas. Aprenda dónde se cierran el gas, la luz y el agua. Busque su dirección en HazVu para ver temblores, suelo blando, deslizamientos y tsunami. ¿Tiene una casa de antes de 1974? El estado dice que esas tienen el mayor riesgo. Atornillar la casa a los cimientos cuesta unos $2 a $5 por pie cuadrado de sótano o de espacio debajo de la casa, pero ese precio no tiene fecha. ¿Renta? Pida a su arrendador que sujete el calentador de agua.",
+      "cost": "las correas varían; atornillar, unos $4,000-$10,000",
+      "source": "https://www.oregon.gov/ccb/Documents/Earthquake%20Retrofitting.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, o hay un incendio o una fuga de gas. Guarde el teléfono para emergencias. Si está atrapado, mande un mensaje de texto o golpee un tubo o una pared en vez de gritar.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Mapa de evacuación por tsunami (Oregón y Washington)",
+      "why": "Escriba una dirección para ver si está en la zona y hacia dónde caminar. El mapa está en inglés.",
+      "url": "https://nvs.nanoos.org/tsunamievac"
+    },
+    {
+      "name": "HazVu de Oregón: mapa de peligros (departamento de geología del estado, DOGAMI)",
+      "why": "Zonas de temblores, suelo blando, deslizamientos, inundación y tsunami, por dirección.",
+      "url": "https://www.oregon.gov/dogami/hazvu/pages/index.aspx"
+    },
+    {
+      "name": "OR-Alert",
+      "why": "Regístrese para recibir alertas de emergencia gratis. Cerca de la costa, no espere una después de un temblor fuerte.",
+      "url": "https://oralert.gov/"
+    },
+    {
+      "name": "Oregon Department of Emergency Management: manejo de emergencias del estado, página sobre Cascadia",
+      "why": "Cómo estar listo para 2 semanas. Tiene un folleto gratis en español, 'Living on Shaky Ground'.",
+      "url": "https://oregon.gov/OEM/hazardsprep/Pages/Cascadia-Subduction-Zone.aspx"
+    },
+    {
+      "name": "211info (llame al 2-1-1)",
+      "why": "Refugio y ayuda local después de un desastre. Intérpretes por teléfono en más de 240 idiomas.",
+      "url": "https://211info.org/?p=7874"
+    }
+  ],
+  "honest_limits": "Nadie puede decir qué día va a haber un terremoto. La probabilidad y el tiempo sin servicios son cálculos. Distintos estudios dan números distintos, y los tiempos de reparación del estado son de 2013. Los mapas muestran zonas, no su casa. Una casa fuera de la zona marcada también puede temblar fuerte. Solo un ingeniero o un contratista que conozca este trabajo puede revisar su edificio. El mapa de tsunami de Oregón está hecho para una ola muy grande, así que en una más pequeña algunos lugares de la zona quedarían secos. Váyase de todos modos.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Spanish version of the Oregon English card (cards-OR/earthquakes-and-tsunamis.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

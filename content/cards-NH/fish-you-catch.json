@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "Fish you catch (PCBs, mercury and PFAS)",
+ "category": "water",
+ "what_it_is": "Some fish in New Hampshire waters hold chemicals you can't see, smell or taste. The main ones are mercury, a metal that builds up in the meat, PCBs, old factory chemicals that build up in fat, and in some ponds PFOS, one of the PFAS (forever chemicals).",
+ "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. That is why New Hampshire's advice covers every lake and river. PCBs came from old factories. The state says no one should eat fish from the Androscoggin River from Berlin to the Maine border, or from part of the Souhegan River in Milford.",
+ "health": [
+  {
+   "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+   "certainty": "moderate",
+   "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+   "certainty": "moderate",
+   "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from New Hampshire fish, because fish also has fats that are good for you.",
+   "certainty": "low",
+   "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. New Hampshire has PFOS advice for some ponds, and more on a part of its page we haven't read.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+ "limits": [
+  {
+   "label": "Most freshwater fish from New Hampshire: people who are pregnant, may become pregnant or nursing, and children through age six",
+   "value": "1",
+   "unit": "meal a month at most",
+   "note": "State advice from 2021 because of mercury. Rainbow and brown trout: one meal a week. From some waters: none. It is advice, not a law.",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "label": "The same fish: everyone else",
+   "value": "4",
+   "unit": "meals a month at most",
+   "note": "State advice from 2021 because of mercury. A meal is 8 ounces. Rainbow and brown trout: six meals a week. Some waters have lower limits.",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Before you eat your catch, open the state's fish page. No one should eat fish from the Androscoggin River from Berlin to the Maine border, or from the Souhegan River between Riverway East and the Goldman Dam in Milford. More waters have lower limits. Questions? Call the state on a weekday: 603-271-3503.",
+   "cost": "free",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "Pregnant, nursing, may become pregnant, or feeding a child of six or under? The state says no more than one meal a month of most freshwater fish. Rainbow and brown trout are lower in mercury: up to one meal a week. From some lakes and ponds, it says none at all.",
+   "cost": "free",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "Count your meals, and keep small ones. The state says to eat bass, pickerel, white perch and yellow perch only if they are 12 inches or shorter. Smaller fish of the same kind usually have less mercury.",
+   "cost": "free",
+   "source": "https://www.des.nh.gov/home-and-recreation/boating-and-fishing/fish-consumption"
+  },
+  {
+   "step": "Caught a fish with sores or lumps? Don't eat it. Wash your hands after you touch it.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+   "cost": "free",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State environment department (603-271-3503, Monday to Friday, 8 a.m. to 4 p.m.)",
+   "why": "It checks public drinking water and answers questions about home wells. For your own system, call it first.",
+   "url": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "name": "Your doctor or clinic",
+   "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "We read the state's fish sheet, dated 2021, on December 30, 2026, and matched the ZIP codes ourselves, so a match can miss a place. The state's page also has a part on PFAS in fish. It was closed in the copy we read, so we haven't checked it. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "New Hampshire card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read December 30, 2026 from copies Jonathan saved; no script may ask nh.gov or nh.us. State sheet ARD-EHP-25, 2021. The page's 'PFAS in Fish' part was closed in the saved copy."
+}

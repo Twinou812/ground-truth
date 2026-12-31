@@ -1,0 +1,100 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (mercury, arsenic, PCBs, dioxins and PFOS)",
+  "category": "water",
+  "what_it_is": "Some fish in Colorado waters hold chemicals you can't see, smell or taste. The most common one is mercury, a metal that builds up in the meat. In three lakes the state also has advice because of PFOS, one of the PFAS, or forever chemicals.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and some comes from rock and old mines. Small living things in the water change it into the kind that builds up in fish. Big, old fish that eat other fish hold the most, like walleye, northern pike and smallmouth bass. The state has a general table for all waters. It also has special advice for 41 lakes and rivers. PFOS, one of the PFAS (forever chemicals), is behind the advice at Barr Lake, Chatfield Reservoir and Runyon Lake.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children 6 and under, and women who are pregnant or could become pregnant. The state's table has stricter limits for them. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Northern pike, smallmouth bass and walleye: most adults",
+      "value": 1,
+      "unit": "meal a week",
+      "note": "From the state's general table, for lakes and rivers with no advice of their own. It is advice, not a law.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "label": "The same three fish: pregnant, or could be",
+      "value": 2,
+      "unit": "meals a month",
+      "note": "From the state's general table, for lakes and rivers with no advice of their own. It is advice, not a law.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "label": "The same three fish: children 6 and under",
+      "value": 6,
+      "unit": "meals a year",
+      "note": "From the state's general table, for lakes and rivers with no advice of their own. It is advice, not a law.",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, look up your lake or river on the state's fish map. The 41 with special advice can be stricter than the general table, and some may say not to eat a fish at all. Can't open it? Call the state's health line: 303-692-2606.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "Fishing at Barr Lake, Chatfield Reservoir or Runyon Lake? Some fish there have PFOS. Read that lake's own advice before you eat any. Cooking doesn't take PFOS out.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "Pregnant, could become pregnant, or feeding a child 6 or under? Use the stricter limits. In the general table, for northern pike, smallmouth bass and walleye, that is two meals a month in pregnancy and six meals a year for a small child.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "No special advice for your water? The general table says no more than one meal a week of northern pike, smallmouth bass or walleye for other adults. No special advice may mean nobody has tested the fish there.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "Keep smaller fish to eat, and let the big ones go. Big, old fish have more mercury. It is in the meat, so no way of cleaning or cooking takes it out.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health line, ToxCall (303-692-2606)",
+      "why": "Ask about fish from your lake or river, and what the limits mean for your health.",
+      "url": "https://cdphe.colorado.gov/fish-consumption"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://cdphe.colorado.gov/fish-consumption"
+    }
+  ],
+  "honest_limits": "We read only the state's general table, on December 30, 2026. We have not read the state's sheets for the 41 lakes and rivers with their own advice. Some may say 'do not eat'. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. The state's own map is the one to follow. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Colorado card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read in a browser on December 30, 2026."
+}

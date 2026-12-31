@@ -30,15 +30,16 @@ const NAMES = {
   germs: ["coliform-and-e-coli", null, "coliforms?|E\\. ?coli", "coliformes?|E\\. ?coli"],
   pfas: ["pfas", null, "PFAS|PFOA|PFOS", "PFAS|PFOA|PFOS"],
   pm25: ["fine-particles-pm25", "PM2.5", "fine particles|PM2\\.5", "partículas finas|PM2\\.5"],
-  selenium: [OTHER, "Se", "selenium", "selenio"], chromium: [OTHER, "Cr", "chromium", "cromo"], cadmium: [OTHER, "Cd", "cadmium", "cadmio"],
+  selenium: [OTHER, "Se", "selenium", "selenio"], chromium: [OTHER, "Cr", "(?<!hexavalent )chromium(?!-6)", "cromo(?! hexavalente|[ -]6)"], cadmium: [OTHER, "Cd", "cadmium", "cadmio"],
   barium: [OTHER, "Ba", "barium", "bario"], beryllium: [OTHER, "Be", "beryllium", "berilio"], antimony: [OTHER, "Sb", "antimony", "antimonio"],
-  thallium: [OTHER, "Tl", "thallium", "talio"], cyanide: [OTHER, "CN", "cyanide", "cianuro"], asbestos: [OTHER, null, "asbestos", "asbesto"],
+  thallium: [OTHER, "Tl", "thallium", "talio"], cyanide: [OTHER, "CN", "cyanide", "cianuro"], asbestos: [/^(asbestos|other-chemicals)$/, null, "asbestos", "asbesto"],
   benzene: [OTHER, null, "benzene", "benceno"], vc: [OTHER, "VC", "vinyl chloride", "cloruro de vinilo"], pce: [OTHER, "PCE", "tetrachloroethylene", "tetracloroetileno"],
   tce: [OTHER, "TCE", "trichloroethylene", "tricloroetileno"], dce: [OTHER, "DCE", "1,1-dichloroethylene", "1,1-dicloroetileno"], dehp: [OTHER, "DEHP", "di\\(2-ethylhexyl\\) phthalate", "ftalato de di\\(2-etilhexilo\\)"],
   chloramine: [OTHER, null, "chloramines?", "cloraminas?"], chlorite: [OTHER, null, "chlorite", "clorito"], clo2: [OTHER, "ClO2", "chlorine dioxide", "dióxido de cloro"], chlorine: [OTHER, "Cl2", "chlorine(?! dioxide)", "(?<!dióxido de )cloro"],
-  silver: [OTHER, "Ag", "silver", "(?<!La )plata"], chloride: [OTHER, "Cl", "(?<!vinyl |methylene |ethyl |polyvinyl )chloride", "cloruro(?! de)"], perchlorate: [/^(perchlorate|other-chemicals)$/, "ClO4", "perchlorate", "perclorato"],
+  silver: [OTHER, "Ag", "silver", "plata"], chloride: [OTHER, "Cl", "(?<!vinyl |methylene |ethyl |polyvinyl )chloride", "cloruro(?! de)"], perchlorate: [/^(perchlorate|other-chemicals)$/, "ClO4", "perchlorate", "perclorato"],
   thorium: [OTHER, "Th", "thorium", "torio"], cobalt: [OTHER, "Co", "cobalt", "cobalto"], vanadium: [OTHER, "V", "vanadium", "vanadio"], molybdenum: [OTHER, "Mo", "molybdenum", "molibdeno"],
   bromine: [OTHER, "Br", "bromine", "bromo"], phosphorus: [OTHER, "P", "phosphorus", "fósforo"], dbcp: [OTHER, "DBCP", "1,2-dibromo-3-chloropropane", "1,2-dibromo-3-cloropropano"], edb: [OTHER, "EDB", "ethylene dibromide", "dibromuro de etileno"],
+  tcp: ["tcp-123", null, "1,2,3-trichloropropane|1,2,3-TCP", "1,2,3-tricloropropano|1,2,3-TCP"], chromium6: [/^(chromium-6|other-chemicals)$/, "Cr6", "chromium-6|hexavalent chromium", "cromo[ -]6|cromo hexavalente"],
   mercury: [/^(mercury-in-fish|other-chemicals)$/, "Hg", "mercury", "mercurio"], manganese: [OTHER, "Mn", "manganese", "manganeso"], iron: [OTHER, "Fe", "iron", "hierro"], zinc: [OTHER, "Zn", "zinc", "zinc|cinc"],
   "atrazine": [OTHER, null, "atrazine", "atrazina"],
   "bap": [OTHER, null, "benzo\\(a\\)pyrene", "benzo\\(a\\)pireno"],
@@ -80,7 +81,7 @@ const NAMES = {
   "mtbe": [OTHER, null, "methyl tert-butyl ether|MTBE", "éter metil terbutílico|MTBE"],
   nickel: [OTHER, "Ni", "nickel", "níquel"], aluminum: [OTHER, "Al", "aluminum", "aluminio"], ammonia: [OTHER, "NH3", "ammonia", "amoniaco|amoníaco"],
 };
-const PLACE = "(?! (?:Creek|City|Lake|Springs?|Mountain|County|carp|smelter town)\\b)";
+const PLACE = "(?! (?:Creek|City|Lake|Springs?|Mountain|Butte|Canyon|Valley|County|Hill|Oaks|Schist|carp|smelter town)\\b)";
 const FIND = Object.fromEntries(["en", "es"].map((l, i) => [l, Object.entries(NAMES).map(([k, x]) => [k, new RegExp(`(?<![\\p{L}\\d-]|sodium |barium |hydrogen )(?:${x[2 + i]})(?![\\p{L}\\d])${PLACE}`, "giu")])]));
 // The list above has to know every name that the data can print: each violation in every state's records, and each entry on the list card.
 {
@@ -131,7 +132,18 @@ function read(rep, lang, w, page = null) {
   // A short form printed twice in a row, "(PM2.5)PM2.5)" or "(Pb) (Pb)".
   for (const [line, { text }] of lines) { const m = /\(([\w.-]+)\) ?\(?\1\)/.exec(text); if (m) out.push({ section: line.closest("section[id]")?.id ?? "top", key: "twice", word: m[0], text, line, bad: ["short form that stands there once"], at: text.slice(Math.max(0, m.index - 60), m.index + 40) }); }
   for (const [line, { text, at }] of lines) for (const [key, re] of FIND[lang]) {
-    const [card, abbr] = NAMES[key], hits = [...text.matchAll(re)].filter((h) => !/^[^,.(]* \((?:mine|mina|mill|molino)\)/.test(text.slice(h.index))); // "Silver Spur (mine)" is a name
+    const [card, abbr] = NAMES[key]; let hits = [...text.matchAll(re)].filter((h) => !/^[^,.(]* \((?:mine|mina|mill|molino)\)/.test(text.slice(h.index))); // "Silver Spur (mine)" is a name
+    // La Plata is a county, and Lead is also a town in South Dakota: "a gold mine at Lead".
+    if (key === "silver") hits = hits.filter((h) => !(h[0] === "Plata" && text.slice(0, h.index).endsWith("La ")));
+    // Two water systems in Florida, by their whole names: a club and a mobile home park. The word isn't about silver in water. Any other "silver" still counts.
+    if (key === "silver") hits = hits.filter((h) => !/^Silver (?:Dollar Shooters Club|Palm Mobile Homes)(?![\p{L}\d])/u.test(text.slice(h.index)));
+    // One factory chemical, by its whole name as EPA prints it (a plant in Delaware). It isn't the sulfate that a water test finds. Any other "sulfate" still counts.
+    if (key === "sulfate") hits = hits.filter((h) => !(/Hydrazine $/.test(text.slice(0, h.index)) && /^sulfate \(1:1\)/.test(text.slice(h.index))));
+    // One factory chemical, by its whole name as EPA prints it (a flour mill and a pasta plant in North Dakota). It is a gas that kills insects in food plants, not the fluoride that a water test finds, so a link to the fluoride card would be wrong. Any other "fluoride" still counts.
+    if (key === "fluoride") hits = hits.filter((h) => !(/(?<![\p{L}\d])Sulfuryl $/u.test(text.slice(0, h.index)) && /^fluoride(?![\p{L}\d])/.test(text.slice(h.index))));
+    // One water system in Minnesota, by its whole name: a mobile home park. The word isn't about iron in water. Any other "iron" still counts.
+    if (key === "iron") hits = hits.filter((h) => !/^Iron Bowl Mobile Home Park(?![\p{L}\d])/u.test(text.slice(h.index)));
+    if (key === "lead") hits = hits.filter((h) => !(h[0] === "Lead" && / at $/.test(text.slice(0, h.index))));
     if (!hits.length) continue;
     const elAt = (i) => at.filter(([s]) => s <= i).pop()[1];
     const own = line.closest("details[data-card]")?.getAttribute("data-card") ?? page, isCard = (id) => (card instanceof RegExp ? card.test(id) : id === card);
@@ -151,6 +163,31 @@ function read(rep, lang, w, page = null) {
     out.push({ ...base, word: m[0], bad, at: text.slice(Math.max(0, m.index - 60), m.index + 60).replace(/\s+/g, " ") });
   }
   return out;
+}
+// The names left out above must not hide a real miss: a line about silver in the water still fails with no link, also beside one of those names, and passes with one.
+{
+  const bad = (html) => { const { window: w } = new JSDOM(`<section id="sec-water">${html}</section>`); return read(w.document.body, "en", w).filter((x) => x.key === "silver" && x.bad?.length).length; };
+  const LINK = '<a class="term" href="/science/other-chemicals/">Silver</a> (Ag)';
+  for (const [html, want] of [["<p>Silver Dollar Shooters Club</p>", 0], ["<p>Silver Palm Mobile Homes</p>", 0], ["<p>Silver: over the limit in May 2024</p>", 1], ["<p>Silver Dollar Shooters Club: silver, over the limit in May 2024</p>", 1],
+    ["<p>Silver Palm Estates</p>", 1], ["<p>Silver Dollar Park</p>", 1], [`<p>${LINK}: over the limit in May 2024</p>`, 0]]) if (bad(html) !== want) { console.log(`FAIL self-check on silver: ${html}`); process.exit(1); }
+}
+// The same for the factory chemical: sulfate in the water still fails with no link, also beside that name.
+{
+  const bad = (html) => { const { window: w } = new JSDOM(`<section id="sec-nearby">${html}</section>`); return read(w.document.body, "en", w).filter((x) => x.key === "sulfate" && x.bad?.length).length; };
+  for (const [html, want] of [["<p>Hydrazine sulfate (1:1)</p>", 0], ["<p>Sulfate: over 250 mg/L</p>", 1], ["<p>Hydrazine sulfate (1:1), and sulfate in the water</p>", 1], ["<p>Hydrazine sulfate</p>", 1]])
+    if (bad(html) !== want) { console.log(`FAIL self-check on sulfate: ${html}`); process.exit(1); }
+}
+// The same for that gas: fluoride in the water still fails with no link, also beside that name.
+{
+  const bad = (html) => { const { window: w } = new JSDOM(`<section id="sec-nearby">${html}</section>`); return read(w.document.body, "en", w).filter((x) => x.key === "fluoride" && x.bad?.length).length; };
+  for (const [html, want] of [["<p>(Sulfuryl fluoride)</p>", 0], ["<p>Fluoride, tested in 3 nearby wells</p>", 1], ["<p>Sulfuryl fluoride, and fluoride in a well</p>", 1], ["<p>Calcium fluoride</p>", 1]])
+    if (bad(html) !== want) { console.log(`FAIL self-check on fluoride: ${html}`); process.exit(1); }
+}
+// The same for the mobile home park: iron in the water still fails with no link, also beside that name.
+{
+  const bad = (html) => { const { window: w } = new JSDOM(`<section id="sec-water">${html}</section>`); return read(w.document.body, "en", w).filter((x) => x.key === "iron" && x.bad?.length).length; };
+  for (const [html, want] of [["<p>Iron Bowl Mobile Home Park</p>", 0], ["<p>Iron: over the limit in May 2024</p>", 1], ["<p>Iron Bowl Mobile Home Park: iron, over the limit in May 2024</p>", 1], ["<p>Iron Bowl Estates</p>", 1]])
+    if (bad(html) !== want) { console.log(`FAIL self-check on iron: ${html}`); process.exit(1); }
 }
 /** Places that between them show every kind of line, from the data the site was built with. */
 const part0 = () => (process.env.PART ?? "0/1").startsWith("0/");

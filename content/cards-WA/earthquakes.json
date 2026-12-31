@@ -1,0 +1,124 @@
+{
+  "id": "earthquakes",
+  "name": "Earthquakes",
+  "category": "climate",
+  "what_it_is": "An earthquake is a sudden slip deep in the ground that shakes everything above it. It can break homes, water and sewer pipes, and gas lines, even far away.",
+  "where_it_comes_from": "Washington has one of the highest risks of large, damaging earthquakes of all 50 states, its Geological Survey says. The plate under the Pacific pushes below the land along a huge fault off the coast, called the Cascadia subduction zone. There are also many shallow faults, as far east as Walla Walla. Small quakes happen every day, and most are too small to feel. No one can say when the next big one will come.",
+  "health": [
+    {
+      "statement": "Most deaths in earthquakes come from buildings that fall. In a 1994 Los Angeles earthquake, most people who went into the hospital had fallen or been hit by something.",
+      "certainty": "strong",
+      "who_studied": "A 2013 review of earthquakes around the world from 1980 to 2009 found that injuries from falling buildings were the main cause of death. After the 1994 Northridge earthquake in Los Angeles, researchers checked coroner and hospital records and found 171 people: 33 who died and 138 who went into the hospital. Older people were hurt more often.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "After a big disaster, sickness can likely spread when many people have to live close together without clean water and toilets. Fear of germs from dead bodies is mostly a mistake.",
+      "certainty": "moderate",
+      "who_studied": "A 2007 review by World Health Organization scientists of outbreaks after natural disasters around the world. It is about disasters of many kinds, not only earthquakes.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Earthquakes may raise the chance of a heart attack afterward.",
+      "certainty": "low",
+      "who_studied": "A 2018 review of 26 studies of 12 earthquakes. Heart attacks or heart deaths went up after nine of them, but not clearly after three, including Loma Prieta in California. These studies can't prove the cause.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Many survivors likely have lasting stress, such as bad dreams, fear or trouble sleeping. It is common, and there is help for it.",
+      "certainty": "moderate",
+      "who_studied": "A 2016 review of 46 articles with 76,101 earthquake survivors found that about 1 in 4 had post-traumatic stress disorder. The studies differed a lot, from about 1% to 83%, and many were of very deadly earthquakes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "People in older homes and brick buildings. People near the ocean, because a big quake can bring a tsunami. People who can't move fast, and those who care for small children. People who need power for medical equipment, medicine kept cold, or regular treatment. Anyone without extra water, because pipes can be out for a long time.",
+  "limits": [
+    {
+      "label": "Water to store",
+      "value": "1",
+      "unit": "gallon a day for each person",
+      "note": "For at least 3 days, and 2 weeks if you can. Store extra for pets, for pregnant or sick people, and for hot places.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Boil water to kill germs",
+      "value": "1",
+      "unit": "minute at a hard, rolling boil",
+      "note": "That is the state's advice. EPA says the same, but to boil for 3 minutes if you are above 5,000 feet, as high in the mountains.",
+      "source": "https://doh.wa.gov/sites/default/files/2026-10/331-115.pdf"
+    },
+    {
+      "label": "Plain bleach to kill germs, if you can't boil",
+      "value": "8",
+      "unit": "drops of 6% bleach in a gallon of clear water",
+      "note": "Stir and wait 30 minutes. With 8.25% bleach, use 6 drops. Cloudy water: filter it through a clean cloth and use twice as much. Use only plain, unscented bleach with no added cleaners.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "When the ground shakes: drop to your hands and knees, cover your head and neck, get under a strong table, and hold on until it stops. In bed, stay there and cover your head with a pillow. Outside, stay away from buildings and wires. Driving, stop in an open place and stay in the car. Expect more shaking.",
+      "cost": "free",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "Smell gas or see a broken gas line? Get everyone out. Don't touch light switches, matches or lighters. Call 911 and the gas company from far away. Shut the outside valve only if it's safe. Let a professional reopen it. No power? Generators, camp stoves and grills stay outside, 20 feet or more from doors and windows. Fumes can kill.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "After a big quake, don't trust the tap until officials say it's fine to drink. Use bottled water first, above all for baby formula. None? Boil it hard for 1 minute, or use plain bleach (amounts on this card). Never mix bleach with ammonia. Boiling and bleach don't take out fuel or chemicals, and boiling makes nitrate and arsenic stronger.",
+      "cost": "free",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Store water now: 1 gallon a day for each person, for at least 3 days, or two weeks if you can. Add a few bottles each week. Add food, medicine, a flashlight, a battery radio, sturdy shoes and baby supplies. Do you need power for a medical machine? Ask your supplier for a backup.",
+      "cost": "varies",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "Make your home safer. Fasten bookcases and other tall furniture to the wall. Put latches on cabinets. Learn where to shut off your gas, water and power. In each room, pick a strong table or an inside wall away from windows. Renting? Ask your landlord before you drill.",
+      "cost": "about $5-40",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "Ask your insurance company, in writing, if your policy covers earthquake damage. Don't assume it does. Ask the price and how much you would pay first.",
+      "cost": "free to ask",
+      "source": "https://www.ready.gov/earthquakes"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone is hurt or trapped, or there is a fire or a gas leak. Save the phone for emergencies. If you are trapped, send a text or bang on a pipe or wall instead of shouting.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Washington Geological Survey",
+      "why": "Its page explains earthquakes and faults in Washington.",
+      "url": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/earthquakes-and-faults"
+    },
+    {
+      "name": "211 (dial 2-1-1)",
+      "why": "Shelter and local help after a disaster.",
+      "url": "https://www.211.org/"
+    },
+    {
+      "name": "State Department of Health, water in an emergency",
+      "why": "How to store water and make it safe to drink.",
+      "url": "https://doh.wa.gov/sites/default/files/2026-10/331-115.pdf"
+    }
+  ],
+  "honest_limits": "No one can say what day an earthquake will come. This report doesn't rate your county or show the faults near you. Maps show areas, not your house. Only an engineer or a contractor who knows this work can look at your building. The health studies are from other places, many with much deadlier earthquakes.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. "
+}

@@ -1,0 +1,88 @@
+{
+  "where_it_comes_from": "Las casas construidas antes de 1978 probablemente tienen algo de pintura con plomo, muchas veces debajo de capas más nuevas. El polvo se junta en las repisas de las ventanas, los pisos, los porches y las escaleras, y lijar o raspar pintura vieja durante reparaciones lo esparce. Muchas casas de Las Vegas son más nuevas, pero las zonas viejas de la ciudad, Reno y los pueblos viejos del ferrocarril y de las minas tienen muchas casas viejas. El distrito de salud del condado de Clark contó 170 casos de envenenamiento por plomo en 2023, 194 en 2024 y 173 en 2025. Su informe no da las edades ni dice cuántos fueron por pintura. Las personas que nunca se hacen la prueba no aparecen ahí.",
+  "health": [
+    {
+      "statement": "El plomo sí daña el aprendizaje y la atención de los niños, aun en niveles bajos, y parte del daño puede ser permanente. No se ha encontrado ningún nivel de plomo en la sangre que sea seguro para los niños.",
+      "certainty": "strong",
+      "who_studied": "La revisión de los CDC para su actualización de 2021 del valor de referencia de plomo en la sangre, y un estudio combinado de 1,333 niños seguidos desde que nacieron o eran bebés en siete países, que encontró puntajes de IQ (coeficiente intelectual) más bajos a medida que subía el plomo en la sangre, incluso en niveles de menos de 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "La mayoría de los niños con plomo en la sangre no se ven ni actúan enfermos, así que una prueba de sangre es la única manera de saber.",
+      "certainty": "strong",
+      "who_studied": "Guía de los CDC para padres y médicos.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "En los estudios, enseñar a las familias sobre el plomo o limpiar más el polvo, por sí solos, no bajaron claramente el plomo en la sangre de los niños. Se sigue recomendando limpiar, pero eso no reemplaza arreglar la pintura que se está pelando y hacerle la prueba a su hijo.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión Cochrane de 2020 de 17 ensayos con 3,282 niños menores de 6 años, la mayoría en barrios de bajos ingresos de ciudades de Norteamérica. La educación o el control del polvo, por sí solos, no mostraron una baja clara del plomo en la sangre. Los revisores dijeron que se necesitan mejores ensayos que arreglen varias fuentes de plomo a la vez.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida al médico de su hijo una prueba de plomo en la sangre. Los niños con Nevada Medicaid o Nevada Check Up deben tenerla a los 12 y 24 meses, o al menos una vez antes de los 6 años si faltó. Una lista de preguntas no cuenta como prueba. Para otros niños, la ley solo la recomienda, así que quizá usted tenga que pedirla.",
+      "cost": "pregunte cuánto cuesta; con Medicaid la prueba es obligatoria",
+      "source": "https://www.nnph.org/files/phd/epi-news/2023/Vol%2043%20No%2022%2010-13-2023%20Childhood%20Lead.pdf"
+    },
+    {
+      "step": "Limpie cada semana con agua: trapee los pisos con el trapeador mojado y limpie las repisas y los huecos de las ventanas con un trapo húmedo. No barra en seco. Lave seguido las manos y los juguetes de los niños, y quítense los zapatos en la puerta.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/lead/reduce-risk-lead-exposure-home"
+    },
+    {
+      "step": "Mantenga a los niños lejos de la pintura pelada y de las superficies que muerden, como las repisas de las ventanas. Cubra esos lugares con papel adhesivo (contact) o cinta adhesiva gruesa (duct tape) hasta que se arreglen.",
+      "cost": "unos $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "¿Va a rentar o comprar una casa de antes de 1978? En la mayoría de los casos le deben dar, antes de firmar, un formulario de divulgación sobre el plomo, el folleto 'Protect Your Family From Lead' (Proteja a su familia del plomo) y una advertencia sobre el plomo en el contrato de renta o de venta. Los compradores tienen 10 días para hacer revisar la casa. No entran en la regla: las rentas de 100 días o menos, las ventas por ejecución hipotecaria (foreclosure), y la mayoría de los estudios y viviendas para personas mayores donde no vive un niño menor de 6 años.",
+      "cost": "gratis",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    },
+    {
+      "step": "No lije ni raspe pintura vieja usted mismo. En casas de antes de 1978, toda persona pagada por un trabajo que daña la pintura debe tener el certificado 'lead-safe' (trabajo seguro con plomo) de la EPA, también los arrendadores y sus trabajadores. Los trabajos muy pequeños no lo necesitan: hasta 6 pies cuadrados en un cuarto o 20 afuera, pero cambiar ventanas siempre sí. Pida ver el certificado. ¿No lo tiene? Llame al 1-800-424-5323.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    },
+    {
+      "step": "¿Renta, y la pintura se está pelando en una casa de antes de 1978? Avise a su arrendador (landlord) en una carta con fecha y guarde una copia. Pida que el trabajo lo haga una persona con el certificado 'lead-safe', con los niños y las mujeres embarazadas lejos hasta que termine la limpieza. Para conocer sus opciones, llame al 702-895-1971 en la zona de Las Vegas, o a la ayuda legal en la zona de Reno, 775-329-2727.",
+      "cost": "gratis",
+      "source": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/landlord-tenant-disputes/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Childhood Lead Poisoning Prevention Program (programa de prevención del envenenamiento infantil por plomo; 702-895-5067)",
+      "why": "Preguntas sobre el plomo y los niños en todo Nevada. De lunes a viernes, de 8 a 5.",
+      "url": "https://nvclppp.org/"
+    },
+    {
+      "name": "Southern Nevada Health District: distrito de salud del sur de Nevada (702-759-1000)",
+      "why": "El plomo y los niños en el condado de Clark. Pida el programa de plomo.",
+      "url": "https://www.southernnevadahealthdistrict.org/community-health-center/clppp/screening-protocols-for-health-care-providers"
+    },
+    {
+      "name": "National Lead Information Center: centro nacional de información sobre el plomo (1-800-424-5323, 1-800-424-LEAD)",
+      "why": "Reporte a un contratista sin el certificado 'lead-safe', o si no le dieron el formulario de divulgación sobre el plomo al rentar o comprar una casa vieja.",
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    },
+    {
+      "name": "El médico o la clínica de su hijo",
+      "why": "Pregunte sobre una prueba de plomo en la sangre.",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    }
+  ],
+  "honest_limits": "Solo podemos adivinar a partir del año en que se construyeron las casas de su zona. Eso no le dice si su casa tiene pintura con plomo ni si se está pelando. Solo una inspección de la pintura o una evaluación de riesgos puede decirlo sobre su casa, y solo una prueba de sangre puede decirlo sobre su hijo. El plomo también viene de la tierra, de tuberías viejas de agua, de algunas especias importadas, de trastes de barro y de algunos remedios, que esta tarjeta no cubre. No encontramos una cuenta de casos de plomo de todo Nevada, ni una página de Nevada que diga quién paga la prueba si su hijo no tiene seguro. No revisamos si hay programas que paguen por arreglar la pintura con plomo. Pregunte por ellos al programa estatal.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/lead-paint-old-homes.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

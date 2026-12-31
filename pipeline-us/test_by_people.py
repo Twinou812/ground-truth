@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import geopandas as gpd, shapely
-from by_people import MILE, home_part, pieces, settle, shares
+from by_people import MILE, fill, home_part, pieces, settle, shares
 
 CRS = "EPSG:3338"
 box = lambda x, y, w, h: shapely.box(x * MILE, y * MILE, (x + w) * MILE, (y + h) * MILE)
@@ -80,4 +80,23 @@ assert "2170050 Shively" in stops(z3, t3, p3, {k: v for k, v in n3.items() if k 
 print("ok any other town without a count stops it by name")
 assert "21111000100" in stops(z3, t3, p3, {**n3, "2148000": 0})
 print("ok a tract that loses its people stops it too")
-print("by_people: 12 passed")
+# Brentwood: neither the town, nor its tracts, nor its ZIP area has a count in the survey
+t4 = frame(GEOID=["36103145601", "36103145602", "36103146000"], geometry=[box(0, 0, 4, 4), box(4, 0, 4, 4), box(8, 0, 4, 4)])
+p4 = frame(GEOID=["3608026", "3600002"], NAME=["Brentwood", "Next"], geometry=[box(0, 0, 8, 4), box(8, 0, 4, 4)])
+z4, n4 = frame(zcta=["11717", "11722"], geometry=[box(0, 0, 8, 4), box(8, 0, 4, 4)]), {"36103146000": 5000, "3600002": 5000}
+c4 = lambda: {"36103145601": 3000, "36103145602": 4000, "36103146000": 1, "01001000100": 700}
+now = fill(t4.GEOID, n4, c4)
+got = pieces(z4, t4, p4, now).groupby("zcta").n.sum()
+assert abs(got["11717"] - 7000) < 1 and abs(got["11722"] - 5000) < 1 and "36103145601" not in n4, got
+print("ok where the survey left a town's tracts out, they have the 2020 Census's people, and a tract with a count keeps its own")
+def never():
+    raise AssertionError("asked for the 2020 count, and no tract needs it")
+assert fill(["36103146000"], n4, never) is n4 and fill(["01001000100"], n4, c4) == n4
+print("ok nothing changes where every tract has a count, or in a county that isn't named")
+try:
+    fill(["36103888888"], n4, c4)
+    raise AssertionError("it went on")
+except SystemExit as e:
+    assert "36103888888" in str(e)
+print("ok a tract there with no count anywhere stops it by name")
+print("by_people: 15 passed")

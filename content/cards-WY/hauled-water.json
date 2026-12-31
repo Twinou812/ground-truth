@@ -1,0 +1,123 @@
+{
+  "id": "hauled-water",
+  "name": "Hauled water and cisterns (homes with no water pipe)",
+  "category": "water",
+  "what_it_is": "Some Wyoming homes have no water pipe. Families carry water home in jugs, or truck it to a cistern (a storage tank, often underground). Others haul for a while because a well ran dry or a pipe broke.",
+  "where_it_comes_from": "We found no full count of homes that haul water here. A 2020 news report, using census numbers, said more than 800 Wyoming homes lack full plumbing. That isn't the same as hauling, because a home with a cistern can have full plumbing. Near Pavillion, the state put in 19 cisterns in the winter of 2013 to 2014 and planned 16 more. Treated town water was trucked to those homes. The water aid was set to last six to eight years, and we didn't find what came after. On the Wind River Reservation, we found no count of homes that haul.",
+  "health": [
+    {
+      "statement": "When homes in rural Alaska get piped water, people likely have fewer lung, skin and stomach infections.",
+      "certainty": "moderate",
+      "who_studied": "A study of 1,032 people in four western Alaska villages, 3 years before and 3 years after pipes came. Water use rose from about 1.5 to 25.7 gallons a day per person. Clinic visits fell 16% for breathing infections, 20% for skin infections and 38% for stomach infections. There was no comparison village, and one village where only some homes got pipes had no clear change.",
+      "sources": [
+        "PMID:26837837",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+      ]
+    },
+    {
+      "statement": "Living where few homes have piped water may raise the risk of a hospital stay for pneumonia, flu or skin infections. Having enough water to wash with seems to matter, not only clean water to drink.",
+      "certainty": "low",
+      "who_studied": "A study of hospital records of rural Alaska Native people, 2000 to 2004. Regions where fewer homes had water had about 2.5 times the hospital stays for pneumonia and flu, and about 1.9 times for skin infections. Stays for diarrhea did not differ. It compared places, not people, so it can't prove the cause. Crowded homes or low income could play a part.",
+      "sources": [
+        "PMID:18382002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636427"
+      ]
+    },
+    {
+      "statement": "Water stored at home likely picks up germs, even if it was clean at the start.",
+      "certainty": "moderate",
+      "who_studied": "Tests of stored water in 43 homes without pipes in two Alaska Native villages, 2018 to 2019. About 30 in 100 samples had coliform bacteria, a warning sign, and 2 in 100 had E. coli. Some of that water came from rivers, rain or ice, so not all the germs got in at home.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469"
+      ]
+    },
+    {
+      "statement": "A home handwashing station with its own water tank may help people wash with fresh water more often. We don't know yet how much illness it prevents.",
+      "certainty": "low",
+      "who_studied": "Interviews with 147 households in 14 Alaska Native communities that got a unit called Mini-PASS. Of 139 that said how they wash, 65% mostly used the station, and homes that had it longer were more likely to use it. They also seemed to haul a little more water, but that could be chance.",
+      "sources": [
+        "PMID:41134308"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies and young children, elders, people with weak immune systems, and large families sharing a small water supply. It is also harder for people who can't lift or carry much, who have no truck, or who live far from a fill station. Winter storms can close roads for days, so a home that hauls can run out.",
+  "limits": [
+    {
+      "label": "Water use where health benefits show",
+      "value": "8-14",
+      "unit": "gallons a day per person",
+      "note": "From a training guide for Alaska water operators. It counts washing as well as drinking. It is a goal, not a law.",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "label": "Used in study villages before pipes",
+      "value": "1.5",
+      "unit": "gallons a day per person",
+      "note": "After pipes came, it was 25.7.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Fill up only where water is treated for drinking. Ask the town or water system first, because some water may be meant for livestock or work crews. Don't drink from a creek, stock pond, stock tank or old windmill well.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "Keep drinking water in a jug with a small opening and a tight lid. Pour it, don't dip. Never use one that held fuel, farm chemicals or bleach. Clean it often: wash with dish soap, rinse, then shake with 1 teaspoon of plain, unscented bleach in 1 quart of water. Wait 30 seconds, pour it out, and let it air dry.",
+      "cost": "varies",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "Cistern of treated water, but germs may have got in? CDC says: shut the valves to any softener or filter. Add 3 cups of plain, unscented bleach per 100 gallons of water. Run each tap until you smell bleach. Wait at least 12 hours. Drain, refill with clean water, and run the taps until the smell is gone. Don't drink before then.",
+      "cost": "cost of bleach and a refill",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "Never climb or lean into a cistern. The air inside can kill you. Never mix bleach with ammonia. Keep children away from the open lid. CDC says drain the bleach water to a sewer. No sewer? Keep it out of creeks and lakes, and don't put a whole tank in a septic system. Pump it onto open ground, far from the well, garden and animals.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/print/document-search/pub2476"
+    },
+    {
+      "step": "Flood water, storm debris or fuel in the cistern? Don't use it. Bleach doesn't work well after a flood, and nothing you add takes out fuel or farm chemicals. Use bottled water. Have a tank cleaner or water hauler drain and clean it from outside, then test for germs. For bottles, call the state's farm lab: 307-742-2984.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "No treated water at all? Let it settle or strain it, then boil it hard for 1 minute, or 3 minutes above 6,500 feet. Never run a camp stove or grill indoors: the fumes can kill. For a baby, use bottled water or ready-to-feed formula. Boiling makes nitrate, arsenic and uranium stronger, and can't fix fuel or farm chemicals.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Ask to get connected, and get on the list even if it is long. On the Wind River Reservation, call the tribe's water office: 307-332-3458 for Fort Washakie, or 307-332-6120 for Ethete and Arapahoe. Ask about help from the Indian Health Service too. Elsewhere, call the nearest town or water district, and ask when.",
+      "cost": "free to ask",
+      "source": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Shoshone Utility Organization, Fort Washakie (307-332-3458)",
+      "why": "Tribal water at Fort Washakie. For Ethete or Arapahoe, start with the Northern Arapaho Tribe's main office, 307-332-6120.",
+      "url": "https://easternshoshone.org/wp-content/uploads/2025/05/2024-CCR-Fort-Waskakie-WY-PWS.pdf"
+    },
+    {
+      "name": "EPA Region 8, Wyoming's drinking water office (1-800-227-8917)",
+      "why": "Ask if a fill station's water is tested, and about any notice.",
+      "url": "https://www.epa.gov/system/files/documents/2026-12/water_ops_contact_20261222.pdf"
+    },
+    {
+      "name": "Wyoming Department of Agriculture lab, Laramie (307-742-2984)",
+      "why": "Test bottles for a cistern or a well.",
+      "url": "https://agriculture.wy.gov/water-testing"
+    },
+    {
+      "name": "Wyoming 2-1-1 (dial 2-1-1, or text your ZIP code to 898211)",
+      "why": "Local help with shelter, food, rent and bills. People answer on weekdays. We didn't find anyone at night.",
+      "url": "https://health.wyo.gov/publichealth/prevention/wivpp/suicide-prevention/other-helplines/"
+    }
+  ],
+  "honest_limits": "We found no Wyoming page on how to haul water, clean a cistern or get rid of its bleach water. We found no list of fill stations, and no rule on who may sell hauled water, so ask a hauler where the water comes from. Records on hauled water at Wind River are missing. That doesn't mean no one hauls there. The health studies were done in Alaska villages, and we found none like them in Wyoming. They can't tell you if your own water is clean today. Only a test can. Having no pipe is not a family's fault.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Wyoming card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked South Dakota card. Dates read are December 29, 2026 unless said. 800 homes: https://www.wyomingpublicmedia.org/post/report-highlights-corners-mountain-west-lacking-running-water (census survey 2017; confirm the year of the story). Pavillion: https://www.wyomingpublicmedia.org/natural-resources-energy/2014-05-06/water-deliveries-begin-to-pavillion . Called December 31, 2026, number is right: 307-332-6120 (Northern Arapaho Tribe), 307-332-3458 (Shoshone Utility). Only the number was checked, not the open questions."
+}

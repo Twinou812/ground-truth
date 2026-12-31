@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Germs can reach a well or a spring from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap or a bad seal. City water is treated, but pipe breaks, floods and storms can lead to boil notices. In the last five years, two community systems had an E. coli violation: Murfreesboro, in 2023, and South Blount, in 2025 (Ground Truth counted them in EPA's file on December 30, 2026). EPA's file says both are fixed.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Tennessee.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "If a test finds any coliform bacteria, find how they get in, disinfect the well and test again.",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "EPA doesn't regulate private wells, and Tennessee has no rules for their water quality. The state says to test for germs every year, but testing is up to the owner.",
+      "source": "https://www.tn.gov/health/waterborne.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there is a notice about your water? Call your water company (the number is on your bill). Ask which kind it is: 'boil' or 'do not drink.' The steps are different. No answer? Try the state's Division of Water Resources: 615-532-0625.",
+      "cost": "free",
+      "source": "https://www.tn.gov/environment/contacts.html"
+    },
+    {
+      "step": "'Boil water' notice: boil hard for 1 minute (3 minutes is fine too), then let it cool. Do this for drinking, cooking, ice, brushing teeth and pets, even with a filter. For a baby, use ready-to-feed formula if you can. Give small children a sponge bath. Boiling kills germs. It doesn't take out lead, nitrate, metals, algae toxins or fuel.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "'Do not drink' notice, or water that smells like fuel: don't boil it. Boiling doesn't help, and it makes nitrate and arsenic stronger. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. If the notice says 'do not use,' don't wash with it either.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well or a spring? The state says to test for germs every year. Test after a flood, a repair, or a change in the water too. Some homes can get a free test. Ask the state health department: 615-741-7247.",
+      "cost": "free for some; varies by lab",
+      "source": "https://www.tn.gov/health/waterborne.html"
+    },
+    {
+      "step": "Test found germs? Use bottled water until a new test finds no coliform. If you have none, boil hard for 1 minute. Boiling makes nitrate and arsenic stronger, so don't give boiled well water to a baby unless a test shows both are low.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/coliform-bacteria"
+    },
+    {
+      "step": "Then find how germs get in, like a cracked cap or a septic tank close by. The state says to disinfect the well and test again. If germs stay, you may need equipment that treats the water all the time. Test once more a few months later, because germs can come back.",
+      "cost": "varies",
+      "source": "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality/well-water.html"
+    },
+    {
+      "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. Don't drink the water or wash with it. Have the well disinfected and tested before you use it. Boiling won't take out farm chemicals or fuel.",
+      "cost": "varies",
+      "source": "https://www.tn.gov/health/waterborne.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask for its newest test results.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "State Division of Water Resources (615-532-0625)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://www.tn.gov/environment/contacts.html"
+    },
+    {
+      "name": "Your local health department",
+      "why": "Ask how to get a home well tested, and the price.",
+      "url": "https://www.tn.gov/health/contact.html"
+    },
+    {
+      "name": "State health department, environmental health (615-741-7247)",
+      "why": "Questions about a home well, chemicals or your health.",
+      "url": "https://www.tn.gov/health/eep.html"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one good test doesn't mean the well stays that way. A standard E. coli test doesn't tell you whether the dangerous kinds are there. Area data says nothing about your own well; only testing does. The state has a list of boil notices, but almost all of it was blank when we read it on December 30, 2026, so ask your water company too. When EPA's record says 'archived', the paperwork is closed. It doesn't show that the water got better.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Tennessee card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

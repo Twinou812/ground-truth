@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "Las instalaciones de ciertas industrias (como plantas químicas, acereras, refinerías, plantas de luz y de metales) con 10 o más trabajadores de tiempo completo deben reportar si usan más de cierta cantidad de un químico de la lista. Los números son casi siempre cálculos anuales de las propias compañías. En Pensilvania hay 1,033 instalaciones en el archivo de la EPA para 2025 (Ground Truth las contó el 25 de diciembre de 2026). En el condado de Allegheny, el departamento de salud del condado revisa el aire. En casi todo el resto del estado, lo hace el departamento ambiental del estado.",
+  "what_you_can_do": [
+    {
+      "step": "¿Un incendio, una explosión, un olor fuerte a químicos o alguien herido? Primero aléjese, luego llame al 911. Después reporte el derrame o la fuga al estado al 1-800-541-2050, de día o de noche. No use el formulario de internet para una emergencia.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "Para olores, humo o polvo que no son una emergencia, anote la fecha, la hora, la dirección del viento y lo que nota. Luego llame al estado al 866-255-5158, entre semana de 8 a 4, o use su formulario en internet. Por teléfono no tiene que dar su nombre.",
+      "cost": "gratis",
+      "source": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "step": "En el condado de Allegheny, reporte olores y humo al departamento de salud del condado, 412-350-4636, o en su formulario en internet. Reporte cada vez que lo note. Un registro de fechas y horas ayuda al inspector.",
+      "cost": "gratis",
+      "source": "https://callcenter.alleghenycounty.us/"
+    },
+    {
+      "step": "¿Le preocupa un niño, un embarazo o un químico cerca de usted? Llame a los médicos de salud ambiental infantil de esta región, al 833-362-2243. Por sus propios síntomas, llame a su médico. Si alguien no puede respirar, llame al 911.",
+      "cost": "pregunte el costo",
+      "source": "https://www.epa.gov/children/region-3-childrens-environmental-health-mid-atlantic-states"
+    },
+    {
+      "step": "Busque una instalación cercana en ECHO de la EPA por ciudad, código postal o nombre. Su Detailed Facility Report (reporte detallado de la instalación) muestra inspecciones, infracciones, sanciones, permisos y emisiones del TRI de los últimos 5 a 10 años.",
+      "cost": "gratis",
+      "source": "https://echo.epa.gov/node/44"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Quejas al departamento ambiental del estado (866-255-5158)",
+      "why": "Un derrame, un mal olor, o agua o aire sucio. Si no puede esperar, la línea de emergencia contesta de día y de noche: 1-800-541-2050. Si alguien está en peligro, llame primero al 911.",
+      "url": "https://www.pa.gov/agencies/dep/report-incidents-and-complaints"
+    },
+    {
+      "name": "Departamento de salud del condado de Allegheny, quejas del aire (412-350-4636)",
+      "why": "Si vive en el condado de Allegheny, el condado revisa el aire, no el estado.",
+      "url": "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality"
+    },
+    {
+      "name": "Centro regional de salud ambiental infantil (833-362-2243)",
+      "why": "Médicos y enfermeras que contestan preguntas sobre niños, embarazo y químicos.",
+      "url": "https://www.epa.gov/children/region-3-childrens-environmental-health-mid-atlantic-states"
+    },
+    {
+      "name": "EPA ECHO",
+      "why": "Vea las inspecciones, las infracciones y el historial de sanciones de una instalación.",
+      "url": "https://echo.epa.gov/"
+    },
+    {
+      "name": "Programa TRI de la EPA (inventario de emisiones tóxicas)",
+      "why": "Explica lo que significan y lo que no significan los números del TRI.",
+      "url": "https://epa.gov/toxics-release-inventory-tri-program/factors-consider-when-using-toxics-release-inventory-data"
+    }
+  ],
+  "honest_limits": "Los números del TRI son cálculos anuales que reportan las propias compañías. No muestran cuándo pasaron las emisiones, no son mediciones del aire ni del agua, y no dicen qué llegó a su casa. Muchas emisiones están permitidas. La distancia por sí sola no significa daño. El TRI tampoco incluye negocios pequeños, tráfico y muchos químicos, así que un lugar sin instalaciones del TRI igual puede tener contaminación. Philadelphia tiene su propia agencia del aire. No confirmamos su número de quejas, así que si vive ahí pregunte en la línea del estado.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Pennsylvania card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER, except the ones marked as called at the end. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 1,033 facilities is a count of rows in our download of EPA's 2025 basic file. Called December 31, 2026, number is right: 866-255-5158 (state complaints line). Only the number was checked, not the open questions."
+}

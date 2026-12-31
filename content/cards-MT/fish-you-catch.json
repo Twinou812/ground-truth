@@ -1,0 +1,112 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (mercury, arsenic, PCBs, dioxins and PFOS)",
+  "category": "water",
+  "what_it_is": "Some fish in Montana waters hold chemicals you can't see, smell or taste. The most common one is mercury, a metal that builds up in the meat. In some rivers and lakes the state also found arsenic, or chemicals from old industry and firefighting foam: PCBs, dioxins and PFOS.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and some comes from rock and old mines. Small living things in the water change it into the kind that builds up in fish. Big, old fish that eat other fish hold the most, like walleye, lake trout, northern pike and smallmouth bass. The state's guide, dated April 21, 2026, gives meal limits by water, kind of fish and size. In April the state also said 21 limits were new or changed because of PFAS.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFAS likely lower the number of antibodies the body makes after some vaccines. Antibodies help fight germs. The drop seen in studies is small.",
+      "certainty": "moderate",
+      "who_studied": "The National Academies (2022) rated this link \"sufficient\" for adults and children. A 2023 review of 14 reports, with about 4,830 people and led by a consulting firm's scientists, found it most clearly for diphtheria, rubella and tetanus shots. A 2024 review of 17 studies found only a small drop and called that evidence moderate to none.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children 6 and under, and women who are pregnant, nursing or could become pregnant. The state's guide has a stricter column for them. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Walleye: the state says to avoid eating ones longer than",
+      "value": "22",
+      "unit": "inches",
+      "note": "From the state's general size list, for waters and fish not on its chart. The guide doesn't say on that page who it is for. It is advice, not a law.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Northern pike: the state says to avoid eating ones longer than",
+      "value": "28",
+      "unit": "inches",
+      "note": "From the state's general size list, for waters and fish not on its chart. The guide doesn't say on that page who it is for. It is advice, not a law.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Lake trout: the state says to avoid eating ones longer than",
+      "value": "28",
+      "unit": "inches",
+      "note": "From the state's general size list, for waters and fish not on its chart. The guide doesn't say on that page who it is for. It is advice, not a law.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Smallmouth bass: the state says to avoid eating ones longer than",
+      "value": "15",
+      "unit": "inches",
+      "note": "From the state's general size list, for waters and fish not on its chart. The guide doesn't say on that page who it is for. It is advice, not a law.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, open the state's fish guide. Find your water, the kind of fish and its length. Can't open it? Call Fish, Wildlife and Parks at 406-444-2449 and ask.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Fishing the Clark Fork River between the Bitterroot and Flathead rivers? The state says nobody should eat any fish from that stretch, of any kind or size.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Pregnant, nursing, could become pregnant, or feeding a child 6 or under? Use the stricter column in the guide. For some fish it says to eat none, even when others may eat some.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Water or fish not on the chart? Go by size. The state says to avoid smallmouth bass over 15 inches, walleye over 22, and northern pike and lake trout over 28. A meal is 8 ounces of raw fish for an adult and 4 for a child.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Keep smaller fish to eat, and let the big ones go. Fillet the fish and take off the skin and fat, because PCBs and dioxins sit there. Mercury is in the meat, so no way of cleaning or cooking takes it out.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Montana Fish, Wildlife and Parks, fisheries (406-444-2449)",
+      "why": "Ask about fish from your lake or river, and the newest guide.",
+      "url": "https://fwp.mt.gov/fish"
+    },
+    {
+      "name": "State health department, fish advice (406-417-9848)",
+      "why": "Ask what the limits mean for your health.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "honest_limits": "The limits come from the state's April 2026 guide. We read its chart by eye, twice, and both readings agreed. The state's own chart is the one to follow. This report names only some waters, and we matched them to ZIP codes ourselves, so a match can miss a place. In 2025 the state also gave advice about one kind of sucker in the Yellowstone River near Columbus. The 2026 guide doesn't name that fish, and we couldn't tell if the advice still stands, so ask. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Guide dated April 21, 2026: chart pages read as pictures twice, all cells agree. The general sizes are on page 7; page 11 says they apply to waters and species not listed. ASK who they are for. Yellowstone River shorthead redhorse advice of Feb 4, 2025: left out, ask if it stands."
+}

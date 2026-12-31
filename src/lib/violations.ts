@@ -4,7 +4,7 @@
 // The end date only closes that quarter. EPA's own words: "Archived" means "not Resolved", and a violation with an end date
 // can still be one "not returned to compliance" (ECHO's SDWA data dictionary; SDWIS Federal Reports data dictionary).
 // So nothing here is ever called fixed, and quarters in a row read as one run.
-import type { OlderViolation, Violation, WaterSystem } from "./types";
+import type { FilesDiffer, OlderViolation, Violation, WaterSystem } from "./types";
 
 export interface VioLine {
   contaminant: string;
@@ -20,14 +20,26 @@ export interface VioLine {
   fromStart: boolean;
   /** A measured limit, not a treatment or paperwork rule. */
   limit: boolean;
+  /** EPA files it for a year or more that runs past the newest quarter on record. */
+  ahead?: boolean;
   /** EPA marks every record in the line Resolved. */
   resolved: boolean;
+  /** One of EPA's two files has it resolved, the other open. */
+  disputed?: true;
   /** How many of EPA's violations the line stands for. */
   count: number;
   /** An open line that stands for several records: the newest one's start. */
   lastBegin?: string;
   /** How many lines would read exactly like this one, such as one rule broken in two ways in the same months. They are one line. */
   same: number;
+}
+
+/** The careful side: a violation that EPA's big download has resolved and its Envirofacts database still has open, or as "Known"
+ * (EPA's dictionary: still in noncompliance, for a period with an end date), is shown as open.
+ * The data file keeps what the big download says; this is only how the report reads it. */
+export function asOpen(list: Violation[], differs?: FilesDiffer[]): Violation[] {
+  const both = (differs ?? []).filter((d) => (d.kind === "real" && d.letter === "O") || (d.kind === "status" && d.says === "Resolved" && d.letter === "K"));
+  return both.length ? list.map((v) => (!isOpen(v) && both.some((d) => d.contaminant === v.contaminant && d.begin === v.begin) ? { ...v, end: "open", returned_to_compliance: false, status: null, fixed: null, disputed: true as const } : v)) : list;
 }
 
 /** A violation EPA hasn't closed. */
@@ -69,6 +81,13 @@ export function newestQuarterEnd(systems: Pick<WaterSystem, "violations_5y">[]):
   return newest.length ? lastDay(Math.max(...newest)) : null;
 }
 
+/** The last day that the records behind the lines marked "now" go through. A few systems' records reach a quarter that most of the state's don't yet,
+ * and then the note under a line must not name an older month than the line does. Null when the lines don't all end together: the note then names none. */
+export function recordsReach(lines: Pick<VioLine, "kind" | "end" | "ahead">[], newest: string): string | null {
+  const ends = new Set(lines.filter((l) => l.kind === "now").map((l) => (l.ahead || !l.end ? newest : l.end)));
+  return ends.size === 1 ? [...ends][0] : null;
+}
+
 /** How urgent a violation is to health: lower is more urgent. E. coli
  * can make people sick within days; nitrate harms babies fast; then the rest. */
 export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
@@ -80,6 +99,7 @@ export function urgency(v: Pick<Violation, "contaminant" | "rule">) {
   if (c.includes("lead") || c.includes("copper")) return 3;
   if (c.includes("turbidity") || c.includes("surface water treatment") || c.includes("disinfect")) return 3;
   if (c.includes("arsenic")) return 4;
+  if (c.includes("limit, set for ")) return 5.5;   // a state's limit for taste or color: after everything set for health
   return 5;
 }
 
@@ -121,7 +141,7 @@ export function violationLines(list: Violation[], newest: string | null, start?:
   const groups = new Map<string, { v: Violation; from: number; to: number }[]>();
   const one = (v: Violation, kind: "open" | "past"): VioLine => ({
     contaminant: v.contaminant, rule: v.rule, kind, begin: v.begin, end: kind === "open" ? null : v.end, quarters: 0, fromStart: false,
-    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1,
+    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1, ...(v.disputed ? { disputed: true as const } : {}),
   });
   // A state can file a missing license as one record for each month, and leave every one of them open. "Not fixed yet, 14 months so far"
   // on each would read as ten troubles, so they are one line with the first and the newest month.
@@ -147,9 +167,11 @@ export function violationLines(list: Violation[], newest: string | null, start?:
       const first = run[0].v;
       const last = run.reduce((a, b) => (b.to > a.to ? b : a)).v;
       const quarters = quarterOf(first) === null ? 0 : (Math.max(...run.map((r) => r.to)) - run[0].from + 1) / 3;
+      const ahead = quarters === 0 && !!newest && last.end > newest && wholeMonths(last)![1] - wholeMonths(last)![0] >= 11;      // one month in a newer quarter is over
       lines.push({
         ...one(first, "past"), end: last.end, quarters, count: run.length,
-        kind: quarters > 0 && !!newest && last.end >= newest ? "now" : "past",
+        kind: quarters > 0 && !!newest && last.end >= newest || ahead ? "now" : "past",
+        ...(ahead ? { ahead } : {}),
         fromStart: quarters > 1 && !!start && run[0].from <= monthsOf(start) + 3,
         resolved: run.every((r) => r.v.status === "Resolved"),
       });
@@ -166,6 +188,19 @@ export function violationLines(list: Violation[], newest: string | null, start?:
     rank[a.kind] - rank[b.kind] ||
     (a.kind === "past" ? 0 : urgency(a) - urgency(b) || Number(a.kind === "now") - Number(b.kind === "now")) ||
     (b.end ?? b.begin ?? "").localeCompare(a.end ?? a.begin ?? ""));
+}
+
+/** What the state's own reports list and EPA's file doesn't have, one line per run of quarters. A line with no end is one the report gives no end date for, which
+ * doesn't mean it is still open. `now` is for one over a limit through the last quarter the newest report covers. */
+export function stateLines(s: Pick<WaterSystem, "state_reports">): (VioLine & { now: boolean })[] {
+  const r = s.state_reports;
+  if (!r) return [];
+  const none = r.violations.filter((v) => !v.end);
+  const lines = violationLines(r.violations.map((v) => ({ contaminant: v.contaminant, begin: v.begin, end: v.end ?? v.begin, returned_to_compliance: true })), null);
+  return lines
+    .map((l) => ({ ...l, end: none.some((v) => v.contaminant === l.contaminant && v.begin === l.begin) ? null : l.end }))
+    .map((l) => ({ ...l, now: l.limit && l.quarters > 0 && l.end === r.through }))
+    .sort((a, b) => Number(b.now) - Number(a.now) || b.begin.localeCompare(a.begin));
 }
 
 /** Violations from before the five years a report lists that EPA's file still has open, the most urgent to health first. */
@@ -197,7 +232,7 @@ function foldSame(lines: VioLine[]) {
   for (const l of lines) {
     // What the reader sees: the name, the months, the run and whether it's marked resolved. Not the rule or the exact day.
     const odd = l.end !== null && l.end < l.begin;
-    const k = [l.contaminant, l.kind, l.begin.slice(0, 7), odd ? "odd" : (l.end ?? "").slice(0, 7), l.quarters, l.fromStart, l.limit, l.kind === "past" && l.resolved].join("|");
+    const k = [l.contaminant, l.kind, l.begin.slice(0, 7), odd ? "odd" : (l.end ?? "").slice(0, 7), l.quarters, l.fromStart, l.limit, l.kind === "past" && l.resolved, !!l.disputed].join("|");
     const seen = out.get(k);
     if (!seen) out.set(k, { ...l });
     else {

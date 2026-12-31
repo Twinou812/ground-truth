@@ -1,0 +1,59 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de rocas naturales. El olor a huevo podrido normalmente lo producen bacterias que no hacen daño y que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador de agua si solo huele el agua caliente. No encontramos un conteo de pozos de Misisipi con ese olor o con sulfato alto. Los informes federales sobre el agua subterránea del estado hablan más del hierro y del color. El nivel típico de hierro pasa la guía de sabor en el acuífero poco profundo del Delta y en algunos acuíferos profundos del estado. El agua con color es típica en dos grupos de acuíferos, el Cockfield y el Oligocene.",
+  "what_you_can_do": [
+    {
+      "step": "Averigüe de dónde viene el olor. Después de estar unas horas fuera de casa, huela el agua de la llave fría y luego la de la caliente. Si solo huele el agua caliente, probablemente la causa es el calentador de agua, y un plomero le puede cambiar la varilla de ánodo.",
+      "cost": "gratis revisar; el plomero cuesta aparte",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Haga revisar el pozo para bacterias, para descartar aguas negras. Los talleres de la Mississippi Well Owner Network (red de dueños de pozos) lo hacen gratis (662-325-1788), o el departamento de salud del estado puede tomar una muestra y cobra por eso (1-855-220-0192). Para el sulfato, el Mississippi State Chemical Laboratory (laboratorio químico estatal) tenía una prueba de $30 en su lista de precios de 2024 (662-325-3428), y la de nitrato, otra señal de aguas negras, por $30 más. Llame primero para preguntar si aceptan muestras de casas.",
+      "cost": "gratis en un taller; la prueba del estado tiene un costo; sulfato y nitrato unos $30 cada uno",
+      "source": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "step": "Si el sulfato pasa de unos 500 mg/L, use agua embotellada para preparar la fórmula del bebé.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Para bajar el sulfato, la EPA dice que el intercambio iónico y la ósmosis inversa son los que mejor han funcionado. Antes de comprar un equipo para la casa, pida al vendedor una prueba de que baja el sulfato, porque no todos los filtros lo hacen.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Para un olor a huevo podrido que viene del pozo mismo: un filtro de carbón activado puede funcionar para niveles bajos (menos de 1 mg/L, aproximadamente); los niveles más altos necesitan otro tratamiento, como filtros oxidantes o cloración. Hacer una cloración de choque al pozo puede ayudar, pero el olor muchas veces regresa. Pídale a un perforador de pozos con licencia que lo haga, y nunca entre en la fosa de un pozo, porque el gas se puede acumular ahí.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi Well Owner Network (red de dueños de pozos; 662-325-1788)",
+      "why": "Programa del servicio de extensión de Mississippi State University para personas con pozo. Talleres gratis y ayuda con preguntas sobre su pozo.",
+      "url": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "name": "Pruebas de pozos privados del estado (1-855-220-0192)",
+      "why": "El departamento de salud toma y analiza muestras de pozos para bacterias. Pregunte el precio y la espera.",
+      "url": "https://extension.msstate.edu/publications/testing-residential-private-well-drinking-water-and-understanding-bacteriological-analyses"
+    },
+    {
+      "name": "Mississippi State Chemical Laboratory (laboratorio químico estatal; 662-325-3428)",
+      "why": "Precio bajo en su lista para una prueba de sulfato. Le puede dar un número, pero no decirle si el agua es segura.",
+      "url": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "name": "Lista de laboratorios privados certificados por el estado (601-576-7582)",
+      "why": "Laboratorios de Misisipi certificados para analizar agua potable. Para minerales y metales, busque uno que diga 'chemistry' (química), como Micro-Methods en Ocean Springs (228-875-6420).",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing/water-supply-certification-labs"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 4 de la EPA (404-562-9761)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de la Mississippi Band of Choctaw Indians (tribu choctaw de Misisipi).",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-MS/sulfate-and-sulfur-smell.json. Vea las reviewer_notes de ese archivo para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

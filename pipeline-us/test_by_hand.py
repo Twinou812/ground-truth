@@ -43,6 +43,9 @@ ok("and a second run of that changes nothing", apply(town, *f, areas) == [] and 
 f = files(); f[1]["rows"][0]["systems"][0] = {"pwsid": "LA0000001", "match": "community", "places": ["Town"]}
 apply(town[1:], *f, areas)
 ok("and the place of its tie by name alone", [s["match"] for s in f[1]["rows"][0]["systems"]] == ["zip_listed", "overlap"])
+f = files(); f[1]["rows"][0]["systems"][0] = {"pwsid": "LA0000001", "match": "community", "places": ["Town"]}
+apply(town[:1], *f, areas)
+ok("a tie by name alone can be taken away too", [s["pwsid"] for s in f[1]["rows"][0]["systems"]] == ["LA0000002"])
 f = files()
 apply([row("LA0000002", "unmap"), row("LA0000002", "county", en="Orleans")], *f, areas)
 ok("one that only a county is known for", f[0]["rows"][1]["counties_served"] == ["Orleans"] and not any(s["pwsid"] == "LA0000002" for r in f[1]["rows"] for s in r["systems"]))

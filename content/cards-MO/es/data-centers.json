@@ -1,0 +1,85 @@
+{
+  "where_it_comes_from": "Nuestro archivo de mapas muestra 24 centros de datos en Missouri, casi todos en la zona de Kansas City. El archivo viene de OpenStreetMap, que hacen voluntarios, así que puede faltar alguno o mostrar uno que no funciona. No encontramos una cuenta del estado para compararlo.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó el humo de diésel como causa conocida de cáncer en 2012, sobre todo por estudios de trabajadores muy expuestos, como mineros. No encontramos estudios de vecinos de centros de datos de Missouri.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan los centros de datos en Missouri, ni el efecto en el agua de un pueblo, porque no encontramos un número para todo el estado.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos un estudio de Missouri. Pida la cantidad prevista a la empresa y a la oficina de agua del pueblo.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de la Universidad de Columbia sobre estudios de Estados Unidos encontró evidencia mixta y dijo que el aumento de la demanda no era la causa principal de las alzas recientes. No encontramos un estudio de centros de datos y recibos de luz en Missouri.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones de su ciudad, pueblo o condado, y a las de planeación y zonificación. Pregunte en la oficina qué hay planeado, cuándo puede hablar la gente y cómo recibir los avisos antes.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su pueblo: ¿Cuánta agua, y de dónde? ¿Cuánto ruido en la casa más cercana? ¿Cada cuánto van a probar los generadores? ¿Quién paga las líneas de luz nuevas?",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Pida los documentos. Pida los planes a su ciudad o condado, por escrito. Para los permisos de aire y agua, pregunte al departamento ambiental del estado cómo ver el expediente: 573-751-3443.",
+      "cost": "pedir es gratis; las copias pueden costar",
+      "source": "https://dnr.mo.gov/"
+    },
+    {
+      "step": "¿Le preocupa su pozo? Analícelo y anote el nivel del agua antes de que empiece la obra. Para preguntas sobre un resultado, llame a la línea de salud del estado: 866-628-9891.",
+      "cost": "varía",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "¿Le preocupa el costo de la luz? Una ley estatal de 2025 dice que los usuarios muy grandes, como los centros de datos, deben pagar su parte de los costos. Cubre a las compañías privadas: 1-800-392-4211. ¿Luz de la ciudad o de una cooperativa? Vaya a sus juntas y pregunte quién paga las líneas nuevas. Por humo o mal olor, llame al 573-751-4817.",
+      "cost": "gratis",
+      "source": "https://psc.mo.gov/General/Utility_Tariffs_for_Large_Load_Customers"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina de su ciudad, pueblo o condado",
+      "why": "Pregunte qué hay planeado y cuándo puede hablar la gente.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Comisión estatal de servicios públicos, Public Service Commission (1-800-392-4211)",
+      "why": "Ayuda solo con compañías privadas, no con las de la ciudad ni las cooperativas.",
+      "url": "https://psc.mo.gov/General/Submit_A_Complaint"
+    },
+    {
+      "name": "Programa estatal contra la contaminación del aire (573-751-4817)",
+      "why": "Reporte humo, polvo o mal olor que no sea una emergencia.",
+      "url": "https://dnr.mo.gov/document-search/facts-open-burning-under-missouri-regulations-pub2047/pub2047"
+    }
+  ],
+  "honest_limits": "Algo que debe saber primero: esta tarjeta la escribió Claude, una IA hecha por la compañía Anthropic. Las compañías como Anthropic usan centros de datos. No investigamos qué centros de datos de Missouri puede usar Anthropic. Ground Truth no está a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces dice 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked TN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

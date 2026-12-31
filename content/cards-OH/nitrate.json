@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "Nitrate gets into groundwater mostly from farm fertilizer, septic systems and animal waste. Shallow wells, and wells near fields, barns or septic tanks, are more likely to have it. In the public records we use, 11 of 1,106 Ohio wells were over 10 mg/L, about 1 in 100. We counted that ourselves. Many of the tests are old, and the wells weren't picked at random. In EPA's records for the last five years, no Ohio community system broke the nitrate limit (Ground Truth checked on December 30, 2026).",
+  "most_at_risk": "Babies under 6 months who drink formula made with well water. Pregnant people may also want to know their level. Families on shallow wells in farm country, near a septic system, or in limestone country, where water sinks into the ground fast. City water is different: the law makes public water systems test for nitrate, so check the violations in your report.",
+  "what_you_can_do": [
+    {
+      "step": "Never boil water to get rid of nitrate. Boiling makes it stronger. No one should drink or cook with water over 10 mg/L, or use it for baby formula. If your lab says 'as nitrate,' the line is 45 instead of 10. Bathing is fine if no one swallows the water.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "Is your well over 10 mg/L? Use bottled water for drinking, cooking and baby formula today. Never tested? Use bottled water for a baby until you know. If a baby's skin or lips look bluish, get medical help right away. Call 911 if the baby has trouble breathing or won't wake up.",
+      "cost": "cost of bottled water",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Test your well for nitrate every year, and before a baby comes home. The basic germ test doesn't show it, so ask for nitrate by name. Ask your local health district if it takes the sample, and the price.",
+      "cost": "varies by lab",
+      "source": "https://odh.ohio.gov/know-our-programs/private-water-systems-program/info-for-homeowners"
+    },
+    {
+      "step": "Near corn or other crops, ask the lab about weed killers too. A good nitrate result says nothing about them.",
+      "cost": "varies by lab",
+      "source": "https://odh.ohio.gov/know-our-programs/private-water-systems-program/water-quality-treatment/quality"
+    },
+    {
+      "step": "Keep what makes nitrate away from the well. Have your septic tank pumped every 3 to 5 years. Don't store manure, or mix or store fertilizer, near the well.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/septic/how-care-your-septic-system"
+    },
+    {
+      "step": "To treat the water, get a reverse osmosis system certified for nitrate. NSF lists no pitcher or simple carbon filter for nitrate. Test the treated water before anyone drinks it. For a baby under 6 months, bottled water is still the careful choice.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your local health district",
+      "why": "It handles home wells where you live. Ask which water samples it takes, and the price.",
+      "url": "https://odh.ohio.gov/know-our-programs/private-water-systems-program/info-for-homeowners"
+    },
+    {
+      "name": "State private water program (614-644-7558)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://odh.ohio.gov/know-our-programs/private-water-systems-program"
+    },
+    {
+      "name": "State drinking water office (614-644-2752)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/contacts"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up a certified filter.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Nitrate can change with seasons, rain and nearby farming, so one test is a snapshot. Area data can't tell you your own well's level. We found no free nitrate test for wells across the state. Ohio's health department makes a new well pass germ and nitrate tests, but after that the testing is up to you.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Ohio card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Counts from public/data/OH/wells-grid.json (11 of 1,106) and water-systems.json (none)."
+}

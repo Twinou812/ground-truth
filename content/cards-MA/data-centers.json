@@ -1,0 +1,98 @@
+{
+  "where_it_comes_from": "Our map file shows 4 data centers in Massachusetts. It comes from OpenStreetMap, which volunteers build, so it can miss some. On September 8, 2026, the governor signed an order about new data centers that would use more than 25 megawatts of power. State agencies can't give one a permit until it shows it meets the state's expectations on air, water and talking with neighbors, and turns in an agreement on benefits for the community. Rules change fast, so ask your town too.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of Massachusetts data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers will use in Massachusetts, or the effect on any one town's supply, because we found no statewide number and plans are still changing.",
+      "certainty": "unknown",
+      "who_studied": "The governor's order of September 2026 names water as one of the things a large data center must show the state before it gets a permit. A data center that buys city water uses the town's supply, so ask the water company.",
+      "sources": [
+        "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in Massachusetts.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Data centers the governor's order covers",
+      "value": "more than 25",
+      "unit": "megawatts at the busiest time",
+      "note": "Executive Order 658. It is a rule about permits, not a health limit.",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Go to your town's planning board and zoning meetings. Ask if the town is writing rules for data centers, how to get the meeting notices, and when people can speak.",
+      "cost": "free",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "Ask the developer and your town, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "Ask for the papers. The Massachusetts Public Records Law gives everyone the right to see public records. If an office turns you down, you have 90 days to appeal to the state's Supervisor of Public Records: 617-727-2832. The governor's order also bars secrecy agreements between state permit offices and data center projects, except where the law allows them.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://www.sec.state.ma.us/divisions/public-records/public-records.htm"
+    },
+    {
+      "step": "Worried about water? Ask the water company if the project will use its water, and how much on a hot day. If your well drops, write down the date, take a photo and tell your local board of health.",
+      "cost": "free",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "step": "Power costs worry you? The governor's order says the state's utility office should set rates so other customers don't pay for power lines that data centers need. Questions? Call it: 877-886-5066. For smoke or dust, call the state's air quality line: 800-882-1497.",
+      "cost": "free",
+      "source": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your town's planning office",
+      "why": "Zoning, meetings and what is planned near you.",
+      "url": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+    },
+    {
+      "name": "State utility office, DPU (877-886-5066)",
+      "why": "Ask about power prices and what customers pay for.",
+      "url": "https://www.mass.gov/how-to/file-a-complaint-involving-a-gas-electric-or-water-company"
+    },
+    {
+      "name": "State Public Records Division (617-727-2832)",
+      "why": "If a town or state office won't show you a public record.",
+      "url": "https://www.sec.state.ma.us/divisions/public-records/public-records.htm"
+    },
+    {
+      "name": "State air quality line (800-882-1497)",
+      "why": "Report smoke, dust or a strong smell from a business.",
+      "url": "https://www.mass.gov/info-details/open-burning-safety"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. AI runs in data centers, so the maker of the AI that wrote this has a stake in the topic. We didn't check if it uses one in Massachusetts. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Massachusetts card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 4 mapped data centers: OpenStreetMap. Executive Order 658 read in full to section 5. Town pauses (Lowell, Westfield and others) were seen only in a search and are left out."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium and radium in soil and rock break down. It gets in through cracks and gaps in the floor and walls. The state says 1 in 5 Florida homes it has data for are over the level where EPA says to fix it, and in some areas it is 1 in 2. High levels turn up in every kind of building, even mobile homes and tall condo towers. Well water can carry radon too.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Test your home. The state gives out free kits, but its page said it was out of them when we read it on December 30, 2026. Check the page or call 1-800-543-8279. Don't want to wait? Buy one (next step).",
+      "cost": "free when they have them",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/test-kit-request-form/"
+    },
+    {
+      "step": "Renting, or no free kits left? Buy a kit at a home improvement store, or by phone at 1-800-767-7236. Ask if the price includes the lab.",
+      "cost": "varies",
+      "source": "https://epa.gov/radon/how-do-i-get-radon-test-kit-are-they-free"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed. Between 2 and 4, think about fixing it.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that send the radon outside. Ask them to check that gas, oil or wood heaters still vent outside. Get more than one price. Test again after. Opening windows isn't enough: radon is usually back about 12 hours after they close. Sealing cracks alone hasn't been shown to work well.",
+      "cost": "varies; EPA says about as much as other common home repairs",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Check the tester or contractor before you pay. Ask if they are certified for radon by a national group, and call the National Radon Helpline, 1-800-557-2366, if you aren't sure. Renting? Give your landlord the result in writing. Buying a home? Ask the seller in writing for past radon tests, and ask for a new one.",
+      "cost": "free",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/"
+    },
+    {
+      "step": "Don't smoke inside. Radon and smoking together are much worse than either one alone. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    },
+    {
+      "step": "On a well? Test the air first. If the air is high, test the water for radon too. Ask the state's radon program which labs do it and what it costs: 1-800-543-8279.",
+      "cost": "ask the price first",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State radon program (1-800-543-8279)",
+      "why": "Questions about testing, and how to find a certified tester or contractor.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "State health department, Water Programs (850-245-4250)",
+      "why": "Ask which well tests make sense where you live, and which treatment works.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. The state's 1 in 5 comes from homes that were tested, which may not be like all homes.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. QUESTION FOR 1-800-543-8279: when will free kits be back?"
+}

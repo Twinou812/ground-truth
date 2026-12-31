@@ -1,0 +1,96 @@
+{
+  "id": "old-mines",
+  "name": "Old mine openings",
+  "category": "climate",
+  "what_it_is": "Nevada has a huge number of old mine holes that nobody uses. Some are shafts that drop straight down. Others are tunnels, pits or hollow ground. They can be hard to see, and the ground around them can give way.",
+  "where_it_comes_from": "People have dug for silver, gold and other metals in Nevada since the 1800s, and many mines were just left. The state thinks there are about 300,000 old mine features, and that about 35,000 of them are a real danger. By the end of February 2025 it had listed 26,080 hazards and secured 21,349 of them, about 8 in 10. Secured often means a fence and signs, not a hole filled in.",
+  "health": [
+    {
+      "statement": "Old mines do kill and badly hurt people. The main danger is falling down a shaft. People have also died from lack of air, from cave-ins and from drowning.",
+      "certainty": "strong",
+      "who_studied": "The state's own table of accidents at old mines in Nevada since 1961. Most of the falls it lists were 20 to 200 feet. It holds only accidents someone reported.",
+      "sources": [
+        "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+      ]
+    },
+    {
+      "statement": "Deaths have become rare. The state said 2024 was the twelfth year in a row without a reported death tied to its old mines. The last death in its table is from March 2011. It lists none after that.",
+      "certainty": "moderate",
+      "who_studied": "The state minerals office's report for 2024. We didn't read its reports for 2025 or 2026.",
+      "sources": [
+        "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+      ]
+    },
+    {
+      "statement": "We don't know whether a given pile of old mine waste near a home is harmful. Some old waste in Nevada holds arsenic, lead or mercury, and only a soil test can tell.",
+      "certainty": "unknown",
+      "who_studied": "The state's 2018 plan for old mill sites near the Carson River, which sets soil limits for those three metals. We found no study of people who live near old mines across Nevada.",
+      "sources": [
+        "https://www.ndep.nv.gov/uploads/env-superfund-carson-docs/final-executed-carsonriver-ltsrp-18.pdf"
+      ]
+    }
+  ],
+  "most_at_risk": "Children and teenagers who explore, hikers, hunters, and people on off-road vehicles, above all in the dark or off the trail. Dogs fall in too: about a dozen entries in the state's table are about dogs. New residents of old mining towns may not know what is on their land.",
+  "limits": [
+    {
+      "label": "Time an owner has to secure a high-danger opening, once the state writes",
+      "value": "60",
+      "unit": "days",
+      "note": "Moderate danger: 120 days. Low danger: 180 days.",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Stay out and stay alive. Never go into an old mine, not even a few steps, and not to help a person or a pet. If someone has fallen in, call 911 and keep everyone back from the edge.",
+      "cost": "free",
+      "source": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "step": "Hiking, camping or driving off-road? Keep children close and dogs on a leash, stay on known roads and trails, and don't explore after dark. Don't walk up to look down a hole, because the edge can break.",
+      "cost": "free",
+      "source": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "step": "Found an open hole with no fence? Go back the way you came. From a safe distance, note the place on your phone's map and what you saw. Then call the Nevada Division of Minerals at 775-684-7040. Bad fence or missing sign? Tell them that too.",
+      "cost": "free",
+      "source": "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Commissions/20250529_CMR_E-Packet_(R)_Redacted.pdf"
+    },
+    {
+      "step": "Leave fences, signs, gates and plugs alone. They are what keeps the next person from falling in.",
+      "cost": "free",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    },
+    {
+      "step": "Is the opening on your own land? Stay well back from the edge, because the ground can give way. You have to secure it, even if the state hasn't written to you yet. The state says the easiest way is metal posts and barbed wire. Ask before you fill a hole: the state wildlife office must check it first, because bats and other animals may live there.",
+      "cost": "varies",
+      "source": "https://minerals.nv.gov/Programs/AML/AMLFAQ"
+    },
+    {
+      "step": "Don't swim in a flooded pit or shaft, and don't drink water from a mine. People have drowned in them. On a home well in an old mining area, test for arsenic by name.",
+      "cost": "free; a well test varies",
+      "source": "https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Someone has fallen in, is trapped, or is missing near a mine.",
+      "url": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "name": "Nevada Division of Minerals (775-684-7040)",
+      "why": "Tell them about an open mine hole, or ask about one on your land. This is the main office.",
+      "url": "https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (775-687-4670)",
+      "why": "Old mine or mill waste near a home, above all near the Carson River.",
+      "url": "https://ndep.nv.gov/environmental-cleanup/superfund/carson-river-mercury-superfund-site"
+    }
+  ],
+  "honest_limits": "Nevada doesn't publish a map of these openings that we could find, so your report can't tell you if there is one near you. The state says it has listed only a fraction of them. 'Secured' doesn't mean gone: fences fall down. The totals are from February 2025. An older state sheet, from 2022, said about 50,000 were dangerous. We use the newer count. We didn't find a phone line just for reporting an open mine, so we give the main office.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper (batch C). Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. OLD MINES. Complete NEW card. Category 'climate' because earthquakes, the other land hazard, sits there; the owner may prefer a 'land' group. TOTALS: 26,080 hazards since 1987, 21,349 secured (81.9%), end of February 2025, from a state commission packet, https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Commissions/20250529_CMR_E-Packet_(R)_Redacted.pdf, read by the source helper, which also prints the office phone 775-684-7040. 300,000 features and 35,000 dangerous: 2024 report, https://minerals.nv.gov/uploadedFiles/mineralsnvgov/content/Programs/AML/2024%20AML%20Report_Final.pdf (read again in this job; its text gives both 'over 161,000' and 'just over 160,000' features listed). DEATHS: 'This year marks the twelfth consecutive year without a reported fatality related to abandoned mines in Nevada.' Twelve years back from 2024 is 2013, while the last death seen in the table is March 2011: the tool may have missed a 2012 row. BOTH ARE PRINTED WITH THEIR SOURCE; A PERSON SHOULD READ APPENDIX C. Kinds of death: falls; suffocation (1996); cave-in (1999); drowning, including a scuba diver and open pit lakes; a dynamite blast hurt one person in 1992. 'Main danger' is our reading of the table. OWNER DUTIES: https://minerals.nv.gov/Programs/AML/AMLFAQ ; if backfilling, wildlife survey first. 'Bats' is from the report's bat-friendly closures. The state's page also has a law title, NAC 513, not read. STAY OUT: https://www.minerals.nv.gov/programs/abandoned-mine-lands-aml (updated May 26, 2026). 'Stay on known roads', 'after dark', 'leash', 'edge can break' and 'leave fences alone' are plain safety advice; no page read says them in those words (the state page says mine features 'are very unstable due to their age and can be difficult to see'). CALL 775-684-7040: do they want reports from the public there, and are there newer totals? SECOND READER, Dec 27, 2026: APPENDIX C READ TWICE, every row from January 1961 to May 2020: SETTLED, the last death is March 2011 (Pershing, a 190-foot fall). The November 2012 and September 2013 rows are injuries. Counting 2012 would make 2024 the 13th year, not the 12th: the state's own count, printed as its words. 12 dog rows. Deaths in the table: falls most often, also bad air 1996, cave-in 1999, drownings 1995, 1999 and 2002, and vehicles into pits. One search for a death in 2025 or 2026 found none, which proves little. The state page names a staff line for the program; the main office is printed instead."
+}

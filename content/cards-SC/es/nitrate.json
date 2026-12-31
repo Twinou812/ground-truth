@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo desde fertilizantes, sistemas sépticos y desechos de animales. Los pozos poco profundos y los que están cerca de campos, establos o tanques sépticos tienen más probabilidad de tenerlo. En las pruebas viejas de pozos que tenemos, 16 de 705 pozos de aquí pasaron de 10 mg/L, el límite del agua pública. La parte más alta estaba cerca de Orangeburg. Ningún sistema público de agua de aquí ha tenido una infracción por nitrato en los últimos cinco años (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+  "most_at_risk": "Los bebés menores de 6 meses que toman fórmula hecha con agua de pozo. Las personas embarazadas quizás también quieran saber su nivel. Las familias con pozos poco profundos en zonas de granjas o cerca de un sistema séptico. El agua de la ciudad es distinta: la ley obliga a los sistemas públicos a buscar nitrato, así que revise las infracciones en su informe.",
+  "what_you_can_do": [
+    {
+      "step": "Nunca hierva el agua para quitar el nitrato. Hervirla lo hace más fuerte. Nadie debe tomar ni cocinar con agua que pase de 10 mg/L, ni usarla para fórmula de bebé. Si su laboratorio dice 'as nitrate' (como nitrato), el límite es 45 en vez de 10. Bañarse está bien si nadie traga el agua.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "¿Su pozo pasa de 10 mg/L? Use hoy mismo agua embotellada para tomar, cocinar y preparar fórmula de bebé. ¿Nunca lo ha analizado? Use agua embotellada para el bebé hasta saberlo. Si la piel o los labios de un bebé se ven azulados, busque atención médica de inmediato. Llame al 911 si al bebé le cuesta respirar o no despierta.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Analice el nitrato de su pozo cada año, y antes de que llegue un bebé a casa. La prueba básica de gérmenes no lo muestra, así que pida el nitrato por su nombre. Es parte de la prueba estatal de metales y minerales de $50, pero está en pausa hasta cerca del 1 de febrero de 2027. Hasta entonces, pida un laboratorio privado certificado a la línea estatal de pozos: 1-888-761-5989.",
+      "cost": "varía por condado; muchas veces cobran",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Cerca de maíz, algodón, tabaco u otros cultivos, pregunte también por herbicidas e insecticidas. Un buen resultado de nitrato no dice nada de ellos. El laboratorio del estado no los analiza, así que pida la prueba a un laboratorio privado certificado. Repítala si el agua sale con lodo, o después de una inundación.",
+      "cost": "varía",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Aleje del pozo lo que produce nitrato. No mezcle ni guarde fertilizante ni estiércol cerca. Revise y vacíe su tanque séptico a tiempo. Si la tapa del pozo está rota o el pozo está en un lugar bajo, pida que lo vea un contratista de pozos certificado.",
+      "cost": "varía",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/private-drinking-water-wells"
+    },
+    {
+      "step": "Para tratar el agua, use un sistema de ósmosis inversa certificado para nitrato. NSF no tiene en su lista ninguna jarra ni filtro sencillo de carbón para nitrato. Analice el agua tratada antes de que alguien la tome. Para un bebé menor de 6 meses, lo más prudente sigue siendo el agua embotellada.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina ambiental del estado (SCDES) de su zona",
+      "why": "Tiene los frascos para analizar pozos de casa, y se encarga de los permisos sépticos. La página tiene el teléfono de su condado.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "Línea estatal de pozos (1-888-761-5989)",
+      "why": "Pregunte cómo analizar un pozo de casa, cómo desinfectarlo y qué tratamiento sirve.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "name": "El médico o la clínica de su bebé",
+      "why": "Si un bebé tomó agua de un pozo que no ha analizado.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "name": "Departamento ambiental del estado (SCDES), agua potable (803-898-3432)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://des.sc.gov/programs/bureau-water/drinking-water"
+    }
+  ],
+  "honest_limits": "El nitrato puede cambiar con la temporada, la lluvia y los campos cercanos, así que una prueba es una foto del momento. Los datos de la zona no le dicen el nivel de su propio pozo. Las pruebas de pozos que tenemos muchas veces son de hace décadas y no son una muestra justa de los pozos de casa. La prueba estatal de metales y minerales, que incluye el nitrato, es gratis una vez al año si tiene más de 65 años o recibe asistencia pública, cuando vuelva a empezar.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/SC wells-grid.json (squares with 3 or more tested wells). No nitrate violation in EPA's five-year file."
+}

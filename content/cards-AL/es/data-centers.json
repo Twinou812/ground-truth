@@ -1,0 +1,116 @@
+{
+  "where_it_comes_from": "En Alabama ya funcionan varios centros de datos. Meta los tiene en Huntsville y Montgomery, y Google tiene uno en el condado de Jackson, cerca de Bridgeport, donde antes había una planta de electricidad de carbón. Otros más pequeños funcionan en Huntsville, Birmingham, Montgomery y Columbiana. Un sitio privado que lleva la cuenta contó 58 proyectos de todo tipo en diciembre de 2026, y puede que muchos nunca se construyan. El plan más grande que encontramos es Project Marvel, en Bessemer: 18 edificios en 1,600 acres. El 18 de diciembre de 2026, la empresa dijo que seguirá adelante ahora que la ciudad aprobó un permiso. Algunos pueblos quieren ir más despacio. En junio de 2026, Leeds puso una pausa de un año a los complejos nuevos de centros de datos. Una noticia de septiembre de 2026 dijo que al menos ocho ciudades de Alabama los habían puesto en pausa o tenían reglas más estrictas.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los motores de respaldo en los centros de datos de Alabama, ni un estudio de salud de las personas que viven cerca.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos pruebas públicas de ruido en sitios de Alabama, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánta agua usan los centros de datos en Alabama, ni el efecto en el suministro de un pueblo en particular, porque no encontramos un número público de ningún sitio que ya funcione.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el plan grande de Bessemer, llamado Project Marvel, un grupo de abogados que se opone dice que podría necesitar 'de millones a quizás decenas de millones de galones de agua al día'. Es el cálculo del grupo, de julio de 2026, no un permiso ni una medición. El grupo también dice que tres empleados de la ciudad, entre ellos el alcalde o la alcaldesa, firmaron un acuerdo de secreto. En diciembre de 2026, la empresa dijo que no firmará acuerdos de secreto con la ciudad.",
+      "sources": [
+        "https://www.selc.org/?p=43400"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. Alabama Power dice que los centros de datos pagan todo el costo de su electricidad, así que no pasa a los hogares. También dice que sus tarifas están congeladas hasta 2027. Una revisión periodística de agosto de 2026 encontró que partes clave de esos contratos están tachadas en los archivos públicos. Una ley del estado, vigente desde el 1 de octubre de 2026, le ordena a la comisión de servicios públicos ver si los grandes usuarios pagan los costos que agregan. Los críticos dicen que depende de cómo la use la comisión. No encontramos un estudio independiente de las facturas de Alabama.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. Alabama deja que los centros de datos no paguen algunos impuestos por años. Una ley de 2026 acortó ese tiempo para los nuevos.",
+      "certainty": "contested",
+      "who_studied": "La propia ley, llamada HB399, aprobada en abril de 2026. Para las exenciones que se den desde el 1 de enero de 2027, el límite es de 20 años. Antes era de hasta 30 para los más grandes. Una empresa puede recibir 10 años más si firma un acuerdo para pagar cosas locales, como calles, agua, internet o escuelas, y el gobierno local está de acuerdo. En Bessemer, la empresa dice que traerá unos 350 empleos permanentes. Eso es lo que afirma la empresa. No encontramos una cuenta del estado de los empleos creados ni de los impuestos que deja de cobrar.",
+      "sources": [
+        "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf",
+        "https://legiscan.com/AL/bill/HB399",
+        "https://abc3340.com/news/local/qts-says-bessemer-data-center-project-will-move-forward-after-permit-approval"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "La exención de impuestos más larga para un centro de datos nuevo (HB399)",
+      "value": "20",
+      "unit": "años",
+      "note": "Para exenciones que se den desde el 1 de enero de 2027. Puede llegar a 30 si la empresa firma un acuerdo para pagar necesidades locales. Es una regla de impuestos, no un límite de salud.",
+      "source": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf"
+    },
+    {
+      "label": "Project Marvel en Bessemer, electricidad planeada",
+      "value": "unos 1,200",
+      "unit": "megavatios",
+      "note": "Es un plan, no una medición. El número es de un grupo de abogados que se opone, de julio de 2026.",
+      "source": "https://www.selc.org/?p=43400"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del concejo municipal, de la comisión del condado y de planificación. Ahí se deciden los terrenos, el ruido y los tratos de impuestos. Busque el aviso, que casi siempre se publica al menos 7 días antes. Tiene derecho a asistir. No están obligados a dejarlo hablar, así que pregunte primero cómo opinar.",
+      "cost": "gratis",
+      "source": "https://alabar.org/news/from-the-alabama-lawyer-a-primer-on-the-alabama-open-meetings-act/"
+    },
+    {
+      "step": "Pregunte por escrito a su ciudad y a la empresa: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto funcionarán los generadores? ¿Firmó la ciudad un acuerdo de secreto? Desde el 1 de enero de 2027, una empresa que quiera 10 años más sin impuestos necesita el sí del gobierno local. Pregunte qué recibe su pueblo.",
+      "cost": "gratis",
+      "source": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB399-enr.pdf"
+    },
+    {
+      "step": "Pida los documentos. Si vive en Alabama, puede pedir registros públicos por escrito a una oficina del estado o local. Siga sus pasos o su formulario; si no, no tiene que contestarle. Si es algo sencillo, debe confirmarlo en 10 días y responder en 15 días hábiles, o avisar que tardará más. Puede cobrar.",
+      "cost": "pedirlos es gratis; la oficina puede cobrar",
+      "source": "https://legiscan.com/AL/text/SB270/id/2994713/Alabama-2024-SB270-Enrolled.pdf"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? Si tiene Alabama Power, llame a la comisión de servicios públicos del estado, 1-800-392-8050. Pregunte cuánto pagan los centros de datos grandes y cómo opinar. Si tiene una cooperativa, una compañía de la ciudad o electricidad de TVA, la comisión no la regula. Vaya a la reunión de la junta de esa compañía y pregunte ahí.",
+      "cost": "gratis",
+      "source": "https://psc.alabama.gov/consumers/"
+    },
+    {
+      "step": "¿Humo, polvo o un olor fuerte? Anote la fecha, la hora y lo que notó, y llame mientras está pasando. En el condado de Jefferson, donde está Bessemer, llame al 205-930-1276. En otras partes, llame a la oficina de aire del estado, 334-271-7861. Por el ruido, llame a su ciudad o condado. Si alguien está en peligro, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://www.jcdh.org/SitePages/Programs-Services/EnvironmentalHealth/Air-RadiationProtectionDivision/AirRadProDiv.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El concejo de su ciudad y la comisión de su condado",
+      "why": "Zonificación, terrenos, ruido, tratos de impuestos y pausas locales. En junio de 2026, Leeds puso en pausa los centros de datos nuevos por un año.",
+      "url": "https://businessalabama.com/as-data-centers-boom-some-alabama-cities-say-wait-a-minute/"
+    },
+    {
+      "name": "Alabama Public Service Commission: comisión de servicios públicos (1-800-392-8050)",
+      "why": "Facturas y contratos de Alabama Power. Entre semana, de 8 a 5. No regula cooperativas, compañías de una ciudad ni TVA.",
+      "url": "https://psc.alabama.gov/consumers/"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM): agencia ambiental del estado, oficina de aire (334-271-7861)",
+      "why": "Permisos de generadores, humo y polvo fuera del condado de Jefferson y de Huntsville.",
+      "url": "https://adem.alabama.gov/contact-adem"
+    },
+    {
+      "name": "Jefferson County Department of Health: quejas del aire (205-930-1276)",
+      "why": "Humo, polvo y olores en Birmingham, Bessemer y el resto del condado.",
+      "url": "https://www.jcdh.org/SitePages/Programs-Services/EnvironmentalHealth/Air-RadiationProtectionDivision/AirRadProDiv.aspx"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de Alabama no es público. Algunos pueblos firman acuerdos de secreto, los contratos de electricidad tienen partes tachadas, y muchas veces no se dice quién usa el edificio. No encontramos una lista del estado de centros de datos, ni números de agua o de ruido de los que ya funcionan. Usamos noticias, un sitio privado que lleva la cuenta y documentos de grupos que toman partido, y decimos de quién son las palabras. No leímos el permiso de Bessemer. Los planes cambian rápido, así que fíjese en la fecha de esta tarjeta. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta la escribió Claude, una inteligencia artificial de la empresa Anthropic. Anthropic le compra mucha capacidad de cómputo a Google, que esta tarjeta nombra. Según las noticias, Google también ha puesto miles de millones de dólares en Anthropic. No encontramos ningún registro público de que Anthropic use un centro de datos en Alabama. Muchas veces no se dice quién usa el edificio, así que no lo podemos descartar. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "El fluoruro llega al agua subterránea desde los minerales de la roca, así que unos pozos tienen más que otros. En las pruebas viejas de pozos que tenemos para Florida, 291 de 8,150 pozos (unos 4 de cada 100) pasaban de 2 mg/L, y 57 pasaban de 4 mg/L, el límite de la EPA para el agua pública (Ground Truth los contó). Muchos de los que pasaban de 2 estaban cerca de Sarasota. El agua de la ciudad se analiza. En el archivo de la EPA, ningún sistema de agua comunitario de Florida ha tenido una infracción de fluoruro en los últimos cinco años.",
+  "what_you_can_do": [
+    {
+      "step": "¿Su agua pasa de 2 mg/L? Dé a los niños de 8 años o menos otra agua para tomar. El agua embotellada que dice 'purified', 'distilled', 'de-ionized' o 'demineralized' (purificada, destilada, desionizada o desmineralizada) tiene poco o nada de fluoruro, a menos que la etiqueta diga que se agregó. Para un bebé, use fórmula lista para tomar, o mezcle el polvo con esa agua. Con 4 mg/L o más, los adultos también deben usar otra agua, o un filtro que quite el fluoruro.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Con agua de la ciudad, pregunte a su compañía de agua su nivel de fluoruro, o búsquelo en su informe anual del agua. El límite de la EPA es de 4 mg/L. Si pasa de 2 mg/L, el sistema debe avisar a sus clientes.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/sdwa/fluoride-drinking-water"
+    },
+    {
+      "step": "Si usa un pozo, pida la prueba de fluoruro por su nombre, sobre todo si tiene un niño de 8 años o menos. La prueba usual de gérmenes no lo muestra. Pregunte en el departamento de salud de su condado qué laboratorio certificado por el estado la hace, y cuánto cuesta.",
+      "cost": "pregunte antes el precio",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "step": "Diga al dentista de su hijo el nivel de fluoruro de su agua, alto o bajo, para que le aconseje sobre la pasta de dientes y otros productos con fluoruro. Si toma agua de pozo, dígaselo.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    },
+    {
+      "step": "Hervir el agua no sirve para esto. No quita el fluoruro.",
+      "cost": "gratis",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el fluoruro es el tipo que NSF tiene en su lista para el fluoruro. Repita la prueba después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte su nivel de fluoruro.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Puede decirle cómo analizar los gérmenes y el nitrato de un pozo. En casi todos los condados también se encarga de los permisos sépticos.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/county-contact-information/"
+    },
+    {
+      "name": "Departamento de salud del estado, programas de agua (850-245-4250)",
+      "why": "Pregunte qué pruebas de pozo convienen donde vive, y qué tratamiento sirve.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "name": "El dentista de su hijo",
+      "why": "Lleve el número de fluoruro de su agua, y diga si usa pozo.",
+      "url": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    }
+  ],
+  "honest_limits": "Esta tarjeta es sobre el fluoruro que es alto de forma natural en el agua de pozo. Si las ciudades deben agregar fluoruro es otro debate, y esta tarjeta no toma partido. Las pruebas de pozos que tenemos muchas veces son de hace décadas, incluyen pozos públicos y de otros usos, y no son una muestra justa de los pozos de casa. El fluoruro también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, así que dientes manchados o picados no prueban que sea el agua.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/FL wells-grid.json (squares with 3 or more tested wells). "
+}

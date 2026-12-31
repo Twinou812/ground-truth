@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Springs, sinkholes and cave country water",
+  "category": "water",
+  "what_it_is": "Much of Kentucky sits on karst: limestone full of cracks, caves and sinkholes. A sinkhole is a dip in the ground where rain drains straight down. In karst, that water can run underground fast and come out at a spring or a well with very little cleaning along the way.",
+  "where_it_comes_from": "More than half of Kentucky lies over karst, the state says. In most ground, water seeps slowly through soil, which filters out some germs. In karst, rain, manure, septic waste, oil and trash can wash down a sinkhole and skip that filter. So a spring can look clear and cold and still carry germs. Clear is not the same as clean. Royal Spring, the main source of Georgetown's city water, shows it. In tests from 2021 to 2022, before the city treats the water, almost every sample had E. coli, a sign of waste from people or animals. The typical count was about 117 per 100 milliliters. The highest was 1,733. Georgetown filters and disinfects its water before it goes to homes. A roadside spring has no one to do that.",
+  "health": [
+    {
+      "statement": "Drinking spring or well water that no one treats does make people sick at times, with diarrhea, vomiting and cramps. Some outbreaks have been deadly.",
+      "certainty": "strong",
+      "who_studied": "CDC scientists reviewed 248 U.S. outbreaks tied to untreated groundwater from 1971 to 2008. At least 23,478 people got sick and 13 died. In 172 of the outbreaks they could look for causes. Human sewage was the top source of the germs. In 45 of them, germs had moved fast through rock such as karst. In 36, heavy rain or a flood came first.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Water from a spring in cave country likely carries germs, even when it looks clear.",
+      "certainty": "moderate",
+      "who_studied": "University of Kentucky scientists tested Royal Spring in Georgetown about once a week for a year. They found E. coli in almost every sample, from 12 to 1,733 per 100 milliliters. They looked for one dangerous kind of E. coli (O157:H7) and did not find it. In Ireland, ten years of tests at 132 water supplies found that wells and springs in karst limestone were more likely to have E. coli than those in rock that holds little water.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "Cryptosporidium, a parasite that causes diarrhea, can travel from a sinkhole to a spring and to a well. Chlorine does not kill it well.",
+      "certainty": "moderate",
+      "who_studied": "A 2011 study took 36 water samples from one karst system: a sinkhole, a spring and a well joined underground. The parasite was in 78 percent of them, in small amounts. The study tested water, not people. The summary we read doesn't say where the system is.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Spring water in farm country can also carry weed killers and fertilizer. We don't know whether the amounts found in Kentucky springs harm people who drink them for years.",
+      "certainty": "unknown",
+      "who_studied": "In 2004, federal scientists took 48 samples from springs and streams along Sinking Creek, in Breckinridge County. Atrazine, a weed killer used on corn, was in every one. Two spring samples were over the drinking water limit. Nitrate stayed under its limit. A University of Kentucky study of 71,768 births found more early births in counties with more atrazine in public tap water. It compared counties, not what each mother drank, so it can't prove a cause.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children, older people and people with weak immune systems, the state says, because the same germs hit them harder. Families whose home water comes from a spring, a shallow well or a cistern in cave country are at more risk too, because no agency tests it for them. So are people who fill jugs at a roadside spring when their own tap is out or can't be trusted.",
+  "limits": [
+    {
+      "label": "EPA health goal for E. coli and total coliform",
+      "value": "0",
+      "unit": "",
+      "note": "None is the goal. Public systems must test for these. A roadside spring has no such rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for nitrate (public water)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL. Above this, no one should drink it, a baby above all. See the nitrate card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for atrazine (public water)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, as a yearly average. Atrazine is a weed killer used on corn.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Springs, private wells and cisterns",
+      "value": "none",
+      "unit": "",
+      "note": "Neither EPA nor the state sets limits for them or tests them. Use the levels above as yardsticks.",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't drink from a roadside spring, even a clear, cold one your family has always used. Asked if it's safe, the state answers 'No.' The water can change fast, so one good test doesn't settle it. Use tap water, or bottled water if you don't trust your tap.",
+      "cost": "free, or the cost of bottled water",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Reports/FactSheets/DOW-DrinkingSpringWater-ADA.pdf"
+    },
+    {
+      "step": "Tap out, and a spring is all you have? Let cloudy water settle or pour it through a clean cloth. Then boil it hard for 3 minutes. Boiling kills germs. It doesn't take out fuel, metals, nitrate or farm chemicals. For a baby, use ready-to-feed formula or bottled water. If the water smells like fuel, don't use it at all.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Drinking/Pages/information-for-consumers.aspx"
+    },
+    {
+      "step": "Can't boil? CDC says to add 8 drops of plain, unscented bleach (5% to 9%) to 1 gallon of clear water. Use 16 drops if it's cloudy or very cold. Stir and wait 30 minutes. Never mix bleach with anything else. Bleach doesn't kill every parasite, so boil when you can. It doesn't take out chemicals either.",
+      "cost": "a few cents",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Is your home on a spring, a well or a cistern? Test for germs and nitrate every year, after any flood, and when the water turns muddy or changes. If it turns muddy after rain, stop drinking it until a new test is good. Start with your county health department and ask the fee.",
+      "cost": "varies by county",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx"
+    },
+    {
+      "step": "Never put trash, dead animals, oil, paint, farm chemicals or sewage in a sinkhole. It can end up in your own well, a neighbor's well or a town's water. State law bans open dumps, and state waste rules protect karst by name. Keep animals and their runoff out of sinkholes too.",
+      "cost": "free",
+      "source": "https://www.uky.edu/KGS/karst/karst_pollution.php"
+    },
+    {
+      "step": "Saw a spill, sewage or dumping going into a sinkhole or a creek that sinks? Call 1-800-928-2380, day or night. Tell neighbors on wells and springs to stop using the water until the state or the health department says more. If anyone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "step": "Store water before you need it, so a spring is never your only choice. CDC says 1 gallon a person a day for at least 3 days, and 2 weeks if you can. In February 2026, some mountain homes had no water for up to 10 days. Change stored tap water every 6 months.",
+      "cost": "free with clean containers",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Ask how to test a spring, well or cistern, and what it costs. Also for septic waste near a sinkhole.",
+      "url": "https://www.chfs.ky.gov/agencies/dph/dafm/Pages/lhd.aspx"
+    },
+    {
+      "name": "Kentucky Division of Water (DOW), main office (502-564-3410)",
+      "why": "Questions about springs, sinkholes and groundwater. Ask for the regional office that covers your county.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Pages/Regional-Offices.aspx"
+    },
+    {
+      "name": "Kentucky environmental emergency line, day and night (1-800-928-2380)",
+      "why": "A spill, sewage or dumping reaching a sinkhole, spring or creek.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/HABS.aspx"
+    },
+    {
+      "name": "Kentucky certified drinking water labs (state list, April 2025)",
+      "why": "Find a lab for nitrate or farm chemicals. Call first to ask the price and if it takes samples from homes.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/LabCert/Documents/KYCertifiedDWLaboratoryList.pdf"
+    }
+  ],
+  "honest_limits": "We found no list of test results for Kentucky's roadside springs. Nobody tests most of them, so we can't say how bad any one is. The Georgetown tests were of water before treatment, for one year, and say nothing against the city's tap water. The Sinking Creek tests are more than 20 years old. This app can't tell you if your home or well sits over a cave, or where a sinkhole near you drains. A spring or well that tests good today can go bad after one storm. This card is about water. If the ground is opening or your house is cracking, get out, keep others away and call 911.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED: 502-564-3410 is the Division of Water's main line (Water Referral Directory, 'REVISED MAR 2026'). 1-800-928-2380: the state's algae page calls it a 24-hour hotline for after hours and weekends. State lab list: revised April 28, 2025; it doesn't clearly say which lab does what, so none is named, and no Kentucky price for metals was found. EPA's Safe Drinking Water Hotline number is left off because EPA's own page no longer shows it. || SPRINGS AND KARST. NEW card, no base card. SPRING SHEET: 'Drinking from Roadside Springs' (undated, stored December 1, 2026), read twice today (once by the source writer): not routinely tested; answer 'No'; quality 'can change rapidly' or 'quickly'; a test 'does not guarantee' it; bacteria, viruses, parasites, chemicals; diarrhea, cramps, nausea, headaches; infants, young children, older adults, weakened immune systems. KARST SHARE: 'More than 50 percent' (state groundwater sheet, June 2024, https://eec.ky.gov/Environmental-Protection/Water/Reports/FactSheets/DOW-GroundwaterAwareness.pdf). FAST, LITTLE FILTER: Kentucky Geological Survey page https://www.uky.edu/KGS/karst/karst_pollution.php (marked archived, last changed January 5, 2023): 'bypasses the filtering capability of soil'; 'disposal of waste in a sinkhole may ruin a neighbor's well or spring, their own water supply, or a city's water supply'. It also estimates that 11 percent of karst springs are used for homes, 'over 10,000 homes': undated and left off. State karst page (GWKarst.aspx) agrees on rapid movement; its phone is one staff member's, left off. Survey phone (859) 257-5500 is on an archived page: not printed. DUMPING LAW: KRS 224.40-100(2) 'The use of open dumps is prohibited' (Justia copy, effective June 29, 2021); 401 KAR 30:031 Section 13: 'No waste site or facility shall allow contamination of karst terrain' (https://apps.legislature.ky.gov/law/kar/titles/401/030/031/). No text naming sinkholes was found, so the card doesn't say a law names them. HUMAN CHECK: is a farmer's own dead animals or trash in a sinkhole covered in every case? Animals and runoff: UK Extension AEN-126, November 2014. BOILING: Kentucky consumer page says 3 minutes; CDC says 1 (3 above 6,500 feet). The card prints Kentucky's. Cloth, bleach amounts (8 drops a gallon for 5 to 9 percent, double if cloudy or very cold, 30 minutes), fuel and toxic chemicals: CDC, reviewed December 16, 2026. Metals, nitrate: other cards. 'Never mix bleach with anything else' is common safety advice. PARASITES: PMID 21477840 abstract says Cryptosporidium 'resistant to conventional drinking water disinfectants'; the place isn't named in the abstract. OUTBREAKS: PMID 24116713 abstract: 248 outbreaks, 'at least 23,478 cases', 390 hospitalizations, 13 deaths; 45 of 172 with rapid transport such as karst limestone; sewage 57 of 172. These include small public systems, wells and springs, and no state counts. IRELAND: PMID 35636550: odds 2.76 against poorly productive aquifers. ROYAL SPRING: PMID 40852087 (studies row 13): 48 samples, geometric mean 117.2, two samples too high to count left out. SINKING CREEK: USGS Open-File Report 2006-1091 summary (studies row 14). EARLY BIRTHS: PMID 22298924 (studies row 17). ATRAZINE 3 ppb: taken from our own files; EPA's table was opened today for other rows. HUMAN CHECK. YEARLY TEST: state well owner page (stored December 22, 2026). 'Stop drinking it until a new test is good' is ours. FEBRUARY 2026 OUTAGE: WEKU, February 17, 2026 (https://www.weku.org/the-commonwealth/2026-02-17/water-is-being-restored-in-southeast-kentucky-as-temperatures-begin-to-rise), read by the source writer. STORAGE: CDC, June 27, 2025. HOUSEHOLD SPRINGS: we found no Kentucky page on treating a home spring (UV light and so on), so there is no treatment step. SENATE BILL 89 (2025): state law's list of protected waters names sinkholes with open throat drains and springs used for home water, not home wells; left off as a legal reading. A Kentucky outbreak report tied to one household's spring is held back on purpose (studies-held-KY.json). The 911 lines are common sense, not quoted. || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): spring sheet, KGS, CDC bleach amounts, outage story (Some people went as long as 10 days without water), EPA atrazine limit (0.003 mg/L) and four abstracts reopened and match."
+}

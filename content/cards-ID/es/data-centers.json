@@ -1,0 +1,108 @@
+{
+  "where_it_comes_from": "Algunos lugares de Idaho ya tienen centros de datos, y Meta ha estado construyendo uno grande en Kuna. En 2026 se propusieron más, y varios pueblos se opusieron. El 10 de noviembre de 2026, el concejo de Boise aprobó una pausa de 6 meses para los nuevos de 100,000 pies cuadrados o más, o de 20 megavatios o más. El condado de Bannock puso una pausa de 180 días, y Sandpoint los prohibió. Una ley estatal de 2026 limita cómo los nuevos pueden usar agua para enfriar. Las noticias esperan más propuestas de ley en la sesión de 2027. Los planes cambian rápido, y algunos quizás nunca se construyan.",
+  "health": [
+    {
+      "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+      "certainty": "unknown",
+      "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los motores de respaldo en los centros de datos de Idaho, ni un estudio de salud de las personas que viven cerca.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+      "certainty": "unknown",
+      "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos pruebas públicas de ruido en sitios de Idaho, ni estudios de salud sobre su ruido.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "Algunos centros de datos usan mucha agua para enfriar, y otros poca. No encontramos un número público de cuánta usa ninguno en Idaho.",
+      "certainty": "unknown",
+      "who_studied": "No encontramos a nadie que lo haya publicado. La ley estatal ahora dice que un centro de datos que empiece a construirse desde el 1 de julio de 2026 no puede consumir agua para enfriar, a menos que se la dé una ciudad, un distrito de agua o un distrito de agua y alcantarillado.",
+      "sources": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title42/T42CH2/SECT42-252/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+      "certainty": "contested",
+      "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. No encontramos ningún estudio sobre las facturas de los hogares en Idaho.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    },
+    {
+      "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio.",
+      "certainty": "contested",
+      "who_studied": "Noticias de 2026. No encontramos una cuenta del estado de los empleos creados ni de los impuestos pagados.",
+      "sources": [
+        "https://idahocapitalsun.com/2026/12/23/data-center-bills-expected-during-2027-idaho-legislative-session/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Regla de Idaho sobre el agua para enfriar un centro de datos nuevo",
+      "value": "Solo agua de una ciudad o distrito",
+      "unit": "",
+      "note": "Para los que empiecen a construirse desde el 1 de julio de 2026, si el enfriamiento consume el agua. No encontramos un límite estatal del ruido. Las ciudades y los condados deciden el uso del terreno.",
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title42/T42CH2/SECT42-252/"
+    },
+    {
+      "label": "Pausa de Boise para centros de datos grandes nuevos",
+      "value": "6",
+      "unit": "meses",
+      "note": "Desde el 10 de noviembre de 2026. Cubre los de 100,000 pies cuadrados o más, o de 20 megavatios o más.",
+      "source": "https://idahocapitalsun.com/2026/11/10/boise-city-council-approves-6-month-moratorium-on-large-data-center-construction/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Vaya a las reuniones del concejo de su ciudad, de la comisión del condado y de planeación, o mande un comentario por escrito. Las ciudades y los condados deciden cómo se usa el terreno, así que esos votos cuentan. Confirme la fecha antes de ir.",
+      "cost": "gratis",
+      "source": "https://idahocapitalsun.com/2026/11/10/boise-city-council-approves-6-month-moratorium-on-large-data-center-construction/"
+    },
+    {
+      "step": "Pregunte a su ciudad o sistema de agua cuánta agua usa al año cada centro de datos, y de dónde viene. Pregunte si uno nuevo recibiría agua de la ciudad, porque ahora la ley estatal exige que el agua para enfriar venga de una ciudad o distrito.",
+      "cost": "gratis",
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title42/T42CH2/SECT42-252/"
+    },
+    {
+      "step": "Pregunte por escrito a la empresa y a su condado: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto funcionarán los generadores? ¿Quién paga las líneas eléctricas nuevas? ¿Qué pasa con el terreno si se van?",
+      "cost": "gratis",
+      "source": "https://idahoconservation.org/blog/bannock-county-sets-a-180-day-data-center-moratorium"
+    },
+    {
+      "step": "¿Le preocupa su factura de luz? La Public Utilities Commission (comisión de servicios públicos) decide las tarifas de las compañías que regula. Llame al 800-432-0369 y pregunte cómo comentar sobre un contrato grande de luz. ¿Su luz es de una cooperativa o de una ciudad? Pregunte a su junta.",
+      "cost": "gratis",
+      "source": "https://puc.idaho.gov/"
+    },
+    {
+      "step": "¿Ruido, humo, polvo o luces fuertes? Lleve un registro con la fecha, la hora y lo que notó. Por ruido y luces, llame a su ciudad o condado. Por humo, polvo o un derrame de combustible, llame a la oficina ambiental del estado de su región. La de Boise es 208-373-0550.",
+      "cost": "gratis",
+      "source": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El concejo de su ciudad o la comisión del condado",
+      "why": "Deciden dónde puede ir un centro de datos y qué debe cumplir.",
+      "url": "https://idahocapitalsun.com/2026/11/10/boise-city-council-approves-6-month-moratorium-on-large-data-center-construction/"
+    },
+    {
+      "name": "Comisión estatal de servicios públicos, Public Utilities Commission (800-432-0369)",
+      "why": "Comente sobre las tarifas de luz y los contratos grandes.",
+      "url": "https://puc.idaho.gov/"
+    },
+    {
+      "name": "La oficina regional del departamento ambiental del estado (DEQ)",
+      "why": "Reporte humo, polvo, un olor fuerte o un derrame. La de Boise es 208-373-0550. La página tiene las demás.",
+      "url": "https://www.deq.idaho.gov/about-us/regional-offices/"
+    }
+  ],
+  "honest_limits": "Mucho sobre los centros de datos de Idaho no es público o sigue cambiando. Nuestro mapa viene de una lista pública con solo cuatro puntos, y puede faltarle alguno. Las promesas de las compañías no son mediciones, y nadie puede medir un lugar que no está funcionando. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Algo más que debe saber: esta tarjeta se escribió con ayuda de Claude, una inteligencia artificial de la empresa Anthropic. Anthropic le compra mucha capacidad de cómputo a Amazon, Google, Microsoft y otras compañías. Según las noticias, Amazon y Google han puesto, cada una, miles de millones de dólares en Anthropic. Microsoft también acordó poner dinero. No encontramos ningún registro público que relacione a Anthropic con un centro de datos en Idaho, al 29 de diciembre de 2026. Ground Truth no está a favor ni en contra de los centros de datos.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Boise: Idaho Capital Sun, Nov 10, 2026. Bannock County: Idaho Conservation League page. Sandpoint and the 2027 bills: Idaho Capital Sun, Dec 23, 2026. Water: Idaho Code 42-252. Pocatello city is not covered by the county's pause."
+}

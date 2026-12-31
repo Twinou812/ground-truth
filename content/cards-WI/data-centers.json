@@ -1,0 +1,85 @@
+{
+  "where_it_comes_from": "Our map file shows 14 data centers in Wisconsin. It comes from OpenStreetMap, which volunteers build, so it can miss some or show one that isn't running. More are planned, in places like Mount Pleasant and Port Washington. We found no state count to check it against.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of Wisconsin data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers use in Wisconsin, or the effect on any one town's supply, because we found no statewide number.",
+      "certainty": "unknown",
+      "who_studied": "We found no study of Wisconsin. Ask the developer and the town's water office for the planned amount.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in Wisconsin.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city, village, town or county board meetings, and the planning and zoning ones. Local boards decide on the building. Ask the clerk what is planned, when people can speak, and how to get told ahead of time.",
+      "cost": "free",
+      "source": "https://psc.wi.gov/Pages/AboutPSC/The-Public-Service-Commission-and-Data-Centers-.aspx"
+    },
+    {
+      "step": "Ask the developer and your town, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Ask for the papers. Wisconsin's public records law says anyone has a right to see most government records. Ask your town for the plans, and the state for air and water permits.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://docs.legis.wisconsin.gov/statutes/statutes/19/ii/35"
+    },
+    {
+      "step": "Worried about your well? Test it and write down the water level before building starts. For questions about a result, call the state health department: 608-266-1120.",
+      "cost": "varies",
+      "source": "https://www.dhs.wisconsin.gov/water/private.htm"
+    },
+    {
+      "step": "Power costs worry you? The state's Public Service Commission doesn't permit data centers, but it must approve the rates utilities charge them. Ask how to comment on a case: 1-800-225-7729. For smoke or a strong smell, call the Department of Natural Resources: 1-888-936-7463.",
+      "cost": "free",
+      "source": "https://psc.wi.gov/Pages/AboutPSC/The-Public-Service-Commission-and-Data-Centers-.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city, village or county office",
+      "why": "Ask what is planned and when people can speak.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "State Public Service Commission (1-800-225-7729)",
+      "why": "If a power or gas company it regulates won't fix a problem. Call the company first.",
+      "url": "https://psc.wi.gov/Pages/ForConsumers/LogAComplaint.aspx"
+    },
+    {
+      "name": "State Department of Natural Resources (1-888-936-7463)",
+      "why": "Report smoke, a bad smell or dust that isn't an emergency. Open 7 a.m. to 10 p.m. every day.",
+      "url": "https://dnr.wisconsin.gov/contact/TollFree.html"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. Companies like Anthropic use data centers. We didn't look into which Wisconsin data centers Anthropic may use. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Wisconsin card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

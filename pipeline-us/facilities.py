@@ -109,7 +109,7 @@ def main():
               "carcinogen = EPA TRI carcinogen flag (OSHA carcinogen list). any_carcinogen_released counts only chemicals with release > 0.",
               "Superfund: sites from FRS SEMS NPL interests, and any on EPA's NPL status layer that the first file leaves out; npl_status from the status layer (NPL Site, Deleted NPL Site = cleanup complete and removed, Proposed). page_url = EPA site progress profile, else the FRS facility page.",
               "TRI does not include oil and gas wells or most oil and gas sites, farms, or places too small to report.",
-              *([f"EPA's file has {len(moved)} of them at an office or another place. They stand where a state permit, a state cleanup record, a Corps of Engineers notice or another EPA list has the site: {', '.join(sorted(x[1] for x in moved))}."] if moved else []),
+              *([f"EPA's file has {len(moved)} of them at an office or another place. They stand where a state permit, map or cleanup record, a Corps of Engineers notice or another federal list has the site: {', '.join(sorted(x[1] for x in moved))}."] if moved else []),
               *([f"Left out, because EPA's file has them in the wrong place and no public paper we found shows the right one: {', '.join(sorted(x[1] for x in no_site))}."] if no_site else []),
               *([f"{len(lost)} TRI facilities and {len(qa['superfund_without_location'])} Superfund sites have no location in EPA's files and are left out."] if lost or qa["superfund_without_location"] else []),
               "Data centers: OpenStreetMap features tagged telecom=data_center or building=data_center. Coverage is incomplete and volunteer-mapped; location is the feature centroid.",

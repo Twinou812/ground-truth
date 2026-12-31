@@ -1,0 +1,112 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Ohio tienen químicos que no se ven, no huelen y no saben a nada. Los principales son los PCB (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "Los PCB vinieron de fábricas viejas y siguen en el lodo de los ríos. El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Algunos ríos también tienen PAH, químicos del alquitrán y de combustibles quemados. Ohio analiza peces y publica cada año un folleto con las aguas donde hay que comer menos, o nada. Leímos el folleto de 2026 el 30 de diciembre de 2026.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "El departamento de salud de Nueva York hizo pruebas a 409 adultos con licencia de pesca y 206 refugiados de Birmania en el oeste de Nueva York, de 2010 a 2015. La relación se vio en el grupo con licencias. El estudio midió la sangre, no enfermedades.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Ohio, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. Ohio hace su propia lista.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Una comida de pescado, según el estado",
+      "value": "4 a 6",
+      "unit": "onzas, ya cocinado",
+      "note": "Para un adulto. Para un niño, de 2 a 3 onzas.",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/general-recommendations"
+    },
+    {
+      "label": "Lo máximo que aconseja el estado para casi todos los peces que pesque en Ohio",
+      "value": "1",
+      "unit": "comida a la semana",
+      "note": "Para todo el estado. Perca amarilla y mojarra (sunfish): dos a la semana. Algunos peces y aguas tienen consejos más estrictos, hasta nada. Es un consejo, no una ley.",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/general-recommendations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su agua antes de comer lo que pesque. El folleto del estado tiene cada río y lago. Donde un agua no tiene su propio consejo, el estado dice una comida a la semana de casi todos los peces, y una al mes de bagre flathead y lucio (northern pike) grandes, de 23 pulgadas o más.",
+      "cost": "gratis",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory"
+    },
+    {
+      "step": "No coma ningún pescado del río Little Scioto cerca de Marion, desde la carretera estatal 739 hasta Holland Road. No coma tortugas mordedoras (snapping turtles) del río Ottawa en el condado de Lucas. Este era el consejo del estado en diciembre de 2026.",
+      "cost": "gratis",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory"
+    },
+    {
+      "step": "No coma carpa común del río Ohio entre el límite con Pensilvania y la esclusa Belleville, del río Tuscarawas entre Massillon y New Philadelphia, ni del río Great Miami entre el centro de Dayton y Moraine. En esa parte del Great Miami, tampoco coma bagre de canal (channel catfish).",
+      "cost": "gratis",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory"
+    },
+    {
+      "step": "Del lago Erie, carpa común grande (de más de 27 pulgadas): una comida cada dos meses. Una al mes de bagre de canal, carpa más chica, freshwater drum, trucha de lago, lobina de boca chica, steelhead y lobina blanca.",
+      "cost": "gratis",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/general-recommendations"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina estatal de salud ambiental (614-466-1390)",
+      "why": "Pregunte por un agua o un pez que no vea en el folleto.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory"
+    },
+    {
+      "name": "Oficina estatal de vida silvestre (1-800-945-3543)",
+      "why": "Reglas y licencias de pesca. Puede ayudarle a distinguir un pez de otro.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory"
+    },
+    {
+      "name": "Centro de Control de Envenenamientos (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en un tramo de agua. No puede decirle qué hay en el pez que tiene en la mano. En muchos lagos y arroyos pequeños nunca se han analizado los peces, así que si no hay aviso no quiere decir que los revisaron. Dos partes del folleto del estado no coinciden: la lista corta no incluye los peces del río Great Miami que la tabla larga dice que no se coman. Seguimos la más estricta. Esta tarjeta nombra solo algunas de las aguas, y la lista puede cambiar. Es sobre peces que usted pesca, no de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Ohio card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 2026 Ohio Sport Fish Consumption Advisory, 40 pages, read by eye December 30, 2026. Page 17 has the Great Miami row, page 20 the Little Scioto, page 33 snapping turtles. The short table and web page say Little Scioto is in Scioto County; the long table and the do-not-wade table say Marion County, and State Route 739 is there."
+}

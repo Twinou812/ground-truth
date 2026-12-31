@@ -1,0 +1,133 @@
+{
+  "where_it_comes_from": "Homes built before 1978 likely have some lead paint, often under newer layers. Dust builds up on windowsills, floors, porches and stairs, and sanding or scraping old paint during repairs spreads it. In 2023, labs tested the blood of 415,043 California children under 6. In 11,248 of them, almost 3 in 100, lead was 3.5 or higher. Many children are never tested. Lead can also be in the soil, from old paint, old car exhaust and some factories. Two places in Los Angeles County stand out. Near the old Exide battery plant in Vernon, lead dust fell on yards for years. The state had cleaned 6,118 homes by March 2026, and thousands are still over its level. In the area of the January 2025 Eaton fire, the county found 10 of 23 blocks with average lead over the state's level.",
+  "health": [
+    {
+      "statement": "Lead does harm children's learning and attention, even at low levels, and some of the harm can be permanent. No safe blood lead level in children has been found.",
+      "certainty": "strong",
+      "who_studied": "CDC's review for its 2021 blood lead reference value update, and a pooled study of 1,333 children followed from birth or infancy in seven countries, which found lower IQ scores as blood lead rose, including at levels under 7.5 µg/dL.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
+        "PMID:16002379"
+      ]
+    },
+    {
+      "statement": "Most children with lead in their blood don't look or act sick, so a blood test is the only way to know.",
+      "certainty": "strong",
+      "who_studied": "CDC guidance for parents and doctors.",
+      "sources": [
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    },
+    {
+      "statement": "In studies, teaching families about lead or extra dust cleaning, by themselves, did not clearly lower children's blood lead. Cleaning is still recommended, but it doesn't replace fixing peeling paint and getting your child tested.",
+      "certainty": "moderate",
+      "who_studied": "A 2020 Cochrane review of 17 trials with 3,282 children under 6, mostly in low-income city neighborhoods in North America. Education or dust-control alone showed no clear drop in blood lead. The reviewers said better trials that fix several lead sources at once are needed.",
+      "sources": [
+        "PMID:33022752",
+        "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "CDC blood lead reference value (children)",
+      "value": "3.5",
+      "unit": "µg/dL",
+      "note": "Not a safe level. It flags children with more lead than 97.5% of U.S. kids ages 1-5 so they get follow-up.",
+      "source": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+    },
+    {
+      "label": "California level for lead in home soil",
+      "value": "80",
+      "unit": "ppm",
+      "note": "A level that says 'look closer', not a line between safe and unsafe. On a lab sheet it may say mg/kg, which is the same thing.",
+      "source": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/GUIDANCE_FOR_EVALUATIING_SOIL_SCREENING_RESULTS-en.pdf"
+    },
+    {
+      "label": "EPA level for lead in home soil",
+      "value": "200",
+      "unit": "ppm",
+      "note": "EPA uses it at federal cleanup sites, and starts to think about faster action at 600. California's is stricter.",
+      "source": "https://www.epa.gov/superfund/residential-soil-lead-directive-cercla-sites-and-rcra-hazardous-waste-cleanup-facilities"
+    },
+    {
+      "label": "Homes covered by the lead disclosure rule",
+      "value": "1978",
+      "unit": "built before",
+      "note": "Sellers and landlords of most homes built before 1978 must tell you what they know about lead paint before you sign.",
+      "source": "https://epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask your child's doctor for a blood lead test. A parent can just ask. Since July 6, 2026, children on Medi-Cal, WIC or similar programs must be tested at 12 and 24 months, with catch-up to age 6. For others, the doctor must ask about places built before 1978 with peeling paint or recent work. If you say yes or 'I don't know', a test is due.",
+      "cost": "free with Medi-Cal; ask about cost with other insurance",
+      "source": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "step": "Clean weekly with water: wet-mop floors and wipe windowsills and window wells with a damp cloth. Don't dry sweep. Wash children's hands and toys often, and take shoes off at the door. Cover peeling spots with contact paper or duct tape until they're fixed.",
+      "cost": "about $5",
+      "source": "https://www.cdc.gov/lead-prevention/prevention/paint.html"
+    },
+    {
+      "step": "Cover bare soil where children play and near doors with plants, mulch or clean soil. Grow food in raised beds with clean soil, and wash and peel it. Wash hands after being outside. If a test shows 80 or more, and a child or pregnant person lives there, Los Angeles County says to think about hiring a professional to check.",
+      "cost": "free to about $50",
+      "source": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/GUIDANCE_FOR_EVALUATIING_SOIL_SCREENING_RESULTS-en.pdf"
+    },
+    {
+      "step": "Live within 1.7 miles of the old Exide plant in Vernon? Call the state at 844-225-3887 to ask about a free soil test. An owner or a tenant can sign the form. Yards with the most lead come first, so yours may wait. Already cleaned? In a university study, most cleaned yards still had a spot over the state's level. Ask about a new test.",
+      "cost": "free",
+      "source": "https://a54.asmdc.org/exide-cleanup-1"
+    },
+    {
+      "step": "In Altadena, the Palisades or elsewhere in Los Angeles? The University of Southern California (USC) tests soil for lead for free. It took over from the county in August 2026. Sign up on its CLEAN page, in English or Spanish. Near the 2025 fires, ask for a free blood lead test at 1-800-524-5323. Until you know, keep children and pets away from ash and bare soil.",
+      "cost": "free",
+      "source": "https://public-exchange.org/usc/project/soil-testing/"
+    },
+    {
+      "step": "Renting, with peeling paint in a home from before 1978? Tell your landlord in writing and keep a copy. If nothing happens, call your city or county code enforcement office. Under state law, 2 square feet of bad lead paint in one room, or 20 outside, can be a violation if it's likely to harm health. So can scraping it without keeping the dust in.",
+      "cost": "free",
+      "source": "https://california.public.law/codes/ca_health_and_safety_code_section_17920.10"
+    },
+    {
+      "step": "Don't sand or scrape old paint yourself. In homes from before 1978, anyone paid for work that disturbs paint must be 'lead-safe certified' by EPA, landlords and their crews too. Very small jobs are left out: up to 6 square feet in a room or 20 outside, but never window replacement. Ask to see the certificate. To remove lead for good, find a state-certified person: 1-800-597-5323.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "California Department of Public Health, Childhood Lead Poisoning Prevention Branch (510-620-5600)",
+      "why": "Children's blood tests, and unsafe work by a state-certified lead worker.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/screen_regs_3.aspx"
+    },
+    {
+      "name": "State Lead-Related Construction Information Line (1-800-597-5323)",
+      "why": "Which kind of certified lead inspector or worker you need, and how to find one.",
+      "url": "https://www.cdph.ca.gov/chc/deodc/clppb/find_lead_prof/"
+    },
+    {
+      "name": "Exide cleanup hotline, state toxic waste office, DTSC (844-225-3887)",
+      "why": "Free soil tests and cleanup near Vernon. In person: Tuesdays at 3355 East Gage Ave., Huntington Park, and Thursdays at 5701 South Eastern Ave., Commerce, 10 to 3. The page has no date, so call first.",
+      "url": "https://dtsc.ca.gov/exide-office-hours"
+    },
+    {
+      "name": "Lead Free Homes LA, Los Angeles County (626-586-1959)",
+      "why": "Removes lead paint hazards for free in homes from before 1978 where a child under 6 lives or visits often, or a pregnant woman lives. Ask if your city is included. They speak Spanish.",
+      "url": "https://admin.publichealth.lacounty.gov/media/eaton-soil-testing/docs/Lead_Free_Homes_LA_Flyer-en.pdf"
+    },
+    {
+      "name": "Los Angeles County childhood lead program (1-800-524-5323, 1-800-LA-4-LEAD)",
+      "why": "Free blood lead tests for people near the 2025 fires, and lead questions.",
+      "url": "https://publichealth.lacounty.gov/media/eaton-soil-testing/"
+    },
+    {
+      "name": "National Lead Information Center (1-800-424-5323, 1-800-424-LEAD)",
+      "why": "Report a contractor who isn't lead-safe certified, or a missing lead disclosure form when renting or buying an older home.",
+      "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
+    }
+  ],
+  "honest_limits": "We can only guess from the year homes in your area were built. That doesn't tell you whether your home has lead paint or whether it's peeling. Only a paint inspection or risk assessment can tell about your home, only a soil test can tell about your yard, and only a blood test can tell about your child. Soil can change a lot from one spot to the next. We found no statewide map of old lead smelters or of lead in yards. The 2023 count is only of children who were tested, so it is not the true share for all children. When you rent or buy a home from before 1978, you should get a lead form and booklet before you sign. That rule leaves out rentals of 100 days or less, foreclosure sales, and most studios and senior housing where no child under 6 lives. Lead also comes from old water pipes, some imported spices, pottery and remedies, which this card doesn't cover. This card is not legal advice.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California overlay written 2026-12-26 by an AI helper; pages read that day through a tool that summarizes, often from stored copies. NOBODY HAS CALLED ANY NUMBER. most_at_risk unchanged. Health: the three base statements; who_studied and sources of statement 2 as in the earlier state card (they named another state's agency); labels unchanged. LIMITS ARE REPLACED IN FULL: two base rows repeated, two soil rows added. 1) CHILD TESTS: state page updated August 6, 2026 (source of step 1), read twice today: programs for low-income children test 'at both 12 months and 24 months of age'; catch-up to 72 months and 'Parental request' as a reason to test (notes' author and today); rule effective July 6, 2026. Doctors' home questions: built before 1978 with peeling paint, or recently remodeled. Free with Medi-Cal: the shared base card's Medicaid source (medicaid.gov lead screening page), not reopened. 2) COUNT: 2023 table, https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/BLLMapsTables2023.aspx : 415,043 tested, 11,248 at or above 3.5 (2.71%; 11,248/415,043 checks), database of January 2, 2025. Labs in the statement means tested children; 'old car exhaust' as a soil source is general knowledge. 3) EXIDE: 6,118 homes cleaned and 10,028 parcels sampled as of March 2026, 593 still without permission for the first test, about 3,100 over 80 ppm projected after December 2026, current work puts homes at 155 ppm or more first: state slides of April 28, 2026, https://bes.dtsc.ca.gov/wp-content/uploads/sites/42/2026/04/04282026-Item-5a-DTSC-ExidePresentation_ada.pdf (read again today). SO A YARD BETWEEN 80 AND 155 MAY WAIT. The Governor's release of November 6, 2026 goes in a redirect circle: not read, A PERSON SHOULD OPEN IT for the newest count. Tenant or owner may sign, 1.7 miles, phone: Assembly office page, no date. Free soil test, 'NO COST to the property owner or tenants', same phone: county sheet of February 22, 2016 (OLD), https://admin.publichealth.lacounty.gov/eh/docs/exide/SoilTestingFAQ-en.pdf . CALL 844-225-3887 to confirm new homes can still sign up. UC Irvine study: 373 homes, about 70% of cleaned homes had at least one sample over 80: https://research.uci.edu/?p=35457 (notes' author; April 6, 2026). Retesting: news of August 2026 (hundreds of homes, no money yet to clean them again); page closed to the tool. 4) EATON FIRE: 10 of 23 block groups with average lead over 80 (80.2 to 167); the Palisades area had no large fire-related lead finding: county release September 12, 2025, https://content.govdelivery.com/accounts/CALACOUNTY/bulletins/3f26c76 (notes' author). EPA has its own release that reads as better news (https://www.epa.gov/newsreleases/epas-eaton-fire-soil-sampling-confirms-federal-cleanup-protocols-effectively ): title seen only. 5) SOIL LEVELS: 80 mg/kg state and 200 mg/kg EPA in the county guide (source of step 3); EPA page updated October 13, 2026: 200 and 600. 'Think about faster action' is our gloss of 'removal management level'. USC adds that over 1,000 ppm is hazardous waste. The $50 is our guess for mulch or soil. 6) USC CLEAN: free; the page says Los Angeles residents; that it tests lead and takes mail or drop-off: CalMatters, January 8, 2026, https://calmatters.org/environment/2026/01/wildfire-toxic-soil-testing-resources/ , and the county page (county program moved to USC on August 15, 2026). USC shows no phone. 7) RENTERS: Health and Safety Code 17920.10, read today: 2 square feet in one room, 20 outside, or 10% of small parts like sills; must be likely to endanger health; it has no exemptions and does not name who enforces it. Local code enforcement: state page https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/tipsandcomplaints.aspx ('Local jurisdictions have the authority to enforce substandard housing regulations'). 8) CONTRACTORS: EPA runs this rule in California (page updated November 12, 2026). Small jobs are exempt in the federal rule; the page read today doesn't say so, and the size isn't printed. 9) LEAD FREE HOMES LA: undated county flyer; it names a child under 6 or a pregnant woman, no income limit; the City of Los Angeles has its own program (https://housing.lacity.gov/residents/lead-hazard-remediation-program , not read). Is it still open? CALL 626-586-1959. 10) Another working lead smelter, Quemetco (now Ecobat) in City of Industry: notes only, status not read, left off. 11) DTSC's own 'Interpreting your soil sample results' (August 2025) would not open. SECOND READER, Dec 26 (step numbers above may be off): child test rules and Health and Safety Code 17920.10 read again: they fit. The state page adds recent immigrants from countries with high lead. 17920.10(d) also counts smaller areas tied to a person with 10 micrograms or more in their blood: left off. Exide step: the page read covers the soil test; it doesn't promise a cleanup, and state slides put homes at 155 ppm or more first. The Exide page also prints a free blood test line, 844-888-2290 (weekdays 8 to 5, no date): CHECK. Small-job limits: EPA's rule, 40 CFR 745.83 'minor repair and maintenance' (as on the checked Oregon card). See CHECK-CA-CARDS-3.md."
+}

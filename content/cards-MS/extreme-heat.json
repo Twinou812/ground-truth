@@ -1,0 +1,64 @@
+{
+  "honest_limits": "Heat forecasts are for your area, not the inside of your home. A home without air conditioning, an upstairs room or a mobile home can be much hotter than the outdoor reading. This card can't tell you your own risk; that depends on your health and medicines, so ask your doctor or pharmacist if any of your medicines make heat more dangerous. We looked for a public count of heat illness or heat deaths in Mississippi and did not find one. A national health ranking leaves the state's number blank because the sample is too small or to protect people's identity.",
+  "what_you_can_do": [
+    {
+      "step": "Know the danger signs. Call 911 for heat stroke: 103°F+ temperature, hot red skin, confusion or passing out. Move the person somewhere cool, cool them with wet cloths or a cool bath, and give them nothing to drink. For heat exhaustion (heavy sweating, cold and clammy skin, cramps, dizziness), move somewhere cool and sip water; get medical help if vomiting, getting worse, or lasting over an hour.",
+      "cost": "free",
+      "source": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "step": "Check on older neighbors and relatives at least once a day during heat waves. Staying in contact is linked to lower risk of dying.",
+      "cost": "free",
+      "source": "PMID:17698676"
+    },
+    {
+      "step": "No air conditioning, or it's broken? Spend the hottest hours somewhere cool, like a public library or a shopping center. Mississippi has no full list of public cooling centers. The state emergency agency, MEMA, posts some online, but only the ones reported to it. Jackson opens one only after two days in a row of 100°F or more. Call your city hall or 2-1-1 and ask what is open near you. No car? Ask them about a ride too.",
+      "cost": "free",
+      "source": "https://mississippitoday.org/guides/a-mississippians-guide-to-disaster-preparation/extreme-heat/"
+    },
+    {
+      "step": "Know the shutoff rules. An electric company can't cut off a home for a late bill on a day when, at 8 AM, the National Weather Service has its top heat warning out for your county. The rule calls it an 'Excessive Heat Warning.' Since 2025 the weather service calls it an 'Extreme Heat Warning.' A lower 'Heat Advisory' does not count, and the rule only protects you that day. If losing power would put the life of someone in your home in danger, a written note from a medical doctor licensed in Mississippi or a state next to it stops a shutoff for 60 days. Ask the power company for its form, and get a receipt. State law makes electric co-ops follow these two rules too. It mostly leaves out power companies owned by a city, so ask yours. The state rule also calls for a written notice at least 5 days before. You still owe the bill, so ask for a payment plan.",
+      "cost": "free",
+      "source": "https://www.law.cornell.edu/regulations/mississippi/39-Miss-Code-R-SS-3-1-8"
+    },
+    {
+      "step": "Get help with electric bills so you can run the A/C. The program is called LIHEAP. Start online at Access MS (access.ms.gov) and mark 'Community Services.' No internet? Call 1-800-421-0762 and ask how to apply. Your local agency then calls you to set up a visit in person. That can take 30 business days for homes with an older or disabled person or a child 5 or under, and 45 days for others, so apply before summer. Money can run out. Already have a shutoff notice? Say so, and ask about emergency help, called ECIP. If you are approved for enough to cover your late bill within 30 days, tell your power company. State rules say it can't cut you off for that bill then. Ask a co-op or a city company if it does the same.",
+      "cost": "free",
+      "source": "https://www.mdhs.ms.gov/community/liheap/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Signs of heat stroke: confusion, passing out, very high body temperature.",
+      "url": "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf"
+    },
+    {
+      "name": "Mississippi 2-1-1 (call 2-1-1)",
+      "why": "Run by United Way, day and night. Help finding local services. Ask if it knows of a cool place open near you.",
+      "url": "https://msdh.ms.gov/page/4,28779,204.html"
+    },
+    {
+      "name": "Mississippi Public Service Commission (north: 800-356-6428; central: 800-356-6430; south: 800-356-6429)",
+      "why": "Help with a shutoff problem. Call your power company or co-op first, then the number for your part of the state. The Commission does not set a co-op's rates, but state law makes co-ops follow its heat warning and doctor's note rules.",
+      "url": "https://www.psc.ms.gov/home/psc-contacts"
+    },
+    {
+      "name": "Mississippi Department of Human Services, LIHEAP (1-800-421-0762)",
+      "why": "Ask which local agency serves your county and how to apply for help with power bills.",
+      "url": "https://www.mdhs.ms.gov/community/liheap/"
+    },
+    {
+      "name": "Mississippi Band of Choctaw Indians (601-650-1666)",
+      "why": "The tribe has its own help with energy bills, through Social Services. Its contact page gives this number for help for homes with low income.",
+      "url": "https://www.choctaw.org/contact-us/"
+    },
+    {
+      "name": "National Weather Service HeatRisk",
+      "why": "7-day map of how risky the heat is. Type in your ZIP code to see yours.",
+      "url": "https://www.wpc.ncep.noaa.gov/heatrisk/"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Mississippi overlay written 2026-12-25; pages fetched that day through a tool that summarizes, often from stored copies. Health, limits, most_at_risk and where_it_comes_from unchanged (no Texas text). Danger signs, checking on neighbors, 911 and HeatRisk are word for word from the live base card and were not re-read in this job. honest_limits is the base text plus two Mississippi sentences. 1) HEAT NUMBERS: America's Health Rankings shows no value for Mississippi for 2023, 'suppressed due to inadequate sample size and/or to protect identity' (https://www.americashealthrankings.org/explore/measures/heat_er_visits/MS ). The health department's June 26, 2026 heat release and CDC's Sept 2026 note on the June 28 to July 7 heat wave give no Mississippi number. 2) COOLING CENTERS: Mississippi Today guide (Oct 2, 2026): 'there is no concrete list of publicly maintained cooling centers throughout the state'; Jackson's opens 'only after two straight days of at least 100-degree temperatures'. Older Jackson city pages were seen in search, not read. MEMA's shelter page lists only warming shelters from January 2025. 3) SHUTOFFS: 39 Miss. Admin. Code Pt. 3, R. 1-8 at Cornell LII: sec. 125.3.b heat (electric only, 8:00 a.m., 'Excessive Heat Warning', county of the disconnection); 125.1 medical, 60 days, medical doctor licensed in Mississippi or a state next to it, 'life threatening situation'; 100.1 five days' written notice; 100.2 no shutoffs on weekends or holidays unless the company is open; 105.2 LIHEAP approval equal to the overdue balance, payable within 30 days. The Commission's ratepayer rights page agrees: https://www.psc.ms.gov/node/52 . NAME CHANGE: weather.gov/news/250310-heat-hazard: from March 4, 2025, 'Excessive Heat Warnings will be renamed to Extreme Heat Warnings'. The rule still used the old name in the copy we read. HUMAN SHOULD ASK THE COMMISSION if it treats the new name the same way. 'A lower Heat Advisory does not count' is our reading: the rule names only the warning. 'You still owe the bill' is plain reading. 4) WHO IS COVERED: the Commission's 2024 brochure says it does not set rates for city-owned utilities or member-owned electric co-ops; its FAQ says to call the Commission about a disconnection if the company is NOT a co-op. Neither says if the shutoff rule binds them. Many rural Mississippians have a co-op, so this is the most important call to make. District phones: https://www.psc.ms.gov/home/psc-contacts (stored copy Nov 13, 2026). 5) LIHEAP: https://www.mdhs.ms.gov/community/liheap/ (stored copy Dec 22, 2026). The page says the program covers all 82 counties 'pending the availability of funds', income at or below 60% of the state median, and emergency help. It does not mention cooling or A/C, so the card says 'electric bills'. It also describes a typical applicant as a U.S. citizen or legal permanent resident; left off the card because the federal rules for mixed households were not read. A HUMAN SHOULD DECIDE. A 2024 health department page gives other LIHEAP phones (601-359-4768, 1-855-847-0555); not used. A July 14, 2026 WLOX story speaks of wait lists at local agencies. 6) 2-1-1: https://msdh.ms.gov/page/4,28779,204.html (reviewed May 17, 2024): 'the 24/7 go-to resource'. It does not mention cooling centers, so the card only says to ask. An older news headline said 2-1-1 was failing and gave 866-472-8265; not read. 7) CHOCTAW: the tribe's contact page lists utility assistance (LIHEAP) by a staff member's e-mail only, so no person or address is on the card. || SECOND READER, 2026-12-26: CORRECTION TO NOTE 4: co-ops ARE bound by the heat and medical rules. Miss. Code 77-5-235(2), electric power associations: 'Notwithstanding the foregoing, a corporation shall be subject to commission regulations that limit disconnections of service during freeze warnings or excessive heat warnings issued by the National Weather Service, limit disconnections of service in life-threatening situations certified by a medical doctor' (read at https://law.justia.com/codes/mississippi/2019/title-77/chapter-5/article-5/section-77-5-235/ ; https://www.casemine.com/act/us/64214d1f30c92f3e092bffc4 agrees, last change shown 2016). It does not list the 5-day notice, winter hardship or LIHEAP rules, so the card doesn't claim those for co-ops. CITY-OWNED: Miss. Code 77-3-1, current to Jan 1, 2025, takes municipal utilities out of the utility article except for lines more than 1 mile outside the city: https://codes.findlaw.com/ms/title-77-public-utilities-and-carriers/ms-code-sect-77-3-1/ . Section 77-3-6 not read. A LAWYER OR THE COMMISSION SHOULD CONFIRM BOTH. DOCTOR'S NOTE: rule 125.1 reread: it does stop a shutoff for 60 days (unlike West Virginia); a 'medical doctor licensed to practice'; the company must keep forms at its offices and give a receipt; nothing is said about renewing it. WINTER, left off this heat card but true: December through March, a hardship rule for electric and gas customers who sign a statement and pay 133% of the levelized bill (120), a doctor's statement of medical emergency (120.3), and no shutoff on a day with a freeze warning at 8 AM (125.3.a). LIHEAP: the page says 30 business days for priority homes and 45 days (not 'business') for others; ECIP covers electricity. MEMA list: Mississippi Today, Oct 2, 2026. The ride question is our suggestion, no source says rides exist. CHOCTAW: 601-650-1666 is printed as 'Assistant Services' for homes under the poverty guidelines or with an unemployed member. HUMAN CHECK. Skin sign changed to CDC's 'Cold, pale, and clammy'. Links, Dec 26, 2026: HeatRisk pointed to its overview page, which has no map or forecast. It now opens the map (https://www.wpc.ncep.noaa.gov/heatrisk/), and in Spanish the same map in Spanish (/heatrisk/esp/). Both opened that day in Chrome: seven days, updated 2:51 PM CST. A ZIP code opens the right town in both languages (tried 38930 and 25962). A town name can open the wrong place (Greenwood, Mississippi did), so the card asks for the ZIP code."
+}

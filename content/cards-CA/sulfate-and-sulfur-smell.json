@@ -1,0 +1,117 @@
+{
+  "where_it_comes_from": "Sulfur smell and sulfate are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. Two other natural metals, iron and manganese, can turn water brown or black and leave stains. Manganese matters most for babies. When the state tested 1,146 home wells in six counties from 2002 to 2011, 17 percent were over 50 ppb for manganese. In 2025, the state says, 42 public water systems went over California's manganese limit, which is set for color and stains, and 26 went over the one for iron.",
+  "most_at_risk": "Babies who drink formula mixed with the water. Babies take in and hold on to more manganese than adults, and the state says too much may affect the growing brain. High sulfate can also upset a baby's stomach. Visitors and new residents may get loose stools from high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "California level for sulfate (public water)",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Set for taste, not health: 250 is the level the state recommends, 500 is the upper level, and 600 is allowed only for a short time.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/ddw_secondary_standards.pdf"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "California notice level for manganese",
+      "value": "50",
+      "unit": "ppb",
+      "note": "Revised in June 2026 (0.05 mg/L, a yearly average). It is health advice, set with formula-fed babies in mind, not a legal health limit. The same number is also California's limit for color and stains in public water.",
+      "source": "https://waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/manganese-nl-issuance-2026.pdf"
+    },
+    {
+      "label": "California response level for manganese",
+      "value": "200",
+      "unit": "ppb",
+      "note": "Revised in June 2026 (0.20 mg/L, one confirmed test). Over this, a town water system must fix it or tell customers within 30 days to use bottled water for baby formula.",
+      "source": "https://waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/manganese-nl-issuance-2026.pdf"
+    },
+    {
+      "label": "Lifetime advice level for manganese, everyone",
+      "value": "300",
+      "unit": "ppb",
+      "note": "0.3 mg/L. Advice from Massachusetts for drinking the water over a lifetime, all ages. Not a legal limit.",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Switch to bottled water or ready-to-feed formula today, until you have a manganese result. The state says to use bottled water for formula over 200 ppb. From 50 to 200, bottled is the careful choice.",
+      "cost": "cost of bottled water",
+      "source": "https://waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/mn-faq.pdf"
+    },
+    {
+      "step": "Don't boil water to fix manganese. Boiling doesn't take it out and can make it stronger. Bathing is fine, for babies too. Over 300 ppb, everyone in the home should look for another source or a filter for daily drinking.",
+      "cost": "free",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Get a number. On town water, ask your water company for its newest manganese result. On a well, ask a state-accredited lab for manganese and iron by name. Buying a filter? The state says NSF/ANSI 42, but many carbon pitchers have that mark only for taste, so the label must name manganese. Use bottled water for formula until a new test is low.",
+      "cost": "free to ask; lab price varies",
+      "source": "https://waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/mn-faq.pdf"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. The state lists about $30 to $70 for coliform and $25 to $60 for nitrate.",
+      "cost": "about $55-$130",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorinating the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water company",
+      "why": "Ask for the newest manganese, iron and sulfate results, and when brown water will be fixed. The number is on your bill. The link looks up your system and the state office that watches it.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "Your county's environmental health office",
+      "why": "Smell, stains or metals in a home well. The state's list has a phone for all 58 counties, dated May 2025.",
+      "url": "https://www.cdph.ca.gov/Programs/CEH/DRSEM/CDPH%20Document%20Library/EMB/REHS/EH_Dept_Contact_List_050925.pdf"
+    },
+    {
+      "name": "State Water Board, SAFER program (916-445-5615)",
+      "why": "No safe water at home today? Ask for help here. It may not answer at night or on weekends. Also ask about free well tests where you live, and what renters can ask for. Tribal homes can call too.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Map of state-accredited labs",
+      "why": "Find a lab near you. Ask for manganese, iron, sulfate, coliform or nitrate by name, and ask the price first.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Water can look clear and still have manganese, a well can smell fine and still have germs, and a smelly well can be fine to drink from. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal health limit for manganese, so the violations in this app rarely say anything about it. If the state lists your water system as 'Failing', manganese or iron can be the only reason, and the list we use may not say why. The state's square-mile map of risky wells doesn't look at manganese at all. The home well tests are old and cover six of 58 counties.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) SAFER line 916-445-5615 and SAFER@waterboards.ca.gov: State Water Board rental well page (updated June 30, 2026) and its list of help for home wells (updated March 25, 2026). (b) Test advice and prices: State Water Board well owner guide, June 2025 (https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf): once a year for total coliform, nitrate and electrical conductivity; coliform $30 to $70, nitrate $25 to $60, arsenic $50 to $70, fluoride $50 to $70; 'please contact your local environmental health agency'. (c) Self-Help Enterprises 559-802-1285 (tests), 559-802-1284 (bottled water, needs a test from the last year), 559-802-1685 (dry wells): Community Water Center page and the state list. The nine counties are on the state list. (d) Labs: https://www.waterboards.ca.gov/drinking_water/certlic/labs/ links the ELAP map. || MANGANESE: state letter of June 2, 2026: notification level 0.05 mg/L (yearly average of four quarters), response level 0.20 mg/L (one confirmed detection), babies 0 to 6 months as the basis; over it a community system must within 30 days either 'Notify customers to use an alternative water supply (bottled water) when preparing formula for infants' or stop the exposure. State questions sheet (stored copy Nov 28, 2026): 'formula-fed infants absorb and retain more manganese than adults'; 'certified to NSF/ANSI 42'. 'May pose a risk for neurological impacts in formula-fed infants' is in SOURCES-EXTRA-WATER.md section 2 from the same sheet. The state gives no home advice for 50 to 200 ppb: 'bottled is the careful choice' is ours. It says nothing on boiling, bathing or other ages, so those and the 0.3 mg/L lifetime level are from Massachusetts (page read today; babies UNDER 1 YEAR there, no more than 10 days a year over 0.3). EPA uses the same 0.3 as a lifetime advisory (Oregon card's source), not reread. HUMAN CHECK: a clinician should read steps 1 and 2. The state asked its health scientists for a health goal; a notice dated December 10, 2026 was seen by title only (oehha.ca.gov, PHGinitiationManganese121026.pdf). TASTE LIMITS: state table, revised October 1, 2018: sulfate 250, 500, 600 mg/L; manganese 0.05; iron 0.3. 42 SYSTEMS: state 2025 report: 'Manganese - A total of 101 secondary MCL violations were incurred by 42 public water systems in 2025', and 'Iron - A total of 61 ... by 26 public water systems' (https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/acr-2025_final.pdf). Second reader: the first draft took the 42 for all taste and color limits; Table 19 shows it is manganese alone. 'Many plain carbon pitchers carry NSF/ANSI 42 only for taste' is general knowledge about the standard, plus Massachusetts: 'activated carbon units alone have poor manganese removal capabilities'. HOME WELLS: manganese over its standard in 17% of wells (https://www.waterboards.ca.gov/water_issues/programs/gama/docs/dwprjct_tstng_smmry.pdf); 1,146 is the total of wells in the project, and the number tested for manganese may be smaller. FAILING LIST: a broken taste, color or smell limit with an open order can put a system there (SOURCES-EXTRA-WATER.md section 1). Square-mile map: manganese isn't assessed (same). SMELL TEST: Minnesota page, the base card's source, not reopened today (page budget). CARBON FILTER, CHLORINE, GAS: Penn State and base card; the arsenic line is from the Oregon card. SULFATE steps: Oregon card (EPA report); the diarrhea line is ours. We found no California map of smelly or high-sulfate wells. 'ppb' for manganese is mg/L times 1,000. PHONES NOBODY HAS CALLED: 916-445-5615 and the county list. SECOND READER'S LOG (what changed after these notes were written): ../CHECK-CA-CARDS-1.md."
+}

@@ -1,0 +1,84 @@
+{
+  "where_it_comes_from": "In Oregon, most arsenic in groundwater is natural. It dissolves out of rock and soil, and the state says it is often found with volcanic rock. It can show up in any part of the state. When homes with wells are sold, the well must be tested. About 1 in 10 of those arsenic tests were over the limit, the state said in 2023. In the Harney Basin (around Burns), a 2018 state study found 28 of 91 wells at or above 10 ppb. In December 2026, a few small water systems in Malheur, Jackson and Lane counties were under do-not-drink notices for arsenic.",
+  "most_at_risk": "People who drink untreated private well water for many years in areas with high arsenic. Babies and young children are at risk sooner: Oregon's health authority says they should stop drinking water above 35 ppb right away. There is some evidence that arsenic can harm a pregnancy, but studies haven't settled it. People who live in mobile home parks or other places with their own small well should ask the owner or manager for the newest arsenic result.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Oregon advice for home wells",
+      "value": "35",
+      "unit": "ppb",
+      "note": "Above 35, Oregon's health authority says no one should drink the water or cook with it, and young children, especially babies, should stop right away. From 10 to 35 ppb, it says to consider not using it for drinking, cooking or washing produce. Advice, not a legal limit.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling can make it stronger. Bathing is fine up to 500 ppb if no one swallows the water, the state says, so watch small children. At 500 ppb or more, don't use the water for anything in the house.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "step": "Above 10 ppb? Use bottled water for drinking, cooking, baby formula and washing fruits and vegetables until the water is treated. Don't give it to pets either. Above 35 ppb, no one should drink it or cook with it, and babies and young children should stop right away.",
+      "cost": "varies",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "step": "If you rent, or your water comes from a small park or subdivision, ask for the newest arsenic result. Buying a home with a well? Ask for the arsenic, nitrate and coliform results before you sign. The seller must test, but has up to 90 days to send you the results. Homes on a spring aren't covered.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/Testing-Regulations.aspx"
+    },
+    {
+      "step": "Test your own well for arsenic every 3 to 5 years, and right away if it has never been tested. Ask the lab for arsenic by name, because a bacteria or nitrate test won't show it. Results can take 10 business days or longer.",
+      "cost": "about $25-$45",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/testing-recommendations.aspx"
+    },
+    {
+      "step": "For treatment at one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). If yours is higher, stay on bottled water and ask the state what will work. Test the treated water before you drink it, then once a year.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA) Domestic Well Safety Program (541-952-9254)",
+      "why": "Questions about arsenic in a home well and what your result means.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "name": "OHA Drinking Water Services (971-673-0405)",
+      "why": "Ask about arsenic in a public water system or a do-not-drink notice.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "name": "Accredited drinking water labs in Oregon",
+      "why": "State list and map of labs. Call first to check the price and that it tests home wells for arsenic.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "OSU Extension Well Water Program (541-713-5009)",
+      "why": "Oregon State University's program for people with wells.",
+      "url": "https://wellwater.oregonstate.edu"
+    },
+    {
+      "name": "EPA Region 10 tribal drinking water program (206-553-6253)",
+      "why": "EPA, not the state, oversees some public water systems on tribal lands in Oregon.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock layer it draws from. Area numbers show risk, not your water. Only a test of your own well tells you. The home sale tests are not a fair sample of all wells, and the state doesn't publish them by place. The Harney study is from 2018. It also found boron and manganese above health advice levels in some wells there, so ask a lab about those too if you live near Burns.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) Domestic Well Safety Program 541-952-9254: OHA Lower Umatilla news release of July 16, 2026, its questions page and the landlord testing page all print it. (b) Test advice and prices, OHA testing-recommendations page (undated): coliform and E. coli every year $20 to $40, nitrate every year $20 to $40, arsenic every 3 to 5 years $25 to $45, sample to the lab within 24 hours, results usually 1 to 3 business days, arsenic up to 10 business days or longer. (c) Labs: OHA labs page links the accredited lab search and a map (https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24, not opened). It says to call labs directly to confirm what they test. (d) OSU Extension Well Water Program 541-713-5009 on https://wellwater.oregonstate.edu (stored copy Oct 22, 2026). The same number was listed under one staff member's name on a 2022 event page, so it may be one person's desk. (f) EPA Region 10 tribal drinking water, general program line 206-553-6253, https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators (stored copy Dec 16, 2026). (e) OHA Drinking Water Services 971-673-0405, on OHA's Lower Umatilla questions page and in SOURCES-EXTRA.md. || ARSENIC. OHA fact sheet OHA 8329 (05/2021): 'Boiling contaminated water does not remove arsenic and can increase arsenic levels'; 10 to 35 ppb 'CONSIDER NOT USING for drinking, mixing into beverages, cooking, or washing fruits and vegetables'; above 35 'young children, especially infants, should stop drinking it immediately'; 36 to 99 'DO NOT USE'; adults at short-term risk above 130 (left out); bathing 'as high as 500 ppb ... is safe' if not swallowed. The card is stricter than the 10 to 35 row ('use bottled water') to match the base card. The sheet doesn't mention formula; that word is ours. VOLCANIC: DEQ Harney report (https://www.oregon.gov/deq/wq/Documents/gwHarneyMonitorRep.pdf): 'often associated with volcanic geology'; 'found in groundwater throughout Oregon'. HARNEY: same report, 2018 sampling: 28 wells at or above 10 (31% of 91); highest 655 ug/L (not printed: one well); boron: 23 wells above the child level of 2,000 ug/L; manganese: 8 wells above 300 ug/L. The report disagrees with itself on how many wells had any arsenic (80% or 86%), so that isn't printed. SALE TESTS: DEQ report to lawmakers 2023 (https://www.oregon.gov/deq/FilterDocs/gwLegRep2023.pdf): 'Approximately 9.7% of arsenic test results exceed the federal standard', 3,328 results to July 2020, about 2% over 50 ppb. OHA's own slides, October 2019 (https://opha.memberclicks.net/assets/2019_Slides/Trenga_OPHA_presentation_14Oct2019_final.pdf): 9.9% over 10 ppb and 5.8% from 5 to 10, of 11,596 tests. The abstract of the same talk, quoted in SOURCES-EXTRA.md, gives 5.8% as OVER the limit: that looks like the wrong row. The slides also give nitrate 1.5% over 10, which fits DEQ's 1.6% and not the abstract's 5.4%. HUMAN CHECK with OHA, but 'about 1 in 10' for arsenic has two sources. DO-NOT-DRINK: state advisory layer, December 26, 2026: Malheur County Parks Bully Creek (2015), James Community (2019) and McKee Bridge (2025), Jackson; Dexter Oaks, Lane (July 7, 2026). OPB, October 13, 2026 (https://www.opb.org/article/2026/10/13/malheur-county-arsenic-well-water-mobile-home-parks/) reports a September 14, 2026 do-not-drink notice at a mobile home park near Nyssa with 57.7 ppb, then 35; the park's owner disputes part of the state's account. Small places are not named on the card; the app's violation list shows them. HUMAN CHECK: OHA before naming any. SELLER LAW: OHA testing regulations page, read by the source writer today, not reopened by me: seller must test for arsenic, nitrate and total coliform and send results within 90 days; no penalty named. RENTERS IN THE THREE NITRATE AREAS: arsenic is one of the four landlord tests due before June 1, 2027 (see nitrate card). NOT READ: USGS report 98-4205 on the Willamette Basin (would not open), so no Willamette or Lane County well figures. NSF 50 ppb and 'pentavalent' are from the base card. PHONES NOBODY HAS CALLED: 541-952-9254, 971-673-0405, 541-713-5009, 206-553-6253. || SECOND READER, 2026-12-26 (see CHECK-OR-CARDS-1.md): OHA 8329's row for 36 to 99 ppb says not to use the water for drinking, cooking or produce, for everyone; the first version read as if only children had to stop. 500 ppb and higher: 'Don't use it for any household purpose'. Pets: same sheet. Pregnancy: ATSDR ToxFAQs (the base card's source): 'some evidence ... studies are not definitive'. Spring wells, irrigation-only wells and undeveloped land are exempt from the sale test (OHA testing regulations page)."
+}

@@ -1,0 +1,139 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (mercurio, PFOS y PCB)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Alabama tienen químicos que no se ven, no huelen y no tienen sabor. Los principales son el mercurio (un metal que se junta en la carne), los PCB (químicos viejos de fábricas que se juntan en la grasa) y el PFOS (uno de los PFAS o 'químicos eternos'). El departamento de salud del estado publica cada año un folleto gratis que dice qué pescado limitar y dónde.",
+  "where_it_comes_from": "El mercurio es la razón más común de los consejos sobre el pescado en Alabama, sobre todo para la lobina 'largemouth bass'. Los peces grandes y viejos que comen otros peces suelen tener más. En 2025 el estado analizó 386 peces de 34 lugares de las cuencas de los ríos Mobile y Tombigbee y de la costa. La mayoría de esos lugares ya tenía consejos por mercurio. Alabama da un consejo cuando el mercurio pasa de 0.33 partes por millón. El pez más alto de ese año fue una lobina 'largemouth bass' del río Magnolia, en el condado de Baldwin, con 2.551. Es un solo pez, no un promedio. En el condado de Baldwin, el folleto de 2026 dice que no se coma ninguna lobina 'largemouth bass' de partes de los ríos Bon Secour, Fish, Magnolia y Styx, ni del lago Shelby. Los PCB se hicieron en Anniston de 1929 a 1971, y duran décadas. Los consejos de 2026 por PCB cubren Choccolocco Creek y partes del río Coosa, el lago Logan Martin y el lago Lay. Los consejos por PFOS cubren unos pocos lugares junto al embalse Wheeler, en el río Tennessee.",
+  "health": [
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury",
+        "https://www.epa.gov/mercury/health-effects-exposures-mercury"
+      ]
+    },
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró la relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. La agencia federal de salud ATSDR también dice que a los bebés de madres que comieron pescado con PCB les fue peor en algunas pruebas de movimiento y memoria.",
+      "sources": [
+        "PMID:38615789",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=140&toxid=26"
+      ]
+    },
+    {
+      "statement": "Los expertos ponen los PCB en la lista de causas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "La agencia del cáncer de la Organización Mundial de la Salud dice que los PCB son una causa conocida. El departamento de salud de EE. UU. dice que es razonable esperar que lo sean. Esto trata de los PCB en general. No encontramos un estudio que cuente casos de cáncer por comer pescado de Alabama.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=140&toxid=26"
+      ]
+    },
+    {
+      "statement": "Comer pescado con poco mercurio probablemente ayuda al cerebro de los niños a crecer. Así que la meta es elegir mejor el pescado, no dejar de comerlo.",
+      "certainty": "moderate",
+      "who_studied": "El consejo conjunto de la EPA y la FDA sobre comer pescado.",
+      "sources": [
+        "https://www.epa.gov/node/66731"
+      ]
+    },
+    {
+      "statement": "No se sabe cuánto daño hace a las personas el PFOS del pescado.",
+      "certainty": "unknown",
+      "who_studied": "El folleto del estado de 2026 dice que no se entiende bien cómo el PFOS daña a las personas ('not well understood'). El departamento de salud de Minnesota dice que quitar la grasa o cocinar no baja el PFOS ni el mercurio. Para lo que dicen los estudios sobre los PFAS en general, vea la tarjeta de los PFAS.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf",
+        "https://health.state.mn.us/communities/environment/fish/faq.html"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes y después de nacer, los niños menores de 14 años y las personas embarazadas, que amamantan o que planean tener un bebé. También las personas que pescan para dar de comer a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Una comida de pescado, como la cuenta el estado",
+      "value": "8",
+      "unit": "ounces, raw",
+      "note": "Media libra, pesada cruda, para un adulto. A los niños pequeños deles porciones más pequeñas.",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "label": "Nivel de mercurio en que Alabama da un consejo sobre el pescado",
+      "value": "0.33",
+      "unit": "ppm",
+      "note": "Partes por millón en el pescado mismo. Es un consejo, no una ley sobre lo que puede comer.",
+      "source": "https://adem.alabama.gov/sites/default/files/2026-07/ADEMFishTissueMonitoringProgram2025AnnualReport.pdf"
+    },
+    {
+      "label": "Pescado con poco mercurio para niños menores de 14 años, o si está embarazada, amamanta o planea tener un bebé",
+      "value": "12",
+      "unit": "ounces a week",
+      "note": "Lo máximo que aconseja el estado en onzas por semana, cerca de 2 comidas de distintos tipos. Menos para los niños pequeños.",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su lago o río antes de comer lo que pescó. El folleto del estado de 2026 divide Alabama en seis zonas y pone los lagos y ríos de la A a la Z. Busque el suyo, el lugar exacto y luego su tipo de pez. 'Do Not Eat Any' quiere decir nada. '1 meal/month' quiere decir 8 onzas, una vez en ese mes. ¿No lo puede abrir? Llame al 1-800-338-8374 o al 334-206-5973.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "¿Está embarazada, amamanta, planea tener un bebé o da de comer a un niño menor de 14 años? El estado dice que nada de 'king mackerel', tiburón, pez espada ni 'tilefish', y no más de 6 onzas a la semana de atún blanco (albacore). Hasta 12 onzas a la semana de otro pescado con poco mercurio está bien, y menos para los niños pequeños. Siga también el consejo para su lago o río. Para todos: nada de 'king mackerel' de más de 39 pulgadas.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Lugares donde nadie debe comer ningún tipo de pescado, por PCB o PFOS (2026): Choccolocco Creek, desde el sur de Oxford hasta el lago Logan Martin, y Baker's Creek donde llega al embalse Wheeler, en el condado de Morgan. Del lago Logan Martin, no coma 'striped bass' (lobina rayada). Algunos otros peces de ahí y de cerca tienen un límite de 1 comida al mes, así que revise la lista.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Lugares donde nadie debe comer ningún tipo de pescado, por mercurio (2026). Condado de Mobile: Chickasaw Creek, Cold Creek Swamp y el río Mobile en Cold Creek. Baldwin: partes de los ríos Blackwater y Perdido, Cowpen Creek y Polecat Creek. Escambia: partes de los ríos Blackwater y Sepulga, y de los arroyos Big Escambia, Little Escambia y Murder. El folleto dice qué parte. Hay más en el paso siguiente.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Tampoco coma ningún tipo de pescado, por mercurio, de partes de estos lugares: Yellow River (Covington), Pea River al sur de Elba (Coffee), Persimmon Creek (Butler), Binion Creek (Tuscaloosa), Bear Creek Reservoir (Franklin) y Lewis Smith Lake en Clear Creek (Winston). La lobina 'largemouth bass' tiene límites en muchos lugares más, a menudo 'ninguna', desde el río Tennessee hasta la costa. Revise primero el folleto.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "Límpielo bien. Quite la cabeza, las tripas, la piel y toda la grasa. Áselo, hornéelo o cocínelo en agua para que la grasa salga. No lo fría, y no use el jugo donde se cocinó. Eso baja los PCB, pero no los quita todos. No baja el mercurio ni el PFOS. Para esos, lo único que sirve es seguir los límites.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "step": "El pescado es buena comida, así que elija mejor en vez de dejar de comerlo. Escoja peces más pequeños y jóvenes. Coma distintos tipos de distintos lugares, y reparta las comidas de pescado. ¿Va a llevarse ostiones o almejas? Llame primero al 251-432-7618 para saber si las zonas están cerradas por gérmenes.",
+      "cost": "gratis",
+      "source": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama Department of Public Health (ADPH, departamento de salud del estado), consejos sobre pescado (1-800-338-8374 o 334-206-5973)",
+      "why": "Qué pescado se puede comer, dónde y con qué frecuencia.",
+      "url": "https://www.alabamapublichealth.gov/tox/assets/2026_fishadvisory.pdf"
+    },
+    {
+      "name": "Mapa del estado con los consejos sobre el pescado (ADEM)",
+      "why": "Busque su lago o río en un mapa. Si no abre, use el folleto.",
+      "url": "https://aldem.maps.arcgis.com/apps/MapSeries/index.html?appid=a363906f419b423b857bb8a4a04750dd"
+    },
+    {
+      "name": "Alabama State Warning Point (línea de emergencias del estado), de día y de noche (800-843-0699)",
+      "why": "Reporte muchos peces muertos. No los coma.",
+      "url": "https://adem.alabama.gov/emergency-response"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de aguas de la lista.",
+      "url": "https://www.epa.gov/mercury/basic-information-about-mercury"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en una parte del agua. No le puede decir qué tiene el pez que usted trae en la mano. Si su lago, río o pez no está en la lista, solo quiere decir que el estado no ha dado un consejo para él. No quiere decir que revisaron los peces. El mercurio y el PFOS se quedan en la carne aunque la limpie o la cocine. Esta tarjeta nombra solo algunas aguas, y el folleto cambia cada verano. Trata de comer pescado, no del agua de la llave ni de nadar.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre (fish-you-catch.json). Vea ahí las notas del revisor (reviewer_notes)."
+}

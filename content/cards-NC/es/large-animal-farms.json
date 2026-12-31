@@ -1,0 +1,118 @@
+{
+  "id": "large-animal-farms",
+  "name": "Granjas grandes de cerdos, ganado y aves",
+  "category": "industry",
+  "what_it_is": "Algunas granjas crían miles de animales en un solo lugar. Los desechos de los cerdos muchas veces se guardan en estanques abiertos, llamados lagunas, y después se rocían en los campos. Los desechos tienen gérmenes y nitrógeno, y sueltan gases como el amoníaco y el sulfuro de hidrógeno, que huele a huevo podrido. Las granjas también producen comida y dan trabajo. Esta tarjeta es sobre vivir cerca de una.",
+  "where_it_comes_from": "La mayoría de las granjas grandes de cerdos están en el sureste del estado, muchas en los condados de Duplin y Sampson. La lista del estado de abril de 2026 tiene 1,962 granjas con permiso para cerdos, y 135 con permiso para ganado u otros animales. La mayoría de las granjas de pollos y pavos usan estiércol seco y no necesitan ese permiso, así que no están en esa lista ni en esta aplicación.",
+  "health": [
+    {
+      "statement": "Vivir muy cerca de una granja grande de cerdos probablemente va junto con más dolores de cabeza, nariz que escurre, dolor de garganta, tos, diarrea y ardor de ojos.",
+      "certainty": "moderate",
+      "who_studied": "Entrevistas en 155 casas de Carolina del Norte, unas cerca de una granja de unos 6,000 cerdos, otras cerca de granjas de ganado y otras sin granjas grandes cerca. La gente dijo cómo se sentía; no se examinó a nadie.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "El olor y el gas de las granjas de cerdos pueden subir un poco la presión por poco tiempo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 101 adultos que vivían cerca de granjas de cerdos en el este de Carolina del Norte. Se sentaron afuera dos veces al día por unas dos semanas, calificaron el olor y se midieron la presión.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "Después de un huracán, las zonas con muchas granjas de cerdos pueden tener más enfermedades del estómago. Los estudios no coinciden del todo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de visitas a emergencias en Carolina del Norte. Después del huracán Florence, en 2018, las visitas subieron cerca de 15 por ciento en códigos postales con mucha lluvia y más de 10 granjas de cerdos. Después del huracán Matthew, en 2016, casi no cambiaron.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Cantidades muy pequeñas de desechos de cerdo sí llegan a algunas casas cercanas. No sabemos qué significa eso para la salud.",
+      "certainty": "unknown",
+      "who_studied": "Investigadores limpiaron superficies dentro y alrededor de casas de Carolina del Norte y buscaron una señal de gérmenes de cerdo. La encontraron en 44 de cada 100 casas cerca de granjas grandes de cerdos, y en 1 de cada 100 casas de ciudad. Apareció más afuera que adentro.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con asma u otro problema de los pulmones, los niños y las personas mayores cerca de una granja o de un campo donde se rocía. Las familias con un pozo poco profundo cerca. Los trabajadores de la granja, que son los que más respiran esto.",
+  "limits": [
+    {
+      "label": "Distancia de un corral o laguna de cerdos nuevo a una casa",
+      "value": "1,500",
+      "unit": "pies",
+      "note": "Ley del estado. El dueño de la casa puede aceptar menos por escrito. No mueve las granjas que ya estaban.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-803.html"
+    },
+    {
+      "label": "Distancia de un corral o laguna de cerdos nuevo al pozo de agua de otra persona",
+      "value": "500",
+      "unit": "pies",
+      "note": "Ley del estado. Los campos donde se rocían desechos deben estar a 75 pies del límite del terreno de una casa habitada.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-803.html"
+    },
+    {
+      "label": "Olor o gas en la casa de un vecino",
+      "value": "no encontramos ninguno",
+      "unit": "",
+      "note": "No encontramos un número de cuánto olor o gas se permite en una casa cerca de una granja.",
+      "source": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Hay desechos en un arroyo, una laguna que se desborda, o alguien rocía mientras llueve? No entre al agua. Llame a la oficina del estado de su zona, y de noche o en fin de semana al 1-800-858-0368. Anote el lugar y la hora, y tome una foto desde el camino o su propio terreno.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "step": "¿Tiene pozo? Analice los gérmenes cada año y el nitrato al menos cada dos años, y los dos después de una inundación. El departamento de salud de su condado puede tomar la muestra. Para un bebé, use agua embotellada hasta tener un resultado de nitrato. No hierva agua con nitrato. Eso lo hace más fuerte.",
+      "cost": "varía por condado; muchas veces cobran",
+      "source": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "step": "En un día de olor fuerte, cierre las ventanas, prenda el aire acondicionado si tiene, y lleve adentro los juegos de los niños y el ejercicio fuerte. Si tiene asma, tenga su medicina a la mano. ¿Le falta el aire y no se le pasa? Llame al 911.",
+      "cost": "gratis",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Lleve un diario de los días malos: fecha, hora, viento, a qué olía y cómo se sintió. Llévelo a su médico. También ayuda cuando llame al estado.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "step": "Busque las granjas cercanas en el mapa de granjas del estado. Pregunte al programa de granjas del estado, 919-707-9129, qué reglas debe seguir una granja, cuándo la revisaron por última vez y cuándo puede la gente comentar sobre su permiso.",
+      "cost": "gratis",
+      "source": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations/animal-facility-map"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento ambiental del estado, oficinas regionales",
+      "why": "Reporte agua sucia, mal aire, un olor o peces muertos. La página tiene el teléfono de cada una de las siete oficinas.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "Línea del estado para derrames, de noche y fines de semana (1-800-858-0368)",
+      "why": "Si alguien está en peligro, llame primero al 911. Entre semana, llame a la oficina regional.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "Programa estatal de granjas de animales (919-707-9129)",
+      "why": "Permisos, inspecciones y el mapa de granjas.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations"
+    },
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Puede ir a analizar su pozo, por un precio que cambia según el condado. También se encarga de los sistemas sépticos.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    }
+  ],
+  "honest_limits": "Una granja de la lista del estado tiene un permiso. Eso no es señal de que rompió una regla ni de que daña a sus vecinos. La cuenta de su zona no dice cuántos animales hay ahora ni qué tan cerca están de su casa. Muchos estudios preguntaron a la gente cómo se siente, o compararon lugares, así que pueden mostrar una relación pero no probar una causa. No encontramos una agencia que mida todo el tiempo el aire en las casas cerca de estas granjas.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "North Carolina card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. New card, no other state has it. State farm list, April 23, 2026. G.S. 106-803 as amended in 2026. The step about bad smell days is common sense, not state advice; no page we read gives it. No farm is named in this app."
+}

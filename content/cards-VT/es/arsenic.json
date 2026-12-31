@@ -1,0 +1,51 @@
+{
+  "where_it_comes_from": "En Vermont viene sobre todo de la roca natural, y entra en los pozos perforados en esa roca. También puede venir de huertos viejos donde se rociaba contra las plagas. Tenemos pocas pruebas viejas de pozos aquí: ninguno de 8 pozos de Vermont en archivos federales y estatales tenía más de 10 ppb (Ground Truth lo calculó el 30 de diciembre de 2026). Son muy pocos para decir que los pozos están bien. En el archivo de la EPA, 1 sistema de agua comunitario de aquí ha tenido una infracción por arsénico desde diciembre de 2021 (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+  "most_at_risk": "Las personas que toman por muchos años agua de pozo o manantial sin tratar donde el arsénico es alto. Un pozo puede tener mucho y el de al lado estar bien. Hay algunas pruebas de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no traguen el agua.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Un pozo con más de 10 ppb (0.010 mg/L)? Vermont dice que deje de tomar el agua. Instale un tratamiento, o tome agua embotellada, o consiga agua de un lugar que sepa que es seguro. De 1 a 10 ppb, dice que piense en un tratamiento.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.healthvermont.gov/water/arsenic"
+    },
+    {
+      "step": "Analice el arsénico de su pozo. El estado dice que cada cinco años. No se ve, no tiene sabor ni olor. El Kit C del laboratorio estatal lo incluye, junto con el plomo, el uranio y el nitrato. Pídalo al laboratorio: 802-338-4736, o 800-660-9997 en Vermont.",
+      "cost": "el Kit C costaba $100 en diciembre de 2026",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water"
+    },
+    {
+      "step": "¿Alquila una casa con pozo? Pida por escrito al dueño las pruebas anteriores del agua. Si no hay prueba, haga la suya y dé el resultado por escrito al dueño. Guarde una copia.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "step": "Para tratar el agua de una llave, busque un sistema de ósmosis inversa certificado NSF/ANSI 58 para arsénico. Una forma de arsénico es más difícil de quitar y necesita un paso más, así que pregunte a un especialista en tratamiento de agua qué forma tiene. Analice el agua tratada, y luego úsela para todo lo que tome. El estado tiene una lista de préstamos y ayudas para pozos.",
+      "cost": "varía",
+      "source": "https://www.healthvermont.gov/water/arsenic"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Salud del estado (802-863-7220, o 800-439-8550 en Vermont)",
+      "why": "Pregunte por pozos de casas, PFAS, pescado, algas y qué significa un resultado.",
+      "url": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "name": "División de Agua Potable del estado (802-828-1535)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://anrapp.vermont.gov/drinkingwater/"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para arsénico.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El arsénico puede ser alto en un pozo y bajo en el de al lado. Nuestra cuenta tiene solo 8 pozos, todos escogidos para estudios. No tenemos una lista de resultados por pueblo, pero la página estatal de seguimiento tiene mapas. El consejo del paso 2 se escribió para pozos y manantiales de casas, no para el agua pública. Solo una prueba de su propio pozo se lo dice.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Vermont card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ME card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/VT wells-grid.json (squares with 3 or more tested wells). What to drink: Vermont Health Department arsenic page, for home wells and springs."
+}

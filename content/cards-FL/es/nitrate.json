@@ -1,0 +1,61 @@
+{
+  "where_it_comes_from": "El nitrato llega al agua subterránea sobre todo desde fertilizantes, sistemas sépticos y desechos de animales. Los pozos poco profundos y los que están cerca de campos, establos o tanques sépticos tienen más probabilidad de tenerlo. En los últimos cinco años, 4 sistemas de agua comunitarios de Florida tuvieron una infracción por nitrato (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026). En el archivo de la EPA, ninguna sigue abierta.",
+  "most_at_risk": "Los bebés menores de 6 meses que toman fórmula hecha con agua de pozo. Las personas embarazadas quizás también quieran saber su nivel. Las familias con pozos poco profundos en zonas de granjas o cerca de un sistema séptico. El agua de la ciudad es distinta: la ley obliga a los sistemas públicos a buscar nitrato, así que revise las infracciones en su informe.",
+  "what_you_can_do": [
+    {
+      "step": "Nunca hierva el agua para quitar el nitrato. Hervirla lo hace más fuerte. Nadie debe tomar ni cocinar con agua que pase de 10 mg/L, ni usarla para fórmula de bebé. Si su laboratorio dice 'as nitrate' (como nitrato), el límite es 45 en vez de 10. Bañarse está bien si nadie traga el agua.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/contaminants/nitrate.html"
+    },
+    {
+      "step": "¿Su pozo pasa de 10 mg/L? Use hoy mismo agua embotellada para tomar, cocinar y preparar fórmula de bebé. ¿Nunca lo ha analizado? Use agua embotellada para el bebé hasta saberlo. Si la piel o los labios de un bebé se ven azulados, busque atención médica de inmediato. Llame al 911 si al bebé le cuesta respirar o no despierta.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://dhs.wisconsin.gov/water/blue-baby-syndrome.htm"
+    },
+    {
+      "step": "Analice el nitrato de su pozo, y hágalo antes de que llegue un bebé a casa. El estado dice que lo haga una vez al año. La prueba básica de gérmenes no muestra el nitrato, así que pídalo por su nombre. El departamento de salud de su condado puede decirle cómo tomar la muestra.",
+      "cost": "unos $20 a $30 por cada muestra; pregunte antes",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "step": "Cerca de cítricos, verduras, caña de azúcar u otros cultivos, pregunte también por los químicos contra hierbas e insectos. Un buen resultado de nitrato no dice nada de ellos. Pregunte en el departamento de salud de su condado. El estado dice que a veces puede analizar gratis ciertas sustancias tóxicas. Analice otra vez si el agua sale turbia, o después de una inundación.",
+      "cost": "varía",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "step": "Aleje del pozo lo que produce nitrato. No mezcle ni guarde fertilizante ni estiércol cerca. Revise y vacíe su tanque séptico a tiempo. Si la tapa del pozo está rota o el pozo está en un lugar bajo, pida que lo vea un contratista de pozos certificado.",
+      "cost": "varía",
+      "source": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "step": "Para tratar el agua, use un sistema de ósmosis inversa certificado para nitrato. NSF no tiene en su lista ninguna jarra ni filtro sencillo de carbón para nitrato. Analice el agua tratada antes de que alguien la tome. Para un bebé menor de 6 meses, lo más prudente sigue siendo el agua embotellada.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "El departamento de salud de su condado",
+      "why": "Puede decirle cómo analizar los gérmenes y el nitrato de un pozo. En casi todos los condados también se encarga de los permisos sépticos.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/county-contact-information/"
+    },
+    {
+      "name": "Departamento de salud del estado, programas de agua (850-245-4250)",
+      "why": "Pregunte qué pruebas de pozo convienen donde vive, y qué tratamiento sirve.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "name": "El médico o la clínica de su bebé",
+      "why": "Si un bebé tomó agua de un pozo que no ha analizado.",
+      "url": "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/water-quality/drinking-water/private-wells/"
+    },
+    {
+      "name": "Oficina estatal de agua potable, en DEP (850-245-2118)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://floridadep.gov/water/source-drinking-water"
+    }
+  ],
+  "honest_limits": "El nitrato puede cambiar con las estaciones, la lluvia y los cultivos cercanos, así que una prueba es solo una foto de un día. Los datos de la zona no dicen el nivel de su propio pozo. En las pruebas viejas de pozos que tenemos para Florida, 198 de 6,876 pozos (unos 3 de cada 100) pasaban de 10, el límite para el agua pública (Ground Truth los contó). Esas pruebas suelen tener décadas y no son una muestra justa de los pozos de casa.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Florida card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked GA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/FL wells-grid.json (squares with 3 or more tested wells). "
+}

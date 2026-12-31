@@ -1,0 +1,115 @@
+{
+  "id": "old-mines",
+  "name": "Old mines and mine waste",
+  "category": "industry",
+  "what_it_is": "Some ground in Missouri still holds what old lead mines left behind: open shafts and pits, big piles of ground-up rock called chat, and dirt with lead in it. Many homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Lead and zinc mines ran for more than a century in southeast Missouri and around Joplin, with mills and smelters beside many of them. Many of the state's sites on EPA's Superfund list come from that time. Among them are Big River Mine Tailings in Desloge, Madison County Mines, the Washington County Lead District, Southwest Jefferson County Mining, Annapolis Lead Mine and the Oronogo-Duenweg Mining Belt.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We didn't look for a Missouri count.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt near old mine waste, pregnant people, and families with a home well near old mine ground. Also hikers, hunters and children who might go into an old opening, and people who buy a home without being told about the dirt.",
+  "limits": [
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Live near one of these Superfund sites, like in St. Francois, Washington or Jasper County? Call EPA at 1-800-223-0425. Ask if your yard can be tested for lead, and what it costs. Ask if you need a permit before you dig.",
+      "cost": "free",
+      "source": "https://www.epa.gov/aboutepa/forms/contact-epa-region-7"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off chat piles and other mounds of mine waste. Don't dig, build, play or ride there. Don't haul chat home for a driveway, a sandbox or a garden, and don't drink the water.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/water/hows-water/pollutants-sources/heavy-metals-cadmium-lead-nickel-zinc"
+    },
+    {
+      "step": "Home well near old mines? Test it for lead by name, and ask about arsenic. The state's health lab offers chemical tests for home wells: 866-628-9891. Until you know, use bottled water for a baby. Boiling makes both stronger.",
+      "cost": "varies; ask the lab",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "Buying land with a home? Ask the seller in writing about old mines, mine waste, and any tests or cleanup of soil and water. Ask to see the soil test. To ask what the state knows about an address, call its cleanup office: 573-751-3176.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/waste-recycling/data-e-services/environmental-site-tracking-research-tool-e-start"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "EPA's office for Missouri (1-800-223-0425)",
+      "why": "Ask for the person who works on your cleanup site.",
+      "url": "https://www.epa.gov/aboutepa/forms/contact-epa-region-7"
+    },
+    {
+      "name": "State health line for lead (866-628-9891)",
+      "why": "How to get a child tested, and what the number means.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/lead-poisoning"
+    },
+    {
+      "name": "Missouri Geological Survey (573-368-2100)",
+      "why": "Tell it about an open shaft, or ground that caved in.",
+      "url": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "name": "State list of certified water labs",
+      "why": "Find a lab that tests for metals, and ask the price first.",
+      "url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories"
+    }
+  ],
+  "honest_limits": "Your report can't show for sure whether there is an old mine under or near your land. We didn't add a state map of old mines, so this report shows only the big cleanup sites. The state keeps its own records. The house habits come from EPA's page for Butte, Montana, another old mining town. This card is about old mines, not the ones running today.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

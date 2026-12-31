@@ -1,0 +1,56 @@
+{
+  "where_it_comes_from": "El arsénico de los pozos viene sobre todo de la roca natural. En las pruebas viejas de pozos que tenemos de Carolina del Sur, 1 de 234 pozos pasó de 10 ppb, el límite del agua pública. Ese estaba cerca de Columbia. Casi todo el estado no tenía pruebas en esos archivos, así que esto no le dice nada de su propio pozo. No encontramos una cuenta más nueva para todo el estado.",
+  "most_at_risk": "Las personas que toman por muchos años agua de pozo privado sin tratar donde hay mucho arsénico. El estado no regula los pozos de casa, y ninguna agencia sigue analizando esa agua. Hay alguna evidencia de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no traguen el agua.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Más de 10 ppb? Use agua embotellada para tomar, cocinar y preparar fórmula hasta que el agua esté tratada. Los bebés, niños pequeños y personas embarazadas deben cambiar hoy. Con más de 50 ppb, nadie debe tomarla ni cocinar con ella. Con más de 500 ppb, tampoco se bañe ni limpie con ella, y llame a la línea estatal de pozos: 1-888-761-5989.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Pida la prueba de arsénico por su nombre. La prueba común de gérmenes no lo muestra, y la prueba estatal de metales de $50 no lo incluye. Pregunte a la línea estatal de pozos si se puede agregar por un costo, o pida un laboratorio privado certificado: 1-888-761-5989. Pregunte antes el precio.",
+      "cost": "varía por condado; muchas veces cobran",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "¿Renta una casa con pozo? Pida al dueño, por escrito, las pruebas de agua anteriores. La ley del estado dice que el dueño debe mantener la casa en condiciones para vivir, con agua corriente. Si no hay prueba, haga la suya, y dele el resultado por escrito. Guarde una copia.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.scstatehouse.gov/code/t27c040.php"
+    },
+    {
+      "step": "Para tratar el agua en una llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF certifica solo para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). ¿Tiene más? Siga con agua embotellada y llame a la línea estatal de pozos: 1-888-761-5989. Los suavizadores y los filtros simples de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "La oficina ambiental del estado (SCDES) de su zona",
+      "why": "Tiene los frascos para analizar pozos de casa, y se encarga de los permisos sépticos. La página tiene el teléfono de su condado.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "Línea estatal de pozos (1-888-761-5989)",
+      "why": "Pregunte cómo analizar un pozo de casa, cómo desinfectarlo y qué tratamiento sirve.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "name": "Departamento ambiental del estado (SCDES), agua potable (803-898-3432)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://des.sc.gov/programs/bureau-water/drinking-water"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para arsénico.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El arsénico puede ser alto en un pozo y bajo en otro de la misma calle, porque depende de la profundidad y de la roca. Las pruebas de pozos que tenemos muchas veces son de hace décadas, y no son una muestra justa de los pozos de casa. No encontramos consejos del estado para cada nivel, así que los niveles del paso 2 vienen del departamento de salud del estado de Washington. Solo una prueba de su propio pozo se lo dice.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/SC wells-grid.json (squares with 3 or more tested wells). The one well over 10 ppb is in a square near Columbia. QUESTION FOR THE STATE WELL LINE (1-888-761-5989): can arsenic be added to the metals test, and for how much?"
+}

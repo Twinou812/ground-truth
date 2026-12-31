@@ -1,0 +1,99 @@
+{
+ "id": "fish-you-catch",
+ "name": "El pescado que usted pesca (mercurio, PCB y PFAS)",
+ "category": "water",
+ "what_it_is": "Algunos peces de los lagos y ríos de Dakota del Norte tienen químicos que no se ven, no huelen ni tienen sabor. El que está en el consejo del estado es el mercurio, un metal que se acumula en la carne. Los peces grandes tienen más. Un estudio del estado de 2023 también encontró algo de PFAS (químicos eternos) en todos los peces que analizó de Lake Sakakawea.",
+ "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. Una parte es natural, y otra viene de quemar carbón y otros combustibles. Los PCB vienen de fábricas viejas. Los PFAS vienen de fábricas, de algunas espumas para apagar incendios y de desechos. La guía del estado cubre solo el mercurio.",
+ "health": [
+  {
+   "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+   "certainty": "moderate",
+   "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+   "certainty": "moderate",
+   "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en desarrollo y el corazón. No sabemos cuánto de ese riesgo viene del pescado de Dakota del Norte, porque el pescado también tiene grasas buenas para usted.",
+   "certainty": "low",
+   "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos sobre el pescado en 2026.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+ "limits": [
+  {
+   "label": "White bass (lobina blanca) de más de 21 pulgadas, o yellow perch (perca amarilla) de más de 14, de cualquier agua",
+   "value": "0",
+   "unit": "comidas, para todos",
+   "note": "Consejo del estado de julio de 2003, por el mercurio. Lo mismo vale para walleye de más de 26 pulgadas de Devils Lake y de más de 33 del río Red River. Es un consejo, no una ley.",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "label": "Walleye de más de 23 pulgadas, en casi todo el estado",
+   "value": "1",
+   "unit": "comida al mes como máximo",
+   "note": "Esto es para la mayoría de los adultos, de la guía de julio de 2003. Los menores de 16 años no deben comer ninguno de más de 19 pulgadas. Quien está o puede quedar embarazada, o amamanta, no debe comer ninguno de más de 23.",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Antes de comer lo que pescó, mídalo y búsquelo en la tabla del estado. La tabla es de julio de 2003, y no encontramos nada más nuevo. Nombra Devils Lake, el río Red River, Lake Oahe con el río Missouri, y Lake Sakakawea, y junta todas las demás aguas. ¿Preguntas? Llame al estado entre semana: 701-328-5210.",
+   "cost": "gratis",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "¿Está embarazada, amamanta, podría quedar embarazada, o da de comer a un menor de 16 años? La guía del estado de 2003 dice que eviten del todo los peces grandes. En casi todas las aguas de aquí, eso es nada de walleye de más de 19 pulgadas para un niño, o de más de 23 para usted, y nada de lucio (northern pike) de más de 28 pulgadas para un niño, o de más de 34 para usted.",
+   "cost": "gratis",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "Cuente sus comidas. Quédese con los peces más chicos y suelte los grandes, como dice el estado. No sume los límites de dos tipos de pescado en un mismo mes. Quitar la piel y la grasa baja los PCB, pero no baja el mercurio.",
+   "cost": "gratis",
+   "source": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf"
+  },
+  {
+   "step": "¿Pescó un pez con llagas o bultos? No lo coma. Lávese las manos después de tocarlo.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  },
+  {
+   "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+   "cost": "gratis",
+   "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Oficina estatal de calidad del agua (701-328-5210)",
+   "why": "Tiene la guía del pescado. Pregunte si hay un consejo más nuevo para su lago.",
+   "url": "https://deq.nd.gov/wq/WQ_FishAdvisory.aspx"
+  },
+  {
+   "name": "Su médico o clínica",
+   "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+   "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+  }
+ ],
+ "honest_limits": "Leímos toda la guía del estado el 30 de diciembre de 2026, y nosotros relacionamos las aguas con los códigos postales, con mapas del Censo, así que puede faltar un lugar. La guía es de julio de 2003, y los peces pueden haber cambiado. Cubre solo el mercurio. Si su lago no aparece, eso no quiere decir que su pescado sea seguro ni que se analizó. Minnesota comparte el río Red River, y su consejo más nuevo es más estricto. Dakota del Sur comparte Lake Oahe. Cuando dos estados no coinciden, nosotros seguiríamos el más estricto. Esta tarjeta es sobre lo que usted pesca, no sobre el pescado de la tienda.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "North Dakota card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE or MN card. The Spanish is an AI translation and no Spanish speaker has read it. State guide of July 2003, whole chart read by eye. The Game and Fish department's FAQ gives 2003 as its last update."
+}

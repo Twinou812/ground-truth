@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (PCBs, mercury and PFAS)",
+  "category": "water",
+  "what_it_is": "Some fish in North Carolina waters hold chemicals you can't see, smell or taste. The main ones are PCBs (old factory chemicals that build up in fat), mercury (a metal that builds up in the meat) and PFAS ('forever chemicals').",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and small living things in the water change it into the kind that builds up in fish. PCBs came from old factories and still sit in lake and river mud. PFOS, a PFAS chemical, got into the Cape Fear River from places that made or used PFAS. North Carolina has one mercury warning for all its waters, and more warnings for some lakes and rivers.",
+  "health": [
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from North Carolina fish, because fish also has fats that are good for you.",
+      "certainty": "low",
+      "who_studied": "New York's health department, which used EPA's 2024 review to set its own fish advice in 2026. North Carolina's Cape Fear advice is from July 2023.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, young children, and anyone who is or could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "One meal of fish, as the state counts it",
+      "value": "6",
+      "unit": "ounces",
+      "note": "Cooked, for an adult. For a child, the state counts 2 ounces.",
+      "source": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    },
+    {
+      "label": "Most the state advises of high-mercury fish from any water here",
+      "value": "1",
+      "unit": "serving a week",
+      "note": "For adults who aren't pregnant or nursing. None at all for children under 15 and people who are pregnant, nursing or may get pregnant. This is advice, not a law.",
+      "source": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pregnant, nursing, may get pregnant, or under 15? The state says not to eat these from any water here: largemouth bass, wild catfish, black crappie, blackfish, jack fish, walleye, warmouth or yellow perch. Everyone else: one serving a week at most. Bluegill, tilapia, trout and farm-raised catfish have less mercury.",
+      "cost": "free",
+      "source": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    },
+    {
+      "step": "Cape Fear River, from the Fayetteville boat ramp to the Bluffs: the state's 2023 advice says children and people 15 to 44 who are or could get pregnant, or nurse, should eat no bluegill, flathead catfish, largemouth bass, striped bass or redear. Shad, blue catfish and channel catfish: one meal a year. For other adults the limits are also very low, so read the notice.",
+      "cost": "free",
+      "source": "https://www.ncdhhs.gov/news/press-releases/2023/07/13/ncdhhs-recommends-limiting-fish-consumption-middle-and-lower-cape-fear-river-due-contamination"
+    },
+    {
+      "step": "Look up your lake or river before you eat the catch. The state says to eat no fish at all from Brier Creek, near the Raleigh airport. Badin Lake, High Rock Lake and Lake Norman have warnings of their own for some fish because of PCBs. The state's page has a map of every water with a warning. Questions? Call 919-707-5900.",
+      "cost": "free",
+      "source": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    },
+    {
+      "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat.",
+      "cost": "free",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health department, wells and health (919-707-5900)",
+      "why": "Ask about fish from your lake or river, and about your health.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    },
+    {
+      "name": "Your county health department",
+      "why": "It puts up the warning signs at lakes and rivers.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/fish/arcg.html"
+    }
+  ],
+  "honest_limits": "The advice is for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. The state says it only warns about a fish after that fish was tested, and many waters have never been tested. So no warning doesn't mean the fish were checked. This card names only some of the waters on the state's list, and the list can change. It is about fish you catch, not fish from a store. We didn't look into swimming here.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "North Carolina card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. State fish page (story map linked from epi.dph.ncdhhs.gov) and the July 13, 2023 release opened. Statewide lists come from the text description of the state's own chart. For everyone else on the Cape Fear: 1 meal a year of the first group, 7 meals a year of the second."
+}

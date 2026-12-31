@@ -1,0 +1,90 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. Two other natural metals, iron and manganese, can turn water rusty or dark and leave stains. In Lakeview, in southern Oregon, the town says its water has high iron and manganese. In 2022, 6 of 9 samples there were over the federal advice level for manganese, OPB (Oregon Public Broadcasting) reported. In March 2026 the town said its new treatment plant should be done by December 2026, with treated water in 2027. We could not confirm if it is done.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "For bottle-fed babies under 6 months, this is the level for 10 days of drinking. It is also the lifetime advice level for everyone. Advice, not a legal limit. Staining and taste start lower, at about 0.05 mg/L.",
+      "source": "https://oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/gw/FeMnInGroundwater.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Find where the smell comes from. After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/OHA_2366_Sulfur_Fact_Sheet_(ENG).pdf"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. Oregon's health authority says you usually don't need a test for the smell itself.",
+      "cost": "about $20-$40 for each test",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/testing-recommendations.aspx"
+    },
+    {
+      "step": "Is your water brown or black, or does it leave stains? Ask a lab to test for iron and manganese. If manganese is over 0.3 mg/L, don't use the water for baby formula, and don't boil it, because that makes manganese stronger. Bathing is fine. On town water, ask the town for its newest result.",
+      "cost": "varies",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels (under about 1 mg/L). Higher levels need other treatment. Shock chlorinating the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA) Domestic Well Safety Program (541-952-9254)",
+      "why": "Questions about smell, stains or metals in a home well.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "name": "Accredited drinking water labs in Oregon",
+      "why": "State list and map of labs. Ask for coliform, nitrate, sulfate, iron or manganese by name, and ask the price first.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "OSU Extension Well Water Program (541-713-5009)",
+      "why": "Oregon State University's program for people with wells.",
+      "url": "https://wellwater.oregonstate.edu"
+    },
+    {
+      "name": "Town of Lakeview (541-947-2020)",
+      "why": "On Lakeview water: ask for the newest manganese, iron, arsenic and lead results, and if the new plant is running.",
+      "url": "https://townoflakeview.org/water-treatment-facility/"
+    },
+    {
+      "name": "OHA Drinking Water Services (971-673-0405)",
+      "why": "State office for public water systems, if your town's water is brown or smells and you can't get answers.",
+      "url": "https://yourwater.oregon.gov"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. A well can smell fine and still have germs or other problems, and a smelly well can be fine to drink from. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal limit for manganese, so the violations in this app's report say nothing about it. In Lakeview, the town said in March 2026 that required water tests lapsed starting in 2022, so no violation on record there does not mean the water was tested. We found no map of smelly or high-sulfate wells in Oregon.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) Domestic Well Safety Program 541-952-9254: OHA Lower Umatilla news release of July 16, 2026, its questions page and the landlord testing page all print it. (b) Test advice and prices, OHA testing-recommendations page (undated): coliform and E. coli every year $20 to $40, nitrate every year $20 to $40, arsenic every 3 to 5 years $25 to $45, sample to the lab within 24 hours, results usually 1 to 3 business days, arsenic up to 10 business days or longer. (c) Labs: OHA labs page links the accredited lab search and a map (https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24, not opened). It says to call labs directly to confirm what they test. (d) OSU Extension Well Water Program 541-713-5009 on https://wellwater.oregonstate.edu (stored copy Oct 22, 2026). The same number was listed under one staff member's name on a 2022 event page, so it may be one person's desk. (f) EPA Region 10 tribal drinking water, general program line 206-553-6253, https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators (stored copy Dec 16, 2026). (e) OHA Drinking Water Services 971-673-0405, on OHA's Lower Umatilla questions page and in SOURCES-EXTRA.md. || SULFUR SMELL: health items and other limits are the base card's. SMELL TEST: OHA sulfur fact sheet (form code 04/20): smell cold and hot faucets after a few hours away; 'The problem is likely in the water heater'; 'A test for hydrogen sulfide or sulfur bacteria is not usually necessary'; 'test your well water for coliform bacteria and nitrate'. It also says 'Babies are most likely to get diarrhea from sulfur in the water'. It gives 971-673-0440, which is now the lead program's number too, so the newer 541-952-9254 is printed. The anode rod line is from the base card (Minnesota). ARSENIC line in step 5: OSU Extension EM 8752 (https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well). MANGANESE: OHA iron and manganese sheet (2012, updated May 2023): 10-day advisory for bottle-fed infants under six months 0.3 mg/L, same as the lifetime advisory for all; one-day and 10-day for everyone else 1 mg/L; taste and stains from about 0.05 (manganese) and 0.3 (iron). 'Use other water for baby formula' is our step from that level, not a quote. LAKEVIEW: town page (https://townoflakeview.org/water-treatment-facility/): 'Town's water supply suffers from heightened levels of iron and manganese'; phone (541) 947-2020; it estimated August 2026. Town letter, March 24, 2026 (https://townoflakeview.org/?p=49796): required testing lapsed from 2022, some resumed after July 2025; one well offline for arsenic; plant 'slated to be completed by December 2026', treated water expected in 2027. 2022 tests: OPB, April 27, 2023 (https://www.opb.org/article/2023/04/27/lakeview-oregon-tainted-drinking-water-metals-public-health/): 6 of 9 samples over, one well more than six times over; done by an environmental scientist. OPB also reported that town officials said then that the water was safe to drink; the card does not repeat it. OPB in July 2026 wrote of elevated lead, no number confirmed, so none is printed. HUMAN CHECK: call the town and OHA before launch. CROOK COUNTY: seven of nearly 60 wells north of Prineville had manganese high enough to matter for children under 1 (state report, October 22, 2026); left for the arsenic note or a local note, not on this card. HARNEY: DEQ's 2018 study found sulfate up to 3,520 mg/L and manganese over 300 ug/L in 8 of 91 wells; a table read by tool, so the sulfate figure is only here. PHONES NOBODY HAS CALLED: 541-952-9254, 541-713-5009, 541-947-2020, 971-673-0405. || SECOND READER, 2026-12-26 (see CHECK-OR-CARDS-1.md): manganese step now cites Massachusetts' health page, which says not to use water over 0.3 mg/L in formula for babies up to 1 year (more than 10 days a year), that boiling concentrates it and that bathing is fine. The state sheet says nothing about formula. 'The gas is poisonous and flammable': Penn State. Well pits: base card. The diarrhea line is ours."
+}

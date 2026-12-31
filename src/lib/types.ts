@@ -30,6 +30,8 @@ export interface Violation {
   fixed?: string | null;
   /** EPA's status words: Resolved, Addressed, Unaddressed, Archived. */
   status?: string | null;
+  /** One of EPA's two public files has it resolved and the other open, so the report shows it as open and says so (violations.ts, asOpen). */
+  disputed?: true;
 }
 
 /** One violation in both of EPA's files. status: the same number, first day and last day, but another status. real: one file has it resolved and the other open.
@@ -63,6 +65,10 @@ export interface WaterSystem {
   violations_5y: Violation[];
   /** Health violations that began before the five years above (pipeline/older.py). */
   older?: { open?: OlderViolation[]; past?: OlderViolation[] };
+  /** Health violations that the state's own yearly reports list and EPA's file doesn't have (pipeline-vt/vt_state_reports.py, pipeline-ia/ia_state_reports.py). They are kept apart from EPA's,
+   * so each one names its source. The reports don't say if one was fixed. through: the last day the newest report covers, only where EPA's file lacks the newer ones too.
+   * other_kind: EPA's file has it, but as a missed test (pipeline-nv/nv_state_reports.py). notice: for each one the report says the state sent a notice of violation (Iowa). */
+  state_reports?: { through?: string; other_kind?: true; notice?: true; reports: { year: number; url: string; dated?: string }[]; violations: { contaminant: string; begin: string; end: string | null }[] };
   /** How many of all of these come from EPA's Envirofacts database, because its main download leaves them out (pipeline/rule500.py). */
   envirofacts?: number;
   /** Violations that EPA's two public files say something different about (pipeline/rule500.py). The report states each one. */
@@ -149,8 +155,10 @@ export interface FloodClaims {
 
 export interface ZctaWater {
   zcta: string;
-  /** community: matched by the place or tribe it serves, not by a map of its pipes. zip_listed with places: tied there by hand (pipeline-us/by_hand.py). people: for a town's own system, the share of the ZIP area's people who live in the town. */
-  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[]; people?: number }[];
+  /** community: matched by the place or tribe it serves, not by a map of its pipes. zip_listed with places: tied there by hand (pipeline-us/by_hand.py). people: for a town's own system, the share of the ZIP area's people who live in the town.
+   * inside: the share of the ZIP area's people who live inside the system's mapped area (2020 Census blocks). rank: the same, but a person inside more than one mapped area counts only for the smallest one; the list goes by it.
+   * open: on the first system, where the records don't settle who serves the most homes. */
+  systems: { pwsid: string; share?: number; match?: "overlap" | "zip_listed" | "community"; places?: string[]; places_es?: string[]; chapters?: string[]; people?: number; inside?: number; rank?: number; open?: boolean }[];
 }
 
 export interface WellStat {
@@ -273,7 +281,7 @@ export interface Study {
   /** Who measured, e.g. "Johns Hopkins University". */
   who: string;
   /** Who that is, in a word or two. */
-  who_kind: "university" | "state agency" | "federal agency" | "nonprofit" | "tribal nation" | "company";
+  who_kind: "university" | "state agency" | "federal agency" | "nonprofit" | "tribal nation" | "company" | "local government";
   /** Where samples were taken, with how far from each the study can speak for. */
   places: { name: string; lat: number; lon: number; radius_miles: number }[];
   /** ZIP codes a little farther away where it is also shown, with distance_note
@@ -320,15 +328,34 @@ export interface StateNote {
   /** Everywhere but these counties. */
   not_counties?: string[];
   zips?: string[];
+  /** Water system numbers: the line stands inside the record of each of these, wherever it is listed, and nowhere else. */
+  systems?: string[];
+  /** Whom the line is for, as a heading over it: advice on what to drink. It stands above the list of water systems. */
+  heading?: { en: string; es: string };
+  /** The water systems a note with a heading names. Each is marked "Worth a closer look" wherever it's listed, and the note stands above any list that has one of them. */
+  about?: string[];
+  /** A note inside a system's record that says what to drink: that system is marked too, and the note comes first in its record. */
+  /** A line on fish from a water here that some people (like children) are told to eat none of, though not everyone. The section's own line then says so, and doesn't start with "no match". */
+  some_none?: true;
+  advice?: true;
+  /** A note inside a system's record that stands at the top of it, like a state test newer than the violations. It changes only where the note stands. */
+  first?: true;
+  /** A note inside a system's record that gives newer tests, by the state, whose average is under the limit: the box on limits leaves these out (limits.ts). */
+  newer_under?: OverLimit["what"][];
+  /** Where the advice comes from, to finish "The advice above comes from ...", where EPA's file has no violations. */
+  basis?: { en: string; es: string };
   /** Do-not-eat fish advice in this note, for the short line at the top of the report (fish.ts). Never advice to eat less. as_of: the day we last saw it at the note's url. */
+  /** as_of: the day we last saw the advice. Only a month, like "2003-07", when the advice itself is that old and nothing newer was found. */
   fish?: { as_of: string; none: FishNone[] };
+  /** From the state next door, for one of its systems that reaches over the line: it shows only where that system is listed. */
+  next_door?: string;
   en: string;
   es: string;
   /** A page to read more, with its own words when they help. */
   url?: string;
   link?: { en: string; es: string };
   /** Something to do about it, for the three things at the top of the report. A lower priority goes first (see actions.ts). */
-  action?: { en: string; es: string; priority: number };
+  action?: { en: string; es: string; priority: number; /** Only where one of these water systems is listed. */ systems?: string[] };
 }
 
 /** What a state has of its own, from content/states/XX (made by scripts/states.mjs). */

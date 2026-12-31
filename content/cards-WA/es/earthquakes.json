@@ -1,0 +1,124 @@
+{
+  "id": "earthquakes",
+  "name": "Terremotos",
+  "category": "climate",
+  "what_it_is": "Un terremoto (temblor) es un movimiento repentino en lo profundo de la tierra que sacude todo lo que está encima. Puede romper casas, tuberías de agua y de drenaje, y líneas de gas, incluso lejos.",
+  "where_it_comes_from": "Washington es uno de los estados con más riesgo de terremotos grandes y dañinos, dice su servicio geológico. La placa del fondo del Pacífico empuja por debajo de la tierra en una falla enorme frente a la costa, llamada zona de subducción de Cascadia. También hay muchas fallas poco profundas, hasta Walla Walla en el este. Hay temblores pequeños todos los días, y casi todos no se sienten. Nadie puede decir cuándo vendrá el próximo grande.",
+  "health": [
+    {
+      "statement": "La mayoría de las muertes en los terremotos son por edificios que se caen. En un terremoto de 1994 en Los Ángeles, la mayoría de las personas hospitalizadas se habían caído o algo las había golpeado.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de terremotos en todo el mundo entre 1980 y 2009 encontró que la causa principal de muerte eran las heridas por edificios que se caen. Después del terremoto de Northridge de 1994 en Los Ángeles, los investigadores revisaron registros de forenses y de hospitales y encontraron a 171 personas: 33 que murieron y 138 que fueron hospitalizadas. Las personas mayores salieron heridas más seguido.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "Después de un desastre grande, las enfermedades probablemente se pueden contagiar cuando muchas personas tienen que vivir muy juntas sin agua limpia ni baños. El miedo a los gérmenes de los cadáveres es casi siempre un error.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2007 de científicos de la Organización Mundial de la Salud sobre brotes de enfermedades después de desastres naturales en todo el mundo. Trata de desastres de muchos tipos, no solo de terremotos.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Los terremotos pueden aumentar la probabilidad de un ataque al corazón después.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 de 26 estudios sobre 12 terremotos. Los ataques al corazón o las muertes del corazón subieron después de nueve de ellos, pero no claramente después de tres, incluido el de Loma Prieta en California. Estos estudios no pueden comprobar la causa.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Muchos sobrevivientes probablemente quedan con estrés por mucho tiempo, como pesadillas, miedo o problemas para dormir. Es común, y hay ayuda.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2016 de 46 artículos con 76,101 sobrevivientes de terremotos encontró que más o menos 1 de cada 4 tenía trastorno de estrés postraumático. Los estudios variaban mucho, de cerca de 1% a 83%, y muchos eran de terremotos con muchas muertes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas en casas viejas y edificios de ladrillo. Las personas cerca del mar, porque un terremoto grande puede traer un tsunami. Las personas que no pueden moverse rápido, y quienes cuidan a niños pequeños. Las personas que necesitan luz para un aparato médico, medicinas frías o un tratamiento regular. Cualquiera sin agua de reserva, porque las tuberías pueden fallar mucho tiempo.",
+  "limits": [
+    {
+      "label": "Agua que hay que guardar",
+      "value": "1",
+      "unit": "galón al día por cada persona",
+      "note": "Para 3 días por lo menos, y 2 semanas si puede. Guarde más para mascotas, para personas embarazadas o enfermas, y en lugares calurosos.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Hervir el agua para matar gérmenes",
+      "value": "1",
+      "unit": "minuto hirviendo a borbotones",
+      "note": "Es el consejo del estado. La EPA dice lo mismo, pero que hierva 3 minutos si está a más de 5,000 pies, como en lo alto de las montañas.",
+      "source": "https://doh.wa.gov/sites/default/files/2026-10/331-115.pdf"
+    },
+    {
+      "label": "Cloro (blanqueador) común para matar gérmenes, si no puede hervir el agua",
+      "value": "8",
+      "unit": "gotas de cloro al 6% en un galón de agua clara",
+      "note": "Revuelva y espere 30 minutos. Con cloro al 8.25%, use 6 gotas. Agua turbia: fíltrela con un trapo limpio y use el doble. Use solo cloro común sin perfume y sin limpiadores agregados.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando la tierra tiemble: agáchese sobre manos y rodillas, cúbrase la cabeza y el cuello, métase debajo de una mesa fuerte y agárrese hasta que pare. En la cama, quédese ahí y cúbrase la cabeza con una almohada. Afuera, aléjese de edificios y cables. Si maneja, pare en un lugar abierto y quédese en el carro. Espere que vuelva a temblar.",
+      "cost": "gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "¿Huele a gas o ve rota una línea de gas? Saque a todos. No toque apagadores, fósforos ni encendedores. Llame al 911 y a la compañía de gas desde lejos. Cierre la válvula de afuera solo si es seguro. Que un profesional la abra. ¿Sin luz? Generadores, estufas de campamento y asadores van afuera, a 20 pies o más de puertas y ventanas. Sus gases pueden matar.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Después de un terremoto grande, no confíe en la llave hasta que las autoridades digan que se puede tomar. Use primero agua embotellada, sobre todo para la fórmula del bebé. ¿No tiene? Hiérvala a borbotones 1 minuto, o use cloro sin olor (las cantidades están en esta tarjeta). Nunca mezcle cloro con amoníaco. Hervir y el cloro no quitan combustible ni químicos, y hervir concentra el nitrato y el arsénico.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Guarde agua desde ahora: 1 galón al día por cada persona, para 3 días por lo menos, o dos semanas si puede. Agregue unas botellas cada semana. Agregue comida, medicinas, una linterna, un radio de pilas, zapatos fuertes y cosas para el bebé. ¿Necesita luz para un aparato médico? Pida a su proveedor un equipo de reserva.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "Haga su casa más segura. Sujete a la pared los libreros y otros muebles altos. Ponga seguros en los gabinetes. Aprenda dónde se cierran el gas, el agua y la luz. En cada cuarto, elija una mesa fuerte o una pared interior lejos de las ventanas. ¿Renta? Pregunte al dueño antes de taladrar.",
+      "cost": "unos $5-40",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "Pregunte a su compañía de seguros, por escrito, si su póliza cubre daños por terremoto. No lo dé por hecho. Pregunte el precio y cuánto pagaría usted primero.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, o hay un incendio o una fuga de gas. Guarde el teléfono para emergencias. Si está atrapado, mande un mensaje de texto o golpee un tubo o una pared en vez de gritar.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Washington Geological Survey",
+      "why": "Su página explica los terremotos y las fallas de Washington.",
+      "url": "https://dnr.wa.gov/washington-geological-survey/geologic-hazards-and-environment/earthquakes-and-faults"
+    },
+    {
+      "name": "211 (marque 2-1-1)",
+      "why": "Refugio y ayuda local después de un desastre.",
+      "url": "https://www.211.org/"
+    },
+    {
+      "name": "Departamento de Salud del estado, agua en una emergencia",
+      "why": "Cómo guardar agua y hacerla segura para tomar.",
+      "url": "https://doh.wa.gov/sites/default/files/2026-10/331-115.pdf"
+    }
+  ],
+  "honest_limits": "Nadie puede decir qué día vendrá un terremoto. Este informe no califica a su condado ni muestra las fallas cercanas. Los mapas muestran zonas, no su casa. Solo un ingeniero o un contratista que conozca este trabajo puede revisar su edificio. Los estudios de salud son de otros lugares, muchos con terremotos mucho más mortales.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. "
+}

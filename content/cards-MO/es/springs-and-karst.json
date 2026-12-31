@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Manantiales, sumideros y agua en tierra de cuevas",
+  "category": "water",
+  "what_it_is": "Gran parte de Missouri está sobre karst: piedra caliza y dolomita llenas de grietas, cuevas y sumideros. Un sumidero (sinkhole) es un hundimiento del suelo por donde la lluvia baja directo. En el karst, esa agua puede correr rápido bajo tierra y salir en un manantial o un pozo casi sin limpiarse en el camino.",
+  "where_it_comes_from": "El estado ha encontrado unos 16,000 sumideros, y dice que hay muchos más. En la mayoría de los suelos, el agua baja despacio por la tierra, que filtra algunos gérmenes. En el karst, la lluvia, el estiércol, los desechos sépticos, el aceite y la basura pueden bajar por un sumidero y saltarse ese filtro. Así que un manantial puede verse claro y frío y aun así tener gérmenes. Claro no es lo mismo que limpio. Una ciudad filtra y desinfecta el agua antes de mandarla a las casas. En un manantial junto al camino nadie hace eso.",
+  "health": [
+    {
+      "statement": "Tomar agua de manantial o de pozo que nadie trata sí enferma a la gente a veces, con diarrea, vómito y cólicos. Algunos brotes han causado muertes.",
+      "certainty": "strong",
+      "who_studied": "Científicos de los CDC revisaron 248 brotes en EE. UU. relacionados con agua subterránea sin tratar, de 1971 a 2008. Al menos 23,478 personas se enfermaron y 13 murieron. En 172 de los brotes pudieron buscar las causas. Las aguas negras humanas fueron la fuente principal de los gérmenes. En 45 de ellos, los gérmenes se habían movido rápido por roca como el karst. En 36, antes hubo lluvia fuerte o una inundación.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de un manantial en tierra de cuevas probablemente lleva gérmenes, aunque se vea clara.",
+      "certainty": "moderate",
+      "who_studied": "Científicos de la Universidad de Missouri analizaron Royal Spring, en Georgetown, Kentucky, cerca de una vez por semana durante un año. Encontraron E. coli en casi todas las muestras, de 12 a 1,733 por cada 100 mililitros. Buscaron un tipo peligroso de E. coli (O157:H7) y no lo encontraron. En Irlanda, diez años de pruebas en 132 fuentes de agua encontraron que los pozos y manantiales en karst tenían más probabilidad de tener E. coli que los de roca que guarda poca agua.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "El Cryptosporidium, un parásito que causa diarrea, puede viajar de un sumidero a un manantial y a un pozo. El cloro no lo mata bien.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 2011 tomó 36 muestras de agua de un solo sistema de karst: un sumidero, un manantial y un pozo unidos bajo tierra. El parásito estaba en el 78 por ciento de ellas, en cantidades pequeñas. El estudio analizó el agua, no a personas. El resumen que leímos no dice dónde está el sistema.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "El agua de manantial en zonas de cultivo también puede llevar herbicidas y fertilizante. No sabemos si las cantidades de los manantiales de Missouri dañan a quienes los toman por años.",
+      "certainty": "unknown",
+      "who_studied": "En 2004, científicos federales tomaron 48 muestras de manantiales y arroyos a lo largo de Sinking Creek, en el condado de Breckinridge, Kentucky. La atrazina, un herbicida que se usa en el maíz, estaba en todas. Dos muestras de manantial pasaron el límite para agua potable. El nitrato quedó por debajo de su límite. Un estudio de la Universidad de Missouri de 71,768 nacimientos encontró más partos prematuros en los condados con más atrazina en el agua pública. Comparó condados, no lo que tomó cada madre, así que no puede probar una causa.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés, los niños pequeños, las personas mayores y quienes tienen defensas débiles, porque los mismos gérmenes les pegan más fuerte. También corren más riesgo las familias que toman agua de un manantial, un pozo poco hondo o una cisterna en zona de cuevas, porque ninguna agencia la analiza por ellas. Y quienes llenan garrafas en un manantial cuando no hay agua en su llave o no confían en ella.",
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA para la E. coli y los coliformes totales",
+      "value": "0",
+      "unit": "",
+      "note": "La meta es que no haya nada. Los sistemas públicos tienen que analizarlos. Un manantial al lado del camino no tiene esa regla.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para el nitrato (agua pública)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL, medido como nitrógeno. Por encima de esto, nadie debe tomarla, y menos un bebé. Vea la tarjeta del nitrato.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite legal de la EPA para la atrazina (agua pública)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, como promedio anual. La atrazina es un herbicida que se usa en el maíz. 'ppb' quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Manantiales, pozos privados y cisternas",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no les pone límites, y ninguna agencia los analiza por usted. Use los niveles de arriba como guía.",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No tome de un manantial junto al camino, aunque sea claro y frío y su familia siempre lo haya usado. El agua puede cambiar rápido, así que una buena prueba no lo resuelve. Use agua de la llave, o embotellada si no confía en su llave.",
+      "cost": "gratis, o lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "¿No hay agua en la llave y solo tiene un manantial? Si está turbia, deje que se asiente o cuélela con un trapo limpio. Luego hiérvala a borbotones por 3 minutos. Hervir mata los gérmenes. No quita combustible, metales, nitrato ni químicos agrícolas. Para un bebé, use fórmula lista para tomar o agua embotellada. Si huele a combustible, no la use para nada.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/water/alerts-hazards/boil-orders"
+    },
+    {
+      "step": "¿No puede hervirla? Los CDC dicen que agregue 8 gotas de cloro común sin aroma (5% a 9%) a 1 galón de agua clara. Use 16 gotas si está turbia o muy fría. Revuelva y espere 30 minutos. Nunca mezcle el cloro con otra cosa. No mata todos los parásitos, así que hierva cuando pueda. Tampoco quita químicos.",
+      "cost": "unos centavos",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "¿Su casa usa un manantial, un pozo o una cisterna? Analice los gérmenes y el nitrato cada año, después de una inundación, y cuando el agua se ponga turbia o cambie. Si se pone turbia después de la lluvia, deje de tomarla hasta que una prueba nueva salga bien. Pregunte a la línea de salud del estado cómo pedir una prueba: 866-628-9891.",
+      "cost": "varía por condado",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "Nunca eche basura, animales muertos, aceite, pintura, químicos agrícolas ni aguas negras en un sumidero. Puede terminar en su propio pozo, en el de un vecino o en el agua de un pueblo. Mantenga también a los animales y sus desechos lejos de los sumideros.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "step": "¿Vio un derrame, aguas negras o basura que entra a un sumidero o a un arroyo que se hunde? Llame al 573-634-2436, de día o de noche. Avise a los vecinos con pozos y manantiales que dejen de usar el agua hasta que el estado o el departamento de salud diga más. Si alguien está en peligro, llame primero al 911.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "step": "Guarde agua antes de necesitarla, para que un manantial nunca sea su única opción. Los CDC dicen 1 galón por persona al día por al menos 3 días, y 2 semanas si puede. Cambie el agua guardada de la llave cada 6 meses.",
+      "cost": "gratis con envases limpios",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de salud del estado, Environmental Epidemiology (866-628-9891)",
+      "why": "Pregunte cómo analizar un manantial, pozo o cisterna, y cuánto cuesta.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "name": "Servicio Geológico de Missouri, Missouri Geological Survey (573-368-2100)",
+      "why": "Puede revisar un sumidero nuevo y ayudar a saber qué lo causó.",
+      "url": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "name": "Línea estatal de derrames, día y noche (573-634-2436)",
+      "why": "Un derrame, aguas negras o basura que llega a un sumidero, manantial o arroyo.",
+      "url": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "name": "Lista estatal de laboratorios de agua certificados",
+      "why": "Busque un laboratorio para nitrato o químicos agrícolas. Llame antes para preguntar el precio y si recibe muestras de casas.",
+      "url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories"
+    }
+  ],
+  "honest_limits": "No encontramos una lista de pruebas de los manantiales junto a los caminos de Missouri. A la mayoría nadie los analiza, así que no podemos decir qué tan malo es ninguno. Los estudios de manantiales de esta tarjeta son de Kentucky e Irlanda, no de Missouri. Esta aplicación cuenta los sumideros que el estado tiene en su mapa en la zona de su código postal. No puede decirle si su casa o pozo está sobre una cueva, ni a dónde drena un sumidero cercano. Un manantial o pozo que hoy sale bien puede salir mal después de una tormenta. Esta tarjeta trata del agua. Si el suelo se abre o su casa se agrieta, salga, no deje que nadie se acerque y llame al 911.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

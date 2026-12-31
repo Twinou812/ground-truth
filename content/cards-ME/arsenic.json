@@ -1,0 +1,51 @@
+{
+  "where_it_comes_from": "In Maine it comes mostly from natural rock, and it gets into wells drilled into that rock. It can also come from old orchards where it was sprayed to kill pests. In federal and state well tests from all years, 105 of 194 Maine wells were over 10 ppb (Ground Truth worked this out on December 30, 2026). Many were picked because arsenic was expected, so that isn't the share of all wells. In EPA's file, 6 community water systems here have had an arsenic violation since December 2021 (Ground Truth counted them in EPA's file on December 30, 2026).",
+  "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. In Maine that can be almost anywhere, and even next door to a good well. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Well over 10 ppb? Maine says don't drink it or make drinks with it, like coffee, juice or baby formula. Use bottled water. You can still cook with it, brush teeth, bathe and wash dishes. Over 50, don't use it for soup, stew, rice, beans, oatmeal or pasta. Over 100, call the state: 866-292-3474.",
+      "cost": "cost of bottled water",
+      "source": "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/Arsenic%20in%20Your%20Well%20Water.pdf"
+    },
+    {
+      "step": "Test your well for arsenic by name. The state says every 3 to 5 years. You can't see, taste or smell it. Use a certified lab and ask the price first. Low income? Ask the state for a test kit: 866-292-3474 in Maine, or 207-287-4311.",
+      "cost": "ask the lab first",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "step": "Do you rent a home with a well? Ask your landlord, in writing, for past water tests. If there is no test, get your own, and give the landlord the result in writing. Keep a copy.",
+      "cost": "free to ask",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "step": "To treat the water at one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). Ask a lab which form you have, because the other one is much harder to remove. Test the treated water, then use it for everything you drink. MaineHousing has grants for some wells: 800-452-4668.",
+      "cost": "varies",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water/well-water-treatment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Maine CDC health and environment line (866-292-3474 in Maine, or 207-287-4311)",
+      "why": "Free help on weekdays with well tests, PFAS, fish and what a result means.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "name": "State Drinking Water Program (207-287-2070)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters certified for arsenic.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in the well next door. The wells in our count were picked for studies, so they are not a fair sample of home wells. We have no list of results for each town. The advice in step 2 was written for home wells, not for public water. Only a test of your own well tells you.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Maine card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked RI card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/ME wells-grid.json (squares with 3 or more tested wells). What to drink: Maine CDC arsenic sheet, March 2020, for home wells."
+}

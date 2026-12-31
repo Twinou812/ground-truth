@@ -1,0 +1,2566 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      270,
+      289
+    ]
+  ],
+  "water_lookup": "https://echo.epa.gov/",
+  "water_office": {
+    "phone": "9197079100",
+    "en": "the state's Public Water Supply Section",
+    "es": "a la oficina estatal de agua potable (Public Water Supply Section)"
+  },
+  "links": {
+    "boil": "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water/compliance-services/public-notification-rule-tier-levels",
+    "radon": "https://www.ncdhhs.gov/divisions/health-service-regulation/north-carolina-radon-program",
+    "pfas": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems"
+  },
+  "fish_list": {"url": "https://experience.arcgis.com/experience/470cb0bb993a47969f065e6087282286/"},
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "zips": [
+        "27214",
+        "27235",
+        "27249",
+        "27265",
+        "27282",
+        "27301",
+        "27313",
+        "27377",
+        "27401",
+        "27403",
+        "27405",
+        "27406",
+        "27407",
+        "27408",
+        "27409",
+        "27410",
+        "27411",
+        "27412",
+        "27455"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the City of Greensboro, in Guilford County",
+        "es": "Consejo sobre el agua para la ciudad de Greensboro, en el condado de Guilford"
+      },
+      "en": "Is your water from the City of Greensboro? In EPA's tests from July 2023 to April 2024, PFOS averaged up to 27.4 parts per trillion (ppt), at the two places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the averages. The city approved money for new PFAS treatment in October 2026. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Greensboro? En las pruebas de la EPA de julio de 2023 a abril de 2024, el PFOS promedió hasta 27.4 partes por billón (ppt), en los dos puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó los promedios. La ciudad aprobó dinero para un tratamiento nuevo de PFAS en octubre de 2026. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the City of Greensboro: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through April 2024 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la ciudad de Greensboro: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta abril de 2024 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0241010"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0241010"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through April 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta abril de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28301",
+        "28303",
+        "28304",
+        "28305",
+        "28306",
+        "28311",
+        "28312",
+        "28314",
+        "28348",
+        "28356",
+        "28391",
+        "28395"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Fayetteville PWC, in Cumberland County",
+        "es": "Consejo sobre el agua para Fayetteville PWC, en el condado de Cumberland"
+      },
+      "en": "Is your water from Fayetteville PWC? In EPA's tests from October 2023 to July 2024, PFOS averaged up to 16.9 parts per trillion (ppt), at the two places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the averages. PWC says it added a carbon powder treatment in April 2026, and that bigger filters come in 2029. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Fayetteville PWC? En las pruebas de la EPA de octubre de 2023 a julio de 2024, el PFOS promedió hasta 16.9 partes por billón (ppt), en los dos puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó los promedios. PWC dice que agregó un tratamiento con carbón en polvo en abril de 2026, y que en 2029 llegan filtros más grandes. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Fayetteville PWC: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through July 2024 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Fayetteville PWC: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta julio de 2024 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0326010"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0326010"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through July 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta julio de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28320",
+        "28340",
+        "28357",
+        "28358",
+        "28359",
+        "28360",
+        "28362",
+        "28364",
+        "28369",
+        "28371",
+        "28372",
+        "28375",
+        "28377",
+        "28378",
+        "28383",
+        "28384",
+        "28386",
+        "28438"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Robeson County water system, in Robeson County",
+        "es": "Consejo sobre el agua para el sistema de agua del condado de Robeson, en el condado de Robeson"
+      },
+      "en": "Is your water from the Robeson County water system? In EPA's tests from February 2023 to July 2023, PFOA averaged 26 parts per trillion (ppt), at one of the 12 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. GenX averaged 33.5 there. The county runs many plants, so yours may differ. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema de agua del condado de Robeson? En las pruebas de la EPA de febrero de 2023 a julio de 2023, el PFOA promedió 26 partes por billón (ppt), en uno de los 12 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. El GenX promedió 33.5 ahí. El condado maneja muchas plantas, así que la suya puede ser distinta. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Robeson County water system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through July 2023 show PFOA well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema de agua del condado de Robeson: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta julio de 2023 muestran PFOA muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0378055"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0378055"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through July 2023. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta julio de 2023. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27613",
+        "27614",
+        "27615"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Bayleaf system, in Wake County",
+        "es": "Consejo sobre el agua para el sistema Bayleaf, en el condado de Wake"
+      },
+      "en": "Is your water from the Bayleaf system? In EPA's tests from December 2024 to May 2025, PFOS averaged 15.8 parts per trillion (ppt), at one of the 108 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema Bayleaf? En las pruebas de la EPA de diciembre de 2024 a mayo de 2025, el PFOS promedió 15.8 partes por billón (ppt), en uno de los 108 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Bayleaf system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through May 2025 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema Bayleaf: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta mayo de 2025 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392373"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392373"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through May 2025. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta mayo de 2025. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28304",
+        "28306",
+        "28314"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Brookwood system, in Cumberland County",
+        "es": "Consejo sobre el agua para el sistema Brookwood, en el condado de Cumberland"
+      },
+      "en": "Is your water from the Brookwood system? In EPA's tests from April 2024 to September 2025, PFOA averaged up to 26.6 parts per trillion (ppt) and PFOS averaged up to 25.1, at 13 of the 21 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the averages. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema Brookwood? En las pruebas de la EPA de abril de 2024 a septiembre de 2025, el PFOA promedió hasta 26.6 partes por billón (ppt) y el PFOS promedió hasta 25.1, en 13 de los 21 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó los promedios. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Brookwood system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through September 2025 show PFOA and PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema Brookwood: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta septiembre de 2025 muestran PFOA y PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0326127"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0326127"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through September 2025. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta septiembre de 2025. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28304",
+        "28314"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Cliffdale West system, in Cumberland County",
+        "es": "Consejo sobre el agua para el sistema Cliffdale West, en el condado de Cumberland"
+      },
+      "en": "Is your water from the Cliffdale West system? In EPA's tests from February 2025 to August 2025, PFOA averaged up to 16.1 parts per trillion (ppt) and PFOS averaged up to 17.4, at four of the 27 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the averages. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema Cliffdale West? En las pruebas de la EPA de febrero de 2025 a agosto de 2025, el PFOA promedió hasta 16.1 partes por billón (ppt) y el PFOS promedió hasta 17.4, en cuatro de los 27 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó los promedios. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Cliffdale West system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through August 2025 show PFOA and PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema Cliffdale West: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta agosto de 2025 muestran PFOA y PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0326332"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0326332"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through August 2025. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta agosto de 2025. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27013",
+        "28625",
+        "28634",
+        "28660",
+        "28677",
+        "28689"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Iredell Water Corporation, in Iredell County",
+        "es": "Consejo sobre el agua para Iredell Water Corporation, en el condado de Iredell"
+      },
+      "en": "Is your water from Iredell Water Corporation? In EPA's tests from May 2024 to October 2024, PFOA averaged 13.6 parts per trillion (ppt), at one of the 38 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Iredell Water Corporation? En las pruebas de la EPA de mayo de 2024 a octubre de 2024, el PFOA promedió 13.6 partes por billón (ppt), en uno de los 38 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Iredell Water Corporation: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through October 2024 show PFOA well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Iredell Water Corporation: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta octubre de 2024 muestran PFOA muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0149025"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0149025"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through October 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta octubre de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28334"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the City of Dunn, in Harnett County",
+        "es": "Consejo sobre el agua para la ciudad de Dunn, en el condado de Harnett"
+      },
+      "en": "Is your water from the City of Dunn? In EPA's tests from April 2023 to January 2024, PFOS averaged 12.7 parts per trillion (ppt). The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Dunn? En las pruebas de la EPA de abril de 2023 a enero de 2024, el PFOS promedió 12.7 partes por billón (ppt). El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the City of Dunn: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through January 2024 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la ciudad de Dunn: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta enero de 2024 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0343010"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0343010"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through January 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta enero de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27330",
+        "27332",
+        "27505"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the City of Sanford, in Lee County",
+        "es": "Consejo sobre el agua para la ciudad de Sanford, en el condado de Lee"
+      },
+      "en": "Is your water from the City of Sanford? In EPA's tests from June 2023 to April 2024, PFOS averaged 12.1 parts per trillion (ppt). The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Sanford? En las pruebas de la EPA de junio de 2023 a abril de 2024, el PFOS promedió 12.1 partes por billón (ppt). El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the City of Sanford: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through April 2024 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la ciudad de Sanford: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta abril de 2024 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0353010"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0353010"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through April 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta abril de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27330"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Carolina Trace system, in Lee County",
+        "es": "Consejo sobre el agua para el sistema Carolina Trace, en el condado de Lee"
+      },
+      "en": "Is your water from the Carolina Trace system? In EPA's tests from February 2025 to November 2025, PFOS averaged 12.3 parts per trillion (ppt). The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema Carolina Trace? En las pruebas de la EPA de febrero de 2025 a noviembre de 2025, el PFOS promedió 12.3 partes por billón (ppt). El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Carolina Trace system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through November 2025 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema Carolina Trace: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta noviembre de 2025 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0353101"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0353101"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through November 2025. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta noviembre de 2025. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28114"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Grassy Pond Water, in Cleveland County",
+        "es": "Consejo sobre el agua para Grassy Pond Water, en el condado de Cleveland"
+      },
+      "en": "Is your water from Grassy Pond Water? In EPA's tests from May 2024 to December 2024, PFOA averaged 12.5 parts per trillion (ppt) and PFOS averaged 15, at one of the 2 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the averages. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Grassy Pond Water? En las pruebas de la EPA de mayo de 2024 a diciembre de 2024, el PFOA promedió 12.5 partes por billón (ppt) y el PFOS promedió 15, en uno de los 2 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó los promedios. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Grassy Pond Water: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through December 2024 show PFOA and PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Grassy Pond Water: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta diciembre de 2024 muestran PFOA y PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC2023003"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC2023003"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through December 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta diciembre de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28469"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Town of Ocean Isle Beach, in Brunswick County",
+        "es": "Consejo sobre el agua para el pueblo de Ocean Isle Beach, en el condado de Brunswick"
+      },
+      "en": "Is your water from the Town of Ocean Isle Beach? In EPA's tests from June 2024 to December 2024, PFOS averaged 12.1 parts per trillion (ppt), at one of the 3 places tested. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average. The town buys its water, so ask who filters it. Ask if a PFAS filter is working now. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del pueblo de Ocean Isle Beach? En las pruebas de la EPA de junio de 2024 a diciembre de 2024, el PFOS promedió 12.1 partes por billón (ppt), en uno de los 3 puntos analizados. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio. El pueblo compra su agua, así que pregunte quién la filtra. Pregunte si ya funciona un filtro para PFAS. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Town of Ocean Isle Beach: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know it filters out PFAS or see new results. EPA's tests through December 2024 show PFOS well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del pueblo de Ocean Isle Beach: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que ya filtra los PFAS o ver resultados nuevos. Las pruebas de la EPA hasta diciembre de 2024 muestran PFOS muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0410035"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0410035"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through December 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta diciembre de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27804",
+        "27856"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Town of Nashville, in Nash County",
+        "es": "Consejo sobre el agua para el pueblo de Nashville, en el condado de Nash"
+      },
+      "en": "Is your water from the Town of Nashville? In EPA's tests, one town well had PFOS of 490 parts per trillion (ppt) in September 2024 and 200 in March 2025. The federal limit is 4, but it doesn't apply yet. Ground Truth worked out the average: 345. We couldn't confirm if that well is still used. Ask the town. Until you know it is off or filtered, use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula. Boiling doesn't help.",
+      "es": "¿Su agua viene del pueblo de Nashville? En las pruebas de la EPA, un pozo del pueblo tuvo 490 partes por billón (ppt) de PFOS en septiembre de 2024 y 200 en marzo de 2025. El límite federal es 4, pero todavía no se aplica. Ground Truth calculó el promedio: 345. No pudimos confirmar si ese pozo se sigue usando. Pregunte al pueblo. Hasta saber que está apagado o filtrado, use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Town of Nashville: ask the town if the well with very high PFOS is off or filtered. Until you know, use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del pueblo de Nashville: pregunte al pueblo si el pozo con muchísimo PFOS está apagado o filtrado. Hasta saberlo, use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0464020"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0464020"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through March 2025. They don't show if a well was shut off or a filter was added since then. Ask the town.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta marzo de 2025. No muestran si después se apagó un pozo o se puso un filtro. Pregunte al pueblo.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27545"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Acres of Space Mobile Home Park, in Wake County",
+        "es": "Consejo sobre el agua para Acres of Space Mobile Home Park, en el condado de Wake"
+      },
+      "en": "Is your water from Acres of Space Mobile Home Park? The state tested it once, in May 2023, and found 13.6 parts per trillion (ppt) of PFOA and 17.7 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Acres of Space Mobile Home Park? El estado lo analizó una vez, en mayo de 2023, y encontró 13.6 partes por billón (ppt) de PFOA y 17.7 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Acres of Space Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in May 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Acres of Space Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en mayo de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392101"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392101"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from May 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de mayo de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27313",
+        "27406",
+        "27407"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Clapp's Nursing Center Appomattox, in Guilford County",
+        "es": "Consejo sobre el agua para Clapp's Nursing Center Appomattox, en el condado de Guilford"
+      },
+      "en": "Is your water from Clapp's Nursing Center Appomattox? The state tested it once, in September 2023, and found 20.2 parts per trillion (ppt) of PFOA. The federal limit is 4, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Clapp's Nursing Center Appomattox? El estado lo analizó una vez, en septiembre de 2023, y encontró 20.2 partes por billón (ppt) de PFOA. El límite federal es 4, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Clapp's Nursing Center Appomattox: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in September 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Clapp's Nursing Center Appomattox: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en septiembre de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC3041050"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC3041050"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from September 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de septiembre de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0326140"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state tested it once, in August 2023, and found 17.4 parts per trillion (ppt) of PFOA and 21.9 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "El estado lo analizó una vez, en agosto de 2023, y encontró 17.4 partes por billón (ppt) de PFOA y 21.9 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27603"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Horseshoe Mobile Estates, in Wake County",
+        "es": "Consejo sobre el agua para Horseshoe Mobile Estates, en el condado de Wake"
+      },
+      "en": "Is your water from Horseshoe Mobile Estates? The state tested it once, in July 2023, and found 12 parts per trillion (ppt) of PFOA and 10.1 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Horseshoe Mobile Estates? El estado lo analizó una vez, en julio de 2023, y encontró 12 partes por billón (ppt) de PFOA y 10.1 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Horseshoe Mobile Estates: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in July 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Horseshoe Mobile Estates: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en julio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392113"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392113"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from July 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de julio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27529"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Glen Creek, in Wake County",
+        "es": "Consejo sobre el agua para Glen Creek, en el condado de Wake"
+      },
+      "en": "Is your water from Glen Creek? The state tested it once, in July 2023, and found 17 parts per trillion (ppt) of PFOA and 14.1 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Glen Creek? El estado lo analizó una vez, en julio de 2023, y encontró 17 partes por billón (ppt) de PFOA y 14.1 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Glen Creek: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in July 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Glen Creek: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en julio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC4092155"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC4092155"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from July 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de julio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27284"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for McBride's Mobile Home Park, in Forsyth County",
+        "es": "Consejo sobre el agua para McBride's Mobile Home Park, en el condado de Forsyth"
+      },
+      "en": "Is your water from McBride's Mobile Home Park? The state tested it once, in September 2023, and found 35.8 parts per trillion (ppt) of PFOA and 30.6 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de McBride's Mobile Home Park? El estado lo analizó una vez, en septiembre de 2023, y encontró 35.8 partes por billón (ppt) de PFOA y 30.6 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from McBride's Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in September 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de McBride's Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en septiembre de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0234167"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0234167"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from September 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de septiembre de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27379"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for West Yanceyville Water Association, in Caswell County",
+        "es": "Consejo sobre el agua para West Yanceyville Water Association, en el condado de Caswell"
+      },
+      "en": "Is your water from West Yanceyville Water Association? The state tested it once, in August 2023, and found 5.3 parts per trillion (ppt) of PFOA and 12.9 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de West Yanceyville Water Association? El estado lo analizó una vez, en agosto de 2023, y encontró 5.3 partes por billón (ppt) de PFOA y 12.9 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from West Yanceyville Water Association: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de West Yanceyville Water Association: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0217020"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0217020"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28056"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Hickory Village Mobile Home Park, in Gaston County",
+        "es": "Consejo sobre el agua para Hickory Village Mobile Home Park, en el condado de Gaston"
+      },
+      "en": "Is your water from Hickory Village Mobile Home Park? The state tested it once, in August 2023, and found 33.9 parts per trillion (ppt) of PFOA and 29.2 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Hickory Village Mobile Home Park? El estado lo analizó una vez, en agosto de 2023, y encontró 33.9 partes por billón (ppt) de PFOA y 29.2 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Hickory Village Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Hickory Village Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0136225"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0136225"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27616"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Buffaloe Road Mobile Home Park, in Wake County",
+        "es": "Consejo sobre el agua para Buffaloe Road Mobile Home Park, en el condado de Wake"
+      },
+      "en": "Is your water from Buffaloe Road Mobile Home Park? The state tested it once, in September 2023, and found 15.2 parts per trillion (ppt) of PFOA and 14.6 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Buffaloe Road Mobile Home Park? El estado lo analizó una vez, en septiembre de 2023, y encontró 15.2 partes por billón (ppt) de PFOA y 14.6 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Buffaloe Road Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in September 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Buffaloe Road Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en septiembre de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392144"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392144"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from September 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de septiembre de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27278",
+        "27705"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Orange Mobile Home Park, in Orange County",
+        "es": "Consejo sobre el agua para Orange Mobile Home Park, en el condado de Orange"
+      },
+      "en": "Is your water from Orange Mobile Home Park? The state tested it once, in May 2023, and found 26.3 parts per trillion (ppt) of PFOA and 43.5 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Orange Mobile Home Park? El estado lo analizó una vez, en mayo de 2023, y encontró 26.3 partes por billón (ppt) de PFOA y 43.5 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Orange Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in May 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Orange Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en mayo de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0368148"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0368148"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from May 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de mayo de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28056"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Don's Mobile Home Park, in Gaston County",
+        "es": "Consejo sobre el agua para Don's Mobile Home Park, en el condado de Gaston"
+      },
+      "en": "Is your water from Don's Mobile Home Park? The state tested it once, in August 2023, and found 13 parts per trillion (ppt) of PFOA and 26.5 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Don's Mobile Home Park? El estado lo analizó una vez, en agosto de 2023, y encontró 13 partes por billón (ppt) de PFOA y 26.5 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Don's Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Don's Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0136343"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0136343"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28120"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Countryside Estates Mobile Home Park, in Gaston County",
+        "es": "Consejo sobre el agua para Countryside Estates Mobile Home Park, en el condado de Gaston"
+      },
+      "en": "Is your water from Countryside Estates Mobile Home Park? The state tested it once, in August 2023, and found 22.8 parts per trillion (ppt) of PFOA. The federal limit is 4, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Countryside Estates Mobile Home Park? El estado lo analizó una vez, en agosto de 2023, y encontró 22.8 partes por billón (ppt) de PFOA. El límite federal es 4, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Countryside Estates Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Countryside Estates Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0136145"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0136145"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27215"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Park Place, in Alamance County",
+        "es": "Consejo sobre el agua para Park Place, en el condado de Alamance"
+      },
+      "en": "Is your water from Park Place? The state tested it once, in October 2023, and found 14 parts per trillion (ppt) of PFOA and 19.7 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Park Place? El estado lo analizó una vez, en octubre de 2023, y encontró 14 partes por billón (ppt) de PFOA y 19.7 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Park Place: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in October 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Park Place: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en octubre de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0201204"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0201204"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from October 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de octubre de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28570"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Riverstone, in Carteret County",
+        "es": "Consejo sobre el agua para Riverstone, en el condado de Carteret"
+      },
+      "en": "Is your water from Riverstone? The state tested it once, in August 2023, and found 14.7 parts per trillion (ppt) of PFOA. The federal limit is 4, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Riverstone? El estado lo analizó una vez, en agosto de 2023, y encontró 14.7 partes por billón (ppt) de PFOA. El límite federal es 4, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Riverstone: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Riverstone: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0416182"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0416182"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27253"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Circle K Park, in Alamance County",
+        "es": "Consejo sobre el agua para Circle K Park, en el condado de Alamance"
+      },
+      "en": "Is your water from Circle K Park? The state tested it once, in August 2023, and found 75.3 parts per trillion (ppt) of PFOA and 33.3 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Circle K Park? El estado lo analizó una vez, en agosto de 2023, y encontró 75.3 partes por billón (ppt) de PFOA y 33.3 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Circle K Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Circle K Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0201165"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0201165"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0368108"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "advice": true,
+      "en": "The state tested it once, in May 2023, and found 10.4 parts per trillion (ppt) of PFOA and 22.1 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "El estado lo analizó una vez, en mayo de 2023, y encontró 10.4 partes por billón (ppt) de PFOA y 22.1 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27258"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Maple View Mobile Home Park, in Alamance County",
+        "es": "Consejo sobre el agua para Maple View Mobile Home Park, en el condado de Alamance"
+      },
+      "en": "Is your water from Maple View Mobile Home Park? The state tested it once, in August 2023, and found 18.5 parts per trillion (ppt) of PFOA and 11.8 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Maple View Mobile Home Park? El estado lo analizó una vez, en agosto de 2023, y encontró 18.5 partes por billón (ppt) de PFOA y 11.8 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Maple View Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Maple View Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0201190"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0201190"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28056"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Azalea Hills Mobile Home Park, in Gaston County",
+        "es": "Consejo sobre el agua para Azalea Hills Mobile Home Park, en el condado de Gaston"
+      },
+      "en": "Is your water from Azalea Hills Mobile Home Park? The state tested it once, in August 2023, and found 20.7 parts per trillion (ppt) of PFOA and 10.8 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Azalea Hills Mobile Home Park? El estado lo analizó una vez, en agosto de 2023, y encontró 20.7 partes por billón (ppt) de PFOA y 10.8 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Azalea Hills Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Azalea Hills Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0136286"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0136286"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27597"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Little River Mobile Home Park, in Wake County",
+        "es": "Consejo sobre el agua para Little River Mobile Home Park, en el condado de Wake"
+      },
+      "en": "Is your water from Little River Mobile Home Park? The state tested it once, in July 2023, and found 12.1 parts per trillion (ppt) of PFOA and 18.4 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Little River Mobile Home Park? El estado lo analizó una vez, en julio de 2023, y encontró 12.1 partes por billón (ppt) de PFOA y 18.4 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Little River Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in July 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Little River Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en julio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392153"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392153"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from July 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de julio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28747"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Toxaway Point, in Transylvania County",
+        "es": "Consejo sobre el agua para Toxaway Point, en el condado de Transylvania"
+      },
+      "en": "Is your water from Toxaway Point? The state tested it once, in August 2023, and found 9.7 parts per trillion (ppt) of PFOA and 21 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Toxaway Point? El estado lo analizó una vez, en agosto de 2023, y encontró 9.7 partes por billón (ppt) de PFOA y 21 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Toxaway Point: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Toxaway Point: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0188119"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0188119"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28081"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Gaddy Mobile Home Park, in Rowan County",
+        "es": "Consejo sobre el agua para Gaddy Mobile Home Park, en el condado de Rowan"
+      },
+      "en": "Is your water from Gaddy Mobile Home Park? The state tested it once, in July 2023, and found 12.3 parts per trillion (ppt) of PFOA and 11 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Gaddy Mobile Home Park? El estado lo analizó una vez, en julio de 2023, y encontró 12.3 partes por billón (ppt) de PFOA y 11 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Gaddy Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in July 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Gaddy Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en julio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0180115"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0180115"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from July 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de julio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27604",
+        "27616"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Watkins Mobile Home Park, in Wake County",
+        "es": "Consejo sobre el agua para Watkins Mobile Home Park, en el condado de Wake"
+      },
+      "en": "Is your water from Watkins Mobile Home Park? The state tested it once, in June 2023, and found 7.2 parts per trillion (ppt) of PFOA and 15.9 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Watkins Mobile Home Park? El estado lo analizó una vez, en junio de 2023, y encontró 7.2 partes por billón (ppt) de PFOA y 15.9 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Watkins Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in June 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Watkins Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en junio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392202"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392202"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from June 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de junio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27603"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Green Pines Park, in Wake County",
+        "es": "Consejo sobre el agua para Green Pines Park, en el condado de Wake"
+      },
+      "en": "Is your water from Green Pines Park? The state tested it once, in July 2023, and found 9.8 parts per trillion (ppt) of PFOA and 12.5 of PFOS. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Green Pines Park? El estado lo analizó una vez, en julio de 2023, y encontró 9.8 partes por billón (ppt) de PFOA y 12.5 de PFOS. El límite federal es 4 para cada uno, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Green Pines Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in July 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Green Pines Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en julio de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0392223"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392223"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from July 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de julio de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28734"
+      ],
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "heading": {
+        "en": "Water advice for Cullasaja River, in Macon County",
+        "es": "Consejo sobre el agua para Cullasaja River, en el condado de Macon"
+      },
+      "en": "Is your water from Cullasaja River? The state tested it once, in August 2023, and found 28.4 parts per trillion (ppt) of PFOS. The federal limit is 4, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Cullasaja River? El estado lo analizó una vez, en agosto de 2023, y encontró 28.4 partes por billón (ppt) de PFOS. El límite federal es 4, pero todavía no se aplica. Una sola prueba no muestra qué hay hoy en el agua. Pida a quienes lo manejan una prueba más nueva, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Cullasaja River: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you see a newer PFAS test. The state's one test, in August 2023, was well over the coming federal limit. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Cullasaja River: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba de PFAS más nueva. La única prueba del estado, en agosto de 2023, salió muy por encima del límite federal que viene. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "NC0157152"
+        ]
+      },
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0157152"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's test here is from August 2023. It doesn't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado aquí es de agosto de 2023. No muestra si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/understanding-pfas/deq-pfas-sampling-public-water-systems",
+      "link": {
+        "en": "See the state's PFAS tests",
+        "es": "Ver las pruebas de PFAS del estado"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27545"
+      ],
+      "heading": {
+        "en": "Water advice for Rockbridge, in Wake County",
+        "es": "Consejo sobre el agua para Rockbridge, en el condado de Wake"
+      },
+      "en": "Is your water from Rockbridge? EPA's records show its water over the limit for uranium, radium and gross alpha, a sign of natural radioactive metals, from October 2025 on. EPA's file still shows it open. It doesn't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Rockbridge? Los registros de la EPA muestran su agua por encima del límite de uranio, radio y partículas alfa totales, una señal de metales radiactivos naturales, desde octubre de 2025. El archivo de la EPA todavía la muestra abierta. No muestra si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Rockbridge: use bottled water to drink, cook and mix baby formula until you see a new test where uranium is under 30 parts per billion, radium is under 5 picocuries per liter and gross alpha is under 15 picocuries per liter. EPA's records show it over from October 2025 on. The record doesn't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Rockbridge: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el uranio esté por debajo de 30 partes por mil millones, el radio esté por debajo de 5 picocurios por litro y las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima desde octubre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC4092073"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC4092073"
+      ],
+      "en": "What to do is in the box above. EPA's record still had this violation open in its newest file. Ask the people who run the system for the newest test.",
+      "es": "Lea qué hacer en el recuadro de arriba. En el archivo más nuevo de la EPA, esta infracción seguía abierta. Pida la prueba más nueva a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27545"
+      ],
+      "heading": {
+        "en": "Water advice for Ashley Hills North, in Wake County",
+        "es": "Consejo sobre el agua para Ashley Hills North, en el condado de Wake"
+      },
+      "en": "Is your water from Ashley Hills North? EPA's records show its water over the limit for uranium and gross alpha, a sign of natural radioactive metals, from January 2026 on. EPA's file still shows it open. It doesn't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Ashley Hills North? Los registros de la EPA muestran su agua por encima del límite de uranio y partículas alfa totales, una señal de metales radiactivos naturales, desde enero de 2026. El archivo de la EPA todavía la muestra abierta. No muestra si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Ashley Hills North: use bottled water to drink, cook and mix baby formula until you see a new test where uranium is under 30 parts per billion and gross alpha is under 15 picocuries per liter. EPA's records show it over from January 2026 on. The record doesn't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Ashley Hills North: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el uranio esté por debajo de 30 partes por mil millones y las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima desde enero de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC0392341"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392341"
+      ],
+      "en": "What to do is in the box above. EPA's record still had this violation open in its newest file. Ask the people who run the system for the newest test.",
+      "es": "Lea qué hacer en el recuadro de arriba. En el archivo más nuevo de la EPA, esta infracción seguía abierta. Pida la prueba más nueva a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27529"
+      ],
+      "heading": {
+        "en": "Water advice for Southern Trace, in Wake County",
+        "es": "Consejo sobre el agua para Southern Trace, en el condado de Wake"
+      },
+      "en": "Is your water from Southern Trace? EPA's records show its water over the limit for uranium and gross alpha, a sign of natural radioactive metals, from October 2025 on. EPA's file still shows it open. It doesn't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Southern Trace? Los registros de la EPA muestran su agua por encima del límite de uranio y partículas alfa totales, una señal de metales radiactivos naturales, desde octubre de 2025. El archivo de la EPA todavía la muestra abierta. No muestra si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Southern Trace: use bottled water to drink, cook and mix baby formula until you see a new test where uranium is under 30 parts per billion and gross alpha is under 15 picocuries per liter. EPA's records show it over from October 2025 on. The record doesn't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Southern Trace: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el uranio esté por debajo de 30 partes por mil millones y las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima desde octubre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC4392141"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC4392141"
+      ],
+      "en": "What to do is in the box above. EPA's record still had this violation open in its newest file. Ask the people who run the system for the newest test.",
+      "es": "Lea qué hacer en el recuadro de arriba. En el archivo más nuevo de la EPA, esta infracción seguía abierta. Pida la prueba más nueva a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27310"
+      ],
+      "heading": {
+        "en": "Water advice for Autumn Ridge, in Guilford County",
+        "es": "Consejo sobre el agua para Autumn Ridge, en el condado de Guilford"
+      },
+      "en": "Is your water from Autumn Ridge? EPA's records show its water over the limit for radium from April 2026 on. EPA's file still shows it open. It doesn't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Autumn Ridge? Los registros de la EPA muestran su agua por encima del límite de radio desde abril de 2026. El archivo de la EPA todavía la muestra abierta. No muestra si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Autumn Ridge: use bottled water to drink, cook and mix baby formula until you see a new test where radium is under 5 picocuries per liter. EPA's records show it over from April 2026 on. The record doesn't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Autumn Ridge: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el radio esté por debajo de 5 picocurios por litro. Los registros de la EPA la muestran por encima desde abril de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC3041109"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC3041109"
+      ],
+      "en": "What to do is in the box above. EPA's record still had this violation open in its newest file. Ask the people who run the system for the newest test.",
+      "es": "Lea qué hacer en el recuadro de arriba. En el archivo más nuevo de la EPA, esta infracción seguía abierta. Pida la prueba más nueva a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27310"
+      ],
+      "heading": {
+        "en": "Water advice for Honeycutt Reserve, in Guilford County",
+        "es": "Consejo sobre el agua para Honeycutt Reserve, en el condado de Guilford"
+      },
+      "en": "Is your water from Honeycutt Reserve? EPA's records show its water over the limit for gross alpha, a sign of natural radioactive metals, from October 2025 through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Honeycutt Reserve? Los registros de la EPA muestran su agua por encima del límite de partículas alfa totales, una señal de metales radiactivos naturales, de octubre de 2025 a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Honeycutt Reserve: use bottled water to drink, cook and mix baby formula until you see a new test where gross alpha is under 15 picocuries per liter. EPA's records show it over from October 2025 through June 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Honeycutt Reserve: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima de octubre de 2025 a junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC3041130"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC3041130"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27311",
+        "27326"
+      ],
+      "heading": {
+        "en": "Water advice for Meadowview Trailer Court, in Caswell County",
+        "es": "Consejo sobre el agua para Meadowview Trailer Court, en el condado de Caswell"
+      },
+      "en": "Is your water from Meadowview Trailer Court? EPA's records show its water over the limit for radium and beryllium between October 2025 and June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Meadowview Trailer Court? Los registros de la EPA muestran su agua por encima del límite de radio y berilio entre octubre de 2025 y junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Meadowview Trailer Court: use bottled water to drink, cook and mix baby formula until you see a new test where radium is under 5 picocuries per liter and beryllium is under 4 parts per billion. EPA's records show it over between October 2025 and June 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Meadowview Trailer Court: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el radio esté por debajo de 5 picocurios por litro y el berilio esté por debajo de 4 partes por mil millones. Los registros de la EPA la muestran por encima entre octubre de 2025 y junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC0217107"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0217107"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27603"
+      ],
+      "heading": {
+        "en": "Water advice for All Star Mobile Home Park, in Wake County",
+        "es": "Consejo sobre el agua para All Star Mobile Home Park, en el condado de Wake"
+      },
+      "en": "Is your water from All Star Mobile Home Park? EPA's records show its water over the limit for radium from April through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de All Star Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de radio de abril a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from All Star Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new test where radium is under 5 picocuries per liter. EPA's records show it over from April through June 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de All Star Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el radio esté por debajo de 5 picocurios por litro. Los registros de la EPA la muestran por encima de abril a junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC0392102"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392102"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27603"
+      ],
+      "heading": {
+        "en": "Water advice for Olde Mill Trace, in Wake County",
+        "es": "Consejo sobre el agua para Olde Mill Trace, en el condado de Wake"
+      },
+      "en": "Is your water from Olde Mill Trace? EPA's records show its water over the limit for gross alpha, a sign of natural radioactive metals, from July 2024 through March 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Olde Mill Trace? Los registros de la EPA muestran su agua por encima del límite de partículas alfa totales, una señal de metales radiactivos naturales, de julio de 2024 a marzo de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Olde Mill Trace: use bottled water to drink, cook and mix baby formula until you see a new test where gross alpha is under 15 picocuries per liter. EPA's records show it over from July 2024 through March 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Olde Mill Trace: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima de julio de 2024 a marzo de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC4092168"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC4092168"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27349"
+      ],
+      "heading": {
+        "en": "Water advice for Cane Creek, in Alamance County",
+        "es": "Consejo sobre el agua para Cane Creek, en el condado de Alamance"
+      },
+      "en": "Is your water from Cane Creek? EPA's records show its water over the limit for gross alpha, a sign of natural radioactive metals, from January through December 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Cane Creek? Los registros de la EPA muestran su agua por encima del límite de partículas alfa totales, una señal de metales radiactivos naturales, de enero a diciembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Cane Creek: use bottled water to drink, cook and mix baby formula until you see a new test where gross alpha is under 15 picocuries per liter. EPA's records show it over from January through December 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Cane Creek: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima de enero a diciembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC3001008"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC3001008"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "27545"
+      ],
+      "heading": {
+        "en": "Water advice for Knightdale Mobile Home Park Estates, in Wake County",
+        "es": "Consejo sobre el agua para Knightdale Mobile Home Park Estates, en el condado de Wake"
+      },
+      "en": "Is your water from Knightdale Mobile Home Park Estates? EPA's records show its water over the limit for radium and gross alpha, a sign of natural radioactive metals, from July 2024 through September 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. The state's one PFAS test, in June 2023, found 46.7 parts per trillion of PFOS. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Knightdale Mobile Home Park Estates? Los registros de la EPA muestran su agua por encima del límite de radio y partículas alfa totales, una señal de metales radiactivos naturales, de julio de 2024 a septiembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. La única prueba de PFAS del estado, en junio de 2023, encontró 46.7 partes por billón de PFOS. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Knightdale Mobile Home Park Estates: use bottled water to drink, cook and mix baby formula until you see a new test where radium is under 5 picocuries per liter and gross alpha is under 15 picocuries per liter. EPA's records show it over from July 2024 through September 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Knightdale Mobile Home Park Estates: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el radio esté por debajo de 5 picocurios por litro y las partículas alfa estén por debajo de 15 picocurios por litro. Los registros de la EPA la muestran por encima de julio de 2024 a septiembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC0392214"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0392214"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "28315"
+      ],
+      "heading": {
+        "en": "Water advice for Circle H Mobile Home Park, in Moore County",
+        "es": "Consejo sobre el agua para Circle H Mobile Home Park, en el condado de Moore"
+      },
+      "en": "Is your water from Circle H Mobile Home Park? EPA's records show its water over the limit for radium from October 2024 through December 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. The state's one PFAS test, in August 2023, found 17.4 parts per trillion of PFOA. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Circle H Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de radio de octubre de 2024 a diciembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. La única prueba de PFAS del estado, en agosto de 2023, encontró 17.4 partes por billón de PFOA. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Circle H Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new test where radium is under 5 picocuries per liter. EPA's records show it over from October 2024 through December 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Circle H Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva en la que el radio esté por debajo de 5 picocurios por litro. Los registros de la EPA la muestran por encima de octubre de 2024 a diciembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "NC0363124"
+        ]
+      },
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0363124"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC3041128"
+      ],
+      "advice": true,
+      "en": "EPA's records show its water over the limit for radium from April through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "Los registros de la EPA muestran su agua por encima del límite de radio de abril a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC4092199"
+      ],
+      "advice": true,
+      "en": "EPA's records show its water over the limit for gross alpha, a sign of natural radioactive metals, from October 2025 through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you see it under the limit, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "Los registros de la EPA muestran su agua por encima del límite de partículas alfa totales, una señal de metales radiactivos naturales, de octubre de 2025 a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta verla por debajo del límite, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0326020"
+      ],
+      "en": "EPA's file still shows E. coli here as open, from September 2026. The town's water advisory went out on September 13, 2026, and Cumberland County said it was lifted on September 14. If you still aren't sure, call the town.",
+      "es": "El archivo de la EPA todavía muestra E. coli aquí como caso abierto, desde septiembre de 2026. El aviso del pueblo sobre el agua salió el 13 de septiembre de 2026, y el condado de Cumberland dijo que se levantó el 14 de septiembre. Si tiene dudas, llame al pueblo.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0180065"
+      ],
+      "en": "EPA's records show E. coli here in April 2026, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the people who run the system.",
+      "es": "Los registros de la EPA muestran E. coli aquí en abril de 2026, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0190010"
+      ],
+      "en": "EPA's records show E. coli here in August 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the people who run the system.",
+      "es": "Los registros de la EPA muestran E. coli aquí en agosto de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "NC0431035"
+      ],
+      "en": "EPA's records show E. coli here in June 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the people who run the system.",
+      "es": "Los registros de la EPA muestran E. coli aquí en junio de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a quienes manejan el sistema.",
+      "url": "https://echo.epa.gov/",
+      "link": {
+        "en": "Look up this system on EPA's site",
+        "es": "Buscar este sistema en el sitio de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "en": "A lead result here can be old, and still be the newest one we have. For small systems, EPA's file holds almost only high results from before 2025. Lower ones seem to be missing. So an old high number doesn't tell you what came later. Ask your system for its newest lead result, and if a lead pipe runs to your home.",
+      "es": "Un resultado de plomo aquí puede ser viejo y aun así ser el más nuevo que tenemos. Para los sistemas pequeños, el archivo de la EPA tiene casi solo resultados altos de antes de 2025. Parece que faltan los más bajos. Así que un número alto y viejo no dice qué pasó después. Pida a su sistema el resultado de plomo más nuevo, y pregunte si un tubo de plomo llega a su casa.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
+    },
+    {
+      "section": "water",
+      "en": "Not happy with an answer from your water company? If a private company runs your water, call it first, then the Public Staff, the state's lawyers for customers: 1-866-380-9816. They don't cover city or county water. For that, go to the town or county. For a question about the water itself, call the state drinking water office: 919-707-9100.",
+      "es": "¿No le sirvió la respuesta de su compañía de agua? Si la maneja una compañía privada, llame primero a la compañía, y luego al Public Staff, los abogados del estado para los clientes: 1-866-380-9816. No cubren el agua de una ciudad o condado. En ese caso, vaya a la ciudad o al condado. Si la pregunta es sobre el agua misma, llame a la oficina estatal de agua potable: 919-707-9100.",
+      "url": "https://publicstaff.nc.gov/public-staff-divisions/consumer-services-division"
+    },
+    {
+      "section": "well",
+      "en": "New wells here have been tested once by the county since July 2008. After that, no one tests a home well unless the owner asks. The state says to test for germs every year, for nitrate, lead, copper and other metals every two years, and for pesticides and solvents every five. Your county health department can take the sample. Questions? 919-707-5900.",
+      "es": "Desde julio de 2008, el condado analiza una vez cada pozo nuevo. Después, nadie analiza un pozo de casa a menos que el dueño lo pida. El estado dice que se analicen los gérmenes cada año, el nitrato, el plomo, el cobre y otros metales cada dos años, y los pesticidas y solventes cada cinco. El departamento de salud de su condado puede tomar la muestra. ¿Preguntas? 919-707-5900.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Wake",
+        "Franklin"
+      ],
+      "en": "Do you have a well in Wake or Franklin County? The state says uranium in groundwater is highest in the belt of granite here. Ask for uranium, radon in water and gross alpha by name. Wake County does the three for $120 plus a $50 trip charge, and has help for low-income homes: 919-856-7482. In Franklin County, call 919-496-8100.",
+      "es": "¿Tiene un pozo en el condado de Wake o de Franklin? El estado dice que el uranio en el agua subterránea es más alto en la franja de granito de esta zona. Pida uranio, radón en el agua y alfa total ('gross alpha') por su nombre. El condado de Wake hace las tres pruebas por $120 más $50 por la visita, y ayuda a casas de bajos ingresos: 919-856-7482. En el condado de Franklin, llame al 919-496-8100.",
+      "url": "https://www.wake.gov/departments-government/onsite-water-protection/groundwater-protection-and-wells/well-water-testing"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Bladen",
+        "Cumberland",
+        "Robeson",
+        "Sampson",
+        "Harnett",
+        "Hoke"
+      ],
+      "en": "Do you have a well near the Cape Fear River or the Chemours plant? The company must pay to test wells that qualify for GenX and other PFAS (forever chemicals), and give a filter or other water if they are high. Leave a message on a weekday: 910-678-1101. Use bottled water for a baby until you know.",
+      "es": "¿Tiene un pozo cerca del río Cape Fear o de la planta de Chemours? La compañía debe pagar la prueba de GenX y otros PFAS (químicos eternos) en los pozos que califican, y dar un filtro u otra agua si salen altos. Deje un mensaje entre semana: 910-678-1101. Use agua embotellada para un bebé hasta saberlo.",
+      "url": "https://www.deq.nc.gov/news/key-issues/genx-investigation/genx-information-residents"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "New Hanover",
+        "Brunswick",
+        "Pender",
+        "Columbus"
+      ],
+      "en": "Do you have a well here? Chemours must pay to test wells that qualify in this county for GenX and other PFAS (forever chemicals), and offer a filter or other water if they are high. Leave a message on a weekday: 910-678-1100. The state says results take 4 to 6 weeks. Use bottled water for a baby until you know.",
+      "es": "¿Tiene un pozo aquí? Chemours debe pagar la prueba de GenX y otros PFAS (químicos eternos) en los pozos que califican de este condado, y ofrecer un filtro u otra agua si salen altos. Deje un mensaje entre semana: 910-678-1100. El estado dice que los resultados tardan de 4 a 6 semanas. Use agua embotellada para un bebé hasta saberlo.",
+      "url": "https://www.deq.nc.gov/news/key-issues/genx-investigation/well-sampling-information-lower-cape-fear-area-residents"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Alexander",
+        "Alleghany",
+        "Ashe",
+        "Avery",
+        "Buncombe",
+        "Burke",
+        "Cabarrus",
+        "Caldwell",
+        "Catawba",
+        "Cherokee",
+        "Clay",
+        "Cleveland",
+        "Forsyth",
+        "Gaston",
+        "Graham",
+        "Haywood",
+        "Henderson",
+        "Iredell",
+        "Jackson",
+        "Lee",
+        "Lincoln",
+        "Macon",
+        "Madison",
+        "McDowell",
+        "Mecklenburg",
+        "Mitchell",
+        "Nash",
+        "Polk",
+        "Rowan",
+        "Rutherford",
+        "Stanly",
+        "Surry",
+        "Swain",
+        "Transylvania",
+        "Union",
+        "Watauga",
+        "Wilkes",
+        "Yadkin",
+        "Yancey"
+      ],
+      "en": "Is your septic system failing? This county is one of 39 in a state repair program that came after Hurricane Helene. Your damage does not have to come from the storm. Work may begin in early 2027. The state's page says which group to call here. Keep children and pets away from wet spots over the drain field.",
+      "es": "¿Falla su sistema séptico? Este condado es uno de los 39 de un programa estatal de reparación que nació después del huracán Helene. Su daño no tiene que ser por la tormenta. El trabajo puede empezar a principios de 2027. La página del estado dice a qué grupo llamar aquí. Aleje a los niños y las mascotas de las partes mojadas sobre el campo de drenaje.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-infrastructure/cwsrf-helene-decentralized-wastewater-treatment-systems-septic-systems-program"
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Cumberland",
+        "Bladen",
+        "Columbus",
+        "Pender",
+        "Brunswick",
+        "New Hanover"
+      ],
+      "en": "Do you fish in the Cape Fear River below Fayetteville? Because of PFOS, a forever chemical, the state said in 2023 that children, and people 15 to 44 who are or could get pregnant or who nurse, should eat no bass, bluegill, flathead catfish or redear from it. Other limits are very low too. Read the notice before you eat your catch.",
+      "es": "¿Pesca en el río Cape Fear más abajo de Fayetteville? Por el PFOS, un químico eterno, el estado dijo en 2023 que los niños, y las personas de 15 a 44 años que están o podrían quedar embarazadas o que amamantan, no deben comer de ahí lobina, mojarra azul (bluegill), bagre cabeza plana ni redear. Los otros límites también son muy bajos. Lea el aviso antes de comer lo que pesque.",
+      "url": "https://www.ncdhhs.gov/news/press-releases/2023/07/13/ncdhhs-recommends-limiting-fish-consumption-middle-and-lower-cape-fear-river-due-contamination",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Wake"
+      ],
+      "zips": [
+        "27703",
+        "27704",
+        "27709",
+        "27713"
+      ],
+      "en": "Do you fish near the Raleigh-Durham airport? The state says not to eat any fish from Brier Creek, Little Brier Creek or Brier Creek Reservoir, and no carp or catfish from Lake Crabtree. Tests found high levels of PCBs, old factory chemicals. Crabtree Creek, Walnut Creek and part of the Neuse River have limits too. The advice was still on the state's map on December 29, 2026.",
+      "es": "¿Pesca cerca del aeropuerto Raleigh-Durham? El estado dice que no se coma ningún pescado de Brier Creek, Little Brier Creek ni Brier Creek Reservoir, ni carpa o bagre de Lake Crabtree. Las pruebas encontraron niveles altos de PCB, químicos viejos de fábricas. Crabtree Creek, Walnut Creek y parte del río Neuse también tienen límites. El consejo seguía en el mapa del estado el 29 de diciembre de 2026.",
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Brier Creek, Little Brier Creek or Brier Creek Reservoir",
+              "es": "de Brier Creek, Little Brier Creek ni Brier Creek Reservoir"
+            },
+            "zips": [
+              "27511",
+              "27513",
+              "27519",
+              "27560",
+              "27607",
+              "27612",
+              "27613",
+              "27617",
+              "27703",
+              "27704",
+              "27709",
+              "27713"
+            ]
+          },
+          {
+            "what": {
+              "en": "carp or catfish",
+              "es": "carpa ni bagre"
+            },
+            "from": {
+              "en": "Lake Crabtree",
+              "es": "de Lake Crabtree"
+            },
+            "zips": [
+              "27511",
+              "27513",
+              "27519",
+              "27560",
+              "27606",
+              "27607",
+              "27612",
+              "27613",
+              "27617",
+              "27703",
+              "27709",
+              "27713"
+            ]
+          }
+        ]
+      },
+      "url": "https://experience.arcgis.com/experience/470cb0bb993a47969f065e6087282286/",
+      "link": {
+        "en": "Open the state's fish advice map",
+        "es": "Abrir el mapa del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "New Hanover",
+        "Brunswick",
+        "Pender",
+        "Columbus"
+      ],
+      "zips": [
+        "28448"
+      ],
+      "en": "Do you fish around Wilmington, Navassa or Riegelwood? At some spots on the Cape Fear, Northeast Cape Fear and Brunswick rivers and nearby creeks, the state says no one should eat bowfin (blackfish), and at one spot each, channel catfish or red drum, because of chromium and mercury. Look up your spot on the state's map before you eat your catch.",
+      "es": "¿Pesca cerca de Wilmington, Navassa o Riegelwood? En algunos puntos de los ríos Cape Fear, Northeast Cape Fear y Brunswick, y de arroyos cercanos, el estado dice que nadie coma bowfin (blackfish), y en un punto cada uno, bagre de canal o corvinón rojo (red drum), por el cromo y el mercurio. Busque su lugar en el mapa del estado antes de comer lo que pesque.",
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "bowfin (blackfish)",
+              "es": "bowfin (blackfish)"
+            },
+            "from": {
+              "en": "the Northeast Cape Fear River near Castle Hayne",
+              "es": "del río Northeast Cape Fear cerca de Castle Hayne"
+            },
+            "zips": [
+              "28401",
+              "28405",
+              "28411",
+              "28429",
+              "28457"
+            ]
+          },
+          {
+            "what": {
+              "en": "bowfin (blackfish)",
+              "es": "bowfin (blackfish)"
+            },
+            "from": {
+              "en": "Davis Creek in Navassa",
+              "es": "de Davis Creek, en Navassa"
+            },
+            "zips": [
+              "28401",
+              "28403",
+              "28405",
+              "28429",
+              "28435",
+              "28451",
+              "28479"
+            ]
+          },
+          {
+            "what": {
+              "en": "bowfin (blackfish)",
+              "es": "bowfin (blackfish)"
+            },
+            "from": {
+              "en": "Burnt Mill Creek in Wilmington",
+              "es": "de Burnt Mill Creek, en Wilmington"
+            },
+            "zips": [
+              "28401",
+              "28403",
+              "28405",
+              "28409",
+              "28411",
+              "28412",
+              "28429",
+              "28451",
+              "28479"
+            ]
+          },
+          {
+            "what": {
+              "en": "bowfin (blackfish) or channel catfish",
+              "es": "bowfin (blackfish) ni bagre de canal"
+            },
+            "from": {
+              "en": "the Cape Fear River near Riegelwood",
+              "es": "del río Cape Fear cerca de Riegelwood"
+            },
+            "zips": [
+              "28423",
+              "28435",
+              "28436",
+              "28448",
+              "28451",
+              "28456"
+            ]
+          },
+          {
+            "what": {
+              "en": "red drum",
+              "es": "corvinón rojo (red drum)"
+            },
+            "from": {
+              "en": "the Brunswick River near the US 74 bridge",
+              "es": "del río Brunswick cerca del puente de la US 74"
+            },
+            "zips": [
+              "28401",
+              "28403",
+              "28405",
+              "28412",
+              "28429",
+              "28451",
+              "28479"
+            ]
+          }
+        ]
+      },
+      "url": "https://experience.arcgis.com/experience/470cb0bb993a47969f065e6087282286/",
+      "link": {
+        "en": "Open the state's fish advice map",
+        "es": "Abrir el mapa del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Bertie",
+        "Martin",
+        "Washington",
+        "Beaufort",
+        "Pasquotank",
+        "Tyrrell",
+        "Currituck",
+        "Camden",
+        "Perquimans",
+        "Chowan"
+      ],
+      "en": "Do you fish the lower Roanoke River, Welch Creek or Albemarle Sound? Because of dioxins, the state says children, and women who could get pregnant, should eat no catfish or carp from there. Everyone else: one meal a month at most. The advice was still on the state's map on December 29, 2026.",
+      "es": "¿Pesca en la parte baja del río Roanoke, en Welch Creek o en Albemarle Sound? Por las dioxinas, el estado dice que los niños y las mujeres que podrían quedar embarazadas no coman bagre ni carpa de ahí. Los demás: una comida al mes como máximo. El consejo seguía en el mapa del estado el 29 de diciembre de 2026.",
+      "url": "https://experience.arcgis.com/experience/470cb0bb993a47969f065e6087282286/",
+      "link": {
+        "en": "Open the state's fish advice map",
+        "es": "Abrir el mapa del estado sobre el pescado"
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Sampson",
+        "Duplin",
+        "Wayne",
+        "Bladen",
+        "Greene",
+        "Pender",
+        "Lenoir",
+        "Pitt",
+        "Robeson",
+        "Onslow"
+      ],
+      "en": "Many large hog farms are in this part of the state. A farm on the state's list has a permit, and that is not a sign it broke a rule. If you see waste in a creek or a lagoon spilling, stay out of the water and call the state's office for your area, or 1-800-858-0368 at night or on a weekend.",
+      "es": "En esta parte del estado hay muchas granjas grandes de cerdos. Una granja de la lista del estado tiene un permiso, y eso no es señal de que rompió una regla. Si ve desechos en un arroyo o una laguna que se desborda, no entre al agua y llame a la oficina del estado de su zona, o al 1-800-858-0368 de noche o en fin de semana.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Gaston",
+        "Stokes",
+        "Cleveland",
+        "Rutherford",
+        "Catawba",
+        "Person"
+      ],
+      "en": "Coal ash is being dug up and moved to lined landfills at a power plant in or next to this county. State law made the power company give new water by October 2018 to most homes with a well within half a mile of an ash pond. If your home was missed, ask the state's office for your area.",
+      "es": "En una planta de luz de este condado o de uno vecino se está sacando la ceniza de carbón para llevarla a rellenos con forro. La ley del estado obligó a la compañía de luz a dar otra agua, a más tardar en octubre de 2018, a la mayoría de las casas con pozo a media milla o menos de un estanque de ceniza. Si a su casa no le tocó, pregunte a la oficina del estado de su zona.",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_130A/GS_130A-309.211.html"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Onslow"
+      ],
+      "en": "Did you live or serve at Camp Lejeune or the New River air station for 30 days or more between August 1953 and December 1987? The drinking water had harmful chemicals then. Ask the VA about care and payments, for veterans and for family members: 1-800-827-1000.",
+      "es": "¿Vivió o sirvió en Camp Lejeune o en la estación aérea de New River 30 días o más entre agosto de 1953 y diciembre de 1987? El agua de tomar tenía químicos dañinos entonces. Pregunte al VA por atención y pagos, para veteranos y para familiares: 1-800-827-1000.",
+      "url": "https://www.va.gov/disability/eligibility/hazardous-materials-exposure/camp-lejeune-water-contamination/"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Richmond"
+      ],
+      "en": "Amazon is building a very large data center in Hamlet. In August 2026 the state gave it an air permit for 588 backup engines. City and county boards decide on land use. A county board must let people speak at least once a month, and a special meeting needs only 48 hours' notice.",
+      "es": "Amazon construye un centro de datos muy grande en Hamlet. En agosto de 2026 el estado le dio un permiso de aire para 588 motores de respaldo. Las juntas de la ciudad y del condado deciden sobre el uso del suelo. La junta del condado debe dejar hablar a la gente al menos una vez al mes, y una reunión especial solo necesita 48 horas de aviso.",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-318.12.html"
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat? The state's heating help, LIEAP, is open to most low-income homes from January 1 to March 31. Until December 31 it is only for people 60 or older or with a disability. In winter, a regulated power or gas company needs the state's OK to cut off some older or disabled people who can't pay. Tell the company, and call 211.",
+      "es": "¿Está atrasado con la calefacción? La ayuda del estado, LIEAP, está abierta a casi todas las casas de bajos ingresos del 1 de enero al 31 de marzo. Hasta el 31 de diciembre es solo para personas de 60 años o más o con una discapacidad. En invierno, una compañía regulada de luz o gas necesita permiso del estado para cortar el servicio a algunas personas mayores o con discapacidad que no pueden pagar. Dígaselo a la compañía, y llame al 211.",
+      "url": "https://www.ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance",
+      "link": {
+        "en": "See how to apply",
+        "es": "Ver cómo solicitarla"
+      }
+    },
+    {
+      "section": "climate",
+      "counties": [
+        "Buncombe",
+        "Henderson",
+        "Yancey",
+        "Mitchell",
+        "Avery",
+        "Madison",
+        "Haywood",
+        "McDowell",
+        "Rutherford",
+        "Polk",
+        "Transylvania",
+        "Burke",
+        "Watauga",
+        "Ashe",
+        "Caldwell"
+      ],
+      "en": "Hurricane Helene hit in September 2024 and killed 108 people in North Carolina, 42 of them in Buncombe County. Mudslides and fast creeks did much of the harm. If a flood warning comes, or you hear a rumble or trees cracking on a slope, leave for higher ground away from creeks. Never drive into moving water.",
+      "es": "El huracán Helene llegó en septiembre de 2024 y mató a 108 personas en Carolina del Norte, 42 de ellas en el condado de Buncombe. Los deslaves y los arroyos rápidos hicieron mucho del daño. Si hay aviso de inundación, o si oye un estruendo o árboles que se quiebran en una ladera, vaya a un lugar alto lejos de los arroyos. Nunca maneje hacia agua que corre.",
+      "url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf"
+    },
+    {
+      "section": "climate",
+      "counties": [
+        "New Hanover",
+        "Brunswick",
+        "Pender",
+        "Columbus",
+        "Bladen",
+        "Robeson",
+        "Duplin",
+        "Onslow",
+        "Sampson",
+        "Jones",
+        "Craven",
+        "Carteret",
+        "Cumberland",
+        "Lenoir"
+      ],
+      "en": "In 2018, Hurricane Florence dropped more than 30 inches of rain in parts of southeast North Carolina. Rivers kept rising for days after the storm. If you are told to leave, go early. After a flood, use bottled water until your well is tested.",
+      "es": "En 2018, el huracán Florence dejó más de 30 pulgadas de lluvia en partes del sureste de Carolina del Norte. Los ríos siguieron creciendo por días después de la tormenta. Si le piden salir, salga temprano. Después de una inundación, use agua embotellada hasta que analicen su pozo.",
+      "url": "https://www.weather.gov/ilm/HurricaneFlorence"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Buncombe"
+      ],
+      "en": "In Buncombe County the county checks the air, not the state. To report smoke, dust or a strong smell, call 828-250-6778. Write down the date, the time and the wind first.",
+      "es": "En el condado de Buncombe, el condado vigila el aire, no el estado. Para reportar humo, polvo o un olor fuerte, llame al 828-250-6778. Anote antes la fecha, la hora y el viento.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Forsyth"
+      ],
+      "en": "In Forsyth County the county checks the air, not the state. To report smoke, dust or a strong smell, call 336-703-2440. Write down the date, the time and the wind first.",
+      "es": "En el condado de Forsyth, el condado vigila el aire, no el estado. Para reportar humo, polvo o un olor fuerte, llame al 336-703-2440. Anote antes la fecha, la hora y el viento.",
+      "url": "https://www.co.forsyth.nc.us/EAP/"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Mecklenburg"
+      ],
+      "en": "In Mecklenburg County the county checks the air, not the state. To report smoke, dust or a strong smell, call 704-336-5430. Write down the date, the time and the wind first.",
+      "es": "En el condado de Mecklenburg, el condado vigila el aire, no el estado. Para reportar humo, polvo o un olor fuerte, llame al 704-336-5430. Anote antes la fecha, la hora y el viento.",
+      "url": "https://airquality.mecknc.gov/"
+    },
+    {
+      "section": "moving",
+      "en": "North Carolina's seller form asks about the water supply, septic system, radon, lead paint, mold, flooding and nearby pollution. A seller can answer \"no representation\", which means they aren't telling you. If you see that, ask in writing, and get your own tests before you sign.",
+      "es": "El formulario del vendedor de Carolina del Norte pregunta por el agua, el sistema séptico, el radón, la pintura con plomo, el moho, las inundaciones y la contaminación cercana. El vendedor puede contestar \"no representation\", que quiere decir que no le está diciendo. Si ve eso, pregunte por escrito y haga sus propias pruebas antes de firmar.",
+      "url": "https://www.ncrec.gov/Forms/Consumer/rec422.pdf"
+    }
+  ]
+}

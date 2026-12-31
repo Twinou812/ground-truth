@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. In Oregon, the state's greatest known worry is the northwest, including the Columbia Gorge and the Willamette Valley. It says the rock under eastern Oregon may also be high-risk, but few homes there have been tested. The state gives a radon risk level to each ZIP code that has enough tests. It still says every home should be tested. One ZIP code it calls 'low' had a home at more than 11 times the level where EPA says to fix a home. Homes built after April 1, 2013 in Baker, Clackamas, Hood River, Multnomah, Polk, Washington and Yamhill counties must be built in a way that helps keep radon out. Test those too.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "See if you can get a free test kit. The state mails one free short test per home to people in ZIP codes where few homes have been tested. In 2026 there were 239 of them. The list is redone each December. Email radon.program@oha.oregon.gov with your name, home address and mailing address, or call 971-673-0440 and ask if your ZIP code is on it. The kit is for the home you live in most of the time.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "step": "Not on the free list? The American Lung Association sells a short test for $18 and a long one for $30. Shipping and the lab are included. Call 503-718-6141. The state says most hardware stores sell kits for $15 to $25. Ask if that price includes the lab.",
+      "cost": "about $15-$30",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away. If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. Oregon has no state rules for radon fixers, so the state suggests hiring someone who is certified in it. Get more than one price, and test again after. The state has no money to help homeowners pay. It says some federal housing (HUD) programs and some health savings accounts may help. Don't count on only opening windows or sealing cracks.",
+      "cost": "varies",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-Mitigation.aspx"
+    },
+    {
+      "step": "Renting, buying or selling? Oregon doesn't make a landlord or a seller test for radon. The state's form for most home sales does ask the seller if the home was ever tested or treated for radon, so read it and ask for the result. Renters can test their own home and show the landlord.",
+      "cost": "free to ask",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-FAQs.aspx"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669). In Spanish, call 1-855-335-3569.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Radon Awareness Program, state health authority (971-673-0440)",
+      "why": "Free kits by ZIP code, your ZIP code's risk level, and lists of people who test and fix homes. Email: radon.program@oha.oregon.gov.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Program-Information.aspx"
+    },
+    {
+      "name": "American Lung Association (503-718-6141)",
+      "why": "Buy a short or long test by phone.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999. We don't know if they answer in Spanish.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. The state's risk levels come from tests that people chose to do, so they are not a fair sample, and some rest on only a few homes. 'Not assigned' means too few tests, not low risk. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon card, complete, written 2026-12-26. what_it_is, health, most_at_risk and limits are the Mississippi and New Mexico card's, word for word (checked by its author 2026-12-25, not reopened here). OREGON SOURCES read 2026-12-26 through a tool that summarizes stored copies: 1) WHERE: state questions page, https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/Radon-FAQs.aspx : 'NW Oregon, including the Columbia Gorge and Willamette River Valley, tends to be the areas of greatest known concern'; eastern geology suggests high risk, little testing; 'elevated radon levels can occur in just about any house in all areas of Oregon'; no share of Oregon homes over 4 is given, so none is printed. Seven counties with radon-resistant building rules (ORS 455.365): same page, read twice. 2) ZIP LEVELS: state guide https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Documents/Radon%20Risk%20Level%20Assignment.pdf (notes' author): fewer than 5 tested places = Not Assigned; 5 to 19 = provisional. 97008 Beaverton is 'Low' with a highest result of 45.8 pCi/L (45.8 / 4 = 11.5): state list, modified December 27, 2023, row read today: 349 places, highest 45.8, average 1.6, 9.7% over 4, Low. Other 'Low' ZIP codes with high single results by the same read: 97229 (90), 97086 (50.4), 97080 (45.4). https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Documents/RadonRiskLevelsByZip_2023.pdf . 3) FREE KITS: https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Pages/zipcode.aspx (stored copy December 5, 2026) and the ZIP list, https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/RADONGAS/Documents/freetestkitzips.pdf , 239 ZIP codes in a copy of November 11, 2026. THE LIST CHANGES EACH DECEMBER: re-read it now, then load it so the app can say 'your ZIP code is on the list'. The page asks for name, home address, mailing address and email; it names only email, so the phone route (971-673-0440, program page) is a suggestion to test by calling. Two emails are in use: radon.program@oha.oregon.gov (kit page) and radon.program@odhsoha.oregon.gov (program page). 4) PRICES: same kit page; $18, $30, stores $15 to $25. 5) FIXING: state page, no price, no state license rule for radon work, no state money; it names HUD programs. Pipe and fan, windows and cracks: EPA consumer guide, https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf (from the earlier card). 6) SALES: 'radon testing is not required for real estate transactions under Oregon law' and no rental rules (questions page). Seller form: ORS 105.464, https://oregon.public.law/statutes/ors_105.464 (read by the notes' author). 7) Quit lines are from the earlier cards; the Spanish one is at https://cdc.gov/tobacco/campaign/tips/spanish/dejar-fumar/llamar-linea-dejar-fumar/index.html . PRIVACY: the state's map service has a table that looks like single homes' results; not opened; tell the state. HUMAN CHECK: call 971-673-0440 and ask about Spanish."
+}

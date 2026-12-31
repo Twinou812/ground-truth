@@ -1,0 +1,51 @@
+{
+  "where_it_comes_from": "In Vermont it comes mostly from natural rock, and it gets into wells drilled into that rock. It can also come from old orchards where it was sprayed to kill pests. We have few old well tests here: none of 8 Vermont wells in federal and state files was over 10 ppb (Ground Truth worked this out on December 30, 2026). That is far too few to say wells are fine. In EPA's file, 1 community water system here has had an arsenic violation since December 2021 (Ground Truth counted them in EPA's file on December 30, 2026).",
+  "most_at_risk": "People who drink untreated private well or spring water for many years where arsenic is high. One well can be high and the one next door fine. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Well over 10 ppb (0.010 mg/L)? Vermont says to stop drinking the water. Put in treatment, or drink bottled water, or get water from a place you know is safe. From 1 to 10 ppb, it says to think about treatment.",
+      "cost": "cost of bottled water",
+      "source": "https://www.healthvermont.gov/water/arsenic"
+    },
+    {
+      "step": "Test your well for arsenic. The state says every five years. You can't see, taste or smell it. The state lab's Kit C covers it, along with lead, uranium and nitrate. Order from the lab: 802-338-4736, or 800-660-9997 in Vermont.",
+      "cost": "Kit C was $100 in December 2026",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/how-test-your-drinking-water"
+    },
+    {
+      "step": "Do you rent a home with a well? Ask your landlord, in writing, for past water tests. If there is no test, get your own, and give the landlord the result in writing. Keep a copy.",
+      "cost": "free to ask",
+      "source": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "step": "To treat the water at one tap, look for a reverse osmosis system certified to NSF/ANSI 58 for arsenic. One form of arsenic is harder to remove and needs an extra step, so ask a water treatment specialist which form you have. Test the treated water, then use it for everything you drink. The state lists loans and grants for wells.",
+      "cost": "varies",
+      "source": "https://www.healthvermont.gov/water/arsenic"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State Health Department (802-863-7220, or 800-439-8550 in Vermont)",
+      "why": "Ask about home wells, PFAS, fish, algae and what a result means.",
+      "url": "https://www.healthvermont.gov/environment/drinking-water/private-drinking-water"
+    },
+    {
+      "name": "State Drinking Water Division (802-828-1535)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://anrapp.vermont.gov/drinkingwater/"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters certified for arsenic.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in the well next door. Our count has only 8 wells, all picked for studies. We have no list of results for each town, but the state's tracking page has maps. The advice in step 2 was written for home wells and springs, not for public water. Only a test of your own well tells you.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Vermont card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ME card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/VT wells-grid.json (squares with 3 or more tested wells). What to drink: Vermont Health Department arsenic page, for home wells and springs."
+}

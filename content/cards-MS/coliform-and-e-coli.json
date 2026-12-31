@@ -1,0 +1,116 @@
+{
+  "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked well cap, a damaged casing, or a well that wasn't sealed well. Floods and well repairs are common times for this to happen. City water is treated, but a water company can put out a boil-water notice when there is a problem in the pipes. In Jackson this happens often, but usually for a few streets at a time. JXN Water put out 61 notices from July to September 2026. On average, each covered about 35 water hookups and lasted about 3 days.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Mississippi.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "Mississippi State University Extension says to use bottled water for drinking and cooking after a positive test, and to have a second test done that looks for E. coli.",
+      "source": "https://extension.msstate.edu/publications/what-do-about-coliform-bacteria-well-water"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Under a boil-water notice? Bring water to a full rolling boil for 1 minute, then let it cool. Do this for drinking, cooking, making ice, brushing teeth, taking medicine, and washing food or dishes, until the notice is lifted. In Jackson, JXN Water lists each street with a notice on its website, or call 601-500-5200 at any hour. Boiling does not remove lead. So in Jackson, use bottled water during a notice for a child 5 or under or if you are pregnant, and use ready-to-feed baby formula or mix it with bottled water. The lead card says why.",
+      "cost": "free",
+      "source": "https://jxnwater.com/boil-water-notices/"
+    },
+    {
+      "step": "If your own well tests positive, don't drink the water. Use bottled water for drinking and cooking. No bottled water? Bring it to a rolling boil for 1 minute before drinking, cooking or brushing teeth. Have a second test done that looks for E. coli. If it finds E. coli, waste is getting in. Don't go back to the water until the well is fixed and a new test comes back clean.",
+      "cost": "varies",
+      "source": "https://extension.msstate.edu/publications/what-do-about-coliform-bacteria-well-water"
+    },
+    {
+      "step": "Get a free bacteria screening at a Mississippi Well Owner Network workshop, run by Mississippi State University Extension. Workshops move around the state. Call 662-325-1788 to ask when one is near you.",
+      "cost": "free",
+      "source": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "step": "Test your well at least once a year, and after a flood. The state health department will send someone to take the sample and test it for bacteria. Apply online or call 1-855-220-0192. The state's form lists the fee as $35, but the form is from 2017, so ask for today's price.",
+      "cost": "about $35",
+      "source": "https://msdh.ms.gov/Page/resources/7438.pdf"
+    },
+    {
+      "step": "If germs keep showing up, find how they get in, such as a bad well cap or a nearby septic system. Then have the well disinfected (shock chlorination). Mississippi State University Extension suggests a licensed well driller or pump installer. Don't drink the water until a new test comes back clean. After a flood, don't turn on the pump or touch it until an electrician or well contractor checks the wiring, because it can shock you.",
+      "cost": "varies",
+      "source": "https://extension.msstate.edu/publications/what-do-about-coliform-bacteria-well-water"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "JXN Water, Jackson (601-500-5200, 24 hours)",
+      "why": "Ask if your street is under a boil-water notice, or report a leak or low pressure.",
+      "url": "https://jxnwater.com/boil-water-notices/"
+    },
+    {
+      "name": "MSDH Bureau of Public Water Supply (601-576-7518)",
+      "why": "State health office that oversees public water systems. Its page lists current water notices around the state.",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/water-safety-notices"
+    },
+    {
+      "name": "State private well testing (1-855-220-0192)",
+      "why": "The health department's Division of On-Site Wastewater. Ask for a bacteria test of your well, the price and the wait.",
+      "url": "https://extension.msstate.edu/publications/testing-residential-private-well-drinking-water-and-understanding-bacteriological-analyses"
+    },
+    {
+      "name": "Mississippi Well Owner Network (662-325-1788)",
+      "why": "Free workshops and bacteria screenings for people with wells.",
+      "url": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "name": "EPA Region 4 tribal drinking water program (404-562-9761)",
+      "why": "EPA, not the state, oversees public water systems on the lands of the Mississippi Band of Choctaw Indians.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Mississippi card written 2026-12-25. Unless a field is here, the base card (Texas file) text is used. Pages were read on 2026-12-25 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) MSDH private well testing https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing : MSDH tests 'for bacteriological contamination only'; minerals and chemicals go to a private lab; request online; MSDH Central Office 601-576-7400. (b) $35 fee: MSDH Form 1028 'Water Sample Request - Private Well', revised 8-7-17 (https://msdh.ms.gov/Page/resources/7438.pdf), plus a processing fee if paid online. The form is nine years old and MSU's 2025 publication only says 'there is a fee', so HUMAN CHECK: call 1-855-220-0192 for today's price and wait time. No turnaround time was found. (c) 1-855-220-0192 is the MSDH Division of On-Site Wastewater call center, which sends an environmentalist to take the well sample: MSU Extension Publication 3813 (code POD-08-25) https://extension.msstate.edu/publications/testing-residential-private-well-drinking-water-and-understanding-bacteriological-analyses . The same page says private wells aren't covered by federal standards, the owner is responsible, and to test at least once a year. (d) Mississippi Well Owner Network, MSU Extension, 662-325-1788: free workshops with bacteria screening; its landing page also mentions free 'bacteria and chemical screenings' in one county (Tate). No calendar dates could be read, so no 2027 date is given. (e) Mississippi State Chemical Laboratory (MSCL, 662-325-3428) price guide revision 1.4, 'Effective July 2024-2025', footer dated 10/18/2024: arsenic $10, lead $10, most single metals $10, nitrate, fluoride and sulfate $30 each, anions panel $100, potable water package $250; no bacteria test. Its pages say prepay, no field sampling, and 'we are not able to tell you if your water is safe'. None says outright that homeowners may submit, or whether it is certified for drinking water; the state's certified list below does not name it. HUMAN CHECK: call before launch to confirm price and that it takes home samples. (f) MSDH certified lab list https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing/water-supply-certification-labs (undated): in-state, only Micro-Methods (Ocean Springs, 228-875-6420) and NASA (Stennis) are listed for chemistry; Bonner (Hattiesburg, 601-264-2854), Huntington Ingalls (Pascagoula) and City of Meridian (601-484-6836) for microbiology. (g) MSDH Bureau of Public Water Supply 601-576-7518: water safety notices page. (h) EPA Region 4 number 404-562-9761 is a named staff member's line (Region 4 Tribal DI Coordinator) on https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators ; staff change, so recheck. EPA says the Navajo Nation is the only tribe with its own program and that EPA regions run it elsewhere (https://www.epa.gov/tribaldrinkingwater/epas-role-safe-drinking-water-indian-country). That is why EPA, not the state, is given for the Mississippi Band of Choctaw Indians; no page read names the Choctaw systems, and the count of four systems came from the project brief, so it is not printed. (i) TRIBE'S UTILITY: no phone for the Choctaw utility was found. https://www.choctaw.org/contact-us/ gives 601-663-7532 for questions not answered in its FAQ, without calling it a utility or main line, so it is only here. HUMAN CHECK. || BACTERIA: health items are the base card's with only the state name changed in item 3. JACKSON NOTICES: https://jxnwater.com/boil-water-notices/ (stored copy of 2026-12-25) listed 10 active street notices dated Dec 14 to 23, 2026; exact words: 'Water should be brought to a rolling boil for one minute' and 'All customers under a notice are advised to boil their drinking water until the advisory is lifted.' It also says a notice 'does not mean that your water is unsafe', which the card does not repeat. Count for January to March 2026: JXN's own quarterly report (hosted at mississippifreepress.org, The Consolidated Report of Activities for the quarter ended March 31 2026) gives 128 in one place (average 35.6 connections, 3.6 days) and 112 in another (average 42), and says none were city-wide. The two disagree, so the card says 'more than 100'. 'A problem in the pipes' and 'let it cool' are common knowledge, not quoted. The app does not show live notices. WELLS: MSU Extension Publication 3078 (code POD-09-23) https://extension.msstate.edu/publications/what-do-about-coliform-bacteria-well-water : bottled water until the second result; 'boil the water used for drinking, cooking, and brushing your teeth'; use a licensed driller or pump installer, or MSDH's Private Well Disinfection guide. MSDH's disinfection page (https://msdh.ms.gov/wells) opened with no text, so no steps are given and no link is offered. 'Test again before you drink' is from Publication 3813 (retest to confirm it is cleared). MSU gives no boil time; 1 minute is JXN Water's. SHARE OF WELLS WITH BACTERIA: Mississippi State's own test totals were searched for (Extension pages, PubMed) and not found, so no Mississippi number is given. HUMAN CHECK: ask 662-325-1788. || SECOND READER, 2026-12-26: (1) FORMULA: the boil step told Jackson parents to boil tap water for formula, which goes against the state's lead advice; now ready-to-feed or bottled. Elsewhere, JXN Water's page lists formula among uses for boiled water. (2) The well step said to wait 'until a second test comes back', which could be read as fine even if it is bad; now 'clean'. MSU: E. coli 'definitely indicates contamination'. (3) Pump shock: EPA 816-F-05-021. (4) NOTICES: reports hosted by EPA: 64 from April to June 2026 (average 33.2 connections, 3.6 days, none city-wide) https://www.epa.gov/system/files/documents/2026-11/quarterly-status-report-for-quarter-ending-june-30-2026.pdf ; 61 from July to September (35.5 connections, 3.1 days) https://www.epa.gov/system/files/documents/2026-11/quarterly-status-report-for-quarter-ending-september-30-2026.pdf , though its log stops at August 31. These replace the January to March count, where the report gave both 128 and 112. (5) MSU also says to disinfect a well once a year; left off, other sources read don't say so."
+}

@@ -1,0 +1,129 @@
+{
+  "id": "earthquakes",
+  "name": "Terremotos y suelo que se hunde",
+  "category": "climate",
+  "what_it_is": "Un terremoto (temblor) es un movimiento repentino en lo profundo de la tierra que sacude todo lo que está encima. Puede romper casas, tuberías de agua y de drenaje, y líneas de gas. En partes del valle de Las Vegas el suelo también se ha hundido poco a poco con los años, y eso puede agrietar paredes y calles.",
+  "where_it_comes_from": "Nevada tiene muchas fallas activas, que son grietas donde la tierra se puede mover. Los geólogos del estado dicen que es uno de los tres estados con más terremotos grandes en los últimos 150 años, junto con California y Alaska. La zona de Reno y Carson City tiene más probabilidad de temblores fuertes. Las Vegas tiene más edificios que se podrían dañar. En 2008, un terremoto de magnitud 6.0 sacudió el pueblo de Wells. El suelo del valle de Las Vegas se hundió sobre todo porque se sacó agua subterránea. En algunos lugares ha bajado hasta 6 pies desde los años 1930.",
+  "health": [
+    {
+      "statement": "La mayoría de las muertes en los terremotos son por edificios que se caen. En un terremoto de 1994 en Los Ángeles, la mayoría de las personas hospitalizadas se habían caído o algo las había golpeado.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de terremotos en todo el mundo entre 1980 y 2009 encontró que la causa principal de muerte eran las heridas por edificios que se caen. Después del terremoto de Northridge de 1994 en Los Ángeles, los investigadores revisaron registros de forenses y de hospitales y encontraron a 171 personas: 33 que murieron y 138 que fueron hospitalizadas. Las personas mayores salieron heridas más seguido.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "Después de un desastre grande, las enfermedades probablemente se pueden contagiar cuando muchas personas tienen que vivir muy juntas sin agua limpia ni baños. El miedo a los gérmenes de los cadáveres es casi siempre un error.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2007 de científicos de la Organización Mundial de la Salud sobre brotes de enfermedades después de desastres naturales en todo el mundo. Trata de desastres de muchos tipos, no solo de terremotos.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Los terremotos pueden aumentar la probabilidad de un ataque al corazón después.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 de 26 estudios sobre 12 terremotos. Los ataques al corazón o las muertes del corazón subieron después de nueve de ellos, pero no claramente después de tres, incluido el de Loma Prieta en California. Estos estudios no pueden comprobar la causa.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Muchos sobrevivientes probablemente quedan con estrés por mucho tiempo, como pesadillas, miedo o problemas para dormir. Es común, y hay ayuda.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2016 de 46 artículos con 76,101 sobrevivientes de terremotos encontró que más o menos 1 de cada 4 tenía trastorno de estrés postraumático. Los estudios variaban mucho, de cerca de 1% a 83%, y muchos eran de terremotos con muchas muertes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que viven, trabajan o compran en edificios viejos de ladrillo que nunca se reforzaron. Las personas en casas viejas o casas móviles, o sobre suelo blando. Las personas que necesitan electricidad para un equipo médico, medicinas que se guardan frías o un tratamiento frecuente. Cualquier persona sin agua guardada, porque las tuberías pueden tardar mucho en arreglarse.",
+  "limits": [
+    {
+      "label": "Agua que hay que guardar",
+      "value": "1",
+      "unit": "galón al día por cada persona",
+      "note": "Para 3 días por lo menos, o dos semanas si puede.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Hervir el agua para matar gérmenes",
+      "value": "1",
+      "unit": "minuto con burbujas grandes, a hervor fuerte",
+      "note": "La EPA dice 3 minutos si vive a más de 5,000 pies de altura. Muchos pueblos de Nevada están más alto que eso.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "label": "Cloro (blanqueador) común para matar gérmenes, si no puede hervir el agua",
+      "value": "8",
+      "unit": "gotas de cloro al 6% en un galón de agua clara",
+      "note": "Revuelva y espere 30 minutos. Con cloro al 8.25%, use 6 gotas. Agua turbia: fíltrela con un trapo limpio y use el doble. Use solo cloro común sin perfume y sin limpiadores agregados.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando la tierra tiemble: agáchese sobre las manos y las rodillas, cúbrase la cabeza y el cuello, métase debajo de una mesa fuerte si puede, y agárrese hasta que pare. En la cama, quédese ahí y cúbrase la cabeza con una almohada. Afuera, quédese afuera, lejos de edificios y cables. Si va manejando, pare en un lugar abierto. Después, espere que vuelva a temblar.",
+      "cost": "gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "¿Está en un edificio viejo de ladrillo? Quédese adentro y cúbrase. No salga corriendo mientras tiembla, porque los ladrillos caen en las puertas. En el terremoto de Wells de 2008, 10 de 15 edificios así tuvieron daños de moderados a graves. Si es dueño de uno, pregunte a un ingeniero cómo reforzarlo. Si renta en uno, pregunte al dueño si ya se hizo.",
+      "cost": "preguntar es gratis; el trabajo varía",
+      "source": "https://data.nbmg.unr.edu/public/freedownloads/misc/presentations/earthquakes/NESC_URMB_final_report.pdf"
+    },
+    {
+      "step": "¿Huele a gas o ve una línea de gas rota? Saque a todos. No toque los apagadores de luz, los fósforos (cerillos) ni los encendedores: una chispa puede causar una explosión. Si es seguro, cierre la válvula del gas afuera; solo un profesional debe abrirla otra vez. Llame al 911 y a la compañía de gas desde lejos. ¿No hay luz? Los generadores, las estufas de campamento y los asadores se quedan afuera, a 20 pies o más de puertas y ventanas. Sus gases pueden matar.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Guarde agua desde ahora: 1 galón al día por cada persona, para 3 días por lo menos, o dos semanas si puede. Agregue unas botellas cada semana, y guárdelas en un lugar fresco y oscuro. Agregue comida, medicinas, una linterna, un radio, zapatos fuertes y cosas para el bebé. ¿Necesita luz para un aparato médico? Pida a su proveedor un equipo de reserva.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "Después de un terremoto grande, no confíe en el agua de la llave hasta que las autoridades digan que se puede tomar. Use primero agua embotellada, sobre todo para la fórmula del bebé. ¿No tiene? Hiérvala 1 minuto, o 3 minutos a más de 5,000 pies de altura, o use cloro (blanqueador) común (vea las cantidades en esta tarjeta). Hervir o echar cloro no quita combustible, químicos, nitrato ni arsénico, y hervirla concentra más el nitrato y el arsénico.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Haga su casa más segura. Sujete el calentador de agua, los libreros y los espejos a la pared, y quite las cosas pesadas de encima de las camas. Dueños: pregunten si la casa está atornillada a los cimientos. El estado dice que los seguros de casa, de inquilino y de condominio normalmente no pagan los daños por terremoto. Pregunte a su agente cuánto costaría esa cobertura.",
+      "cost": "varía",
+      "source": "https://nbmg.unr.edu/Geohazards/Earthquakes/Preparedness.html"
+    },
+    {
+      "step": "¿Vive en el valle de Las Vegas? Un mapa del condado marca zonas cerca de fallas y de terreno que se hunde, donde se revisa más el suelo antes de construir. Estar en una no quiere decir que su casa se esté hundiendo. ¿Hay grietas largas y nuevas en paredes, pisos o el patio? Llame a la oficina de construcción de la ciudad o del condado, o contrate a un ingeniero de suelos (geotécnico).",
+      "cost": "llamar es gratis; un ingeniero cuesta más",
+      "source": "https://nbmg.unr.edu/Geohazards/Subsidence.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, o hay un incendio o una fuga de gas. Guarde el teléfono para emergencias. Si está atrapado, mande un mensaje de texto o golpee un tubo o una pared en vez de gritar.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Nevada Bureau of Mines and Geology: los geólogos del estado (775-784-6691)",
+      "why": "Preguntas sobre fallas, terremotos, suelo que se hunde y grietas.",
+      "url": "https://nbmg.unr.edu/Geohazards/Earthquakes/Preparedness.html"
+    },
+    {
+      "name": "Nevada Division of Insurance: división de seguros del estado (888-872-3234)",
+      "why": "Preguntas sobre el seguro contra terremotos, o un problema con un reclamo. Carson City 775-687-0700, Las Vegas 702-486-4009.",
+      "url": "https://www.business.nv.gov/news-media/press-releases/2026/division-of-insurance/nevada-division-of-insurance-issues-guidance-for-nevadans-affected-by-wildfires/"
+    },
+    {
+      "name": "Nevada 211 (2-1-1 o 1-866-535-5654)",
+      "why": "Refugio y ayuda local después de un desastre. De lunes a viernes, de 9 a.m. a 9 p.m. Cierra los fines de semana y días feriados.",
+      "url": "https://www.nevada211.org/housing-and-shelter/extreme-heat-cooling-centers/"
+    }
+  ],
+  "honest_limits": "Nadie puede decir qué día va a haber un terremoto. No encontramos una lista por dirección de los edificios viejos de ladrillo de Nevada. Un borrador de informe de un consejo estatal, sin fecha, dice que hay cientos, quizá unos miles. No sabemos qué tan rápido se hunde hoy el valle de Las Vegas, porque la página del estado que leímos es vieja. La zona de suelos del condado es ancha, unos 2,000 pies alrededor de las fallas, así que ahí hay muchas casas en buen estado. Es una regla de construcción, no una señal de que su casa se hunde. El peor caso conocido es Windsor Park, en North Las Vegas. Para el 11 de diciembre de 2026, 38 de 93 casas nuevas para sus familias estaban terminadas. Solo un ingeniero puede revisar su edificio.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/earthquakes.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

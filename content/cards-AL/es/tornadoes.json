@@ -1,0 +1,143 @@
+{
+  "id": "tornadoes",
+  "name": "Tornados",
+  "category": "climate",
+  "what_it_is": "Un tornado es una columna de aire que gira muy rápido y va de una tormenta hasta el suelo. Puede destrozar casas y lanzar carros y tablas. Puede llegar a cualquier hora y dar solo unos minutos de aviso.",
+  "where_it_comes_from": "Los tornados vienen de tormentas fuertes. El Servicio Nacional de Meteorología cuenta unos 56 al año en Alabama en los últimos 30 años de su lista, y unos 36 al año desde 1950. Pueden llegar en cualquier mes, pero las épocas de más tornados son marzo, abril y mayo, y luego noviembre y principios de diciembre. Las tormentas del 25 al 28 de abril de 2011 fueron las más mortales en nuestras fuentes. Mataron a 338 personas en cinco estados del sur, y 247 de ellas estaban en Alabama.",
+  "health": [
+    {
+      "statement": "Los tornados sí matan, sobre todo por heridas en el cuerpo. En las tormentas de abril de 2011, cerca de 1 de cada 5 personas que murieron tenía heridas en la cabeza.",
+      "certainty": "strong",
+      "who_studied": "Los CDC, que revisaron las 338 muertes por las tormentas de abril de 2011 en cinco estados del sur. La causa principal fueron las heridas. Cerca del 22% tenía heridas en la cabeza, y cerca de un tercio tenía 65 años o más.",
+      "sources": [
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6128a3.htm"
+      ]
+    },
+    {
+      "statement": "Una casa móvil es mucho más peligrosa que otras casas en un tornado. Las personas que están en una tienen de 15 a 20 veces más probabilidad de morir.",
+      "certainty": "strong",
+      "who_studied": "El Servicio Nacional de Meteorología, con estudios anteriores. Dice que el 54% de las muertes por tornado en casa pasan en casas móviles o prefabricadas, aunque son solo el 6% de las viviendas de EE. UU.",
+      "sources": [
+        "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+      ]
+    },
+    {
+      "statement": "Los generadores sí matan a personas después de las tormentas. Su humo tiene monóxido de carbono, un gas que no se ve ni se huele.",
+      "certainty": "strong",
+      "who_studied": "Los consejos de seguridad de los CDC para después de un tornado. En Alabama, un informe federal sobre el huracán Sally de 2020 contó una muerte en el condado de Baldwin por los gases de un generador.",
+      "sources": [
+        "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html",
+        "https://www.nhc.noaa.gov/data/tcr/AL192020_Sally.pdf"
+      ]
+    },
+    {
+      "statement": "En el mes después de un tornado fuerte, puede que más personas mayores necesiten el hospital.",
+      "certainty": "low",
+      "who_studied": "Un estudio de la Universidad de Michigan con registros de Medicare después de los tornados del 27 de abril de 2011. Las hospitalizaciones de personas de 65 años o más en los códigos postales más golpeados subieron cerca de 4% en cuatro estados, y cerca de 9% en Alabama. Los registros no dicen por qué fue cada persona.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7075393/"
+      ]
+    },
+    {
+      "statement": "No sabemos cuánto ayuda un casco en un tornado, porque ningún estudio lo ha demostrado. Aun así, el Servicio Nacional de Meteorología dice que se lo ponga. Nunca reemplaza un refugio, así que no pierda tiempo buscándolo.",
+      "certainty": "unknown",
+      "who_studied": "Los CDC, que dicen que no hay estudios que muestren que los cascos evitan heridas en la cabeza en un tornado, y el Servicio Nacional de Meteorología en Birmingham, que aconseja usar un casco de bicicleta o de motocicleta.",
+      "sources": [
+        "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html",
+        "https://www.weather.gov/bmx/sps_torsafetyrules"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas en casas móviles, las personas mayores, las que no tienen sótano ni un edificio fuerte cerca, las que están dormidas o no pueden oír el aviso, y las que necesitan más tiempo o ayuda para moverse.",
+  "limits": [
+    {
+      "label": "Vigilancia de tornado (tornado watch)",
+      "value": "prepárese",
+      "unit": "",
+      "note": "Se puede formar un tornado. En una casa móvil, este es el momento de salir si las tormentas vienen hacia usted.",
+      "source": "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+    },
+    {
+      "label": "Aviso de tornado (tornado warning)",
+      "value": "busque refugio ya",
+      "unit": "",
+      "note": "Vaya de inmediato a su lugar seguro. No espere a verlo.",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "label": "Espacio entre un generador y cualquier puerta, ventana o rejilla de aire",
+      "value": "20",
+      "unit": "pies o más",
+      "note": "Siempre afuera. Nunca en un garaje.",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Tenga dos maneras de recibir avisos, y una que lo despierte. Prenda las alertas de emergencia de su teléfono. Consiga un radio meteorológico (NOAA weather radio) con pilas y téngalo junto a la cama. No cuente con las sirenas. Son para la gente que está afuera, y quizás no las oiga adentro.",
+      "cost": "las alertas del teléfono son gratis; pregunte en una tienda el precio del radio",
+      "source": "https://www.weather.gov/bmx/countynotificationinfo"
+    },
+    {
+      "step": "¿Vive en una casa móvil? Decida ahora adónde irá, como un edificio fuerte cercano (no un gimnasio ni un centro comercial, donde un techo ancho se puede caer) o un refugio público. Pregunte a la oficina de emergencias de su condado qué refugios abren. Salga durante la vigilancia (tornado watch), cuando las tormentas vengan hacia usted. Después del aviso (tornado warning), quizás sea tarde.",
+      "cost": "gratis",
+      "source": "https://www.weather.gov/media/wrn/Mobile-Home-Safety-One-Pager-Final.pdf"
+    },
+    {
+      "step": "Escoja hoy su lugar seguro y practique: el sótano, o un cuarto pequeño de adentro, sin ventanas, en el piso más bajo, como un clóset o un baño. Tenga ahí zapatos fuertes, una linterna, sus medicinas y un casco de bicicleta o motocicleta para cada persona.",
+      "cost": "gratis, si usa lo que ya tiene",
+      "source": "https://www.weather.gov/bmx/sps_torsafetyrules"
+    },
+    {
+      "step": "¿Hay aviso de tornado (tornado warning)? Vaya de inmediato a su lugar seguro, aunque no lo vea ni lo oiga. Agáchese y cúbrase la cabeza y el cuello. Aléjese de las ventanas. ¿Está en una casa móvil y no puede llegar a un edificio fuerte? Como último recurso, salga, acuéstese en una zanja que no se esté llenando de agua y cúbrase la cabeza.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "step": "¿Está en un carro? No trate de ganarle al tornado. Vaya al edificio fuerte más cercano. ¿No puede llegar? Agáchese dentro del carro y cúbrase la cabeza y el cuello. O salga y acuéstese en una zanja u otro lugar bajo. Nunca se pare debajo de un puente. Ahí el viento puede ser más fuerte.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html"
+    },
+    {
+      "step": "Después, use zapatos fuertes y guantes: hay clavos y vidrios. Aléjese de los cables caídos y llame a la compañía de luz. ¿Huele a gas? Salga, no toque los apagadores de luz ni prenda fuego, y llame desde lejos al 911 y a la compañía de gas. Use generadores y parrillas solo afuera, al menos a 20 pies de puertas, ventanas y rejillas de aire.",
+      "cost": "gratis",
+      "source": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    },
+    {
+      "step": "¿Piensa poner un refugio en su casa? Alabama le puede descontar de su impuesto estatal hasta $3,000 o la mitad del costo, lo que sea menos. Debe ser para su vivienda principal y cumplir las reglas del estado, así que pregunte antes de comprar: 205-280-2200. Solicítelo a más tardar el 31 de diciembre del año en que lo instala. El dinero de cada año es limitado.",
+      "cost": "pregunte el precio; el crédito puede cubrir hasta la mitad",
+      "source": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, huele a gas o hay un incendio.",
+      "url": "https://cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html"
+    },
+    {
+      "name": "La agencia de emergencias de su condado (county emergency management agency)",
+      "why": "Cómo recibir las alertas del condado y qué refugios abren. Esta página del Servicio Nacional de Meteorología dice qué usan los condados.",
+      "url": "https://www.weather.gov/bmx/countynotificationinfo"
+    },
+    {
+      "name": "2-1-1 Connects Alabama (marque 2-1-1)",
+      "why": "Refugio, comida y otra ayuda local, de día y de noche.",
+      "url": "https://bhamnow.com/2021/02/09/feb-11-is-2-1-1-day-how-the-3-digit-number-from-united-way-helps-thousands-in-alabama"
+    },
+    {
+      "name": "Legal Services Alabama: ayuda legal, línea para desastres (877-393-2333)",
+      "why": "Ayuda legal gratis después de un desastre: si FEMA le negó ayuda, o por problemas con el seguro, un mal contratista o el dueño de la vivienda. Entre semana, de 8:30 a 4:30.",
+      "url": "https://legalservicesalabama.org/disaster-relief"
+    },
+    {
+      "name": "Crédito de impuestos de Alabama para refugios (205-280-2200)",
+      "why": "Las reglas y cómo solicitarlo. Pregunte si queda dinero este año.",
+      "url": "https://ema.alabama.gov/resources/alabama-storm-shelter-tax-credit/"
+    }
+  ],
+  "honest_limits": "Nadie le puede decir si un tornado va a golpear su casa. El National Risk Index (índice nacional de riesgo) de FEMA califica todo un condado o sector censal, no su calle. Los avisos son buenos, pero no perfectos. No encontramos una sola lista de refugios abiertos de todo Alabama, y no todos los condados explican cómo funcionan sus alertas, así que llame a su condado antes de la temporada. La página del Servicio Nacional de Meteorología no dice en qué año terminan sus promedios, y no podemos decir cuánto del aumento se debe solo a que ahora se cuentan mejor. Nuestras cuentas de muertes son de 2011, el peor año en nuestras fuentes. No le dicen cómo es un año normal. No sabemos si el crédito de impuestos para refugios todavía tiene dinero este año.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

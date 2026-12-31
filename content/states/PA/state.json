@@ -1,0 +1,2184 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      150,
+      196
+    ]
+  ],
+  "water_lookup": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+  "water_office": {
+    "phone": "7177879633",
+    "en": "the state's Bureau of Safe Drinking Water",
+    "es": "a la Oficina de Agua Potable Segura del estado"
+  },
+  "links": {
+    "boil": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification",
+    "radon": "https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division",
+    "pfas": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx"
+  },
+  "fish_list": {"url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/water-quality/fish-consumption-advisories", "read": "2026-12-29"},
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "zips": [
+        "17504",
+        "17505",
+        "17520",
+        "17538",
+        "17540",
+        "17543",
+        "17545",
+        "17551",
+        "17554",
+        "17572",
+        "17576",
+        "17584",
+        "17601",
+        "17602",
+        "17603",
+        "17606"
+      ],
+      "heading": {
+        "en": "Water advice for the City of Lancaster, in Lancaster County",
+        "es": "Consejo sobre el agua para la ciudad de Lancaster, en el condado de Lancaster"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from the City of Lancaster? Lancaster's water comes from two rivers. Over the last four quarters, through September 2026, PFOA averaged 14.4 parts per trillion (ppt) at its Conestoga River plant, and under 1 at its Susquehanna River plant. The state's limit is 14. Ground Truth worked out the averages from the state's results. The city said in August that you don't need other water, and that it is looking for a fix. Want less PFAS now, most of all for baby formula? Use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Lancaster? El agua de Lancaster viene de dos ríos. En los últimos cuatro trimestres, hasta septiembre de 2026, el PFOA promedió 14.4 partes por billón (ppt) en su planta del río Conestoga, y menos de 1 en la del río Susquehanna. El límite del estado es 14. Ground Truth calculó los promedios con los resultados del estado. La ciudad dijo en agosto que no hace falta usar otra agua, y que busca una solución. ¿Quiere menos PFAS ya, sobre todo para la fórmula del bebé? Use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the City of Lancaster: to take in less PFOA, use a filter certified to reduce PFAS (NSF/ANSI 53 or 58), or bottled water, above all for baby formula. One of its two plants averaged just over the state's limit through September 2026. Don't count on boiling: it doesn't take PFAS out.",
+        "es": "Si su agua viene de la ciudad de Lancaster: para tomar menos PFOA, use un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), o agua embotellada, sobre todo para la fórmula del bebé. Una de sus dos plantas promedió apenas por encima del límite del estado hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7360058"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7360058"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18049"
+      ],
+      "heading": {
+        "en": "Water advice for Emmaus Borough, in Lehigh County",
+        "es": "Consejo sobre el agua para el municipio de Emmaus (Emmaus Borough), en el condado de Lehigh"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Emmaus Borough? In the state's test results, PFOA averaged 15.6 parts per trillion (ppt) and PFOS averaged 71.4 over the last four quarters tested, through July 2026, at one of the places where water enters its pipes. The state's limits are 14 for PFOA and 18 for PFOS. Ground Truth worked out the averages. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del municipio de Emmaus (Emmaus Borough)? En los resultados del estado, el PFOA promedió 15.6 partes por billón (ppt) y el PFOS promedió 71.4 en los últimos cuatro trimestres con pruebas, hasta julio de 2026, en uno de los puntos donde el agua entra a sus tuberías. Los límites del estado son 14 para el PFOA y 18 para el PFOS. Ground Truth calculó los promedios. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Emmaus Borough: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA and PFOS averages are under the state's limits. The state's results show them over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del municipio de Emmaus (Emmaus Borough): use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que los promedios de PFOA y PFOS están por debajo de los límites del estado. Los resultados del estado los muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3390032"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3390032"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18012",
+        "18071"
+      ],
+      "heading": {
+        "en": "Water advice for the Palmerton Municipal Authority, in Carbon County",
+        "es": "Consejo sobre el agua para la Palmerton Municipal Authority, en el condado de Carbon"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from the Palmerton Municipal Authority? In the state's test results, PFOA averaged 28.6 parts per trillion (ppt) and PFOS averaged 36 over the last four quarters tested, through August 2026, at one of the places where water enters its pipes. The state's limits are 14 for PFOA and 18 for PFOS. Ground Truth worked out the averages. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la Palmerton Municipal Authority? En los resultados del estado, el PFOA promedió 28.6 partes por billón (ppt) y el PFOS promedió 36 en los últimos cuatro trimestres con pruebas, hasta agosto de 2026, en uno de los puntos donde el agua entra a sus tuberías. Los límites del estado son 14 para el PFOA y 18 para el PFOS. Ground Truth calculó los promedios. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Palmerton Municipal Authority: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA and PFOS averages are under the state's limits. The state's results show them over, through August 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la Palmerton Municipal Authority: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que los promedios de PFOA y PFOS están por debajo de los límites del estado. Los resultados del estado los muestran por encima, hasta agosto de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3130012"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3130012"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through August 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta agosto de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18902"
+      ],
+      "heading": {
+        "en": "Water advice for Buckingham Township's Cold Spring system, in Bucks County",
+        "es": "Consejo sobre el agua para el sistema Cold Spring de Buckingham Township, en el condado de Bucks"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Buckingham Township's Cold Spring system? In the state's test results, PFOA averaged 14.2 parts per trillion (ppt) over the last four quarters tested, through September 2026, at one of the places where water enters its pipes. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del sistema Cold Spring de Buckingham Township? En los resultados del estado, el PFOA promedió 14.2 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta septiembre de 2026, en uno de los puntos donde el agua entra a sus tuberías. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Buckingham Township's Cold Spring system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through September 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del sistema Cold Spring de Buckingham Township: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA1090137"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1090137"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19520",
+        "19543"
+      ],
+      "heading": {
+        "en": "Water advice for the Caernarvon Township Authority, in Berks County",
+        "es": "Consejo sobre el agua para la Caernarvon Township Authority, en el condado de Berks"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from the Caernarvon Township Authority? In the state's test results, PFOA averaged 81.7 parts per trillion (ppt) over the last four quarters tested, through September 2026, at one of the places where water enters its pipes. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la Caernarvon Township Authority? En los resultados del estado, el PFOA promedió 81.7 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta septiembre de 2026, en uno de los puntos donde el agua entra a sus tuberías. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Caernarvon Township Authority: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through September 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la Caernarvon Township Authority: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3060052"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3060052"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18336"
+      ],
+      "heading": {
+        "en": "Water advice for the Matamoras water authority, in Pike County",
+        "es": "Consejo sobre el agua para la autoridad de agua de Matamoras, en el condado de Pike"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from the Matamoras water authority? In the state's test results, PFOS averaged 22.1 and 20.5 parts per trillion (ppt) over the last four quarters tested, through September 2026, at two of the places where water enters its pipes. The state's limit is 18. Ground Truth worked out the averages. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la autoridad de agua de Matamoras? En los resultados del estado, el PFOS promedió 22.1 y 20.5 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta septiembre de 2026, en dos de los puntos donde el agua entra a sus tuberías. El límite del estado es 18. Ground Truth calculó los promedios. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the Matamoras water authority: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through September 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la autoridad de agua de Matamoras: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA2520044"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA2520044"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17316"
+      ],
+      "heading": {
+        "en": "Water advice for the East Berlin Area Joint Authority, in Adams County",
+        "es": "Consejo sobre el agua para la East Berlin Area Joint Authority, en el condado de Adams"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from the East Berlin Area Joint Authority? In the state's test results, PFOA averaged 18 parts per trillion (ppt) over the last four quarters tested, through September 2026, at one of the places where water enters its pipes. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la East Berlin Area Joint Authority? En los resultados del estado, el PFOA promedió 18 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta septiembre de 2026, en uno de los puntos donde el agua entra a sus tuberías. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from the East Berlin Area Joint Authority: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through September 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la East Berlin Area Joint Authority: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7010003"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7010003"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "16433"
+      ],
+      "heading": {
+        "en": "Water advice for Saegertown Borough, in Crawford County",
+        "es": "Consejo sobre el agua para el municipio de Saegertown (Saegertown Borough), en el condado de Crawford"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Saegertown Borough? In the state's test results, PFOS averaged 168 parts per trillion (ppt) over the last three quarters tested, through August 2026, at one of the places where water enters its pipes. The state's limit is 18. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del municipio de Saegertown (Saegertown Borough)? En los resultados del estado, el PFOS promedió 168 partes por billón (ppt) en los últimos tres trimestres con pruebas, hasta agosto de 2026, en uno de los puntos donde el agua entra a sus tuberías. El límite del estado es 18. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Saegertown Borough: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through August 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene del municipio de Saegertown (Saegertown Borough): use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta agosto de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA6200043"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA6200043"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through August 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta agosto de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18049",
+        "18103"
+      ],
+      "heading": {
+        "en": "Water advice for Lehigh County Authority's Emmaus division, in Lehigh County",
+        "es": "Consejo sobre el agua para la división Emmaus de Lehigh County Authority, en el condado de Lehigh"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Lehigh County Authority's Emmaus division? In the state's test results, PFOS averaged 26.8 parts per trillion (ppt) over the last four quarters tested, through August 2026. The state's limit is 18. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la división Emmaus de Lehigh County Authority? En los resultados del estado, el PFOS promedió 26.8 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta agosto de 2026. El límite del estado es 18. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Lehigh County Authority's Emmaus division: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through August 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de la división Emmaus de Lehigh County Authority: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta agosto de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3390075"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3390075"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through August 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta agosto de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17566"
+      ],
+      "heading": {
+        "en": "Water advice for Quarryville Presbyterian Retirement Community, in Lancaster County",
+        "es": "Consejo sobre el agua para Quarryville Presbyterian Retirement Community, en el condado de Lancaster"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Quarryville Presbyterian Retirement Community? In the state's test results, PFOA averaged 74.9 parts per trillion (ppt) over the last four quarters tested, through July 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Quarryville Presbyterian Retirement Community? En los resultados del estado, el PFOA promedió 74.9 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Quarryville Presbyterian Retirement Community: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Quarryville Presbyterian Retirement Community: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7360167"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7360167"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18603"
+      ],
+      "heading": {
+        "en": "Water advice for Brookside Village Mobile Home Park, in Columbia County",
+        "es": "Consejo sobre el agua para Brookside Village Mobile Home Park, en el condado de Columbia"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Brookside Village Mobile Home Park? In the state's test results, PFOA averaged 311 and 154 parts per trillion (ppt) and PFOS averaged 1,715 and 754 over the last four quarters tested, through July 2026, at two of the places where water enters its pipes. The state's limits are 14 for PFOA and 18 for PFOS. Ground Truth worked out the averages. That is far over. Unless the park shows you new results under the limits, use bottled water to drink, cook and mix baby formula. Boiling doesn't help. Ask the state about the water here: 570-327-3636.",
+      "es": "¿Su agua viene de Brookside Village Mobile Home Park? En los resultados del estado, el PFOA promedió 311 y 154 partes por billón (ppt) y el PFOS promedió 1,715 y 754 en los últimos cuatro trimestres con pruebas, hasta julio de 2026, en dos de los puntos donde el agua entra a sus tuberías. Los límites del estado son 14 para el PFOA y 18 para el PFOS. Ground Truth calculó los promedios. Eso está muy por encima. Si el parque no le muestra resultados nuevos por debajo de los límites, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. Pregunte al estado por el agua de aquí: 570-327-3636.",
+      "action": {
+        "en": "If your water is from Brookside Village Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see new PFAS results under the state's limits. Its results through July 2026 were far over them. Don't boil it: that doesn't take PFAS out.",
+        "es": "Si su agua viene de Brookside Village Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver resultados nuevos de PFAS por debajo de los límites del estado. Los de hasta julio de 2026 estaban muy por encima. No la hierva: eso no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA4190019"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4190019"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19508",
+        "19606"
+      ],
+      "heading": {
+        "en": "Water advice for Lincolnwood Mobile Home Park, in Berks County",
+        "es": "Consejo sobre el agua para Lincolnwood Mobile Home Park, en el condado de Berks"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Lincolnwood Mobile Home Park? In the state's test results, PFOS averaged 19.1 parts per trillion (ppt) over the last four quarters tested, through July 2026, at one of the places where water enters its pipes. The state's limit is 18. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Lincolnwood Mobile Home Park? En los resultados del estado, el PFOS promedió 19.1 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026, en uno de los puntos donde el agua entra a sus tuberías. El límite del estado es 18. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Lincolnwood Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Lincolnwood Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3060061"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3060061"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19525"
+      ],
+      "heading": {
+        "en": "Water advice for Avante Apartments, in Montgomery County",
+        "es": "Consejo sobre el agua para Avante Apartments, en el condado de Montgomery"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Avante Apartments? In the state's test results, PFOS averaged 59 parts per trillion (ppt) over the last four quarters tested, through July 2026. The state's limit is 18. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Avante Apartments? En los resultados del estado, el PFOS promedió 59 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026. El límite del estado es 18. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Avante Apartments: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Avante Apartments: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA1460062"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1460062"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18337"
+      ],
+      "heading": {
+        "en": "Water advice for Milford Senior Care, in Pike County",
+        "es": "Consejo sobre el agua para Milford Senior Care, en el condado de Pike"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Milford Senior Care? In the state's test results, PFOA averaged 16.7 parts per trillion (ppt) over the last three quarters tested, through July 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Milford Senior Care? En los resultados del estado, el PFOA promedió 16.7 partes por billón (ppt) en los últimos tres trimestres con pruebas, hasta julio de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Milford Senior Care: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Milford Senior Care: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA2520052"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA2520052"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17754"
+      ],
+      "heading": {
+        "en": "Water advice for Loyalsock Mobile Home Park, in Lycoming County",
+        "es": "Consejo sobre el agua para Loyalsock Mobile Home Park, en el condado de Lycoming"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Loyalsock Mobile Home Park? In the state's test results, PFOS averaged 19.3 parts per trillion (ppt) over the last three quarters tested, through June 2026. The state's limit is 18. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Loyalsock Mobile Home Park? En los resultados del estado, el PFOS promedió 19.3 partes por billón (ppt) en los últimos tres trimestres con pruebas, hasta junio de 2026. El límite del estado es 18. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Loyalsock Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOS average is under the state's limit. The state's results show it over, through June 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Loyalsock Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOS está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta junio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA4410025"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4410025"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through June 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta junio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3060141"
+      ],
+      "advice": true,
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "In the state's test results, PFOA averaged 34.8 parts per trillion (ppt) over the last four quarters tested, through July 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "En los resultados del estado, el PFOA promedió 34.8 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19468",
+        "19475"
+      ],
+      "heading": {
+        "en": "Water advice for Riveredge Rentals, in Chester County",
+        "es": "Consejo sobre el agua para Riveredge Rentals, en el condado de Chester"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Riveredge Rentals? In the state's test results, PFOA averaged 14.5 parts per trillion (ppt) over the last four quarters tested, through July 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Riveredge Rentals? En los resultados del estado, el PFOA promedió 14.5 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Riveredge Rentals: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Riveredge Rentals: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA1150190"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1150190"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18062"
+      ],
+      "heading": {
+        "en": "Water advice for Valley View Estates, in Lehigh County",
+        "es": "Consejo sobre el agua para Valley View Estates, en el condado de Lehigh"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Valley View Estates? In the state's test results, PFOA averaged 19.1 parts per trillion (ppt) over the last four quarters tested, through July 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Valley View Estates? En los resultados del estado, el PFOA promedió 19.1 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta julio de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Valley View Estates: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Valley View Estates: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA3390005"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3390005"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19320"
+      ],
+      "heading": {
+        "en": "Water advice for Perry Phillips Mobile Homes, in Chester County",
+        "es": "Consejo sobre el agua para Perry Phillips Mobile Homes, en el condado de Chester"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Perry Phillips Mobile Homes? In the state's test results, PFOA averaged 26.5 parts per trillion (ppt) and PFOS averaged 41.6 over the last four quarters tested, through July 2026. The state's limits are 14 for PFOA and 18 for PFOS. Ground Truth worked out the averages. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Perry Phillips Mobile Homes? En los resultados del estado, el PFOA promedió 26.5 partes por billón (ppt) y el PFOS promedió 41.6 en los últimos cuatro trimestres con pruebas, hasta julio de 2026. Los límites del estado son 14 para el PFOA y 18 para el PFOS. Ground Truth calculó los promedios. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Perry Phillips Mobile Homes: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA and PFOS averages are under the state's limits. The state's results show them over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Perry Phillips Mobile Homes: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que los promedios de PFOA y PFOS están por debajo de los límites del estado. Los resultados del estado los muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA1150189"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1150189"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19365"
+      ],
+      "heading": {
+        "en": "Water advice for Highland Court, in Chester County",
+        "es": "Consejo sobre el agua para Highland Court, en el condado de Chester"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Highland Court? In the state's test results, PFOA averaged 29.8 parts per trillion (ppt) over the last four quarters tested, through August 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Highland Court? En los resultados del estado, el PFOA promedió 29.8 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta agosto de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Highland Court: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through August 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Highland Court: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta agosto de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA1150070"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1150070"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through August 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta agosto de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17569"
+      ],
+      "heading": {
+        "en": "Water advice for Homeroom Commons Apartments, in Lancaster County",
+        "es": "Consejo sobre el agua para Homeroom Commons Apartments, en el condado de Lancaster"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Homeroom Commons Apartments? In the state's test results, PFOA averaged 38.7 parts per trillion (ppt) over the last four quarters tested, through September 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Homeroom Commons Apartments? En los resultados del estado, el PFOA promedió 38.7 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta septiembre de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Homeroom Commons Apartments: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through September 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Homeroom Commons Apartments: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta septiembre de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7360081"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7360081"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through September 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta septiembre de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17038"
+      ],
+      "heading": {
+        "en": "Water advice for Ridgeview Mobile Home Park and Apartments, in Lebanon County",
+        "es": "Consejo sobre el agua para Ridgeview Mobile Home Park and Apartments, en el condado de Lebanon"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Ridgeview Mobile Home Park and Apartments? In the state's test results, PFOA averaged 24.5 parts per trillion (ppt) and PFOS averaged 46.8 over the last four quarters tested, through July 2026, at one of the places where water enters its pipes. The state's limits are 14 for PFOA and 18 for PFOS. Ground Truth worked out the averages. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Ridgeview Mobile Home Park and Apartments? En los resultados del estado, el PFOA promedió 24.5 partes por billón (ppt) y el PFOS promedió 46.8 en los últimos cuatro trimestres con pruebas, hasta julio de 2026, en uno de los puntos donde el agua entra a sus tuberías. Los límites del estado son 14 para el PFOA y 18 para el PFOS. Ground Truth calculó los promedios. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Ridgeview Mobile Home Park and Apartments: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA and PFOS averages are under the state's limits. The state's results show them over, through July 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Ridgeview Mobile Home Park and Apartments: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que los promedios de PFOA y PFOS están por debajo de los límites del estado. Los resultados del estado los muestran por encima, hasta julio de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7380034"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7380034"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through July 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta julio de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17309"
+      ],
+      "heading": {
+        "en": "Water advice for Collinsville Mobile Home Park, in York County",
+        "es": "Consejo sobre el agua para Collinsville Mobile Home Park, en el condado de York"
+      },
+      "basis": {
+        "en": "the state's test results",
+        "es": "los resultados de las pruebas del estado"
+      },
+      "en": "Is your water from Collinsville Mobile Home Park? In the state's test results, PFOA averaged 15.6 parts per trillion (ppt) over the last four quarters tested, through August 2026. The state's limit is 14. Ground Truth worked out the average. Ask the people who run it if treatment is in place. Until you know it's under the limit, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de Collinsville Mobile Home Park? En los resultados del estado, el PFOA promedió 15.6 partes por billón (ppt) en los últimos cuatro trimestres con pruebas, hasta agosto de 2026. El límite del estado es 14. Ground Truth calculó el promedio. Pregunte a quienes lo manejan si ya hay tratamiento. Hasta saber que está por debajo del límite, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+      "action": {
+        "en": "If your water is from Collinsville Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know its PFOA average is under the state's limit. The state's results show it over, through August 2026. Boiling doesn't take PFAS out.",
+        "es": "Si su agua viene de Collinsville Mobile Home Park: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber que el promedio de PFOA está por debajo del límite del estado. Los resultados del estado lo muestran por encima, hasta agosto de 2026. Hervir el agua no quita los PFAS.",
+        "priority": -1,
+        "systems": [
+          "PA7670067"
+        ]
+      },
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7670067"
+      ],
+      "en": "What to do about PFAS is in the box above. The state's results here run through August 2026. They don't show if a filter was added since then. Ask the people who run the system.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los resultados del estado aquí llegan hasta agosto de 2026. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+      "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+      "link": {
+        "en": "Open the state's PFAS results (a spreadsheet)",
+        "es": "Abrir los resultados de PFAS del estado (una hoja de cálculo)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17257"
+      ],
+      "heading": {
+        "en": "Water advice for Mount Rock Manor, in Cumberland County",
+        "es": "Consejo sobre el agua para Mount Rock Manor, en el condado de Cumberland"
+      },
+      "en": "Is your water from Mount Rock Manor? EPA's records show its water over the limit for nitrate from July through December 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de Mount Rock Manor? Los registros de la EPA muestran su agua por encima del límite de nitrato de julio a diciembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from Mount Rock Manor: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit from July through December 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de Mount Rock Manor: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite de julio a diciembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "PA7280053"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7280053"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "16664"
+      ],
+      "heading": {
+        "en": "Water advice for New Enterprise Water Association, in Bedford County",
+        "es": "Consejo sobre el agua para New Enterprise Water Association, en el condado de Bedford"
+      },
+      "en": "Is your water from New Enterprise Water Association? EPA's records show its water over the limit for nitrate in 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de New Enterprise Water Association? Los registros de la EPA muestran su agua por encima del límite de nitrato en 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from New Enterprise Water Association: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit in 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de New Enterprise Water Association: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite en 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "PA4050033"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4050033"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17080"
+      ],
+      "heading": {
+        "en": "Water advice for the Pillow Borough Authority, in Dauphin County",
+        "es": "Consejo sobre el agua para la Pillow Borough Authority, en el condado de Dauphin"
+      },
+      "en": "Is your water from the Pillow Borough Authority? EPA's records show its water over the limit for nitrate from October through December 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de la Pillow Borough Authority? Los registros de la EPA muestran su agua por encima del límite de nitrato de octubre a diciembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from the Pillow Borough Authority: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit from October through December 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de la Pillow Borough Authority: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite de octubre a diciembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "PA7220046"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7220046"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17366"
+      ],
+      "heading": {
+        "en": "Water advice for Zeigler Mobile Home Park, in York County",
+        "es": "Consejo sobre el agua para Zeigler Mobile Home Park, en el condado de York"
+      },
+      "en": "Is your water from Zeigler Mobile Home Park? EPA's records show its water over the limit for nitrate from January through March 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de Zeigler Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de nitrato de enero a marzo de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from Zeigler Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit from January through March 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de Zeigler Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite de enero a marzo de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "PA7670096"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7670096"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17368"
+      ],
+      "heading": {
+        "en": "Water advice for Craley Mobile Home Park, in York County",
+        "es": "Consejo sobre el agua para Craley Mobile Home Park, en el condado de York"
+      },
+      "en": "Is your water from Craley Mobile Home Park? EPA's records show its water over the limit for nitrate from July through September 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per million, use bottled water to drink, cook and mix baby formula. Boiling makes nitrate stronger. For a baby under 6 months, too much can be an emergency.",
+      "es": "¿Su agua viene de Craley Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de nitrato de julio a septiembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por millón, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el nitrato. Para un bebé de menos de 6 meses, demasiado nitrato puede ser una emergencia.",
+      "action": {
+        "en": "If your water is from Craley Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new nitrate test under 10. EPA's records show it over the limit from July through September 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes nitrate stronger.",
+        "es": "Si su agua viene de Craley Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de nitrato por debajo de 10. Los registros de la EPA la muestran por encima del límite de julio a septiembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el nitrato.",
+        "priority": -1,
+        "systems": [
+          "PA7670038"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7670038"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18414"
+      ],
+      "heading": {
+        "en": "Water advice for Maplewood Heights, in Wyoming County",
+        "es": "Consejo sobre el agua para Maplewood Heights, en el condado de Wyoming"
+      },
+      "en": "Is your water from Maplewood Heights? EPA's records show its water over the limit for arsenic in every quarter from July 2024 through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per billion, use bottled water to drink, cook and mix baby formula. Boiling makes arsenic stronger. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Maplewood Heights? Los registros de la EPA muestran su agua por encima del límite de arsénico en cada trimestre de julio de 2024 a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por mil millones, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el arsénico. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Maplewood Heights: use bottled water to drink, cook and mix baby formula until you see a new arsenic test under 10. EPA's records show it over the limit in every quarter from July 2024 through June 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes arsenic stronger.",
+        "es": "Si su agua viene de Maplewood Heights: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de arsénico por debajo de 10. Los registros de la EPA la muestran por encima del límite en cada trimestre de julio de 2024 a junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el arsénico.",
+        "priority": -1,
+        "systems": [
+          "PA2660034"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA2660034"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "19505"
+      ],
+      "heading": {
+        "en": "Water advice for Lazy K Campground, in Berks County",
+        "es": "Consejo sobre el agua para Lazy K Campground, en el condado de Berks"
+      },
+      "en": "Is your water from Lazy K Campground? EPA's records show its water over the limit for arsenic from April through September 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per billion, use bottled water to drink, cook and mix baby formula. Boiling makes arsenic stronger. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Lazy K Campground? Los registros de la EPA muestran su agua por encima del límite de arsénico de abril a septiembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por mil millones, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el arsénico. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Lazy K Campground: use bottled water to drink, cook and mix baby formula until you see a new arsenic test under 10. EPA's records show it over the limit from April through September 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes arsenic stronger.",
+        "es": "Si su agua viene de Lazy K Campground: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de arsénico por debajo de 10. Los registros de la EPA la muestran por encima del límite de abril a septiembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el arsénico.",
+        "priority": -1,
+        "systems": [
+          "PA3060105"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3060105"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "15533"
+      ],
+      "heading": {
+        "en": "Water advice for Brush Creek Country Estates, in Bedford County",
+        "es": "Consejo sobre el agua para Brush Creek Country Estates, en el condado de Bedford"
+      },
+      "en": "Is your water from Brush Creek Country Estates? EPA's records show its water over the limit for arsenic from January through September 2025. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 10 parts per billion, use bottled water to drink, cook and mix baby formula. Boiling makes arsenic stronger. The risk builds over years, so one glass isn't an emergency.",
+      "es": "¿Su agua viene de Brush Creek Country Estates? Los registros de la EPA muestran su agua por encima del límite de arsénico de enero a septiembre de 2025. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 10 partes por mil millones, use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua hace más fuerte el arsénico. El riesgo crece con los años, así que un vaso no es una emergencia.",
+      "action": {
+        "en": "If your water is from Brush Creek Country Estates: use bottled water to drink, cook and mix baby formula until you see a new arsenic test under 10. EPA's records show it over the limit from January through September 2025. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that makes arsenic stronger.",
+        "es": "Si su agua viene de Brush Creek Country Estates: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de arsénico por debajo de 10. Los registros de la EPA la muestran por encima del límite de enero a septiembre de 2025. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso hace más fuerte el arsénico.",
+        "priority": -1,
+        "systems": [
+          "PA4050008"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4050008"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "17555"
+      ],
+      "heading": {
+        "en": "Water advice for Mountaintop Mobilehome Park, in Lancaster County",
+        "es": "Consejo sobre el agua para Mountaintop Mobilehome Park, en el condado de Lancaster"
+      },
+      "en": "Is your water from Mountaintop Mobilehome Park? EPA's records show its water over the limit for gross alpha, a sign of natural radioactive metals like radium and uranium, from April through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 15 picocuries per liter, bottled water is the careful choice for drinking, cooking and baby formula. Boiling doesn't help. The risk builds over years.",
+      "es": "¿Su agua viene de Mountaintop Mobilehome Park? Los registros de la EPA muestran su agua por encima del límite de partículas alfa totales, una señal de metales radiactivos naturales como el radio y el uranio, de abril a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 15 picocurios por litro, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no ayuda. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Mountaintop Mobilehome Park: use bottled water to drink, cook and mix baby formula until you see a new gross alpha test under 15. EPA's records show it over the limit from April through June 2026. They don't show if the advice still stands, so ask the people who run it. Don't boil it: that doesn't help.",
+        "es": "Si su agua viene de Mountaintop Mobilehome Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de partículas alfa por debajo de 15. Los registros de la EPA la muestran por encima del límite de abril a junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan. No la hierva: eso no ayuda.",
+        "priority": -1,
+        "systems": [
+          "PA7360156"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7360156"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as archived. That closes the paperwork. It doesn't show that the water got better, or that the advice ended. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como archivadas. Eso cierra el trámite. No muestra que el agua mejoró ni que el consejo terminó. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "18042"
+      ],
+      "heading": {
+        "en": "Water advice for Green Acres Mobile Home Park, in Northampton County",
+        "es": "Consejo sobre el agua para Green Acres Mobile Home Park, en el condado de Northampton"
+      },
+      "en": "Is your water from Green Acres Mobile Home Park? EPA's records show its water over the limit for carbon tetrachloride, an old cleaning chemical, from January through June 2026. They don't show if the advice to customers still stands, so ask the people who run it for the newest test. Until you know it's under 5 parts per billion, bottled water is the careful choice for drinking, cooking and baby formula. The risk builds over years.",
+      "es": "¿Su agua viene de Green Acres Mobile Home Park? Los registros de la EPA muestran su agua por encima del límite de tetracloruro de carbono, un químico de limpieza viejo, de enero a junio de 2026. No muestran si el consejo a los clientes sigue vigente, así que pida la prueba más nueva a quienes lo manejan. Hasta saber que está por debajo de 5 partes por mil millones, el agua embotellada es lo más prudente para tomar, cocinar y preparar la fórmula del bebé. El riesgo crece con los años.",
+      "action": {
+        "en": "If your water is from Green Acres Mobile Home Park: use bottled water to drink, cook and mix baby formula until you see a new carbon tetrachloride test under 5. EPA's records show it over the limit from January through June 2026. They don't show if the advice still stands, so ask the people who run it.",
+        "es": "Si su agua viene de Green Acres Mobile Home Park: use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta ver una prueba nueva de tetracloruro de carbono por debajo de 5. Los registros de la EPA la muestran por encima del límite de enero a junio de 2026. No muestran si el consejo sigue vigente, así que pregunte a quienes lo manejan.",
+        "priority": -1,
+        "systems": [
+          "PA3480006"
+        ]
+      },
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA3480006"
+      ],
+      "en": "What to do is in the box above. EPA marks these violations as resolved. Its record doesn't show the newest test. Ask the people who run the system.",
+      "es": "Lea qué hacer en el recuadro de arriba. La EPA marca estas infracciones como resueltas. Su registro no muestra la prueba más nueva. Pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA1090079"
+      ],
+      "en": "EPA's records show E. coli here in September 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the authority.",
+      "es": "Los registros de la EPA muestran E. coli aquí en septiembre de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a la autoridad de agua.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA6610010"
+      ],
+      "en": "EPA's records show E. coli here in September 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the people who run the system.",
+      "es": "Los registros de la EPA muestran E. coli aquí en septiembre de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a quienes manejan el sistema.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA7280010"
+      ],
+      "en": "EPA's records show E. coli here in July 2025, and mark it as resolved. They don't show if people were told to boil their water, or when that ended. If you live here and aren't sure, ask the people who run the park.",
+      "es": "Los registros de la EPA muestran E. coli aquí en julio de 2025, y la marcan como resuelta. No muestran si se pidió a la gente hervir el agua, ni cuándo terminó eso. Si vive aquí y no está seguro, pregunte a quienes manejan el parque.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4110043"
+      ],
+      "en": "EPA's file lists a lead result here for 2000 that is too high to be real, so we left it out. That means this report shows no lead result for this system. Ask the authority for its newest one.",
+      "es": "El archivo de la EPA tiene aquí un resultado de plomo del año 2000 que es demasiado alto para ser real, así que lo dejamos fuera. Por eso este informe no muestra un resultado de plomo para este sistema. Pida el más nuevo a la autoridad de agua.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "PA4410165"
+      ],
+      "advice": true,
+      "basis": {
+        "en": "the lead result in the same file",
+        "es": "el resultado de plomo del mismo archivo"
+      },
+      "en": "The lead result here, from September 2025, is far higher than any earlier one in EPA's file, which ran from 4 to 20 parts per billion. It could be a typing mistake, but we can't tell. Until the borough explains it, use bottled water or a filter certified for lead (NSF/ANSI 53) to drink, cook and mix baby formula. Boiling doesn't take lead out.",
+      "es": "El resultado de plomo de aquí, de septiembre de 2025, es mucho más alto que todos los anteriores en el archivo de la EPA, que iban de 4 a 20 partes por mil millones. Podría ser un error al escribirlo, pero no lo sabemos. Hasta que el municipio lo explique, use agua embotellada o un filtro certificado para plomo (NSF/ANSI 53) para tomar, cocinar y preparar la fórmula del bebé. Hervir el agua no quita el plomo.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "en": "A lead result here can be old, and still be the newest one we have. For small systems, EPA's file holds almost only high results from before 2025. Lower ones seem to be missing. So an old high number doesn't tell you what came later. Ask your system for its newest lead result, and if a lead pipe runs to your home.",
+      "es": "Un resultado de plomo aquí puede ser viejo y aun así ser el más nuevo que tenemos. Para los sistemas pequeños, el archivo de la EPA tiene casi solo resultados altos de antes de 2025. Parece que faltan los más bajos. Así que un número alto y viejo no dice qué pasó después. Pida a su sistema el resultado de plomo más nuevo, y pregunte si un tubo de plomo llega a su casa.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/bureau-of-safe-drinking-water/public-drinking-water/public-notification/lead-in-drinking-water",
+      "link": {
+        "en": "See how to look up a system's tests",
+        "es": "Ver cómo buscar las pruebas de un sistema"
+      }
+    },
+    {
+      "section": "water",
+      "en": "Not happy with an answer from your water company? Many private water companies answer to the state's Public Utility Commission. Call the company first, then 1-800-692-7380. For a water system the commission doesn't cover, or a question about the water itself, call the state's drinking water office: 717-787-9633.",
+      "es": "¿No le sirvió la respuesta de su compañía de agua? Muchas compañías privadas responden a la Comisión de Servicios Públicos del estado. Llame primero a la compañía, y luego al 1-800-692-7380. Si la comisión no cubre su sistema, o si la pregunta es sobre el agua misma, llame a la oficina de agua potable del estado: 717-787-9633.",
+      "url": "https://www.puc.pa.gov/about-the-puc/contact-us/"
+    },
+    {
+      "section": "well",
+      "en": "No agency checks a home well in Pennsylvania, and the state has no statewide rules for how one is built. So testing is up to the owner. Penn State's lab tests by mail: $70 for germs and nitrate (WD04), $125 for a set with lead (WD03), $130 for metals with arsenic (WD07). The state also works with Penn State on free tests. Ask what is open now: 717-787-3350.",
+      "es": "Ninguna agencia revisa los pozos de casa en Pensilvania, y el estado no tiene reglas para todo su territorio sobre cómo construirlos. Así que la prueba le toca al dueño. El laboratorio de Penn State los analiza por correo: $70 por gérmenes y nitrato (WD04), $125 por un paquete con plomo (WD03), $130 por metales con arsénico (WD07). El estado también trabaja con Penn State en pruebas gratis. Pregunte qué hay ahora: 717-787-3350.",
+      "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing",
+      "link": {
+        "en": "See the lab's tests and prices",
+        "es": "Ver las pruebas y los precios del laboratorio"
+      }
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Columbia"
+      ],
+      "en": "Do you use a well near Ridge Road in North Centre Township? The state found PFAS (forever chemicals) in the groundwater there, and gives bottled water to homes it affects. Home treatment is being put in. If you haven't heard from the state, call its regional office: 570-327-3636.",
+      "es": "¿Usa un pozo cerca de Ridge Road, en North Centre Township? El estado encontró PFAS (químicos eternos) en el agua subterránea de ahí, y da agua embotellada a las casas afectadas. Se está poniendo tratamiento en las casas. Si el estado no se ha comunicado con usted, llame a su oficina regional: 570-327-3636.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/northcentral-regional-office/north-centre-township-hsca-investigation"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Centre"
+      ],
+      "en": "Do you have a well in Benner Township? The state is looking into PFAS (forever chemicals) in the groundwater there, and home wells are being tested. In May 2026 one more home was over the state's limit. To ask about your well, call the state's regional office: 570-327-3636.",
+      "es": "¿Tiene un pozo en Benner Township? El estado investiga PFAS (químicos eternos) en el agua subterránea de ahí, y se están analizando los pozos de las casas. En mayo de 2026 otra casa pasó el límite del estado. Para preguntar por su pozo, llame a la oficina regional del estado: 570-327-3636.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/northcentral-regional-office"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "York"
+      ],
+      "en": "Do you have a well in Newberry or Fairview Township, or near Clearview Elementary in Chanceford Township? The state is looking into PFAS (forever chemicals) in the groundwater at both places. Its pages don't name a source. Ask if your well should be tested: 717-705-4700.",
+      "es": "¿Tiene un pozo en Newberry o Fairview Township, o cerca de la escuela Clearview Elementary en Chanceford Township? El estado investiga PFAS (químicos eternos) en el agua subterránea de los dos lugares. Sus páginas no señalan un origen. Pregunte si conviene analizar su pozo: 717-705-4700.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/southcentral-regional-office/newberry-township-pfc-site"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Crawford"
+      ],
+      "en": "Do you have a well near Saegertown? The state found PFAS (forever chemicals) under a former industrial park on Erie Street, where two of the borough's wells are. Its page says the borough is getting permits for a new treatment plant. Ask if your well should be tested: 814-332-6945.",
+      "es": "¿Tiene un pozo cerca de Saegertown? El estado encontró PFAS (químicos eternos) bajo un antiguo parque industrial en Erie Street, donde están dos pozos del municipio. Su página dice que el municipio tramita los permisos de una planta de tratamiento nueva. Pregunte si conviene analizar su pozo: 814-332-6945.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/northwest-regional-office/saegertown-pfas-site"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Bucks",
+        "Montgomery"
+      ],
+      "en": "Do you have a well in Horsham, Warrington or Warminster? People there drank water with PFAS (forever chemicals), and a national health study included them. If your well was never tested for PFAS, ask the state where to start: 484-250-5900. Until you know, a filter certified to reduce PFAS (NSF/ANSI 53 or 58) is a careful step.",
+      "es": "¿Tiene un pozo en Horsham, Warrington o Warminster? Ahí la gente tomó agua con PFAS (químicos eternos), y un estudio nacional de salud la incluyó. Si su pozo nunca se analizó para PFAS, pregunte al estado por dónde empezar: 484-250-5900. Hasta saberlo, un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58) es una medida prudente.",
+      "url": "https://www.pa.gov/agencies/health/programs/environmental-health/pfas.html"
+    },
+    {
+      "section": "well",
+      "counties": [
+        "Susquehanna"
+      ],
+      "en": "Around Carter Road in Dimock, the state decided in 2010 that gas drilling had affected 18 water supplies for 19 homes. In 2019 it said six of them were back to normal or met the terms. If your water fizzes, or a match can light it, keep flames away, go outside and call the state at any hour: 1-800-541-2050.",
+      "es": "Cerca de Carter Road, en Dimock, el estado decidió en 2010 que la perforación de gas había afectado 18 fuentes de agua de 19 casas. En 2019 dijo que seis ya estaban normales o cumplían lo acordado. Si su agua burbujea, o si un fósforo la puede encender, aleje las llamas, salga y llame al estado a cualquier hora: 1-800-541-2050.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/northcentral-regional-office/dimock-gas-migration-investigation"
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "17815",
+        "18603"
+      ],
+      "en": "Do you fish in Briar Creek? The state says not to eat any fish from Briar Creek, West Branch Briar Creek, or East Branch Briar Creek below the reservoir. Its tests found too much PFOS, a forever chemical, in the fish. The advice is from February 27, 2026, and was still on the state's list on December 29, 2026. It doesn't cover Briar Creek Reservoir, or the East Branch above it. Fishing is still allowed.",
+      "es": "¿Pesca en Briar Creek? El estado dice que no se coma ningún pescado de Briar Creek, de West Branch Briar Creek ni de East Branch Briar Creek más abajo del embalse. Sus pruebas encontraron demasiado PFOS, un químico eterno, en los peces. El consejo es del 27 de febrero de 2026, y seguía en la lista del estado el 29 de diciembre de 2026. No incluye el embalse Briar Creek Reservoir ni la parte de East Branch que está más arriba. Pescar sigue permitido.",
+      "url": "https://www.pa.gov/agencies/dep/newsroom/2026-02-27-pennsylvanians-advised-to-not-eat-fish-from-portions-of-briar-creek-and-middle-spring-creek",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Briar Creek",
+              "es": "de Briar Creek"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "17240",
+        "17257"
+      ],
+      "en": "Do you fish in Middle Spring Creek? The state says not to eat any fish from it, or from any stream that flows into it. Its tests found too much PFOS, a forever chemical, in the fish. The advice is from February 27, 2026, and was still on the state's list on December 29, 2026. Fishing is still allowed.",
+      "es": "¿Pesca en Middle Spring Creek? El estado dice que no se coma ningún pescado de ese arroyo ni de los que desembocan en él. Sus pruebas encontraron demasiado PFOS, un químico eterno, en los peces. El consejo es del 27 de febrero de 2026, y seguía en la lista del estado el 29 de diciembre de 2026. Pescar sigue permitido.",
+      "url": "https://www.pa.gov/agencies/dep/newsroom/2026-02-27-pennsylvanians-advised-to-not-eat-fish-from-portions-of-briar-creek-and-middle-spring-creek",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Middle Spring Creek",
+              "es": "de Middle Spring Creek"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "18901",
+        "18902",
+        "18912",
+        "18914",
+        "18915",
+        "18923",
+        "18925",
+        "18927",
+        "18929",
+        "18932",
+        "18936",
+        "18938",
+        "18940",
+        "18944",
+        "18946",
+        "18947",
+        "18954",
+        "18966",
+        "18974",
+        "18976",
+        "18980",
+        "19002",
+        "19007",
+        "19020",
+        "19021",
+        "19044",
+        "19047",
+        "19053",
+        "19056",
+        "19067",
+        "19440",
+        "19446",
+        "19454"
+      ],
+      "en": "Do you fish in Neshaminy Creek? The state says not to eat any fish from it, or from any stream that flows into it. Its tests found too much PFOS, a forever chemical, in the fish. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Neshaminy Creek? El estado dice que no se coma ningún pescado de ese arroyo ni de los que desembocan en él. Sus pruebas encontraron demasiado PFOS, un químico eterno, en los peces. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/southeast-regional-office/neshaminy-creek-fish-advisory",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Neshaminy Creek",
+              "es": "de Neshaminy Creek"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "18936",
+        "19001",
+        "19002",
+        "19025",
+        "19031",
+        "19034",
+        "19038",
+        "19075",
+        "19090",
+        "19118",
+        "19119",
+        "19128",
+        "19129",
+        "19144",
+        "19422",
+        "19436",
+        "19437",
+        "19444",
+        "19446",
+        "19454",
+        "19477"
+      ],
+      "en": "Do you fish in Wissahickon Creek? The state says not to eat any fish from it, or from any stream that flows into it. Its tests found too much PFOS, a forever chemical, in the fish. The advice is from October 7, 2026, and was still on the state's page on December 29, 2026.",
+      "es": "¿Pesca en Wissahickon Creek? El estado dice que no se coma ningún pescado de ese arroyo ni de los que desembocan en él. Sus pruebas encontraron demasiado PFOS, un químico eterno, en los peces. El consejo es del 7 de octubre de 2026, y seguía en la página del estado el 29 de diciembre de 2026.",
+      "url": "https://www.pa.gov/agencies/fishandboat/newsroom/do-not-eat-fish-consumption-advisory-wissahickon-creek-pfas-oct2026",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Wissahickon Creek",
+              "es": "de Wissahickon Creek"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "19003",
+        "19018",
+        "19023",
+        "19026",
+        "19029",
+        "19032",
+        "19033",
+        "19036",
+        "19041",
+        "19050",
+        "19064",
+        "19070",
+        "19074",
+        "19076",
+        "19078",
+        "19079",
+        "19082",
+        "19083",
+        "19096",
+        "19139",
+        "19142",
+        "19143",
+        "19151",
+        "19153"
+      ],
+      "en": "Do you fish in Darby Creek or Cobbs Creek? The state says not to eat any fish from Cobbs Creek, from Darby Creek downstream of Route 13, or from the streams that flow into them there. The reason is PCBs, pesticides and metals. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Darby Creek o Cobbs Creek? El estado dice que no se coma ningún pescado de Cobbs Creek, ni de Darby Creek más abajo de la Ruta 13, ni de los arroyos que desembocan ahí en ellos. La razón son los PCB, los pesticidas y los metales. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "Cobbs Creek",
+              "es": "de Cobbs Creek"
+            }
+          },
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "lower Darby Creek",
+              "es": "de la parte baja de Darby Creek"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "19007",
+        "19013",
+        "19020",
+        "19021",
+        "19022",
+        "19029",
+        "19061",
+        "19067",
+        "19078",
+        "19103",
+        "19104",
+        "19106",
+        "19112",
+        "19113",
+        "19114",
+        "19123",
+        "19124",
+        "19125",
+        "19130",
+        "19134",
+        "19135",
+        "19136",
+        "19137",
+        "19143",
+        "19145",
+        "19146",
+        "19147",
+        "19148",
+        "19153"
+      ],
+      "en": "Do you fish in the tidal Delaware River? The state says not to eat American eel from the river below the Trenton-Morrisville bridge, from the tidal part of the streams that flow into it, or from the Schuylkill below Fairmount Dam. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en la parte del río Delaware que tiene mareas? El estado dice que no se coma anguila americana del río más abajo del puente entre Trenton y Morrisville, ni de la parte con mareas de los arroyos que desembocan en él, ni del Schuylkill más abajo de la represa Fairmount. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "American eel",
+              "es": "anguila americana"
+            },
+            "from": {
+              "en": "the tidal Delaware River",
+              "es": "de la parte con mareas del río Delaware"
+            },
+            "zips": [
+              "19007",
+              "19013",
+              "19020",
+              "19021",
+              "19022",
+              "19029",
+              "19061",
+              "19067",
+              "19078",
+              "19104",
+              "19106",
+              "19113",
+              "19114",
+              "19123",
+              "19124",
+              "19125",
+              "19130",
+              "19134",
+              "19135",
+              "19136",
+              "19137",
+              "19147",
+              "19148"
+            ]
+          },
+          {
+            "what": {
+              "en": "American eel",
+              "es": "anguila americana"
+            },
+            "from": {
+              "en": "the tidal Delaware River or lower Schuylkill River",
+              "es": "de la parte con mareas del río Delaware ni de la parte baja del río Schuylkill"
+            },
+            "zips": [
+              "19103",
+              "19112",
+              "19143",
+              "19145",
+              "19146",
+              "19153"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "19004",
+        "19035",
+        "19072",
+        "19104",
+        "19121",
+        "19127",
+        "19128",
+        "19129",
+        "19130",
+        "19131",
+        "19132",
+        "19401",
+        "19403",
+        "19405",
+        "19406",
+        "19428",
+        "19453",
+        "19457",
+        "19460",
+        "19462",
+        "19464",
+        "19465",
+        "19468",
+        "19475",
+        "19508",
+        "19518",
+        "19533",
+        "19601",
+        "19602",
+        "19605",
+        "19606",
+        "19607",
+        "19610",
+        "19611"
+      ],
+      "en": "Do you fish in the Schuylkill River? The state says not to eat American eel from it between Maiden Creek, near Reading, and Fairmount Dam in Philadelphia. It says not to eat carp either, from Black Rock Dam, above Phoenixville, down to Fairmount Dam. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el río Schuylkill? El estado dice que no se coma anguila americana del río entre Maiden Creek, cerca de Reading, y la represa Fairmount, en Filadelfia. Tampoco carpa, desde la represa Black Rock, más arriba de Phoenixville, hasta la represa Fairmount. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "American eel",
+              "es": "anguila americana"
+            },
+            "from": {
+              "en": "the Schuylkill River",
+              "es": "del río Schuylkill"
+            }
+          },
+          {
+            "what": {
+              "en": "carp",
+              "es": "carpa"
+            },
+            "from": {
+              "en": "the Schuylkill River",
+              "es": "del río Schuylkill"
+            },
+            "zips": [
+              "19004",
+              "19035",
+              "19072",
+              "19104",
+              "19121",
+              "19127",
+              "19128",
+              "19129",
+              "19130",
+              "19131",
+              "19132",
+              "19401",
+              "19403",
+              "19405",
+              "19406",
+              "19428",
+              "19453",
+              "19460",
+              "19462"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "16101",
+        "16102",
+        "16105",
+        "16116",
+        "16121",
+        "16142",
+        "16143",
+        "16146",
+        "16148",
+        "16150",
+        "16159"
+      ],
+      "en": "Do you fish in the Shenango River? The state says not to eat any fish from it downstream of the Shenango Reservoir dam. The reason is PCBs, oily chemicals that last for decades. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el río Shenango? El estado dice que no se coma ningún pescado del río más abajo de la represa del embalse Shenango. La razón son los PCB, químicos aceitosos que duran décadas. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the Shenango River below its reservoir",
+              "es": "del río Shenango más abajo de su embalse"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "16101",
+        "16102",
+        "16116",
+        "16157"
+      ],
+      "en": "Do you fish in the Mahoning River? The state says not to eat channel catfish from it. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el río Mahoning? El estado dice que no se coma bagre de canal de ese río. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "channel catfish",
+              "es": "bagre de canal"
+            },
+            "from": {
+              "en": "the Mahoning River",
+              "es": "del río Mahoning"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "15009",
+        "15010",
+        "15066",
+        "15074",
+        "16102",
+        "16117",
+        "16136",
+        "16157",
+        "16160"
+      ],
+      "en": "Do you fish in the Beaver River? The state says not to eat carp from it. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el río Beaver? El estado dice que no se coma carpa de ese río. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "carp",
+              "es": "carpa"
+            },
+            "from": {
+              "en": "the Beaver River",
+              "es": "del río Beaver"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "15317"
+      ],
+      "en": "Do you fish in Little Chartiers Creek? The state says not to eat carp from it downstream of the Canonsburg Lake dam. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en Little Chartiers Creek? El estado dice que no se coma carpa de ese arroyo más abajo de la represa de Canonsburg Lake. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "carp",
+              "es": "carpa"
+            },
+            "from": {
+              "en": "Little Chartiers Creek below Canonsburg Lake",
+              "es": "de Little Chartiers Creek más abajo de Canonsburg Lake"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "16411",
+        "16415",
+        "16423",
+        "16428",
+        "16430",
+        "16505",
+        "16507",
+        "16511"
+      ],
+      "en": "Do you fish in Lake Erie? The state says not to eat carp over 20 inches, or lake trout over 30 inches, from the open lake. The reason is PCBs, oily chemicals that last for decades. The list also has limits for other fish there. This is on the state's 2026 list, which we read on December 29, 2026.",
+      "es": "¿Pesca en el lago Erie? El estado dice que no se coma carpa de más de 20 pulgadas, ni trucha de lago de más de 30 pulgadas, del lago abierto. La razón son los PCB, químicos aceitosos que duran décadas. La lista también pone límites para otros peces de ahí. Está en la lista del estado de 2026, que leímos el 29 de diciembre de 2026.",
+      "url": "https://files.dep.state.pa.us/Water/Drinking%20Water%20and%20Facility%20Regulation/WaterQualityPortalFiles/FishConsumption/FishAdvisory/FCA_SummaryBookExcerpt_2026_Updated.pdf",
+      "link": {
+        "en": "Open the state's 2026 list (PDF)",
+        "es": "Abrir la lista del estado de 2026 (PDF)"
+      },
+      "fish": {
+        "as_of": "2026-12-29",
+        "none": [
+          {
+            "what": {
+              "en": "carp over 20 inches or lake trout over 30 inches",
+              "es": "carpa de más de 20 pulgadas ni trucha de lago de más de 30 pulgadas"
+            },
+            "from": {
+              "en": "the open waters of Lake Erie",
+              "es": "de las aguas abiertas del lago Erie"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Columbia"
+      ],
+      "en": "The coal fire under Centralia is still burning, on the state's list from December 2026. Stay off the ground above it: it can sink, and the gas can hurt you.",
+      "es": "El incendio de carbón bajo Centralia sigue ardiendo, según la lista del estado de diciembre de 2026. No camine sobre ese terreno: puede hundirse, y el gas puede hacerle daño.",
+      "url": "https://files.dep.state.pa.us/mining/Abandoned%20Mine%20Reclamation/AbandonedMinePortalFiles/Centralia/PAFireLocationTable.pdf"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Luzerne"
+      ],
+      "en": "Old coal fires still burn underground near Laurel Run, on the state's list from December 2026. If you see smoke or steam rise from the ground, stay back and call the state's old mine office in Wilkes-Barre: 570-826-2371, weekdays 8 to 4. Any other time: 1-800-541-2050.",
+      "es": "Incendios viejos de carbón siguen ardiendo bajo tierra cerca de Laurel Run, según la lista del estado de diciembre de 2026. Si ve salir humo o vapor del suelo, aléjese y llame a la oficina de minas viejas del estado en Wilkes-Barre: 570-826-2371, de lunes a viernes de 8 a 4. A cualquier otra hora: 1-800-541-2050.",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/report-an-aml-emergency"
+    },
+    {
+      "section": "nearby",
+      "counties": [
+        "Luzerne"
+      ],
+      "en": "Amazon is building a very large data center in Salem Township, beside a nuclear plant. More are planned there. Your township votes on land use, and state law lets residents speak before a vote. A special meeting needs only 24 hours' notice, so check the township's page often.",
+      "es": "Amazon construye un centro de datos muy grande en Salem Township, junto a una planta nuclear. Hay más en planes ahí. El municipio vota sobre el uso del suelo, y la ley del estado permite que los residentes hablen antes de un voto. Una reunión especial solo necesita 24 horas de aviso, así que revise seguido la página del municipio.",
+      "url": "https://www.openrecords.pa.gov/SunshineAct.cfm"
+    },
+    {
+      "section": "home",
+      "en": "Behind on heat? The state's energy help, LIHEAP (1-866-857-7095), takes applications until April 23, 2027, and has crisis grants. From December 1 through March 31, a regulated electric or gas company needs the state's OK to shut you off if your income is at or under 250% of the poverty line. Got a notice? Call the company, then 1-800-692-7380.",
+      "es": "¿Está atrasado con la calefacción? La ayuda de energía del estado, LIHEAP (1-866-857-7095), recibe solicitudes hasta el 23 de abril de 2027, y tiene ayudas de emergencia. Del 1 de diciembre al 31 de marzo, una compañía regulada de luz o gas necesita permiso del estado para cortarle el servicio si sus ingresos no pasan del 250% de la línea de pobreza. ¿Recibió un aviso? Llame a la compañía, y luego al 1-800-692-7380.",
+      "url": "https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap",
+      "link": {
+        "en": "Apply for LIHEAP",
+        "es": "Solicitar LIHEAP"
+      }
+    },
+    {
+      "section": "home",
+      "counties": [
+        "Lehigh"
+      ],
+      "en": "Homes around Center Valley and Coopersburg have had very high radon. The state measured 3,715 picocuries per liter in one, the highest it had seen, and more than 1,000 in several others. EPA says to fix a home at 4. If yours was never tested, test it now: 800-237-2366.",
+      "es": "En casas de los alrededores de Center Valley y Coopersburg se ha encontrado muchísimo radón. El estado midió 3,715 picocurios por litro en una, lo más alto que había visto, y más de 1,000 en varias otras. La EPA dice que hay que arreglar una casa desde 4. Si la suya nunca se ha probado, hágale la prueba ya: 800-237-2366.",
+      "url": "https://www.pa.gov/agencies/dep/dep-regions/northeast-regional-office/area-radon-response"
+    },
+    {
+      "section": "climate",
+      "counties": [
+        "Bucks",
+        "Montgomery",
+        "Philadelphia",
+        "Delaware",
+        "Chester",
+        "Northampton",
+        "Lehigh"
+      ],
+      "en": "On July 15, 2023, a flash flood in Upper Makefield, Bucks County, killed seven people. Water from a small creek rushed over a road and trapped cars. If a flash flood warning comes, stay off roads by creeks. Never drive into moving water: turn around.",
+      "es": "El 15 de julio de 2023, una inundación repentina en Upper Makefield, condado de Bucks, mató a siete personas. El agua de un arroyo pequeño cubrió una carretera y atrapó carros. Si hay aviso de inundación repentina, no use carreteras junto a arroyos. Nunca maneje hacia agua que corre: dé la vuelta.",
+      "url": "https://whyy.org/articles/bucks-county-pennsylvania-deadly-flash-flooding-one-year-anniversary/"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Allegheny"
+      ],
+      "en": "In Allegheny County the county checks the air, not the state. To report a rotten egg smell, smoke or dust, call 412-350-4636. In the Mon Valley, still, cold mornings can trap pollution near the ground. On a day like that, children and anyone with asthma should take it easy outside.",
+      "es": "En el condado de Allegheny, el condado vigila el aire, no el estado. Para reportar olor a huevo podrido, humo o polvo, llame al 412-350-4636. En el valle del Mon, las mañanas frías y sin viento pueden atrapar la contaminación cerca del suelo. En un día así, los niños y las personas con asma deben evitar el esfuerzo afuera.",
+      "url": "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality"
+    },
+    {
+      "section": "moving",
+      "en": "The state's seller form must cover water and sewer, basements, drainage and soil, and hazardous substances the seller knows about. It's only what the seller knows. Ask in writing about past floods, old mines, sinkholes, radon tests and old oil or gas wells too, and keep the answer.",
+      "es": "El formulario del vendedor en este estado debe cubrir el agua y el drenaje, los sótanos, el suelo y las sustancias peligrosas que el vendedor conozca. Solo dice lo que el vendedor sabe. Pregunte también por escrito sobre inundaciones pasadas, minas viejas, sumideros, pruebas de radón y pozos viejos de petróleo o gas, y guarde la respuesta.",
+      "url": "https://pa.gov/content/dam/copapwp-pagov/en/dos/department-and-offices/bpoa/real-estate/Seller%20Disclosure%20Law.pdf"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "where_it_comes_from": "In New Jersey wells, arsenic comes mostly from natural rock. The state says more than 80,000 home wells have been tested. It is highest in the Piedmont, the rolling land across the middle of the north, where about 17 of every 100 wells are over the state's limit of 5 ppb. It is about 2 in 100 in the Valley and Ridge, 1 in 100 in the Highlands, and less than that on the Coastal Plain in the south. In EPA's file, no community water system here has had an arsenic violation since December 2021 (Ground Truth checked on December 29, 2026).",
+  "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. In New Jersey, a well must be tested when a home is sold, but if you just live there, testing is up to you. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Over 5 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it. Over 500 ppb, don't bathe or clean with it either, and call the state's well staff: 609-292-2957.",
+      "cost": "cost of bottled water",
+      "source": "https://dep.nj.gov/privatewells/arsenic/"
+    },
+    {
+      "step": "Test your well for arsenic by name. The state says every home well should be tested at least once. If yours is over 2.5 ppb, it says to test every year. Under that, test at least every five years. Use a certified lab and ask the price first.",
+      "cost": "varies by lab",
+      "source": "https://dep.nj.gov/privatewells/arsenic/"
+    },
+    {
+      "step": "Do you rent a home with a well? The state says a landlord must test it every five years and give you a copy. Ask for the newest one in writing. If there is none, get your own test and keep a copy.",
+      "cost": "free to ask",
+      "source": "https://dep.nj.gov/privatewells/pwta/"
+    },
+    {
+      "step": "Over 5, the state recommends treating the water for the whole house, with a system made for arsenic. A reverse osmosis unit at one tap takes out only one form of arsenic ('pentavalent'). Softeners and simple carbon filters don't remove it. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://dep.nj.gov/privatewells/treatment/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State private well staff (609-292-2957)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://dep.nj.gov/watersupply/contact-us/"
+    },
+    {
+      "name": "Your local health department",
+      "why": "It handles wells and septic systems in your town. The state's page has a map to find yours.",
+      "url": "https://www.nj.gov/health/lh/community/"
+    },
+    {
+      "name": "State drinking water office (609-292-5550)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://dep.nj.gov/watersupply/contact-us/"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up a filter that is certified for arsenic.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in the well next door. The state's numbers are for big regions and for towns, not for your street. Most of the tested wells were tested because a home was sold. The levels over 50 in step 2 come from Washington State's health department, not New Jersey's. Only a test of your own well tells you.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. State arsenic and treatment pages read in Chrome. Bathing and over-50 lines come from the base card.",
+  "limits": [
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "New Jersey legal limit (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "Half the federal limit. The state uses it as the yardstick for home wells too.",
+      "source": "https://dep.nj.gov/privatewells/arsenic/"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ]
+}

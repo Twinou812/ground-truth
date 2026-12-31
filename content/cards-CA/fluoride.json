@@ -1,0 +1,109 @@
+{
+  "where_it_comes_from": "High fluoride in wells is almost always natural, from minerals in the rock. In California it is mostly a desert problem. In the Coachella Valley, the U.S. Geological Survey (USGS) tested 37 home wells in 2020. It estimates that 24 percent of the groundwater homes use there is over the state limit of 2 mg/L. It also found high fluoride in parts of the Mojave River area in San Bernardino County in 2018. In desert areas in general, as much as 10 percent of the groundwater used by public systems can be high. Most city water has far less. Some cities add a small amount for teeth: the state says almost 60 percent of Californians on community water had added fluoride in 2022.",
+  "limits": [
+    {
+      "label": "California legal limit (public water)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Half of EPA's limit. A water system in California must stay at or under 2. When one goes over, it does show in the violations this app uses.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Fluoridation.html"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL, enforceable for public water systems, set to protect against bone disease.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "California health goal",
+      "value": "1",
+      "unit": "mg/L",
+      "note": "Not a legal limit. The state's scientists set it in 1997, before the newer studies on children's learning.",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+    },
+    {
+      "label": "EPA secondary level",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secondary (guideline), set to protect against tooth discoloration. Not enforceable, but community water systems between 2 and 4 mg/L must notify customers. EPA advises other water for children 8 and under above this level.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "World Health Organization guideline",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Guideline value; the level the 2024 NTP review used as its reference point.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use the public levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is your water over 2 mg/L? Give children 8 and under other drinking water. Bottled water labeled 'purified,' 'distilled,' 'de-ionized' or 'demineralized' has little or no fluoride, unless the label says it was added. For a baby, use ready-to-feed formula, or mix powder with that water. At 4 mg/L or more, adults should also use other water, or a filter that removes fluoride.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "On city water, ask your water company for its fluoride level, natural and added, or look in its yearly water report. The state's newest public table of cities that add fluoride is from 2016, so don't count on it.",
+      "cost": "free",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Fluoridation.html"
+    },
+    {
+      "step": "On a well, ask for a fluoride test by name, above all if you have a child 8 or under. The usual yearly tests for germs and nitrate don't show it. The state lists the price at about $50 to $70. In Santa Clara County, many well owners can get a free test that includes fluoride: 408-630-2300.",
+      "cost": "free to $70",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "Tell your child's dentist your water's fluoride level, high or low, so they can advise on toothpaste and other fluoride products.",
+      "cost": "free",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    },
+    {
+      "step": "Don't count on boiling. It doesn't take fluoride out of water.",
+      "cost": "free",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "To treat well water at one tap, a reverse osmosis system certified for fluoride reduction is the type NSF lists for fluoride. Test again after it is installed.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water company",
+      "why": "Ask for its fluoride level and if it adds any. The number is on your bill. The link looks up your system and the state office that watches it.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "Map of state-accredited labs",
+      "why": "Find a lab near you. Ask for fluoride by name, ask the price, and ask if it tests water from home wells.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    },
+    {
+      "name": "Santa Clara Valley Water District, Groundwater Hotline (408-630-2300)",
+      "why": "Free test for home wells inside its groundwater zones. It covers fluoride, nitrate, bacteria, sulfate and more.",
+      "url": "https://www.valleywater.org/your-water/groundwater/free-testing-domestic-well-owners"
+    },
+    {
+      "name": "California Department of Public Health, oral health (916-558-1784)",
+      "why": "General questions about fluoride and teeth. This office supports adding fluoride to water.",
+      "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/CDCB/Pages/OralHealthProgram/Fluoridation.aspx"
+    },
+    {
+      "name": "State Water Board, SAFER program (916-445-5615)",
+      "why": "No safe water at home today? Ask for help here. It may not answer at night or on weekends. Also ask about free well tests where you live, and what renters can ask for. Tribal homes can call too.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    }
+  ],
+  "honest_limits": "This card is about fluoride that is naturally high in well water. Whether cities should add fluoride to water is a separate policy debate, and this card doesn't take a side. The USGS numbers are estimates for a whole area from a small number of wells, so they don't tell you about your well. We found no count of home wells over 2 mg/L for the whole state. In 2025, the state says, nine public water systems went over the California limit. We found no newer state list than 2016 of which cities add fluoride. Fluoride also comes from toothpaste, food and drinks, so water is only part of the picture. Tooth damage has many causes, like sugar, poor access to dental care and dry mouth, so stained or decayed teeth don't by themselves mean the water is to blame.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "California card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) SAFER line 916-445-5615 and SAFER@waterboards.ca.gov: State Water Board rental well page (updated June 30, 2026) and its list of help for home wells (updated March 25, 2026). (b) Test advice and prices: State Water Board well owner guide, June 2025 (https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf): once a year for total coliform, nitrate and electrical conductivity; coliform $30 to $70, nitrate $25 to $60, arsenic $50 to $70, fluoride $50 to $70; 'please contact your local environmental health agency'. (c) Self-Help Enterprises 559-802-1285 (tests), 559-802-1284 (bottled water, needs a test from the last year), 559-802-1685 (dry wells): Community Water Center page and the state list. The nine counties are on the state list. (d) Labs: https://www.waterboards.ca.gov/drinking_water/certlic/labs/ links the ELAP map. || FLUORIDE. LIMITS: state fluoride page (updated October 27, 2026): 2 mg/L; state table (September 2025): 2,000 ug/L (April 1998), goal 1,000 ug/L (1997), EPA 4,000 ug/L. 'Before the newer studies' is our reading of the dates (2024 and 2025 reviews are in the base card). DOES SHOW IN EPA'S DATA: 29 rows since July 2021 (SOURCES-EXTRA-WATER.md section 2). STATE 2025 REPORT: 'Twenty-nine (29) state MCL violations for fluoride were incurred by nine (9) public water systems in 2025' (https://water.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2026/acr-2025_final.pdf). COACHELLA: https://pubs.usgs.gov/publication/ofr20221122/full : 24% over the California limit; same areas as arsenic (Desert Hot Springs, Mission Creek, less in the Indio subbasin). MOJAVE: https://www.usgs.gov/publications/status-and-understanding-groundwater-quality-mojave-basin-domestic-supply-aquifer : fluoride high only in the regional part, not the river floodplain. DESERT 10 PERCENT: https://webapps.usgs.gov/gama/findings/effects-of-imported-recharge-on-fluoride-trends-in-groundwater-used-for-public-supply-in-california : 'can naturally occur in as much as 10% of the groundwater resource in desert basins used for public supply'. ADDED FLUORIDE: CDPH page, April 17, 2025: 'Almost 60%' on community water systems, 2022. The word 'added' is ours: the page says fluoridated. TABLES: the newest list on the state page is 2016; CDC's My Water's Fluoride may be newer, not opened. The state page's 0.7 to 1.2 mg/L target range is left out: it is about dosing, not wells. 'Most city water has far less' is general, not from a page. PRICE: state guide, $50 to $70, over 2.0 mg/L as its trigger. SANTA CLARA: Valley Water page (stored copy December 25, 2026): zones W-2, W-5, W-7 or W-8 only; fluoride on the list; owner must sign a right of entry form; Spanish line is a staff member's, so not printed. The official name 'Santa Clara Valley Water District' is general knowledge; the page says 'Valley Water'. 2 AND 4 MG/L, FORMULA, BOTTLED WATER: CDC questions page (base card; the 4 mg/L line for adults was checked by the Oregon second reader). BOILING: Quebec government page, same reader. PHONES NOBODY HAS CALLED: 408-630-2300, 916-558-1784, 916-445-5615. SECOND READER'S LOG (what changed after these notes were written): ../CHECK-CA-CARDS-1.md."
+}

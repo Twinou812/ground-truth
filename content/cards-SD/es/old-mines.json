@@ -1,0 +1,140 @@
+{
+  "id": "old-mines",
+  "name": "Minas viejas, desechos de mina y proyectiles viejos",
+  "category": "industry",
+  "what_it_is": "En algunos terrenos de Dakota del Sur todavía queda lo que otros dejaron: desechos de minas de oro con arsénico, tajos abiertos de uranio, suelo hueco sobre una vieja mina de yeso y proyectiles de un viejo campo de bombardeo. La mayoría de las casas están muy lejos de ellos. Si la suya está cerca, unos cuantos hábitos lo protegen a usted y a sus hijos.",
+  "where_it_comes_from": "Destacan cuatro lugares. Whitewood Creek (condados de Lawrence, Butte y Meade): por unos 100 años, hasta 1977, una mina de oro de Lead echó sus desechos, llamados tailings, al arroyo. Tienen arsénico. Uranio: hay minas y tajos viejos en las Cave Hills del condado de Harding, de los años 1950 y 1960, y alrededor de Edgemont. Un grupo cuenta unas 270 minas y excavaciones viejas de uranio en esas zonas. En Riley Pass, en las North Cave Hills, se ha restaurado cerca de un tercio de 300 acres. El viejo molino de Edgemont se limpió para 1989, y sus desechos están enterrados bajo una cubierta. Black Hawk (condado de Meade): en abril de 2020 el suelo se abrió sobre una vieja mina de yeso, y cerca de una docena de casas fueron declaradas inhabitables. Pine Ridge: durante y después de la Segunda Guerra Mundial, los militares dispararon y lanzaron bombas en tierra que tomaron en la reserva del pueblo Oglala Lakota. Todavía aparecen proyectiles en las lomas cuando el agua se lleva la tierra.",
+  "health": [
+    {
+      "statement": "Tomar agua con mucho arsénico por muchos años sí aumenta el riesgo de cáncer de piel, de vejiga, de pulmón y de hígado. El arsénico está en la lista de causas conocidas de cáncer en las personas.",
+      "certainty": "strong",
+      "who_studied": "Agencias federales de salud (ATSDR, EPA y el U.S. Department of Health and Human Services, el departamento de salud de EE. UU.) y la agencia de cáncer de la World Health Organization (Organización Mundial de la Salud), con base en décadas de estudios de personas que tomaron agua con mucho arsénico.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "No se sabe si vivir junto a Whitewood Creek ha enfermado a la gente. No encontramos ningún estudio de las familias de ahí. El lodo de las orillas cerca de la mina tenía hasta 2,020 partes por millón de arsénico. La tierra natural de la región tiene cerca de 10.",
+      "certainty": "unknown",
+      "who_studied": "Un equipo de la Universidad de Nuevo México que tomó 26 muestras de lodo en 2016, de Whitewood Creek al río Cheyenne. Analizó lodo y agua de río, no personas ni agua de la llave.",
+      "sources": [
+        "PMID:30714588"
+      ]
+    },
+    {
+      "statement": "Consumir demasiado uranio sí daña los riñones. Los riñones son la parte del cuerpo más sensible al uranio.",
+      "certainty": "strong",
+      "who_studied": "La agencia federal de sustancias tóxicas (ATSDR), con base en estudios de personas y animales, y un departamento de salud estatal del suroeste. El límite de la EPA para el agua potable también menciona el daño a los riñones.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Entrar en minas y tajos viejos sí mata a personas. Los peligros principales son el agua honda y fría, el aire malo y los derrumbes. Algunas minas viejas también tienen explosivos, o roca que da radiación.",
+      "certainty": "strong",
+      "who_studied": "El Servicio de Parques Nacionales, que dice que ahogarse es la causa de muerte más común en minas abandonadas en todo el país. No encontramos una cuenta de Dakota del Sur.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los niños pequeños que juegan en la tierra o junto al arroyo, quienes siembran o excavan a lo largo de Whitewood Creek, y las familias con pozo cerca de terreno de minas viejas. También los rancheros, los excursionistas, los buscadores de fósiles y los niños en el viejo campo de bombardeo, y cualquier persona nueva en la zona a quien no le han dicho qué hay en el suelo.",
+  "limits": [
+    {
+      "label": "Arsénico en la tierra que permite el condado de Lawrence en una casa junto a Whitewood Creek",
+      "value": "100",
+      "unit": "partes por millón (debe dar menos)",
+      "note": "La tierra debe dar menos que esto antes de construir una casa. Es un límite de limpieza, no una promesa de seguridad.",
+      "source": "https://codelibrary.amlegal.com/codes/lawrencecounty/latest/lawrencecty_sd_land/0-0-0-4126"
+    },
+    {
+      "label": "Límite de la EPA para el arsénico en el agua potable pública",
+      "value": "10",
+      "unit": "ppb (partes por mil millones)",
+      "note": "No obliga a un pozo de casa. Es una buena medida para el suyo.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite de la EPA para el uranio en el agua potable pública",
+      "value": "30",
+      "unit": "ppb (partes por mil millones)",
+      "note": "Lo mismo vale para el uranio.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "En Pine Ridge o en la South Unit de las Badlands, ¿ve algo que parece proyectil, bomba o cohete? Deténgase. No se acerque, no lo toque ni mueva nada cerca. Fíjese en un punto de referencia y váyase de inmediato, con cuidado de dónde pisa: puede haber más. Luego llame al Servicio de Parques, 605-455-2878. ¿Nadie contesta? Llame al 911. Enséñeselo a los niños.",
+      "cost": "gratis",
+      "source": "https://npshistory.com/publications/badl/brochures/gunnery-range-2014.pdf"
+    },
+    {
+      "step": "¿Vive junto a Whitewood Creek? Llame a la oficina de planeación de su condado antes de excavar, construir o sembrar. En el condado de Lawrence, 605-578-3871. Sus reglas prohíben casas sobre desechos de mina, y desechos en patios, huertos o entradas. No traiga tierra del arroyo. ¿Una inundación llegó a su patio? Que no entren los niños. Las reglas piden avisar a Homestake Mining Company: pregunte al condado cómo.",
+      "cost": "preguntar es gratis",
+      "source": "https://codelibrary.amlegal.com/codes/lawrencecounty/latest/lawrencecty_sd_land/0-0-0-4126"
+    },
+    {
+      "step": "Cerca de tierra de mina, no deje que se le pegue ni que entre a la casa. Lávese las manos antes de comer, deje los zapatos en la puerta, lave bien las verduras del huerto y no deje que los niños pequeños coman tierra. No tome agua del arroyo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "No entre a tajos viejos de uranio ni suba a montones de tierra o roca que se ven fuera de lugar. No excave, construya, juegue ni lleve animales a pastar ahí, no se lleve piedras y no tome el agua. ¿Va a las North Cave Hills? Llame antes a la oficina del Servicio Forestal en Camp Crook, 605-797-4432, y pregunte qué lugares evitar.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "¿Tiene un pozo cerca de minas viejas? Pida análisis de arsénico y de uranio, por su nombre: unos $23 y $26 en el laboratorio del estado, 1-800-738-2301. Las pruebas de un pozo nuevo no los incluyen. Hasta saber, use agua embotellada para un bebé. Hervir concentra los dos. No se permiten pozos poco hondos en los desechos de Whitewood Creek.",
+      "cost": "unos $49 por los dos",
+      "source": "https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/"
+    },
+    {
+      "step": "Nunca entre en una mina vieja ni nade en un tajo, ni para ayudar a alguien. ¿El suelo se agrieta o se abre cerca de su casa? Saque a todos, aléjense bastante y llame al 911. Si alguien cae, llame al 911 y no se acerque al borde.",
+      "cost": "gratis",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "¿Va a comprar terreno o casa? Pregunte por escrito al vendedor y al condado por minas viejas, desechos de mina, suelo que se hunde y proyectiles viejos. El formulario del vendedor pregunta por basureros o tiros de mina, pero ninguna pregunta menciona desechos de mina ni suelo que se hunde. En Whitewood Creek se pide a los dueños avisar a los compradores, pero no hay letreros ni límites en las escrituras.",
+      "cost": "gratis",
+      "source": "https://sdlegislature.gov/api/Statutes/43-4-44.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Un proyectil si nadie más contesta, suelo que se abre, o alguien herido o atrapado.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "Servicio de Parques Nacionales, White River Visitor Center (605-455-2878)",
+      "why": "Para reportar un proyectil o una bomba en el viejo campo de bombardeo de Pine Ridge. Por lo general solo abre de mayo a octubre. Si nadie contesta, llame al 911.",
+      "url": "https://home.nps.gov/articles/000/aerial-gunnery-range.htm"
+    },
+    {
+      "name": "Lawrence County Planning & Zoning: planeación del condado de Lawrence (605-578-3871)",
+      "why": "Whitewood Creek: excavar, construir, huertos. De lunes a viernes, de 8 a 5, hora de la montaña. En los condados de Butte o Meade, llame a ese condado.",
+      "url": "https://dakotaathome.sd.gov/search/c2f54a4d-2a69-5efb-86d4-b20bfd6cf14b"
+    },
+    {
+      "name": "DANR, agencia ambiental del estado: minas viejas y Superfund (605-773-4201)",
+      "why": "Desechos de mina o una entrada de mina en otra parte del estado.",
+      "url": "https://danr.sd.gov/Environment/MineralsMining/superfund/default.aspx"
+    },
+    {
+      "name": "Servicio Forestal, Sioux Ranger District (605-797-4432)",
+      "why": "Minas viejas de uranio en las Cave Hills del condado de Harding. La oficina está en Camp Crook. De lunes a viernes, de 8 a 4:30, hora de la montaña.",
+      "url": "https://www.fs.usda.gov/r01/custergallatin/offices/sioux-ranger-district"
+    },
+    {
+      "name": "South Dakota Public Health Laboratory: laboratorio estatal de salud pública (605-773-3368; dentro del estado, 1-800-738-2301)",
+      "why": "Pida botellas para analizar arsénico y uranio en un pozo de casa.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    }
+  ],
+  "honest_limits": "Su informe no puede mostrar si hay una mina vieja, desechos o un proyectil en su terreno. No encontramos un mapa público de las minas viejas de uranio, ni una página que diga a qué pueblos llegó el campo de bombardeo. La cuenta de unas 270 minas de uranio viene de un grupo que defiende el agua limpia, no del estado. Las reglas para Whitewood Creek son del condado de Lawrence. No leímos las de los condados de Butte ni Meade. La página del Servicio Forestal sobre las Cave Hills no dice a los visitantes cómo cuidarse, así que nuestro consejo viene de un folleto de la EPA para las familias de una escuela de la Nación Navajo. Los hábitos para la casa vienen de la página de la EPA para Butte, Montana, otro pueblo minero. No sabemos si el seguro de casa de aquí cubre el hundimiento de una mina. Esta tarjeta trata de minas viejas. Una compañía también quiere abrir una mina nueva de uranio, con pozos, cerca de Edgemont. No está funcionando. La audiencia del estado sobre su agua, fijada para el 2 de diciembre de 2026, se aplazó, y no encontramos una fecha nueva.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

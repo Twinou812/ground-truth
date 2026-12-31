@@ -1,0 +1,118 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise thousands of animals in one place. Hog waste is often kept in open ponds, called lagoons, and then sprayed on fields. Waste holds germs and nitrogen, and it gives off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "Most of the state's big hog farms are in the southeast, with many in Duplin and Sampson counties. The state's list from April 2026 has 1,962 farms with a permit for hogs, and 135 with a permit for cattle or other animals. Most chicken and turkey farms use dry litter and need no such permit, so they are not on that list or in this app.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "Distance from a new hog house or lagoon to a home",
+      "value": "1,500",
+      "unit": "feet",
+      "note": "State law. The home's owner can agree in writing to less. It doesn't move farms that were already there.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-803.html"
+    },
+    {
+      "label": "Distance from a new hog house or lagoon to someone else's drinking water well",
+      "value": "500",
+      "unit": "feet",
+      "note": "State law. Fields where waste is sprayed must stay 75 feet from the property line of a home where people live.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-803.html"
+    },
+    {
+      "label": "Smell or gas at a neighbor's home",
+      "value": "none found",
+      "unit": "",
+      "note": "We found no number for how much smell or gas is allowed at a home near a farm.",
+      "source": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Waste in a creek, a lagoon that is spilling, or spraying in the rain? Stay out of the water. Call the state's office for your area, and at night or on a weekend, 1-800-858-0368. Write down the place and time and take a photo from the road or your own land.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "step": "On a well? Test for germs every year and nitrate at least every two years, and both after a flood. Your county health department can take the sample. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger.",
+      "cost": "varies by county; often a fee",
+      "source": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "step": "Look up the farms near you on the state's animal farm map. Ask the state's animal farm program, 919-707-9129, which rules a farm has to follow, when it was last checked, and when people can comment on its permit.",
+      "cost": "free",
+      "source": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations/animal-facility-map"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment department, regional offices",
+      "why": "Report dirty water, bad air, a smell or a fish kill. The page has the phone number for each of the seven offices.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "State line for spills, nights and weekends (1-800-858-0368)",
+      "why": "If anyone is in danger, call 911 first. On a weekday, call the regional office.",
+      "url": "https://www.deq.nc.gov/contact/regional-offices"
+    },
+    {
+      "name": "State animal farm program (919-707-9129)",
+      "why": "Permits, inspections and the farm map.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-resources/water-quality-permitting/animal-feeding-operations"
+    },
+    {
+      "name": "Your county health department",
+      "why": "It can come and test your well, for a fee that changes by county. It also handles septic systems.",
+      "url": "https://epi.dph.ncdhhs.gov/oee/wellwater/faqs.html"
+    }
+  ],
+  "honest_limits": "A farm on the state's list has a permit. That is not a sign that it broke a rule or that it harms its neighbors. The count for your area doesn't show how many animals are there now or how close they are to your home. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "North Carolina card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. New card, no other state has it. State farm list, April 23, 2026. G.S. 106-803 as amended in 2026. The step about bad smell days is common sense, not state advice; no page we read gives it. No farm is named in this app."
+}

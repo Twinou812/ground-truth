@@ -1,0 +1,113 @@
+{
+  "id": "sewage-and-septic",
+  "name": "Homes with no sewer or a failing septic tank",
+  "category": "water",
+  "what_it_is": "Where there is no city sewer, a home needs its own system. A septic tank holds the solids, and the rest of the water soaks away through buried lines in the soil. If the soil can't take the water, waste comes up in the yard or backs up into the house. A 'straight pipe' carries waste out of the house and onto the ground with no treatment.",
+  "where_it_comes_from": "Many homes outside town limits in South Carolina have a septic tank instead of a sewer. A system can fail when it is old, too small, never pumped, flooded, or in soil that won't take the water. Town sewers fail too. The state posts a list of sewer spills that utilities report. Heavy rain and broken or clogged pipes are common reasons.",
+  "health": [
+    {
+      "statement": "Raw sewage does carry germs and parasites that can make people sick, with diarrhea, fever, cramps, vomiting or a liver illness.",
+      "certainty": "strong",
+      "who_studied": "The Alabama Department of Public Health, in its advice for people with sewage in the yard.",
+      "sources": [
+        "https://www.alabamapublichealth.gov/onsite/sewage.html"
+      ]
+    },
+    {
+      "statement": "Hookworm, a tiny gut worm, does spread when people walk barefoot on soil with infected human waste in it. It can cause a rash, belly pain, tiredness and low iron, though many people feel nothing. Medicine clears it, and treatment takes one to three days.",
+      "certainty": "strong",
+      "who_studied": "The U.S. Centers for Disease Control and Prevention (CDC).",
+      "sources": [
+        "https://www.cdc.gov/sth/about/hookworm.html"
+      ]
+    },
+    {
+      "statement": "Hookworm is likely rare now, even in warm southern places where it was once common. We found no recent South Carolina study.",
+      "certainty": "moderate",
+      "who_studied": "In 2017, a small study reported hookworm genes in 19 of 55 people in Lowndes County, Alabama. The amounts were very low, and no eggs were seen. The homes were picked because their sanitation was poor. A bigger team then tested 704 children in Lowndes, Wilcox and Perry counties from 2019 to 2022 and found none. In state Medicaid records from 2010 to 2018, visits for worms were uncommon. We found no newer test of adults.",
+      "sources": [
+        "PMID:29016326",
+        "PMID:37987581",
+        "PMID:35073505"
+      ]
+    },
+    {
+      "statement": "We don't know whether a straight pipe at home makes a child more likely to have stomach germs.",
+      "certainty": "unknown",
+      "who_studied": "University of North Carolina scientists tested stool from 488 children from 2019 to 2021. About 1 in 4 had at least one germ. Children in homes with poor sanitation didn't have them more often than others. The study was too small to rule out a difference, and it didn't ask how dirty each yard was.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "most_at_risk": "Children who play on the ground, babies, older adults, pregnant people, and anyone with a weak immune system. Families with a well close to a failing tank or a straight pipe. People who clean up a backup.",
+  "limits": [
+    {
+      "label": "EPA health goal for E. coli in drinking water",
+      "value": "0",
+      "unit": "",
+      "note": "E. coli points to waste from people or animals.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Sewage in a yard",
+      "value": "none",
+      "unit": "",
+      "note": "We found no health limit for a yard and no agency that tests yards. Treat any sewage as something to stay away from.",
+      "source": "https://www.alabamapublichealth.gov/onsite/sewage.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Keep children and pets away from wet or smelly ground. Wear shoes outside, every time. Wash hands with soap after the bathroom and before you eat, and wash garden food well. If anyone has diarrhea, a rash, belly pain or is very tired, tell a doctor or nurse that there is sewage near your home.",
+      "cost": "free",
+      "source": "https://des.sc.gov/permits-regulations/septic-tanks/homeowner-resources"
+    },
+    {
+      "step": "Watch for the signs: slow drains, sewage smell, or wet or very green spots over the drain field. The state won't inspect an old system for you, so hire a licensed septic company. A repair may need a state permit. Call the state's environment office for your area to ask.",
+      "cost": "varies by county; often a fee",
+      "source": "https://des.sc.gov/permits-regulations/septic-tanks/homeowner-resources/septic-tanks-frequently-asked-questions"
+    },
+    {
+      "step": "Can't pay for a repair? We found no program that covers the whole state. Some counties and towns have help of their own, so ask yours, and dial 2-1-1. In a rural area, ask the U.S. Department of Agriculture's Rural Development office about home repair loans and grants.",
+      "cost": "free to ask",
+      "source": "https://www.sc211.org"
+    },
+    {
+      "step": "Keep it working. Have the tank pumped every 3 to 5 years, spread out laundry, and keep roof water, cars and trees off the field. Don't flush wipes, grease, medicine or chemicals.",
+      "cost": "varies",
+      "source": "https://des.sc.gov/permits-regulations/septic-tanks/homeowner-resources"
+    },
+    {
+      "step": "Sewage backing up inside? Stop running water. Keep children out, and wear rubber boots and waterproof gloves to clean. In a town, call the sewer company first. The block may be in its pipe. Ask any contractor for the price before you agree.",
+      "cost": "varies",
+      "source": "https://des.sc.gov/permits-regulations/septic-tanks/homeowner-resources"
+    },
+    {
+      "step": "On a well near a failing system? Test for germs and nitrate now, and germs every year. The state's germ test is $20: 1-888-761-5989. Until you know, use bottled water for a baby. Boiling for 1 minute kills germs, but it makes nitrate stronger.",
+      "cost": "varies by county; often a fee",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your area's state environment office (SCDES)",
+      "why": "It has kits for home well tests, and it handles septic permits. The page has the phone number for your county.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "State environment department (SCDES), local offices",
+      "why": "Report dirty water, bad air, a smell or a fish kill. The page has the phone number for your county's office.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "State spill line, day or night (1-888-481-0125)",
+      "why": "If anyone is in danger, call 911 first.",
+      "url": "https://des.sc.gov/about-scdes/contact-us/reporting-chemical-spills-oil-spills-and-fish-kills"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a yard near you has sewage on it. We found no count of how many septic systems in the state are failing today. A spill on the state's list was reported by the utility itself, the amounts are estimates, and small ones may be missing. The findings about hookworm come from Alabama, not from South Carolina. This card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State septic pages opened. No statewide repair program found. State spill list: https://des.sc.gov/programs/bureau-water/wastewater/wastewater-overflow-list"
+}

@@ -1,0 +1,125 @@
+{
+  "where_it_comes_from": "Data centers are growing fast in Nevada. In November 2026 a news count found more than 75 running, being built or planned. More than 40 already run in the north, many in the industrial park east of Reno in Storey County. Others are in and around Las Vegas and Henderson. Plans keep growing. NV Energy, the biggest power company, now lists more than three dozen projects asking for 16,530 megawatts by 2036. That is a list of requests, and many may never be built. Reno has stopped new permits until August 31, 2027, or until it has new rules. Nye County banned data centers in the water basin around Pahrump, where the state has given out rights to more water than comes back each year.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup engines at Nevada data centers, and no health study of people living near them.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf",
+        "https://thenevadaindependent.com/article/how-much-water-and-power-do-data-centers-really-use/"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise tests at Nevada sites, and no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water all of Nevada's data centers use, because most of the numbers are not public. Where records exist, a few big ones use a lot, and many use little. People disagree on how much this matters.",
+      "certainty": "contested",
+      "who_studied": "Water records seen by The Nevada Independent show Google's Henderson account at about 1,241 acre-feet in 2025, or some 400 million gallons. That is nearly six times its use in 2021. Switch used about 567 acre-feet in Las Vegas. Data centers were about 2% of the water used by the biggest customers in the south. Officials say they were 0.52% of all the water used in Las Vegas Valley. Water managers in Reno and Las Vegas say they are not worried. Newer sites use far less, and since 2023 new buildings in Las Vegas Valley can't cool with evaporating water. A conservation group says the bigger use is at the gas power plants that would feed data centers.",
+      "sources": [
+        "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+      ]
+    },
+    {
+      "statement": "Forecasts of future water and power use differ widely. They are calculations, not measurements.",
+      "certainty": "unknown",
+      "who_studied": "The Desert Research Institute, in Nevada's university system, used NV Energy's older growth plan. In January 2026 it forecast about 9,647 acre-feet a year for cooling by 2033, but anywhere from 5,021 to 37,343. In November its scientists' range for planned sites was 4,200 to 12,800. Making the power for them could take nearly 22,000 more. It also forecast that data centers could need as much power in 2033 as 56% of all the power Nevada made in 2024. The company's newer list is much longer, so these may be too low, or many projects may drop out.",
+      "sources": [
+        "https://www.dri.edu/wp-content/uploads/Data-Center-Report-Final-2.pdf",
+        "https://thenevadaindependent.com/article/two-nv-scientists-tried-figuring-out-how-much-water-data-centers-use-it-got-complicated/",
+        "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In Nevada, NV Energy said in July 2026 that data centers were not the reason for its rate request, and that it plans to make them pay for the lines and plants they need. At a public meeting that month, a customer said such costs should not be passed on to residents. We found no independent study of Nevada bills.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+        "https://www.fox5vegas.com/2026/07/30/do-data-centers-impact-your-power-bill-nv-energy-answers/"
+      ]
+    },
+    {
+      "statement": "Claims about jobs and tax money are disputed. Building one takes many workers. Running one takes a few dozen to a few hundred.",
+      "certainty": "contested",
+      "who_studied": "A September 2026 story in The Nevada Independent. It cites a Brookings study that found data centers do add jobs, but fewer than the industry says. We found no total for what Nevada's tax breaks for data centers cost, or what they bring in.",
+      "sources": [
+        "https://thenevadaindependent.com/article/how-much-water-and-power-do-data-centers-really-use/"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Cooling with evaporating water in new Las Vegas Valley buildings",
+      "value": "not allowed",
+      "unit": "",
+      "note": "Since 2023, for all new buildings, not only data centers. Buildings that were already there can go on.",
+      "source": "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+    },
+    {
+      "label": "New data center permits in the city of Reno",
+      "value": "on hold",
+      "unit": "",
+      "note": "Until August 31, 2027, or until the city has new rules. The city council voted for it 6 to 1 in June 2026. The pause is only for the city.",
+      "source": "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Watch the agendas of your city council, county commission and planning meetings. Land, water and noise rules are decided there. Reno's pause and Nye County's ban came from local votes. Go, or send a written comment. Ask: how is it cooled, where does its power come from, and how often will its engines run?",
+      "cost": "free",
+      "source": "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+    },
+    {
+      "step": "Ask your city, county or water district for a data center's water use and tax deals. Anyone can ask, out loud or in writing. Writing is better, so you have a copy. Nevada law gives them 5 business days to answer in writing, even if only to say when they will have it. They can charge only their real cost.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://ag.nv.gov/uploadedFiles/agnvgov/Content/Issues/NPRA%20Public%20Records%20Training_1.28.26.pdf"
+    },
+    {
+      "step": "Bothered by smoke, dust or noise? Keep a log with the date, time and what you saw or heard. Dust in Clark County: 702-385-3878. Air in Washoe County: 775-784-7200. Everywhere else: the state at 775-687-4670. For noise, call your city or county on the non-emergency line.",
+      "cost": "free",
+      "source": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints"
+    },
+    {
+      "step": "Worried about your power bill? Call the state's utility commission and ask what data centers pay, and when the next public meeting on rates is: 702-486-2600 in the south, 775-684-6100 in the north. If your power comes from a co-op, a city or a power district, ask its own board.",
+      "cost": "free",
+      "source": "https://puc.nv.gov/FAQ/Resolving_Disputes"
+    },
+    {
+      "step": "On a home well near a big project? Have the water level measured now, and again at the same time each year. Write it down. Then, if it drops, you have a record. Nevada keeps the drillers' report for many wells, with the first water level.",
+      "cost": "the well search is free; ask a driller the price",
+      "source": "https://tools.water.nv.gov/WellLogQuery.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Public Utilities Commission of Nevada, consumer complaints (south 702-486-2600, north 775-684-6100)",
+      "why": "Ask what data centers pay for power, and when the next public meeting on rates is. It also takes complaints about power and gas companies. Monday to Friday, 8 a.m. to 5 p.m.",
+      "url": "https://puc.nv.gov/FAQ/Resolving_Disputes"
+    },
+    {
+      "name": "Clark County dust line (702-385-3878, 702-385-DUST)",
+      "why": "Dust blowing from a building site or empty lot. Give the place, the time and where it comes from. They answer within 24 hours, or the next business day if you call on a Friday. Outside the Las Vegas calling area: 1-866-407-6965.",
+      "url": "https://www.clarkcountynv.gov/government/departments/environment_and_sustainability/air-quality-complaints"
+    },
+    {
+      "name": "Nevada Division of Environmental Protection (775-687-4670)",
+      "why": "Air permits and air questions outside Clark and Washoe counties.",
+      "url": "https://ndep.nv.gov/land/mercury/air-emmissions"
+    },
+    {
+      "name": "Your city council or county commission",
+      "why": "Land use, noise rules, and local water and tax deals.",
+      "url": "https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+    }
+  ],
+  "honest_limits": "Much about data centers in Nevada is not public, and counts differ from one source to the next. The forecasts on this card use a power company's plans and industry averages. A water account is what a customer was billed for, and some of it may go back to be cleaned and used again. News facts can change fast, so check the date on this card. Company promises are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. One more thing you should know: this card was written with help from Claude, an AI made by the company Anthropic. Anthropic buys a lot of computing power from Amazon, Google, Microsoft and others. News reports say Amazon and Google have each put billions of dollars into Anthropic. Microsoft has agreed to put in money too. Google has data centers in Henderson and Storey County and is named on this card. We found no source that says whether Anthropic uses data centers in Nevada. Ground Truth takes no side for or against data centers.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper (batch C). Pages were read through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. DATA CENTERS. Overlay; most_at_risk unchanged (no other state's text). THIS CARD AGES FAST. DISCLOSURE FOR THE OWNER: Claude, made by Anthropic, wrote this card; the disclosure is in honest_limits, please don't drop it silently. Sources: https://www.anthropic.com/news/anthropic-amazon-compute and https://www.anthropic.com/news/google-broadcom-partnership-compute (read for the neighbor-state card, not reopened; neither was checked for Nevada sites). Only companies whose Nevada sites a source shows are named: Google (Henderson; Storey County, 1.5 million gallons in 2024, https://thenevadaindependent.com/article/how-much-water-and-power-do-data-centers-really-use/) and Switch (Las Vegas; also east of Reno). Amazon is named only in the disclosure; no Nevada site was read. COUNTS: 'more than 70 data centers either operating in or planned for Nevada' (https://thenevadaindependent.com/article/how-much-water-and-power-do-data-centers-really-use/, September 16, 2026); more than 40 in Northern Nevada and 713 megawatts running: Desert Research Institute, January 2026, https://www.dri.edu/wp-content/uploads/Data-Center-Report-Final-2.pdf. 'One of the fastest growing' is a general reading of the growth in requests: CHECK. 16,530 MW by 2036, more than three dozen: https://thenevadaindependent.com/article/two-nv-scientists-tried-figuring-out-how-much-water-data-centers-use-it-got-complicated/ (November 18, 2026); the older plan had 12 projects, 5,900 MW, by 2033. WATER: https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent (stored copy of December 24, 2026; publication date not read): Google's Henderson account 1,241 acre-feet in 2025 (1,241 x 325,851 gallons is 404 million), Switch 567, about 1,850 of 89,000 acre-feet among the top 100 accounts of three utilities. The November story gives Google 636 acre-feet 'consumed' in 2024: another year and another measure, so not printed. Reno: no data center in the top 100 users in five years. Conservation group: Center for Biological Diversity. FORECASTS: 9,647, range 5,021 to 37,343, by 2033; 25,590 GWh, 56% of 45,530 GWh in 2024; plus about 12,448 acre-feet at power plants (left off for length). The November range: 4,200 to 12,800 for planned sites. WATER BILL LINE ('some may go back to be used again') is general knowledge about southern Nevada's return flow: CHECK WITH 702-258-3215. BILLS: https://www.fox5vegas.com/2026/07/30/do-data-centers-impact-your-power-bill-nv-energy-answers/ (July 29, 2026); NV Energy is also suing a data center company (headline only). Columbia, IARC and traffic noise text: from the checked neighbor-state card. RECORDS LAW: Attorney General's training slides, January 28, 2026, read in this job (NRS 239.0107, 239.052). Washoe's 775-784-7200 is the air quality office; whether it takes generator complaints was not read. THE 'WE FOUND NO' LINES (engines, noise tests, health studies, bills, tax breaks) rest on the sources named here and one or two searches, not a full hunt: someone should look for state tax break reports and air permits. RECHECK: Reno's pause and Nye County's August 2026 ban in their own papers. SECOND READER, Dec 27, 2026: The three Nevada Independent stories were read again; the water story is dated December 2, 2026. ADDED so the card isn't soft on Google: use up nearly six times since 2021, and the water for making power; ADDED for balance: 0.52% of the valley's water. DISCLOSURE made fuller, because Google is named here and owns part of Anthropic: $3 billion from Google and $8 billion from Amazon, https://siliconangle.com/2025/10/23/anthropic-strikes-multibillion-dollar-deal-google-access-million-tpus/ (October 2025, may be higher now); Google deal of April 6, 2026 on Anthropic's own page, no Nevada site named; Microsoft from the California card's source, not reopened. OWNER: this wording is new. 'One of the fastest growing' had no source and is gone. The utility commission contact had the shutoff text from the heat card. December 26, 2026, late: sources of the last lines read again. AMAZON: Anthropic, April 20, 2026 (https://www.anthropic.com/news/anthropic-amazon-compute): over $100 billion of purchases in ten years; $5 billion put in now, up to $20 billion more, after $8 billion before. GOOGLE: $3 billion by October 23, 2025 (SiliconANGLE); up to $40 billion more, reported April 24, 2026 (CNBC headline, page not opened; an investment firm's article https://leverageshares.com/us/insights/who-owns-anthropic-amazon-google/ says $20 billion of it was put in by May 2026: not confirmed). MICROSOFT added: up to $5 billion, and $30 billion of Azure bought, Microsoft's blog, November 18, 2025. The card gives no amounts, so it doesn't age with each deal."
+}

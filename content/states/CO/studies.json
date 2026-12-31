@@ -1,0 +1,196 @@
+{
+ "rows": [
+  {
+   "id": "el-paso-county-pfas-blood",
+   "state": "CO",
+   "who": "Colorado School of Mines and Colorado School of Public Health",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Security, Widefield and Fountain",
+     "lat": 38.73,
+     "lon": -104.71,
+     "radius_miles": 10
+    }
+   ],
+   "en": {
+    "title": "PFAS in the blood of people south of Colorado Springs",
+    "when": "2018 and 2019, published in 2021",
+    "found": "The team tested the blood of 220 adults who had lived where drinking water was polluted by PFAS (forever chemicals) from firefighting foam. Levels were highest in the water district nearest the source. In a smaller group tested again in 2019, after the polluted water stopped, levels had dropped.",
+    "cant_tell": "It measured blood, not illness. It can't say what your own level is, or what the water has in it today. The people lived there before the water was treated.",
+    "who": "Colorado School of Mines and Colorado School of Public Health",
+    "distance_note": "The study is about three water districts south of Colorado Springs. Our point is near the middle of them."
+   },
+   "es": {
+    "title": "PFAS en la sangre de personas al sur de Colorado Springs",
+    "when": "2018 y 2019, publicado en 2021",
+    "found": "El equipo analizó la sangre de 220 adultos que habían vivido donde el agua potable tenía PFAS (químicos eternos) de espuma contra incendios. Los niveles eran más altos en el distrito de agua más cercano al origen. En un grupo más pequeño analizado otra vez en 2019, cuando ya no llegaba el agua contaminada, los niveles habían bajado.",
+    "cant_tell": "Midió la sangre, no enfermedades. No puede decir cuál es su nivel, ni qué tiene el agua hoy. Las personas vivían ahí antes de que se tratara el agua.",
+    "who": "Colorado School of Mines y la Escuela de Salud Pública de Colorado",
+    "distance_note": "El estudio es sobre tres distritos de agua al sur de Colorado Springs. Nuestro punto está cerca del centro de los tres."
+   },
+   "url": "https://doi.org/10.1021/acs.est.1c00522",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "san-luis-valley-well-arsenic",
+   "state": "CO",
+   "who": "University of Colorado Denver",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "San Luis Valley",
+     "lat": 37.58,
+     "lon": -105.95,
+     "radius_miles": 35
+    }
+   ],
+   "en": {
+    "title": "Arsenic in San Luis Valley wells over time",
+    "when": "wells tested up to 25 years apart, published in 2014",
+    "found": "The team looked at tests from 595 wells in the San Luis Valley. When the same well was tested again 15 to 25 years later, its arsenic level was about the same. So one good test can say a lot about a well's past.",
+    "cant_tell": "It can't tell you about a well that wasn't tested. Levels can differ from one well to the next. Only a test of your own well can tell you.",
+    "who": "University of Colorado Denver",
+    "distance_note": "The study covers the whole valley. Our point is near its middle."
+   },
+   "es": {
+    "title": "El arsénico en los pozos del valle de San Luis con el tiempo",
+    "when": "pozos analizados hasta con 25 años de diferencia, publicado en 2014",
+    "found": "El equipo miró pruebas de 595 pozos del valle de San Luis. Cuando el mismo pozo se analizó otra vez de 15 a 25 años después, su nivel de arsénico era casi igual. Así que una buena prueba puede decir mucho del pasado de un pozo.",
+    "cant_tell": "No puede decirle nada de un pozo que no se analizó. Los niveles pueden cambiar de un pozo a otro. Solo una prueba de su propio pozo se lo dice.",
+    "who": "la Universidad de Colorado en Denver",
+    "distance_note": "El estudio cubre todo el valle. Nuestro punto está cerca del centro."
+   },
+   "url": "https://doi.org/10.1007/s10653-014-9595-6",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "colorado-wildfire-smoke-asthma",
+   "state": "CO",
+   "who": "Emory University and University of Nevada, Reno",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Colorado",
+     "lat": 39.0,
+     "lon": -105.5,
+     "radius_miles": 190
+    }
+   ],
+   "en": {
+    "title": "Wildfire smoke and trips to the hospital in Colorado",
+    "when": "May to August, 2011 to 2014, published in 2019",
+    "found": "For each small rise in fine particles (PM2.5) from wildfire smoke, 1 microgram per cubic meter, the odds of an emergency room or hospital visit for asthma were about 8% higher. For all breathing illness together they were about 2% higher. It found no link with heart illness.",
+    "cant_tell": "Smoke was estimated by computer, not measured at each home. It can't say that smoke caused any one visit.",
+    "who": "Emory University and University of Nevada, Reno",
+    "distance_note": "The study covers the state in summer. Our point is near its middle."
+   },
+   "es": {
+    "title": "El humo de incendios y las visitas al hospital en Colorado",
+    "when": "mayo a agosto, 2011 a 2014, publicado en 2019",
+    "found": "Por cada pequeño aumento de partículas finas (PM2.5) del humo de incendios, 1 microgramo por metro cúbico, la probabilidad de una visita a emergencias o al hospital por asma era cerca de 8% más alta. Para todas las enfermedades respiratorias juntas era cerca de 2% más alta. No encontró relación con enfermedades del corazón.",
+    "cant_tell": "El humo se estimó por computadora, no se midió en cada casa. No puede decir que el humo causó ninguna visita.",
+    "who": "la Universidad Emory y la Universidad de Nevada en Reno",
+    "distance_note": "El estudio cubre el estado en verano. Nuestro punto está cerca del centro."
+   },
+   "url": "https://doi.org/10.1016/j.envint.2019.105151",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "colorado-oil-gas-childhood-leukemia",
+   "state": "CO",
+   "who": "Colorado School of Public Health",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Denver and Weld County",
+     "lat": 40.1,
+     "lon": -104.8,
+     "radius_miles": 45
+    }
+   ],
+   "en": {
+    "title": "Oil and gas wells near home and childhood leukemia",
+    "when": "children born 1992 to 2019, published in 2025",
+    "found": "The team compared 451 Colorado children aged 2 to 9 who had one kind of leukemia with 2,706 who didn't. Among the sick children, more had lived near many busy oil and gas wells. Within 3 miles of the most activity, the odds were about twice as high.",
+    "cant_tell": "It shows a link, not a cause. This cancer is rare, so even twice the odds is a small chance for any one child. It didn't measure the air or water at anyone's home.",
+    "who": "Colorado School of Public Health",
+    "distance_note": "The study covers the state. Our point is where many of the wells are."
+   },
+   "es": {
+    "title": "Pozos de petróleo y gas cerca de casa y la leucemia infantil",
+    "when": "niños nacidos de 1992 a 2019, publicado en 2025",
+    "found": "El equipo comparó a 451 niños de Colorado de 2 a 9 años que tuvieron un tipo de leucemia con 2,706 que no. Entre los niños enfermos, más habían vivido cerca de muchos pozos activos de petróleo y gas. A menos de 3 millas de la mayor actividad, la probabilidad era cerca del doble.",
+    "cant_tell": "Muestra una relación, no una causa. Este cáncer es raro, así que incluso el doble es una probabilidad pequeña para cualquier niño. No midió el aire ni el agua en ninguna casa.",
+    "who": "la Escuela de Salud Pública de Colorado",
+    "distance_note": "El estudio cubre el estado. Nuestro punto está donde hay muchos de los pozos."
+   },
+   "url": "https://doi.org/10.1158/1055-9965.EPI-24-1583",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "pueblo-soil-metals",
+   "state": "CO",
+   "who": "Colorado State University-Pueblo",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Pueblo",
+     "lat": 38.25,
+     "lon": -104.61,
+     "radius_miles": 8
+    }
+   ],
+   "en": {
+    "title": "Lead and other metals in Pueblo's soil",
+    "when": "published in 2006",
+    "found": "The team tested surface soil around the city of Pueblo. Arsenic, cadmium, mercury and lead were above the national average for soil. Several places where people live had more than 300 parts per million of lead.",
+    "cant_tell": "The samples are about 20 years old, and part of the city has been cleaned up since. It can't tell you about your own yard. Only a soil test can.",
+    "who": "Colorado State University-Pueblo",
+    "distance_note": "The samples came from the city. Our point is the middle of Pueblo."
+   },
+   "es": {
+    "title": "Plomo y otros metales en la tierra de Pueblo",
+    "when": "publicado en 2006",
+    "found": "El equipo analizó la tierra de la superficie en la ciudad de Pueblo. El arsénico, el cadmio, el mercurio y el plomo estaban por encima del promedio nacional para la tierra. Varios lugares donde vive gente tenían más de 300 partes por millón de plomo.",
+    "cant_tell": "Las muestras tienen unos 20 años, y desde entonces se ha limpiado parte de la ciudad. No puede decirle nada de su propio patio. Solo una prueba de tierra puede.",
+    "who": "la Universidad Estatal de Colorado en Pueblo",
+    "distance_note": "Las muestras eran de la ciudad. Nuestro punto es el centro de Pueblo."
+   },
+   "url": "https://doi.org/10.1007/s10653-005-9000-6",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "front-range-ozone-climate",
+   "state": "CO",
+   "who": "National Jewish Health and the Union of Concerned Scientists, an advocacy group",
+   "who_kind": "nonprofit",
+   "places": [
+    {
+     "name": "Denver and the Front Range",
+     "lat": 39.74,
+     "lon": -104.99,
+     "radius_miles": 45
+    }
+   ],
+   "en": {
+    "title": "Warmer summers and ozone along the Front Range",
+    "when": "published in 2022",
+    "found": "The team estimated how much warming adds to ozone (smog) along the Front Range. It found about half to one part per billion more. That can make it harder to meet the federal limits.",
+    "cant_tell": "It is a computer estimate, and the rise is small next to the total. One of the groups behind it works for climate policy, so keep that in mind. It can't tell you about the air on your street.",
+    "who": "National Jewish Health and the Union of Concerned Scientists, an advocacy group",
+    "distance_note": "The study covers the Front Range. Our point is Denver."
+   },
+   "es": {
+    "title": "Veranos más calientes y el ozono en Front Range",
+    "when": "publicado en 2022",
+    "found": "El equipo calculó cuánto ozono (smog) agrega el calentamiento en Front Range. Encontró de media a una parte por mil millones más. Eso puede hacer más difícil cumplir los límites federales.",
+    "cant_tell": "Es un cálculo de computadora, y el aumento es pequeño junto al total. Uno de los grupos trabaja a favor de políticas del clima, así que téngalo en cuenta. No puede decirle nada del aire de su calle.",
+    "who": "National Jewish Health y Union of Concerned Scientists, un grupo activista",
+    "distance_note": "El estudio cubre Front Range. Nuestro punto es Denver."
+   },
+   "url": "https://doi.org/10.1038/s41370-021-00375-9",
+   "checked": "2026-12-30"
+  }
+ ]
+}

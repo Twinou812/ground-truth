@@ -22,6 +22,9 @@ const ES_WORDS: Record<string, string> = {
   "°F (35°C) air temperature": "°F (35°C) de temperatura del aire",
   "°F or higher": "°F o más",
   "10 million": "10 millones",
+  days: "días",
+  ounces: "onzas",
+  "meals a month": "comidas al mes",
   absent: "ausente (nada)",
   none: "ninguno",
 };

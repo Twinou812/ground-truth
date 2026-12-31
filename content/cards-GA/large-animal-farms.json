@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Large hog, cattle and poultry farms",
+  "category": "industry",
+  "what_it_is": "Some farms raise thousands of animals in one place. Hog waste is often kept in open ponds, called lagoons, and then sprayed on fields. Waste holds germs and nitrogen, and it gives off gases like ammonia and hydrogen sulfide, which smells like rotten eggs. Farms also grow food and give people work. This card is about living near one.",
+  "where_it_comes_from": "A farm that handles the liquid waste of 300 animal units or more must sign up with the Georgia Department of Agriculture and have a permit. An animal unit is a way to compare animals of different sizes. The state environment agency, EPD, oversees the program. We found no state list of these farms with places on it, so this report has no count for your area. Dry litter from chicken houses is often spread on fields too, and those farms may not be in this program.",
+  "health": [
+    {
+      "statement": "Living very near a large hog farm likely goes with more headaches, runny nose, sore throat, cough, diarrhea and burning eyes.",
+      "certainty": "moderate",
+      "who_studied": "Interviews in 155 North Carolina homes, some near a farm with about 6,000 hogs, some near cattle farms, and some with no farm of that kind nearby. People told the researchers how they felt; no one was examined.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "The smell and gas from hog farms may raise blood pressure a little for a short time.",
+      "certainty": "low",
+      "who_studied": "A study of 101 adults living near hog farms in eastern North Carolina. They sat outside twice a day for about two weeks, rated the smell, and took their own blood pressure.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "After a hurricane, areas with many hog farms may see more stomach illness. The studies don't all agree.",
+      "certainty": "low",
+      "who_studied": "A study of emergency room visits in North Carolina. After Hurricane Florence in 2018, visits rose about 15 percent in ZIP codes with heavy rain and more than 10 hog farms. After Hurricane Matthew in 2016 there was little change.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Tiny amounts of pig waste do reach some nearby homes. We don't know what that means for health.",
+      "certainty": "unknown",
+      "who_studied": "Researchers wiped surfaces in and around North Carolina homes and looked for a germ marker from pigs. They found it at 44 of every 100 homes near large hog farms, and at 1 of every 100 city homes. It turned up more often outside than inside.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "People with asthma or another lung problem, children, and older adults close to a farm or a spray field. Families on a shallow well nearby. Farm workers, who breathe the most.",
+  "limits": [
+    {
+      "label": "Smell or gas at a neighbor's home",
+      "value": "none found",
+      "unit": "",
+      "note": "We found no number for how much smell or gas is allowed at a home near a farm.",
+      "source": "https://agr.georgia.gov/manure-handling-cafo"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Waste in a creek, a lagoon that is spilling, or spraying in the rain? Stay out of the water. Call the state at any hour: 1-800-241-4113. Write down the place and time and take a photo from the road or your own land.",
+      "cost": "free",
+      "source": "https://epd.georgia.gov/about-us/contact-us"
+    },
+    {
+      "step": "On a well? Test for germs every year. Ask for nitrate too, and test for both after a flood. For a baby, use bottled water until you have a nitrate result. Don't boil water with nitrate in it. That makes it stronger. Questions? Call your county Extension office.",
+      "cost": "about $100 to $140; ask first",
+      "source": "https://dph.georgia.gov/environmental-health/well-water"
+    },
+    {
+      "step": "On a day with a strong smell, close windows, run the air conditioner if you have one, and move children's play and hard exercise indoors. If you have asthma, keep your medicine close. Trouble breathing that doesn't ease? Call 911.",
+      "cost": "free",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Keep a diary of bad days: date, time, wind, what you smelled, and how you felt. Take it to your doctor. It also helps when you call the state.",
+      "cost": "free",
+      "source": "https://agr.georgia.gov/manure-handling-cafo"
+    },
+    {
+      "step": "Want to know the rules for a farm near you, or to complain about one? Call the state's animal waste program: 404-656-4958. Ask if the farm needs a permit, if it has one, and when it was last checked.",
+      "cost": "free",
+      "source": "https://agr.georgia.gov/manure-handling-cafo"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environment agency (EPD), phone list",
+      "why": "Report dirty water, bad air or a strong smell. The page has a number for each kind of problem.",
+      "url": "https://epd.georgia.gov/about-us/contact-us"
+    },
+    {
+      "name": "State emergency line, day or night (1-800-241-4113)",
+      "why": "For spills, sewage and fish kills. If anyone is in danger, call 911 first.",
+      "url": "https://epd.georgia.gov/about-us/contact-us"
+    },
+    {
+      "name": "Your county or district health department",
+      "why": "It handles septic permits. Some county offices test home wells for germs.",
+      "url": "https://dph.georgia.gov/public-health-districts"
+    }
+  ],
+  "honest_limits": "This report has no map or count of large animal farms in Georgia, because we found no state list with places on it. So nothing here means there is no farm near you. A farm with a permit has not, for that reason, broken a rule or harmed its neighbors. Many studies asked people how they feel, or compared places, so they can show a link but not prove a cause. The studies here are from North Carolina. We found no agency that measures the air at homes near these farms all the time.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Georgia card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked SC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. QUESTION FOR 404-656-4958: is there a list of permitted farms with places?"
+}

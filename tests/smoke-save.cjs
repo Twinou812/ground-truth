@@ -1,3 +1,4 @@
+require("./strict.cjs"); // a line with a false in it fails the test
 // Optional page check of saving a state for no signal, with a pretend browser cache. Run like tests/smoke.cjs.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));

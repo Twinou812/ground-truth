@@ -1,0 +1,107 @@
+{
+  "id": "oil-and-gas-wells",
+  "name": "Pozos de petróleo y gas",
+  "category": "water",
+  "what_it_is": "El petróleo y el gas suben por pozos perforados muy hondo en la roca. Algunos pozos trabajan hoy, y muchos viejos quedaron abandonados. La mayor preocupación para el agua de casa es el metano, un gas que puede arder o explotar si se junta adentro. La sal y metales como el bario también pueden llegar al agua. Los camiones, los motores y las fugas pueden ensuciar el aire.",
+  "where_it_comes_from": "Tennessee tiene muchos pozos viejos de petróleo, de gas y de prueba. El mapa del estado tiene más de 16,000, y más de la mitad están marcados como secos y abandonados (Ground Truth los contó el 30 de diciembre de 2026). Los problemas para el agua de casa pueden venir de gas que sube por un pozo mal sellado, derrames en la superficie, aguas saladas de desecho, o un pozo viejo que nadie conocía. El metano también llega a algunos pozos de agua desde la roca natural, plantas que se pudren bajo tierra, basureros y depósitos de gas subterráneos, sin perforación cerca.",
+  "health": [
+    {
+      "statement": "El metano en el agua de pozo sí trae riesgo de fuego o explosión si se junta en un espacio cerrado. No se sabe que sea venenoso al tomarlo.",
+      "certainty": "strong",
+      "who_studied": "La guía de Penn State para dueños de pozos. En su estudio de 2011 de 233 pozos de casa cerca de perforación de 'shale', 24 de cada 100 tenían algo de metano antes de perforar, y menos de 1 de cada 100 pasaba de 28 mg/L, el nivel en el que dice que hay que actuar de inmediato.",
+      "sources": [
+        "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+      ]
+    },
+    {
+      "statement": "Los ataques de asma pueden ser más comunes en personas que viven cerca de muchos pozos activos de gas de 'shale'.",
+      "certainty": "low",
+      "who_studied": "Científicos de Johns Hopkins miraron a 35,508 pacientes con asma de un sistema de salud de Pensilvania, de 2005 a 2012. Los que vivían cerca de la mayor actividad tuvieron más ataques. Los científicos dijeron que no estaba resuelto que los pozos fueran la causa.",
+      "sources": [
+        "PMID:27428612"
+      ]
+    },
+    {
+      "statement": "Los bebés pueden nacer antes de tiempo un poco más seguido cuando la madre vive cerca de la mayor actividad de gas de 'shale'.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 10,946 nacimientos en Pensilvania de 2009 a 2013. La probabilidad de un parto prematuro fue cerca de 40 por ciento más alta cerca de la mayor actividad, pero el número real podría estar cerca de ninguna diferencia. No encontró una relación clara con el peso al nacer.",
+      "sources": [
+        "PMID:26426945"
+      ]
+    },
+    {
+      "statement": "Las personas con insuficiencia cardíaca pueden ir más al hospital cuando viven cerca de actividad de gas de 'shale'.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 9,054 pacientes de Pensilvania de 2008 a 2015. La relación apareció en tres de las cuatro etapas del trabajo de los pozos, pero no en la perforación misma.",
+      "sources": [
+        "PMID:33303076"
+      ]
+    },
+    {
+      "statement": "No sabemos con qué frecuencia los pozos de gas de 'shale' dañan el agua de casa. Un estudio de 2026 en el suroeste encontró pocas muestras por encima de un límite de agua potable.",
+      "certainty": "unknown",
+      "who_studied": "Científicos de Penn State y Syracuse analizaron 97 pozos, manantiales y arroyos en el suroeste, elegidos cerca de lugares con problemas. Ninguno pasó los límites de la EPA para plomo, arsénico o uranio. Cuatro tenían demasiado metano. Algunas sales y el metano eran más altos cerca de derrames, pero las pruebas no pudieron mostrar de dónde venían.",
+      "sources": [
+        "PMID:43095924"
+      ]
+    }
+  ],
+  "most_at_risk": "Las familias con pozos o manantiales cerca de perforación o de pozos viejos, porque nadie analiza esa agua por ellas. Las personas con asma o insuficiencia cardíaca, y las embarazadas, que viven cerca de muchos pozos activos. Cualquiera cuyo pozo de agua está en un espacio cerrado, como una fosa o un sótano, donde el gas se puede juntar.",
+  "limits": [
+    {
+      "label": "Metano en el agua de pozo, nivel para actuar de inmediato",
+      "value": "28",
+      "unit": "mg/L",
+      "note": "Es un consejo de Penn State, no un límite legal. No hay límite de agua potable para el metano.",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oye gas que silba, huele a huevo podrido adentro, o el agua salta o se puede prender? Apague las llamas, no toque los interruptores, saque a todos y llame al 911. Si viene de un pozo de petróleo o gas, llame después a la oficina de emergencias del estado: 1-800-262-3300.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/environment/program-areas/solid-waste/sw/spils.html"
+    },
+    {
+      "step": "¿Cambió su pozo después de una perforación cercana? Anote la fecha y use agua embotellada hasta tener un resultado. Avise a la compañía, y luego llame al programa estatal de petróleo y gas: 865-594-6035. Pregunte quién tiene que arreglar o reemplazar su agua.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/environment/mineral-geologic/oil-gas.html"
+    },
+    {
+      "step": "¿Van a perforar cerca? Analice su pozo antes de que empiecen, y guarde el papel. Si la compañía ofrece una prueba, pida todos los resultados. Pida a un laboratorio certificado gérmenes, bario, cloruro y metano.",
+      "cost": "varía por laboratorio",
+      "source": "https://www.tn.gov/health/waterborne.html"
+    },
+    {
+      "step": "¿Metano en su agua? Entre 10 y 28 mg/L, vigílelo y pregunte a un profesional de pozos. Con más de 28, actúe de inmediato. Una tapa con ventilación suele costar menos de $100. Un sistema que airea el agua cuesta de $1,500 a $5,000. Nunca cierre un pozo dentro de una fosa o un sótano.",
+      "cost": "desde menos de $100 hasta $5,000",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    },
+    {
+      "step": "¿Encontró un tubo viejo en el suelo, un lugar mojado o aceitoso, o agua que burbujea? Puede ser un pozo viejo. No prenda nada, no excave, y mantenga lejos a los niños. Llame al programa estatal de petróleo y gas: 865-594-6035.",
+      "cost": "gratis",
+      "source": "https://www.tn.gov/environment/mineral-geologic/oil-gas.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Programa estatal de petróleo y gas (865-594-6035)",
+      "why": "Reporte un pozo viejo abierto o con fugas.",
+      "url": "https://www.tn.gov/environment/mineral-geologic/oil-gas.html"
+    },
+    {
+      "name": "Oficina de emergencias del estado, derrames (1-800-262-3300)",
+      "why": "Si alguien está en peligro, llame primero al 911.",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/sw/spils.html"
+    },
+    {
+      "name": "Departamento de salud del estado, salud ambiental (615-741-7247)",
+      "why": "Preguntas sobre un pozo de casa, químicos o su salud.",
+      "url": "https://www.tn.gov/health/eep.html"
+    }
+  ],
+  "honest_limits": "Esta aplicación cuenta los pozos del mapa del estado en la zona de su código postal. No puede decir cuáles se sellaron ni si uno tiene fugas. Algunos pozos viejos no están en ninguna lista. La distancia por sí sola no significa daño. Los estudios de salud comparan grupos de personas, y los de aquí son de Pensilvania. Muestran relaciones, no causas, y no pueden decir qué le pasará a usted. Una prueba mala no demuestra que fue un pozo de gas. Lo que muestra un cambio es una prueba de antes de perforar. Esta tarjeta no es consejo legal.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Tennessee card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked Illinois card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. "
+}

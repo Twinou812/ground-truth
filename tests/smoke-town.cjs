@@ -1,3 +1,4 @@
+require("./strict.cjs"); // a line with a false in it fails the test
 // Optional page check: a state, a county, a town, then its report. Run like tests/smoke.cjs.
 const { JSDOM, VirtualConsole } = require(process.env.JSDOM_PATH || "jsdom");
 const { pick } = require("./pick-state.cjs");

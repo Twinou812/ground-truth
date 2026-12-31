@@ -1,0 +1,148 @@
+{
+  "id": "water-after-a-wildfire",
+  "name": "Water after a wildfire",
+  "category": "water",
+  "what_it_is": "When a fire burns through a town, the water pipes can take in harmful chemicals. The best known is benzene, which is also in smoke and gasoline. You often can't see, smell or taste it at levels that matter. In Paradise, California, most homes left standing after the 2018 fire did not have a high level. Only a test can tell.",
+  "where_it_comes_from": "Fire melts plastic pipes and meters. So much water runs out that the pipes lose pressure and can suck in smoke and melted plastic. The chemicals soak into the pipe walls and leak back out for weeks or months. After the September 2020 fires, Oregon checked 1,763 samples for benzene in burned or damaged water systems. It found some in 103. Of those, 31 were over the legal limit: 20 in Detroit, 5 at Echo Mountain near Otis, 3 in Talent, 2 at the Whispering Pines mobile home village, and 1 in Lyons and Mehama. Gates and Phoenix had none, but one Gates sample was over the limit for vinyl chloride, another chemical that can cause cancer. In Paradise, California, after a 2018 fire, benzene was found at 29% of connections to burned buildings and 2% of connections to standing homes. By October 2022, Oregon had also tested 113 home wells hurt by the 2020 fires. None had too much benzene, but 29 had coliform germs and 4 had E. coli.",
+  "health": [
+    {
+      "statement": "Benzene does cause cancer of the blood (leukemia) in people who breathe a lot of it for years.",
+      "certainty": "strong",
+      "who_studied": "The World Health Organization's cancer agency says benzene causes cancer. A review of 15 studies of workers found leukemia more often in those exposed to benzene, and more with more exposure. These people breathed it at work for years. That is far more than a few weeks of tap water after a fire.",
+      "sources": [
+        "PMID:20584305",
+        "PMID:29107678"
+      ]
+    },
+    {
+      "statement": "Lower amounts of benzene, breathed for years, likely lower the number of blood cells the body makes.",
+      "certainty": "moderate",
+      "who_studied": "Government scientists compared 250 workers who breathed benzene with 140 who did not. White blood cells and platelets were lower, even in workers with levels under the legal limit for U.S. workplaces.",
+      "sources": [
+        "PMID:15576619"
+      ]
+    },
+    {
+      "statement": "Benzene may raise the risk of leukemia in children.",
+      "certainty": "low",
+      "who_studied": "A review of 29 studies found a certain childhood leukemia a little more often when mothers were around solvents, paint or gasoline in pregnancy. A review with a Swiss study found more leukemia in children who lived very close to gas stations, but it rested on few children. Neither one measured benzene in water.",
+      "sources": [
+        "PMID:25333868",
+        "PMID:34652533"
+      ]
+    },
+    {
+      "statement": "We don't know how much harm comes from drinking or washing with fire-polluted water for days or weeks.",
+      "certainty": "unknown",
+      "who_studied": "Scientists have tested the water after fires, but we found no study that followed the health of the people who used it. The closest is a U.S. health agency study of about 155,000 Marines and sailors. Their base had solvents, some of it benzene, in its water for decades. Years later, some blood cancers were 1.2 to 1.7 times as common in them as in Marines from a base without those solvents in its water. That was a different mix of chemicals, and often months or years of use.",
+      "sources": [
+        "PMID:34423333",
+        "PMID:39446420"
+      ]
+    }
+  ],
+  "most_at_risk": "People who go back to a burned area early, before the water is tested. Homes where a building on the same water line burned, homes left empty for months, and homes with melted plastic pipe. Homes on private wells, because no water company tests them. Babies and people who are pregnant should be extra careful until a test is clear.",
+  "limits": [
+    {
+      "label": "EPA and Oregon legal limit for benzene (public water)",
+      "value": "5",
+      "unit": "ppb",
+      "note": "The violations in this app follow this limit.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "label": "When to test again, for homes",
+      "value": "1",
+      "unit": "ppb",
+      "note": "Oregon's advice for homes after a fire. Over 1 ppb of benzene, take a second sample. If that one is over 1 too, call your water company.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "label": "EPA health goal for benzene",
+      "value": "0",
+      "unit": "ppb",
+      "note": "A goal, not a rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells and the pipes in your own home",
+      "value": "none",
+      "unit": "",
+      "note": "No one checks these for you. Use 1 ppb as a yardstick.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "First, find out if there is a notice for your address. Look at the state's list at yourwater.oregon.gov/advisories.php, and call the number on your water bill. If the fire reached your area and you can't find out, use bottled water. Until you know, don't boil tap water, and wash only with cool or lukewarm water.",
+      "cost": "free; bottled water costs vary",
+      "source": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "step": "Know the notices. Boil water: boil it 1 minute. But if homes burned on your water lines, use bottled water until you hear benzene was checked. Do not drink, with or without \"do not boil\": bottled water only. Don't boil it, since that can put benzene in the air. Short, lukewarm showers with the bathroom fan on. No baths or hot tubs. Do not use: don't use it at all.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/publicnotices/do-not-drink-notice-template-wildfire.pdf"
+    },
+    {
+      "step": "During a notice, a home filter or pitcher won't make the water OK. The state's notice says filtering, adding chlorine or letting water stand won't either. Use bottled water to drink, cook, mix baby formula, make ice and brush teeth, and for pets. Wash clothes in cold water. Use a dishwasher on air dry.",
+      "cost": "cost of bottled water",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/publicnotices/do-not-drink-notice-template-wildfire.pdf"
+    },
+    {
+      "step": "When the notice is lifted, flush your own pipes before you use the water. Open windows. Run every cold tap about 5 minutes, outside ones too. Then run each hot tap until it turns cold. Run the refrigerator's water for several minutes, then change its filter. Throw out old ice and the next three batches.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "step": "Test your tap if your pipes, your meter or a building on your water line burned. Flush first. Then let the water sit unused 72 hours if you can, at least 8. Use cold water from an unfiltered kitchen tap. Throw out the first two cups, then fill the bottles. Ask an Oregon-accredited lab for the full \"EPA 524.2\" list. Benzene over 1 ppb, or anything over its legal limit? Use bottled water, flush, test again, and call your water company.",
+      "cost": "varies; ask the lab for its price",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/customer-guidance-wildfire.pdf"
+    },
+    {
+      "step": "Rebuilding, or is the lot next door burned? Ask your water company in writing if the line from the main to your meter was tested or replaced. Do this before you hook up a house or trailer. Old plastic line can keep leaking chemicals.",
+      "cost": "free to ask",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/post-wildfire-VOC-sampling-guidance.pdf"
+    },
+    {
+      "step": "On a private well? Don't drink or boil the water until it's tested. If wires or the pump look burned, don't touch them. Call a licensed well contractor. Turn off the pump's power before you look for melted pipe, tanks and caps. Test for bacteria, nitrate, arsenic and lead. If parts burned or the fire was heavy nearby, add the full 524.2 list.",
+      "cost": "bacteria test about $20 to $40; ask the lab for the other prices",
+      "source": "https://cdc.gov/environmental-health-services/php/water/private-wells-after-a-wildfire.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your water company (number on your water bill)",
+      "why": "Ask what notice covers your address, what they tested for, how long the water sat first, and the results for your street.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "name": "Oregon Health Authority (OHA) Drinking Water Services (971-673-0405)",
+      "why": "State office that oversees public water systems. Ask about a notice, or what your system had to test for after the fire.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/Pages/Program-Information.aspx"
+    },
+    {
+      "name": "OHA Domestic Well Safety Program (541-952-9254)",
+      "why": "For home wells. Ask what to test for after a fire, and if any free test or repair money is open now.",
+      "url": "https://www.oregon.gov/oha/ph/healthyenvironments/drinkingwater/sourcewater/domesticwellsafety/pages/wildfireimpacted-domestic-well-testing.aspx"
+    },
+    {
+      "name": "Accredited drinking water labs in Oregon (website)",
+      "why": "State list and map. Call first and ask: \"Do you do EPA 524.2 for homes?\" and \"What does it cost?\"",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "Well Abandonment, Repair and Replacement Fund, Oregon Water Resources Department (503-779-5763)",
+      "why": "May pay to fix or replace a home well a wildfire damaged, if it no longer gives enough water. For low to moderate income owners who live there, own no other property, and owned it before the fire. Money is limited, first come, first served.",
+      "url": "https://www.oregon.gov/owrd/programs/gwwl/warrf/pages/default.aspx"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after using the water. Free, day and night. Call 911 for trouble breathing or fainting.",
+      "url": "https://www.ohsu.edu/oregon-poison-center/contact-us"
+    }
+  ],
+  "honest_limits": "This app doesn't show live notices. When a water system is cleared, that covers its pipes, not the pipes in your home or on your land. Experts disagree on how to test. Oregon's 2020 advice for homes says to test for benzene after the water sits at least 8 hours, and notes that some researchers want 72. The state's 2022 summary of the 2020 fires says testing for benzene alone \"is not a good indicator\" of wider pollution, and its advice to water systems calls 72 hours the best wait. That is why we suggest the longer wait and the full list. Even a clean test shows only that day. The state counts are from right after the 2020 fires, not today's water. We found no price for the full test at an Oregon lab.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "NEW card for Oregon, made 2026-12-26 by the second reader from the checked California card of the same name. No base card behind it; see the second reader's note at the end. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy, so a person should open each link once. OREGON 2020 NUMBERS: studies-OR.json, entry oha-tap-water-after-fires-2020 (OHA technical report 2022, https://www.oregon.gov:443/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/PREPAREDNESS/Documents/VOC-Tech-Rpt-2022.pdf ), checked by the studies reader, not reopened here. Also OHA key findings 2022: 20 of 25 systems sampled had some chemical, seven had at least one result over an EPA limit or advisory; 'BTEX or benzene testing alone is not a good indicator of more widespread VOC contamination'. Those are counts of samples, not homes. LIMITS: OHA customer guidance, revised October 23, 2020: 5 ug/L is the limit; over 1 ug/L, take a second sample, and if it confirms, contact the water utility. EPA goal of zero for benzene: EPA's table, read. NOTICES: OHA's notice template for wildfires: 'Boiling, freezing, filtering, adding chlorine or other disinfectants, or letting water stand will not make the water safe', 'Do not take baths', 'Limit shower time (use lukewarm water and ventilate area)', 'Do not use hot tubs or swimming pools', 'Wash clothing in cold water', dishwasher on air dry, bottled water for formula, brushing teeth and ice. Pets are ours. OHA sampling guidance (October 2020): with buildings lost and pressure lost, systems should issue 'Do Not Drink- Do Not Boil'; with pressure lost but no buildings lost, a boil water notice; 72 hours is 'the optimal stagnation time'. The bottled water line under a boil notice when homes burned follows from that and from EPA 2021 ('until VOC contamination is ruled out, boiling the water or hot water use (e.g., showering) could create an inhalation risk'). We don't know if a plain 'do not use' notice has been used in Oregon. WELLS: OHA page on emergencies and wells: arsenic, nitrate, bacteria and lead, and BTEX 'depending on damage assessment results'; power, burned parts and the wider list are CDC's (https://cdc.gov/environmental-health-services/php/water/private-wells-after-a-wildfire.html ). Bacteria price from OHA's testing page (germs card). REPAIR FUND: the fund's own page (undated, but it speaks of 2026 drought declarations): 'We are now accepting applications for approximately $1 million', 'Your well is dry or was damaged by wildfire and can no longer provide enough water for household use'; yearly income limit $46,950 for one person, $129,450 for six; phone 503-779-5763. REBUILDING step: 'service lines serving destroyed structures should be either sampled for VOCs' or replaced (OHA sampling guidance); asking in writing is ours. HEALTH: same as the California card; see its notes for each study. HUMAN CHECK: a toxicologist should read the health section, and someone at 971-673-0405 the notices step. PHONES NOBODY HAS CALLED: 971-673-0405, 541-952-9254, 503-779-5763, 1-800-222-1222. || SECOND READER, 2026-12-26 (CHECK-OR-CARDS-2.md): this Oregon version has now been read against its sources. Changed: Camp Lejeune range is 1.2 to 1.7 (all myeloid cancers 1.24, acute myeloid leukemia 1.38, myelodysplastic and myeloproliferative syndromes 1.68, PMID 39446420). 'Not a good indicator' is from OHA's 2022 key findings sheet, not its long report, which calls benzene and MTBE possible markers and asks for more research. 'Most homes left standing' now names Paradise, the only place we can show it. Yardstick for wells and home pipes is 1 ppb. Step 5: OHA sheet says throw out the first two cups and flush again before the second sample; 'anything over its legal limit' is ours, because vinyl chloride went over in Gates. Phones read on agency pages: 971-673-0405 and 541-952-9254 (OHA program pages), 503-779-5763 (fund page), 1-800-222-1222 (Oregon Poison Center). Home well counts are from an interim report of October 17, 2022."
+}

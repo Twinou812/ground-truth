@@ -1,0 +1,133 @@
+{
+  "id": "hauled-water",
+  "name": "Agua acarreada y cisternas (casas sin tubería de agua)",
+  "category": "water",
+  "what_it_is": "Algunas casas de Dakota del Sur no tienen tubería de agua. Las familias llevan el agua a casa en garrafones, o en camión a una cisterna (un tanque para guardar agua, muchas veces bajo tierra). Otras la acarrean por un tiempo porque un pozo se secó o se rompió una tubería.",
+  "where_it_comes_from": "Nadie tiene un conteo completo de las casas que acarrean agua aquí. En la reserva de Pine Ridge, funcionarios calcularon en 2019 que el 95 por ciento de la gente ya tenía tubería, y nadie sabía cuántas casas faltaban. En la reserva de Cheyenne River no se permitieron conexiones nuevas de 2005 a 2019. En 2020 había más de 1,500 casas y negocios en la lista de espera, y una estación llenaba camiones para las cisternas. En noviembre de 2023, una página federal dijo que el sistema de ahí podía tratar más de 4 millones de galones al día, unas cuatro veces lo que usaba. No sabemos si la lista de espera ya se acabó. En 2026 se secaron pozos alrededor de las Black Hills. Hay estaciones de pago de agua en Black Hawk, Deadwood, Piedmont, Rapid City, Spearfish y Sturgis.",
+  "health": [
+    {
+      "statement": "Cuando las casas de la Alaska rural reciben agua por tubería, la gente probablemente tiene menos infecciones de los pulmones, la piel y el estómago.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 1,032 personas en cuatro aldeas del oeste de Alaska, 3 años antes y 3 años después de que llegaron las tuberías. El uso de agua subió de más o menos 1.5 a 25.7 galones al día por persona. Las visitas a la clínica bajaron 16% por infecciones respiratorias, 20% por infecciones de la piel y 38% por infecciones del estómago. No hubo una aldea de comparación, y una aldea donde solo algunas casas recibieron tuberías no tuvo un cambio claro.",
+      "sources": [
+        "PMID:26837837",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+      ]
+    },
+    {
+      "statement": "Vivir donde pocas casas tienen agua por tubería puede aumentar el riesgo de terminar en el hospital por neumonía, gripe o infecciones de la piel. Parece que importa tener suficiente agua para lavarse, no solo agua limpia para tomar.",
+      "certainty": "low",
+      "who_studied": "Un estudio de registros de hospital de personas nativas de la Alaska rural, de 2000 a 2004. Las regiones donde menos casas tenían agua tuvieron unas 2.5 veces las hospitalizaciones por neumonía y gripe, y unas 1.9 veces las de infecciones de la piel. Las hospitalizaciones por diarrea no fueron distintas. Comparó lugares, no personas, así que no puede comprobar la causa. Las casas con mucha gente o los bajos ingresos podrían influir.",
+      "sources": [
+        "PMID:18382002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2636427"
+      ]
+    },
+    {
+      "statement": "El agua guardada en casa probablemente se contamina con gérmenes, aunque estuviera limpia al principio.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de agua guardada en 43 casas sin tuberías en dos aldeas nativas de Alaska, de 2018 a 2019. Unas 30 de cada 100 muestras tenían bacterias coliformes, una señal de advertencia, y 2 de cada 100 tenían E. coli. Parte de esa agua venía de ríos, lluvia o hielo, así que no todos los gérmenes entraron en casa.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165469"
+      ]
+    },
+    {
+      "statement": "Una estación para lavarse las manos en casa, con su propio tanque de agua, puede ayudar a la gente a lavarse con agua limpia más seguido. Todavía no sabemos cuántas enfermedades evita.",
+      "certainty": "low",
+      "who_studied": "Entrevistas con 147 hogares en 14 comunidades nativas de Alaska que recibieron una unidad llamada Mini-PASS. De los 139 que dijeron cómo se lavan, el 65% usaba sobre todo la estación, y las casas que la tenían por más tiempo tenían más probabilidad de usarla. También parecían acarrear un poco más de agua, pero eso puede ser casualidad.",
+      "sources": [
+        "PMID:41134308"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés y niños pequeños, los mayores, las personas con el sistema inmunitario débil y las familias grandes que comparten poca agua. También es más difícil para quienes no pueden levantar o cargar mucho, no tienen camioneta o viven lejos de una estación. Las tormentas de invierno pueden cerrar caminos por días, así que una casa que acarrea agua se puede quedar sin ella.",
+  "limits": [
+    {
+      "label": "Uso de agua donde se ven beneficios para la salud",
+      "value": "8-14",
+      "unit": "gallons a day per person",
+      "note": "De una guía de capacitación para operadores de agua de Alaska. Cuenta lavarse además de tomar. Es una meta, no una ley.",
+      "source": "https://anthc.org/wp-content/uploads/2025/06/05Drinking-Water.pdf"
+    },
+    {
+      "label": "Lo que usaban las aldeas del estudio antes de las tuberías",
+      "value": "1.5",
+      "unit": "gallons a day per person",
+      "note": "Después de que llegaron las tuberías, fue de 25.7.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5557094"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Llene solo donde el agua está tratada para tomar: una estación del pueblo, del sistema rural o de la tribu. Pregunte antes, porque algunas pueden ser para el ganado. No tome agua de un arroyo, una represa o tanque para ganado, ni de un pozo viejo de molino de viento. En septiembre de 2026, una familia de las Black Hills pagó $17 por 1,300 galones para su ganado. La noticia no dice si servía para tomar.",
+      "cost": "varía; $17 por 1,300 galones en una estación",
+      "source": "https://www.insurancejournal.com/news/midwest/2026/09/11/884840.htm"
+    },
+    {
+      "step": "Guarde el agua para tomar en un garrafón de boca pequeña con tapa que cierre bien. Sírvala vaciándola, sin meter tazas. Nunca use uno que haya tenido combustible, químicos agrícolas o cloro. Límpielo seguido: lávelo con jabón de platos, enjuáguelo y agítelo con 1 cucharadita de cloro simple, sin aroma, en 1 cuarto de galón de agua. Espere 30 segundos, vacíelo y deje que se seque al aire.",
+      "cost": "varía",
+      "source": "https://dec.alaska.gov/eh/dw/resources/emergency-water-supply"
+    },
+    {
+      "step": "¿Tiene una cisterna con agua tratada, pero cree que entraron gérmenes? Los CDC dicen: cierre las válvulas del suavizador o filtro. Agregue 3 tazas de cloro simple, sin aroma, por cada 100 galones de agua. Abra cada llave hasta oler el cloro. Espere al menos 12 horas. Vacíela, llénela con agua limpia y deje correr las llaves hasta que no huela. No tome el agua antes.",
+      "cost": "lo que cuesten el cloro y volver a llenarla",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "Nunca se meta ni se asome dentro de una cisterna. El aire de adentro lo puede matar. Nunca mezcle cloro con amoníaco. Aleje a los niños de la tapa abierta. Los CDC dicen que vacíe el agua con cloro al drenaje de la ciudad. ¿No tiene? No la eche a un arroyo o lago, ni un tanque entero al sistema séptico. Bombéela a terreno abierto, lejos del pozo, la huerta y los animales.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/print/document-search/pub2476"
+    },
+    {
+      "step": "¿Entró agua de inundación, basura de una tormenta o combustible a la cisterna? No la use. El cloro no funciona bien después de una inundación, y nada que agregue quita el combustible o los químicos agrícolas. Use agua embotellada. Pida que un servicio la vacíe y la limpie desde afuera, y luego analice los gérmenes. El laboratorio del estado cobraba $20 por los coliformes en septiembre de 2026: 605-773-3368.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
+    },
+    {
+      "step": "¿No tiene nada de agua tratada? Déjela asentar o cuélela, y luego hiérvala a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura. Nunca use una estufa de campamento ni una parrilla adentro: los gases pueden matar. Para un bebé, use agua embotellada o fórmula lista para tomar. Hervir hace más fuertes el nitrato, el arsénico y el uranio, y no arregla el combustible ni los químicos agrícolas.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Pida que lo conecten, y apúntese en la lista aunque sea larga. En una reserva, llame a la oficina de agua de su tribu, y luego al Indian Health Service (Servicio de Salud Indígena), que construye agua y drenaje para casas indígenas. En otros lugares, llame al sistema de agua rural o al pueblo más cercano. Algunos han pausado las conexiones nuevas, así que pregunte cuándo.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.ihs.gov/greatplains/programs/officeofenvironmentalhealthandengineering/oehedivisionofsanitationfacilitiesconstruction"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oglala Sioux Tribe Water and Sewer (agua y drenaje de la tribu; 605-867-5804)",
+      "why": "Reserva de Pine Ridge: conexiones, cortes y dónde llenar.",
+      "url": "https://www.oglala.gov/programs/"
+    },
+    {
+      "name": "Mni Waste' Water Company, Eagle Butte (compañía de agua; 605-964-7766)",
+      "why": "Reserva de Cheyenne River: la estación para llenar y la lista de espera. La EPA y el estado la tienen como Tri-County Rural Water System.",
+      "url": "https://causeiq.com/organizations/mni-waste-water-company,272535895"
+    },
+    {
+      "name": "Rosebud Sioux Tribe Rural Water Systems (sistemas de agua rural de la tribu; 605-747-2378)",
+      "why": "Reserva de Rosebud: conexiones, cortes y dónde llenar.",
+      "url": "https://www.rosebudsiouxtribe-nsn.gov/_files/ugd/ed1fef_3fe49362a9d44205b8267392b765a747.pdf"
+    },
+    {
+      "name": "Indian Health Service (IHS, Servicio de Salud Indígena), oficinas de saneamiento de las Grandes Llanuras",
+      "why": "Agua y drenaje para casas indígenas en cualquier reserva. Pregunte quién puede recibirlo y cómo pedirlo. La página tiene una oficina para cada zona.",
+      "url": "https://www.ihs.gov/greatplains/programs/officeofenvironmentalhealthandengineering/oehedivisionofsanitationfacilitiesconstruction"
+    },
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), sistemas de agua en tierras tribales (1-800-227-8917)",
+      "why": "Pregunte si se analiza el agua de una estación tribal, y si hay algún aviso. Llame primero a la oficina de agua de su tribu. No encontramos un número para fuera de horario.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR, agencia estatal de agricultura y recursos naturales), Drinking Water Program (programa de agua potable; 605-773-3754)",
+      "why": "Pregunte si se analiza el agua de una estación del pueblo o del sistema rural, y si hay algún aviso.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    }
+  ],
+  "honest_limits": "Los números de esta tarjeta son viejos o parciales: los de Pine Ridge son de 2019 y los de Cheyenne River de 2020. Las cosas pueden haber cambiado. No encontramos un conteo del estado, de ninguna otra reserva, ni de casas con pozos secos. No encontramos una página de Dakota del Sur sobre cómo acarrear agua, limpiar una cisterna o deshacerse de su agua con cloro, ni una regla sobre quién puede vender agua acarreada, así que pregunte a quien se la lleva de dónde viene el agua. Los estudios de salud se hicieron en aldeas de Alaska. No encontramos otros iguales en Dakota del Sur. No le pueden decir si su propia agua está limpia hoy. Solo una prueba puede. Acarrear agua es un trabajo duro que las familias han hecho bien por mucho tiempo, y no tener tubería no es culpa de la familia.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes). Called December 31, 2026, number is right: 605-867-5804 (Oglala Sioux water). Only the number was checked, not the open questions. 605-964-7766 is NOT confirmed: on December 31, 2026 a recording said Tri County, and a message was left."
+}

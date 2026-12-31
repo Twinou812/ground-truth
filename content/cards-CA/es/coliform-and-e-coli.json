@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota, un tubo dañado o un mal sello. De 2002 a 2011 el estado analizó 1,146 pozos de casas en seis condados. Cerca de 1 de cada 4 (26 por ciento) tenía coliformes, desde el 14 por ciento en el condado de Monterey hasta el 33 por ciento en el condado de Tulare. Unos 3 de cada 100 tenían coliformes fecales, una señal de desechos de personas o animales. Esas pruebas son viejas, y no encontramos un conteo más nuevo para pozos de casas. El agua de la ciudad se trata, pero ahí también hay fallas. El estado dice que 19 sistemas públicos de agua pasaron el límite de E. coli en 2025.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en California.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "La guía de California para dueños de pozos dice que si se encuentran coliformes, analice una segunda muestra, elimine la causa, desinfecte el pozo y vuelva a analizar.",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Lea bien de qué tipo es, porque el paso equivocado le puede hacer daño. Llame a su compañía de agua (el número está en su factura) o mire su sitio web y las alertas de emergencia de su condado. Esta app no puede mostrar avisos al momento, y California no tiene una lista estatal pública. Los avisos también deben venir en español.",
+      "cost": "gratis",
+      "source": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/docs/2023/guidance-unsafe-water-notices.pdf"
+    },
+    {
+      "step": "'No beber, no hervir' (do not drink, do not boil), común después de un incendio forestal, es el más peligroso si se equivoca. Hervir puede soltar químicos como el benceno en el aire que respira. Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé. Use solo agua fría o tibia para ducharse y para el inodoro. Si el aviso dice 'no usar' (do not use), no toque el agua para nada.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/emp/wildfire_recovery"
+    },
+    {
+      "step": "'No beber' (do not drink) quiere decir que hervir no ayuda, y puede hacer más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, hacer hielo, cepillarse los dientes y preparar la fórmula del bebé. El estado dice que sí puede ducharse y usar el inodoro. No deje que los niños pequeños traguen el agua.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.waterboards.ca.gov/water_issues/programs/emp/wildfire_recovery"
+    },
+    {
+      "step": "¿'Hervir el agua' (boil water)? Déjela hervir a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura, como en Mammoth Lakes. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y lavar alimentos, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. Puede ducharse, pero no trague el agua. A los niños pequeños, báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si tiene pozo, analice los coliformes cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. El estado calcula un precio de unos $30 a $70. Pida al laboratorio su propia botella y pregunte qué tan rápido debe llevarla.",
+      "cost": "unos $30-$70",
+      "source": "https://www.waterboards.ca.gov/gama/docs/wellowner_guide.pdf"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua por 1 minuto (3 a más de 6,500 pies). No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato y el arsénico están bajos. La oficina de salud ambiental de su condado puede ayudarle a encontrar la causa, como una tapa rota.",
+      "cost": "varía",
+      "source": "https://www.waterboards.ca.gov/gama/docs/coc_bacteria_indicators.pdf"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Pida primero que la revise un electricista o un contratista de pozos. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su compañía de agua",
+      "why": "El número está en su factura. Pregunte qué tipo de aviso es, quién no debe tomar el agua, dónde dan agua embotellada gratis y cuándo termina. El enlace busca su sistema y la oficina estatal que lo vigila.",
+      "url": "https://sdwis.waterboards.ca.gov/PDWW/"
+    },
+    {
+      "name": "La oficina de salud ambiental de su condado (environmental health)",
+      "why": "Pozos de casas, sistemas compartidos muy pequeños (de 5 a 14 casas) y permisos de pozos. La lista del estado tiene un teléfono para los 58 condados, con fecha de mayo de 2025.",
+      "url": "https://www.cdph.ca.gov/Programs/CEH/DRSEM/CDPH%20Document%20Library/EMB/REHS/EH_Dept_Contact_List_050925.pdf"
+    },
+    {
+      "name": "Junta Estatal del Agua (State Water Board), programa SAFER (916-445-5615)",
+      "why": "¿No tiene agua segura en casa hoy? Pida ayuda aquí. Quizá no contesten de noche ni en fin de semana. Pregunte también por pruebas de pozo gratis donde vive y qué pueden pedir los inquilinos. Los hogares tribales también pueden llamar.",
+      "url": "https://waterboards.ca.gov/drinking_water/programs/safer_drinking_water/ssws_dw.html"
+    },
+    {
+      "name": "Self-Help Enterprises (pruebas de pozo 559-802-1285; agua embotellada 559-802-1284)",
+      "why": "Hogares de bajos ingresos con pozo en los condados de Fresno, Kern, Kings, Madera, Mariposa, Merced, San Joaquin, Stanislaus y Tulare. Las pruebas son gratis si sus ingresos califican. Para el agua embotellada gratis necesita una prueba del último año. Deje un mensaje con su nombre y teléfono.",
+      "url": "https://communitywatercenter.org/sjv-safe-water-resources"
+    },
+    {
+      "name": "Mapa de laboratorios acreditados por el estado",
+      "why": "Encuentre un laboratorio cerca de usted. Pida coliformes totales y E. coli, el precio y el horario para entregar la muestra.",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/"
+    },
+    {
+      "name": "EPA, agua en tierras tribales",
+      "why": "La EPA, no el estado, vigila la mayoría de los sistemas de agua manejados por tribus. Pregunte primero en la oficina de agua de la tribu. Este formulario llega a la EPA.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/forms/contact-us-about-safe-drinking-water-tribal-lands"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una prueba limpia no quiere decir que el pozo siga limpio. Una prueba común de E. coli no le dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo hace. California tiene una lista de avisos sobre el agua, pero el público no la puede ver, y el estado advierte que los registros más viejos pueden estar incompletos. Así que ninguna app ni sitio web puede prometer que muestra todos los avisos. Las pruebas de pozos del estado cubrieron solo seis de 58 condados, y solo a dueños que participaron. Los sistemas compartidos muy pequeños (de 5 a 14 casas) no están en los registros de infracciones que usa esta app.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-CA/coliform-and-e-coli.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

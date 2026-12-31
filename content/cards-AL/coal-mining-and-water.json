@@ -1,0 +1,190 @@
+{
+  "id": "coal-mining-and-water",
+  "name": "Coal mining, coal ash and your water",
+  "category": "water",
+  "what_it_is": "Coal mining breaks up rock that was sealed underground. Minerals and metals can wash out into streams and groundwater, a well can lose water, and methane, a gas that can burn, can get loose. Coal ash is what is left after a power plant burns coal. It holds metals like arsenic.",
+  "where_it_comes_from": "Longwall mining cuts out a wide block of coal deep underground, and the ground above it sinks. Above the Oak Grove mine, in western Jefferson County, homes have sunk and foundations have cracked. In March 2024 a home above that mine exploded and a person died. A state official said a year later that methane likely caused it. In October 2025 the state put off, with no end date, wider gas checks above mines. In September 2026 a news report said federal regulators had found the mine's plan for sinking ground not good enough. So don't count on someone having checked your home for gas. Wells drilled for gas are common too. More than half of the wells on the state's oil and gas list, about 9,100 of 16,200, are coalbed methane wells, which pull gas out of coal seams. Coal ash sits in 13 ponds and 3 landfills that the state has named. State fines and company tests show metals in the groundwater next to some of them. In 2023, Alabama Power told EPA it knew of no effect on any source of drinking water.",
+  "health": [
+    {
+      "statement": "Methane gas has no color, taste or smell of its own. It can build up in a closed room or well house, and then a spark can make it explode.",
+      "certainty": "strong",
+      "who_studied": "The Minnesota Department of Health, in its guide to methane in wells. It says the smell people know from kitchen gas is added later. It also says drinking water with methane in it hasn't been linked to illness, though few have studied it.",
+      "sources": [
+        "https://health.state.mn.us/communities/environment/water/wells/waterquality/methane.html",
+        "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+      ]
+    },
+    {
+      "statement": "Water with a lot of manganese may affect children's learning and attention. The studies don't all agree. Babies are the main worry, so EPA gives a special caution for them.",
+      "certainty": "low",
+      "who_studied": "A study of 362 children in Canada found lower IQ scores as manganese in tap water went up. A second Canadian study of 259 children, at lower levels, found no clear link. A review of 55 studies found that manganese in hair went with lower IQ, but found no clear effect when it combined the studies of water. A study of 643,401 children in Denmark linked water over 100 ppb with more of one type of ADHD. These studies can show a link, not prove a cause.",
+      "sources": [
+        "PMID:20855239",
+        "PMID:28716743",
+        "PMID:33008482",
+        "PMID:32955354",
+        "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+      ]
+    },
+    {
+      "statement": "People in Appalachian coal mining counties die at higher rates than people in other places, even after allowing for age. Scientists disagree about how much of that comes from the mining itself and how much from poverty, smoking and other causes.",
+      "certainty": "contested",
+      "who_studied": "Studies led by a West Virginia University researcher compared death records by county. They found more deaths in the heaviest mining counties, even after counting poverty and smoking. The university paid for two of them. A Yale team used similar records and found mining did not explain it on its own. The National Mining Association, a coal industry group, paid for that study. A University of Pittsburgh team found no link with total deaths, but 4% to 6% more cancer deaths in the counties that mined the most. Its money came from a research group funded by coal companies. All of these compared counties, not people, and none measured anyone's water. A 2026 review led by the American Cancer Society found that all 18 studies of people living near coal work, of any kind, saw more cancer deaths. Studies that counted new cancer cases were mixed.",
+      "sources": [
+        "PMID:19618791",
+        "PMID:18461350",
+        "PMID:22258162",
+        "PMID:25376412",
+        "PMID:42151008",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "We don't know whether mountaintop mining makes people living nearby sick through their water. The best review so far said the studies were too weak to decide either way. That is not the same as finding it harmless.",
+      "certainty": "unknown",
+      "who_studied": "A 2017 review by scientists at the National Institutes of Health looked at 33 studies of people. It found serious weak points in all of them. It also noted who paid: 16 of the studies did not say, 5 had money from outside the mining industry, and 7 had money from energy companies, which said they had no role in the work. The only papers that found no harm had energy company money. In August 2017 the U.S. Interior Department told the National Academies to stop a new study of this question. It was never restarted, and no report came out. We found no study like this about Alabama.",
+      "sources": [
+        "PMID:28738262",
+        "https://www.nationalacademies.org/projects/DELS-BESR-16-03/past-events"
+      ]
+    }
+  ],
+  "most_at_risk": "Families whose homes sit above an underground mine, because gas can come up and the ground can sink. Families on private wells or springs near a mine or an ash pond, since the state doesn't test home wells. Babies on formula made with high-manganese water.",
+  "limits": [
+    {
+      "label": "Methane in indoor air that can explode",
+      "value": "5 to 14",
+      "unit": "%",
+      "note": "Share of the air that is gas. A gas alarm is made to warn you long before that.",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/methane.html"
+    },
+    {
+      "label": "EPA guide level for manganese (taste and stains)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "Secondary level, not enforceable and not based on health.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA health advisory for manganese",
+      "value": "0.3",
+      "unit": "mg/L (300 ppb)",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA guide level for iron",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Secondary level for taste, color and stains. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA guide level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary level for taste. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA legal limit for selenium (public water)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "MCL, enforceable for public water systems.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for arsenic (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL. See the arsenic card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No agency sets limits for private wells. Use the levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Smell gas, hear hissing, or a gas alarm goes off? Get everyone out right away, on foot. Don't touch a switch, use a phone inside or light a match. From a safe distance outside, call 911, then your gas company. Gas from a mine may have no smell, so no smell doesn't mean no gas.",
+      "cost": "free",
+      "source": "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do"
+    },
+    {
+      "step": "Do you live above or near an underground mine? Put in a natural gas alarm, also called a methane detector. A smoke or carbon monoxide alarm doesn't do this job. Look for one that meets the NFPA 715 standard. Follow the package on where to put it, and test it often. Stores and websites sell them.",
+      "cost": "varies",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "step": "Did your water turn black, orange or cloudy, or dry up, near a mine? Don't drink it, and don't boil it. Boiling doesn't take out metals. Use bottled water, above all for a baby. Call the Alabama Surface Mining Commission, 205-221-4130, and ask for an inspector. It covers underground coal mines too. Write down dates and take photos.",
+      "cost": "free to call; cost of bottled water",
+      "source": "https://surface-mining.alabama.gov/"
+    },
+    {
+      "step": "If an underground coal mine spoils, lowers or cuts off your home's water, a state rule says the company must 'promptly' replace it. Your well or spring must have been there before the mine asked for its permit. The company must also repair, or pay for, serious damage to a home from sinking ground. Renting? Tell your landlord, and call too.",
+      "cost": "free",
+      "source": "https://admincode.alaleg.gov/api/chapter/880-X-10D"
+    },
+    {
+      "step": "Got a letter that a mine will go under your home? It should come 6 months ahead, unless the state allows less. Renters should get one too. Have a certified lab test your well, and take photos of the house. Let the company survey it, and ask for a copy. If you say no, you can lose some of the rule's protection.",
+      "cost": "free; lab test varies",
+      "source": "https://admincode.alaleg.gov/api/chapter/880-X-10D"
+    },
+    {
+      "step": "Does your well water sputter, bubble or look milky? It may hold methane. Keep flames and sparks away from the well and well house. Don't boil the gas out. Heat pushes it into your kitchen. Ask a well driller about a vented cap or a system that lets the gas out outside. Hissing or an alarm indoors? See step 1.",
+      "cost": "free to ask; repairs vary",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/methane.html"
+    },
+    {
+      "step": "Live near a coal ash pond? EPA's approval of Alabama's own permit program came out on December 28, 2026. It takes effect January 27, 2027. The state will take comments for 35 days on a permit, so ask ADEM's land office, 334-271-7730, how to hear about yours. On a well close by, ask a certified lab about arsenic, lead and selenium.",
+      "cost": "free to comment; lab test varies",
+      "source": "https://www.federalregister.gov/d/2026-26323"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Gas, fire or ground opening up. Get out first and call from outside.",
+      "url": "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do"
+    },
+    {
+      "name": "Alabama Surface Mining Commission (205-221-4130)",
+      "why": "Working coal mines: water gone bad, sinking ground, blasting. Ask for an inspector.",
+      "url": "https://surface-mining.alabama.gov/"
+    },
+    {
+      "name": "Federal mining office (OSMRE), Birmingham (205-584-4978)",
+      "why": "If the state office doesn't act on your complaint.",
+      "url": "https://osmre.gov/node/285"
+    },
+    {
+      "name": "Alabama abandoned mines office (205-945-8671)",
+      "why": "Sinking ground or trouble from coal mines left before August 1977. In danger, call 911 first. This office may not pick up at night or on weekends.",
+      "url": "https://workforce.alabama.gov/inspections/mines/abandoned-mines/"
+    },
+    {
+      "name": "ADEM Land Division (334-271-7730)",
+      "why": "Coal ash ponds and landfills, and permits.",
+      "url": "https://adem.alabama.gov/contact-adem"
+    },
+    {
+      "name": "Alabama State Warning Point, day and night (800-843-0699)",
+      "why": "A spill or black water in a creek. If someone is in danger, call 911 first.",
+      "url": "https://adem.alabama.gov/emergency-response"
+    },
+    {
+      "name": "Labs that test well water (Alabama Extension list, June 2025)",
+      "why": "Ask for iron, manganese, sulfate, arsenic, lead, selenium and pH by name. Ask the price first.",
+      "url": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a mine changed your water. Manganese and iron also come from natural rock, so a bad test alone doesn't prove it. A test from before the mining is what shows a change. The water rule has limits: 'promptly' has no number of days, the state has to agree that mining was the cause, and for underground mines it covers only mining done after October 24, 1992. It doesn't cover gas wells. The repair rule covers homes and other buildings that aren't businesses. If the owner kept the company from surveying the home, the rule no longer assumes that mining did the damage. We found no count of Alabama home wells that mining has dried up or spoiled, and no recent study of coalbed methane wells and home wells here. The ash approval doesn't cover the permits the state gave out earlier, and some old ponds stay under EPA's rules. We didn't check which towns' taps are downstream of an ash pond. Rules and phone lines can change, and this card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || COAL. OAK GROVE: https://insideclimatenews.org/news/04092026/impact-alabama-longwall-mining-regulation/ (Sept 4, 2026) and https://insideclimatenews.org/news/11042025/alabama-coal-companies-methane-monitoring-above-mines/ (April 11, 2025: official said in March 2025 'methane had likely caused the explosion'; a 6-month delay for gas plans). 'Indefinitely suspended', October 2025. No names on the card; the person who died is named in the stories. Was anything decided after September 4, 2026? One search today found nothing newer. NO SMELL: that gas from a coal seam has no added smell is common knowledge; no page read says it in so many words. HUMAN CHECK. ALARMS: NTSB page: 'Natural gas alarms, or methane detectors, can warn people'; NFPA 715. 'A smoke or carbon monoxide alarm doesn't do this job' is ours. LAW, needs a lawyer's read: 880-X-10D-.12(9): 'must promptly replace any drinking, domestic or residential water supply that is contaminated, diminished or interrupted by underground mining activities conducted after October 24, 1992', well or spring there before the permit application. 880-X-10D-.58: 'promptly repair, or compensate the owner for, material damage resulting from subsidence' (homes and noncommercial buildings); damage inside the angle of draw is presumed mine-caused, but NOT if the company was refused access for its survey; bond if not done in 90 days. 880-X-10D-.59 (https://admincode.alaleg.gov/api/rule/880-X-10D-.59 ): notice to owners AND occupants 'At least six (6) months prior to mining'. Surface mines: 880-X-10C-.25, 'shall replace the water supply of an owner of interest in real property' (read briefly; not on the card). 'The state has to agree' is our reading of how it works. HUMAN CHECK. 'Ask for a copy' of the survey is ours. The hissing line in step 6 is ours. PHONES: 205-221-4130 (state site today); 205-584-4978 and 205-945-8671: call once, may not be front desks. METHANE IN WELLS: Minnesota page. It gives no water level at which to act. GAS WELL COUNT: State Oil and Gas Board layer, December 2026, 9,106 coalbed methane of 16,242 rows; many are plugged. A river group says people report wells gone bad near them, with no count (https://blackwarriorriver.org/coalbed-methane-fracking/ , no date). ASH: Federal Register 91 FR 86044, published December 28, 2026, effective January 27, 2027; 16 units (3 landfills, 13 ponds); eight existing permits not covered until reissued; legacy ponds and old ash areas stay under EPA. State fines 2018 and 2019, company's 2023 statement and Gadsden groundwater: Inside Climate News, Dec 29, 2025. Selenium, lead and arsenic are among the metals named there. A 2025 study found metals in river mud by Plant Barry (PMID 40273523): on the studies list, not here. LEFT OUT from the Kentucky card: birth defect and early birth studies (mountaintop mines and other states' births), slurry ponds (no Alabama source read), blasting survey (no Alabama rule read), barium. Death-rate and mountaintop statements kept word for word: they cover Appalachia, and part of north Alabama is in it. HUMAN CHECK that those studies counted Alabama. The app has no mine permit layer: the Commission's file forbids passing it on without a yes. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: NO SMELL IS SETTLED: Minnesota: 'Methane gas is colorless, tasteless, and odorless'; Pennsylvania's mining agency says the same of gas above longwall mines (https://www.pa.gov/agencies/dep/programs-and-services/mining/bureau-of-mining-programs/act-54-yearly-data/methane ). Step 5 now links the whole chapter, because the 6 months are in .59 and the survey rule in .58. Saying no to the survey: .58(3)(d)3 'no rebuttable presumption will exist', and .58(1)(b)3 drops the duty to prevent damage if the company gave written notice. Abandoned mines: before August 3, 1977; after hours the page gives a staff member's own line and voicemail, so it isn't on the card."
+}

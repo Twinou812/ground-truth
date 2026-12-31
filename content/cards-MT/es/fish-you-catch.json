@@ -1,0 +1,112 @@
+{
+  "id": "fish-you-catch",
+  "name": "Pescado que usted pesca (mercurio, arsénico, PCB, dioxinas y PFOS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Montana tienen químicos que no se ven, no huelen y no tienen sabor. El más común es el mercurio, un metal que se acumula en la carne. En algunos ríos y lagos el estado también encontró arsénico, o químicos de la vieja industria y de la espuma para apagar incendios: PCB, dioxinas y PFOS.",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y algo viene de la roca y de minas viejas. Unos seres muy pequeños del agua lo cambian al tipo que se acumula en los peces. Los peces grandes y viejos que comen otros peces tienen más, como el walleye, la trucha de lago (lake trout), el lucio (northern pike) y la lobina de boca chica (smallmouth bass). La guía del estado, con fecha del 21 de abril de 2026, da límites de comidas por agua, tipo de pez y tamaño. En abril el estado también dijo que 21 límites eran nuevos o cambiaron por los PFAS.",
+  "health": [
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Es probable que los PFAS bajen la cantidad de anticuerpos que el cuerpo produce después de algunas vacunas. Los anticuerpos ayudan a combatir los gérmenes. La baja que se ve en los estudios es pequeña.",
+      "certainty": "moderate",
+      "who_studied": "Las Academias Nacionales (2022) calificaron esta relación como \"suficiente\" en adultos y niños. Una revisión de 2023 de 14 informes, con unas 4,830 personas y dirigida por científicos de una empresa de consultoría, la encontró con más claridad en las vacunas contra la difteria, la rubéola y el tétanos. Una revisión de 2024 de 17 estudios encontró solo una baja pequeña y dijo que esa evidencia va de moderada a ninguna.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños de 6 años o menos, y las mujeres embarazadas, que dan pecho o que podrían embarazarse. La guía del estado tiene una columna más estricta para ellos. También las personas que pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Walleye: el estado dice que evite comer los de más de",
+      "value": "22",
+      "unit": "pulgadas",
+      "note": "De la lista general de tamaños del estado, para aguas y peces que no están en su tabla. La guía no dice en esa página para quién es. Es un consejo, no una ley.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Lucio (northern pike): el estado dice que evite comer los de más de",
+      "value": "28",
+      "unit": "pulgadas",
+      "note": "De la lista general de tamaños del estado, para aguas y peces que no están en su tabla. La guía no dice en esa página para quién es. Es un consejo, no una ley.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Trucha de lago (lake trout): el estado dice que evite comer los de más de",
+      "value": "28",
+      "unit": "pulgadas",
+      "note": "De la lista general de tamaños del estado, para aguas y peces que no están en su tabla. La guía no dice en esa página para quién es. Es un consejo, no una ley.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "label": "Lobina de boca chica (smallmouth bass): el estado dice que evite comer los de más de",
+      "value": "15",
+      "unit": "pulgadas",
+      "note": "De la lista general de tamaños del estado, para aguas y peces que no están en su tabla. La guía no dice en esa página para quién es. Es un consejo, no una ley.",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la guía del estado sobre el pescado. Busque el lugar, el tipo de pez y su largo. ¿No puede abrirla? Llame a Fish, Wildlife and Parks al 406-444-2449 y pregunte.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "¿Pesca en el río Clark Fork, entre los ríos Bitterroot y Flathead? El estado dice que nadie debe comer ningún pescado de ese tramo, de ningún tipo ni tamaño.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "¿Está embarazada, da pecho, podría embarazarse, o alimenta a un niño de 6 años o menos? Use la columna más estricta de la guía. Para algunos peces dice que no coma nada, aunque otros sí puedan comer algo.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "¿El lugar o el pez no está en la tabla? Guíese por el tamaño. El estado dice que evite la lobina de boca chica de más de 15 pulgadas, el walleye de más de 22, y el lucio y la trucha de lago de más de 28. Una comida son 8 onzas de pescado crudo para un adulto y 4 para un niño.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "Quédese con los peces más pequeños para comer, y suelte los grandes. Haga filetes y quite la piel y la grasa, porque ahí están los PCB y las dioxinas. El mercurio está en la carne, así que no se quita al limpiar ni al cocinar.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Montana Fish, Wildlife and Parks, pesca (406-444-2449)",
+      "why": "Pregunte por el pescado de su lago o río, y por la guía más nueva.",
+      "url": "https://fwp.mt.gov/fish"
+    },
+    {
+      "name": "Departamento de salud del estado, consejos sobre el pescado (406-417-9848)",
+      "why": "Pregunte qué significan los límites para su salud.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/montana-sport-fish-consumption-guidelines-final-4.21.26.pdf"
+    }
+  ],
+  "honest_limits": "Los límites vienen de la guía del estado de abril de 2026. Leímos su tabla a ojo, dos veces, y las dos lecturas coincidieron. La tabla del estado es la que hay que seguir. Este informe nombra solo algunas aguas, y las relacionamos nosotros con los códigos postales, así que puede faltar un lugar. En 2025 el estado también dio un consejo sobre un tipo de matalote (sucker) del río Yellowstone cerca de Columbus. La guía de 2026 no nombra ese pez, y no pudimos saber si el consejo sigue vigente, así que pregunte. Si este informe no dice nada de su lago o río, eso no significa que sus peces sean seguros ni que se hayan analizado. Esta tarjeta trata del pescado que usted pesca, no del de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Montana card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ID card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Guide dated April 21, 2026: chart pages read as pictures twice, all cells agree. The general sizes are on page 7; page 11 says they apply to waters and species not listed. ASK who they are for. Yellowstone River shorthead redhorse advice of Feb 4, 2025: left out, ask if it stands."
+}

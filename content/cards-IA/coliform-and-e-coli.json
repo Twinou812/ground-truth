@@ -1,0 +1,112 @@
+{
+ "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap or a bad seal. Shallow wells are more likely to have them. City water is treated, but pipe breaks, floods and storms can lead to boil water orders. In EPA's file, 5 community water systems here have had a violation of the coliform (germ) rule since December 2021. None was for E. coli. Two are still open, at Lake MacBride Heights and Vern Acres (Ground Truth counted them in EPA's file on December 30, 2026). Those are for a missed step, not germs in the water.",
+ "health": [
+  {
+   "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+   "certainty": "strong",
+   "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+   "certainty": "strong",
+   "who_studied": "EPA's drinking water standards.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "In North Carolina, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people used wells. The estimate is about 29,400 visits a year.",
+   "certainty": "moderate",
+   "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems, from 2007 to 2013. It is a model estimate, not a count of patients.",
+   "sources": [
+    "PMID:27203131"
+   ]
+  },
+  {
+   "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+   "certainty": "moderate",
+   "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+   "sources": [
+    "PMID:27854523"
+   ]
+  }
+ ],
+ "limits": [
+  {
+   "label": "EPA health goal",
+   "value": "0",
+   "unit": "",
+   "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "What a well test should show",
+   "value": "absent",
+   "unit": "",
+   "note": "If a test finds any coliform bacteria, find how they get in, disinfect the well and test again.",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "label": "Private wells",
+   "value": "none",
+   "unit": "",
+   "note": "EPA has no limits for private wells. The state says no state or national water quality rule covers them, so no one checks unless the owner asks.",
+   "source": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Heard there is an order about your water? Call your water company (the number is on your bill), or the state on a weekday: 515-725-8200. We found no public list of boil water orders for Iowa, only news releases about some. Ask which kind it is: 'boil,' 'do not drink' or 'do not use.' The steps are different.",
+   "cost": "free",
+   "source": "https://www.iowadnr.gov/topics/advisory"
+  },
+  {
+   "step": "'Boil water' notice: boil hard for 1 minute (3 minutes is fine too), then let it cool. Do this for drinking, cooking, ice, brushing teeth and pets, even with a filter. For a baby, use ready-to-feed formula if you can. Give small children a sponge bath. Boiling kills germs. It doesn't take out lead, nitrate, metals, algae toxins or fuel.",
+   "cost": "free",
+   "source": "https://www.cdc.gov/water-emergency/about/index.html"
+  },
+  {
+   "step": "'Do not drink' notice, or water that smells like fuel: don't boil it. Boiling doesn't help, and it makes nitrate and arsenic stronger. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. If the notice says 'do not use,' don't wash with it either.",
+   "cost": "cost of bottled water",
+   "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+  },
+  {
+   "step": "On a well? The state says to test for bacteria at least once a year. Test again after a flood, or if the water changes. In nearly every county the state pays for the test: ask your county health office. Questions, or need a lab? Call the State Hygienic Laboratory on a weekday: 800-421-4692.",
+   "cost": "free in nearly every county",
+   "source": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program"
+  },
+  {
+   "step": "Test found germs? Use bottled water until a new test finds no coliform. If you have none, boil hard for 1 minute. Boiling makes nitrate and arsenic stronger, so don't give boiled well water to a baby unless a test shows both are low.",
+   "cost": "varies",
+   "source": "https://www.cdc.gov/water-emergency/about/index.html"
+  },
+  {
+   "step": "Then find how germs get in, like a cracked cap or a septic tank close by. A well contractor can look, and can disinfect the well. Springs are harder, and may need a UV light all the time. Test again after, and once more later, because germs can come back.",
+   "cost": "varies",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "step": "After a flood, stay away from the well pump and don't turn it on. It can shock you, even in rubber boots and gloves. Don't drink the water or wash with it. Call a well contractor. Have the well disinfected and tested before you use it. Boiling won't take out farm chemicals or fuel.",
+   "cost": "varies",
+   "source": "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your water system (number on your water bill)",
+   "why": "Ask if a boil notice is on, and when it ends.",
+   "url": "https://www.epa.gov/ccr"
+  },
+  {
+   "name": "State natural resources department (515-725-8200)",
+   "why": "It checks public drinking water. Ask for the water supply staff. For your own system, call it first.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report"
+  }
+ ],
+ "honest_limits": "Germs in a well can come and go, so one good test doesn't mean the well stays that way. A standard E. coli test doesn't tell you whether the dangerous kinds are there. Area data says nothing about your own well; only testing does. We found no public list of boil water orders for Iowa, so this report can't tell you if there is one now. Two of the studies here were done in North Carolina, not Iowa.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Iowa card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE, MN or ND card. The Spanish is an AI translation and no Spanish speaker has read it."
+}

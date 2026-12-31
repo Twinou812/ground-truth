@@ -168,7 +168,7 @@ for (const d of offered) {
     if (n.url && !/^https:\/\//.test(n.url)) throw new Error(`${where}/state.json note ${i + 1}: link must start with https://`);
     if (n.fish && n.section !== "fish") throw new Error(`${where}/state.json note ${i + 1}: a note with do-not-eat fish advice stands in section fish`);
     if (n.fish) {
-      if (!n.url || !/^\d{4}-\d\d-\d\d$/.test(n.fish.as_of ?? "") || !n.fish.none?.length) throw new Error(`${where}/state.json note ${i + 1}: its fish advice needs the day we last saw it, the note's link and at least one water`);
+      if (!n.url || !/^\d{4}-\d\d(-\d\d)?$/.test(n.fish.as_of ?? "") || !n.fish.none?.length) throw new Error(`${where}/state.json note ${i + 1}: its fish advice needs the day we last saw it (or, for old advice, the month it was written), the note's link and at least one water`);
       for (const x of n.fish.none) {
         both(x.what ?? {}, `${where}/state.json note ${i + 1} fish, which`);
         both(x.from ?? {}, `${where}/state.json note ${i + 1} fish, where`);
@@ -176,9 +176,21 @@ for (const d of offered) {
         if (x.zips && !(x.zips.length && (n.counties || x.zips.every((z) => n.zips?.includes(z))))) throw new Error(`${where}/state.json note ${i + 1}: its fish advice names a ZIP code the note isn't shown for`);
       }
     }
+    if (n.heading) both(n.heading, `${where}/state.json note ${i + 1} heading`);
+    if (n.heading && n.section !== "water") throw new Error(`${where}/state.json note ${i + 1}: only a water note has a heading`);
+    if (n.systems && !(n.systems.length && n.systems.every((p) => /^[A-Z0-9]{9}$/.test(p)))) throw new Error(`${where}/state.json note ${i + 1}: systems is a list of water system numbers`);
+    // The systems a box names are marked in the list, so the box must say which they are.
+    if (n.heading && !(n.about ?? n.action?.systems)?.length) throw new Error(`${where}/state.json note ${i + 1}: a note with a heading says which water systems it names (about, or its action's systems)`);
+    if (n.about && !(n.heading && n.about.every((p) => /^[A-Z0-9]{9}$/.test(p)))) throw new Error(`${where}/state.json note ${i + 1}: about is a list of water system numbers, for a note with a heading`);
+    if (n.advice !== undefined && !(n.advice === true && n.systems)) throw new Error(`${where}/state.json note ${i + 1}: advice is true, for a note inside a water system's record`);
+    if (n.first !== undefined && !(n.first === true && n.systems)) throw new Error(`${where}/state.json note ${i + 1}: first is true, for a note inside a water system's record`);
+    if (n.newer_under && !(n.systems?.length === 1 && n.newer_under.length && n.newer_under.every((w) => ["nitrate", "arsenic", "uranium", "radium", "alpha"].includes(w) && n.en.toLowerCase().includes(w)))) throw new Error(`${where}/state.json note ${i + 1}: newer_under is what a newer test of one system is under the limit for, and the note says so`);
+    if (n.basis) both(n.basis, `${where}/state.json note ${i + 1} basis`);
+    if (n.systems && (n.section !== "water" || n.counties || n.zips || n.not_counties || n.heading)) throw new Error(`${where}/state.json note ${i + 1}: a note inside a water system's record is in section water and has no places or heading of its own`);
     if (n.action) {
       both(n.action, `${where}/state.json note ${i + 1} action`);
       if (typeof n.action.priority !== "number") throw new Error(`${where}/state.json note ${i + 1}: its action needs a priority`);
+      if (n.action.systems && !(n.action.systems.length && n.action.systems.every((p) => /^[A-Z0-9]{9}$/.test(p)))) throw new Error(`${where}/state.json note ${i + 1}: its action's systems is a list of water system numbers`);
     }
   }
   // Every report says if the state's fish list was read, so silence is never taken for "no warning".
@@ -197,9 +209,14 @@ for (const d of offered) {
   const extra = own.filter((id) => (!baseCards.has(id) || wrote.has(id)) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   const far = farInZip(d);
+  // A system from the state next door brings that state's own notes on it, so its advice doesn't stop at the line.
+  const beside = new Map((maybe(`public/data/${d}/neighbors.json`, {}).systems ?? []).map((w) => [w.pwsid, w.state]));
+  const nextDoor = offered.filter((o) => o !== d).flatMap((o) => (info[o].notes ?? [])
+    .filter((n) => (n.systems ?? (n.heading ? (n.about ?? n.action?.systems) : []) ?? []).some((p) => beside.get(p) === o))
+    .map(({ zips, counties, not_counties, ...n }) => ({ ...n, next_door: o })));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: s.notes ?? [], fish_list: s.fish_list, ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

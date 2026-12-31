@@ -1,0 +1,148 @@
+{
+  "id": "algae-toxins",
+  "name": "Toxins from blue-green algae",
+  "category": "water",
+  "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+  "where_it_comes_from": "Blooms are most common in warm months, but not only then. Toxins can get into tap water when a water system draws from a lake or river with a bloom. That happened in Salem in 2018. Toxins from Detroit Lake reached the city's tap water, and young children and other people at higher risk were told not to drink it. The state's records show two do-not-drink notices: May 29 to June 2, and June 6 to July 3. After that, Oregon made its own testing rule. In 2026, 65 water systems that use lakes or rivers had to test every two weeks from May through October. In 2025 the tests found toxins 41 times in water before treatment, and not once in treated water. Wells are not usually affected.",
+  "health": [
+    {
+      "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+      "certainty": "strong",
+      "who_studied": "Oregon's health authority and CDC warn about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+      "sources": [
+        "https://www.oregon.gov/oha/ERD/Pages/Recreational-advisory-issued-for-Detroit-Reservoir-11.16.2026.aspx",
+        "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+        "PMID:26995270",
+        "PMID:36422978"
+      ]
+    },
+    {
+      "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+      "certainty": "moderate",
+      "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+      "sources": [
+        "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+        "PMID:16606468",
+        "PMID:33332289"
+      ]
+    },
+    {
+      "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+      "certainty": "strong",
+      "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+        "PMID:9516222"
+      ]
+    },
+    {
+      "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+      "certainty": "low",
+      "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+      "sources": [
+        "PMID:42784297"
+      ]
+    }
+  ],
+  "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+  "limits": [
+    {
+      "label": "Oregon advice for tap water, microcystins: young children and others at higher risk",
+      "value": "0.3",
+      "unit": "ppb",
+      "note": "Above this, children under 6 and other people at higher risk should not drink the tap water. The same as EPA's 10-day advice level. The state page writes it as ug/L.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Oregon advice for tap water, microcystins: everyone",
+      "value": "1.6",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Oregon advice for tap water, cylindrospermopsin: young children and others at higher risk",
+      "value": "0.7",
+      "unit": "ppb",
+      "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "Oregon advice for tap water, cylindrospermopsin: everyone",
+      "value": "3",
+      "unit": "ppb",
+      "note": "Above this, no one should drink the tap water.",
+      "source": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "none",
+      "unit": "",
+      "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+      "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you go to a lake or river, look at the state's list and map of advisories, in English and Spanish. It covers only some places, so no advisory doesn't mean no bloom. If the water looks foamy, scummy or like paint, stay out and keep children and dogs out. When in doubt, stay out.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/PH/HealthyEnvironments/Recreation/HarmfulAlgaeBlooms/Pages/Blue-GreenAlgaeAdvisories.aspx"
+    },
+    {
+      "step": "Did your dog go in? Rinse it with clean tap water right away and don't let it lick its fur. If it vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Fast care can save its life.",
+      "cost": "free to rinse; vet costs vary",
+      "source": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "step": "Never boil water to get rid of these toxins. Boiling doesn't remove them, and it can break open the algae and let more out. Camping filters and most home filters don't remove them either.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    },
+    {
+      "step": "Did your water system send a do-not-drink notice for algae toxins? Read who it covers. Those people should use bottled water to drink, cook, mix baby formula, brush teeth, and fill CPAP machines or nebulizers. So should pets. Showers, baths and washing dishes are fine, but watch that small children don't swallow the water. On dialysis? Call your clinic right away.",
+      "cost": "cost of bottled water",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/TREATMENT/Documents/algae/FAQ-Cyanotoxin-HA-All.pdf"
+    },
+    {
+      "step": "Do you draw your home's water from a lake or river? When there is a bloom, use bottled water or another source for drinking and cooking. The state says only reverse osmosis units, and carbon units certified to remove microcystins (NSF P477, or NSF/ANSI 53 for microcystins), are known to work.",
+      "cost": "varies",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/TREATMENT/Documents/algae/FAQ-Cyanotoxin-HA-All.pdf"
+    },
+    {
+      "step": "Don't eat fish or shellfish from water with an active bloom. The state says the risks are unknown.",
+      "cost": "free",
+      "source": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/faqs.aspx"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA), algae bloom health questions (971-673-0482)",
+      "why": "Ask about an advisory, or report that a person or animal got sick.",
+      "url": "https://www.oregon.gov/oha/ERD/Pages/Recreational-advisory-issued-for-Detroit-Reservoir-11.16.2026.aspx"
+    },
+    {
+      "name": "Poison control (1-800-222-1222)",
+      "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+    },
+    {
+      "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+      "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+      "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+    },
+    {
+      "name": "Your water system (number on your water bill)",
+      "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was.",
+      "url": "https://yourwater.oregon.gov/cyanocounty.php"
+    },
+    {
+      "name": "OHA Drinking Water Services (971-673-0405)",
+      "why": "State office for public water systems. Its website lists do-not-drink notices in force today.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    }
+  ],
+  "honest_limits": "This app doesn't show live advisories, and blooms can change in a day. The state says only a fraction of Oregon's lakes and rivers are checked. The tap water rule covers two toxins and only some water systems. It doesn't cover homes that draw their own water. The 2025 count is of tests, not of people who got sick. An advisory for a lake is about swimming, not about tap water. In November 2026 the state put one on Detroit Reservoir, the lake above the river that Salem drinks from. On November 30 it was lowered to a precaution: toxins were under the guide for people but still over the guide for dogs. Those notices say nothing about Salem's tap water. We checked the state's list on December 26, 2026, but could not read its table of lakes.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Oregon card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. SHARED SOURCES: (a) Domestic Well Safety Program 541-952-9254: OHA Lower Umatilla news release of July 16, 2026, its questions page and the landlord testing page all print it. (b) Test advice and prices, OHA testing-recommendations page (undated): coliform and E. coli every year $20 to $40, nitrate every year $20 to $40, arsenic every 3 to 5 years $25 to $45, sample to the lab within 24 hours, results usually 1 to 3 business days, arsenic up to 10 business days or longer. (c) Labs: OHA labs page links the accredited lab search and a map (https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24, not opened). It says to call labs directly to confirm what they test. (d) OSU Extension Well Water Program 541-713-5009 on https://wellwater.oregonstate.edu (stored copy Oct 22, 2026). The same number was listed under one staff member's name on a 2022 event page, so it may be one person's desk. (f) EPA Region 10 tribal drinking water, general program line 206-553-6253, https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators (stored copy Dec 16, 2026). (e) OHA Drinking Water Services 971-673-0405, on OHA's Lower Umatilla questions page and in SOURCES-EXTRA.md. || ALGAE TOXINS: a WHOLE new card, no base card behind it. SALEM: the state's own advisory records: https://yourwater.oregon.gov/advisorydetails.php?ISN=339 (May 29 to Jun 02, 2018, do not drink, cyanotoxins) and ISN=371 (Jun 06 to Jul 03, 2018). Who: OPB, June 29, 2018 (https://opb.org/news/article/oregon-algae-toxins-salem-water): 'still under a drinking water advisory for vulnerable populations'. OPB, June 2, 2018 (https://opb.org/news/article/salem-drinking-water-safe-advisory-lifted): Detroit Lake flows into the North Santiam, Salem's source; believed to be the first time in Oregon. No page read gives the measured level or the number of people. Salem now adds ozone when toxins are found (city page, undated). RULE: OAR 333-061-0540 (oregon.public.law): every two weeks, May 1 to October 31, weekly at higher raw levels. 65 SYSTEMS, 41 raw detections in 2025 (27 cylindrospermopsin, 14 microcystins), none in finished water: OHA training slides, April 22, 2026 (https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/TREATMENT/Documents/algae/2026-cyano-training.pdf). 2026 season results not found as a total. The results table showed every treated sample as not detected in the part I could read; its last fifth was cut off. ADVICE LEVELS: https://yourwater.oregon.gov/cyanocounty.php : 0.3 and 1.6, 0.7 and 3 ug/L, for finished water. The state sheet of July 2019 calls healthy people 'aged 6 and older' and children 'younger than 6'; EPA's table (updated June 23, 2026) says bottle-fed infants and pre-school children. EPA: 'not regulations'. AT RISK LIST: EPA fact sheet (pregnant, nursing, liver conditions, dialysis, elderly) and OHA sheet. OHA says nursing mothers should go on nursing if they drink bottled or well water. BOILING: OHA FAQ: 'Boiling water will not remove cyanotoxins'; 'Boiling will split cyanobacteria cells open'. FILTERS: OHA sheet of July 2019 names reverse osmosis and carbon certified under NSF P477; NSF may have moved this claim into another standard since. HUMAN CHECK. 'Some home units' certified for microcystins only. WELLS: OHA FAQ: campsite wells 'are not usually impacted by blooms'. BROWSER CHECK: the lake table did not come through; the page says the South Umpqua and Umpqua have a permanent advisory, and that it has a map; the English and Spanish claim is from SOURCES-EXTRA.md. DETROIT, Nov 16, 2026: recreational advisory, precaution since June 12; phone 971-673-0482 from that page. HUMAN CHECK if it still stands. PHONES: poison control 1-800-222-1222 on CDC's symptoms page (reviewed Nov 10, 2026); 1-888-426-4435 on CDC's vet page, which says it charges a fee and also lists the Pet Poison Helpline, 1-855-764-7661. The 911 line is common sense, not quoted. HEALTH: PMID 26995270 (abstract only); PMID 36422978 (one dog, SW England, 45 minutes); PMID 16606468: 1.7 (1.0 to 2.8) for any symptom, 2.1 (1.1 to 4.0) respiratory; only 37% finished the follow-up; self-reported. PMID 33332289: 421 events, all harmful algae, salt water too. PMID 9516222: 116 of 130 patients got sick, 101 met the case definition, 50 died; CDC-led study. PMID 42784297: liver OR 2.13 (1.29 to 3.53), two estimates; 'about twice as common' is a plain reading of odds. It wasn't registered in advance. The cancer question is left out: no human review was read that settles it. HUMAN CHECK: a clinician or toxicologist, and a vet, should read the health section. PHONES NOBODY HAS CALLED: 971-673-0482, 971-673-0405, 1-800-222-1222, 1-888-426-4435. || SECOND READER, 2026-12-26 (see CHECK-OR-CARDS-1.md): Detroit downgraded November 30, 2026 (https://www.oregon.gov/oha/ERD/Pages/Recreational-use-advisory-for-Detroit-Reservoir-downgraded-to-precaution-11.30.2026.aspx). Dogs 'minutes to days': CDC vet page. CPAP and nebulizers: OHA sheet, July 2019. Formula in a do-not-drink notice: CDC. The dialysis line is ours, from the 1996 deaths and EPA's at-risk list. Fish now cites OHA's FAQ page, which says it. NSF/ANSI 53 now covers microcystins too: https://blog.ansi.org/ansi/microcystins-cyanobacteria-drinking-water/ . Neither covers the other toxin, cylindrospermopsin."
+}

@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un mal sello. El agua de la ciudad se trata, pero las roturas de tubos, las inundaciones y las tormentas pueden causar avisos de hervir el agua. En el archivo de la EPA, 8 sistemas de agua comunitarios de aquí han tenido una infracción por E. coli desde diciembre de 2021, y todas aparecen como resueltas (Ground Truth los contó el 29 de diciembre de 2026). El estado dice que corren más riesgo los pozos excavados a mano, los que están cerca de un lago y los de antes de 1996.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En Carolina del Norte, los gérmenes en pozos privados probablemente causaron casi todas las visitas a emergencias por enfermedades del estómago ligadas al agua, aunque solo cerca de un tercio de la gente usaba pozos. El cálculo es de unas 29,400 visitas al año.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios, de 2007 a 2013. Es un cálculo hecho con un modelo, no una cuenta de pacientes.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+      "source": "https://dep.nj.gov/privatewells/treatment/"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no tiene límites para pozos privados. Nueva Jersey pide una prueba cuando se vende la casa, y cada cinco años si se renta. Lo demás le toca al dueño.",
+      "source": "https://dep.nj.gov/privatewells/pwta/"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo), o mire su sitio web. Pregunte de qué tipo es: 'boil' (hervir) o 'do not drink' (no tomar). Los pasos son distintos. El estado dice que estos avisos deben llegarle en 24 horas. ¿No le contestan? Llame al número del estado para emergencias de agua: 609-292-2957.",
+      "cost": "gratis",
+      "source": "https://www.nj.gov/dep/watersupply/pdf/water-advisory-factsheet.pdf"
+    },
+    {
+      "step": "Aviso de hervir ('boil water'): hierva el agua a borbotones por 1 minuto (3 también está bien) y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Tiene pozo? El estado dice que busque gérmenes cada año. Hágalo otra vez después de una inundación, o si el agua cambia. Use un laboratorio certificado, y pregunte qué tan rápido debe llegar la muestra.",
+      "cost": "varía por laboratorio",
+      "source": "https://dep.nj.gov/privatewells/testing/"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Después busque por dónde entran los gérmenes, como una tapa rota o un tanque séptico cercano. Llame al departamento de salud local, o contrate a un especialista en pozos para que lo revise y lo desinfecte. Haga otra prueba después, y una más a los pocos meses, porque los gérmenes pueden volver.",
+      "cost": "varía",
+      "source": "https://dep.nj.gov/privatewells/treatment/"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. No tome el agua ni se lave con ella. Llame a un especialista en pozos. Pida que desinfecten y analicen el pozo antes de usarlo. Hervir no quita los químicos agrícolas ni el combustible.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte si hay un aviso y qué dice que haga.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Oficina estatal de agua potable (609-292-5550)",
+      "why": "Pregunte por un aviso si su compañía de agua no contesta. En una emergencia: 609-292-2957.",
+      "url": "https://dep.nj.gov/watersupply/contact-us/"
+    },
+    {
+      "name": "El departamento de salud local",
+      "why": "Se encarga de los pozos y los sistemas sépticos de su pueblo. La página del estado tiene un mapa para encontrar el suyo.",
+      "url": "https://www.nj.gov/health/lh/community/"
+    },
+    {
+      "name": "Personal estatal de pozos privados (609-292-2957)",
+      "why": "Pregunte qué significa una prueba de pozo y qué hacer después.",
+      "url": "https://dep.nj.gov/watersupply/contact-us/"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una buena prueba no significa que siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. No encontramos una lista pública de los avisos de hervir de hoy para todo el estado, así que esta aplicación no puede mostrarlos. Dos de los estudios de aquí se hicieron en Carolina del Norte, no en Nueva Jersey.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "New Jersey card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. 24-hour rule from the state's fact sheet (version 2, February 2021)."
+}

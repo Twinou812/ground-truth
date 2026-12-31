@@ -1,0 +1,96 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. Coal mining can add sulfate too, because the rock around coal can hold sulfur. A federal project watched home wells near surface mines in Kentucky, Virginia and West Virginia in 2000 and 2001. The highest sulfate was 991 mg/L in one well. That is not a typical one. Two other natural metals, iron and manganese, can turn water rusty or black. In old Kentucky records, half the wells and springs had more than about 0.04 to 0.11 mg/L of manganese, depending on the river area. The highest levels were in the eastern coalfield and the outer Bluegrass.",
+  "most_at_risk": "Babies on formula mixed with well water, and visitors or new residents not used to high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them. Families near coal mines should take a strong smell indoors more seriously, because the gas can build up in a house too.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days. Stains and taste start lower, at about 0.05 mg/L.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Rotten egg smell in the air or the house, and not only in the water? It could be a gas leak. Leave right away and get everyone out. Don't touch a switch or anything electric, don't use a phone inside, and don't light a match. From a safe distance outside, call 911, then your gas company. If the smell comes only from the water, go on to the next steps.",
+      "cost": "free",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Switch to bottled water or ready-to-feed formula today, until you have a manganese result. If manganese is over 0.3 mg/L, everyone should find other water for daily drinking. Bathing is fine. Don't boil it. Boiling can make manganese stronger.",
+      "cost": "cost of bottled water",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Did the smell, color or taste start after mining or blasting near you? Call the state mine office for your county. In the east: Pikeville 606-433-7726, Hazard 502-764-1159, Middlesboro 606-248-6166. In the west: Madisonville 502-764-1970. If the smell is strong indoors, go outside and call 911 first.",
+      "cost": "free",
+      "source": "https://eec.ky.gov/Natural-Resources/Mining/Reclamation-Enforcement/Pages/Regional-Branch-Offices.aspx"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. Start with your county health department. At Murray State University, germs cost $50 and nitrate $25. In coal country, also ask a certified lab for iron, manganese, sulfate and arsenic by name.",
+      "cost": "varies; about $75 for both at Murray State",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorine in the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Germ tests, and help finding out if sewage is reaching the well.",
+      "url": "https://www.chfs.ky.gov/agencies/dph/dafm/Pages/lhd.aspx"
+    },
+    {
+      "name": "Kentucky certified drinking water labs (state list, April 2025)",
+      "why": "Ask for sulfate, iron and manganese by name, and ask the price first. Ask how to take a sample for hydrogen sulfide.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/LabCert/Documents/KYCertifiedDWLaboratoryList.pdf"
+    },
+    {
+      "name": "State mine office, Pikeville (606-433-7726)",
+      "why": "If it started after mining or blasting in the far east. The page lists the office for every county.",
+      "url": "https://eec.ky.gov/Natural-Resources/Mining/Reclamation-Enforcement/Pages/Regional-Branch-Offices.aspx"
+    },
+    {
+      "name": "Kentucky Division of Water (DOW), main office (502-564-3410)",
+      "why": "On a public system: if your town's water is brown or smells and you can't get answers.",
+      "url": "https://eec.ky.gov/Environmental-Protection/Water/Pages/Regional-Offices.aspx"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Clear water can hold manganese, a well can smell fine and still have germs, and a smelly well may still test fine. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal limit for manganese, so the violations in this app's report say nothing about it. The Kentucky manganese numbers are old and come from many kinds of wells and springs. We found no Kentucky map of smelly or high-sulfate wells, and no lab price for metals.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Kentucky card written 2026-12-26 by an AI helper. Pages were read on 2026-12-26 through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) 502-564-3410 is the Division of Water's main line (Water Referral Directory, 'REVISED MAR 2026') and is also printed for the Frankfort regional office. Desk lines for wells, lead and boil notices were left out because at least one is a named staff member's. (b) Well advice: https://eec.ky.gov/Environmental-Protection/Water/GW/Pages/GWOwnerAssist.aspx (stored Dec 22, 2026): test yearly at a certified lab for bacteria and others 'such as nitrates'; after a flood don't drink, wash, or turn on the pump; all work on a well must be by a Kentucky Certified Water Well Driller. (c) Labs: state list revised April 28, 2025, 66 labs, 43 of them in Kentucky by the source writer's count. Our tool could not line up which lab is certified for what, so no lab is named. DOWLabCertification@ky.gov is the program's mailbox (state wells fact sheet, June 2024). No Kentucky lab's price for arsenic, lead or metals was found. (d) Prices: Murray State University Biology, 270-809-2687, coliform and E. coli $50, nitrate and nitrite strip $25 (page has no date). Northern Kentucky Health Department $200 for an inspection and up to two samples, 'fecal and total coliform only', counties Boone, Campbell, Grant, Kenton (https://nkyhealth.org/cisterns). Other counties set their own fee. Greenup's phone was marked 'call first' and is left out. (e) KRS 211.345 (Justia copy, read by the source writer): the state health department 'shall establish a program for testing' private water when the owner or user asks. It doesn't say free. HUMAN CHECK. (f) County health department finder https://www.chfs.ky.gov/agencies/dph/dafm/Pages/lhd.aspx opens and links by county. (g) EPA's Safe Drinking Water Hotline number is still on some Kentucky pages. It is not printed here because EPA's own page no longer shows it. || SULFATE AND SMELL. 991 mg/L: OSMRE 2002, in the tables of the 2017 NIH review (PMID 28738262), five sites in Virginia, West Virginia and Kentucky, November 2000 to December 2001; the table doesn't say which state that well was in (West Virginia card notes). INDOOR GAS: a West Virginia study measured high hydrogen sulfide inside homes near mines (see that state's card). Not a Kentucky finding, so only the caution is used. MANGANESE: KGS Report of Investigations 16, metals chapter: medians 0.06, 0.04 and 0.11 mg/L by river basin group, highest in the Eastern Coal Field and outer Bluegrass (studies row 10). Dates not found. MANGANESE ADVICE: EPA 2004 advisory read from a copy on South Dakota's state site (West Virginia card); Massachusetts page for boiling, bathing and everyone over 0.3. Sulfate over 500: EPA report. MINE OFFICES: state page stored November 9, 2026; the 502 numbers for Hazard and Madisonville may ring one desk. 'Open windows and go outside' is ours. No Kentucky page on smell or manganese in wells was found except an archived KGS question page (2018). || SECOND READER, 2026-12-27 (see CHECK-KY-CARDS-1.md): gas leak step added first (LG&E-KU page: rotten egg odor, leave, then call 911 and the gas company; the switches line is ours). Old step told people to open windows during a strong indoor smell. Mine office numbers and manganese medians reopened and match. Dec 27, 2026: the first step now has the words of the shared card's gas leak step (JOB96: NTSB, CPSC and PHMSA), which also say to get everyone out and not to use a phone inside."
+}

@@ -1,0 +1,84 @@
+{
+  "where_it_comes_from": "En Oregón, la mayor parte del arsénico en el agua subterránea es natural. Se disuelve de la roca y del suelo, y el estado dice que a menudo se encuentra junto con roca volcánica. Puede aparecer en cualquier parte del estado. Cuando se venden casas con pozo, hay que analizar el pozo. Cerca de 1 de cada 10 de esas pruebas de arsénico pasó el límite, dijo el estado en 2023. En la cuenca de Harney (Harney Basin, cerca de Burns), un estudio del estado de 2018 encontró 28 de 91 pozos con 10 ppb o más. En diciembre de 2026, algunos sistemas pequeños de agua en los condados de Malheur, Jackson y Lane tenían avisos de no tomar el agua por arsénico.",
+  "most_at_risk": "Las personas que toman agua de pozo privado sin tratar por muchos años en zonas con mucho arsénico. Los bebés y los niños pequeños tienen riesgo más pronto: la autoridad de salud de Oregón dice que deben dejar de tomar de inmediato el agua con más de 35 ppb. Hay algunas pruebas de que el arsénico puede dañar un embarazo, pero los estudios no lo han resuelto. Las personas que viven en parques de casas móviles u otros lugares con su propio pozo pequeño deben pedir al dueño o administrador el resultado de arsénico más reciente.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA (agua pública)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL (nivel máximo de contaminante, 0.010 mg/L), obligatorio para los sistemas de agua pública desde 2006. La meta de salud (MCLG) es 0. \"ppb\" quiere decir partes por mil millones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Consejo de Oregón para pozos de casa",
+      "value": "35",
+      "unit": "ppb",
+      "note": "Por encima de 35, la autoridad de salud de Oregón dice que nadie debe tomar el agua ni cocinar con ella, y que los niños pequeños, sobre todo los bebés, deben dejar de tomarla de inmediato. De 10 a 35 ppb, dice que considere no usarla para tomar, cocinar ni lavar frutas y verduras. Es un consejo, no un límite legal.",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El límite público de 10 ppb es una buena referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla puede hacerlo más fuerte. Bañarse está bien hasta 500 ppb si nadie traga el agua, dice el estado, así que vigile a los niños pequeños. Con 500 ppb o más, no use el agua para nada en la casa.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "step": "¿Pasa de 10 ppb? Use agua embotellada para tomar, cocinar, preparar fórmula de bebé y lavar frutas y verduras hasta que el agua esté tratada. Tampoco se la dé a las mascotas. Si pasa de 35 ppb, nadie debe tomarla ni cocinar con ella, y los bebés y los niños pequeños deben dejar de tomarla de inmediato.",
+      "cost": "varía",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Documents/Arsenic%20fact%20sheet%20English.pdf"
+    },
+    {
+      "step": "Si alquila, o si su agua viene de un parque o vecindario pequeño, pida el resultado de arsénico más reciente. ¿Va a comprar una casa con pozo? Pida los resultados de arsénico, nitrato y coliformes antes de firmar. El vendedor debe hacer la prueba, pero tiene hasta 90 días para mandarle los resultados. Las casas que usan un manantial no están cubiertas.",
+      "cost": "gratis",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/Testing-Regulations.aspx"
+    },
+    {
+      "step": "Analice su propio pozo para arsénico cada 3 a 5 años, y de inmediato si nunca se ha analizado. Pida al laboratorio la prueba de arsénico por su nombre, porque una prueba de bacterias o de nitrato no lo muestra. Los resultados pueden tardar 10 días hábiles o más.",
+      "cost": "unos $25-$45",
+      "source": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/testing-recommendations.aspx"
+    },
+    {
+      "step": "Para tratar el agua en una sola llave, busque un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Si su agua tiene más, siga con agua embotellada y pregunte al estado qué puede servir. Analice el agua tratada antes de tomarla, y luego una vez al año.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oregon Health Authority (OHA, autoridad de salud de Oregón), Domestic Well Safety Program (programa de pozos de casa; 541-952-9254)",
+      "why": "Preguntas sobre el arsénico en un pozo de casa y qué significa su resultado.",
+      "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Frequently-Asked-Questions.aspx"
+    },
+    {
+      "name": "OHA Drinking Water Services (servicios de agua potable; 971-673-0405)",
+      "why": "Pregunte por el arsénico en un sistema público de agua o por un aviso de no tomar el agua.",
+      "url": "https://yourwater.oregon.gov/advisories.php"
+    },
+    {
+      "name": "Laboratorios de agua potable acreditados en Oregón",
+      "why": "Lista y mapa del estado. Llame primero para confirmar el precio y que analiza el arsénico en pozos de casas.",
+      "url": "https://experience.arcgis.com/experience/12eea3ce49ae4a6f829c3ab3b9610b24"
+    },
+    {
+      "name": "OSU Extension Well Water Program (programa de agua de pozo de OSU; 541-713-5009)",
+      "why": "Programa de Oregon State University para personas con pozo.",
+      "url": "https://wellwater.oregonstate.edu"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 10 de la EPA (206-553-6253)",
+      "why": "La EPA, no el estado, supervisa algunos sistemas públicos de agua en tierras tribales de Oregón.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "El arsénico puede estar alto en un pozo y bajo en otro pozo a poca distancia, porque depende de qué tan profundo es el pozo y de qué capa de roca saca el agua. Los números de la zona muestran el riesgo, no su agua. Solo un análisis de su propio pozo se lo puede decir. Las pruebas de ventas de casas no representan bien a todos los pozos, y el estado no las publica por lugar. El estudio de Harney es de 2018. También encontró boro y manganeso por encima de niveles recomendados para la salud en algunos pozos de esa zona, así que pregunte también por ellos en un laboratorio si vive cerca de Burns.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-OR/arsenic.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

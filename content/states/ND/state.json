@@ -1,0 +1,636 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   580,
+   588
+  ]
+ ],
+ "water_lookup": "https://echo.epa.gov/",
+ "water_office": {
+  "phone": "7013285211",
+  "en": "the state's drinking water program",
+  "es": "al programa estatal del agua potable"
+ },
+ "links": {
+  "boil": "https://deq.nd.gov/Publications/mf/BoilOrders.pdf",
+  "radon": "https://deq.nd.gov/WM/Radon/",
+  "pfas": "https://deq.nd.gov/MF/PFAS/"
+ },
+ "fish_list": {
+  "url": "https://deq.nd.gov/wq/WQ_FishAdvisory.aspx",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "58324"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the city of Cando, in Towner County",
+    "es": "Consejo sobre el agua para la ciudad de Cando, en el condado de Towner"
+   },
+   "action": {
+    "en": "If your water is from the city of Cando: its newest lead test was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask the city for the newest test: 701-968-3632.",
+    "es": "Si su agua viene de la ciudad de Cando: su prueba de plomo más nueva salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida a la ciudad la prueba más nueva: 701-968-3632.",
+    "priority": -1,
+    "systems": [
+     "ND4800152"
+    ]
+   },
+   "en": "Is your water from the city of Cando? In its newest lead test in EPA's file, for 2022 to 2024, 1 in 10 taps tested had 15.2 parts per billion (ppb) or more. The action level is 15, so this is just over it. In 2021 it was 9.9. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de la ciudad de Cando? En su prueba de plomo más nueva del archivo de la EPA, de 2022 a 2024, 1 de cada 10 llaves analizadas tenía 15.2 partes por mil millones (ppb) o más. El nivel de acción es 15, así que lo pasa por poco. En 2021 era de 9.9. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND4800152"
+   ],
+   "en": "What to do about lead is in the box above. Ask if they have tested since, and for a test of your own tap.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. Pregunte si han hecho otra prueba, y pida una de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND1800311"
+   ],
+   "en": "On June 9, 2026, the state told everyone in Emerado not to use the city's water, after a water main broke. News reports say the order ended on June 12, after lab tests found the water safe to drink. We haven't checked with the city. To ask, call the state on a weekday: 701-328-5211.",
+   "es": "El 9 de junio de 2026, el estado dijo a todos en Emerado que no usaran el agua de la ciudad, porque se rompió una tubería principal. Las noticias dicen que la orden terminó el 12 de junio, después de que pruebas de laboratorio mostraron que el agua era segura para tomar. No lo hemos confirmado con la ciudad. Para preguntar, llame al estado entre semana: 701-328-5211.",
+   "url": "https://knoxradio.com/?p=1347499",
+   "link": {
+    "en": "Read the news report",
+    "es": "Leer la noticia (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "083890017"
+   ],
+   "en": "On December 8, 2026, some homes near Parshall were told to boil their water after a main broke. A later notice said that ended, after six clean samples. We read about both in news reports and haven't checked with the water office. To ask: 701-627-8181.",
+   "es": "El 8 de diciembre de 2026, se dijo a algunas casas cerca de Parshall que hirvieran el agua porque se rompió una tubería principal. Un aviso posterior dijo que eso terminó, después de seis muestras limpias. Leímos las dos cosas en noticias y no lo hemos confirmado con la oficina del agua. Para preguntar: 701-627-8181.",
+   "url": "https://www.kfyrtv.com/2026/12/08/precautionary-boil-water-order-issued-parshall-area/",
+   "link": {
+    "en": "Read the news report",
+    "es": "Leer la noticia (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "news reports of December 2026",
+    "es": "noticias de diciembre de 2026"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND4000277"
+   ],
+   "en": "The open violation here, from July 2023, is about a step the city had to take after tests for germs. The state's 2023 report lists it as a failure to fix something on time. It isn't a test that found E. coli. Ask the city if the work is done, and for its newest germ test: 701-244-5596.",
+   "es": "La infracción abierta de aquí, de julio de 2023, es sobre un paso que la ciudad debía dar después de unas pruebas de gérmenes. El informe del estado de 2023 la pone como no haber arreglado algo a tiempo. No es una prueba que encontró E. coli. Pregunte a la ciudad si el trabajo está hecho, y pida su prueba de gérmenes más nueva: 701-244-5596.",
+   "url": "https://deq.nd.gov/MF/",
+   "link": {
+    "en": "Open the state's yearly reports",
+    "es": "Abrir los informes anuales del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND0901365"
+   ],
+   "en": "The open violation here, from April 2026, is about a step of the lead and copper rule, on how the water is treated so it wears pipes less. It isn't a new test. The newest copper test was high: 2.4 milligrams per liter, and the action level is 1.3. Lead was 7, under its level of 15. Ask the people who run it what they plan, or call the state on a weekday: 701-328-5211.",
+   "es": "La infracción abierta de aquí, de abril de 2026, es sobre un paso de la regla del plomo y el cobre: cómo tratar el agua para que gaste menos las tuberías. No es una prueba nueva. La prueba de cobre más nueva salió alta: 2.4 miligramos por litro, y el nivel de acción es 1.3. El plomo era de 7, debajo de su nivel de 15. Pregunte a quienes lo manejan qué planean, o llame al estado entre semana: 701-328-5211.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND0500620"
+   ],
+   "en": "TTHM, a group of chemicals that form when chlorine cleans the water, was over the limit here in nine periods from April 2022 to December 2025. The limit is a yearly average of 80 parts per billion. The highest number in EPA's file is 89, and the newest is 86, for October to December 2025. Ask for the newest one, and what the city plans.",
+   "es": "Los TTHM, un grupo de químicos que se forman cuando el cloro limpia el agua, pasaron el límite aquí en nueve períodos de abril de 2022 a diciembre de 2025. El límite es un promedio del año de 80 partes por mil millones. El número más alto del archivo de la EPA es 89, y el más nuevo es 86, de octubre a diciembre de 2025. Pida el más nuevo, y pregunte qué planea la ciudad.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND4101452"
+   ],
+   "en": "EPA's file has arsenic here over the limit of 10 parts per billion (ppb) from January to September 2025, at 11 to 12. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula. Don't boil it, because boiling makes arsenic stronger.",
+   "es": "El archivo de la EPA tiene aquí el arsénico por encima del límite de 10 partes por mil millones (ppb) de enero a septiembre de 2025, entre 11 y 12. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula. No la hierva, porque hervirla concentra el arsénico.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "083890026"
+   ],
+   "en": "This casino's water system is on tribal land, so EPA checks it, not the state. EPA's file has arsenic here at 11 parts per billion (ppb) from January to March 2025. The limit is 10. It has nothing newer over the limit. That doesn't show if the water got better. Is there a baby at home, or is someone pregnant? Ask for the newest test before you use this water for formula: 701-634-3000. Boiling makes arsenic stronger.",
+   "es": "El sistema de agua de este casino está en tierra tribal, así que lo revisa la EPA, no el estado. El archivo de la EPA tiene aquí el arsénico en 11 partes por mil millones (ppb) de enero a marzo de 2025. El límite es 10. No tiene nada más nuevo por encima del límite. Eso no muestra si el agua mejoró. ¿Hay un bebé en casa, o alguien está embarazada? Pida la prueba más nueva antes de usar esta agua para fórmula: 701-634-3000. Hervirla concentra el arsénico.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND2800619"
+   ],
+   "en": "Chloramine, used to kill germs in the water, was over its limit here from October 2025 to March 2026. EPA's file has 4.3 and then 4.1 milligrams per liter, and the limit is a yearly average of 4. EPA has filed both away as old, which doesn't show if the water got better. Ask the city for the newest number.",
+   "es": "La cloramina, que se usa para matar gérmenes en el agua, pasó su límite aquí de octubre de 2025 a marzo de 2026. El archivo de la EPA tiene 4.3 y luego 4.1 miligramos por litro, y el límite es un promedio del año de 4. La EPA archivó las dos como viejas, y eso no muestra si el agua mejoró. Pida a la ciudad el número más nuevo.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "ND4200404"
+   ],
+   "en": "One entry here from November 2022 ends before it starts in EPA's file. That is a slip in the file, and we show the dates as they are. In November 2023 a test found E. coli. EPA marks that one resolved. Ask the city for its newest germ test.",
+   "es": "Una entrada de aquí, de noviembre de 2022, termina antes de empezar en el archivo de la EPA. Es un error del archivo, y mostramos las fechas como están. En noviembre de 2023 una prueba encontró E. coli. La EPA la marca como resuelta. Pida a la ciudad su prueba de gérmenes más nueva.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "A ZIP code is a poor way to find your water here, and a pin isn't much better. We have a water system for 363 of North Dakota's 388 ZIP code areas. But only 36 of the 319 systems gave EPA a map of the area they serve. EPA worked out 254 others by computer, and some of those cover a whole county for a rural water district that serves only part of it. Do you get a water bill? The name on it is your system. No bill? Ask your landlord, or go to the part about wells.",
+   "es": "Un código postal no sirve mucho para encontrar su agua aquí, y un punto en el mapa no es mucho mejor. Tenemos un sistema de agua para 363 de las 388 zonas postales de Dakota del Norte. Pero solo 36 de los 319 sistemas dieron a la EPA un mapa del área a la que sirven. La EPA calculó otros 254 por computadora, y algunos cubren un condado entero para un distrito rural que solo sirve a una parte. ¿Recibe un recibo del agua? El nombre que trae es su sistema. ¿Sin recibo? Pregunte al dueño de su casa, o vaya a la parte sobre pozos.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "58201",
+    "58202",
+    "58203"
+   ],
+   "en": "EPA's map shows only a small part of downtown for the city of Grand Forks, about 11 percent of the city's land by our count. So a pin in most of the city lands outside it. We list the city's system first anyway, because it told EPA that it serves these ZIP codes. A rural water district serves some homes nearby. If your bill comes from the city, look for Grand Forks Regional Water Treatment Plant.",
+   "es": "El mapa de la EPA muestra solo una parte pequeña del centro para la ciudad de Grand Forks, cerca del 11 por ciento del terreno de la ciudad según nuestra cuenta. Así que un punto en casi toda la ciudad cae fuera. Ponemos primero el sistema de la ciudad de todos modos, porque dijo a la EPA que sirve a estos códigos postales. Un distrito de agua rural sirve a algunas casas cercanas. Si su recibo viene de la ciudad, busque Grand Forks Regional Water Treatment Plant.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries",
+   "link": {
+    "en": "Read about EPA's map",
+    "es": "Leer sobre el mapa de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "North Dakota has 319 systems where people live all year. We couldn't place 22 of them in any ZIP code. They include parts of the North Prairie, All Seasons, McLean-Sheridan and Southwest rural water districts, some colonies, and Little Shell, on tribal land. A report near one gives its name if EPA's file says which county it is in. Little Shell has no county there. Schools and workplaces with their own well aren't in this report.",
+   "es": "Dakota del Norte tiene 319 sistemas donde vive gente todo el año. No pudimos ubicar 22 en ningún código postal. Entre ellos hay partes de los distritos rurales de agua North Prairie, All Seasons, McLean-Sheridan y Southwest, algunas colonias, y Little Shell, en tierra tribal. Un informe cercano da su nombre si el archivo de la EPA dice en qué condado está. Little Shell no tiene condado ahí. Las escuelas y los trabajos con su propio pozo no están en este informe.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up a system on EPA's site",
+    "es": "Buscar un sistema en el sitio de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Fourteen of these systems are on tribal land, like those at Belcourt, New Town, Parshall, Spirit Lake and Four Bears. EPA checks them, not the state. None has a violation still open in EPA's file. The state's own yearly reports leave them out. Ask the tribe's water office, or EPA's office for the region.",
+   "es": "Catorce de estos sistemas están en tierras tribales, como los de Belcourt, New Town, Parshall, Spirit Lake y Four Bears. Los revisa la EPA, no el estado. Ninguno tiene una infracción abierta todavía en el archivo de la EPA. Los informes anuales del estado no los incluyen. Pregunte a la oficina del agua de la tribu, o a la oficina de la EPA para la región.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators",
+   "link": {
+    "en": "Find who to ask at EPA",
+    "es": "Ver a quién preguntar en la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The test results and violations here come from EPA's file, which can be months behind. When it says \"returned to compliance\" for a limit, the date is only the last day of that period. We checked all 37 of North Dakota's. That doesn't show if the water got better. We also compared the file with the state's yearly reports for 2021 to 2025, and found no broken limit missing from it. Ask your system for its yearly report, due by July 1, or call the state on a weekday: 701-328-5211.",
+   "es": "Los resultados y las infracciones de aquí vienen del archivo de la EPA, que puede tener meses de atraso. Cuando dice \"returned to compliance\" sobre un límite, la fecha es solo el último día de ese período. Revisamos las 37 de Dakota del Norte. Eso no muestra si el agua mejoró. También comparamos el archivo con los informes anuales del estado de 2021 a 2025, y no encontramos que faltara un límite que se pasó. Pida a su sistema el informe anual, que debe salir antes del 1 de julio, o llame al estado entre semana: 701-328-5211.",
+   "url": "https://deq.nd.gov/MF/",
+   "link": {
+    "en": "Open the state's yearly reports",
+    "es": "Abrir los informes anuales del estado (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "EPA's file has PFAS (forever chemical) tests for 40 of the 319 systems here. None had PFOA or PFOS, the two with a limit of 4 parts per trillion. Seven had a different PFAS that has no limit: Grand Forks, Grafton, Fargo's Cass Rural, South Central Regional, Central Plains, Northwest Rural and North Prairie. For the other systems this report has no result, and that isn't the same as clean. The state has tested for PFAS since 2018. We found no list of its results for each town's tap water.",
+   "es": "El archivo de la EPA tiene pruebas de PFAS (químicos eternos) de 40 de los 319 sistemas de aquí. Ninguno tenía PFOA ni PFOS, los dos con un límite de 4 partes por billón. Siete tenían otro PFAS que no tiene límite: Grand Forks, Grafton, Cass Rural en Fargo, South Central Regional, Central Plains, Northwest Rural y North Prairie. De los demás sistemas este informe no tiene un resultado, y eso no es lo mismo que limpio. El estado hace pruebas de PFAS desde 2018. No encontramos una lista de sus resultados para el agua de la llave de cada pueblo.",
+   "url": "https://deq.nd.gov/MF/PFAS/",
+   "link": {
+    "en": "Open the state's page on PFAS",
+    "es": "Abrir la página estatal sobre los PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "On a well? Nobody checks it unless you ask. In the old federal and state tests we use, about 246 of 804 North Dakota wells, or 31 in 100, had more arsenic than the limit for public water, 10 parts per billion. The wells weren't picked at random, so yours may differ. You can't see, smell or taste it. The state says arsenic is common in groundwater here, and that over 10 you can treat the water, join a public system or use bottled water. It says a test usually costs under $40.",
+   "es": "¿Usa un pozo? Nadie lo revisa si usted no lo pide. En las pruebas viejas federales y estatales que usamos, unos 246 de 804 pozos de Dakota del Norte, o 31 de cada 100, tenían más arsénico que el límite para el agua pública, 10 partes por mil millones. Los pozos no se eligieron al azar, así que el suyo puede ser distinto. No se ve, no huele ni tiene sabor. El estado dice que el arsénico es común en el agua subterránea de aquí, y que con más de 10 puede tratar el agua, conectarse a un sistema público o usar agua embotellada. Dice que una prueba casi siempre cuesta menos de $40.",
+   "url": "https://deq.nd.gov/publications/wq/1_GW/Arsenic/GW_ArsenicDrinkingWater_FactSheetFinal.pdf",
+   "link": {
+    "en": "Read the state's sheet on arsenic (PDF)",
+    "es": "Leer la hoja del estado sobre el arsénico (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Nitrate in a well can harm a baby within days. The limit for public water is 10 milligrams per liter. In the old tests we use, about 316 of 7,162 North Dakota wells, or 4 in 100, were over it. The wells weren't picked at random. The state calls high nitrate dangerous for infants. Over 10? Use bottled water for a baby's formula and drinks. Don't boil it, because boiling makes nitrate stronger.",
+   "es": "El nitrato en un pozo puede dañar a un bebé en pocos días. El límite para el agua pública es 10 miligramos por litro. En las pruebas viejas que usamos, unos 316 de 7,162 pozos de Dakota del Norte, o 4 de cada 100, lo pasaban. Los pozos no se eligieron al azar. El estado dice que mucho nitrato es peligroso para los bebés. ¿Más de 10? Use agua embotellada para la fórmula y lo que toma el bebé. No la hierva, porque hervirla concentra el nitrato.",
+   "url": "https://deq.nd.gov/publications/WQ/1_GW/PrivateWells/PrivateWellSampling.pdf",
+   "link": {
+    "en": "Read the state's guide for well owners (PDF)",
+    "es": "Leer la guía del estado para dueños de pozos (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "The state says to test a new well before you use it, after a flood, when you buy a home, if the water changes, and at regular intervals. CDC says every year for germs and nitrate. Ask the lab for bacteria, minerals and nitrate, and for arsenic too. For help finding a lab, call the state's well office on a weekday: 701-328-5210.",
+   "es": "El estado dice que analice un pozo nuevo antes de usarlo, después de una inundación, cuando compra una casa, si el agua cambia, y cada cierto tiempo. Los CDC dicen que cada año por gérmenes y nitrato. Pida al laboratorio bacterias, minerales y nitrato, y también arsénico. Para ayuda en buscar un laboratorio, llame entre semana a la oficina estatal de pozos: 701-328-5210.",
+   "url": "https://deq.nd.gov/publications/WQ/1_GW/PrivateWells/PrivateWellSampling.pdf",
+   "link": {
+    "en": "Read the state's guide for well owners (PDF)",
+    "es": "Leer la guía del estado para dueños de pozos (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "This report doesn't show oil and gas wells, the pits and tanks beside them, or spills from them. North Dakota has thousands, mostly in the west. So if nothing is listed near you, that doesn't mean nothing is there. The state's Oil and Gas Division, in the Department of Mineral Resources, keeps the map of wells. Ask it, or your county, what is near a home.",
+   "es": "Este informe no muestra los pozos de petróleo y gas, ni las fosas y tanques que tienen al lado, ni sus derrames. Dakota del Norte tiene miles, casi todos en el oeste. Así que si no hay nada en la lista cerca de usted, eso no quiere decir que no haya nada. La división estatal de petróleo y gas (Oil and Gas Division), del Departamento de Recursos Minerales, tiene el mapa de los pozos. Pregunte ahí, o en su condado, qué hay cerca de una casa.",
+   "url": "https://deq.nd.gov/WQ/4_Spill_Investigations/IncidentReporting.aspx",
+   "link": {
+    "en": "See the state's page on spills",
+    "es": "Ver la página estatal sobre derrames (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state keeps its own lists of fuel tanks, leaking tanks and polluted places. They aren't in this report. The cleanup places here are only the federal ones, from EPA. So an empty map doesn't mean the ground is clean. The state's page has its tank lists.",
+   "es": "El estado tiene sus propias listas de tanques de combustible, tanques que gotean y lugares contaminados. No están en este informe. Los lugares de limpieza de aquí son solo los federales, de la EPA. Así que un mapa vacío no quiere decir que la tierra esté limpia. La página del estado tiene sus listas de tanques.",
+   "url": "https://deq.nd.gov/WM/UndergroundStorageTankProgram/",
+   "link": {
+    "en": "Open the state's page on fuel tanks",
+    "es": "Abrir la página estatal sobre tanques (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Oil, salt water, gas or a chemical spilled? If someone is in danger, call 911 first. Then call the state's spill line, 1-833-99SPILL (833-997-7455). For a big spill, you can also call the National Response Center, any hour: 800-424-8802.",
+   "es": "¿Se derramó petróleo, agua salada, gasolina o un químico? Si alguien está en peligro, llame primero al 911. Luego llame a la línea estatal de derrames, 1-833-99SPILL (833-997-7455). Por un derrame grande, también puede llamar a cualquier hora al Centro Nacional de Respuesta: 800-424-8802.",
+   "url": "https://deq.nd.gov/WQ/4_Spill_Investigations/IncidentReporting.aspx",
+   "link": {
+    "en": "See how to report a spill",
+    "es": "Ver cómo reportar un derrame (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Swimming in a lake? Blue-green algae can make people sick and kill dogs. If the water looks like green paint or pea soup, stay out and keep pets out. Don't drink it or cook with it. Boiling doesn't help. The state posts its warnings on the page below, and this report doesn't have them. To report a bloom, call on a weekday: 701-328-5210.",
+   "es": "¿Va a nadar en un lago? Las algas verdeazules pueden enfermar a la gente y matar a los perros. Si el agua parece pintura verde o sopa de guisantes, no entre ni deje entrar a sus mascotas. No la tome ni cocine con ella. Hervirla no ayuda. El estado pone sus avisos en la página de abajo, y este informe no los tiene. Para reportar algas, llame entre semana: 701-328-5210.",
+   "url": "https://deq.nd.gov/WQ/3_Watershed_Mgmt/8_HABs/Habs.aspx",
+   "link": {
+    "en": "See the state's algae warnings",
+    "es": "Ver los avisos del estado sobre algas (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "en": "EPA doesn't list any part of North Dakota as failing a federal air limit now. We read its list, dated November 30, 2026, on December 30, 2026. That goes by averages over years at a few monitors. It doesn't mean every day or every road is clean. Wildfire smoke can blow in from Canada and the West. Check AirNow on a smoky day.",
+   "es": "La EPA no tiene hoy a ninguna parte de Dakota del Norte en la lista de lugares que no cumplen un límite federal del aire. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre de 2026. Se basa en promedios de años en unos pocos monitores. No quiere decir que cada día ni cada camino estén limpios. El humo de incendios puede llegar de Canadá y del oeste. Mire AirNow en un día con humo.",
+   "url": "https://www3.epa.gov/airquality/greenbook/ancl.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Trouble paying for heat or power, or a shutoff notice? Call the company first, and write down who you talked to and when. Then dial 2-1-1 and ask who can help in North Dakota. It's free.",
+   "es": "¿Le cuesta pagar la calefacción o la luz, o le avisaron que le van a cortar el servicio? Llame primero a la compañía, y anote con quién habló y cuándo. Luego marque 2-1-1 y pregunte quién puede ayudar en Dakota del Norte. Es gratis.",
+   "url": "https://www.211.org/",
+   "link": {
+    "en": "Open 211's site",
+    "es": "Abrir el sitio del 211 (en inglés)"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying a home here? When a real estate agent is part of the sale, state law makes the seller give you a written form before you sign. It must have the important problems they know of, including environmental ones. The law goes by what they know, not what they have tested. So get your own radon and well tests. For a home built before 1978, federal law makes the seller tell you what is known about lead paint.",
+   "es": "¿Va a comprar una casa aquí? Cuando hay un agente de bienes raíces en la venta, la ley estatal obliga al vendedor a darle un formulario escrito antes de firmar. Debe tener los problemas importantes que conoce, también los ambientales. La ley habla de lo que sabe, no de lo que analizó. Así que haga sus propias pruebas de radón y del pozo. Si la casa es de antes de 1978, la ley federal obliga al vendedor a decir lo que sabe de la pintura con plomo.",
+   "url": "https://ndlegis.gov/cencode/T47C10.pdf",
+   "link": {
+    "en": "Read the state law (PDF, section 47-10-02.1)",
+    "es": "Leer la ley estatal (PDF, sección 47-10-02.1, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "fish": {
+    "as_of": "2003-07",
+    "none": [
+     {
+      "what": {
+       "en": "white bass over 21 inches or yellow perch over 14 inches",
+       "es": "white bass (lobina blanca) de más de 21 pulgadas ni yellow perch (perca amarilla) de más de 14 pulgadas"
+      },
+      "from": {
+       "en": "any water in North Dakota",
+       "es": "de ninguna agua de Dakota del Norte"
+      }
+     }
+    ]
+   },
+   "en": "From any water in North Dakota, the state says no one should eat white bass over 21 inches or yellow perch over 14 inches, because of mercury. This is from the state's guide of July 2003, and we found nothing newer. Big fish hold the most mercury, so the state says to keep the smaller ones and let the big ones go.",
+   "es": "De cualquier agua de Dakota del Norte, el estado dice que nadie coma white bass (lobina blanca) de más de 21 pulgadas ni yellow perch (perca amarilla) de más de 14 pulgadas, por el mercurio. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo. Los peces grandes tienen más mercurio, así que el estado dice que se quede con los chicos y suelte los grandes.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "58301",
+    "58327",
+    "58335",
+    "58351",
+    "58357",
+    "58370",
+    "58381"
+   ],
+   "some_none": true,
+   "fish": {
+    "as_of": "2003-07",
+    "none": [
+     {
+      "what": {
+       "en": "walleye over 26 inches",
+       "es": "walleye de más de 26 pulgadas"
+      },
+      "from": {
+       "en": "Devils Lake",
+       "es": "de Devils Lake"
+      },
+      "zips": [
+       "58301",
+       "58327",
+       "58335",
+       "58351",
+       "58357",
+       "58370",
+       "58381"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in Devils Lake? The state says no one should eat walleye over 26 inches from there, because of mercury. The sizes are smaller for children 15 and younger: no walleye over 17 inches or northern pike over 27. For anyone who is or may become pregnant, or who is breastfeeding: no walleye over 22 inches or northern pike over 33. This is from the state's guide of July 2003, and we found nothing newer.",
+   "es": "¿Pesca en Devils Lake? El estado dice que nadie coma walleye de más de 26 pulgadas de ahí, por el mercurio. Los tamaños son menores para los menores de 16 años: nada de walleye de más de 17 pulgadas ni lucio (northern pike) de más de 27. Para quien está o puede quedar embarazada, o amamanta: nada de walleye de más de 22 pulgadas ni lucio (northern pike) de más de 33. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "58001",
+    "58005",
+    "58015",
+    "58036",
+    "58038",
+    "58045",
+    "58047",
+    "58075",
+    "58077",
+    "58102",
+    "58103",
+    "58104",
+    "58201",
+    "58203",
+    "58218",
+    "58219",
+    "58223",
+    "58225",
+    "58237",
+    "58256",
+    "58275",
+    "58278"
+   ],
+   "some_none": true,
+   "fish": {
+    "as_of": "2003-07",
+    "none": [
+     {
+      "what": {
+       "en": "walleye over 33 inches",
+       "es": "walleye de más de 33 pulgadas"
+      },
+      "from": {
+       "en": "the Red River",
+       "es": "del río Red River"
+      },
+      "zips": [
+       "58001",
+       "58005",
+       "58015",
+       "58036",
+       "58038",
+       "58045",
+       "58047",
+       "58075",
+       "58077",
+       "58102",
+       "58103",
+       "58104",
+       "58201",
+       "58203",
+       "58218",
+       "58219",
+       "58223",
+       "58225",
+       "58237",
+       "58256",
+       "58275",
+       "58278"
+      ]
+     }
+    ]
+   },
+   "en": "Do you fish in the Red River? The state says no one should eat walleye over 33 inches from there, because of mercury. The sizes are smaller for children 15 and younger: no walleye over 17 inches or channel catfish over 27. For anyone who is or may become pregnant, or who is breastfeeding: no walleye over 25 inches or channel catfish over 38. This is from the state's guide of July 2003, and we found nothing newer.",
+   "es": "¿Pesca en el río Red River? El estado dice que nadie coma walleye de más de 33 pulgadas de ahí, por el mercurio. Los tamaños son menores para los menores de 16 años: nada de walleye de más de 17 pulgadas ni bagre (channel catfish) de más de 27. Para quien está o puede quedar embarazada, o amamanta: nada de walleye de más de 25 pulgadas ni bagre (channel catfish) de más de 38. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "58001",
+    "58005",
+    "58015",
+    "58036",
+    "58038",
+    "58045",
+    "58047",
+    "58075",
+    "58077",
+    "58102",
+    "58103",
+    "58104",
+    "58201",
+    "58203",
+    "58218",
+    "58219",
+    "58223",
+    "58225",
+    "58237",
+    "58256",
+    "58275",
+    "58278"
+   ],
+   "some_none": true,
+   "en": "Minnesota shares the Red River, and its advice is newer and stricter. Its list of March 2026 says children under 15, and anyone who is pregnant, could become pregnant or is breastfeeding, should eat no walleye of any size from this river, and no northern pike of 30 inches or more. When two states differ, we'd follow the stricter one.",
+   "es": "Minnesota comparte el río Red River, y su consejo es más nuevo y más estricto. Su lista de marzo de 2026 dice que los menores de 15 años, y quien está embarazada, podría quedar embarazada o amamanta, no deben comer walleye de ningún tamaño de este río, ni lucio (northern pike) de 30 pulgadas o más. Cuando dos estados no coinciden, nosotros seguiríamos el más estricto.",
+   "url": "https://www.health.state.mn.us/communities/environment/fish/docs/eating/rivers.pdf",
+   "link": {
+    "en": "Open Minnesota's list for rivers (PDF)",
+    "es": "Abrir la lista de ríos de Minnesota (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "58523",
+    "58531",
+    "58540",
+    "58541",
+    "58545",
+    "58565",
+    "58576",
+    "58580",
+    "58626",
+    "58636",
+    "58640",
+    "58757",
+    "58763",
+    "58770",
+    "58794",
+    "58801",
+    "58831",
+    "58838",
+    "58843",
+    "58849",
+    "58854"
+   ],
+   "some_none": true,
+   "en": "Do you fish in Lake Sakakawea? These sizes are for some people only. The state says children 15 and younger should eat no walleye over 26 inches and no sauger over 20 from there, because of mercury. For anyone who is or may become pregnant, or who is breastfeeding: no sauger over 24 inches. This is from the state's guide of July 2003, and we found nothing newer. In a newer state study, every fish tested from this lake had some PFAS (forever chemicals). The state has no fish advice about PFAS.",
+   "es": "¿Pesca en Lake Sakakawea? Estos tamaños son solo para algunas personas. El estado dice que los menores de 16 años no coman walleye de más de 26 pulgadas ni sauger de más de 20 de ahí, por el mercurio. Para quien está o puede quedar embarazada, o amamanta: nada de sauger de más de 24 pulgadas. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo. En un estudio más nuevo del estado, todos los peces analizados de este lago tenían algo de PFAS (químicos eternos). El estado no tiene un consejo sobre los PFAS en el pescado.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "58501",
+    "58503",
+    "58504",
+    "58521",
+    "58528",
+    "58530",
+    "58531",
+    "58538",
+    "58544",
+    "58545",
+    "58552",
+    "58554",
+    "58571",
+    "58576",
+    "58577",
+    "58579",
+    "58801",
+    "58831",
+    "58853"
+   ],
+   "some_none": true,
+   "en": "Do you fish in Lake Oahe or the Missouri River? The state says children 15 and younger should eat no walleye over 23 inches from there, because of mercury. For everyone else, up to two meals a month of walleye over 21 inches, or one for anyone who is or may become pregnant, or who is breastfeeding if it is over 23. This is from the state's guide of July 2003, and we found nothing newer. South Dakota shares Lake Oahe and has its own advice, so look there too if you fish on both sides.",
+   "es": "¿Pesca en Lake Oahe o el río Missouri? El estado dice que los menores de 16 años no coman walleye de más de 23 pulgadas de ahí, por el mercurio. Los demás, hasta dos comidas al mes de walleye de más de 21 pulgadas, o una para quien está o puede quedar embarazada, o amamanta si pasa de 23. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo. Dakota del Sur comparte Lake Oahe y tiene su propio consejo, así que mírelo también si pesca en los dos lados.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "some_none": true,
+   "en": "These sizes are for some people only, in most lakes and rivers here. The state says children 15 and younger should eat no walleye over 19 inches, northern pike over 28, channel catfish over 27, white bass over 13 or yellow perch over 11. For anyone who is or may become pregnant, or who is breastfeeding: no walleye over 23, northern pike over 34, white bass over 17 or yellow perch over 13. Some big lakes and rivers have sizes of their own. This is from the state's guide of July 2003, and we found nothing newer.",
+   "es": "Estos tamaños son solo para algunas personas, en casi todos los lagos y ríos de aquí. El estado dice que los menores de 16 años no coman walleye de más de 19 pulgadas, lucio (northern pike) de más de 28, bagre (channel catfish) de más de 27, white bass (lobina blanca) de más de 13 ni yellow perch (perca amarilla) de más de 11. Para quien está o puede quedar embarazada, o amamanta: nada de walleye de más de 23, lucio de más de 34, white bass de más de 17 ni yellow perch de más de 13. Algunos lagos y ríos grandes tienen sus propios tamaños. Esto es de la guía del estado de julio de 2003, y no encontramos nada más nuevo.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "For smaller fish, the same guide limits meals by the month, by kind and size. Most adults can have four to eight meals a month of the smallest ones. Don't add up the limits for two kinds of fish in one month. The guide covers mercury only. It names five waters or groups of waters, so your lake may never have been tested. We matched waters to ZIP codes ourselves, from Census maps, and can miss a place. Questions? Call the state on a weekday: 701-328-5210.",
+   "es": "Para peces más chicos, la misma guía limita las comidas al mes, por tipo y tamaño. La mayoría de los adultos puede comer de cuatro a ocho comidas al mes de los más chicos. No sume los límites de dos tipos de pescado en un mismo mes. La guía cubre solo el mercurio. Nombra cinco aguas o grupos de aguas, así que puede que su lago nunca se haya analizado. Nosotros relacionamos las aguas con los códigos postales, con mapas del Censo, y puede faltar un lugar. ¿Preguntas? Llame al estado entre semana: 701-328-5210.",
+   "url": "https://deq.nd.gov/publications/WQ/3_WM/FishAdvisory.pdf",
+   "link": {
+    "en": "Open the state's fish guide (PDF)",
+    "es": "Abrir la guía estatal sobre el pescado (PDF, en inglés)"
+   }
+  }
+ ]
+}

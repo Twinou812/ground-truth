@@ -1,0 +1,92 @@
+{
+  "id": "fish-you-catch",
+  "name": "Pescado que usted pesca (plomo, PCB y mercurio)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Washington tienen químicos que no se ven, no huelen y no tienen sabor. Los principales son el mercurio (un metal que se queda en la carne) y los PCB (químicos viejos de fábricas que se quedan en la grasa). Una hoja estatal más nueva, sobre Elton Pond cerca de Selah, es sobre el PFOS, un químico eterno.",
+  "where_it_comes_from": "Los PCB vinieron de fábricas y equipos viejos, y se prohibieron en 1977. El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se queda en los peces. Las hojas del estado van de 2007 a mayo de 2026. Las leímos el 30 de diciembre de 2026. La tabla más nueva del estado, con consejos para cada lugar, no está copiada aquí, porque las reglas de quien la aloja no lo permiten.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "El departamento de salud de Nueva York hizo pruebas a 409 adultos con licencia de pesca y 206 refugiados de Birmania en el oeste de Nueva York, de 2010 a 2015. La relación se vio en el grupo con licencias. El estudio midió la sangre, no enfermedades.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños, y quien está embarazada, da pecho o podría quedar embarazada. El estado tiene consejos más estrictos para ellos. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Lo más que aconseja el estado de lobina (largemouth o smallmouth bass), para niños y para quien está o podría quedar embarazada o da pecho",
+      "value": "2",
+      "unit": "comidas al mes",
+      "note": "Para todos los lagos y ríos de Washington, por el mercurio. El estado dice que este grupo no debe comer nada de northern pikeminnow. Es un consejo, no una ley.",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/mercury-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su lago o río en la página del estado antes de comer lo que pesca. Tiene consejos para cada lugar. Este informe solo muestra los lugares donde las hojas del estado le dicen a todos que no coman algún tipo de pescado.",
+      "cost": "gratis",
+      "source": "https://doh.wa.gov/DataandStatisticalReports/WashingtonTrackingNetworkWTN/FishAdvisories/Dashboard"
+    },
+    {
+      "step": "Nadie debe comer ningún pescado del río Spokane entre la presa Upriver y la línea de Idaho. Nadie debe comer los peces que viven todo el año en el bajo río Duwamish, ni sus mariscos o cangrejos. El salmón de ahí es la excepción.",
+      "cost": "gratis",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "step": "Nadie debe comer northern pikeminnow del lago Washington, el lago Ozette, el lago Roosevelt, el río Pend Oreille, ni el río Columbia desde el arroyo Ruckel hasta Vantage. Nadie debe comer mountain whitefish del río Wenatchee, ni carpa (carp) del lago Washington.",
+      "cost": "gratis",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "step": "¿Cangrejo o camarón spot prawn de Puget Sound? Saque lo de adentro del cangrejo y la cabeza del camarón antes de cocinar. El estado dice que esas partes guardan más contaminación, y que son seguras solo en pocas zonas y en poca cantidad.",
+      "cost": "gratis",
+      "source": "https://doh.wa.gov/community-and-environment/food/fish/advisories/crab-advice"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Áselo u hornéelo en una rejilla para que la grasa escurra, y no use esa grasa. Eso baja los PCB más o menos a la mitad. No hace nada con el mercurio, que está en la carne, así que tampoco cuente con eso para el plomo.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea estatal del pescado (877-485-7316)",
+      "why": "Pregunte por un pez o un lugar que no está en la lista.",
+      "url": "https://doh.wa.gov/community-and-environment/food/fish/advisories/publications"
+    },
+    {
+      "name": "Centro de Control de Envenenamientos (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://www.poison.org/"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pescado en una parte del agua. No puede decirle qué tiene el pescado que está en su mano. No hemos revisado toda la tabla del estado, así que un lugar que no se nombra aquí puede tener un consejo. En muchos lagos y arroyos pequeños nunca se ha analizado el pescado. Donde un río es la frontera, el otro estado puede tener su propio consejo. Algunas de estas hojas tienen más de diez años, pero el estado todavía las tiene publicadas. Es sobre el pescado que usted pesca, no el de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Washington State card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KS card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. State fact sheets 334-164, 334-139, 333-084, 334-263, 334-131, 334-410, 334-338, 334-305, 334-306, 334-373 and 334613, read as PDFs."
+}

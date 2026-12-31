@@ -1,0 +1,671 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   840,
+   847
+  ]
+ ],
+ "water_lookup": "https://echo.epa.gov/",
+ "water_office": {
+  "phone": "8015364200",
+  "en": "the state's Division of Drinking Water",
+  "es": "a la división estatal de agua potable"
+ },
+ "links": {
+  "boil": "https://deq.utah.gov/ddw/faq-boil-water-order",
+  "radon": "https://ibis.utah.gov/epht-view/topic/Radon.html",
+  "pfas": "https://deq.utah.gov/ddw/drinking-water-pfas"
+ },
+ "fish_list": {
+  "url": "https://deq.utah.gov/dwq/fish-advisories",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "84640"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Lynndyl, in Millard County",
+    "es": "Consejo sobre el agua para Lynndyl, en el condado de Millard"
+   },
+   "action": {
+    "en": "If your water is from Lynndyl: its newest lead test in EPA's file was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask the people who run it for the newest test, or call the state: 801-536-4200.",
+    "es": "Si su agua viene de Lynndyl: su prueba de plomo más nueva del archivo de la EPA salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida a quienes lo manejan la prueba más nueva, o llame al estado: 801-536-4200.",
+    "priority": -1,
+    "systems": [
+     "UTAH14008"
+    ]
+   },
+   "en": "Is your water from Lynndyl? In its newest lead test in EPA's file, for a test period that runs from January 2026 to December 2028, 1 in 10 taps tested had 36 parts per billion (ppb) or more. The action level is 15. In the test before, for 2014 to 2016, it was 1.1. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Lynndyl? En su prueba de plomo más nueva del archivo de la EPA, de un periodo que va de enero de 2026 a diciembre de 2028, 1 de cada 10 llaves analizadas tenía 36 partes por mil millones (ppb) o más. El nivel de acción es 15. En la prueba de antes, de 2014 a 2016, era 1.1. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "84401"
+   ],
+   "basis": {
+    "en": "the lead test in EPA's file",
+    "es": "la prueba de plomo del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Wildwood Water LLC, in Weber County",
+    "es": "Consejo sobre el agua para Wildwood Water LLC, en el condado de Weber"
+   },
+   "action": {
+    "en": "If your water is from Wildwood Water LLC: its newest lead test in EPA's file was high. Use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. This advice is ours. Ask the people who run it for the newest test, or call the state: 801-536-4200.",
+    "es": "Si su agua viene de Wildwood Water LLC: su prueba de plomo más nueva del archivo de la EPA salió alta. Use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Este consejo es nuestro. Pida a quienes lo manejan la prueba más nueva, o llame al estado: 801-536-4200.",
+    "priority": -1,
+    "systems": [
+     "UTAH29124"
+    ]
+   },
+   "en": "Is your water from Wildwood Water LLC? Its newest lead test in EPA's file is old, from January to June 2019. In it 1 in 10 taps tested had 17 parts per billion (ppb) or more. The action level is 15. We found nothing newer, so nobody can tell from this file what it is now. Lead comes from pipes, so your tap may differ. Until your own tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Wildwood Water LLC? Su prueba de plomo más nueva del archivo de la EPA es vieja, de enero a junio de 2019. En ella, 1 de cada 10 llaves analizadas tenía 17 partes por mil millones (ppb) o más. El nivel de acción es 15. No encontramos nada más nuevo, así que ese archivo no dice cómo está hoy. El plomo viene de las tuberías, así que su llave puede ser distinta. Hasta que analicen su propia llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "84737",
+    "84784"
+   ],
+   "basis": {
+    "en": "EPA's tests for PFAS",
+    "es": "las pruebas de PFAS de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Hildale and Colorado City, in Washington County",
+    "es": "Consejo sobre el agua para Hildale y Colorado City, en el condado de Washington"
+   },
+   "action": {
+    "en": "If your water is from Hildale and Colorado City: the careful choice is a filter certified for PFAS, or bottled water, to drink, cook and mix baby formula until you see newer tests. Boiling doesn't take PFAS out. This advice is ours, not an order. A state official said in December 2026 that the water is safe to drink. Ask the people who run it for the newest test, or call the state: 801-536-4200.",
+    "es": "Si su agua viene de Hildale y Colorado City: la opción por precaución es un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que vea pruebas más nuevas. Hervir el agua no quita los PFAS. Este consejo es nuestro, no una orden. Un funcionario del estado dijo en diciembre de 2026 que el agua se puede tomar. Pida a quienes lo manejan la prueba más nueva, o llame al estado: 801-536-4200.",
+    "priority": -1,
+    "systems": [
+     "UTAH27006"
+    ]
+   },
+   "en": "Is your water from the Hildale and Colorado City system? In EPA's tests, PFOS, a PFAS (forever chemical), averaged 13 parts per trillion at one of its two tested points: 26 in March 2023, then not found in March 2024. We worked out the average. The federal limit is 4, and it doesn't apply yet. In December 2026 a state official told a news station the water meets the limits at the tap and is safe to drink. The town's utility said three wells are over the new federal limits. Until you see a newer number, we'd use a filter certified for PFAS, or bottled water, to drink, cook and mix formula. Boiling doesn't help. That is our careful choice, not an order from the state.",
+   "es": "¿Su agua viene del sistema de Hildale y Colorado City? En las pruebas de la EPA, el PFOS, un PFAS (químico eterno), tenía un promedio de 13 partes por billón en uno de sus dos puntos analizados: 26 en marzo de 2023, y no se encontró en marzo de 2024. Nosotros calculamos el promedio. El límite federal es 4, y todavía no se aplica. En diciembre de 2026 un funcionario del estado dijo a un canal de noticias que el agua cumple los límites en la llave y se puede tomar. La compañía de agua del pueblo dijo que tres pozos pasan los nuevos límites federales. Hasta que vea un número más nuevo, nosotros usaríamos un filtro certificado para PFAS, o agua embotellada, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Es nuestra opción por precaución, no una orden del estado.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "84049"
+   ],
+   "basis": {
+    "en": "the violations in EPA's file",
+    "es": "las infracciones del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Oak Haven Water Company, in Wasatch County",
+    "es": "Consejo sobre el agua para Oak Haven Water Company, en el condado de Wasatch"
+   },
+   "action": {
+    "en": "If your water is from Oak Haven Water Company: use bottled water, or a filter certified for arsenic, to drink, cook and mix baby formula until you see a test under the limit. Boiling doesn't take arsenic out. This advice is ours, not an order from the state. Ask the people who run it for the newest test, or call the state: 801-536-4200.",
+    "es": "Si su agua viene de Oak Haven Water Company: use agua embotellada, o un filtro certificado para arsénico, para tomar, cocinar y preparar la fórmula del bebé hasta que vea una prueba por debajo del límite. Hervir el agua no quita el arsénico. Este consejo es nuestro, no una orden del estado. Pida a quienes lo manejan la prueba más nueva, o llame al estado: 801-536-4200.",
+    "priority": -1,
+    "systems": [
+     "UTAH26043"
+    ]
+   },
+   "en": "Is your water from Oak Haven Water Company? EPA's file has it over the limit for arsenic, a natural poison in rock, in 18 separate months from August 2024 through March 2026. It has nothing after that. EPA marks them resolved. That doesn't show if the water got better. The harm from arsenic comes over years. Until you see a test under the limit of 10 parts per billion, we'd use bottled water, or a filter certified for arsenic, to drink, cook and mix formula. Boiling doesn't help. This advice is ours.",
+   "es": "¿Su agua viene de Oak Haven Water Company? El archivo de la EPA la tiene por encima del límite de arsénico, un veneno natural de la roca, en 18 meses distintos, de agosto de 2024 a marzo de 2026. No tiene nada después. La EPA las marca como resueltas. Eso no muestra si el agua mejoró. El daño del arsénico viene con los años. Hasta que vea una prueba por debajo del límite de 10 partes por mil millones, nosotros usaríamos agua embotellada, o un filtro certificado para arsénico, para tomar, cocinar y preparar fórmula. Hervirla no ayuda. Este consejo es nuestro.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH14008"
+   ],
+   "en": "What to do about lead is in the box above. The number went from 1.1 to 36 between two tests about ten years apart. Ask if they know why, and when the next test is.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. El número pasó de 1.1 a 36 entre dos pruebas con unos diez años de diferencia. Pregunte si saben por qué, y cuándo es la próxima prueba.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH29124"
+   ],
+   "en": "What to do about lead is in the box above. The high test is from 2019. Ask if they have tested since.",
+   "es": "Qué hacer sobre el plomo está en el recuadro de arriba. La prueba alta es de 2019. Pregunte si han hecho otra.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH27006"
+   ],
+   "en": "What to do about PFAS is in the box above. PFHxS, another PFAS, was 22 parts per trillion in March 2023 and 9.6 in March 2024 at the same point. That averages 15.8, by our math. The town has asked for money to build a plant that takes PFAS out, a news report says.",
+   "es": "Qué hacer sobre los PFAS está en el recuadro de arriba. El PFHxS, otro PFAS, era de 22 partes por billón en marzo de 2023 y de 9.6 en marzo de 2024 en el mismo punto. El promedio es 15.8, calculado por nosotros. El pueblo pidió dinero para construir una planta que quite los PFAS, según una noticia.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH26043"
+   ],
+   "en": "What to do about arsenic is in the box above. Ask what the level is now, and if treatment was added.",
+   "es": "Qué hacer sobre el arsénico está en el recuadro de arriba. Pregunte cuál es el nivel de hoy, y si ya pusieron tratamiento.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH18026"
+   ],
+   "en": "In EPA's tests, one of 22 tested points in Salt Lake City's system had PFHxS, a PFAS (forever chemical), at 18.2 parts per trillion and PFOS at 7.1, in one test in October 2023. No other point had PFHxS, PFOS or PFOA. The federal limits are 10 and 4. They don't apply yet, and EPA proposed in May 2026 to drop the one for PFHxS. Ask the city if that source is still used, and for a newer test.",
+   "es": "En las pruebas de la EPA, uno de 22 puntos analizados del sistema de Salt Lake City tenía PFHxS, un PFAS (químico eterno), en 18.2 partes por billón y PFOS en 7.1, en una prueba de octubre de 2023. Ningún otro punto tenía PFHxS, PFOS ni PFOA. Los límites federales son 10 y 4. Todavía no se aplican, y la EPA propuso en mayo de 2026 quitar el de PFHxS. Pregunte a la ciudad si esa fuente se sigue usando, y pida una prueba más nueva.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   },
+   "basis": {
+    "en": "EPA's tests for PFAS",
+    "es": "las pruebas de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH22011"
+   ],
+   "en": "In EPA's tests, two points in Park City's system averaged just over the federal limit of 4 parts per trillion, by our math: PFOS 4.5 at one, from April to December 2024, and PFOA 4.3 at the other. Both are PFAS (forever chemicals). The limit doesn't apply yet. Our line for a box with advice is 12. A filter certified for PFAS lowers them.",
+   "es": "En las pruebas de la EPA, dos puntos del sistema de Park City tenían un promedio apenas arriba del límite federal de 4 partes por billón, según nuestra cuenta: PFOS en 4.5 en uno, de abril a diciembre de 2024, y PFOA en 4.3 en el otro. Los dos son PFAS (químicos eternos). El límite todavía no se aplica. Nuestra línea para un recuadro con consejos es 12. Un filtro certificado para PFAS los baja.",
+   "url": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+   "link": {
+    "en": "See EPA's test data",
+    "es": "Ver los datos de las pruebas de la EPA (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "EPA's tests for PFAS",
+    "es": "las pruebas de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH06019"
+   ],
+   "en": "The city says 4 of 33 homes it tested were over the action level for lead, and that it found no lead in the water before it reaches homes. It says this was not an emergency. Its page is from August 2024. To ask about a test, call its public works office: 801-335-8726.",
+   "es": "La ciudad dice que 4 de 33 casas que analizó pasaban el nivel de acción del plomo, y que no encontró plomo en el agua antes de llegar a las casas. Dice que no era una emergencia. Su página es de agosto de 2024. Para preguntar por una prueba, llame a su oficina de obras públicas: 801-335-8726.",
+   "url": "https://nslcity.org/1012/Important-Information-about-Lead-in-Wate",
+   "link": {
+    "en": "Read the city's page on lead",
+    "es": "Leer la página de la ciudad sobre el plomo (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "UTAH11002"
+   ],
+   "en": "The city lifted a boil order on October 24, 2026. EPA's file still has a surface water treatment violation from March 2025 marked as being worked on. Questions? Call the city's water division: 435-865-4507.",
+   "es": "La ciudad levantó una orden de hervir el agua el 24 de octubre de 2026. El archivo de la EPA todavía tiene una infracción de tratamiento de agua de la superficie de marzo de 2025, marcada como en proceso. ¿Preguntas? Llame a la división de agua de la ciudad: 435-865-4507.",
+   "url": "https://www.cedarcityut.gov/m/newsflash/Archive/Item/747?arcId=3431",
+   "link": {
+    "en": "Read the city's notice",
+    "es": "Leer el aviso de la ciudad (en inglés)"
+   },
+   "advice": true,
+   "basis": {
+    "en": "the city's notice and EPA's file",
+    "es": "el aviso de la ciudad y el archivo de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "NN4900220",
+    "NN4900222",
+    "NN4900224",
+    "NN4900225",
+    "NN4900227",
+    "NN4903017",
+    "NN4903018",
+    "NN4903032",
+    "NN4903071",
+    "NN4903072",
+    "NN4903074",
+    "NN4932002",
+    "NN4933011"
+   ],
+   "en": "Utah doesn't check this system. EPA's file lists the Navajo Nation as the one that does, and EPA oversees that work. Questions about a test? Ask the people who run it, or call EPA's office for Utah and ask who to talk to: 1-800-227-8917.",
+   "es": "Utah no revisa este sistema. El archivo de la EPA dice que lo revisa la Nación Navajo, y la EPA supervisa ese trabajo. ¿Preguntas sobre una prueba? Pregunte a quienes lo manejan, o llame a la oficina de la EPA para Utah y pregunte con quién hablar: 1-800-227-8917.",
+   "url": "https://www.epa.gov/aboutepa/epa-region-8-mountains-and-plains",
+   "link": {
+    "en": "Open EPA's contact page",
+    "es": "Abrir la página de contacto de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "084990002",
+    "084990003",
+    "084990004"
+   ],
+   "en": "This is a tribe's own system. EPA, not the state, checks it. Questions about a test? Ask the tribe's water office, or call EPA's office for Utah: 1-800-227-8917.",
+   "es": "Este sistema es de una tribu. Lo revisa la EPA, no el estado. ¿Preguntas sobre una prueba? Pregunte a la oficina del agua de la tribu, o llame a la oficina de la EPA para Utah: 1-800-227-8917.",
+   "url": "https://www.epa.gov/aboutepa/epa-region-8-mountains-and-plains",
+   "link": {
+    "en": "Open EPA's contact page",
+    "es": "Abrir la página de contacto de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. Some ZIP codes here, like the ones for Cedar City and Logan, hold a city and many small systems. So a pin on the map works better than a ZIP code. We have a water system for 290 of the 298 ZIP code areas in Utah, and none for the other 8. No bill and no system? You are probably on a well.",
+   "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo del agua, o pregunte al dueño de su casa. Algunos códigos postales de aquí, como los de Cedar City y Logan, tienen una ciudad y muchos sistemas pequeños. Así que un punto en el mapa funciona mejor que un código postal. Tenemos un sistema de agua para 290 de las 298 zonas postales de Utah, y ninguno para las otras 8. ¿Sin recibo y sin sistema? Es probable que tenga un pozo.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up a system on EPA's site",
+    "es": "Buscar un sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Utah has 518 systems where people live. EPA's map has an outline for 481 of them: 475 were given to EPA, and 6 are EPA's best guess. The other 37 have none. We placed most of those by town or county, so the page says they may serve you, not that they do. 16 small ones show only by county. Nine that sell water to other systems, and have no homes of their own, don't show here.",
+   "es": "Utah tiene 518 sistemas donde vive gente. El mapa de la EPA tiene un contorno para 481: 475 se los dieron a la EPA, y 6 son un cálculo de la EPA. Los otros 37 no tienen. Pusimos casi todos esos por pueblo o condado, así que la página dice que pueden darle agua, no que se la dan. 16 pequeños solo salen por condado. Nueve que venden agua a otros sistemas, y no tienen casas propias, no salen aquí.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up a system on EPA's site",
+    "es": "Buscar un sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The test results and violations here come from EPA's file, which can be months behind. When it says \"returned to compliance\" for a limit, like arsenic or nitrate, the date is only the last day of that period. We checked every Utah row. EPA marks it resolved. That doesn't show if the water got better. Each system must give you a yearly report by July 1. Ask for yours, or call the state: 801-536-4200.",
+   "es": "Los resultados y las infracciones de aquí vienen del archivo de la EPA, que puede tener meses de atraso. Cuando dice \"returned to compliance\" sobre un límite, como el de arsénico o nitrato, la fecha es solo el último día de ese periodo. Revisamos todas las filas de Utah. La EPA la marca como resuelta. Eso no muestra si el agua mejoró. Cada sistema debe darle un informe anual antes del 1 de julio. Pida el suyo, o llame al estado: 801-536-4200.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up your system on EPA's site",
+    "es": "Buscar su sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "en": "EPA's file has PFAS tests for 130 of the 518 systems here. The rest are mostly small, and we have no result for them. That isn't the same as clean. The state has a map of its own PFAS tests. We haven't used it, so look there too. Ask your system if it has been tested.",
+   "es": "El archivo de la EPA tiene pruebas de PFAS de 130 de los 518 sistemas de aquí. Los demás son casi todos pequeños, y no tenemos un resultado de ellos. Eso no es lo mismo que limpio. El estado tiene un mapa de sus propias pruebas de PFAS. No lo hemos usado, así que mire ahí también. Pregunte a su sistema si le han hecho la prueba.",
+   "url": "https://deq.utah.gov/ddw/pfas-map",
+   "link": {
+    "en": "Open the state's PFAS map page",
+    "es": "Abrir la página estatal del mapa de PFAS (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Want to know if the pipe to your home is lead? Each water system must keep a list of its pipes and let you see it. We found no statewide place to look up an address, so it isn't in this report. Ask your water company for yours. The list shows what the pipes are made of, not what comes out of your tap.",
+   "es": "¿Quiere saber si la tubería que llega a su casa es de plomo? Cada sistema de agua debe tener una lista de sus tuberías y dejar que la vea. No encontramos un lugar estatal donde buscar una dirección, así que no está en este informe. Pida la suya a su compañía de agua. La lista muestra de qué son las tuberías, no qué sale de su llave.",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+   "link": {
+    "en": "Read EPA's page on lead in water",
+    "es": "Leer la página de la EPA sobre el plomo en el agua (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "On a well? Nobody tests it unless you ask. Utah State University says the state health department recommends these tests every year, at a minimum: nitrate, pH, total dissolved solids and coliform germs. Arsenic isn't on that list, and it is natural in some Utah rock, so ask for it by name. That last part is our advice.",
+   "es": "¿Usa un pozo? Nadie lo analiza si usted no lo pide. Utah State University dice que el departamento de salud del estado recomienda como mínimo estas pruebas cada año: nitrato, pH, sólidos disueltos totales y gérmenes coliformes. El arsénico no está en esa lista, y es natural en alguna roca de Utah, así que pídalo por su nombre. Esto último es consejo nuestro.",
+   "url": "https://extension.usu.edu/waterquality/drinkingwater/testing",
+   "link": {
+    "en": "Find a lab on Utah State University's page",
+    "es": "Buscar un laboratorio en la página de Utah State University (en inglés)"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Is your well over the limit for nitrate, 10 milligrams per liter? Don't give the water to a baby or use it for formula, and don't boil it, because boiling makes nitrate stronger. Use bottled water. Neither EPA nor Utah sets rules for the water in a home well, so the owner is the only one checking.",
+   "es": "¿Su pozo pasa el límite de nitrato, 10 miligramos por litro? No le dé esa agua a un bebé ni la use para fórmula, y no la hierva, porque hervirla concentra el nitrato. Use agua embotellada. Ni la EPA ni Utah ponen reglas para el agua del pozo de una casa, así que el dueño es el único que la revisa.",
+   "url": "https://extension.usu.edu/waterquality/drinkingwater/testing",
+   "link": {
+    "en": "Find a lab on Utah State University's page",
+    "es": "Buscar un laboratorio en la página de Utah State University (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state keeps its own records of cleanup places and leaking fuel tanks. None of those are in this report, because we haven't read them yet. The cleanup places here are only the federal ones, from EPA. So an empty map doesn't mean the ground is clean. To ask about an address, call the state environment department: 801-536-4000.",
+   "es": "El estado tiene sus propios registros de lugares de limpieza y de tanques de combustible con fugas. Nada de eso está en este informe, porque todavía no los hemos leído. Los lugares de limpieza de aquí son solo los federales, de la EPA. Así que un mapa vacío no quiere decir que la tierra esté limpia. Para preguntar por una dirección, llame al departamento de medio ambiente del estado: 801-536-4000.",
+   "url": "https://deq.utah.gov/",
+   "link": {
+    "en": "Open the state environment department's site",
+    "es": "Abrir el sitio del departamento de medio ambiente del estado (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Oil, gas or a chemical spilled? Call the state's line for environmental incidents: 801-536-4123. If someone is in danger, call 911 first.",
+   "es": "¿Se derramó aceite, gasolina o un químico? Llame a la línea estatal de incidentes ambientales: 801-536-4123. Si alguien está en peligro, llame primero al 911.",
+   "url": "https://deq.utah.gov/",
+   "link": {
+    "en": "Open the state environment department's site",
+    "es": "Abrir el sitio del departamento de medio ambiente del estado (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "The state says there are about 10,000 old mine openings across Utah. They can hold bad air, loose rock and explosives. Stay out, and keep children and pets away. This report has no map of old mines or of oil and gas wells.",
+   "es": "El estado dice que hay unas 10,000 entradas de minas viejas en Utah. Pueden tener aire malo, roca suelta y explosivos. No entre, y no deje que se acerquen niños ni mascotas. Este informe no tiene un mapa de minas viejas ni de pozos de petróleo y gas.",
+   "url": "https://ogm.utah.gov/amr-home/",
+   "link": {
+    "en": "Open the state's page on old mines",
+    "es": "Abrir la página estatal sobre minas viejas (en inglés)"
+   }
+  },
+  {
+   "section": "nearby",
+   "en": "Blue-green algae can make people sick and kill dogs. If a lake or pond looks like green paint, stay out and keep pets out. Don't drink it or cook with it. Boiling doesn't help. This report doesn't have today's warnings, so look for signs at the water, and ask whoever runs the lake before you go.",
+   "es": "Las algas verdeazules pueden enfermar a la gente y matar a los perros. Si un lago o una laguna parece pintura verde, no entre ni deje entrar a sus mascotas. No tome esa agua ni cocine con ella. Hervirla no ayuda. Este informe no tiene las advertencias de hoy, así que busque letreros junto al agua, y pregunte a quien maneja el lago antes de ir.",
+   "url": "https://deq.utah.gov/",
+   "link": {
+    "en": "Open the state environment department's site",
+    "es": "Abrir el sitio del departamento de medio ambiente del estado (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Davis",
+    "Salt Lake"
+   ],
+   "en": "EPA lists all of your county as failing the federal limit for ozone, or smog. It rates the problem Serious. We read the list, dated November 30, 2026, on December 30. Ozone is worst on hot, sunny afternoons. Check AirNow, and exercise outside in the morning on bad days.",
+   "es": "La EPA tiene todo su condado en la lista de los que no cumplen el límite federal de ozono, o esmog. Lo califica como serio (Serious). Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. El ozono es peor en las tardes de calor y sol. Mire AirNow, y haga ejercicio afuera por la mañana en los días malos.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Tooele",
+    "Weber"
+   ],
+   "en": "EPA lists part of your county as failing the federal limit for ozone, or smog. It rates the problem Serious. We read the list, dated November 30, 2026, on December 30. Ozone is worst on hot, sunny afternoons. Check AirNow, and exercise outside in the morning on bad days.",
+   "es": "La EPA tiene parte de su condado en la lista de los que no cumplen el límite federal de ozono, o esmog. Lo califica como serio (Serious). Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. El ozono es peor en las tardes de calor y sol. Mire AirNow, y haga ejercicio afuera por la mañana en los días malos.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Utah"
+   ],
+   "en": "EPA lists part of your county as failing the federal limit for ozone, or smog. It rates the problem Marginal, its lowest step. We read the list, dated November 30, 2026, on December 30. Ozone is worst on hot, sunny afternoons. Check AirNow, and exercise outside in the morning on bad days.",
+   "es": "La EPA tiene parte de su condado en la lista de los que no cumplen el límite federal de ozono, o esmog. Lo califica como marginal (Marginal), el nivel más bajo. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. El ozono es peor en las tardes de calor y sol. Mire AirNow, y haga ejercicio afuera por la mañana en los días malos.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Duchesne",
+    "Uintah"
+   ],
+   "en": "EPA lists part of your county as failing the federal limit for ozone, or smog. It rates the problem Marginal, its lowest step. We read the list, dated November 30, 2026, on December 30. Check AirNow before you exercise outside.",
+   "es": "La EPA tiene parte de su condado en la lista de los que no cumplen el límite federal de ozono, o esmog. Lo califica como marginal (Marginal), el nivel más bajo. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. Mire AirNow antes de hacer ejercicio afuera.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Box Elder"
+   ],
+   "en": "Your county's area came off EPA's list for fine particles (PM2.5) on December 19, 2025, because the air had met the 2006 limit. No part of the county is on the list now. We read the list, dated November 30, 2026, on December 30. It goes by averages over years. A winter day with trapped, dirty air can still be bad, so check AirNow.",
+   "es": "La zona de su condado salió de la lista de la EPA por partículas finas (PM2.5) el 19 de diciembre de 2025, porque el aire ya cumplía el límite de 2006. Hoy ninguna parte del condado está en la lista. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. Se basa en promedios de años. Un día de invierno con aire sucio atrapado todavía puede ser malo, así que mire AirNow.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Cache"
+   ],
+   "en": "Your county's area came off EPA's list for fine particles (PM2.5) on June 18, 2021, because the air had met the 2006 limit. No part of the county is on the list now. We read the list, dated November 30, 2026, on December 30. It goes by averages over years. A winter day with trapped, dirty air can still be bad, so check AirNow.",
+   "es": "La zona de su condado salió de la lista de la EPA por partículas finas (PM2.5) el 18 de junio de 2021, porque el aire ya cumplía el límite de 2006. Hoy ninguna parte del condado está en la lista. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. Se basa en promedios de años. Un día de invierno con aire sucio atrapado todavía puede ser malo, así que mire AirNow.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Beaver",
+    "Carbon",
+    "Daggett",
+    "Emery",
+    "Garfield",
+    "Grand",
+    "Iron",
+    "Juab",
+    "Kane",
+    "Millard",
+    "Morgan",
+    "Piute",
+    "Rich",
+    "San Juan",
+    "Sanpete",
+    "Sevier",
+    "Summit",
+    "Wasatch",
+    "Washington",
+    "Wayne"
+   ],
+   "en": "EPA lists no part of your county as failing a federal air limit now. We read the list, dated November 30, 2026, on December 30. It goes by averages over years at a set of monitors. It doesn't mean every day or every street is clean. Check AirNow before you exercise outside on a smoky or dusty day.",
+   "es": "La EPA no tiene hoy ninguna parte de su condado en la lista de los que no cumplen un límite federal del aire. Leímos la lista, del 30 de noviembre de 2026, el 30 de diciembre. Se basa en promedios de años en ciertos monitores. No quiere decir que cada día ni cada calle estén limpios. Mire AirNow antes de hacer ejercicio afuera en un día con humo o polvo.",
+   "url": "https://www3.epa.gov/airquality/greenbook/anayo_ut.html",
+   "link": {
+    "en": "Open EPA's list",
+    "es": "Abrir la lista de la EPA (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Box Elder",
+    "Cache",
+    "Davis",
+    "Salt Lake",
+    "Tooele",
+    "Utah",
+    "Weber"
+   ],
+   "en": "On \"no burn\" days the state bans wood and coal fires in fireplaces and stoves in this county, or most of it. Pellet stoves count too. Those days come mostly from November to March, when cold air traps smoke near the ground. Is wood your only heat? You can sign up with the state first. Questions: 801-536-4000.",
+   "es": "En los días de no quemar (\"no burn\"), el estado prohíbe quemar leña y carbón en chimeneas y estufas en este condado, o en casi todo. Las estufas de pellets también cuentan. Esos días llegan sobre todo de noviembre a marzo, cuando el aire frío atrapa el humo cerca del suelo. ¿La leña es su única calefacción? Puede registrarse antes con el estado. Preguntas: 801-536-4000.",
+   "url": "https://deq.utah.gov/daq/no-burn-days",
+   "link": {
+    "en": "See if today is a no burn day",
+    "es": "Ver si hoy es un día de no quemar (en inglés)"
+   }
+  },
+  {
+   "section": "air",
+   "counties": [
+    "Beaver",
+    "Carbon",
+    "Daggett",
+    "Duchesne",
+    "Emery",
+    "Garfield",
+    "Grand",
+    "Iron",
+    "Juab",
+    "Kane",
+    "Millard",
+    "Morgan",
+    "Piute",
+    "Rich",
+    "San Juan",
+    "Sanpete",
+    "Sevier",
+    "Summit",
+    "Uintah",
+    "Wasatch",
+    "Washington",
+    "Wayne"
+   ],
+   "en": "The state's winter \"no burn\" days cover seven counties in the north, not this one. Your city or county may have its own rule, so ask your fire department before you burn outside. Never burn trash, tires or treated wood. On smoky days, check AirNow and keep asthma medicine close. Questions: 801-536-4000.",
+   "es": "Los días de no quemar del invierno (\"no burn\") del estado cubren siete condados del norte, no este. Su ciudad o condado puede tener su propia regla, así que pregunte a los bomberos antes de quemar afuera. Nunca queme basura, llantas ni madera tratada. En días con humo, mire AirNow y tenga cerca su medicina para el asma. Preguntas: 801-536-4000.",
+   "url": "https://deq.utah.gov/daq/no-burn-days",
+   "link": {
+    "en": "Read the state's no burn page",
+    "es": "Leer la página estatal sobre no quemar (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "84035",
+    "84078"
+   ],
+   "en": "Do you fish or hunt ducks at Stewart Lake or along lower Ashley Creek? The state's advice there covers all fish and ducks, because of selenium, a natural mineral. It says none at all for women who are pregnant or nursing, and none for women and children in general. Other adults: one 6-ounce meal a month. We read the state's page on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca o caza patos en el lago Stewart o en la parte baja del arroyo Ashley? El consejo del estado ahí cubre todos los peces y patos, por el selenio, un mineral natural. Dice que nada para las mujeres embarazadas o que dan pecho, y nada para las mujeres y los niños en general. Otros adultos: una comida de 6 onzas al mes. Leímos la página del estado el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   },
+   "some_none": true
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "84714"
+   ],
+   "en": "Do you fish in Newcastle Reservoir? Because of mercury, the state says women and children should eat no smallmouth bass and no large wiper, over 16 inches, from there. That includes anyone pregnant or nursing. Other adults: two meals a month. We read the state's page on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el embalse Newcastle? Por el mercurio, el estado dice que las mujeres y los niños no coman smallmouth bass ni wiper grande, de más de 16 pulgadas, de ahí. Eso incluye a quien está embarazada o da pecho. Otros adultos: dos comidas al mes. Leímos la página del estado el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   },
+   "some_none": true
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "84511",
+    "84535"
+   ],
+   "en": "Do you fish in Recapture Reservoir? Because of mercury, the state says women and children should eat no northern pike from there. That includes anyone pregnant or nursing. Other adults: two meals a month. We read the state's page on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el embalse Recapture? Por el mercurio, el estado dice que las mujeres y los niños no coman northern pike de ahí. Eso incluye a quien está embarazada o da pecho. Otros adultos: dos comidas al mes. Leímos la página del estado el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   },
+   "some_none": true
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "84003",
+    "84042",
+    "84043",
+    "84045",
+    "84058",
+    "84059",
+    "84601",
+    "84626",
+    "84655",
+    "84660",
+    "84663"
+   ],
+   "en": "Do you fish in Utah Lake? Because of PCBs, old factory chemicals that stay in fat, the state says women who are pregnant or nursing, and children under 6, should eat no channel catfish from there. Other adults: two 6-ounce servings a month. We read the state's page on December 30, 2026, and matched it to ZIP codes ourselves.",
+   "es": "¿Pesca en el lago Utah? Por los PCB, químicos viejos de fábricas que se quedan en la grasa, el estado dice que las mujeres embarazadas o que dan pecho, y los niños menores de 6 años, no coman channel catfish de ahí. Otros adultos: dos porciones de 6 onzas al mes. Leímos la página del estado el 30 de diciembre de 2026, y nosotros la relacionamos con los códigos postales.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   },
+   "some_none": true
+  },
+  {
+   "section": "fish",
+   "en": "Pregnant, nursing, or feeding a child under 6? Look up your water on the state's page before you eat your catch. It has advice for 49 lakes, rivers and creeks, almost all because of mercury. In 35 of its 73 rows it says none of that fish at all for you. In four it says none for any woman or child. No row says that to every adult, but adults have limits too. We counted the rows on December 30, 2026.",
+   "es": "¿Está embarazada, da pecho o le da de comer a un niño menor de 6 años? Busque su lago o río en la página del estado antes de comer lo que pesca. Tiene consejos para 49 lagos, ríos y arroyos, casi todos por el mercurio. En 35 de sus 73 filas dice que usted no coma nada de ese pescado. En cuatro lo dice para todas las mujeres y los niños. Ninguna fila se lo dice a todos los adultos, pero los adultos también tienen límites. Contamos las filas el 30 de diciembre de 2026.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "We don't list all of the state's rows here, because its terms allow only whole, unchanged copies. So open its page and find your water. The state says a fish that isn't listed may never have been tested there. So no advice doesn't mean it is safe. Mercury is in the meat, and cooking doesn't take it out. Questions? Call the state health department: 801-538-6191.",
+   "es": "No ponemos aquí todas las filas del estado, porque sus reglas solo permiten copias completas y sin cambios. Así que abra su página y busque su lago o río. El estado dice que un pez que no está en la lista tal vez nunca se analizó ahí. Así que no tener un consejo no quiere decir que sea seguro. El mercurio está en la carne, y cocinarla no lo quita. ¿Preguntas? Llame al departamento de salud del estado: 801-538-6191.",
+   "url": "https://deq.utah.gov/dwq/fish-advisories",
+   "link": {
+    "en": "Open the state's fish advice",
+    "es": "Abrir los consejos estatales sobre el pescado (en inglés)"
+   }
+  }
+ ]
+}

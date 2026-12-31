@@ -1,0 +1,176 @@
+{
+  "id": "uranium",
+  "name": "Uranium, radium and gross alpha",
+  "category": "well",
+  "what_it_is": "Uranium and radium are natural metals found in rock, soil and water. Both give off radiation. With uranium in drinking water, the main worry is the kidneys. With radium, it is cancer. 'Gross alpha' is a test that counts one kind of radiation from several metals at once, so a high number tells you to look closer. Only a lab test can tell you if they are in your water.",
+  "where_it_comes_from": "They come mostly from natural rock. In South Dakota's public water, the state's 2025 report shows no system over the uranium limit. It counts 3 systems over for gross alpha and 2 for radium. Some may be on both lists. In old tests around the Black Hills (1930 to 1998), radium was over the limit in 6 of 34 samples from a layer called the Inyan Kara. In stream gravel in the southern hills, uranium was over in 5 of 29. In a study of 441 home wells on tribal lands in the Dakotas, 7 in 100 were over for uranium. Old uranium mines add to it near Edgemont and in the Cave Hills of Harding County, where about a third of one large mine area, Riley Pass, has been cleaned up. The waste from the old Edgemont mill was buried by 1989. A company wants to mine uranium with wells near Edgemont (Dewey-Burdock). It isn't running. It has federal permits, and still needs state ones. The December 2, 2026 state hearing on its water was put off, and no new date was set when we checked.",
+  "health": [
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and New Mexico's health department. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "High levels of radium do raise the risk of bone, liver and breast cancer. We don't know how much the lower levels found in drinking water add.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), about high levels. EPA counts any radium in water as some cancer risk, and sets its health goal at zero. The 2025 review below looked at radium in drinking water too, and found the evidence too weak to confirm or rule out a higher risk.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+        "PMID:39983494"
+      ]
+    },
+    {
+      "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. New Mexico's health department says they seem to go away when people stop drinking the water.",
+      "certainty": "low",
+      "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+      "sources": [
+        "PMID:11940450",
+        "PMID:16731292",
+        "PMID:19278676",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium"
+      ]
+    },
+    {
+      "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+      "certainty": "low",
+      "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium, starting at about a third of the federal limit. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+      "sources": [
+        "PMID:40381930",
+        "PMID:40272946"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+      "certainty": "unknown",
+      "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk. Two 2026 studies followed California teachers. In one, of about 56,000 women, more uranium in tap water went with slightly more ovarian cancer, but the link was weak and could be chance. In the other, of 53,100 women, it did not go with cancer of the uterus.",
+      "sources": [
+        "PMID:39983494",
+        "PMID:42564971",
+        "PMID:42485040",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+      "certainty": "unknown",
+      "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+      "sources": [
+        "PMID:38109118",
+        "PMID:32750552",
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+      ]
+    }
+  ],
+  "most_at_risk": "People who drink untreated well water high in these metals for years, and babies fed formula mixed with that water. People with kidney disease should ask their doctor what level is fine for them. Wells in the southern Black Hills (Custer and Fall River counties), in Harding County, and in the southwest have more reason to test. The state's test of a new well leaves out uranium, radium and gross alpha. If a small town's or rural system's report shows a radium or gross alpha violation, everyone who drinks that water should know.",
+  "limits": [
+    {
+      "label": "EPA legal limit for uranium (public water)",
+      "value": "30",
+      "unit": "ppb",
+      "note": "MCL (30 µg/L, the same as 0.03 mg/L), enforceable for public water systems since December 2003.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for radium-226 and radium-228 together (public water)",
+      "value": "5",
+      "unit": "pCi/L",
+      "note": "pCi/L is picocuries per liter, a measure of radiation. In EPA's records since 2024, the highest in South Dakota was 13.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for gross alpha (public water)",
+      "value": "15",
+      "unit": "pCi/L",
+      "note": "Counts radium-226, but not radon or uranium. A home well's lab number may still have uranium in it, so ask the lab. In EPA's records since 2024, the highest in South Dakota was 25.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA health goal for all three",
+      "value": "0",
+      "unit": "",
+      "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer as the reason, and kidney harm for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use the public limits as a yardstick. Some labs report uranium in micrograms per liter (µg/L). That is the same as ppb.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is your well, or your water system, over 30 ppb of uranium, 5 pCi/L of radium, or 15 of gross alpha? Use bottled or treated water for drinking, cooking, baby formula and ice. This goes for everyone in the home. It is a risk that builds over years, not an emergency today. For a baby, switch now.",
+      "cost": "cost of bottled water",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "Don't boil water to get rid of uranium or radium. Boiling makes them stronger. Baths and showers are usually not a health concern, Connecticut's and Illinois's health departments say, because these metals get in mostly by swallowing.",
+      "cost": "free",
+      "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+    },
+    {
+      "step": "On a well, ask the state lab for uranium and gross alpha by name: 605-773-3368. If gross alpha is over 5 pCi/L, ask about radium too. A low gross alpha doesn't rule out one kind, radium-228, so ask if you need that test. September 2026 prices: uranium $26, gross alpha $55, radium-226 $85, radium-228 $170.",
+      "cost": "$81 for uranium and gross alpha",
+      "source": "https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/"
+    },
+    {
+      "step": "Know what your filter takes out. A water softener can take out radium, but not uranium. A reverse osmosis unit at the kitchen sink can lower both. A filter made only for arsenic may not take out uranium. Look for NSF/ANSI 58. Test the treated water before you drink it, then every year. Softeners add sodium (salt).",
+      "cost": "varies",
+      "source": "https://www.healthvermont.gov/node/354"
+    },
+    {
+      "step": "On town or rural water with a radium or gross alpha violation? Ask the system for the newest number, when it was last over, and what it plans to do, like a new well, treatment, or joining a bigger system. The state posts each system's yearly report. On a tribal system, call EPA: 1-800-227-8917.",
+      "cost": "free",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/AnnualDWReport.aspx"
+    },
+    {
+      "step": "Near old uranium mines, like Riley Pass in the Cave Hills or around Edgemont? Don't drink from creeks or springs, don't take rocks or dirt home, and keep children out of the bare spoil piles. Ask the Forest Service about Riley Pass: 605-797-4432. Its page gives no safety advice, so these words are ours.",
+      "cost": "free",
+      "source": "https://www.fs.usda.gov/r01/custergallatin/natural-resources/geology/riley-pass-uranium-mine"
+    },
+    {
+      "step": "Test your home's air for radon too. Radium in the ground turns into radon gas, which can build up in a house. Vermont's health department says places with these metals in the water may have more of it.",
+      "cost": "varies",
+      "source": "https://www.healthvermont.gov/node/354"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "South Dakota Public Health Laboratory (605-773-3368, or 1-800-738-2301 inside South Dakota)",
+      "why": "Tests for home wells: uranium, gross alpha, radium, arsenic. Ask which to do first, and about shipping. County Extension offices have bottles too.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR), Drinking Water Program (605-773-3754)",
+      "why": "Radium, gross alpha and uranium results for a water system the state oversees.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8, water systems on tribal lands (1-800-227-8917)",
+      "why": "EPA, not the state, oversees most tribal water systems. Call your tribe's water office first, then ask EPA for the drinking water program. We found no after-hours number.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    },
+    {
+      "name": "DANR Water Rights Program (605-773-3352)",
+      "why": "The record of how deep your well is, and the new date for the Dewey-Burdock water hearing.",
+      "url": "https://danr.sd.gov/OfficeOfWater/WaterRights/Wells/WellDrilling.aspx"
+    },
+    {
+      "name": "Forest Service, Sioux Ranger District (605-797-4432)",
+      "why": "Old uranium mines in the Cave Hills of Harding County. The office is in Camp Crook. Monday to Friday, 8 to 4:30 Mountain time.",
+      "url": "https://www.fs.usda.gov/r01/custergallatin/offices/sioux-ranger-district"
+    }
+  ],
+  "honest_limits": "These metals can be high in one well and low in the next, so only a test of your own well tells you. The Black Hills samples are few and old, some from the 1930s. In the study of 441 wells, the wells were at homes that joined a program to find who needed arsenic filters, so they don't stand for all wells. We found no state count of home wells over these limits, and no official count or map of old uranium mines. The state's 2025 report doesn't name the systems that were over. When EPA's record says a violation is 'returned', the paperwork is closed. It doesn't show the water got better. Studies of uranium in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. The state's page doesn't say how its lab counts uranium in gross alpha. This card is about drinking water. It does not cover uranium workers, mine dust, or radon gas in the air. Dewey-Burdock could change fast. What we say about it was checked on December 28, 2026.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "South Dakota card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy (dates seen: Oct to Dec 2026, some undated), so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) 605-773-3754 is the DANR Drinking Water Program, on its program page, the 2025 compliance report and the 2020 permitting guide; weekdays 8 to 5 Central is from the 2021 Public Notification Handbook. (b) State lab 605-773-3368 and 1-800-738-2301 (in state only) and prices: https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/ , 'Content last updated: September 22, 2026', read again today; shipping and turnaround are not on it. Bottle order form: test-a-private-well page, updated October 5, 2026. (c) The state's test of a new well covers bacteria, nitrate, sodium, sulfate and conductivity: https://danr.sd.gov/OfficeOfWater/DrinkingWater/NewWellSamplingProgram.aspx (read by the source helper). (d) EPA Region 8 1-800-227-8917: EPA contact list updated May 27, 2026; no after-hours number on it. (e) 2025 compliance report (May 9, 2026): 13 violations of a legal limit: nitrate 1, gross alpha 5, combined radium 3, E. coli 4. It names no system and doesn't say if tribal systems are in it. The PDF tables came through scrambled: HUMAN CHECK. (f) EPA violation records pulled December 28, 2026 by the source helper. (g) EPA's old hotline number, the operators' weekend line and staff members' own lines are left out on purpose. || URANIUM, RADIUM, GROSS ALPHA. Whole card. The five uranium health items and most limits text: word for word the second-read Nevada card. NEW here, not second-read: the radium health item (ATSDR ToxFAQ read today, copy of October 7, 2026: 'Exposure to high levels of radium results in an increased incidence of bone, liver, and breast cancer'; the 'strong' label is for high levels only; HUMAN CHECK by a clinician or toxicologist, and that PMID 39983494 covers radium: its abstract, on the New Mexico card, says natural radioactive elements in drinking water), the radium and gross alpha limit rows (EPA table, updated August 31, 2026: 5 and 15 pCi/L, goal zero; 'doesn't count radon or uranium' is the rule's usual reading, CHECK), and the softener step (Vermont: a softener 'will not lower the levels of uranium in the water'; reverse osmosis covers radium and uranium, NSF/ANSI 58; Illinois: softeners can take out about 90 percent of radium and add sodium, and reverse osmosis up to 70 percent; https://dph.illinois.gov/topics-services/environmental-health-protection/private-water/fact-sheets/radium-groundwater.html ). BOILING: New Mexico's page says it of uranium; for radium it is our reasoning. BATHING: Connecticut (https://portal.ct.gov/-/media/dph/ehdw/uranium_in_well_water_052824.pdf) on uranium, Illinois on radium. VERMONT's own uranium limit is 20 ppb; not used. 2025 COUNTS: gross alpha 5 violations at 3 systems, radium 3 at 2; EPA's records since January 2024 have 4 systems over for gross alpha and 3 for radium, highest 25 and 13, and two systems still marked open on December 28, 2026. Not named here; the app's list shows them. BLACK HILLS: WRI 01-4194, section 6 (https://pubs.usgs.gov/wri/wri014194/pdf/section-6.pdf). 441 WELLS: PMC8434972, 7 percent (a later paragraph says 9). RILEY PASS: Forest Service page, about 105 acres done and 197 not (source helper's sum); a 2009 report found 7 of 34 nearby wells with uranium, highest 64 ppb, probably natural. EDGEMONT MILL: https://www.energy.gov/lm/articles/edgemont-south-dakota-disposal-site-fact-sheet , work 1986 to 1989. DEWEY-BURDOCK: KELO, December 2, 2026 (https://www.keloland.com/news/capitol-news-bureau/powertech-applications-will-get-a-hearing-sometime/amp/): hearing put off, no date; the renewal of its federal license is still being argued (order of September 10, 2026), so 'has federal permits' is the source file's safe wording. RECHECK after the 2027 legislative session. COUNTS OF OLD MINES (169 or 170, and about 100 in Harding) come from an advocacy group and a news story, so none is printed. MINE STEP: safety words are ours. || SECOND READER, December 28, 2026: RADIUM AND GROSS ALPHA NOW SECOND-READ. Limits match EPA's table (August 31, 2026) and the rule, 40 CFR 141.66: radium-226 and 228 together 5 pCi/L; gross alpha 15 pCi/L 'including radium-226 but excluding radon and uranium'; uranium 30 micrograms per liter. The card had left out that radium-226 counts and that a raw lab result can still hold uranium (EPA's training slides, October 2024: 'Gross alpha activity minus uranium'). NEW: test for radium over 5 pCi/L, not when 'high' (Vermont: 'If your unadjusted gross alpha is greater than 5 pCi/L, further calculations or testing is needed'; Massachusetts says the same), and a low gross alpha can't stand in for radium-228 (EPA slides: 'No substitution for the Ra-228 measurement'; https://www.epa.gov/system/files/documents/2024-10/508_radionuclides-rule-training-presentation_9-12-24-1.pdf). ATSDR on radium: the quote matches word for word; the page was last reviewed March 26, 2014, and Vermont's page names bone cancer only. PMID 39983494 does cover radium ('Published studies have examined the effects of uranium, radium, and radon'). BOILING radium: New Mexico's page says 'Boiling your water will increase, not decrease, metals concentration', so it isn't only our reasoning. 'Test every year' after treatment is ours; Vermont says test after the unit goes in. NSF's own guide lists neither uranium nor radium; Vermont names NSF/ANSI 58. RILEY PASS: 406-587-6710 is on the forest's contact page, not on the mine page. 'A state health department in the Southwest' now says New Mexico: it is the source, not leftover text."
+}

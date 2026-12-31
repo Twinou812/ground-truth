@@ -1,0 +1,102 @@
+{
+  "where_it_comes_from": "Fluoride gets into groundwater from minerals in rock, so some wells have more than others. We found no Nevada map or report that shows where wells are high, so a test is the only way to know. In a national study of 11,032 home wells, 2.6 percent were over 2 mg/L, and high levels matter most in parts of the West. A state law makes big water systems, the ones that serve 100,000 people or more, add fluoride in counties with 700,000 people or more. That means Clark County. Small systems there may or may not have it added, so ask. Home wells don't. In 2025 the Las Vegas Valley Water District's yearly averages were 0.65 to 0.70 mg/L. Truckee Meadows, in the Reno area, doesn't list fluoride in its 2026 report, so ask if you want its number.",
+  "limits": [
+    {
+      "label": "Nevada limit (public water)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Half of EPA's limit. It covers water systems for homes, and for places like schools and workplaces, with some exceptions. The violations in this app come from EPA and follow EPA's 4, so a system between 2 and 4 may not show up.",
+      "source": "https://www.law.cornell.edu/regulations/nevada/NAC-445A-455"
+    },
+    {
+      "label": "EPA legal limit (public water)",
+      "value": "4",
+      "unit": "mg/L",
+      "note": "MCL, enforceable for public water systems, set to protect against bone disease.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA secondary level",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "Secondary (guideline), set to protect against tooth discoloration. Not enforceable, but community water systems between 2 and 4 mg/L must notify customers. EPA advises other water for children 8 and under above this level.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "World Health Organization guideline",
+      "value": "1.5",
+      "unit": "mg/L",
+      "note": "Guideline value; the level the 2024 NTP review used as its reference point.",
+      "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA. Use the public levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Is your water over 2 mg/L? Give children 8 and under other drinking water. Bottled water labeled 'purified,' 'distilled,' 'de-ionized' or 'demineralized' has little or no fluoride, unless the label says it was added. For a baby, use ready-to-feed formula, or mix powder with that water. At 4 mg/L or more, adults should also use other water, or a filter that removes fluoride.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "On city water, ask your water company for its fluoride level, natural and added, or look in its yearly water report. In the Las Vegas Valley Water District, call 702-258-3215. In the Reno area, call 775-834-8118.",
+      "cost": "free",
+      "source": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "step": "On a well, ask a lab certified by Nevada to test for fluoride by name, above all if you have a child 8 or under. The usual yearly tests for germs and nitrate don't show it. In southern Nevada, ask the health district if its free well test includes fluoride: 702-759-1000.",
+      "cost": "varies, ask the lab",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "Tell your child's dentist your water's fluoride level, high or low, so they can advise on toothpaste and other fluoride products.",
+      "cost": "free",
+      "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+    },
+    {
+      "step": "Don't count on boiling. It doesn't take fluoride out of water.",
+      "cost": "free",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "To treat well water at one tap, a reverse osmosis system certified for fluoride reduction is the type NSF lists for fluoride. Test again after it is installed.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP), Bureau of Safe Drinking Water (775-687-9521)",
+      "why": "Fluoride results for your water system, and help reading a well test.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District, well water tests (702-759-1000)",
+      "why": "Ask about a free test for home wells in southern Nevada, and if it includes fluoride.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Labs certified by Nevada for drinking water",
+      "why": "Ask for fluoride by name, and the price. The list is a picture, so call the state if you can't read it.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "Las Vegas Valley Water District, water quality (702-258-3215)",
+      "why": "Questions about fluoride in the district's water.",
+      "url": "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    },
+    {
+      "name": "Truckee Meadows Water Authority, Reno area, water quality (775-834-8118)",
+      "why": "Questions about fluoride in Reno-area water.",
+      "url": "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    }
+  ],
+  "honest_limits": "This card is about fluoride that is naturally high in well water. Whether cities should add fluoride to water is a separate policy debate, and this card doesn't take a side. We found no Nevada numbers on how many wells are high in fluoride. That does not mean none are. EPA's records show no water system in Nevada over EPA's fluoride limit since July 2021, but they don't show systems between Nevada's 2 and EPA's 4. Fluoride also comes from toothpaste, food and drinks, so water is only part of the picture. Tooth damage has many causes, like sugar, poor access to dental care and dry mouth, so stained or decayed teeth don't by themselves mean the water is to blame.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Nevada card written 2026-12-26 by an AI helper. Pages were read through a fetch tool that summarizes a page, sometimes from a stored copy, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES: (a) NDEP Bureau of Safe Drinking Water front desk 775-687-9521, on its drinking water, contacts and private wells pages; hours 8 to 5, Monday to Friday, are from the Truckee Meadows 2026 report. (b) State list of systems over a limit, third quarter 2026 (file name; the page has no date), read again today; it says 40 systems but its tables add up to more, because two systems are in two tables. (c) Southern Nevada free well test: page updated April 10, 2024, run with UNLV; it hints at lead, arsenic and bacteria but does not list the tests. CALL 702-759-1000 to see if it still runs. (d) Certified lab list: a picture on NDEP's page, updated May 15, 2025; no prices. (e) Las Vegas Valley Water District report printed 2026 and Truckee Meadows 2026 report, both for 2025, read today. (f) No Nevada price for a well test was found, so 'varies, ask the lab'. (g) EPA Region 9: no desk phone found, link only. The page was not opened in this job; it is used on the app's neighbor-state cards. Small places under 500 people are not named; the app's list shows them. || FLUORIDE. NEVADA LIMIT: NAC 445A.455 read at law.cornell.edu: 'the standard for fluoride in community and nontransient, noncommunity water systems is 2.0 milligrams per liter', 'Except as otherwise provided in NAC 445A.6682' (not read). HUMAN CHECK with NDEP: is 2.0 enforced, and does the state's quarterly list show it? The newest list has no fluoride rows. LAW: NRS 445A.055 (law.justia.com/codes/nevada/chapter-445a/statute-445a-055/): 'in a county whose population is 700,000 or more', last amended 2013 in the copy read; that only Clark County is that large is general knowledge. The law has carve-outs we didn't read. LAS VEGAS: report averages 0.65, 0.65, 0.69, 0.70; its footnote says state law requires adding it. EPA ROWS: none for code 1025 (health-based, after June 30, 2021), read live today. The 'some exceptions' wording is ours. National study and step sources: second-read Oregon and California cards. Bottled baby water may have fluoride added. || SECOND READER, Dec 27, 2026: the law covers systems that serve 100,000 people or more, or a water authority (NRS 445A.055, copy at justia read today). The card had said all systems in the county. A small system that buys water from the regional authority may still get fluoride. NAC 445A.455 reopened: fluoride 2.0 agrees; exceptions in 445A.6682 still not read. The Las Vegas averages of 0.65 to 0.70 could not be matched to their columns today (entry point values run from 0.29 to 0.76)."
+}

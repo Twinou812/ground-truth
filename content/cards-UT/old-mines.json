@@ -1,0 +1,115 @@
+{
+  "id": "old-mines",
+  "name": "Old mines and mine waste",
+  "category": "industry",
+  "what_it_is": "Some ground in Utah still holds what people left behind: open shafts and pits, piles of waste rock, and dirt with lead and arsenic in it. Many homes are nowhere near them. If yours is, a few habits keep you and your children out of harm's way.",
+  "where_it_comes_from": "Copper, silver, lead, zinc and uranium mines ran in Utah for more than a century, with mills and smelters beside many of them. The state says there are about 10,000 old mine openings. Many of Utah's sites on EPA's Superfund list come from that time. Among them are Eureka Mills, Jacobs Smelter in Stockton, the old smelters in Murray, Midvale, Sandy and near Tooele, Richardson Flat near Park City, and Monticello, which had a uranium mill.",
+  "health": [
+    {
+      "statement": "Drinking water with high arsenic for many years does raise the risk of skin, bladder, lung and liver cancer. Arsenic is listed as a known cause of cancer in people.",
+      "certainty": "strong",
+      "who_studied": "Federal health agencies (ATSDR, EPA, and the U.S. Department of Health and Human Services) and the World Health Organization's cancer agency, based on decades of studies of people who drank high-arsenic water.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3"
+      ]
+    },
+    {
+      "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+      "certainty": "strong",
+      "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and a state health department in the Southwest. EPA's drinking water limit also names kidney harm.",
+      "sources": [
+        "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+        "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Going into old mines and pits does kill people. The main dangers are deep cold water, bad air and cave-ins. Some old mines also hold explosives, or rock that gives off radiation.",
+      "certainty": "strong",
+      "who_studied": "The National Park Service, which says drowning is the most common cause of death in abandoned mines across the country. We didn't look for a Utah count.",
+      "sources": [
+        "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Small children who play in dirt near old mine waste, pregnant people, and families with a home well near old mine ground. Also hikers, hunters and children who might go into an old opening, and people who buy a home without being told about the dirt.",
+  "limits": [
+    {
+      "label": "EPA limit for arsenic in public drinking water",
+      "value": "10",
+      "unit": "ppb",
+      "note": "It doesn't bind a home well. It is a good yardstick for yours.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA limit for uranium in public drinking water",
+      "value": "30",
+      "unit": "ppb",
+      "note": "The same goes for uranium.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Never go into an old mine or swim in a pit, not even to help someone. Is the ground cracking or opening near your home? Get everyone out, keep well back, and call 911. If someone falls in, call 911 and stay away from the edge.",
+      "cost": "free",
+      "source": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "step": "Live near one of these Superfund sites, like in Eureka or Stockton? Call EPA at 1-800-227-8917. Ask if your yard or indoor dust can be tested for lead and arsenic, and what it costs. Ask if you need a permit before you dig.",
+      "cost": "free",
+      "source": "https://www.epa.gov/aboutepa/epa-region-8-mountains-and-plains"
+    },
+    {
+      "step": "Near mine dirt, keep it off you and out of the house. Wash hands before eating, leave shoes at the door, wash garden vegetables well, and don't let small children eat dirt. Don't drink from the creek.",
+      "cost": "free",
+      "source": "https://www.epa.gov/butte/tips-reducing-lead-and-arsenic-exposure-butte-community"
+    },
+    {
+      "step": "Stay off old uranium pits and piles of dirt or rock that look out of place. Don't dig, build, play or graze animals there. Don't take rocks home, and don't drink the water.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-11/documents/dzil-libei-fact-sheet.pdf"
+    },
+    {
+      "step": "Home well near old mines? Ask a certified lab to test it for lead, arsenic and uranium. Utah State University's page has a list of certified labs. Until you know, use bottled water for a baby. Boiling makes all three stronger.",
+      "cost": "varies; ask the lab",
+      "source": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    },
+    {
+      "step": "Buying land with a home? Ask the seller in writing about old mines, mine waste, and any tests or cleanup of soil and water. Ask to see the soil test. The state's old mine program can tell you how to report an open shaft: 801-538-5340.",
+      "cost": "free",
+      "source": "https://ogm.utah.gov/amr-home/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Ground opening up, or someone hurt or trapped.",
+      "url": "https://www.nps.gov/subjects/abandonedminerallands/hazards-and-safety.htm"
+    },
+    {
+      "name": "EPA's office for Utah (1-800-227-8917)",
+      "why": "Ask for the person who works on your cleanup site.",
+      "url": "https://www.epa.gov/aboutepa/epa-region-8-mountains-and-plains"
+    },
+    {
+      "name": "State environmental health office (801-538-6191)",
+      "why": "How to get a child tested, and what the number means.",
+      "url": "https://ibis.utah.gov/epht-view/topic/DrinkingWater.html"
+    },
+    {
+      "name": "Utah Abandoned Mine Reclamation Program (801-538-5340)",
+      "why": "Tell it about an open shaft or an old mine on your land.",
+      "url": "https://ogm.utah.gov/amr-home/"
+    },
+    {
+      "name": "List of certified water labs, from Utah State University",
+      "why": "Pick a lab for a well or a tap, and ask the price first.",
+      "url": "https://extension.usu.edu/waterquality/drinkingwater/testing"
+    }
+  ],
+  "honest_limits": "Your report can't show for sure whether there is an old mine under or near your land. We didn't add a state map of old mines, so this report shows only the big cleanup sites. The house habits come from EPA's page for Butte, Montana, another old mining town. This card is about old mines, not the ones running today.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. "
+}

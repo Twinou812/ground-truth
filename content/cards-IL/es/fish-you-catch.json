@@ -1,0 +1,105 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Illinois tienen químicos que no se ven, no huelen y no saben a nada. Los principales son los PCB (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+  "where_it_comes_from": "Los PCB vinieron de fábricas viejas y siguen en el lodo de los ríos. El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños en el agua lo cambian al tipo que se junta en los peces. Los PFAS vienen de fábricas, de algunas espumas contra incendios y de otros usos. Illinois analiza peces y publica las aguas donde hay que comer menos, o nada. Leímos la lista de abril de 2026 el 30 de diciembre de 2026.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "El departamento de salud de Nueva York hizo pruebas a 409 adultos con licencia de pesca y 206 refugiados de Birmania en el oeste de Nueva York, de 2010 a 2015. La relación se vio en el grupo con licencias. El estudio midió la sangre, no enfermedades.",
+      "sources": [
+        "PMID:35016143"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los químicos PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Illinois, porque el pescado también tiene grasas buenas para la salud.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para sus propios consejos en 2026. Illinois hace su propia lista.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Lo máximo que aconseja el estado de peces que comen otros peces, para mujeres embarazadas, que amamantan o que pueden embarazarse, y niños menores de 15 años",
+      "value": "1",
+      "unit": "comida a la semana",
+      "note": "Para todas las aguas de Illinois, por el mercurio. El estado da como ejemplos la lobina (bass), el walleye y el salmón. Algunas aguas tienen consejos más estrictos, hasta nada. Es un consejo, no una ley.",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/fish-advisories.html"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Busque su agua antes de comer lo que pesque. El estado tiene un mapa por condado y una lista por agua. Cada renglón tiene dos respuestas: una para casi todos los hombres y las mujeres mayores, y otra más estricta para mujeres embarazadas, que amamantan o que pueden embarazarse, y niños menores de 15 años.",
+      "cost": "gratis",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/fish-advisories.html"
+    },
+    {
+      "step": "En el lago Michigan, nadie debe comer bagre de canal (channel catfish), ni trucha de lago de 29 pulgadas o más. En el río Chicago y el sistema del río Calumet, nadie debe comer carpa común de 12 pulgadas o más. En el río Des Plaines, de Lockport al río Kankakee: ninguna de 18 pulgadas o más.",
+      "cost": "gratis",
+      "source": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf"
+    },
+    {
+      "step": "Nadie debe comer lobina de boca grande (largemouth bass) de Campus Lake en Carbondale ni de Monee Reservoir, ni de 14 pulgadas o más de Lincoln Trail Lake, ni de 19 pulgadas o más de Mill Creek Lake. En Franklin Creek State Natural Area, no coma ninguno de los siete tipos de peces de la lista, como bluegill y lobina.",
+      "cost": "gratis",
+      "source": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf"
+    },
+    {
+      "step": "Nadie debe comer carpa común de ningún tamaño de Herrin Lake No. 1, ni carpa de 24 pulgadas o más del río Galena, ni bagre de canal de 24 pulgadas o más de Lake DePue. Este era el consejo del estado en abril de 2026.",
+      "cost": "gratis",
+      "source": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/environmental-health-protection/toxicology/fish-advisories/fish-advisory-tables-2026.pdf"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/fish-advisories.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Oficina estatal de salud ambiental (217-782-5830)",
+      "why": "Pregunte por un agua o un pez que no vea en la lista.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/fish-advisories.html"
+    },
+    {
+      "name": "Centro de Control de Envenenamientos (1-800-222-1222)",
+      "why": "Llame si alguien tragó algo dañino o se siente mal después de tocarlo.",
+      "url": "https://www.poison.org/"
+    },
+    {
+      "name": "Su departamento de salud local",
+      "why": "Pregunte por los letreros de un lago o río cercano.",
+      "url": "https://dph.illinois.gov/contact-us/regional-health-departments.html"
+    }
+  ],
+  "honest_limits": "El consejo es para un tipo de pez en un tramo de agua. No puede decirle qué hay en el pez que tiene en la mano. En muchos lagos y arroyos pequeños nunca se han analizado los peces, así que si no hay aviso no quiere decir que los revisaron. Esta tarjeta nombra solo algunas de las aguas, y la lista puede cambiar. Es sobre peces que usted pesca, no de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Illinois card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked OH card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. April 2026 tables: all 13 'Do Not Eat' rows read by eye December 30, 2026. The statewide mercury advice is from the health department's April 15, 2026 release."
+}

@@ -1,0 +1,129 @@
+{
+  "id": "earthquakes",
+  "name": "Terremotos",
+  "category": "climate",
+  "what_it_is": "Un terremoto (temblor) es un movimiento repentino en lo profundo de la tierra que sacude todo lo que está encima. Puede romper casas, tuberías de agua y de drenaje, y líneas de gas, incluso lejos.",
+  "where_it_comes_from": "En Kentucky, esto importa más en el extremo oeste, cerca de una zona activa de terremotos llamada New Madrid Seismic Zone (zona sísmica de New Madrid). Los geólogos del estado dicen que ahí temblaría más fuerte. En el invierno de 1811 a 1812, tres terremotos muy grandes golpearon esa zona, con una magnitud calculada de 7 a 8. Causaron daños menores hasta en Cincinnati. Los científicos no están de acuerdo en qué tan fuerte ni cada cuánto. Los científicos federales dicen que terremotos así de grandes ocurrieron más o menos cada 500 años. Los propios geólogos de Kentucky, en un estudio de los mapas federales de 2008, dijeron que esos mapas exageran mucho el peligro ahí. No sabemos si todavía lo dicen de los mapas más nuevos. Hay mucho que no se sabe, y nadie puede decir cuándo será el próximo grande. En el resto de Kentucky el peligro es menor, pero el estado dice que puede haber un terremoto en cualquier lugar.",
+  "health": [
+    {
+      "statement": "La mayoría de las muertes en los terremotos son por edificios que se caen. En un terremoto de 1994 en Los Ángeles, la mayoría de las personas hospitalizadas se habían caído o algo las había golpeado.",
+      "certainty": "strong",
+      "who_studied": "Una revisión de 2013 de terremotos en todo el mundo entre 1980 y 2009 encontró que la causa principal de muerte eran las heridas por edificios que se caen. Después del terremoto de Northridge de 1994 en Los Ángeles, los investigadores revisaron registros de forenses y de hospitales y encontraron a 171 personas: 33 que murieron y 138 que fueron hospitalizadas. Las personas mayores salieron heridas más seguido.",
+      "sources": [
+        "PMID:23857161",
+        "PMID:9698136"
+      ]
+    },
+    {
+      "statement": "Después de un desastre grande, las enfermedades probablemente se pueden contagiar cuando muchas personas tienen que vivir muy juntas sin agua limpia ni baños. El miedo a los gérmenes de los cadáveres es casi siempre un error.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2007 de científicos de la Organización Mundial de la Salud sobre brotes de enfermedades después de desastres naturales en todo el mundo. Trata de desastres de muchos tipos, no solo de terremotos.",
+      "sources": [
+        "PMID:17370508"
+      ]
+    },
+    {
+      "statement": "Los terremotos pueden aumentar la probabilidad de un ataque al corazón después.",
+      "certainty": "low",
+      "who_studied": "Una revisión de 2018 de 26 estudios sobre 12 terremotos. Los ataques al corazón o las muertes del corazón subieron después de nueve de ellos, pero no claramente después de tres, incluido el de Loma Prieta en California. Estos estudios no pueden comprobar la causa.",
+      "sources": [
+        "PMID:29807192"
+      ]
+    },
+    {
+      "statement": "Muchos sobrevivientes probablemente quedan con estrés por mucho tiempo, como pesadillas, miedo o problemas para dormir. Es común, y hay ayuda.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2016 de 46 artículos con 76,101 sobrevivientes de terremotos encontró que más o menos 1 de cada 4 tenía trastorno de estrés postraumático. Los estudios variaban mucho, de cerca de 1% a 83%, y muchos eran de terremotos con muchas muertes.",
+      "sources": [
+        "PMID:27267874"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas del extremo oeste de Kentucky. Las personas en casas viejas, en edificios de ladrillo, o en casas sobre suelo blando o laderas empinadas. Las personas que no pueden moverse rápido, y quienes cuidan a niños pequeños. Las personas que necesitan electricidad para un equipo médico, medicinas que se guardan frías o un tratamiento frecuente. Cualquier persona sin agua guardada, porque las tuberías pueden tardar mucho en arreglarse.",
+  "limits": [
+    {
+      "label": "Agua que hay que guardar",
+      "value": "1",
+      "unit": "galón al día por cada persona",
+      "note": "Para 3 días por lo menos, y 2 semanas si puede. Guarde más para mascotas, para personas embarazadas o enfermas, y en lugares calurosos.",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "label": "Hervir el agua para matar gérmenes",
+      "value": "3",
+      "unit": "minutos con burbujas grandes, a hervor fuerte",
+      "note": "Es el consejo de Kentucky. La EPA dice que basta 1 minuto si no vive a más de 5,000 pies de altura.",
+      "source": "https://eec.ky.gov/Environmental-Protection/Water/Drinking/Pages/information-for-consumers.aspx"
+    },
+    {
+      "label": "Cloro (blanqueador) común para matar gérmenes, si no puede hervir el agua",
+      "value": "8",
+      "unit": "gotas de cloro al 6% en un galón de agua clara",
+      "note": "Revuelva y espere 30 minutos. Con cloro al 8.25%, use 6 gotas. Agua turbia: fíltrela con un trapo limpio y use el doble. Use solo cloro común sin perfume y sin limpiadores agregados.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Cuando la tierra tiemble: agáchese sobre manos y rodillas, cúbrase la cabeza y el cuello, métase debajo de una mesa fuerte y agárrese hasta que pare. En la cama, quédese ahí y cúbrase la cabeza con una almohada. Afuera, aléjese de edificios y cables. Si maneja, pare en un lugar abierto y quédese en el carro. Espere que vuelva a temblar.",
+      "cost": "gratis",
+      "source": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "step": "¿Huele a gas o ve rota una línea de gas? Saque a todos. No toque apagadores, fósforos ni encendedores. Llame al 911 y a la compañía de gas desde lejos. Cierre la válvula de afuera solo si es seguro. Que un profesional la abra. ¿Sin luz? Generadores, estufas de campamento y asadores van afuera, a 20 pies o más de puertas y ventanas. Sus gases pueden matar.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html"
+    },
+    {
+      "step": "Después de un terremoto grande, no tome agua de la llave hasta que las autoridades digan que se puede. Use primero agua embotellada, sobre todo para la fórmula del bebé. ¿No tiene? Hiérvala fuerte 3 minutos, o use cloro común (cantidades en esta tarjeta). Nunca mezcle cloro con amoníaco. Nada de esto quita combustible ni químicos. Hervir concentra el nitrato y el arsénico.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "step": "Guarde agua desde ahora: 1 galón al día por cada persona, para 3 días por lo menos, o dos semanas si puede. Agregue unas botellas cada semana. Agregue comida, medicinas, una linterna, un radio de pilas, zapatos fuertes y cosas para el bebé. ¿Necesita luz para un aparato médico? Pida a su proveedor un equipo de reserva.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    },
+    {
+      "step": "Haga su casa más segura. Sujete a la pared los libreros y otros muebles altos. Ponga seguros en los gabinetes. Aprenda dónde se cierran el gas, el agua y la luz. En cada cuarto, elija una mesa fuerte o una pared interior lejos de las ventanas. ¿Renta? Pregunte al dueño antes de taladrar.",
+      "cost": "unos $5-40",
+      "source": "https://www.kyem.ky.gov/plan-and-prepare/earthquake-preparation"
+    },
+    {
+      "step": "Pregunte por escrito a su compañía de seguros si su póliza cubre daños por terremoto. No lo dé por hecho. El fondo del estado para casas sobre minas viejas no cubre los terremotos. Pregunte el precio y cuánto tendría que pagar usted primero.",
+      "cost": "preguntar es gratis",
+      "source": "https://insurance.ky.gov/PPC/Documents/JAN%202025_Revised%20Mine%20Subsidence%20Insurance%20Fund%20080124.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "911",
+      "why": "Alguien está herido o atrapado, o hay un incendio o una fuga de gas. Guarde el teléfono para emergencias. Si está atrapado, mande un mensaje de texto o golpee un tubo o una pared en vez de gritar.",
+      "url": "https://www.ready.gov/earthquakes"
+    },
+    {
+      "name": "Kentucky Emergency Management: página sobre terremotos de la oficina estatal de emergencias",
+      "why": "Los pasos del propio estado para antes y durante un terremoto. En inglés.",
+      "url": "https://www.kyem.ky.gov/plan-and-prepare/earthquake-preparation"
+    },
+    {
+      "name": "Kentucky 2-1-1 (marque 2-1-1, o mande su código postal por mensaje de texto al 898-211)",
+      "why": "Refugio y ayuda local después de un desastre, de día y de noche, en los 120 condados.",
+      "url": "https://psc.ky.gov/PSCSCF/Post%20Case%20Referenced%20Correspondence/1900%20cases/19000343/20230607_United%20Way%20Annual%20Status%20Report%20regarding%202-1-1%20Implementation.pdf"
+    },
+    {
+      "name": "U.S. Geological Survey: servicio geológico federal, página sobre New Madrid",
+      "why": "Lo que dicen los científicos federales sobre esta zona, con sus cálculos para los próximos 50 años. En inglés.",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone"
+    },
+    {
+      "name": "Kentucky Geological Survey: servicio geológico de Kentucky, página sobre terremotos",
+      "why": "Lo que dicen los geólogos del estado sobre los temblores en Kentucky. En inglés.",
+      "url": "https://www.uky.edu/KGS/geologichazards/eqhazards.htm"
+    }
+  ],
+  "honest_limits": "Nadie puede decir qué día va a haber un terremoto. No damos aquí una probabilidad en porcentaje, porque los científicos federales y los propios geólogos de Kentucky no han estado de acuerdo sobre el peligro en el oeste de Kentucky. La página federal con enlace en esta tarjeta da sus números. Los geólogos de Kentucky dicen que los cálculos altos pueden traer reglas de construcción y seguros más caros. Es un debate real, no una razón para saltarse los pasos baratos. Las páginas del estado que leímos son viejas: una se cambió por última vez en 2012 y otra en 2016. No encontramos una lista estatal de condados según el peligro. Los mapas muestran zonas, no su casa. Solo un ingeniero o un contratista que conozca este trabajo puede revisar su edificio. Los estudios de salud son de otros lugares, muchos con terremotos que mataron a mucha más gente.",
+  "not_advice": true,
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

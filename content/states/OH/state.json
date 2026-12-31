@@ -1,0 +1,958 @@
+{
+  "on": true,
+  "zip3": [
+    [
+      430,
+      459
+    ]
+  ],
+  "water_lookup": "https://ohdwv.gecsws.com/",
+  "water_office": {
+    "phone": "6146442752",
+    "en": "the state's drinking water office",
+    "es": "a la oficina estatal de agua potable"
+  },
+  "links": {
+    "boil": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/ddgw-programs/contaminant-monitoring/drinking-water-monitoring",
+    "radon": "https://odh.ohio.gov/know-our-programs/radon-education-and-licensing-program",
+    "pfas": "https://epa.ohio.gov/monitor-pollution/pollution-issues/per-and-polyfluoroalkyl-substances-pfas"
+  },
+  "fish_list": {
+    "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+    "read": "2026-12-30"
+  },
+  "must_have": {
+    "files": [
+      "local-facts.json",
+      "local-sites.json"
+    ]
+  },
+  "notes": [
+    {
+      "section": "water",
+      "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. In Ohio, EPA worked out about 3 in 4 of its water maps by computer, and 65 systems have no map. So a system listed here may not be yours, and yours may be missing. The order goes by how many people live inside each outline. It doesn't mean the first one serves you. No bill and no system? You may be on a well.",
+      "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. En Ohio, la EPA hizo por computadora cerca de 3 de cada 4 de sus mapas del agua, y 65 sistemas no tienen mapa. Así que un sistema de esta lista quizás no sea el suyo, y el suyo puede faltar. El orden va por cuánta gente vive dentro de cada contorno. No significa que el primero le sirva a usted. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Search the state's list of water systems",
+        "es": "Buscar en la lista de sistemas de agua del estado (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "44437"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the village of McDonald, in Trumbull County",
+        "es": "Consejo sobre el agua para el pueblo de McDonald, en el condado de Trumbull"
+      },
+      "en": "Is your water from the village of McDonald? In EPA's tests, PFOS, a forever chemical, measured 21.2, 13.7, 17 and 18 parts per trillion (ppt) in 2023. Ground Truth worked out the average: 17.5. The federal limit is 4, but it doesn't apply yet. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene del pueblo de McDonald? En las pruebas de la EPA, el PFOS, un químico eterno, tuvo 21.2, 13.7, 17 y 18 partes por billón (ppt) en 2023. Ground Truth calculó el promedio: 17.5. El límite federal es 4, pero todavía no se aplica. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the village of McDonald: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 17.5 parts per trillion of PFOS, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene del pueblo de McDonald: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 17.5 partes por billón de PFOS, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH7802003"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH7802003"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through October 2023. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta octubre de 2023. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "45140"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the city of Loveland, in Clermont County",
+        "es": "Consejo sobre el agua para la ciudad de Loveland, en el condado de Clermont"
+      },
+      "en": "Is your water from the city of Loveland? In EPA's tests, PFOS, a forever chemical, measured 16 parts per trillion (ppt) in June 2023 and 15.9 in November 2023. Ground Truth worked out the average: 16. The federal limit is 4, but it doesn't apply yet. The city says it is still designing a treatment for PFAS. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Loveland? En las pruebas de la EPA, el PFOS, un químico eterno, tuvo 16 partes por billón (ppt) en junio de 2023 y 15.9 en noviembre de 2023. Ground Truth calculó el promedio: 16. El límite federal es 4, pero todavía no se aplica. La ciudad dice que todavía diseña un tratamiento para los PFAS. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the city of Loveland: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 16 parts per trillion of PFOS, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la ciudad de Loveland: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 16 partes por billón de PFOS, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH1300812"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH1300812"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through November 2023. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta noviembre de 2023. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "45750"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the Putnam Community Water Association, in Washington County",
+        "es": "Consejo sobre el agua para la Putnam Community Water Association, en el condado de Washington"
+      },
+      "en": "Is your water from the Putnam Community Water Association? In EPA's tests, PFOA, a forever chemical, measured 13.6 parts per trillion (ppt) in May 2023 and 16.9 in November 2023. Ground Truth worked out the average: 15.3. The federal limit is 4, but it doesn't apply yet. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la Putnam Community Water Association? En las pruebas de la EPA, el PFOA, un químico eterno, tuvo 13.6 partes por billón (ppt) en mayo de 2023 y 16.9 en noviembre de 2023. Ground Truth calculó el promedio: 15.3. El límite federal es 4, pero todavía no se aplica. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the Putnam Community Water Association: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 15.3 parts per trillion of PFOA, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la Putnam Community Water Association: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 15.3 partes por billón de PFOA, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH8400712"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH8400712"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through November 2023. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta noviembre de 2023. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "44420",
+        "44437",
+        "44440",
+        "44505"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the city of Girard, in Trumbull County",
+        "es": "Consejo sobre el agua para la ciudad de Girard, en el condado de Trumbull"
+      },
+      "en": "Is your water from the city of Girard? In EPA's tests, PFOS, a forever chemical, measured 20.1 parts per trillion (ppt) in November 2023, 13.3 in January 2024 and 7.9 in August 2024. Ground Truth worked out the average: 13.8. The federal limit is 4, but it doesn't apply yet. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Girard? En las pruebas de la EPA, el PFOS, un químico eterno, tuvo 20.1 partes por billón (ppt) en noviembre de 2023, 13.3 en enero de 2024 y 7.9 en agosto de 2024. Ground Truth calculó el promedio: 13.8. El límite federal es 4, pero todavía no se aplica. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the city of Girard: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 13.8 parts per trillion of PFOS, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la ciudad de Girard: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 13.8 partes por billón de PFOS, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH7801103"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH7801103"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through August 2024. They don't show if a filter was added since then. The city's own report gives a lower average for 2024: about 9 ppt.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta agosto de 2024. No muestran si después se agregó un filtro. El informe de la propia ciudad da un promedio más bajo para 2024: cerca de 9 ppt.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "45433"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for Wright-Patterson Air Force Base Area B, in Greene County",
+        "es": "Consejo sobre el agua para la base aérea Wright-Patterson, Área B, en el condado de Greene"
+      },
+      "en": "Is your water from Wright-Patterson Air Force Base Area B? In EPA's tests, PFOS, a forever chemical, measured 14 parts per trillion (ppt) at one place in February and August 2024, and 13 and 14 at another. Ground Truth worked out the average: 14. The federal limit is 4, but it doesn't apply yet. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la base aérea Wright-Patterson, Área B? En las pruebas de la EPA, el PFOS, un químico eterno, tuvo 14 partes por billón (ppt) en un punto en febrero y agosto de 2024, y 13 y 14 en otro. Ground Truth calculó el promedio: 14. El límite federal es 4, pero todavía no se aplica. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from Wright-Patterson Air Force Base Area B: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 14 parts per trillion of PFOS, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la base aérea Wright-Patterson, Área B: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 14 partes por billón de PFOS, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH2903312"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH2903312"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through August 2024. They don't show if a filter was added since then.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta agosto de 2024. No muestran si después se agregó un filtro.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "zips": [
+        "44406",
+        "44420",
+        "44437",
+        "44440",
+        "44502",
+        "44503",
+        "44504",
+        "44505",
+        "44506",
+        "44507",
+        "44509",
+        "44510",
+        "44511",
+        "44512",
+        "44514",
+        "44515",
+        "44555"
+      ],
+      "basis": {
+        "en": "EPA's test results",
+        "es": "los resultados de las pruebas de la EPA"
+      },
+      "heading": {
+        "en": "Water advice for the city of Youngstown, in Mahoning County",
+        "es": "Consejo sobre el agua para la ciudad de Youngstown, en el condado de Mahoning"
+      },
+      "en": "Is your water from the city of Youngstown? In EPA's tests, PFOS, a forever chemical, measured 19.3 parts per trillion (ppt) in November 2023, 12.6 in March 2024 and 7 in April 2024. Ground Truth worked out the average: 13. The federal limit is 4, but it doesn't apply yet. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice to drink, cook and mix baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+      "es": "¿Su agua viene de la ciudad de Youngstown? En las pruebas de la EPA, el PFOS, un químico eterno, tuvo 19.3 partes por billón (ppt) en noviembre de 2023, 12.6 en marzo de 2024 y 7 en abril de 2024. Ground Truth calculó el promedio: 13. El límite federal es 4, pero todavía no se aplica. Pida una prueba más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar fórmula es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir no ayuda.",
+      "action": {
+        "en": "If your water is from the city of Youngstown: use bottled water, or a filter certified to reduce PFAS, to drink, cook and mix baby formula, until you see a newer test. EPA's tests averaged 13 parts per trillion of PFOS, and the coming limit is 4. That is our careful choice, not an order from the state.",
+        "es": "Si su agua viene de la ciudad de Youngstown: use agua embotellada, o un filtro certificado para reducir PFAS, para tomar, cocinar y preparar fórmula, hasta ver una prueba más nueva. Las pruebas de la EPA dieron un promedio de 13 partes por billón de PFOS, y el límite que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+        "priority": -1,
+        "systems": [
+          "OH5002303"
+        ]
+      },
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH5002303"
+      ],
+      "en": "What to do about PFAS is in the box above. EPA's tests here run through April 2024. They don't show if a filter was added since then. The city's own report gives 7 to 15.1 ppt for 2024.",
+      "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA de aquí llegan hasta abril de 2024. No muestran si después se agregó un filtro. El informe de la propia ciudad da de 7 a 15.1 ppt en 2024.",
+      "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+      "link": {
+        "en": "Open EPA's PFAS test results",
+        "es": "Abrir los resultados de PFAS de la EPA"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH5002303",
+        "OH7801103",
+        "OH7802003"
+      ],
+      "advice": true,
+      "en": "In August 2026 this system sent a notice. On July 15, 2026, the plant it buys water from, the Mahoning Valley Sanitary District, lost its chlorine feed for about 15 minutes. The notice said there was no need to boil the water, and that it was fixed. A weak immune system, or a baby at home? It said to ask your doctor.",
+      "es": "En agosto de 2026 este sistema mandó un aviso. El 15 de julio de 2026, la planta a la que le compra agua, el Mahoning Valley Sanitary District, se quedó sin cloro unos 15 minutos. El aviso decía que no hacía falta hervir el agua, y que ya se arregló. ¿Tiene las defensas bajas, o un bebé en casa? Decía que pregunte a su médico.",
+      "url": "https://youngstownohio.gov/sites/default/files/notices/20260814140648695.pdf",
+      "link": {
+        "en": "Read the notice (PDF)",
+        "es": "Leer el aviso (PDF, en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "en": "The state tested about 1,550 water systems for PFAS (forever chemicals) in 2020. It says 94.5 percent had none its test could find, 80 had some below its action levels of that time, and 2 were over and have since joined other systems. Those levels were far higher than the federal limits that are coming. We haven't asked yet if we may show the state's map, so this report has only EPA's tests, from 2023 on. No result here doesn't mean there is none.",
+      "es": "El estado buscó PFAS (químicos eternos) en unos 1,550 sistemas de agua en 2020. Dice que en el 94.5 por ciento su prueba no los encontró, que 80 tenían algo por debajo de sus niveles de acción de entonces, y que 2 los pasaban y ya se unieron a otros sistemas. Esos niveles eran mucho más altos que los límites federales que vienen. Aún no preguntamos si podemos mostrar el mapa del estado, así que este informe solo tiene las pruebas de la EPA, desde 2023. Si aquí no hay resultado, no quiere decir que no haya PFAS.",
+      "url": "https://epa.ohio.gov/monitor-pollution/pollution-issues/per-and-polyfluoroalkyl-substances-pfas",
+      "link": {
+        "en": "Read the state's page on PFAS",
+        "es": "Leer la página del estado sobre los PFAS (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "en": "Want to know if the pipe to your home is lead? The state's page links to a map for each water system. The maps show where lead pipes are likely, not what comes out of your tap. Ask the water company about your address.",
+      "es": "¿Quiere saber si el tubo que llega a su casa es de plomo? La página del estado tiene un enlace al mapa de cada sistema de agua. Los mapas muestran dónde es probable que haya tubos de plomo, no lo que sale de su llave. Pregunte a la compañía de agua por su dirección.",
+      "url": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/ddgw-programs/contaminant-monitoring/lead-and-copper/lead-lines-mapping",
+      "link": {
+        "en": "Find your system's lead map",
+        "es": "Buscar el mapa de plomo de su sistema (en inglés)"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH0400512",
+        "OH1000012",
+        "OH1000112",
+        "OH1502812",
+        "OH2802612",
+        "OH3800112",
+        "OH3801012",
+        "OH6700322",
+        "OH6701612",
+        "OH7800812",
+        "OH8500312"
+      ],
+      "en": "The groundwater rule is about keeping germs out of wells. EPA's file shows a problem here still open. It doesn't say germs were found. It can mean a repair or a step wasn't finished on time. Ask the people who run it what is left to fix, or call the state: 614-644-2752.",
+      "es": "La regla del agua subterránea trata de que no entren gérmenes en los pozos. El archivo de la EPA muestra aquí un problema todavía abierto. No dice que se encontraron gérmenes. Puede ser un arreglo o un paso que no se terminó a tiempo. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 614-644-2752.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH1901112",
+        "OH2802612",
+        "OH6501512",
+        "OH6501812"
+      ],
+      "en": "EPA's file shows an open problem here with a rule on germs in lake and river water, and in wells that take in such water. It doesn't say what step is missing, or that germs were found. Ask the people who run it what is left to fix, or call the state: 614-644-2752.",
+      "es": "El archivo de la EPA muestra aquí un problema abierto con una regla sobre gérmenes en el agua de lagos y ríos, y en pozos a los que entra esa agua. No dice qué paso falta, ni que se encontraron gérmenes. Pregunte a quienes lo manejan qué falta por arreglar, o llame al estado: 614-644-2752.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH1300612",
+        "OH6500312"
+      ],
+      "en": "EPA's file shows a lead and copper rule problem still open here. It is about a step the rule asks for, and it doesn't say lead was found. Ask what is missing, and for the newest lead test.",
+      "es": "El archivo de la EPA muestra aquí un problema con la regla de plomo y cobre todavía abierto. Es por un paso que pide la regla, y no dice que se encontró plomo. Pregunte qué falta, y pida la prueba más nueva de plomo.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH6900711"
+      ],
+      "advice": true,
+      "en": "EPA's file shows trihalomethanes, made when chlorine cleans water, over the limit here through June 2026, and marks it as archived. That closes the paperwork. It doesn't show that the water got better. The limit is 80 parts per billion, as a yearly average. The risk builds over years. A filter certified for it can help. Ask the village for its newest average.",
+      "es": "El archivo de la EPA muestra que aquí los trihalometanos, que se forman cuando el cloro limpia el agua, pasaron el límite hasta junio de 2026, y lo marca como archivado. Eso cierra el trámite. No muestra que el agua mejoró. El límite es 80 partes por mil millones, como promedio del año. El riesgo crece con los años. Un filtro certificado para esto puede ayudar. Pida al pueblo su promedio más nuevo.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "water",
+      "systems": [
+        "OH7701612"
+      ],
+      "en": "EPA's records show an E. coli problem here in August 2025, and mark it as resolved. They don't show if people were told to boil water then. Want to be sure? Ask the city for its newest germ test.",
+      "es": "Los registros de la EPA muestran un problema de E. coli aquí en agosto de 2025, y lo marcan como resuelto. No muestran si entonces se pidió hervir el agua. ¿Quiere estar seguro? Pida a la ciudad su prueba de gérmenes más nueva.",
+      "url": "https://ohdwv.gecsws.com/",
+      "link": {
+        "en": "Look up the system's tests",
+        "es": "Buscar las pruebas del sistema"
+      }
+    },
+    {
+      "section": "well",
+      "en": "Ohio makes a new or changed well pass tests for germs and nitrate. After that it is up to the owner. The state says to test on a regular basis for total coliform, E. coli, nitrates and arsenic. Your local health district can tell you which samples it takes, and the price. For questions, call the state's private water program: 614-644-7558.",
+      "es": "Ohio exige pruebas de gérmenes y nitrato a un pozo nuevo o cambiado. Después le toca al dueño. El estado dice que analice con regularidad coliformes totales, E. coli, nitratos y arsénico. Su distrito de salud local puede decirle qué muestras toma, y el precio. Si tiene preguntas, llame al programa estatal de agua privada: 614-644-7558.",
+      "url": "https://odh.ohio.gov/know-our-programs/private-water-systems-program/water-quality-treatment/quality",
+      "link": {
+        "en": "Read the state's page on well tests",
+        "es": "Leer la página del estado sobre las pruebas de pozo (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "en": "Got a well test and don't know what it means? Ohio State University has a free tool: type in your numbers and it explains them. It can't see your well, so ask the lab or your health district too.",
+      "es": "¿Tiene una prueba de su pozo y no sabe qué significa? Ohio State University tiene una herramienta gratis: escriba sus números y se los explica. No puede ver su pozo, así que pregunte también al laboratorio o a su distrito de salud.",
+      "url": "https://ohiowatersheds.osu.edu/know-your-well-water/well-owners",
+      "link": {
+        "en": "Open the well water tool",
+        "es": "Abrir la herramienta del agua de pozo (en inglés)"
+      }
+    },
+    {
+      "section": "well",
+      "en": "How deep is your well, and what rock is it in? The state keeps drilling records for more than 900,000 wells, and you can search them for free. Questions: 614-265-6740.",
+      "es": "¿Qué tan hondo es su pozo, y en qué roca está? El estado guarda registros de más de 900,000 pozos, y puede buscar el suyo gratis. Preguntas: 614-265-6740.",
+      "url": "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/geologic-survey/groundwater-resources/water-well-information-owners",
+      "link": {
+        "en": "Search the state's well records",
+        "es": "Buscar en los registros de pozos del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "44413"
+      ],
+      "en": "A train carrying chemicals went off the tracks in East Palestine on February 3, 2023. EPA's September 2026 update says the work is now checking and upkeep, with ground, stream and drinking water tested every three months. Questions about your home or well? Call EPA: 800-621-8431.",
+      "es": "Un tren con químicos se descarriló en East Palestine el 3 de febrero de 2023. La EPA dijo en septiembre de 2026 que ahora el trabajo es vigilar y mantener, y que el agua subterránea, de arroyos y de tomar se analiza cada tres meses. ¿Preguntas sobre su casa o su pozo? Llame a la EPA: 800-621-8431.",
+      "url": "https://www.epa.gov/east-palestine-oh-train-derailment",
+      "link": {
+        "en": "Read EPA's page",
+        "es": "Leer la página de la EPA (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "43302"
+      ],
+      "en": "The state says not to wade or swim in the Little Scioto River from State Route 739, near Marion, to Holland Road. The mud there holds PAHs, chemicals from tar and burned fuel. Touched the mud? Wash with soap. We read this on December 30, 2026.",
+      "es": "El estado dice que no se meta ni nade en el río Little Scioto desde la carretera estatal 739, cerca de Marion, hasta Holland Road. El lodo de ahí tiene PAH, químicos del alquitrán y de combustibles quemados. ¿Tocó el lodo? Lávese con jabón. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's booklet",
+        "es": "Abrir el folleto del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "44405",
+        "44420",
+        "44436",
+        "44437",
+        "44440",
+        "44446",
+        "44471",
+        "44481",
+        "44483",
+        "44485",
+        "44502",
+        "44503",
+        "44506",
+        "44509",
+        "44510"
+      ],
+      "en": "The state says not to wade or swim in the Mahoning River from the Northwest Bridge Road bridge in Warren to the state line. The mud there holds PCBs and PAHs, chemicals from old industry. Touched the mud? Wash with soap. We read this on December 30, 2026.",
+      "es": "El estado dice que no se meta ni nade en el río Mahoning desde el puente de Northwest Bridge Road, en Warren, hasta el límite del estado. El lodo de ahí tiene PCB y PAH, químicos de la vieja industria. ¿Tocó el lodo? Lávese con jabón. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's booklet",
+        "es": "Abrir el folleto del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "zips": [
+        "45044"
+      ],
+      "en": "The state says not to wade or swim in Dicks Creek from Middletown, a mile below its North Branch, to the Great Miami River. The mud there holds PCBs, old factory chemicals. Touched the mud? Wash with soap. We read this on December 30, 2026.",
+      "es": "El estado dice que no se meta ni nade en Dicks Creek desde Middletown, una milla abajo del ramal North Branch, hasta el río Great Miami. El lodo de ahí tiene PCB, químicos viejos de fábricas. ¿Tocó el lodo? Lávese con jabón. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's booklet",
+        "es": "Abrir el folleto del estado (en inglés)"
+      }
+    },
+    {
+      "section": "nearby",
+      "en": "This report doesn't list Ohio's spills, old state cleanups, sewer overflow points, coal mines or oil and gas wells, because we haven't asked yet if we may show the state's maps. If you see none here, that doesn't mean there are none. Ask Ohio EPA about a place near you: 614-644-2160. To report a spill, call 1-800-282-9378.",
+      "es": "Este informe no muestra los derrames, las viejas limpiezas del estado, los puntos de desborde del drenaje, las minas de carbón ni los pozos de petróleo y gas de Ohio, porque aún no preguntamos si podemos mostrar los mapas del estado. Si aquí no ve ninguno, no quiere decir que no haya. Pregunte a Ohio EPA por un lugar cercano: 614-644-2160. Para reportar un derrame, llame al 1-800-282-9378.",
+      "url": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/contacts"
+    },
+    {
+      "section": "nearby",
+      "en": "Where we say that groundwater isn't used for drinking, the map is from the Ohio Environmental Protection Agency, Division of Environmental Response and Revitalization. It asks us to say: 'Users of this data should be aware that inconsistencies and inaccuracies may exist if these data are compared to data from other time periods due to changes in methods of data collection and mapping.'",
+      "es": "Donde decimos que el agua subterránea no se usa para tomar, el mapa es de la Ohio Environmental Protection Agency, Division of Environmental Response and Revitalization. Nos pide avisar que puede haber diferencias y errores si estos datos se comparan con los de otras épocas, porque ha cambiado la forma de juntarlos y ponerlos en el mapa.",
+      "url": "https://geo.epa.ohio.gov/arcgis/rest/services/LandUse/USD/MapServer/1",
+      "link": {
+        "en": "See the map's own page",
+        "es": "Ver la página del mapa (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "counties": [
+        "Athens",
+        "Belmont",
+        "Carroll",
+        "Columbiana",
+        "Coshocton",
+        "Gallia",
+        "Guernsey",
+        "Harrison",
+        "Hocking",
+        "Holmes",
+        "Jackson",
+        "Jefferson",
+        "Lawrence",
+        "Mahoning",
+        "Meigs",
+        "Monroe",
+        "Morgan",
+        "Muskingum",
+        "Noble",
+        "Perry",
+        "Scioto",
+        "Stark",
+        "Trumbull",
+        "Tuscarawas",
+        "Vinton",
+        "Washington"
+      ],
+      "en": "Old coal mines can make the ground sink here. In this county, state law puts mine subsidence insurance in home policies. Check that yours has it. The program's site has a map of old mines and says how to file a claim: 614-823-6008.",
+      "es": "Las viejas minas de carbón pueden hacer que el suelo se hunda aquí. En este condado, la ley del estado incluye el seguro por hundimiento de minas en las pólizas de casa. Revise que la suya lo tenga. El sitio del programa tiene un mapa de minas viejas y dice cómo reclamar: 614-823-6008.",
+      "url": "https://ohiominesubsidence.com/"
+    },
+    {
+      "section": "home",
+      "counties": [
+        "Delaware",
+        "Erie",
+        "Geauga",
+        "Lake",
+        "Licking",
+        "Medina",
+        "Ottawa",
+        "Portage",
+        "Preble",
+        "Summit",
+        "Wayne"
+      ],
+      "en": "Old mines can make the ground sink in parts of this county. The insurer must offer you mine subsidence cover here, but it isn't added by itself. Ask your insurer. The program's site has a map of old mines: 614-823-6008.",
+      "es": "Las minas viejas pueden hacer que el suelo se hunda en partes de este condado. Aquí el seguro debe ofrecerle la cobertura por hundimiento de minas, pero no viene incluida. Pregunte a su seguro. El sitio del programa tiene un mapa de minas viejas: 614-823-6008.",
+      "url": "https://ohiominesubsidence.com/"
+    },
+    {
+      "section": "home",
+      "en": "Shut off, or about to be? From October 12, 2026 to April 16, 2027, you can keep or get back power or gas from a company the state regulates by paying no more than $175, plus a reconnect charge of up to $36. You can do this once a season, at any income. You still owe the rest. Ask for the 'Special Reconnect Order.' Trouble? Call the state: 1-800-686-7826.",
+      "es": "¿Le cortaron la luz o el gas, o están por cortárselos? Del 12 de octubre de 2026 al 16 de abril de 2027, puede conservarlos o recuperarlos con una compañía que el estado regula si paga no más de $175, más un cargo por reconexión de hasta $36. Se puede una vez por temporada, con cualquier ingreso. Sigue debiendo el resto. Pida la 'Special Reconnect Order'. ¿Problemas? Llame al estado: 1-800-686-7826.",
+      "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/42d4610",
+      "link": {
+        "en": "Read the state's rules",
+        "es": "Leer las reglas del estado (en inglés)"
+      }
+    },
+    {
+      "section": "home",
+      "en": "Would losing power or gas be dangerous for someone's health at home? Ask the company for its medical form. A doctor, nurse practitioner or physician assistant can sign it. It stops a shutoff for 30 days, and can be renewed twice in 12 months. You still owe the bill. This covers companies the state regulates.",
+      "es": "¿Quedarse sin luz o gas sería peligroso para la salud de alguien en casa? Pida a la compañía su formulario médico. Lo puede firmar un médico, una enfermera especializada o un asistente médico. Detiene un corte por 30 días, y se puede renovar dos veces en 12 meses. Usted sigue debiendo la cuenta. Es para las compañías que el estado regula.",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-18-06",
+      "link": {
+        "en": "Read the rule",
+        "es": "Leer la regla (en inglés)"
+      }
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Butler",
+        "Hamilton",
+        "Cuyahoga",
+        "Lucas",
+        "Stark"
+      ],
+      "en": "EPA wrote to Ohio in September 2026 that an air monitor in this county may not meet the 9.0 limit for fine particles (soot), going by 2023 to 2025. It was not final when we checked in December 2026. EPA must decide by February 6, 2027. Check AirNow before you exercise outside.",
+      "es": "La EPA escribió a Ohio en septiembre de 2026 que un monitor del aire en este condado quizá no cumple el límite de 9.0 para partículas finas (hollín), según los datos de 2023 a 2025. No era definitivo cuando revisamos en diciembre de 2026. La EPA debe decidir antes del 6 de febrero de 2027. Mire AirNow antes de hacer ejercicio afuera.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/region-5_ohio_120-day-letter_2026.pdf"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Jefferson"
+      ],
+      "en": "EPA wrote to Ohio in September 2026 that this county is part of the Pittsburgh, Weirton and Steubenville area, where a monitor in another state may not meet the 9.0 limit for fine particles (soot). It was not final when we checked in December 2026. EPA must decide by February 6, 2027.",
+      "es": "La EPA escribió a Ohio en septiembre de 2026 que este condado es parte de la zona de Pittsburgh, Weirton y Steubenville, donde un monitor en otro estado quizá no cumple el límite de 9.0 para partículas finas (hollín). No era definitivo cuando revisamos en diciembre de 2026. La EPA debe decidir antes del 6 de febrero de 2027.",
+      "url": "https://www.epa.gov/system/files/documents/2026-10/region-5_ohio_120-day-letter_2026.pdf"
+    },
+    {
+      "section": "air",
+      "counties": [
+        "Cuyahoga",
+        "Geauga",
+        "Lake",
+        "Lorain",
+        "Medina",
+        "Portage",
+        "Summit"
+      ],
+      "en": "The Cleveland area was on EPA's list for ozone (smog) for years. EPA said on June 29, 2026 that it now meets the 2015 limit. Some summer days can still be bad for asthma, so check AirNow.",
+      "es": "La zona de Cleveland estuvo por años en la lista de la EPA por el ozono (smog). La EPA dijo el 29 de junio de 2026 que ya cumple el límite de 2015. Algunos días de verano todavía pueden ser malos para el asma, así que mire AirNow.",
+      "url": "https://www.federalregister.gov/documents/2026/06/29/2026-13027/air-plan-approval-ohio-redesignation-of-the-cleveland-oh-area-to-attainment-of-the-2015-ozone"
+    },
+    {
+      "section": "air",
+      "en": "Ohio never lets people burn food waste, tires, plastic, rubber, grease, asphalt or dead animals outside. No open burning is allowed during an air alert. Your town can be stricter. For smoke or a bad smell, ask Ohio EPA who handles it where you live: 614-644-2160. A fire out of control? Call 911.",
+      "es": "Ohio nunca permite quemar afuera restos de comida, llantas, plástico, hule, grasa, asfalto ni animales muertos. No se puede quemar nada al aire libre durante una alerta por el aire. Su pueblo puede ser más estricto. Por humo o mal olor, pregunte a Ohio EPA quién se encarga en su zona: 614-644-2160. ¿Un fuego fuera de control? Llame al 911.",
+      "url": "https://epa.ohio.gov/divisions-and-offices/air-pollution-control/open-burning"
+    },
+    {
+      "section": "moving",
+      "en": "Most sellers of a home in Ohio must fill in a state form. It asks about the water supply, floods and drainage, water damage, mold, lead paint, radon, buried tanks, and oil and gas wells. The answers are only what the owner knows, and some sales are exempt. So get your own tests. The form also tells buyers to check the state's map of old mines.",
+      "es": "En Ohio, casi todos los que venden una casa deben llenar un formulario del estado. Pregunta por el agua, inundaciones y drenaje, daños por agua, moho, pintura con plomo, radón, tanques enterrados, y pozos de petróleo y gas. Las respuestas son solo lo que el dueño sabe, y algunas ventas no lo necesitan. Así que haga sus propias pruebas. El formulario también dice al comprador que mire el mapa estatal de minas viejas.",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5302.30",
+      "link": {
+        "en": "Read the law",
+        "es": "Leer la ley (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "43302"
+      ],
+      "en": "Do you fish the Little Scioto River near Marion? The state says no one should eat any fish from it between State Route 739 and Holland Road. The fish there hold PAHs, chemicals from tar and burned fuel. Two pages of the state's advice put this stretch in Scioto County. Its long table says Marion County, and that is where the roads are. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Little Scioto cerca de Marion? El estado dice que nadie coma ningún pescado de ahí, entre la carretera estatal 739 y Holland Road. Los peces tienen PAH, químicos del alquitrán y de combustibles quemados. Dos páginas del consejo del estado ponen este tramo en el condado de Scioto. Su tabla larga dice condado de Marion, y ahí están esas carreteras. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "any fish",
+              "es": "ningún pescado"
+            },
+            "from": {
+              "en": "the Little Scioto River between State Route 739 and Holland Road",
+              "es": "del río Little Scioto entre la carretera estatal 739 y Holland Road"
+            },
+            "zips": [
+              "43302"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "43906",
+        "43912",
+        "43913",
+        "43915",
+        "43920",
+        "43926",
+        "43931",
+        "43932",
+        "43933",
+        "43935",
+        "43938",
+        "43942",
+        "43943",
+        "43946",
+        "43947",
+        "43952",
+        "43961",
+        "43963",
+        "43964",
+        "43968",
+        "43971",
+        "45714",
+        "45723",
+        "45739",
+        "45742",
+        "45750",
+        "45767",
+        "45768",
+        "45772"
+      ],
+      "en": "Do you fish the Ohio River? The state says no one should eat common carp from it between the Pennsylvania line, at East Liverpool, and Belleville Lock. The reason is PCBs, old factory chemicals that build up in fat. Other fish from the river have limits on how often to eat them. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Ohio? El estado dice que nadie coma carpa común (common carp) de ahí, entre el límite con Pensilvania, en East Liverpool, y la esclusa Belleville Lock. La razón son los PCB, químicos viejos de fábricas que se juntan en la grasa. Otros peces del río tienen límites de cada cuánto comerlos. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp",
+              "es": "carpa común"
+            },
+            "from": {
+              "en": "the Ohio River between the Pennsylvania line and Belleville Lock",
+              "es": "del río Ohio entre el límite con Pensilvania y la esclusa Belleville Lock"
+            },
+            "zips": [
+              "43906",
+              "43912",
+              "43913",
+              "43915",
+              "43920",
+              "43926",
+              "43931",
+              "43932",
+              "43933",
+              "43935",
+              "43938",
+              "43942",
+              "43943",
+              "43946",
+              "43947",
+              "43952",
+              "43961",
+              "43963",
+              "43964",
+              "43968",
+              "43971",
+              "45714",
+              "45723",
+              "45739",
+              "45742",
+              "45750",
+              "45767",
+              "45768",
+              "45772"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "44612",
+        "44622",
+        "44646",
+        "44647",
+        "44656",
+        "44662",
+        "44663",
+        "44697"
+      ],
+      "en": "Do you fish the Tuscarawas River? The state says no one should eat common carp from it between Massillon and State Route 416 in New Philadelphia, because of PCBs, old factory chemicals that build up in fat. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Tuscarawas? El estado dice que nadie coma carpa común (common carp) de ahí, entre Massillon y la carretera estatal 416 en New Philadelphia, por los PCB, químicos viejos de fábricas que se juntan en la grasa. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "common carp",
+              "es": "carpa común"
+            },
+            "from": {
+              "en": "the Tuscarawas River between Massillon and New Philadelphia",
+              "es": "del río Tuscarawas entre Massillon y New Philadelphia"
+            },
+            "zips": [
+              "44612",
+              "44622",
+              "44646",
+              "44647",
+              "44656",
+              "44662",
+              "44663",
+              "44697"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "45402",
+        "45405",
+        "45409",
+        "45417",
+        "45439",
+        "45449"
+      ],
+      "en": "Do you fish the Great Miami River in Dayton? The state's long table says no one should eat channel catfish or common carp from it between the low dam at Monument Avenue and Main Street in Moraine, because of PCBs, old factory chemicals. The state's short list leaves this out. We show the stricter one. We read this on December 30, 2026.",
+      "es": "¿Pesca en el río Great Miami en Dayton? La tabla larga del estado dice que nadie coma bagre de canal (channel catfish) ni carpa común (common carp) de ahí, entre la presa baja de Monument Avenue y Main Street en Moraine, por los PCB, químicos viejos de fábricas. La lista corta del estado no lo incluye. Mostramos la más estricta. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "channel catfish or common carp",
+              "es": "bagre de canal ni carpa común"
+            },
+            "from": {
+              "en": "the Great Miami River between downtown Dayton and Moraine",
+              "es": "del río Great Miami entre el centro de Dayton y Moraine"
+            },
+            "zips": [
+              "45402",
+              "45405",
+              "45409",
+              "45417",
+              "45439",
+              "45449"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "zips": [
+        "43560",
+        "43606",
+        "43607",
+        "43608",
+        "43610",
+        "43611",
+        "43612",
+        "43615",
+        "43623"
+      ],
+      "en": "Do you take snapping turtles from the Ottawa River? The state says no one should eat them from this river in Lucas County, because of PCBs, old factory chemicals. If you eat a snapping turtle from another water, the state says to throw out the fat, organs and eggs. We read this on December 30, 2026.",
+      "es": "¿Saca tortugas mordedoras (snapping turtles) del río Ottawa? El estado dice que nadie las coma si son de este río en el condado de Lucas, por los PCB, químicos viejos de fábricas. Si come una tortuga mordedora de otra agua, el estado dice que tire la grasa, los órganos y los huevos. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      },
+      "fish": {
+        "as_of": "2026-12-30",
+        "none": [
+          {
+            "what": {
+              "en": "snapping turtles",
+              "es": "tortugas mordedoras"
+            },
+            "from": {
+              "en": "the Ottawa River in Lucas County",
+              "es": "del río Ottawa en el condado de Lucas"
+            },
+            "zips": [
+              "43560",
+              "43606",
+              "43607",
+              "43608",
+              "43610",
+              "43611",
+              "43612",
+              "43615",
+              "43623"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section": "fish",
+      "counties": [
+        "Lucas",
+        "Ottawa",
+        "Erie",
+        "Lorain",
+        "Cuyahoga",
+        "Lake",
+        "Ashtabula",
+        "Sandusky"
+      ],
+      "en": "Do you eat fish from Lake Erie? The state says one meal a month for channel catfish, freshwater drum, lake trout, smallmouth bass, steelhead, white bass, common carp of 19 to 27 inches, and whitefish over 21 inches. For common carp over 27 inches, one meal every two months. We read this on December 30, 2026.",
+      "es": "¿Come pescado del lago Erie? El estado dice una comida al mes de bagre de canal, freshwater drum, trucha de lago, lobina de boca chica, steelhead, lobina blanca, carpa común de 19 a 27 pulgadas y whitefish de más de 21 pulgadas. De carpa común de más de 27 pulgadas, una comida cada dos meses. Lo leímos el 30 de diciembre de 2026.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "From any water in Ohio, the state says no more than one meal a week of most fish you catch, and two a week of yellow perch or sunfish. Eat big flathead catfish and northern pike (23 inches or more) only once a month. The state set this to protect children under 15 and women who are or could get pregnant, and says it is for everyone.",
+      "es": "De cualquier agua de Ohio, el estado dice no más de una comida a la semana de casi todos los peces que pesque, y dos de perca amarilla o mojarra (sunfish). Coma bagre flathead y lucio (northern pike) grandes, de 23 pulgadas o más, solo una vez al mes. El estado puso estos límites para proteger a niños menores de 15 años y a mujeres embarazadas o que podrían embarazarse, y dice que son para todos.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/general-recommendations",
+      "link": {
+        "en": "Read the state's advice",
+        "es": "Leer el consejo del estado (en inglés)"
+      }
+    },
+    {
+      "section": "fish",
+      "en": "On December 30, 2026, we read the state's whole 2026 booklet for fish that no one should eat, and matched those waters to ZIP codes ourselves, mostly with a USGS map. A match can miss a place, and many waters were never tested. If your water isn't named here, look it up in the booklet, or call the state: 614-466-1390.",
+      "es": "El 30 de diciembre de 2026 leímos todo el folleto de 2026 del estado para buscar los peces que nadie debe comer, y relacionamos esas aguas con los códigos postales nosotros mismos, casi siempre con un mapa del USGS. Puede faltar un lugar, y muchas aguas nunca se analizaron. Si su agua no se nombra aquí, búsquela en el folleto, o llame al estado: 614-466-1390.",
+      "url": "https://odh.ohio.gov/know-our-programs/ohio-sport-fish-consumption-advisory/publications/oh-fish-advisory",
+      "link": {
+        "en": "Open the state's fish booklet",
+        "es": "Abrir el folleto del estado sobre el pescado (en inglés)"
+      }
+    }
+  ]
+}

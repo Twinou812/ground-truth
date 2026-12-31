@@ -1,0 +1,107 @@
+{
+  "id": "oil-and-gas-wells",
+  "name": "Oil and gas wells",
+  "category": "water",
+  "what_it_is": "Oil and gas come up through wells drilled deep into rock. Some wells work now, and many old ones were left behind. The main worry for home water is methane, a gas that can burn or explode if it builds up indoors. Salt and metals like barium can also get into water. Trucks, engines and leaks can add to air pollution.",
+  "where_it_comes_from": "Illinois has many old oil and gas wells. The state says more than 3,991 wells are in its program to plug old ones that leak or that no company takes care of. Problems for home water can come from gas moving up along a badly sealed well, spills at the surface, salty wastewater, or an old well nobody knew was there. Methane also gets into some wells from natural rock, rotting plants underground, landfills and gas storage fields, with no drilling near.",
+  "health": [
+    {
+      "statement": "Methane in well water does carry a risk of fire or explosion if it builds up in a closed space. It isn't known to be poisonous to drink.",
+      "certainty": "strong",
+      "who_studied": "Penn State's guide for well owners. In its 2011 study of 233 home wells near shale drilling, 24 of every 100 had some methane before any drilling, and fewer than 1 in 100 was over 28 mg/L, the level where it says to act right away.",
+      "sources": [
+        "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+      ]
+    },
+    {
+      "statement": "Asthma attacks may be more common in people who live near many active shale gas wells.",
+      "certainty": "low",
+      "who_studied": "Johns Hopkins scientists looked at 35,508 asthma patients of one Pennsylvania health system from 2005 to 2012. Those near the most well activity had more attacks. The scientists said it wasn't settled that the wells were the cause.",
+      "sources": [
+        "PMID:27428612"
+      ]
+    },
+    {
+      "statement": "Babies may be born early a little more often when the mother lives near the most shale gas activity.",
+      "certainty": "low",
+      "who_studied": "A study of 10,946 Pennsylvania births from 2009 to 2013. The odds of an early birth were about 40 percent higher near the most activity, but the true number could be close to no difference. It found no clear link with birth weight.",
+      "sources": [
+        "PMID:26426945"
+      ]
+    },
+    {
+      "statement": "People with heart failure may go to the hospital more often when they live near shale gas activity.",
+      "certainty": "low",
+      "who_studied": "A study of 9,054 Pennsylvania patients from 2008 to 2015. The link showed up for three of the four stages of well work, but not for drilling itself.",
+      "sources": [
+        "PMID:33303076"
+      ]
+    },
+    {
+      "statement": "We don't know how often shale gas wells harm home water. A 2026 study in the southwest found few samples over a drinking water limit.",
+      "certainty": "unknown",
+      "who_studied": "Scientists at Penn State and Syracuse tested 97 wells, springs and streams in the southwest, chosen near trouble spots. None was over EPA's limits for lead, arsenic or uranium. Four had too much methane. Some salts and methane were higher close to spill sites, but the tests could not show where they came from.",
+      "sources": [
+        "PMID:43095924"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on private wells or springs close to drilling or to old wells, since no one tests that water for them. People with asthma or heart failure, and pregnant people, who live near many active wells. Anyone whose well is in a closed space, like a pit or a basement, where gas can build up.",
+  "limits": [
+    {
+      "label": "Methane in well water, level to act on right away",
+      "value": "28",
+      "unit": "mg/L",
+      "note": "Advice from Penn State, not a legal limit. There is no drinking water limit for methane.",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Gas hissing, a rotten egg smell indoors, or water that spits or can be lit? Put out flames, don't touch switches, get everyone outside and call 911. If it comes from an oil or gas well, then call the state's emergency line, day or night: 1-800-782-7860.",
+      "cost": "free",
+      "source": "https://epa.illinois.gov/content/dam/soi/en/web/epa/about-us/quick-answer-directory/documents/quick-answer-directory.pdf"
+    },
+    {
+      "step": "Did your well change after drilling near you? Write down the date and use bottled water until you have a result. Tell the company, then file a complaint with the state's oil and gas office: 217-782-7756. Ask who has to fix or replace your water.",
+      "cost": "free",
+      "source": "https://dnr.illinois.gov/oilandgas/citizen-s-20complaint.html"
+    },
+    {
+      "step": "Will someone drill near you? Test your well before they start, and keep the paper. If the company offers a test, ask for the full results. Ask a certified lab for germs, barium, chloride and methane.",
+      "cost": "varies by lab",
+      "source": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    },
+    {
+      "step": "Methane in your water? Between 10 and 28 mg/L, keep an eye on it and ask a well professional. Over 28, act right away. A vented well cap often costs less than $100. A system that airs out the water costs about $1,500 to $5,000. Never close off a well in a pit or basement.",
+      "cost": "from under $100 to $5,000",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    },
+    {
+      "step": "Found an old pipe in the ground, a wet or oily spot, or bubbling water? It could be an old well. Don't light anything, don't dig, and keep children away. Call the state: 217-782-7756. If a well on your land is declared abandoned, a state grant may pay you back for plugging it.",
+      "cost": "free",
+      "source": "https://dnr.illinois.gov/oilandgas/programsandregulations.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State oil and gas office (217-782-7756)",
+      "why": "Report a leak, a spill or an old well nobody takes care of. If anyone is in danger, call 911 first.",
+      "url": "https://dnr.illinois.gov/oilandgas/contacts.html"
+    },
+    {
+      "name": "State emergency line, day or night (1-800-782-7860)",
+      "why": "Report a spill or a release. If anyone is in danger, call 911 first.",
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/about-us/quick-answer-directory/documents/quick-answer-directory.pdf"
+    },
+    {
+      "name": "State environmental health office (217-782-5830)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html"
+    }
+  ],
+  "honest_limits": "This app doesn't map Illinois' oil and gas wells, so it can't tell you if one is near you. Many old wells are on no list. Distance alone doesn't mean harm. The health studies compare groups of people, and the ones here are from Pennsylvania. They show links, not causes, and can't say what will happen to you. A bad water test doesn't prove a gas well did it. A test from before the drilling is what shows a change. This card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Illinois card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked OH card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. 3,991 wells and the Landowner Grant Program: the state's oil and gas programs page, read December 30, 2026. No Illinois rule on replacing a home's water after drilling was confirmed."
+}

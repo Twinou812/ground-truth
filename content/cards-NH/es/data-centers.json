@@ -1,0 +1,80 @@
+{
+ "where_it_comes_from": "Nuestro mapa muestra 3 centros de datos en Nuevo Hampshire: uno en Phillips Exeter Academy, uno en la University of New Hampshire, y uno de FirstLight. Viene de OpenStreetMap, que hacen voluntarios, así que puede faltar alguno o aparecer uno que no funciona. No buscamos una regla estatal solo para centros de datos. Los planes cambian rápido, así que pregunte en la oficina de su pueblo qué se ha propuesto.",
+ "health": [
+  {
+   "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+   "certainty": "unknown",
+   "who_studied": "La Agencia Internacional para la Investigación del Cáncer (OMS) clasificó en 2012 el humo del diésel como causa conocida de cáncer en personas, sobre todo por estudios de trabajadores muy expuestos, como mineros. No encontramos ningún estudio de vecinos de centros de datos en Nuevo Hampshire.",
+   "sources": [
+    "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+   ]
+  },
+  {
+   "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+   "certainty": "unknown",
+   "who_studied": "Para el ruido del tráfico: una revisión para la OMS juntó 7 estudios largos y encontró cerca de 8% más riesgo de enfermedad del corazón por cada 10 decibeles más, con evidencia de alta calidad. No encontramos estudios de salud sobre el ruido de los centros de datos.",
+   "sources": [
+    "PMID:29470452"
+   ]
+  },
+  {
+   "statement": "No sabemos cuánta agua usan los centros de datos en Nuevo Hampshire, ni el efecto en el agua de un pueblo, porque no tenemos un número de todo el estado.",
+   "certainty": "unknown",
+   "who_studied": "No encontramos ningún estudio sobre centros de datos y agua en Nuevo Hampshire. Un centro de datos que compra agua de la ciudad usa el agua del pueblo, así que pregunte a la compañía de agua.",
+   "sources": [
+    "https://www.openstreetmap.org/copyright"
+   ]
+  },
+  {
+   "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+   "certainty": "contested",
+   "who_studied": "Una revisión de estudios de EE. UU. de la Universidad de Columbia, de junio de 2026, encontró resultados mixtos y dijo que el aumento de la demanda no fue la causa principal de las subidas recientes de precio. No encontramos ningún estudio sobre centros de datos y los recibos de las casas en Nuevo Hampshire.",
+   "sources": [
+    "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+   ]
+  }
+ ],
+ "limits": [],
+ "what_you_can_do": [
+  {
+   "step": "Vaya a las juntas de planeación y del gobierno de su pueblo. Pregunte si alguien ha propuesto un centro de datos, si el pueblo está escribiendo reglas, cómo recibir los avisos de las juntas y cuándo puede hablar la gente.",
+   "cost": "gratis",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "Pregunte por escrito a la empresa y a su pueblo: ¿cuánta agua, y de dónde? ¿Qué tan fuerte será el ruido en la casa más cercana? ¿Cada cuánto probarán los generadores? ¿Quién paga las líneas de luz nuevas?",
+   "cost": "gratis",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "Pida ver los planes y permisos de un proyecto. Pídalos a su pueblo por escrito, diga qué quiere y guarde una copia. Si se los niegan, pida la razón por escrito y cómo apelar.",
+   "cost": "preguntar es gratis; las copias pueden costar",
+   "source": "https://www.usa.gov/local-governments"
+  },
+  {
+   "step": "¿Le preocupa el agua? Pregunte a la compañía de agua si el proyecto usará su agua, y cuánta en un día de calor. Si baja el nivel de su pozo, anote la fecha, tome una foto y pregunte al estado qué hacer: 603-271-3503.",
+   "cost": "gratis",
+   "source": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "step": "¿Le preocupa el costo de la luz? Pregunte por escrito a su compañía de luz cómo cambiaría su recibo un cliente grande nuevo. Por humo o polvo, llame al departamento de medio ambiente del estado entre semana: 603-271-3503.",
+   "cost": "gratis",
+   "source": "https://www.des.nh.gov/water/drinking-water"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "La oficina de su pueblo",
+   "why": "Zonificación, reuniones y qué se planea cerca de usted.",
+   "url": "https://www.usa.gov/local-governments"
+  },
+  {
+   "name": "Departamento de medio ambiente del estado (603-271-3503, de lunes a viernes, 8 a.m. a 4 p.m.)",
+   "why": "Revisa el agua potable pública y responde preguntas sobre los pozos de las casas. Para su propio sistema, llámelo primero.",
+   "url": "https://www.des.nh.gov/water/drinking-water"
+  }
+ ],
+ "honest_limits": "Primero, algo que debe saber: esta tarjeta la escribió Claude, una IA hecha por la compañía Anthropic. La IA funciona en centros de datos, así que quien hizo la IA que escribió esto tiene un interés en el tema. No revisamos si usa uno en Nuevo Hampshire. Ground Truth no está a favor ni en contra de los centros de datos. Mucho sobre ellos no es público o sigue cambiando. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "New Hampshire card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read December 30, 2026 from copies Jonathan saved; no script may ask nh.gov or nh.us."
+}

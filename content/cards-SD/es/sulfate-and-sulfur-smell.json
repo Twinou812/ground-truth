@@ -1,0 +1,97 @@
+{
+  "where_it_comes_from": "Los dos son comunes en el agua subterránea porque vienen de la roca natural. El olor a huevo podrido normalmente lo hacen bacterias inofensivas que viven en pozos y tuberías con poco oxígeno, o una varilla de metal dentro del calentador si solo huele el agua caliente. Buena parte de Dakota del Sur tiene mucho sulfato. En un estudio federal publicado en 1997, el nivel del medio en el agua de 170 casas de 19 condados fue de 264 mg/L, apenas más que la guía de sabor de 250. Cerca de las Black Hills, el sulfato suele ser alto en pozos profundos lejos de los cerros. El hierro y el manganeso, otros dos metales naturales, pueden poner el agua color óxido o negra. Un plan estatal de fondos de 2026 dice que Ward, Elk Point, Milbank y Clay Rural Water tienen hierro o manganeso en el agua que usan y planean obras.",
+  "most_at_risk": "Los bebés que toman fórmula preparada con agua de pozo, y las visitas o los residentes nuevos que no están acostumbrados al agua con mucho sulfato. El gas sulfuro de hidrógeno se puede acumular en lugares cerrados como las fosas y casetas de pozo, así que solo deben entrar personas entrenadas.",
+  "limits": [
+    {
+      "label": "Nivel secundario de la EPA para el sulfato",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secundario (guía para el sabor), no es obligatorio y no es un límite de salud.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel de aviso de salud sugerido para el sulfato",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Sugerido en 2003 por un panel de expertos de la EPA y los CDC para prevenir la diarrea en los bebés. No es un límite legal.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Sulfuro de hidrógeno",
+      "value": "none",
+      "unit": "",
+      "note": "No hay una norma federal para el agua potable. La guía de olor de la EPA (3 en el número de umbral de olor) cubre el olor a huevo podrido y otros olores.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Nivel aconsejado de la EPA para el manganeso",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Es un consejo, no un límite legal, para proteger el sistema nervioso durante toda la vida. Para los bebés menores de 6 meses, la EPA dice que se use este nivel aunque sea por 10 días. Las manchas y el sabor empiezan antes, cerca de 0.05 mg/L.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Huele a huevo podrido en el aire o en la casa, y no solo en el agua? Puede ser una fuga de gas. Salga de inmediato y saque a todos. No toque interruptores ni nada eléctrico, no use el teléfono adentro y no encienda un cerillo. Desde afuera, a una distancia segura, llame al 911 y luego a su compañía de gas. Si el olor sale solo del agua, siga con los otros pasos.",
+      "cost": "gratis",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx",
+      "always": true
+    },
+    {
+      "step": "¿Su agua sale café o negra, o deja manchas oscuras, y prepara fórmula de bebé con ella? Use agua embotellada o fórmula lista para tomar hasta tener un resultado de manganeso. Si pasa de 0.3 mg/L, el estado dice que los bebés menores de 6 meses deben dejar de tomarla de inmediato, también en la fórmula, y que los demás deben pensar en tomar menos.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/manganese.aspx"
+    },
+    {
+      "step": "¿Huele a huevo podrido? Después de unas horas fuera de casa, huela el agua fría y luego la caliente. Si solo huele la caliente, la causa probable es el calentador de agua. Un plomero puede cambiar la varilla de metal que tiene adentro.",
+      "cost": "gratis",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Si el olor está en el agua del pozo, analice los gérmenes coliformes y el nitrato para descartar aguas negras. En el laboratorio del estado, en septiembre de 2026, los dos costaban $38. El sulfato costaba $17 y el manganeso $18. Pida botellas: 605-773-3368.",
+      "cost": "$38; $73 con sulfato y manganeso",
+      "source": "https://doh.sd.gov/laboratory/environmental-testing/environmental-testing-fees/"
+    },
+    {
+      "step": "Si el sulfato pasa de 500 mg/L, use agua embotellada o fórmula lista para tomar para un bebé. Haga lo mismo con las bebidas de nutrición en polvo para una persona enferma o mayor. Si un bebé tiene diarrea, llame al médico. Los bebés se deshidratan rápido.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "No hierva el agua para arreglar el sulfato o el manganeso. El estado dice que hervirla concentra el manganeso. También dice que no hay preocupación por el manganeso que toca la piel, así que lavarse y bañarse está bien.",
+      "cost": "gratis",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/manganese.aspx"
+    },
+    {
+      "step": "Si el olor viene del pozo mismo, un filtro de carbón puede servir para niveles bajos. Los niveles más altos necesitan otro tratamiento. Poner cloro en el pozo puede ayudar, pero el olor suele volver. Si su pozo tiene arsénico, el cloro lo puede subir, así que repita la prueba. Nunca baje a una fosa de pozo. El gas es venenoso.",
+      "cost": "varía",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Emergencia: 911, y luego su compañía de gas",
+      "why": "Si huele a huevo podrido en el aire o en la casa. Salga primero, y llame desde afuera.",
+      "url": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "name": "South Dakota Public Health Laboratory (laboratorio de salud pública del estado; 605-773-3368, o 1-800-738-2301 dentro de Dakota del Sur)",
+      "why": "Pruebas de gérmenes, nitrato, sulfato, manganeso y hierro para pozos de casa. El hierro costaba $18 en septiembre de 2026. Pregunte cómo tomar una muestra para sulfuro de hidrógeno. Las oficinas de Extension del condado también tienen botellas.",
+      "url": "https://doh.sd.gov/laboratory/environmental-testing/test-a-private-well"
+    },
+    {
+      "name": "South Dakota Department of Agriculture and Natural Resources (DANR, agencia estatal de agricultura y recursos naturales), Drinking Water Program (programa de agua potable; 605-773-3754)",
+      "why": "Si el agua de su pueblo o de su sistema rural sale café o huele y no le dan respuestas.",
+      "url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/default.aspx"
+    },
+    {
+      "name": "EPA Region 8 (Región 8 de la EPA), sistemas de agua en tierras tribales (1-800-227-8917)",
+      "why": "La EPA, no el estado, supervisa la mayoría de los sistemas de agua tribales. Llame primero a la oficina de agua de su tribu, y luego pida el programa de agua potable en la EPA. No encontramos un número para fuera de horario.",
+      "url": "https://www.epa.gov/system/files/documents/2026-05/water_ops_contact_20260527.pdf"
+    }
+  ],
+  "honest_limits": "El olor y el color son pistas, no una prueba. El agua clara puede tener manganeso, un pozo puede oler bien y tener gérmenes, y un pozo con mal olor puede salir bien en las pruebas. El sulfuro de hidrógeno se escapa rápido del agua, así que la muestra se tiene que manejar de forma especial; pregunte al laboratorio cómo. La EPA no tiene un límite legal para el manganeso ni para el sulfato, así que las infracciones en el reporte de esta aplicación no dicen nada de ellos. El estado dice que no todos los sistemas de agua tienen que analizar el manganeso. El estudio de 1997 miró solo condados escogidos por su mucho sulfato. Los lugares nombrados aquí quieren dinero para una obra. Eso no prueba que hoy su agua de la llave pase algún nivel. No encontramos un mapa de Dakota del Sur de pozos con mal olor o mucho sulfato.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Traducción al español hecha por IA (AI translation), todavía no leída por una persona de habla nativa. Los hechos, los números, los teléfonos y los enlaces son los mismos que en el archivo en inglés del mismo nombre. Vea ahí las notas del revisor (reviewer_notes)."
+}

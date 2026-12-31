@@ -1,0 +1,185 @@
+{
+  "id": "pfas",
+  "name": "PFAS (\"químicos eternos\")",
+  "category": "water",
+  "what_it_is": "Los PFAS son un grupo grande de químicos hechos por el ser humano que ayudan a que los productos resistan el agua, la grasa y las manchas. Les dicen \"químicos eternos\" porque se descomponen muy lentamente, y algunos se quedan en el cuerpo por años. El PFOA y el PFOS son dos de los más estudiados.",
+  "where_it_comes_from": "Los PFAS llegan al agua desde fábricas que los hacen o los usan, como las que trataban telas, desde algunas espumas contra incendios, y desde basureros viejos y aguas negras. La mayoría de la gente también recibe PFAS de la comida. En las pruebas de la EPA desde 2023, 10 de 26 sistemas de agua comunitarios de aquí tuvieron al menos un resultado de PFOA o PFOS por encima del límite de la EPA de 4 partes por billón (ppt) para cada uno (Ground Truth los contó el 30 de diciembre de 2026). El estado tiene su propio límite, para seis PFAS sumados.",
+  "health": [
+    {
+      "statement": "Es probable que los PFAS suban el colesterol, una grasa en la sangre.",
+      "certainty": "moderate",
+      "who_studied": "Las Academias Nacionales (National Academies), un grupo científico nacional, revisaron los estudios en personas en 2022 y calificaron la evidencia de esta relación como \"suficiente\". Una revisión de 2025 de 74 estudios también encontró la relación en adultos, pero no en mujeres embarazadas. Otra revisión de 2025, hecha por científicos de empresas de consultoría, tuvo más dudas, porque los estudios que siguieron a las personas a lo largo del tiempo no la mostraron con claridad. Una revisión de 2020, hecha por científicos que estudiaron una comunidad muy expuesta, no encontró relación con la enfermedad del corazón en sí.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:40936172",
+        "PMID:40801989",
+        "PMID:32950793"
+      ]
+    },
+    {
+      "statement": "Es probable que los PFAS bajen la cantidad de anticuerpos que el cuerpo produce después de algunas vacunas. Los anticuerpos ayudan a combatir los gérmenes. La baja que se ve en los estudios es pequeña.",
+      "certainty": "moderate",
+      "who_studied": "Las Academias Nacionales (2022) calificaron esta relación como \"suficiente\" en adultos y niños. Una revisión de 2023 de 14 informes, con unas 4,830 personas y dirigida por científicos de una empresa de consultoría, la encontró con más claridad en las vacunas contra la difteria, la rubéola y el tétanos. Una revisión de 2024 de 17 estudios encontró solo una baja pequeña y dijo que esa evidencia va de moderada a ninguna.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:36764183",
+        "PMID:38982538"
+      ]
+    },
+    {
+      "statement": "Es probable que el PFOA aumente el riesgo de cáncer de riñón en personas con una exposición alta por años. Los grupos de expertos no están del todo de acuerdo en qué tan fuerte es la prueba en personas.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de 32,254 adultos que tenían el agua contaminada por una planta química, o que trabajaban ahí, encontró más cáncer de riñón con más PFOA, pero no se pudo descartar la casualidad. Esa investigación nació del acuerdo de una demanda, pagado por la empresa que operaba la planta, y la dirigió un panel científico elegido bajo ese acuerdo. Las Academias Nacionales (2022) calificaron la relación con el cáncer de riñón como \"suficiente\". La agencia del cáncer de la Organización Mundial de la Salud (IARC) dijo en 2023 que el PFOA causa cáncer, con base sobre todo en estudios con animales y en cambios vistos en personas expuestas. Dijo que la prueba directa en personas es \"limitada\" y que el PFOS solo \"posiblemente\" causa cáncer. Una revisión de 2025 de tres estudios con análisis de sangre (1,011 pacientes) no encontró una relación clara.",
+      "sources": [
+        "PMID:24007715",
+        "PMID:38043561",
+        "PMID:40809024",
+        "https://nap.nationalacademies.org/read/26156/chapter/5"
+      ]
+    },
+    {
+      "statement": "Es probable que el PFOA y el PFOS en la sangre de la madre estén relacionados con un peso un poco más bajo al nacer.",
+      "certainty": "moderate",
+      "who_studied": "Las Academias Nacionales (2022) calificaron como \"suficiente\" la relación con un menor crecimiento antes y después de nacer. Una revisión de 2023 de 21 estudios encontró que los bebés pesaban unas 2 onzas (59 gramos) menos cada vez que el PFOA de la madre era diez veces más alto. Algunos científicos piensan que parte de esto puede venir de cambios normales del cuerpo en el embarazo y no de los PFAS. En un pueblo con niveles muy altos de PFAS en el agua, los niños varones pesaron un poco menos y las niñas un poco más.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:37458883",
+        "PMID:32950793",
+        "PMID:35206572"
+      ]
+    },
+    {
+      "statement": "Los PFAS también pueden estar relacionados con cáncer de testículo, presión alta en el embarazo, cambios en los análisis del hígado, enfermedad de la tiroides y colitis ulcerosa (una enfermedad del intestino). Esto no está resuelto.",
+      "certainty": "low",
+      "who_studied": "Las Academias Nacionales (2022) calificaron estas relaciones como \"limitadas o sugerentes\". El panel científico que estudió la comunidad muy expuesta encontró en 2012 un \"vínculo probable\" entre el PFOA y la mayoría de ellas. En 2020, antiguos miembros del panel dijeron que la evidencia en general seguía siendo limitada.",
+      "sources": [
+        "https://nap.nationalacademies.org/read/26156/chapter/5",
+        "https://www.atsdr.cdc.gov/pfas/about/health-effects.html",
+        "PMID:32950793"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas que tomaron agua con muchos PFAS por años, como las que viven cerca de un sitio contaminado, y las que trabajan donde se hacen los PFAS. El embarazo, los primeros años de vida y la vejez son etapas en las que el cuerpo puede ser más sensible. Los PFAS pueden pasar al bebé antes de nacer y en la leche materna. Aun así, la agencia federal ATSDR dice que los beneficios de amamantar son mayores que los posibles riesgos de los PFAS, según lo que se sabe hoy.",
+  "limits": [
+    {
+      "label": "Límite legal de la EPA para el PFOA (agua pública)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Fijado en 2024. Los sistemas deben cumplirlo a más tardar el 26 de abril de 2029. En mayo de 2026 la EPA propuso dejar que los sistemas pidan dos años más, hasta abril de 2031. Eso no era definitivo cuando lo revisamos el 25 de diciembre de 2026. El límite es un promedio anual, así que una sola prueba alta no es, por sí sola, una infracción.",
+      "source": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "label": "Límite legal de la EPA para el PFOS (agua pública)",
+      "value": "4.0",
+      "unit": "ppt",
+      "note": "Las mismas fechas y el mismo promedio anual que el PFOA.",
+      "source": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"
+    },
+    {
+      "label": "Meta de salud de la EPA para el PFOA y el PFOS",
+      "value": "0",
+      "unit": "ppt",
+      "note": "Es una meta, no es obligatoria. La EPA menciona efectos en el corazón, las defensas del cuerpo y el hígado, y algunos tipos de cáncer, como las razones.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Límite de la EPA para el PFHxS, el PFNA y el GenX",
+      "value": "10",
+      "unit": "ppt",
+      "note": "10 ppt para cada uno, en la regla de 2024. En mayo de 2026 la EPA propuso quitar estos tres límites. Eso no era definitivo cuando lo revisamos el 25 de diciembre de 2026.",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm"
+    },
+    {
+      "label": "Límite de la EPA para una mezcla de cuatro PFAS",
+      "value": "1",
+      "unit": "",
+      "note": "Un puntaje, llamado Hazard Index (índice de peligro), que suma el PFHxS, el PFNA, el GenX y el PFBS. Más de 1 pasa el límite. En mayo de 2026 la EPA propuso quitar este también. No era definitivo cuando lo revisamos.",
+      "source": "https://epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "label": "Límite legal de Rhode Island para seis PFAS sumados (agua pública)",
+      "value": "20",
+      "unit": "ppt",
+      "note": "Es un límite legal desde el 18 de septiembre de 2024. Suma PFOS, PFOA, PFHxS, PFNA, PFHpA y PFDA. Si pasan de 70, el estado hace que los sistemas digan a la gente que no tome el agua. No lo compare con el número de un solo PFAS, como los límites de la EPA de arriba.",
+      "source": "https://health.ri.gov/drinking-water-quality/frequently-asked-questions-about-pfas-contamination-water"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. Use los límites del agua pública como referencia.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Pida a su compañía de agua sus resultados más nuevos de PFOA y PFOS, su promedio anual y qué piensa hacer. Pregunte también si ya filtra los PFAS. Una planta de tratamiento común no los quita.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/drinking-water-quality/frequently-asked-questions-about-pfas-contamination-water"
+    },
+    {
+      "step": "No hierva el agua para quitar los PFAS. La EPA dice que calentarla o hervirla no los puede quitar. Puede seguir bañándose y duchándose. La EPA dice que solo una cantidad pequeña entra por la piel.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_qa_general_4.9.24v1.pdf"
+    },
+    {
+      "step": "Si amamanta, la ATSDR y los CDC aconsejan a la mayoría de las madres que sigan, y que lleven sus preguntas al médico. ¿Prepara fórmula con agua con muchos PFAS? Use otra agua o un filtro certificado (vea el siguiente paso). Con pozo, use agua embotellada hasta analizar también el nitrato. La fórmula lista para tomar no necesita agua.",
+      "cost": "gratis",
+      "source": "https://www.atsdr.cdc.gov/pfas/prevent-exposure/breastfeeding.html"
+    },
+    {
+      "step": "Para bajar los PFAS en casa, busque un filtro certificado con la norma NSF/ANSI 53 o NSF/ANSI 58 para reducir PFAS (\"for PFAS reduction\" en la etiqueta). Los filtros de ósmosis inversa, de carbón activado y de intercambio iónico pueden servir. Cambie el filtro a tiempo, porque uno viejo puede dejar pasar más PFAS.",
+      "cost": "de unos $20 a más de $1,000, más los filtros nuevos",
+      "source": "https://www.epa.gov/cleanups/reducing-pfas-your-drinking-water-home-filter"
+    },
+    {
+      "step": "No espere que un filtro le prometa cero. La organización NSF dice que un filtro certificado debe bajar los PFAS a menos de 20 ppt. La EPA dice que la certificación todavía no demuestra que un filtro baje hasta su límite de 4 ppt, pero que reducir los PFAS de todos modos ayuda.",
+      "cost": "gratis",
+      "source": "https://www.nsf.org/consumer-resources/articles/pfas-drinking-water"
+    },
+    {
+      "step": "¿Tiene pozo? Nadie lo analiza para PFAS si usted no lo pide. El estado analiza gratis algunos pozos de casas, y tiene un mapa de lugares donde pide analizarlos. Si no lo ha llamado, el laboratorio del estado cobra $200. Recoja primero las botellas: 401-222-6064. ¿Más de 20 ppt en los seis sumados? Use agua embotellada, y llame al 401-222-7746.",
+      "cost": "$200 en el laboratorio del estado; gratis en algunas zonas",
+      "source": "https://health.ri.gov/private-wells/testing-your-well-water"
+    },
+    {
+      "step": "¿Come lo que pesca? Por los PFAS y el mercurio, el estado dice que no coma ningún pescado de Grills Preserve Pond, en Westerly, y que limite los peces nativos de una parte del río Pawcatuck. Vea la tarjeta del pescado antes de comer lo que pesca.",
+      "cost": "gratis",
+      "source": "https://health.ri.gov/mercury-poisoning/fish"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte sus promedios anuales de PFOA y PFOS, y su plan.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Programa estatal de salud ambiental (401-222-7746)",
+      "why": "Pregunte qué significa un resultado de PFAS y qué hacer después.",
+      "url": "https://health.ri.gov/environmental-contaminants/environmental-health-risk-assessment-program"
+    },
+    {
+      "name": "Centro estatal de calidad del agua potable (401-222-6867)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://health.ri.gov/drinking-water-quality/information/public-water-emergency-information-consumers"
+    },
+    {
+      "name": "ATSDR (agencia federal de sustancias tóxicas), por medio de CDC-INFO (800-232-4636)",
+      "why": "Preguntas de salud sobre los PFAS. La ATSDR también tiene una hoja para llevar a su médico. Un análisis de sangre puede mostrar algunos PFAS en su sangre, pero no puede decirle si se va a enfermar.",
+      "url": "https://www.atsdr.cdc.gov/pfas/talk-to-your-healthcare-provider/index.html"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para reducir el PFOA y el PFOS.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Una prueba de PFAS muestra el agua del día en que se tomó, y solo los PFAS que el laboratorio buscó. El resultado más alto no es el promedio, y ninguno es una prueba de su propia llave. Algunos sistemas no tienen resultado en el archivo de la EPA que usamos. Eso no significa que no haya PFAS. La mayoría de los estudios comparan grupos de personas, así que no pueden decir qué le pasará a usted. Muchos miraron a personas que también recibían PFAS de la comida y otras fuentes. Los estudios más conocidos miraron a comunidades con mucho más PFOA en la sangre que la mayoría de los estadounidenses. Se pagaron con el acuerdo de una demanda. Donde esta aplicación da un promedio de un sistema de Rhode Island, Ground Truth lo calculó con las pruebas de la EPA. Un sistema puede haber agregado tratamiento desde entonces. Los límites federales pueden cambiar: dos propuestas de la EPA y un caso en los tribunales seguían abiertos en diciembre de 2026. Nadie analiza los pozos de casa a menos que el dueño lo pida o haya una investigación.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Rhode Island card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Counts: EPA UCMR 5 file, systems in our list only."
+}

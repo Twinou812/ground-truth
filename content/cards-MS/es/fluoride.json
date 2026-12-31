@@ -1,0 +1,60 @@
+{
+  "where_it_comes_from": "El flúor alto en los pozos de Misisipi viene de forma natural de la tierra. Un informe del Servicio Geológico de EE. UU. de 1982 dice que puede estar alto en dos grupos de acuíferos, llamados Sparta y Oligocene. En el Sparta está alto en la parte más profunda, cerca de donde termina el agua dulce. El agua de ahí también puede tener color. El informe no da números. Un estudio federal posterior de Misisipi y estados cercanos encontró que menos de 1 de cada 100 pozos de agua para tomar pasaba de 2 mg/L. No encontramos un conteo de pozos de casas solo para Misisipi.",
+  "honest_limits": "Esta tarjeta trata del flúor que está naturalmente alto en el agua de pozo. Si las ciudades deben agregar flúor al agua es un debate de política aparte, y esta tarjeta no toma partido. El flúor también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. El daño en los dientes tiene muchas causas, como el azúcar, la falta de acceso a un dentista y la boca seca, así que los dientes manchados o con caries no quieren decir, por sí solos, que el agua tenga la culpa. Algunas ciudades de Misisipi agregan flúor al agua. El departamento de salud del estado dice que regula los sistemas que deciden hacerlo, y el rango que usa es de 0.6 a 1.2 mg/L. Un proyecto de ley de 2026 para prohibirle al estado exigirlo murió en comité. Pregunte a su compañía de agua si lo agrega.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para bajar el flúor. Hervirla no lo quita y puede dejarlo más concentrado.",
+      "cost": "gratis",
+      "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+    },
+    {
+      "step": "Haga analizar el flúor de su pozo si tiene un niño pequeño o un pozo profundo. El Mississippi State Chemical Laboratory (laboratorio químico estatal) tenía la prueba a $30 en la última lista de precios que encontramos (2024). Llame primero al 662-325-3428 para confirmar el precio, cómo tomar la muestra y si aceptan muestras de casas.",
+      "cost": "unos $30",
+      "source": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "step": "Si su pozo pasa de 2 mg/L, dé otra agua para tomar a los niños de 8 años o menos. El agua embotellada con la etiqueta 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) normalmente tiene poco o nada de flúor, a menos que la etiqueta diga que le agregaron flúor (fluoride).",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para los bebés que toman fórmula, la fórmula lista para tomar tiene poco flúor; o mezcle la fórmula en polvo con agua embotellada baja en flúor.",
+      "cost": "varía",
+      "source": "https://www.cdc.gov/fluoridation/faq"
+    },
+    {
+      "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista para el flúor. Vuelva a analizar el agua después de instalarlo.",
+      "cost": "varía",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Chemical Laboratory (laboratorio químico estatal; 662-325-3428)",
+      "why": "Precio bajo en su lista para una prueba de flúor. Le puede dar un número, pero no decirle si el agua es segura.",
+      "url": "https://www.mscl.msstate.edu/sites/www.mscl.msstate.edu/files/inline-files/WS-118%20MSCL%20Pricing%20Guide_Fee%20Schedule%20rv%201.4.xlsb_.pdf"
+    },
+    {
+      "name": "Lista de laboratorios privados certificados por el estado (601-576-7582)",
+      "why": "Laboratorios de Misisipi certificados para analizar agua potable. Para minerales y metales, busque uno que diga 'chemistry' (química), como Micro-Methods en Ocean Springs (228-875-6420).",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/private-well-water-testing/water-supply-certification-labs"
+    },
+    {
+      "name": "Mississippi Well Owner Network (red de dueños de pozos; 662-325-1788)",
+      "why": "Programa del servicio de extensión de Mississippi State University para personas con pozo. Talleres gratis y ayuda con preguntas sobre su pozo.",
+      "url": "https://extension.msstate.edu/content/mississippi-well-owner-network-landing-page"
+    },
+    {
+      "name": "MSDH Bureau of Public Water Supply (oficina estatal de agua pública; 601-576-7518)",
+      "why": "Oficina del estado que supervisa los sistemas de agua pública. Pregunte si su ciudad agrega flúor y cuánto.",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/water-supply/water-safety-notices"
+    },
+    {
+      "name": "Programa de agua potable tribal de la Región 4 de la EPA (404-562-9761)",
+      "why": "La EPA, no el estado, supervisa los sistemas de agua pública en las tierras de la Mississippi Band of Choctaw Indians (tribu choctaw de Misisipi).",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Versión en español de cards-MS/fluoride.json. Vea las reviewer_notes de ese archivo para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

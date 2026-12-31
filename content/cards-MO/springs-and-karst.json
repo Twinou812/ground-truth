@@ -1,0 +1,139 @@
+{
+  "id": "springs-and-karst",
+  "name": "Springs, sinkholes and cave country water",
+  "category": "water",
+  "what_it_is": "Much of Missouri sits on karst: limestone and dolomite full of cracks, caves and sinkholes. A sinkhole is a dip in the ground where rain drains straight down. In karst, that water can run underground fast and come out at a spring or a well with very little cleaning along the way.",
+  "where_it_comes_from": "The state has found about 16,000 sinkholes, and says many more exist. In most ground, water seeps slowly through soil, which filters out some germs. In karst, rain, manure, septic waste, oil and trash can wash down a sinkhole and skip that filter. So a spring can look clear and cold and still carry germs. Clear is not the same as clean. A city filters and disinfects its water before it goes to homes. A roadside spring has no one to do that.",
+  "health": [
+    {
+      "statement": "Drinking spring or well water that no one treats does make people sick at times, with diarrhea, vomiting and cramps. Some outbreaks have been deadly.",
+      "certainty": "strong",
+      "who_studied": "CDC scientists reviewed 248 U.S. outbreaks tied to untreated groundwater from 1971 to 2008. At least 23,478 people got sick and 13 died. In 172 of the outbreaks they could look for causes. Human sewage was the top source of the germs. In 45 of them, germs had moved fast through rock such as karst. In 36, heavy rain or a flood came first.",
+      "sources": [
+        "PMID:24116713",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Water from a spring in cave country likely carries germs, even when it looks clear.",
+      "certainty": "moderate",
+      "who_studied": "University of Missouri scientists tested Royal Spring in Georgetown, Kentucky, about once a week for a year. They found E. coli in almost every sample, from 12 to 1,733 per 100 milliliters. They looked for one dangerous kind of E. coli (O157:H7) and did not find it. In Ireland, ten years of tests at 132 water supplies found that wells and springs in karst limestone were more likely to have E. coli than those in rock that holds little water.",
+      "sources": [
+        "PMID:40852087",
+        "PMID:35636550"
+      ]
+    },
+    {
+      "statement": "Cryptosporidium, a parasite that causes diarrhea, can travel from a sinkhole to a spring and to a well. Chlorine does not kill it well.",
+      "certainty": "moderate",
+      "who_studied": "A 2011 study took 36 water samples from one karst system: a sinkhole, a spring and a well joined underground. The parasite was in 78 percent of them, in small amounts. The study tested water, not people. The summary we read doesn't say where the system is.",
+      "sources": [
+        "PMID:21477840",
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "Spring water in farm country can also carry weed killers and fertilizer. We don't know whether the amounts in Missouri springs harm people who drink them for years.",
+      "certainty": "unknown",
+      "who_studied": "In 2004, federal scientists took 48 samples from springs and streams along Sinking Creek, in Breckinridge County, Kentucky. Atrazine, a weed killer used on corn, was in every one. Two spring samples were over the drinking water limit. Nitrate stayed under its limit. A University of Missouri study of 71,768 births found more early births in counties with more atrazine in public tap water. It compared counties, not what each mother drank, so it can't prove a cause.",
+      "sources": [
+        "https://www.usgs.gov/publications/concentrations-nutrients-pesticides-and-suspended-sediment-karst-terrane-sinking-creek",
+        "PMID:22298924"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies, young children, older people and people with weak immune systems, because the same germs hit them harder. Families whose home water comes from a spring, a shallow well or a cistern in cave country are at more risk too, because no agency tests it for them. So are people who fill jugs at a roadside spring when their own tap is out or can't be trusted.",
+  "limits": [
+    {
+      "label": "EPA health goal for E. coli and total coliform",
+      "value": "0",
+      "unit": "",
+      "note": "None is the goal. Public systems must test for these. A roadside spring has no such rule.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for nitrate (public water)",
+      "value": "10",
+      "unit": "mg/L (as nitrogen)",
+      "note": "MCL. Above this, no one should drink it, a baby above all. See the nitrate card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for atrazine (public water)",
+      "value": "3",
+      "unit": "ppb",
+      "note": "MCL, as a yearly average. Atrazine is a weed killer used on corn.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Springs, private wells and cisterns",
+      "value": "none",
+      "unit": "",
+      "note": "EPA doesn't set limits for them, and no agency tests them for you. Use the levels above as yardsticks.",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Don't drink from a roadside spring, even a clear, cold one your family has always used. The water can change fast, so one good test doesn't settle it. Use tap water, or bottled water if you don't trust your tap.",
+      "cost": "free, or the cost of bottled water",
+      "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+    },
+    {
+      "step": "Tap out, and a spring is all you have? Let cloudy water settle or pour it through a clean cloth. Then boil it hard for 3 minutes. Boiling kills germs. It doesn't take out fuel, metals, nitrate or farm chemicals. For a baby, use ready-to-feed formula or bottled water. If the water smells like fuel, don't use it at all.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/water/alerts-hazards/boil-orders"
+    },
+    {
+      "step": "Can't boil? CDC says to add 8 drops of plain, unscented bleach (5% to 9%) to 1 gallon of clear water. Use 16 drops if it's cloudy or very cold. Stir and wait 30 minutes. Never mix bleach with anything else. Bleach doesn't kill every parasite, so boil when you can. It doesn't take out chemicals either.",
+      "cost": "a few cents",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Is your home on a spring, a well or a cistern? Test for germs and nitrate every year, after any flood, and when the water turns muddy or changes. If it turns muddy after rain, stop drinking it until a new test is good. Ask the state's health line how to get a test kit: 866-628-9891.",
+      "cost": "varies by county",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "Never put trash, dead animals, oil, paint, farm chemicals or sewage in a sinkhole. It can end up in your own well, a neighbor's well or a town's water. Keep animals and their runoff out of sinkholes too.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "step": "Saw a spill, sewage or dumping going into a sinkhole or a creek that sinks? Call 573-634-2436, day or night. Tell neighbors on wells and springs to stop using the water until the state or the health department says more. If anyone is in danger, call 911 first.",
+      "cost": "free",
+      "source": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "step": "Store water before you need it, so a spring is never your only choice. CDC says 1 gallon a person a day for at least 3 days, and 2 weeks if you can. Change stored tap water every 6 months.",
+      "cost": "free with clean containers",
+      "source": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State health department, Environmental Epidemiology (866-628-9891)",
+      "why": "Ask how to test a spring, well or cistern, and what it costs.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "name": "Missouri Geological Survey (573-368-2100)",
+      "why": "It can look at a new sinkhole and help tell what caused it.",
+      "url": "https://dnr.mo.gov/land-geology/hazards/sinkholes"
+    },
+    {
+      "name": "State spill line, day and night (573-634-2436)",
+      "why": "A spill, sewage or dumping reaching a sinkhole, spring or creek.",
+      "url": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "name": "State list of certified water labs",
+      "why": "Find a lab for nitrate or farm chemicals. Call first to ask the price and if it takes samples from homes.",
+      "url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories"
+    }
+  ],
+  "honest_limits": "We found no list of test results for Missouri's roadside springs. Nobody tests most of them, so we can't say how bad any one is. The spring studies on this card are from Kentucky and Ireland, not Missouri. This app counts the sinkholes the state has on its map in your ZIP code area. It can't tell you if your home or well sits over a cave, or where a sinkhole near you drains. A spring or well that tests good today can go bad after one storm. This card is about water. If the ground is opening or your house is cracking, get out, keep others away and call 911.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked KY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

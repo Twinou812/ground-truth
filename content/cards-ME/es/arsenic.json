@@ -1,0 +1,51 @@
+{
+  "where_it_comes_from": "En Maine viene sobre todo de la roca natural, y entra en los pozos perforados en esa roca. También puede venir de huertos viejos donde se rociaba contra las plagas. En pruebas federales y estatales de todos los años, 105 de 194 pozos de Maine tenían más de 10 ppb (Ground Truth lo calculó el 30 de diciembre de 2026). Muchos se escogieron porque se esperaba arsénico, así que esa no es la proporción de todos los pozos. En el archivo de la EPA, 6 sistemas de agua comunitarios de aquí han tenido una infracción por arsénico desde diciembre de 2021 (Ground Truth los contó en el archivo de la EPA el 30 de diciembre de 2026).",
+  "most_at_risk": "Las personas que toman por muchos años agua de pozo sin tratar donde el arsénico es alto. En Maine eso puede ser casi en cualquier lugar, aun al lado de un pozo bueno. Hay algunas pruebas de que el arsénico puede dañar un embarazo o el aprendizaje de un niño pequeño, pero los estudios no lo han resuelto.",
+  "what_you_can_do": [
+    {
+      "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar los platos y la ropa está bien con los niveles de la mayoría de los pozos, porque poco arsénico pasa por la piel. Cuide que los niños pequeños no traguen el agua.",
+      "cost": "gratis",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "¿Un pozo con más de 10 ppb? Maine dice que no la tome ni prepare bebidas con ella, como café, jugo o fórmula para bebé. Use agua embotellada. Todavía puede cocinar, cepillarse los dientes, bañarse y lavar platos. Con más de 50, no la use para sopas, guisos, arroz, frijoles, avena ni pasta. Con más de 100, llame al estado: 866-292-3474.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/Arsenic%20in%20Your%20Well%20Water.pdf"
+    },
+    {
+      "step": "Pida la prueba de arsénico por su nombre. El estado dice que cada 3 a 5 años. No se ve, no tiene sabor ni olor. Use un laboratorio certificado y pregunte antes el precio. ¿Ingresos bajos? Pida un kit al estado: 866-292-3474 en Maine, o 207-287-4311.",
+      "cost": "pregunte antes al laboratorio",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "step": "¿Alquila una casa con pozo? Pida por escrito al dueño las pruebas anteriores del agua. Si no hay prueba, haga la suya y dé el resultado por escrito al dueño. Guarde una copia.",
+      "cost": "preguntar es gratis",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "step": "Para tratar el agua de una llave, busque un sistema de ósmosis inversa certificado para arsénico. La NSF certifica solo para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Pregunte al laboratorio qué forma tiene, porque la otra es mucho más difícil de quitar. Analice el agua tratada, y luego úsela para todo lo que tome. MaineHousing tiene subvenciones para algunos pozos: 800-452-4668.",
+      "cost": "varía",
+      "source": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water/well-water-treatment"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Línea de salud y ambiente del CDC de Maine (866-292-3474 en Maine, o 207-287-4311)",
+      "why": "Ayuda gratis entre semana con pruebas de pozo, PFAS, pescado y qué significa un resultado.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety/private-well-water"
+    },
+    {
+      "name": "Programa de Agua Potable del estado (207-287-2070)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/drinking-water-safety"
+    },
+    {
+      "name": "NSF, un grupo independiente que prueba filtros",
+      "why": "Busque filtros certificados para arsénico.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "El arsénico puede ser alto en un pozo y bajo en el de al lado. Los pozos de nuestra cuenta se escogieron para estudios, así que no son una muestra justa de los pozos de casa. No tenemos una lista de resultados por pueblo. El consejo del paso 2 se escribió para pozos de casas, no para el agua pública. Solo una prueba de su propio pozo se lo dice.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Maine card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked RI card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/ME wells-grid.json (squares with 3 or more tested wells). What to drink: Maine CDC arsenic sheet, March 2020, for home wells."
+}

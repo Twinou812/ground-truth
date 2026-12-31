@@ -1,0 +1,96 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. In the public records we use, about 1,254 of 7,740 Kansas wells were over 250 mg/L of sulfate in their newest test, and about 662 of those were over 500. We counted that ourselves. Many of the tests are old, and the wells weren't picked at random.",
+  "most_at_risk": "Babies on formula mixed with well water, and visitors or new residents not used to high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them. Families near coal mines should take a strong smell indoors more seriously, because the gas can build up in a house too.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days. Stains and taste start lower, at about 0.05 mg/L.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Rotten egg smell in the air or the house, and not only in the water? It could be a gas leak. Leave right away and get everyone out. Don't touch a switch or anything electric, don't use a phone inside, and don't light a match. From a safe distance outside, call 911, then your gas company. If the smell comes only from the water, go on to the next steps.",
+      "cost": "free",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Switch to bottled water or ready-to-feed formula today, until you have a manganese result. If manganese is over 0.3 mg/L, everyone should find other water for daily drinking. Bathing is fine. Don't boil it. Boiling can make manganese stronger.",
+      "cost": "cost of bottled water",
+      "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "Did the smell, color or taste start after drilling near you? Tell the company in writing, then the Kansas Corporation Commission, which oversees oil and gas wells: 800-662-0027. If the smell is strong indoors, go outside and call 911 first.",
+      "cost": "free",
+      "source": "https://www.kcc.ks.gov/report-abandoned-well"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. Near old mines, ask for lead, iron and manganese too. Most county extension offices have a kit. Ask what it covers.",
+      "cost": "varies by lab",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorine in the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Ask how to get a home well tested, and the price.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Your county's K-State extension office",
+      "why": "Ask how to test a home well, for a test kit, and what a result means.",
+      "url": "https://extension.k-state.edu/about/statewide-locations/"
+    },
+    {
+      "name": "Kansas Corporation Commission (800-662-0027)",
+      "why": "It oversees private power and gas companies, and oil and gas wells.",
+      "url": "https://www.kcc.ks.gov/public-affairs-and-consumer-protection/public-affairs-and-consumer-protection-faqs"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up a certified filter.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Clear water can hold manganese, a well can smell fine and still have germs, and a smelly well may still test fine. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal limit for manganese, so the violations in this app's report say nothing about it. A square with no wells on our map wasn't tested. That doesn't mean it is low.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. Old well tests counted in site-data/KS wells-grid.json (squares with 3 or more tested wells; shares are rounded, so counts say about). "
+}

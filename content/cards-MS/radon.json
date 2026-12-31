@@ -1,0 +1,107 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The state health department says fewer than 3 in 100 homes are over the level where EPA says to fix a home. Its page has no date and doesn't say how many homes were tested. The state has also tested 163 of about 950 public schools. At first about 2 in 100 were at or over that level, and none were when tested again. A low number for the state can't tell you about your own house.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Buy a test kit at a hardware store or by mail. The state health department says kits cost about $10 to $45. Ask if the price includes the lab. The state says it does not hand out kits itself. You can also buy one by phone at 1-800-767-7236. The state did give out free kits at some public libraries in January 2021 and 2022. We found nothing newer, so ask at 1-800-626-7739.",
+      "cost": "about $10-$45",
+      "source": "https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. The state health department says this generally costs less than $2,000 in Mississippi, unless the foundation has problems. That may be an old price. Get more than one price, ask for a certified radon contractor, and test again after.",
+      "cost": "generally under $2,000, the state says; its page has no date",
+      "source": "https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon"
+    },
+    {
+      "step": "Don't count on opening windows or only sealing cracks. Radon is usually back within about 12 hours after the windows close, and sealing alone hasn't been shown to work well.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Mississippi State Department of Health, Radon Information Line (1-800-626-7739)",
+      "why": "Ask about test kits, your result, and how EPA rates your county. The state gives advice, not repairs.",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    },
+    {
+      "name": "National Radon Proficiency Program (list of certified radon workers)",
+      "why": "The state health department points to this list for people who test and fix homes.",
+      "url": "https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+  "not_advice": true,
+  "last_checked": "2026-12-25",
+  "reviewer_notes": "Mississippi card written 2026-12-25 from content/cards-NM/radon.json. what_it_is, health, most_at_risk, limits and honest_limits are that card's, word for word; steps 2, 3, 5 and 6 are its state-neutral steps, checked by its author on 2026-12-25 and not reopened here. MISSISSIPPI SOURCES, read 2026-12-25 through a tool that summarizes a stored copy: https://msdh.ms.gov/safe-food-water-and-housing/healthy-homes/indoor-radon (undated): 'No, the State does not compete with private industry; we provide information and advice only'; kits about $10 to $45; 'less than three percent of the homes have radon levels in excess of' 4 pCi/L, no count or year given; a sub-slab system generally costs 'less than $2,000' unless foundation problems are found (may be an old price); points to the National Radon Proficiency Program (nrpp.info). https://msdh.ms.gov/radon : 163 of 950 schools (about 17%) tested, about 2.3% at or above 4 pCi/L at first, none in later tests; line 1-800-626-7739. FREE KITS: MSDH release of January 21, 2021 (https://www.msdh.ms.gov/page/23,22891,341,800.html) gave free kits at 15 libraries, January 25 to 29, 2021, while supplies last; local news shows similar releases in other years. Nothing was found for January 2026 or 2027, and the current page says no state kits, so the card only says to ask. HUMAN CHECK: call 1-800-626-7739 in early January. ZONES: EPA's Mississippi map (https://www.epa.gov/sites/production/files/2014-08/documents/mississippi.pdf) shows zones only by color, which the tool can't read, so no county zone is given; the same page says the map 'should not be used to determine if individual homes need to be tested.' The National Radon Helpline contact is the New Mexico card's. No radon contact was looked for with the Mississippi Band of Choctaw Indians. || SECOND READER, 2026-12-26: State page reread: $10 to $45, 'less than three percent', 'generally less than $2,000', no free kits, no Spanish radon line (only a language switch on the site). Free kits: the 2022 giveaway is https://picayuneitem.com/2022/01/free-radon-test-kits-available-while-supplies-last-2 (January 25, 2022: Starkville, Grenada, Jackson, Madison County, Biloxi libraries). A Magee News copy that looks recent is the January 2021 story. 1-800-767-7236 sells kits by phone: https://www.epa.gov/radon/radon-hotlines-and-information-resources . HUMAN CHECK: call 1-800-626-7739 in early January, and ask if anyone answers in Spanish."
+}

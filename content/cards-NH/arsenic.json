@@ -1,0 +1,46 @@
+{
+ "where_it_comes_from": "In New Hampshire it comes mostly from natural rock, and it gets into wells drilled into that rock. The state says an estimated 30% of those wells have more than 5 ppb, its limit for public water. In the old federal and state tests we use, about 117 of 757 wells were over 10 ppb. We counted that ourselves on December 30, 2026. The wells weren't picked at random, and many tests are old. In EPA's file, 14 community water systems here have had an arsenic violation since December 2021 (Ground Truth counted them in EPA's file on December 30, 2026).",
+ "most_at_risk": "People who drink untreated water from a private well for many years where arsenic is high. One well can be high and the one next door fine. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+ "what_you_can_do": [
+  {
+   "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+   "cost": "free",
+   "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+  },
+  {
+   "step": "Well over 5 ppb (0.005 mg/L)? The state says a treatment unit at one tap can work. Use that tap for all the water you drink, cook with and make ice from. At 100 ppb or more, it says to think about treating the whole house. Until it is treated, we'd use bottled water, above all for a baby or someone pregnant.",
+   "cost": "cost of bottled water",
+   "source": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "step": "Test your well for arsenic. You can't see, taste or smell it. Ask an accredited lab for what the state calls the Standard Analysis. It covers arsenic, bacteria, lead, uranium and more. In a 2026 sheet, the state's own lab charges $17 for arsenic alone. Questions? Call the state on a weekday: 603-271-3503.",
+   "cost": "$17 for arsenic alone at the state lab, 2026",
+   "source": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "step": "Do you rent a home with a well? Ask your landlord, in writing, for past water tests. If there is no test, get your own, and give the landlord the result in writing. Keep a copy.",
+   "cost": "free to ask",
+   "source": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  {
+   "step": "To treat the water at one tap, look for a reverse osmosis system certified to NSF/ANSI 58 for arsenic. One form of arsenic is harder to remove and needs an extra step, so ask a water treatment specialist which form you have. Test the treated water, then use it for everything you drink.",
+   "cost": "varies",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State environment department (603-271-3503, Monday to Friday, 8 a.m. to 4 p.m.)",
+   "why": "It checks public drinking water and answers questions about home wells. For your own system, call it first.",
+   "url": "https://www.des.nh.gov/water/drinking-water"
+  },
+  {
+   "name": "NSF, an independent group that tests filters",
+   "why": "Look up filters certified for arsenic.",
+   "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "honest_limits": "Arsenic can be high in one well and low in the well next door. Only a test of your own well tells you. We have no list of results for each town. New Hampshire's limit for public water is 5 ppb and the federal limit is 10. The violations we count come from EPA's file, and nearly all are over 10, so a system between 5 and 10 may be missing. EPA marks an ended violation as resolved. That doesn't show if the water got better.",
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "New Hampshire card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked VT card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. The state's pages were read December 30, 2026 from copies Jonathan saved; no script may ask nh.gov or nh.us. Old well tests counted in site-data/NH wells-grid.json (squares with 3 or more tested wells; counts are close, not exact). State arsenic sheet DWGB-3-2, 2026."
+}

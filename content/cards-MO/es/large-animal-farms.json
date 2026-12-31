@@ -1,0 +1,99 @@
+{
+  "id": "large-animal-farms",
+  "name": "Granjas grandes de cerdos, ganado y aves",
+  "category": "industry",
+  "what_it_is": "Algunas granjas crían miles de animales en un solo lugar, como pollos, cerdos o vacas. El estiércol y las camas usadas se guardan en estanques o montones y luego se esparcen en los campos. Tienen gérmenes y nitrógeno, y sueltan gases como amoníaco y sulfuro de hidrógeno, que huele a huevo podrido. Las granjas también producen comida y dan trabajo. Esta tarjeta es sobre vivir cerca de una.",
+  "where_it_comes_from": "El estado da permisos a las granjas que encierran muchas reses, cerdos o aves. Su lista tiene 527 permisos, y nosotros los relacionamos con 204 zonas de códigos postales. La leímos el 30 de diciembre de 2026. Las granjas más pequeñas no están ahí.",
+  "health": [
+    {
+      "statement": "Vivir muy cerca de una granja grande de cerdos probablemente va junto con más dolores de cabeza, nariz que escurre, dolor de garganta, tos, diarrea y ardor de ojos.",
+      "certainty": "moderate",
+      "who_studied": "Entrevistas en 155 casas de Carolina del Norte, unas cerca de una granja de unos 6,000 cerdos, otras cerca de granjas de ganado y otras sin granjas grandes cerca. La gente dijo cómo se sentía; no se examinó a nadie.",
+      "sources": [
+        "PMID:10706529"
+      ]
+    },
+    {
+      "statement": "El olor y el gas de las granjas de cerdos pueden subir un poco la presión por poco tiempo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de 101 adultos que vivían cerca de granjas de cerdos en el este de Carolina del Norte. Se sentaron afuera dos veces al día por unas dos semanas, calificaron el olor y se midieron la presión.",
+      "sources": [
+        "PMID:23111006"
+      ]
+    },
+    {
+      "statement": "Después de un huracán, las zonas con muchas granjas de cerdos pueden tener más enfermedades del estómago. Los estudios no coinciden del todo.",
+      "certainty": "low",
+      "who_studied": "Un estudio de visitas a emergencias en Carolina del Norte. Después del huracán Florence, en 2018, las visitas subieron cerca de 15 por ciento en códigos postales con mucha lluvia y más de 10 granjas de cerdos. Después del huracán Matthew, en 2016, casi no cambiaron.",
+      "sources": [
+        "PMID:39759183"
+      ]
+    },
+    {
+      "statement": "Cantidades muy pequeñas de desechos de cerdo sí llegan a algunas casas cercanas. No sabemos qué significa eso para la salud.",
+      "certainty": "unknown",
+      "who_studied": "Investigadores limpiaron superficies dentro y alrededor de casas de Carolina del Norte y buscaron una señal de gérmenes de cerdo. La encontraron en 44 de cada 100 casas cerca de granjas grandes de cerdos, y en 1 de cada 100 casas de ciudad. Apareció más afuera que adentro.",
+      "sources": [
+        "PMID:40435729"
+      ]
+    }
+  ],
+  "most_at_risk": "Las personas con asma u otro problema de los pulmones, los niños y las personas mayores cerca de una granja o de un campo donde se rocía. Las familias con un pozo poco profundo cerca. Los trabajadores de la granja, que son los que más respiran esto.",
+  "limits": [
+    {
+      "label": "Olor o gas en la casa de un vecino",
+      "value": "no encontramos ninguno",
+      "unit": "",
+      "note": "No encontramos un número de cuánto olor o gas se permite en una casa cerca de una granja.",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Estiércol en un arroyo, un estanque que se desborda, o riego bajo la lluvia? No entre al agua. Anote el lugar y la hora y tome una foto desde la calle o su propio terreno. Luego llame a la línea estatal de derrames, de día o de noche: 573-634-2436.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "step": "¿Tiene pozo? Analice los gérmenes y el nitrato cada año, y los dos después de una inundación. Para un bebé, use agua embotellada hasta tener un resultado de nitrato. No hierva agua con nitrato. Eso lo concentra. ¿Preguntas? Llame a la línea de salud del estado: 866-628-9891.",
+      "cost": "varía; pregunte antes el precio",
+      "source": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    },
+    {
+      "step": "En un día de olor fuerte, cierre las ventanas, prenda el aire acondicionado si tiene, y lleve adentro los juegos de los niños y el ejercicio fuerte. Si tiene asma, tenga su medicina a la mano. ¿Le falta el aire y no se le pasa? Llame al 911.",
+      "cost": "gratis",
+      "source": "PMID:10706529"
+    },
+    {
+      "step": "Lleve un diario de los días malos: fecha, hora, viento, a qué olía y cómo se sintió. Llévelo a su médico. También ayuda cuando llame al estado.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    },
+    {
+      "step": "¿Quiere saber las reglas para una granja cercana? La página del estado sobre granjas grandes explica quién necesita permiso. Para preguntar por el permiso de una granja, llame al Water Protection Program del estado: 573-751-1300.",
+      "cost": "gratis",
+      "source": "https://dnr.mo.gov/water/business-industry-other-entities/agriculture-landowners/concentrated-animal-feeding-operation-cafo"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento ambiental del estado (573-751-3443)",
+      "why": "Reporte un problema que no es una emergencia. Pida la oficina de su condado.",
+      "url": "https://dnr.mo.gov/"
+    },
+    {
+      "name": "Línea estatal de derrames, día y noche (573-634-2436)",
+      "why": "Si alguien está en peligro, llame primero al 911.",
+      "url": "https://dnr.mo.gov/waste-recycling/investigations-cleanups/environmental-emergency-response"
+    },
+    {
+      "name": "Departamento de salud del estado, Environmental Epidemiology (866-628-9891)",
+      "why": "Preguntas sobre un pozo de casa, químicos o su salud.",
+      "url": "https://health.mo.gov/prevention/environmental-factors/private-drinking-water"
+    }
+  ],
+  "honest_limits": "Este informe cuenta las granjas con permiso estatal en la zona de su código postal. No muestra las más pequeñas, ni dice qué tan cerca está una de su casa. Una granja con permiso no ha roto una regla solo por tenerlo. Muchos estudios preguntaron a la gente cómo se siente, o compararon lugares, así que pueden mostrar una relación pero no probar una causa. Los estudios de aquí son de granjas de cerdos de Carolina del Norte, no de Missouri. No encontramos una agencia que mida todo el tiempo el aire de las casas cerca de estas granjas.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Missouri card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked TN card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. State pages were read December 30, 2026."
+}

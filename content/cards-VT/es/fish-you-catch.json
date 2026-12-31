@@ -1,0 +1,99 @@
+{
+  "id": "fish-you-catch",
+  "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+  "category": "water",
+  "what_it_is": "Algunos peces de las aguas de Vermont tienen químicos que no se ven, no huelen ni saben a nada. Los principales son el mercurio, un metal que se junta en la carne, y los PCB, químicos viejos de fábricas que se juntan en la grasa.",
+  "where_it_comes_from": "El mercurio cae del aire con la lluvia y el polvo, y seres muy pequeños del agua lo cambian al tipo que se junta en los peces. Por eso la guía de Vermont cubre todos los lagos y ríos. Los PCB vinieron de fábricas viejas. El estado dice que por eso nadie debe comer pescado del río Hoosic.",
+  "health": [
+    {
+      "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+      "certainty": "moderate",
+      "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    },
+    {
+      "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+      "certainty": "moderate",
+      "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "El PFOS, uno de los PFAS, puede dañar a un bebé en crecimiento y al corazón. No sabemos cuánto de ese riesgo viene de los peces de Vermont, porque el pescado también tiene grasas que son buenas para usted.",
+      "certainty": "low",
+      "who_studied": "El departamento de salud de Nueva York, que usó la revisión de la EPA de 2024 para su propio consejo sobre el pescado en 2026. La página de Vermont dice que no tiene consejo por PFAS para el pescado.",
+      "sources": [
+        "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+      ]
+    }
+  ],
+  "most_at_risk": "Los bebés antes de nacer, los niños pequeños, y las personas embarazadas o que podrían estarlo. También quienes pescan para alimentar a su familia, porque comen el mismo pescado más seguido.",
+  "limits": [
+    {
+      "label": "Walleye, trucha de lago, chain pickerel y smallmouth bass grande de Vermont: quien está embarazada, planea estarlo o da pecho, y niños menores de 6",
+      "value": "ninguno",
+      "unit": "",
+      "note": "Consejo del estado por el mercurio: no coman nada. Otros peces tienen límites de una o cuatro comidas al mes. Es un consejo, no una ley.",
+      "source": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf"
+    },
+    {
+      "label": "Los mismos peces: los demás",
+      "value": "4",
+      "unit": "comidas al mes, como máximo",
+      "note": "Consejo del estado por el mercurio. Una comida es de 8 onzas. Otros peces son seis u ocho comidas al mes. Algunos lugares tienen límites más bajos.",
+      "source": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Antes de comer lo que pescó, abra la página del estado sobre el pescado. Nadie debe comer pescado del río Hoosic. El lago Champlain, las represas del río Deerfield, y las represas Moore y Comerford también tienen límites más bajos. ¿Preguntas? Llame al estado: 802-863-7220.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish"
+    },
+    {
+      "step": "¿Está embarazada, planea estarlo o da pecho, o le da de comer a un niño menor de 6 años? El estado dice que nada de walleye, trucha de lago (lake trout), chain pickerel, ni smallmouth bass de 16 pulgadas o más. Las truchas brook, brown y rainbow tienen menos mercurio: hasta cuatro comidas al mes.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf"
+    },
+    {
+      "step": "Cuente sus comidas. Cuando llegue al límite del mes de un pescado, el estado dice que no coma otro pescado ese mes. Los peces más chicos del mismo tipo casi siempre tienen menos mercurio.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf"
+    },
+    {
+      "step": "¿Pescó un pez con llagas o bultos? El estado dice que no coma peces que se ven enfermos. Lávese las manos después de tocarlo.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish"
+    },
+    {
+      "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne.",
+      "cost": "gratis",
+      "source": "https://www.epa.gov/choose-fish-and-shellfish-wisely"
+    },
+    {
+      "step": "¿Está embarazada, amamanta o da de comer a un niño pequeño? El pescado es buena comida, así que no lo deje. Elija peces más pequeños, varíe los tipos y las aguas, y cuente también el pescado de la tienda. Pregunte a su médico cuánto le conviene.",
+      "cost": "gratis",
+      "source": "https://www.healthvermont.gov/sites/default/files/document/env-rw-eat-fish-choose-wisely-text.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Departamento de Salud del estado (802-863-7220, o 800-439-8550 en Vermont)",
+      "why": "Pregunte por pozos de casas, PFAS, pescado, algas y qué significa un resultado.",
+      "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish"
+    },
+    {
+      "name": "Su médico o clínica",
+      "why": "Está embarazada, amamanta o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+      "url": "https://www.healthvermont.gov/environment/environmental-chemicals-pollutants/mercury-fish"
+    }
+  ],
+  "honest_limits": "Leímos la página del estado sobre el pescado el 30 de diciembre de 2026 (se actualizó el 16 de noviembre de 2026), y nosotros la relacionamos con los códigos postales, así que puede faltar un lugar. La página no dice si el consejo del Hoosic incluye el North Branch en Stamford, así que pregunte. Si este informe no dice nada de su lago o río, eso no quiere decir que sus peces sean seguros ni que se hayan analizado. Esta tarjeta es sobre el pescado que usted pesca, no el de la tienda.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Vermont card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked ME card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. State fish page read whole on December 30, 2026 (updated November 16, 2026), and the December 2024 guide."
+}

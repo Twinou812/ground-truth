@@ -1,0 +1,85 @@
+{
+  "where_it_comes_from": "Our map file shows seven data centers in Kansas, and most of them have no name in it. The file comes from OpenStreetMap, which volunteers build, so it can miss some or show one that isn't running. We found no state count to check it against.",
+  "health": [
+    {
+      "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+      "certainty": "unknown",
+      "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no study of neighbors of Kansas data centers.",
+      "sources": [
+        "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+      ]
+    },
+    {
+      "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+      "certainty": "unknown",
+      "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. We found no health studies of data center noise.",
+      "sources": [
+        "PMID:29470452"
+      ]
+    },
+    {
+      "statement": "We don't know how much water data centers use in Kansas, or the effect on any one town's supply, because we found no statewide number.",
+      "certainty": "unknown",
+      "who_studied": "We found no study of Kansas. Ask the developer and the town's water office for the planned amount.",
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ]
+    },
+    {
+      "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+      "certainty": "contested",
+      "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. We found no study of data centers and household bills in Kansas.",
+      "sources": [
+        "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/"
+      ]
+    }
+  ],
+  "limits": [],
+  "what_you_can_do": [
+    {
+      "step": "Go to your city, village or county board meetings, and the planning and zoning ones. Ask the clerk what is planned, when people can speak, and how to get told ahead of time.",
+      "cost": "free",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Ask the developer and your town, in writing: How much water, and from where? How loud at the nearest home? How often will the generators be tested? Who pays for new power lines?",
+      "cost": "free",
+      "source": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers"
+    },
+    {
+      "step": "Ask for the papers. Ask your town or county for the plans, in writing. Air and water permits come from the state's health and environment department, so ask it how to see the file.",
+      "cost": "free to ask; copies may cost",
+      "source": "https://www.kdhe.ks.gov/"
+    },
+    {
+      "step": "Worried about your well? Test it and write down the water level before building starts. Your county's extension office can help you with a test and with what the result means.",
+      "cost": "varies",
+      "source": "https://bookstore.ksre.ksu.edu/pubs/testing-private-water-systems_MF3655.pdf"
+    },
+    {
+      "step": "Power costs worry you? The Kansas Corporation Commission sets rates for the private power companies. Ask it what big users like data centers must pay: 800-662-0027. City power or a co-op? Go to its board meetings and ask who pays for new lines.",
+      "cost": "free",
+      "source": "https://www.kcc.ks.gov/public-affairs-and-consumer-protection/public-affairs-and-consumer-protection-faqs"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your city, village or county office",
+      "why": "Ask what is planned and when people can speak.",
+      "url": "https://www.usa.gov/local-governments"
+    },
+    {
+      "name": "Kansas Corporation Commission (800-662-0027)",
+      "why": "It oversees private power and gas companies, and oil and gas wells.",
+      "url": "https://www.kcc.ks.gov/public-affairs-and-consumer-protection/public-affairs-and-consumer-protection-faqs"
+    },
+    {
+      "name": "EPA's office for Kansas (1-800-223-0425)",
+      "why": "Ask who should hear about smoke, dust, a bad smell or old pollution near you.",
+      "url": "https://www.epa.gov/aboutepa/forms/contact-epa-region-7"
+    }
+  ],
+  "honest_limits": "One thing you should know first: this card was written by Claude, an AI made by the company Anthropic. Companies like Anthropic use data centers. We didn't look into which Kansas data centers Anthropic may use. Ground Truth takes no side for or against data centers. Much about them is not public or keeps changing. So this card often has to say 'unknown.' That is not a sign of harm or of safety.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Kansas card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked MO card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. 7 mapped data centers: OpenStreetMap. The state's site refused our reader; its permit office was not confirmed."
+}

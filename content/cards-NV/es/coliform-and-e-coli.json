@@ -1,0 +1,132 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundaciones o agua de la superficie que se filtra por una tapa agrietada, un revestimiento (casing) dañado o un mal sello. Las inundaciones y las reparaciones del pozo son momentos comunes para esto. El agua de la ciudad se trata, pero un sistema de agua puede publicar un aviso cuando algo sale mal. En la lista del estado del tercer trimestre de 2026, dos sistemas pequeños no cumplían la regla de gérmenes, uno de ellos una escuela con E. coli. Otros 24 sistemas tenían un problema en un pozo o tanque que no se reparó a tiempo. Eso no es una mala prueba del agua, pero el estado dice que podría afectar la salud si no se arregla.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en Nevada.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "La guía de pozos de la Universidad de Nevada dice que cualquier coliforme significa que el agua no está limpia para tomar. Desinfecte el pozo y vuelva a analizar antes de tomar el agua.",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre el agua? Lea bien de qué tipo es, porque el paso equivocado le puede hacer daño. Llame a su compañía de agua (el número está en su factura) o mire su sitio web. No encontramos una lista pública de avisos de agua en Nevada, y esta app no puede mostrar avisos al momento. La oficina del estado contesta entre semana, de 8 a 5: 775-687-9521.",
+      "cost": "gratis",
+      "source": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "step": "¿'Hervir el agua' (boil water)? Déjela hervir a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura, como en Mount Charleston. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y lavar alimentos, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. Puede ducharse, pero no trague el agua. A los niños pequeños, báñelos con esponja.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato y el arsénico, y no quita el plomo ni las toxinas de algas.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "Si tiene pozo, analice los coliformes cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. Pida la botella limpia al laboratorio, no la enjuague, mantenga fría la muestra y llévela de inmediato. En el sur de Nevada, pregunte por una prueba gratis: 702-759-1000.",
+      "cost": "varía, pregunte al laboratorio",
+      "source": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/water_testing_for_well_owners.pdf"
+    },
+    {
+      "step": "¿Su pozo salió positivo? Use agua embotellada hasta desinfectar el pozo y tener una prueba limpia. Si no tiene, hierva el agua por 1 minuto (3 a más de 6,500 pies). No le dé a un bebé agua de pozo hervida a menos que una prueba muestre que el nitrato y el arsénico están bajos. El arsénico es común en los pozos de Nevada, y hervir lo hace más fuerte.",
+      "cost": "varía",
+      "source": "https://www.waterboards.ca.gov/gama/docs/coc_bacteria_indicators.pdf"
+    },
+    {
+      "step": "Busque por dónde entran los gérmenes, como una tapa de pozo en mal estado o un sistema séptico cercano. Después pida a un contratista de pozos que lo desinfecte (cloración de choque), y vuelva a analizar el agua antes de tomarla. Si su pozo tiene arsénico, el cloro puede subirlo por un tiempo, así que analícelo también. Si los gérmenes siguen volviendo, agregue un sistema de cloro o de luz ultravioleta (UV).",
+      "cost": "varía",
+      "source": "https://extension.oregonstate.edu/catalog/pub/em-8752-keeping-your-well-water-well"
+    },
+    {
+      "step": "Después de una inundación, no se acerque a la bomba del pozo ni la prenda. Le puede dar una descarga eléctrica, aun con botas y guantes de goma. Pida primero que la revise un electricista o un contratista de pozos. Use agua embotellada, y tampoco se lave con el agua del pozo, hasta que una prueba salga limpia. Ni hervir ni el cloro quitan los químicos agrícolas.",
+      "cost": "varía",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Nevada Division of Environmental Protection (NDEP, división de protección ambiental de Nevada), Bureau of Safe Drinking Water (oficina estatal de agua potable; 775-687-9521)",
+      "why": "Oficina del estado para los sistemas públicos de agua, entre semana de 8 a 5. Pregunte por un aviso o cómo entender una prueba de pozo.",
+      "url": "https://ndep.nv.gov/water/drinking-water"
+    },
+    {
+      "name": "Southern Nevada Health District (distrito de salud del sur de Nevada), pruebas de agua de pozo (702-759-1000)",
+      "why": "Pregunte por una prueba gratis para pozos de casa en el sur de Nevada.",
+      "url": "https://www.southernnevadahealthdistrict.org/permits-and-regulations/well-water-testing/"
+    },
+    {
+      "name": "Hoja del estado: cómo limpiar un pozo con cloro",
+      "why": "En inglés. Los CDC dicen que este trabajo lo debe hacer un contratista de pozos o de bombas, porque puede ser peligroso. A la hoja le faltan dos advertencias: corte la electricidad antes de abrir el pozo, y no tome el agua ni se bañe con ella hasta terminar. Use cloro simple, sin aroma, y nunca con amoníaco. No deje que el agua del enjuague llegue a su tanque séptico. Analice los gérmenes de 7 a 10 días después.",
+      "url": "https://ndep.nv.gov/uploads/water-drinking-consumers-wells-docs/disinfect_domestic_well.pdf"
+    },
+    {
+      "name": "Northern Nevada Public Health (salud pública del norte de Nevada), salud ambiental (775-328-2434)",
+      "why": "Permisos para perforar, profundizar o sellar un pozo en el condado de Washoe. No supervisa la calidad del agua de los pozos de casa.",
+      "url": "https://www.nnph.org/programs-and-services/environmental-health/land-development/well-program.php"
+    },
+    {
+      "name": "Laboratorios certificados por Nevada para agua potable",
+      "why": "Pida una prueba de coliformes y E. coli, el precio y el horario de entrega. La lista es una imagen, así que llame al estado si no la puede leer.",
+      "url": "https://ndep.nv.gov/water/lab-certification/drinking-water-testing"
+    },
+    {
+      "name": "Contactos de agua potable tribal de la Región 9 de la EPA",
+      "why": "La EPA, no el estado, supervisa el agua pública en tierras tribales. Las listas del estado no la incluyen, así que llame primero a la oficina de agua de su tribu.",
+      "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una prueba limpia no quiere decir que el pozo siga limpio. Una prueba común de E. coli no le dice si están los tipos peligrosos de E. coli. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo hace. No encontramos una lista pública de avisos vigentes de hervir o de no tomar el agua, ni del estado ni de tierras tribales. Si esta app no muestra un aviso, eso no quiere decir que no haya ninguno. No encontramos un conteo de pozos de casa de Nevada con gérmenes. Cuando el registro de la EPA dice que una infracción está 'returned' (regresó a cumplir), el papeleo está cerrado. No muestra que el agua mejoró.",
+  "last_checked": "2026-12-26",
+  "reviewer_notes": "Versión en español de cards-NV/coliform-and-e-coli.json. Vea las reviewer_notes de ese archivo (en inglés) para cada fuente y lo que no se pudo verificar. AI translation, not yet read by a native speaker."
+}

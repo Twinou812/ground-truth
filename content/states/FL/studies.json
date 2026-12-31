@@ -1,0 +1,176 @@
+{
+ "rows": [
+  {
+   "id": "hernando-well-arsenic",
+   "state": "FL",
+   "who": "Florida Department of Health",
+   "who_kind": "state",
+   "places": [
+    {
+     "name": "Hernando County",
+     "lat": 28.55,
+     "lon": -82.45,
+     "radius_miles": 15
+    }
+   ],
+   "en": {
+    "title": "Arsenic in home wells in Hernando County",
+    "when": "tests in 2013, published in 2015",
+    "found": "Nearly 400 of 1,200 home wells tested in the county had high arsenic. The team tested the urine of people with too much arsenic in their well who drank bottled water or used a filter at the sink. Their arsenic was about the same as that of people whose wells were under the limit.",
+    "cant_tell": "The wells were picked because trouble was expected, so it isn't 1 in 3 of all wells. It looked at wells between 10 and 50 parts per billion. It can't tell you about your well. Only a test can.",
+    "who": "Florida Department of Health",
+    "distance_note": "The study covers the county. Our point is its middle, by our guess."
+   },
+   "es": {
+    "title": "Arsénico en pozos de casas del condado de Hernando",
+    "when": "pruebas de 2013, publicado en 2015",
+    "found": "Casi 400 de 1,200 pozos de casas analizados en el condado tenían mucho arsénico. El equipo analizó la orina de personas con demasiado arsénico en su pozo que tomaban agua embotellada o usaban un filtro en la cocina. Su arsénico era más o menos igual al de personas con pozos por debajo del límite.",
+    "cant_tell": "Los pozos se escogieron donde se esperaba un problema, así que no es 1 de cada 3 de todos los pozos. Miró pozos de entre 10 y 50 partes por mil millones. No puede decirle nada de su pozo. Solo una prueba puede.",
+    "who": "el Departamento de Salud de Florida",
+    "distance_note": "El estudio cubre el condado. Nuestro punto es su mitad, según nuestro cálculo."
+   },
+   "url": "https://doi.org/10.1097/PHH.0000000000000167",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "south-florida-tap-pfas",
+   "state": "FL",
+   "who": "Florida International University",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Miami",
+     "lat": 25.79,
+     "lon": -80.26,
+     "radius_miles": 15
+    },
+    {
+     "name": "Fort Lauderdale",
+     "lat": 26.122,
+     "lon": -80.137,
+     "radius_miles": 12
+    },
+    {
+     "name": "West Palm Beach",
+     "lat": 26.715,
+     "lon": -80.053,
+     "radius_miles": 12
+    }
+   ],
+   "en": {
+    "title": "PFAS in tap water in South Florida",
+    "when": "October 2020 to February 2021, published in 2022",
+    "found": "The team tested 21 samples of tap water from Miami-Dade, Broward and Palm Beach counties. All the PFAS added together averaged about 86 parts per trillion. The highest, 242, was in Grapeland Heights, near Miami's airport. Tap water had more than Biscayne Bay and its canals.",
+    "cant_tell": "It was 21 samples, about 6 years ago. The total adds many PFAS together, so you can't compare it with the federal limit of 4 for just one. It didn't test people.",
+    "who": "Florida International University",
+    "distance_note": "The study covers three counties. Our points are Miami, Fort Lauderdale and West Palm Beach."
+   },
+   "es": {
+    "title": "PFAS en el agua de la llave del sur de Florida",
+    "when": "octubre de 2020 a febrero de 2021, publicado en 2022",
+    "found": "El equipo analizó 21 muestras de agua de la llave de los condados de Miami-Dade, Broward y Palm Beach. Todos los PFAS sumados tenían un promedio de unas 86 partes por billón. Lo más alto, 242, fue en Grapeland Heights, cerca del aeropuerto de Miami. El agua de la llave tenía más que la bahía Biscayne y sus canales.",
+    "cant_tell": "Fueron 21 muestras, hace unos 6 años. El total suma muchos PFAS, así que no se puede comparar con el límite federal de 4 para uno solo. No analizó a personas.",
+    "who": "la Universidad Internacional de Florida (FIU)",
+    "distance_note": "El estudio cubre tres condados. Nuestros puntos son Miami, Fort Lauderdale y West Palm Beach."
+   },
+   "url": "https://doi.org/10.1016/j.scitotenv.2021.150393",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "sarasota-red-tide",
+   "state": "FL",
+   "who": "Mote Marine Laboratory and partners",
+   "who_kind": "nonprofit",
+   "places": [
+    {
+     "name": "Sarasota",
+     "lat": 27.336,
+     "lon": -82.531,
+     "radius_miles": 20
+    }
+   ],
+   "en": {
+    "title": "Red tide and stomach illness in Sarasota",
+    "when": "2001 and 2002, published in 2010",
+    "found": "Red tide is a bloom of algae in the sea that makes a poison. The team counted emergency room visits for stomach illness at a Sarasota hospital. In three months with a red tide on shore, there were 40% more than in the same months a year later without one.",
+    "cant_tell": "It compared only two years at one hospital, so other things may have changed. It can't say what made any one person sick.",
+    "who": "Mote Marine Laboratory and partners",
+    "distance_note": "Our point is Sarasota, where the hospital is."
+   },
+   "es": {
+    "title": "Marea roja y males del estómago en Sarasota",
+    "when": "2001 y 2002, publicado en 2010",
+    "found": "La marea roja es un crecimiento de algas en el mar que produce un veneno. El equipo contó las visitas a emergencias por males del estómago en un hospital de Sarasota. En tres meses con marea roja en la costa hubo 40% más que en los mismos meses del año siguiente, sin ella.",
+    "cant_tell": "Comparó solo dos años en un hospital, así que otras cosas pudieron cambiar. No puede decir qué enfermó a una persona.",
+    "who": "el Laboratorio Marino Mote y otros",
+    "distance_note": "Nuestro punto es Sarasota, donde está el hospital."
+   },
+   "url": "https://doi.org/10.1016/j.hal.2009.08.005",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "martin-county-mercury",
+   "state": "FL",
+   "who": "Florida Department of Health",
+   "who_kind": "state",
+   "places": [
+    {
+     "name": "Stuart, Martin County",
+     "lat": 27.197,
+     "lon": -80.253,
+     "radius_miles": 15
+    }
+   ],
+   "en": {
+    "title": "Mercury from fish in women in Martin County",
+    "when": "published in 2014",
+    "found": "The team tested hair from 408 women aged 18 to 49. About 1 in 4 had 1 part per million of mercury or more, a bigger share than in the whole country. Women who ate more fish, or fish higher in mercury from a store or caught nearby, were more likely to have more.",
+    "cant_tell": "It didn't look at whether anyone got sick. The samples are over 10 years old. It covers one county.",
+    "who": "Florida Department of Health",
+    "distance_note": "The study covers Martin County. Our point is Stuart."
+   },
+   "es": {
+    "title": "Mercurio del pescado en mujeres del condado de Martin",
+    "when": "publicado en 2014",
+    "found": "El equipo analizó el pelo de 408 mujeres de 18 a 49 años. Cerca de 1 de cada 4 tenía 1 parte por millón de mercurio o más, una parte mayor que en todo el país. Las que comían más pescado, o pescado con más mercurio, de la tienda o de la zona, tenían más probabilidad de tener más.",
+    "cant_tell": "No miró si alguien se enfermó. Las muestras tienen más de 10 años. Cubre un solo condado.",
+    "who": "el Departamento de Salud de Florida",
+    "distance_note": "El estudio cubre el condado de Martin. Nuestro punto es Stuart."
+   },
+   "url": "https://doi.org/10.1007/s10995-014-1475-2",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "glades-cane-smoke",
+   "state": "FL",
+   "who": "Colorado State University and partners",
+   "who_kind": "university",
+   "places": [
+    {
+     "name": "Belle Glade",
+     "lat": 26.685,
+     "lon": -80.668,
+     "radius_miles": 20
+    }
+   ],
+   "en": {
+    "title": "Smoke from farm fires near Lake Okeechobee",
+    "when": "October 2022 to May 2023, published in 2026",
+    "found": "Sugarcane fields are burned before harvest in this area. The team put 29 extra air sensors around it. On days with smoke, fine dust and smoke in the air (PM2.5) was about 2 to 7 micrograms higher than on other days. For short times it jumped by over 40. Places inland had more smoky days than the coast.",
+    "cant_tell": "It measured air, not people's health. It covers one burning season. The sensors cost less than official ones and are less exact.",
+    "who": "Colorado State University and partners",
+    "distance_note": "The study covers a wide area. Our point is Belle Glade."
+   },
+   "es": {
+    "title": "Humo de quemas agrícolas cerca del lago Okeechobee",
+    "when": "octubre de 2022 a mayo de 2023, publicado en 2026",
+    "found": "En esta zona se queman los campos de caña antes de la cosecha. El equipo puso 29 sensores de aire más. En los días con humo, el polvo fino y el humo en el aire (PM2.5) era de unos 2 a 7 microgramos más que en otros días. Por ratos cortos subió más de 40. Los lugares del interior tuvieron más días con humo que la costa.",
+    "cant_tell": "Midió el aire, no la salud de la gente. Cubre una temporada de quemas. Los sensores cuestan menos que los oficiales y son menos exactos.",
+    "who": "la Universidad Estatal de Colorado y otros",
+    "distance_note": "El estudio cubre una zona amplia. Nuestro punto es Belle Glade."
+   },
+   "url": "https://doi.org/10.1029/2025GH001365",
+   "checked": "2026-12-30"
+  }
+ ]
+}

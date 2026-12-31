@@ -1,0 +1,112 @@
+{
+  "id": "radon",
+  "name": "Radon (a gas inside homes)",
+  "category": "home",
+  "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+  "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. The state says 15 Alabama counties have the highest potential for radon: Calhoun, Clay, Cleburne, Colbert, Coosa, Franklin, Jackson, Jefferson, Lauderdale, Lawrence, Limestone, Madison, Morgan, Shelby and Talladega. But any home in any county can have it. In older state records, up to 2005, about 25% to 35% of tests in Madison, Colbert and Lauderdale counties were over 4. That counts only homes where someone tested, so the share of all homes could be different.",
+  "health": [
+    {
+      "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+      "certainty": "strong",
+      "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "https://cdc.gov/radon/about/",
+        "PMID:15613366",
+        "PMID:15703527"
+      ]
+    },
+    {
+      "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+      "certainty": "strong",
+      "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+      "sources": [
+        "https://www.epa.gov/radon/health-risk-radon",
+        "PMID:15613366"
+      ]
+    },
+    {
+      "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+      "certainty": "unknown",
+      "who_studied": "CDC, which says there isn't enough data to say.",
+      "sources": [
+        "https://cdc.gov/radon/about/"
+      ]
+    }
+  ],
+  "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+  "limits": [
+    {
+      "label": "EPA level to fix a home",
+      "value": "4",
+      "unit": "pCi/L or more",
+      "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    },
+    {
+      "label": "Average inside U.S. homes",
+      "value": "1.3",
+      "unit": "pCi/L",
+      "note": "Outdoor air averages about 0.4.",
+      "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Ask the state for a radon test kit. In January 2026 it gave each home one free kit while they lasted, plus postage. Order on the state's radon page or call 800-582-1866. None left? Many public libraries lend a radon monitor for free (64 in November 2026). Hardware stores sell kits. Ask if the lab is included.",
+      "cost": "free while they last, plus return postage; store prices vary",
+      "source": "https://www.alabamapublichealth.gov/blog/2026/01/nr-12.html"
+    },
+    {
+      "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away.",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "Live in north Alabama, over limestone with caves? One summer test can miss it. The state found homes that were low in summer and far over 4 in winter. If a summer test is low, test again when the heat is on. This matters most around Huntsville, Florence and Muscle Shoals.",
+      "cost": "the price of a second kit",
+      "source": "https://www.alabamapublichealth.gov/radiation/assets/alkarst.pdf"
+    },
+    {
+      "step": "If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed. Between 2 and 4, think about fixing it. Renting? Give your landlord the result in writing and keep a copy.",
+      "cost": "varies",
+      "source": "https://cdc.gov/radon/testing/index.html"
+    },
+    {
+      "step": "To fix it, a contractor usually puts in a pipe and a fan that send the radon outside. Ask them to check that gas, oil or wood heaters still vent outside. Get more than one price. Test again after. Opening windows isn't enough: radon is usually back about 12 hours after they close. Sealing cracks alone hasn't been shown to work well.",
+      "cost": "about $500 to $2,500, says the state; about $1,200 for an average home",
+      "source": "https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf"
+    },
+    {
+      "step": "Choose the contractor with care. Alabama has no state license for people who test or fix radon. So ask to see a national certificate, from NRPP or NRSB. Ask the state radon program how to find certified people: 800-582-1866. Get references and more than one price.",
+      "cost": "free",
+      "source": "https://www.alabamapublichealth.gov/radon/fixing-problems.html"
+    },
+    {
+      "step": "Don't smoke inside. Radon and smoking together are much worse than either one alone. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669).",
+      "cost": "free",
+      "source": "https://cdc.gov/radon/about/"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Alabama radon program, Office of Radiation Control (800-582-1866 inside Alabama, or 334-290-6244)",
+      "why": "Test kits, what your result means, and how to find certified contractors.",
+      "url": "https://www.alabamapublichealth.gov/radon/contact.html"
+    },
+    {
+      "name": "State radon testing page",
+      "why": "The form to ask for a kit, the list of libraries with free monitors, and places that sell kits.",
+      "url": "https://www.alabamapublichealth.gov/radon/radon-testing.html"
+    },
+    {
+      "name": "National Radon Helpline (1-800-557-2366)",
+      "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999.",
+      "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+    }
+  ],
+  "honest_limits": "Your ZIP code can't tell you the level in your home, and neither can a neighbor's test. EPA has a radon map by county, but says not to use it to decide whether to test, because homes with high radon have been found in every zone. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you. We couldn't confirm that the state still has free kits today, so call first. The past offers came out each January. The north Alabama study was small and used volunteers' homes in 2004. We found no newer count of how many Alabama homes are over 4.",
+  "not_advice": true,
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Second reader: December 28, 2026, see CHECK-AL-CARDS-2.md. NOBODY HAS CALLED ANY NUMBER. Pages came through a web tool that summarizes, often from a stored copy, and quotes short pieces. Complete card. FROM THE CHECKED KENTUCKY CARD, word for word: what_it_is, all health statements, most_at_risk, limits, the first part of honest_limits, and steps 2, 4 (first part), 5 and 7. COUNTIES: https://www.alabamapublichealth.gov/radon/radon-in-alabama.html , updated February 4, 2026: 'In Alabama, 15 counties have been identified as having the highest potential for elevated radon levels.' FREE KITS: state release of January 12, 2026: 'one free radon test kit per Alabama household', 'while supplies last', only return shipping to pay. The testing page (November 10, 2026) still has the request form and doesn't say if kits are left or free. HUMAN CHECK: 800-582-1866. LIBRARIES (second reader): same page, 'provide free EcoSense continuous radon monitors to their patrons', 'Currently, 64 libraries across the state participate'; list at https://www.alabamapublichealth.gov/radon/libraries.html (not opened). 'Lend' is our word. The page's discount code (BamaRadon, 30 percent off one company) is not printed, so we don't promote a company. NORTH ALABAMA: state radon program report, 2005 (row adph-radon-seasons-karst-homes-2004): 13 of 29 homes with a low summer test turned out to need fixing; one home above 73 in February and below 4 in summer; 25 to 35 percent in the state's records then. 'About a third' is the team's careful guess for how many low summer tests are wrong. FIX: state page, November 12, 2025: average about $1,200, range about $500 to $2,500; the prices may be old. That page: https://www.alabamapublichealth.gov/radon/fixing-problems.html . The step itself, with the heater line, is from EPA's guide. LICENSE: 'there is no statutory authority to regulate indoor radon or the qualifications of those persons that perform radon measurement', Alabama radon facts sheet, 2023, https://sosradon.org/files/sosradon/AL%20Radon%20Facts_2023.pdf . HUMAN CHECK that this is still so. The state's page names the National Radon Safety Board (NRSB) and an older name for the other group; the testing page names NRPP and NRSB. PHONES: contact page of September 17, 2024 and the radon page of 2026; 1-800-252-1818 left out on purpose. Whether anyone must tell a home buyer about radon: no law looked for beyond the flood card's buyer beware note. The Spanish quit line and its source differ on purpose."
+}

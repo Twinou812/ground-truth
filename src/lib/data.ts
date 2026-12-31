@@ -4,7 +4,7 @@
 // host sees the visitor's internet address and which state, but not the place.
 // Nothing here is kept on the device: saved.ts does that, only when someone asks.
 import { addWords } from "./i18n";
-import { tooSmall } from "./states";
+import { NOT_SHOWN, tooSmall } from "./states";
 import type {
   DataCenter,
   Meta,
@@ -30,7 +30,9 @@ import type {
   LocalSiteGroup,
   LocalFact,
   OlderViolation,
+  FilesDiffer,
 } from "./types";
+import { asOpen } from "./violations";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature as topoFeature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
@@ -176,12 +178,12 @@ async function fetchState(state: string): Promise<StateBundle> {
     // Only digits and a leading + survive, so a phone can only ever dial.
     // Very small systems (500 people or fewer) often list an owner's own phone,
     // so theirs isn't shown: the report says so, and gives the state's drinking water office.
-    phone: tooSmall(num(w.population) ?? 0) ? null : typeof w.phone === "string" && /^\+?[0-9]{10,15}$/.test(w.phone.replace(/[^0-9+]/g, "")) ? w.phone.replace(/[^0-9+]/g, "") : null,
+    phone: tooSmall(num(w.population) ?? 0) ? null : typeof w.phone === "string" && /^\+?[0-9]{10,15}$/.test(w.phone.replace(/[^0-9+]/g, "")) && !NOT_SHOWN.has(w.phone.replace(/[^0-9]/g, "")) ? w.phone.replace(/[^0-9+]/g, "") : null,
     name: typeof w.name === "string" && w.name ? w.name : String(w.pwsid),
     // The contaminant's name is read as text everywhere (lowercased, matched), so make sure it is.
-    violations_5y: list<WaterSystem["violations_5y"][number]>(w.violations_5y)
+    violations_5y: asOpen(list<WaterSystem["violations_5y"][number]>(w.violations_5y)
       .filter((v) => v && typeof v.begin === "string")
-      .map((v) => (typeof v.contaminant === "string" ? v : { ...v, contaminant: String(v.contaminant ?? "—") })),
+      .map((v) => (typeof v.contaminant === "string" ? v : { ...v, contaminant: String(v.contaminant ?? "—") })), list<FilesDiffer>(w.differs)),
     ...(w.older ? { older: { open: tidyOlder(w.older.open), past: tidyOlder(w.older.past) } } : {}),
   }));
   const waterRows = tidyWater(water.rows);

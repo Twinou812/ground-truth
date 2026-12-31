@@ -1,0 +1,122 @@
+{
+  "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundación, o agua de la superficie que entra por una tapa rota o un mal sello. Las reglas del estado cubren cómo se construye un pozo nuevo. Después, nadie lo analiza si el dueño no lo pide. El agua de la ciudad está tratada, pero las roturas de tubos, las inundaciones y las tormentas pueden causar avisos de hervir.",
+  "health": [
+    {
+      "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+      "certainty": "strong",
+      "who_studied": "Las normas de agua potable de la EPA.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "En Carolina del Norte, los gérmenes en pozos privados probablemente causaron casi todas las visitas a emergencias por enfermedades del estómago ligadas al agua, aunque solo cerca de un tercio de la gente usaba pozos. El cálculo es de unas 29,400 visitas al año.",
+      "certainty": "moderate",
+      "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios, de 2007 a 2013. Es un cálculo hecho con un modelo, no una cuenta de pacientes.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+      "certainty": "moderate",
+      "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "Meta de salud de la EPA",
+      "value": "0",
+      "unit": "",
+      "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Lo que debe mostrar un análisis de pozo",
+      "value": "absent",
+      "unit": "",
+      "note": "Si una prueba encuentra bacterias coliformes, busque por dónde entran, desinfecte el pozo y repita la prueba.",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "label": "Pozos privados",
+      "value": "none",
+      "unit": "",
+      "note": "El estado no regula el agua de los pozos privados, y la EPA tampoco. Solo el dueño la analiza.",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "¿Oyó que hay un aviso sobre su agua? Llame a su compañía de agua (el número está en su recibo). Pregunte de qué tipo es: 'hervir' o 'no tomar'. Los pasos son distintos. El estado dice que pregunte a su gobierno local si un aviso de hervir sigue activo. No encontramos una lista para todo el estado. ¿Nadie contesta? Llame al estado entre semana: 803-898-3432.",
+      "cost": "gratis",
+      "source": "https://des.sc.gov/community/disaster-preparedness-relief/hurricanes-floods/scdess-role-hurricanes-floods-and-weather-emergencies/boil-water-emergencies"
+    },
+    {
+      "step": "Aviso de hervir ('boil water'): hierva el agua a borbotones por 1 minuto (3 también está bien) y déjela enfriar. Hágalo para tomar, cocinar, hacer hielo, cepillarse los dientes y para las mascotas, aunque tenga filtro. Para un bebé, use fórmula lista para tomar si puede. A los niños pequeños, báñelos con esponja. Hervir mata los gérmenes. No quita el plomo, el nitrato, los metales, las toxinas de algas ni el combustible.",
+      "cost": "gratis",
+      "source": "https://www.cdc.gov/water-emergency/about/index.html"
+    },
+    {
+      "step": "Aviso de no tomar ('do not drink'), o agua que huele a combustible: no la hierva. Hervir no ayuda, y hace más fuertes el nitrato y el arsénico. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Si el aviso dice 'do not use' (no usar), tampoco se lave con ella.",
+      "cost": "lo que cueste el agua embotellada",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "¿Usa un pozo? Analice coliformes y E. coli cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. La prueba del estado cuesta $20. Es gratis una vez al año si tiene más de 65 años o recibe cupones de comida, WIC o Medicaid. Pida el frasco en la oficina estatal de su zona, y devuélvalo de lunes a miércoles.",
+      "cost": "$20, o gratis para algunos",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "¿La prueba encontró gérmenes? Use agua embotellada hasta que una prueba nueva no encuentre coliformes. Si no tiene, hierva el agua a borbotones por 1 minuto. Hervir hace más fuertes el nitrato y el arsénico, así que no le dé a un bebé agua de pozo hervida a menos que una prueba muestre que los dos están bajos.",
+      "cost": "varía",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Luego busque por dónde entran los gérmenes, como una tapa rota o un tanque séptico cerca. La página del estado muestra cómo desinfectar un pozo con cloro común, paso a paso. Si el pozo está dañado o no está seguro, contrate a un perforador de pozos certificado. Analice otra vez de 7 a 10 días después, y de nuevo unos meses más tarde, porque los gérmenes pueden volver.",
+      "cost": "varía",
+      "source": "https://des.sc.gov/community/disaster-preparedness-relief/hurricanes-floods/private-wells-what-do-and-after-storms"
+    },
+    {
+      "step": "Después de una inundación, aléjese de la bomba del pozo y no la encienda. Puede darle una descarga, aun con botas y guantes de hule. Use agua embotellada para tomar y cocinar. Haga desinfectar y analizar el pozo antes de usarlo. Hervir mata los gérmenes, pero no quita químicos del campo ni combustible.",
+      "cost": "varía",
+      "source": "https://des.sc.gov/community/disaster-preparedness-relief/hurricanes-floods/private-wells-what-do-and-after-storms"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Su sistema de agua (el número está en su recibo de agua)",
+      "why": "Pregunte si hay un aviso de hervir, y cuándo termina.",
+      "url": "https://www.epa.gov/ccr"
+    },
+    {
+      "name": "Departamento ambiental del estado (SCDES), agua potable (803-898-3432)",
+      "why": "Revisa los sistemas públicos de agua. Llame primero a su sistema de agua.",
+      "url": "https://des.sc.gov/programs/bureau-water/drinking-water"
+    },
+    {
+      "name": "La oficina ambiental del estado (SCDES) de su zona",
+      "why": "Tiene los frascos para analizar pozos de casa, y se encarga de los permisos sépticos. La página tiene el teléfono de su condado.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "Línea estatal de pozos (1-888-761-5989)",
+      "why": "Pregunte cómo analizar un pozo de casa, cómo desinfectarlo y qué tratamiento sirve.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    }
+  ],
+  "honest_limits": "Los gérmenes en un pozo pueden ir y venir, así que una buena prueba no quiere decir que el pozo siga así. Una prueba común de E. coli no dice si están los tipos peligrosos. Los datos de la zona no dicen nada de su propio pozo; solo una prueba lo dice. No encontramos una lista pública de los avisos de hervir de hoy para todo el estado, así que esta app no puede mostrarlos.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. QUESTION FOR SCDES (803-898-3432): is there one public list of boil notices?"
+}

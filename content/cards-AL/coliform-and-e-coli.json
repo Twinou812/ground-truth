@@ -1,0 +1,140 @@
+{
+  "where_it_comes_from": "Germs can reach a well from a failing septic tank, a straight pipe (a pipe that carries waste onto the ground), animal waste, flood water, or surface water leaking in through a cracked cap or a bad seal. In north Alabama, much of the ground is limestone with cracks and caves, so rain can carry germs down fast. In 1999, federal scientists tested 32 wells and 2 springs in that kind of rock in north Alabama and middle Tennessee. About 40 percent had germs that point to waste. From 2022 to 2024, Auburn University tested 43 private wells in Mobile and Baldwin counties. Coliform showed up in 25 percent. The summary doesn't say if that means wells or tests. City water is treated, but pipe breaks, floods and freezes can lead to boil notices.",
+  "health": [
+    {
+      "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+      "certainty": "strong",
+      "who_studied": "EPA's drinking water standards.",
+      "sources": [
+        "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+      ]
+    },
+    {
+      "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in Alabama.",
+      "certainty": "moderate",
+      "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+      "sources": [
+        "PMID:27203131"
+      ]
+    },
+    {
+      "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+      "certainty": "moderate",
+      "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+      "sources": [
+        "PMID:27854523"
+      ]
+    },
+    {
+      "statement": "In Alabama's Black Belt, children in homes that likely use a private well may carry stomach germs more often than children on public water.",
+      "certainty": "low",
+      "who_studied": "University of North Carolina scientists tested stool from 488 children from 2019 to 2021. Those in likely well homes had germ genes about 1.7 times as often. Only 67 children were in that group, no wells were tested, and having the genes doesn't mean a child felt sick.",
+      "sources": [
+        "PMID:37987604"
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "label": "EPA health goal",
+      "value": "0",
+      "unit": "",
+      "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "What a well test should show",
+      "value": "absent",
+      "unit": "",
+      "note": "On the health department's result, the letters CA, FA or ECA mean no germs were found. CP, FP or ECP mean germs were found. Then disinfect the well and test again.",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "Private wells are not regulated by EPA or the state. The owner is the only one who tests.",
+      "source": "https://adem.alabama.gov/water/information-consumers"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Heard there is a notice about your water? We found no public list for all of Alabama, and this app can't show live notices. Call your water company (the number is on your bill), your county health department, or the state at 334-271-7773. Ask which kind it is: 'boil' or 'do not drink.' The steps are different.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "'Boil water' notice: boil clear water hard for 1 minute, then let it cool. Do this for drinking, cooking, ice, brushing teeth and pets, even with a filter. For a baby, use ready-to-feed formula if you can. Give small children a sponge bath. Boiling kills germs. It doesn't take out lead, nitrate, metals, algae toxins or fuel.",
+      "cost": "free",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "'Do not drink' notice, or water that smells like fuel: don't boil it. Boiling doesn't help, and it makes nitrate and arsenic stronger. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. If the notice says 'do not use,' don't wash with it either.",
+      "cost": "cost of bottled water",
+      "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    {
+      "step": "On a well? Test for germs every year, and after a flood, a repair, or a change in color, taste or smell. Get the bottle from your county health department and bring it back the same day, Monday to Thursday. Or ask them to send someone to take the sample. Ask the fee. We found no posted price.",
+      "cost": "varies by county",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "step": "Test found germs? Use bottled water until the well is disinfected and a new test finds none. If you have none, boil it hard for 1 minute. Boiling makes nitrate and arsenic stronger, so don't give boiled well water to a baby unless a test shows both are low.",
+      "cost": "varies",
+      "source": "https://www.aces.edu/blog/topics/fish-water/step-by-step-guide-to-getting-your-well-water-tested/"
+    },
+    {
+      "step": "Then find how germs get in, like a cracked cap or a failing septic tank close by, and fix that first. The state's page shows how to disinfect a well with plain, unscented bleach. Never mix bleach with ammonia. Don't use the water overnight, run it until the bleach smell is gone, then test again. Not sure? Ask the health department.",
+      "cost": "cost of bleach; test fee varies",
+      "source": "https://www.alabamapublichealth.gov/environmental/well-water.html"
+    },
+    {
+      "step": "Flood water covered your well? Treat it as dirty. Stay away from the pump and don't turn it on. It can shock you, even in rubber boots and gloves. Have an electrician or well contractor check it first. Don't drink the water or give it to animals until a test is clean. Boiling won't take out farm chemicals or fuel.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2015-05/documents/epa816f05021.pdf"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your county health department",
+      "why": "Germ tests, a notice in your area, and help after a flood or a bad test.",
+      "url": "https://www.alabamapublichealth.gov/about/locations.html"
+    },
+    {
+      "name": "Alabama Department of Environmental Management (ADEM), Drinking Water Branch (334-271-7773)",
+      "why": "Problems with a public water system, or a boil notice when your water company doesn't answer.",
+      "url": "https://adem.alabama.gov/water/drinking-water-branch"
+    },
+    {
+      "name": "Alabama Private Well Program, Auburn University (1-888-844-4785)",
+      "why": "Help choosing a well test and reading the results.",
+      "url": "https://aaes.auburn.edu/wrc/step-by-step-guide-well-water/"
+    },
+    {
+      "name": "Labs that test well water (Alabama Extension list, June 2025)",
+      "why": "If you want a private lab. The list says which ones test for germs. Call first.",
+      "url": "https://www.aces.edu/blog/topics/home-water/where-to-get-your-well-water-tested/"
+    },
+    {
+      "name": "PCI Utilities Authority, Poarch Band of Creek Indians (251-446-1617)",
+      "why": "If your water comes from the tribe's own system. Weekdays, 7 to 5.",
+      "url": "https://pci-nsn.gov/our-government/utilities/"
+    },
+    {
+      "name": "Alabama State Warning Point, day and night (800-843-0699)",
+      "why": "If a spill may be reaching drinking water. If someone is in danger, call 911 first.",
+      "url": "https://adem.alabama.gov/emergency-response"
+    }
+  ],
+  "honest_limits": "Germs in a well can come and go, so one good test doesn't mean the well stays that way. A standard E. coli test doesn't tell you whether the dangerous kinds are there. Area data says nothing about your own well; only testing does. We found no statewide count of home wells with germs, and the two studies on this card cover only parts of the state. The 1999 tests are old, and their summary doesn't give Alabama's share. We couldn't find a page that says who decides a boil notice in Alabama or who ends it, so ask whoever sent yours.",
+  "last_checked": "2026-12-28",
+  "reviewer_notes": "Alabama card written 2026-12-28 by an AI helper. Pages were read through a fetch tool that summarizes a page, often from a stored copy some days or weeks old, so a person should open each link once. NOBODY HAS CALLED ANY NUMBER. SHARED SOURCES (states/AL/SOURCES-EXTRA-*.md): (a) 334-271-7773 is the ADEM Drinking Water Branch office line. (b) County health departments: finder page. (c) Labs: Alabama Extension's list, changed June 4, 2025; labs change. No Alabama lab or county PRICE was found anywhere. (d) 1-888-844-4785: Auburn's Alabama Private Well Program. (e) Private wells: ADEM 'does not have regulatory authority over individual private wells'. (f) '11% of Alabamians drink from well water' comes from a 2015 state report quoted on Auburn's page. (g) EPA's old hotline and ADPH's 1-800-252-1818 are left off on purpose. General steps are the checked texts of the Kentucky, Oregon and California cards. || GERMS. BOIL TIME: ADPH, 'clear water which has been brought to a full boil for one minute' (https://www.alabamapublichealth.gov/blog/2020/09/16.html ) and 'rolling boil for one minute' (2019/02/26). Both are news releases, 6 and 7 years old. CDC's notice page, linked in the step, also says 1. TEST DAYS, letters: Extension step-by-step page (copy of October 2026). DISINFECTING: ADPH well page: half a gallon of 'chlorine solution (such as unscented bleach)', about an hour, run each tap until it smells, about 12 hours off, rinse, retest. No amounts on the card, because the right amount depends on the well: ADPH gives one amount for all. 'Never with ammonia' is the general safety line. FLOODED WELL: ADPH 2019: 'should be assumed to have been contaminated', not for people or animals until tested. Pump shock and farm chemicals: EPA 816-F-05-021. NORTH ALABAMA 1999: USGS WRI 02-4083, summary only, 'two states'; the other state is Tennessee, so the card says 'nearby state'. AUBURN: PMID 40018966, abstract; percent of wells or samples isn't clear. UNC: PMID 37987604, 1.7 (1.1 to 2.5), well use guessed from no water bill. NOT FOUND: who decides a boil notice (rule 335-7-2-.21 was cut off by the tool), a state list, any fee. PCI line: tribe's page, copy of Dec 25, 2026. 800-843-0699: ADEM emergency page, for spills. || SECOND READER, Dec 28, 2026 (states/AL/CHECK-AL-CARDS-1.md), wins over the notes above where they differ: The other state is Tennessee, now named. Auburn's 25 percent: wells or samples not clear."
+}

@@ -63,4 +63,10 @@ r = [{"zcta": "20002", "nri": {"riverine_flooding": {"rating": "Very Low", "scor
 a, b = change(r, p, t), change(r, p, t, {"20002": 40})
 assert a[4] == {"20002"} and a[0]["20002"] == r[0]["nri"] and not b[4] and b[0]["20002"]["riverine_flooding"]["rating"] == "Relatively High", (a, b)
 print("ok a tiny ZIP code area that the survey counts many people in goes by its tracts, only when asked")
-print("risk_by_people: 12 passed")
+p = pd.DataFrame({"zcta": "20003", "tract": list("abcde"), "people": [0, 9900.0, 0, 100, 0], "land": [1.0] * 5})
+t = pd.DataFrame({"IFLD_RISKR": RATED, "IFLD_RISKS": [5.0, 30, 55, 80, 97]}, index=list("abcde"))
+r, k = [{"zcta": "20003", "nri": {"riverine_flooding": {"rating": "Very High", "score": 9.0}}}], []
+b = change(r, p, t, (), k)
+assert b[0]["20003"]["riverine_flooding"] == {"rating": "Very High", "score": 9.0} and k == [["20003", "riverine_flooding"]] and b[5]["riverine_flooding"] == [0, 0] and not b[3], (b, k)
+print("ok a high rating by land stays where too few live under one to be named, only when asked")
+print("risk_by_people: 13 passed")

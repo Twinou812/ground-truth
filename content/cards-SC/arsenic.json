@@ -1,0 +1,56 @@
+{
+  "where_it_comes_from": "Arsenic in wells comes mostly from natural rock. In the older well tests we have for South Carolina, 1 of 234 wells was over 10 ppb, the limit for public water. That one was near Columbia. Most of the state had no test in those files, so this can't tell you about your own well. We found no newer count for the whole state.",
+  "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. The state doesn't regulate home wells, and no agency keeps testing that water. There is some evidence that arsenic can harm a pregnancy or a young child's learning, but studies haven't settled it.",
+  "what_you_can_do": [
+    {
+      "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic goes through skin. Watch that small children don't swallow the water.",
+      "cost": "free",
+      "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+    },
+    {
+      "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it. Over 500 ppb, don't bathe or clean with it either, and call the state well line: 1-888-761-5989.",
+      "cost": "cost of bottled water",
+      "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+    },
+    {
+      "step": "Test your well for arsenic by name. The usual germ test doesn't show it, and the state's $50 metals test doesn't list it. Ask the state well line if it can be added for a fee, or for a certified private lab: 1-888-761-5989. Ask the price first.",
+      "cost": "varies by county; often a fee",
+      "source": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "step": "Do you rent a home with a well? Ask your landlord, in writing, for past water tests. State law says a landlord must keep the home fit to live in, with running water. If there is no test, get your own, and give the landlord the result in writing. Keep a copy.",
+      "cost": "free to ask",
+      "source": "https://www.scstatehouse.gov/code/t27c040.php"
+    },
+    {
+      "step": "To treat the water at one tap, look for a reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). Higher than that? Stay on bottled water and call the state well line: 1-888-761-5989. Softeners and simple carbon filters don't remove it. Test the treated water before you drink it.",
+      "cost": "varies",
+      "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Your area's state environment office (SCDES)",
+      "why": "It has kits for home well tests, and it handles septic permits. The page has the phone number for your county.",
+      "url": "https://des.sc.gov/about-scdes/locations/scdes-local-offices"
+    },
+    {
+      "name": "State well line (1-888-761-5989)",
+      "why": "Ask how to test a home well, how to disinfect it, and which treatment works.",
+      "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services"
+    },
+    {
+      "name": "State environment department (SCDES), drinking water (803-898-3432)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://des.sc.gov/programs/bureau-water/drinking-water"
+    },
+    {
+      "name": "NSF, an independent group that tests filters",
+      "why": "Look up filters certified for arsenic.",
+      "url": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+    }
+  ],
+  "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock it draws from. The well tests we have are often decades old, and they are not a fair sample of home wells. We found no state advice on what to do at each level, so the levels in step 2 come from Washington State's health department. Only a test of your own well tells you.",
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "South Carolina card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked NC card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Old well tests counted in site-data/SC wells-grid.json (squares with 3 or more tested wells). The one well over 10 ppb is in a square near Columbia. QUESTION FOR THE STATE WELL LINE (1-888-761-5989): can arsenic be added to the metals test, and for how much?"
+}

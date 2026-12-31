@@ -1,0 +1,2819 @@
+{
+ "on": true,
+ "zip3": [
+  [
+   290,
+   299
+  ]
+ ],
+ "water_lookup": "https://dww.des.sc.gov/DWW/",
+ "water_office": {
+  "phone": "8038983432",
+  "en": "the state's Department of Environmental Services",
+  "es": "al Departamento de Servicios Ambientales del estado"
+ },
+ "links": {
+  "boil": "https://des.sc.gov/community/disaster-preparedness-relief/hurricanes-floods/scdess-role-hurricanes-floods-and-weather-emergencies/boil-water-emergencies",
+  "radon": "https://des.sc.gov/programs/bureau-air-quality/air-pollution/radon",
+  "pfas": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas/pfas-bureau-water"
+ },
+ "fish_list": {
+  "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+  "read": "2026-12-30"
+ },
+ "must_have": {
+  "files": [
+   "local-facts.json",
+   "local-sites.json"
+  ]
+ },
+ "notes": [
+  {
+   "section": "water",
+   "zips": [
+    "29205",
+    "29206",
+    "29209"
+   ],
+   "basis": {
+    "en": "a news report of the city's notice",
+    "es": "una noticia sobre el aviso de la ciudad"
+   },
+   "heading": {
+    "en": "A boil notice on part of Devine Street, in Columbia",
+    "es": "Un aviso de hervir el agua en parte de Devine Street, en Columbia"
+   },
+   "en": "Do you live or work on Devine Street in Columbia, between Beltline Boulevard and Kilbourne Road? On December 20, 2026, WIS News 10 said the city gave a boil water notice there, because of work on a water line. We could not confirm if it has ended, as of December 30, 2026. Ask Columbia Water: 803-545-3300. Until they say it ended, take the water for drinking, cooking, brushing teeth and formula and boil it hard for 1 minute first. This is not about the rest of the city.",
+   "es": "¿Vive o trabaja en Devine Street en Columbia, entre Beltline Boulevard y Kilbourne Road? El 20 de diciembre de 2026, WIS News 10 dijo que la ciudad dio un aviso de hervir el agua ahí, por un trabajo en una tubería. No pudimos confirmar si ya terminó, al 30 de diciembre de 2026. Pregunte a Columbia Water: 803-545-3300. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de tomarla, cocinar, cepillarse los dientes o preparar fórmula. Esto no es sobre el resto de la ciudad.",
+   "action": {
+    "en": "If you are on Devine Street in Columbia, between Beltline Boulevard and Kilbourne Road: ask if the December 20 boil notice has ended, 803-545-3300. We could not confirm it. Until they say it ended, boil the water hard for 1 minute first.",
+    "es": "Si está en Devine Street en Columbia, entre Beltline Boulevard y Kilbourne Road: pregunte si ya terminó el aviso de hervir del 20 de diciembre, 803-545-3300. No pudimos confirmarlo. Hasta que le digan que terminó, hierva el agua a borbotones por 1 minuto antes de usarla.",
+    "priority": -1,
+    "systems": [
+     "SC4010001"
+    ]
+   },
+   "url": "https://www.wistv.com/2026/12/20/boil-water-advisory-issued-devine-street-columbia/",
+   "link": {
+    "en": "Open the news report",
+    "es": "Abrir la noticia (en inglés)"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29340",
+    "29341"
+   ],
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the Gaffney Board of Public Works, in Cherokee County",
+    "es": "Consejo sobre el agua para la compañía de agua de Gaffney (Gaffney Board of Public Works), en el condado de Cherokee"
+   },
+   "en": "Is your water from the Gaffney Board of Public Works? In EPA's tests from March to December 2025, two forever chemicals, PFOA and PFOS, averaged 16.9 and 14.3 parts per trillion (ppt) where its water leaves the plant. Ground Truth worked out the averages. The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene de la compañía de agua de Gaffney (Gaffney Board of Public Works)? En las pruebas de la EPA de marzo a diciembre de 2025, dos químicos eternos, el PFOA y el PFOS, promediaron 16.9 y 14.3 partes por billón (ppt) donde el agua sale de la planta. Ground Truth calculó los promedios. El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Gaffney Board of Public Works: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOA averaged 16.9 parts per trillion in 2025, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 864-488-8800.",
+    "es": "Si su agua viene de la compañía de agua de Gaffney (Gaffney Board of Public Works): use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOA promedió 16.9 partes por billón en 2025, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 864-488-8800.",
+    "priority": -1,
+    "systems": [
+     "SC1110001"
+    ]
+   },
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29340"
+   ],
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the Grassy Pond Water Company, in Cherokee County",
+    "es": "Consejo sobre el agua para la compañía de agua Grassy Pond, en el condado de Cherokee"
+   },
+   "en": "Is your water from the Grassy Pond Water Company? In EPA's tests from February 2023 to March 2024, two forever chemicals, PFOA and PFOS, averaged 12.7 and 15.6 parts per trillion (ppt) at one of the two places tested. Ground Truth worked out the averages. The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene de la compañía de agua Grassy Pond? En las pruebas de la EPA de febrero de 2023 a marzo de 2024, dos químicos eternos, el PFOA y el PFOS, promediaron 12.7 y 15.6 partes por billón (ppt) en uno de los dos puntos analizados. Ground Truth calculó los promedios. El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Grassy Pond Water Company: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS averaged 15.6 parts per trillion at one place in EPA's tests through March 2024, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 864-489-7777.",
+    "es": "Si su agua viene de la compañía de agua Grassy Pond: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS promedió 15.6 partes por billón en un punto en las pruebas de la EPA hasta marzo de 2024, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 864-489-7777.",
+    "priority": -1,
+    "systems": [
+     "SC1120002"
+    ]
+   },
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29307",
+    "29330",
+    "29340",
+    "29372"
+   ],
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for Goucher Water, in Cherokee and Spartanburg counties",
+    "es": "Consejo sobre el agua para Goucher Water, en los condados de Cherokee y Spartanburg"
+   },
+   "en": "Is your water from Goucher Water? In EPA's tests from February 2023 to April 2024, two forever chemicals, PFOA and PFOS, averaged 11.9 and 14.5 parts per trillion (ppt) at one of the two places tested. Ground Truth worked out the averages. The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene de Goucher Water? En las pruebas de la EPA de febrero de 2023 a abril de 2024, dos químicos eternos, el PFOA y el PFOS, promediaron 11.9 y 14.5 partes por billón (ppt) en uno de los dos puntos analizados. Ground Truth calculó los promedios. El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from Goucher Water: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS averaged 14.5 parts per trillion at one place in EPA's tests through April 2024, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 864-902-9975.",
+    "es": "Si su agua viene de Goucher Water: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS promedió 14.5 partes por billón en un punto en las pruebas de la EPA hasta abril de 2024, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 864-902-9975.",
+    "priority": -1,
+    "systems": [
+     "SC1120004"
+    ]
+   },
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29180"
+   ],
+   "basis": {
+    "en": "EPA's test results",
+    "es": "los resultados de las pruebas de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the Town of Winnsboro, in Fairfield County",
+    "es": "Consejo sobre el agua para el pueblo de Winnsboro, en el condado de Fairfield"
+   },
+   "en": "Is your water from the Town of Winnsboro? In EPA's four tests in 2024, PFOS, a forever chemical, was not found in March and April. Then it was 28.9 parts per trillion (ppt) in October and 32.8 in November. That averages 15.4, counting \"not found\" as zero. Ground Truth worked out the average. The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del pueblo de Winnsboro? En las cuatro pruebas de la EPA en 2024, no se encontró PFOS, un químico eterno, en marzo ni en abril. Después dio 28.9 partes por billón (ppt) en octubre y 32.8 en noviembre. El promedio es 15.4, contando \"no se encontró\" como cero. Ground Truth calculó el promedio. El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Town of Winnsboro: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS was 32.8 parts per trillion in the newest of EPA's tests, from November 2024, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 803-635-4121.",
+    "es": "Si su agua viene del pueblo de Winnsboro: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS dio 32.8 partes por billón en la más nueva de las pruebas de la EPA, de noviembre de 2024, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 803-635-4121.",
+    "priority": -1,
+    "systems": [
+     "SC2010001"
+    ]
+   },
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29072"
+   ],
+   "basis": {
+    "en": "the company's 2025 water report",
+    "es": "el informe del agua de 2025 de la compañía"
+   },
+   "heading": {
+    "en": "Water advice for the Murray Park Estates system, in Lexington County",
+    "es": "Consejo sobre el agua para el sistema Murray Park Estates, en el condado de Lexington"
+   },
+   "en": "Is your water from the Murray Park Estates system? The water company's 2025 report gives tests from September 2025. Two forever chemicals, PFOA and PFOS, averaged 23.7 and 24.2 parts per trillion (ppt). The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema Murray Park Estates? El informe de 2025 de la compañía de agua da pruebas de septiembre de 2025. Dos químicos eternos, el PFOA y el PFOS, promediaron 23.7 y 24.2 partes por billón (ppt). El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Murray Park Estates system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOA and PFOS each averaged about 24 parts per trillion in September 2025, and the coming federal limit is 4 each. That is our careful choice, not an order from the state. Ask: 803-699-2422.",
+    "es": "Si su agua viene del sistema Murray Park Estates: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOA y el PFOS promediaron unas 24 partes por billón cada uno en septiembre de 2025, y el límite federal que viene es 4 para cada uno. Es nuestra opción prudente, no una orden del estado. Pregunte: 803-699-2422.",
+    "priority": -1,
+    "systems": [
+     "SC3250019"
+    ]
+   },
+   "url": "https://www.myutility.us/sc/ccr25/277.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29036"
+   ],
+   "basis": {
+    "en": "the company's 2025 water report",
+    "es": "el informe del agua de 2025 de la compañía"
+   },
+   "heading": {
+    "en": "Water advice for the Murray Lodge system, in Lexington County",
+    "es": "Consejo sobre el agua para el sistema Murray Lodge, en el condado de Lexington"
+   },
+   "en": "Is your water from the Murray Lodge system? The water company's 2025 report gives a test from September 2025. Two forever chemicals, PFOA and PFOS, were at 12.6 and 21.2 parts per trillion (ppt). The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema Murray Lodge? El informe de 2025 de la compañía de agua da una prueba de septiembre de 2025. Dos químicos eternos, el PFOA y el PFOS, dieron 12.6 y 21.2 partes por billón (ppt). El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Murray Lodge system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS was 21.2 parts per trillion in September 2025, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 803-699-2422.",
+    "es": "Si su agua viene del sistema Murray Lodge: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS dio 21.2 partes por billón en septiembre de 2025, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 803-699-2422.",
+    "priority": -1,
+    "systems": [
+     "SC3250013"
+    ]
+   },
+   "url": "https://www.myutility.us/sc/ccr25/276.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29621"
+   ],
+   "basis": {
+    "en": "the company's 2025 water report",
+    "es": "el informe del agua de 2025 de la compañía"
+   },
+   "heading": {
+    "en": "Water advice for the Nevitt Forest system, in Anderson County",
+    "es": "Consejo sobre el agua para el sistema Nevitt Forest, en el condado de Anderson"
+   },
+   "en": "Is your water from the Nevitt Forest system? The water company's 2025 report gives one test from September 2025. PFOA, a forever chemical, was at 88.3 parts per trillion (ppt). PFOS was not found. The report says the system buys lake water and also uses one well. It doesn't say which one the test was from. The federal limit is 4 for each, but it doesn't apply yet. Ask if a PFAS filter is working now, and for the newest test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema Nevitt Forest? El informe de 2025 de la compañía de agua da una prueba de septiembre de 2025. El PFOA, un químico eterno, dio 88.3 partes por billón (ppt). No se encontró PFOS. El informe dice que el sistema compra agua de un lago y también usa un pozo. No dice de cuál de los dos era la prueba. El límite federal es 4 para cada uno, pero todavía no se aplica. Pregunte si ya funciona un filtro para PFAS, y pida la prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Nevitt Forest system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOA was 88.3 parts per trillion in one test from September 2025, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 803-699-2422.",
+    "es": "Si su agua viene del sistema Nevitt Forest: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOA dio 88.3 partes por billón en una prueba de septiembre de 2025, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 803-699-2422.",
+    "priority": -1,
+    "systems": [
+     "SC0450007"
+    ]
+   },
+   "url": "https://www.myutility.us/sc/ccr25/239.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29512",
+    "29596"
+   ],
+   "basis": {
+    "en": "the state's well tests",
+    "es": "las pruebas de pozos del estado"
+   },
+   "heading": {
+    "en": "Water advice for Wallace Water Company, in Marlboro County",
+    "es": "Consejo sobre el agua para Wallace Water Company, en el condado de Marlboro"
+   },
+   "en": "Is your water from Wallace Water Company? In a state test from May 2021, one of its four wells had 32 parts per trillion (ppt) of PFOA and 17 of PFOS, two forever chemicals. State tests of the other three, in 2021 and 2022, found neither. The federal limit is 4 for each, but it doesn't apply yet. One old test can't show what is in the water today. Ask if that well is in use, and for a newer test. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene de Wallace Water Company? En una prueba estatal de mayo de 2021, uno de sus cuatro pozos tenía 32 partes por billón (ppt) de PFOA y 17 de PFOS, dos químicos eternos. Las pruebas de los otros tres, en 2021 y 2022, no encontraron ninguno. El límite federal es 4 para cada uno, pero todavía no se aplica. Una prueba vieja no puede mostrar lo que hay hoy en el agua. Pregunte si ese pozo se usa, y pida una prueba más nueva. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from Wallace Water Company: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOA was 32 parts per trillion in one of its four wells in a state test from May 2021, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 843-537-6160.",
+    "es": "Si su agua viene de Wallace Water Company: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOA dio 32 partes por billón en uno de sus cuatro pozos en una prueba estatal de mayo de 2021, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 843-537-6160.",
+    "priority": -1,
+    "systems": [
+     "SC3420002"
+    ]
+   },
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29063"
+   ],
+   "basis": {
+    "en": "the state's well tests",
+    "es": "las pruebas de pozos del estado"
+   },
+   "heading": {
+    "en": "Water advice for Lands Point, in Richland County",
+    "es": "Consejo sobre el agua para Lands Point, en el condado de Richland"
+   },
+   "en": "Is your water from Lands Point? The state tested its well once, in November 2022, and found 15 parts per trillion (ppt) of PFOA and 19 of PFOS, two forever chemicals. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene de Lands Point? El estado analizó su pozo una vez, en noviembre de 2022, y encontró 15 partes por billón (ppt) de PFOA y 19 de PFOS, dos químicos eternos. El límite federal es 4 para cada uno, pero todavía no se aplica. Una prueba no puede mostrar lo que hay hoy en el agua. Pida una más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from Lands Point: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS was 19 parts per trillion in a state test from November 2022, and the coming federal limit is 4. That is our careful choice, not an order from the state.",
+    "es": "Si su agua viene de Lands Point: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS dio 19 partes por billón en una prueba estatal de noviembre de 2022, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+    "priority": -1,
+    "systems": [
+     "SC4050004"
+    ]
+   },
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29732"
+   ],
+   "basis": {
+    "en": "the state's well tests",
+    "es": "las pruebas de pozos del estado"
+   },
+   "heading": {
+    "en": "Water advice for Scotland Yard Mobile Home Park, in Rock Hill",
+    "es": "Consejo sobre el agua para el parque de casas móviles Scotland Yard, en Rock Hill"
+   },
+   "en": "Is your water from Scotland Yard Mobile Home Park? The state tested its well once, in October 2022, and found 13 parts per trillion (ppt) of PFOS, a forever chemical. The federal limit is 4 for each, but it doesn't apply yet. One test can't show what is in the water today. Ask the people who run it for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del parque de casas móviles Scotland Yard? El estado analizó su pozo una vez, en octubre de 2022, y encontró 13 partes por billón (ppt) de PFOS, un químico eterno. El límite federal es 4 para cada uno, pero todavía no se aplica. Una prueba no puede mostrar lo que hay hoy en el agua. Pida una más nueva a quienes lo manejan, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from Scotland Yard Mobile Home Park: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS was 13 parts per trillion in a state test from October 2022, and the coming federal limit is 4. That is our careful choice, not an order from the state.",
+    "es": "Si su agua viene del parque de casas móviles Scotland Yard: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS dio 13 partes por billón en una prueba estatal de octubre de 2022, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado.",
+    "priority": -1,
+    "systems": [
+     "SC4660105"
+    ]
+   },
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29054",
+    "29070"
+   ],
+   "basis": {
+    "en": "the state's well tests",
+    "es": "las pruebas de pozos del estado"
+   },
+   "heading": {
+    "en": "Water advice for the Lake Village system, in Lexington County",
+    "es": "Consejo sobre el agua para el sistema Lake Village, en el condado de Lexington"
+   },
+   "en": "Is your water from the Lake Village system? In state tests from September 2022, PFOS, a forever chemical, was at 12 parts per trillion (ppt) at one well and 11 at another. In September 2023 it was 2.6 at a third. The federal limit is 4 for each, but it doesn't apply yet. Old tests can't show what is in the water today. Ask the company for a newer test, or if there is a filter. Until you know, the careful choice for drinking, cooking and baby formula is bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58). Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema Lake Village? En pruebas estatales de septiembre de 2022, el PFOS, un químico eterno, dio 12 partes por billón (ppt) en un pozo y 11 en otro. En septiembre de 2023 dio 2.6 en un tercero. El límite federal es 4 para cada uno, pero todavía no se aplica. Las pruebas viejas no pueden mostrar lo que hay hoy en el agua. Pida una más nueva a la compañía, o pregunte si hay un filtro. Hasta saberlo, lo más prudente para tomar, cocinar y preparar la fórmula del bebé es agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58). Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Lake Village system: use bottled water, or a filter certified to reduce PFAS (NSF/ANSI 53 or 58), to drink, cook and mix baby formula until you know more. PFOS was 12 parts per trillion at one well in a state test from September 2022, and the coming federal limit is 4. That is our careful choice, not an order from the state. Ask: 803-699-2422.",
+    "es": "Si su agua viene del sistema Lake Village: use agua embotellada, o un filtro certificado para reducir PFAS (NSF/ANSI 53 o 58), para tomar, cocinar y preparar la fórmula del bebé hasta saber más. El PFOS dio 12 partes por billón en un pozo en una prueba estatal de septiembre de 2022, y el límite federal que viene es 4. Es nuestra opción prudente, no una orden del estado. Pregunte: 803-699-2422.",
+    "priority": -1,
+    "systems": [
+     "SC3250054"
+    ]
+   },
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29072"
+   ],
+   "basis": {
+    "en": "the lead and copper test in EPA's file",
+    "es": "la prueba de plomo y cobre del archivo de la EPA"
+   },
+   "heading": {
+    "en": "Water advice for the Westside Terrace system, in Lexington County",
+    "es": "Consejo sobre el agua para el sistema Westside Terrace, en el condado de Lexington"
+   },
+   "en": "Is your water from the Westside Terrace system? In its newest lead test in EPA's file, for the period that ended June 30, 2026, 1 in 10 taps tested had 40 parts per billion (ppb) or more. The company's 2025 report says one home had 81. The action level is 15. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema Westside Terrace? En su prueba de plomo más nueva en el archivo de la EPA, del período que terminó el 30 de junio de 2026, 1 de cada 10 llaves analizadas tuvo 40 partes por mil millones (ppb) o más. El informe de 2025 de la compañía dice que una casa tuvo 81. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Westside Terrace system: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. Ask for the newest test: 803-699-2422.",
+    "es": "Si su agua viene del sistema Westside Terrace: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Pida la prueba más nueva: 803-699-2422.",
+    "priority": -1,
+    "systems": [
+     "SC3250002"
+    ]
+   },
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29438"
+   ],
+   "basis": {
+    "en": "the system's public notice",
+    "es": "el aviso público del sistema"
+   },
+   "heading": {
+    "en": "Water advice for the Fishing Creek property owners' system, in Colleton County",
+    "es": "Consejo sobre el agua para el sistema de los propietarios de Fishing Creek, en el condado de Colleton"
+   },
+   "en": "Is your water from the Fishing Creek property owners' system? Its public notice says that in 5 samples from June to September 2025, more than 1 in 10 were over 15 parts per billion (ppb) of lead. EPA's file puts that level at 34. The action level is 15. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help.",
+   "es": "¿Su agua viene del sistema de los propietarios de Fishing Creek? Su aviso público dice que, en 5 muestras de junio a septiembre de 2025, más de 1 de cada 10 pasaron de 15 partes por mil millones (ppb) de plomo. El archivo de la EPA pone ese nivel en 34. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from the Fishing Creek property owners' system: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. Ask for the newest test: 843-566-4117.",
+    "es": "Si su agua viene del sistema de los propietarios de Fishing Creek: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Pida la prueba más nueva: 843-566-4117.",
+    "priority": -1,
+    "systems": [
+     "SC1550002"
+    ]
+   },
+   "url": "https://www.des.sc.gov/sites/des/files/Documents/BOW/Drinking%20Water%20Protection%20Program/Drinking%20Water%20Compliance/FISHING%20CREEK%20POA%20(SC1550002)%20T1%20PN%20PB%20ALE.pdf",
+   "link": {
+    "en": "Read the notice on the state's site",
+    "es": "Leer el aviso en el sitio del estado"
+   }
+  },
+  {
+   "section": "water",
+   "zips": [
+    "29142"
+   ],
+   "basis": {
+    "en": "the town of Santee's 2025 water report",
+    "es": "el informe del agua de 2025 del pueblo de Santee"
+   },
+   "heading": {
+    "en": "Water advice for McCord's Ferry at Lake Marion, in Orangeburg County",
+    "es": "Consejo sobre el agua para McCord's Ferry, en el lago Marion, en el condado de Orangeburg"
+   },
+   "en": "Is your water from McCord's Ferry at Lake Marion? The town of Santee's 2025 report says 1 in 10 taps tested had 17 parts per billion (ppb) of lead or more. EPA's file has 16 for the period that ended June 30, 2026. The action level is 15. Lead comes from pipes, so your tap may differ. Until your tap is tested, use a filter certified for lead, or bottled water, to drink, cook and mix formula. Use only cold water. Boiling doesn't help.",
+   "es": "¿Su agua viene de McCord's Ferry, en el lago Marion? El informe de 2025 del pueblo de Santee dice que 1 de cada 10 llaves analizadas tuvo 17 partes por mil millones (ppb) de plomo o más. El archivo de la EPA tiene 16 para el período que terminó el 30 de junio de 2026. El nivel de acción es 15. El plomo viene de los tubos, así que su llave puede ser distinta. Hasta que analicen su llave, use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar fórmula. Use solo agua fría. Hervir el agua no ayuda.",
+   "action": {
+    "en": "If your water is from McCord's Ferry at Lake Marion: use a filter certified for lead, or bottled water, to drink, cook and mix baby formula until your own tap is tested. Use only cold water. Boiling doesn't take lead out. Ask for the newest test: 803-854-2152.",
+    "es": "Si su agua viene de McCord's Ferry, en el lago Marion: use un filtro certificado para plomo, o agua embotellada, para tomar, cocinar y preparar la fórmula del bebé hasta que analicen su propia llave. Use solo agua fría. Hervir el agua no quita el plomo. Pida la prueba más nueva: 803-854-2152.",
+    "priority": -1,
+    "systems": [
+     "SC3850004"
+    ]
+   },
+   "url": "https://www.townofsantee-sc.org/sites/default/files/uploads/News/sc3850004-mccord-s-ferry-ccr-cy2025.pdf",
+   "link": {
+    "en": "Open the 2025 water report",
+    "es": "Abrir el informe del agua de 2025"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC1110001"
+   ],
+   "en": "What to do about PFAS is in the box above. The numbers came down over 2025: PFOA went from 18 in March to 15.8 in December. The utility lists the same tests in its 2025 water report.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los números bajaron durante 2025: el PFOA pasó de 18 en marzo a 15.8 en diciembre. La compañía incluye las mismas pruebas en su informe del agua de 2025.",
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC1120002"
+   ],
+   "en": "What to do about PFAS is in the box above. The company's 2025 water report says it buys about three quarters of its water from Rutherford County, North Carolina, and the rest from Gaffney. Ask which one reaches your home.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. El informe del agua de 2025 dice que la compañía compra unas tres cuartas partes de su agua en el condado de Rutherford, Carolina del Norte, y el resto a Gaffney. Pregunte cuál llega a su casa.",
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC1120004"
+   ],
+   "en": "What to do about PFAS is in the box above. EPA's tests here run through April 2024. They don't show if a filter was added since then. Ask the people who run the system.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Las pruebas de la EPA aquí llegan hasta abril de 2024. No muestran si después se puso un filtro. Pregunte a quienes manejan el sistema.",
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC2010001"
+   ],
+   "en": "What to do about PFAS is in the box above. The town's 2025 water report still gives these 2024 tests. Ask the town for a newer one, and what changed between April and October.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. El informe del agua de 2025 del pueblo todavía da estas pruebas de 2024. Pida al pueblo una más nueva, y pregunte qué cambió entre abril y octubre.",
+   "url": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+   "link": {
+    "en": "Open EPA's PFAS test results",
+    "es": "Abrir los resultados de PFAS de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250019"
+   ],
+   "en": "What to do about PFAS is in the box above. The numbers come from the water company's own report.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los números vienen del informe de la propia compañía de agua.",
+   "url": "https://www.myutility.us/sc/ccr25/277.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250013"
+   ],
+   "en": "What to do about PFAS is in the box above. The numbers come from the water company's own report.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. Los números vienen del informe de la propia compañía de agua.",
+   "url": "https://www.myutility.us/sc/ccr25/276.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC0450007"
+   ],
+   "en": "What to do about PFAS is in the box above. In a state test of the well in December 2022, PFOA was 13. Ask the company if the well is still in use.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. En una prueba estatal del pozo en diciembre de 2022, el PFOA dio 13. Pregunte a la compañía si el pozo todavía se usa.",
+   "url": "https://www.myutility.us/sc/ccr25/239.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3420002"
+   ],
+   "en": "What to do about PFAS is in the box above. The state's test there is years old. The company's 2024 water report says it also uses water from Bennettsville.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado que está ahí es de hace años. El informe del agua de 2024 dice que la compañía también usa agua de Bennettsville.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC4050004"
+   ],
+   "en": "What to do about PFAS is in the box above. The state's test there is years old.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado que está ahí es de hace años.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC4660105"
+   ],
+   "en": "What to do about PFAS is in the box above. The state's test there is years old.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado que está ahí es de hace años.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250054"
+   ],
+   "en": "What to do about PFAS is in the box above. The state's test there is years old. The company's 2025 water report gives no PFAS test.",
+   "es": "Lea qué hacer con los PFAS en el recuadro de arriba. La prueba del estado que está ahí es de hace años. El informe del agua de 2025 de la compañía no da ninguna prueba de PFAS.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250002"
+   ],
+   "en": "What to do about lead is in the box above. Ask the company if any of its pipes are lead, and what it will change.",
+   "es": "Lea qué hacer con el plomo en el recuadro de arriba. Pregunte a la compañía si alguno de sus tubos es de plomo, y qué va a cambiar.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC1550002"
+   ],
+   "en": "What to do about lead is in the box above. Ask for a newer test, and what is being done about the pipes.",
+   "es": "Lea qué hacer con el plomo en el recuadro de arriba. Pida una prueba más nueva, y pregunte qué están haciendo con los tubos.",
+   "url": "https://www.des.sc.gov/sites/des/files/Documents/BOW/Drinking%20Water%20Protection%20Program/Drinking%20Water%20Compliance/FISHING%20CREEK%20POA%20(SC1550002)%20T1%20PN%20PB%20ALE.pdf",
+   "link": {
+    "en": "Read the notice on the state's site",
+    "es": "Leer el aviso en el sitio del estado"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3850004"
+   ],
+   "en": "What to do about lead is in the box above. Ask the town if any of its pipes are lead, and what it will change.",
+   "es": "Lea qué hacer con el plomo en el recuadro de arriba. Pregunte al pueblo si alguno de sus tubos es de plomo, y qué va a cambiar.",
+   "url": "https://www.townofsantee-sc.org/sites/default/files/uploads/News/sc3850004-mccord-s-ferry-ccr-cy2025.pdf",
+   "link": {
+    "en": "Open the 2025 water report",
+    "es": "Abrir el informe del agua de 2025"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3410001"
+   ],
+   "en": "In October 2020 the state found 12 parts per trillion of PFOA, a forever chemical, in one of the city's eight wells. EPA's later tests found none in the water sent to homes. The coming federal limit is 4. Ask the city if that well is in use: 843-479-2442.",
+   "es": "En octubre de 2020 el estado encontró 12 partes por billón de PFOA, un químico eterno, en uno de los ocho pozos de la ciudad. Las pruebas posteriores de la EPA no encontraron nada en el agua que va a las casas. El límite federal que viene es 4. Pregunte a la ciudad si ese pozo se usa: 843-479-2442.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250077"
+   ],
+   "en": "In January 2023 the state found 15 parts per trillion of PFOS, a forever chemical, in one well here. In EPA's tests of the water sent to homes, PFOS averaged 3.7 (Ground Truth worked that out). The coming federal limit is 4. Ask if that well is in use: 803-345-0416.",
+   "es": "En enero de 2023 el estado encontró 15 partes por billón de PFOS, un químico eterno, en un pozo de aquí. En las pruebas de la EPA del agua que va a las casas, el PFOS promedió 3.7 (lo calculó Ground Truth). El límite federal que viene es 4. Pregunte si ese pozo se usa: 803-345-0416.",
+   "url": "https://www.des.sc.gov/sites/des/files/media/document/Groundwater%20Well%20Data_Final.pdf",
+   "link": {
+    "en": "Open the state's table of well tests",
+    "es": "Abrir la tabla estatal de pruebas de pozos"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC2220010"
+   ],
+   "en": "In 2020 the state found 12 parts per trillion of PFOS, a forever chemical, in the water here. In EPA's later tests it averaged 6.1 (Ground Truth worked that out). The coming federal limit is 4. Ask what the district plans to do: 843-237-9727.",
+   "es": "En 2020 el estado encontró 12 partes por billón de PFOS, un químico eterno, en el agua de aquí. En las pruebas posteriores de la EPA promedió 6.1 (lo calculó Ground Truth). El límite federal que viene es 4. Pregunte qué piensa hacer el distrito: 843-237-9727.",
+   "url": "https://des.sc.gov/sites/des/files/media/document/PFAS%20Drinking%20Water%20Strategy%20%28Data%29.pdf",
+   "link": {
+    "en": "Open the state's table of tests",
+    "es": "Abrir la tabla estatal de pruebas"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC0210005",
+    "SC2450021",
+    "SC4060012"
+   ],
+   "en": "In the newest lead test in EPA's file, 1 in 10 taps here had 15 parts per billion or more. That is right at the action level, not over it. No amount of lead is safe for a child. Use cold water to drink and cook, and ask for a test of your own tap.",
+   "es": "En la prueba de plomo más nueva del archivo de la EPA, 1 de cada 10 llaves de aquí tuvo 15 partes por mil millones o más. Eso está justo en el nivel de acción, no lo pasa. Ninguna cantidad de plomo es segura para un niño. Use agua fría para tomar y cocinar, y pida una prueba de su propia llave.",
+   "url": "https://echo.epa.gov/",
+   "link": {
+    "en": "Look up this system on EPA's site",
+    "es": "Buscar este sistema en el sitio de la EPA"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250063"
+   ],
+   "en": "The company's 2025 water report says 1 in 10 taps tested here had 38 parts per billion of lead or more. The highest was 58. The action level is 15. EPA's file has a newer test, for the period that ended June 30, 2026, with no lead found. Ask the company why they differ: 803-699-2422. Use cold water to drink and cook, and ask for a test of your own tap.",
+   "es": "El informe del agua de 2025 de la compañía dice que 1 de cada 10 llaves analizadas aquí tuvo 38 partes por mil millones de plomo o más. La más alta tuvo 58. El nivel de acción es 15. El archivo de la EPA tiene una prueba más nueva, del período que terminó el 30 de junio de 2026, sin plomo. Pregunte a la compañía por qué son distintos: 803-699-2422. Use agua fría para tomar y cocinar, y pida una prueba de su propia llave.",
+   "url": "https://www.myutility.us/sc/ccr25/425.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "systems": [
+    "SC3250050"
+   ],
+   "en": "The company's 2025 water report says 1 in 10 taps tested here had 21 parts per billion of lead or more. The highest was 27. The action level is 15. EPA's file has a newer test, for the period that ended June 30, 2026, with no lead found. Ask the company why they differ: 803-699-2422. Use cold water to drink and cook, and ask for a test of your own tap.",
+   "es": "El informe del agua de 2025 de la compañía dice que 1 de cada 10 llaves analizadas aquí tuvo 21 partes por mil millones de plomo o más. La más alta tuvo 27. El nivel de acción es 15. El archivo de la EPA tiene una prueba más nueva, del período que terminó el 30 de junio de 2026, sin plomo. Pregunte a la compañía por qué son distintos: 803-699-2422. Use agua fría para tomar y cocinar, y pida una prueba de su propia llave.",
+   "url": "https://www.myutility.us/sc/ccr25/162.pdf",
+   "link": {
+    "en": "Open the company's 2025 water report",
+    "es": "Abrir el informe del agua de 2025 de la compañía"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Not sure which water system is yours? Look at the name on your water bill, or ask your landlord. Most outlines on our map are EPA's estimates, and some systems have none. So a system listed here may not be yours, and yours may be missing. No bill and no system? You may be on a well.",
+   "es": "¿No sabe cuál es su sistema de agua? Mire el nombre en su recibo de agua, o pregunte al dueño de la casa. Casi todos los contornos de nuestro mapa son cálculos de la EPA, y algunos sistemas no tienen ninguno. Así que un sistema de esta lista quizás no sea el suyo, y el suyo puede faltar. ¿No tiene recibo ni sistema? Quizás usa un pozo.",
+   "url": "https://dww.des.sc.gov/DWW/",
+   "link": {
+    "en": "Look up a system in the state's records",
+    "es": "Buscar un sistema en los registros del estado"
+   }
+  },
+  {
+   "section": "water",
+   "en": "The state tested public water for PFAS (forever chemicals) from 2020 to 2023, and EPA tested larger systems from 2023 to 2025. Where this report gives PFAS advice in a box, a place tested averaged 12 parts per trillion or more. That line is ours, not the state's. The state has no limit of its own.",
+   "es": "El estado analizó los PFAS (químicos eternos) en el agua pública de 2020 a 2023, y la EPA analizó los sistemas más grandes de 2023 a 2025. Donde este informe da consejos sobre los PFAS en un recuadro, un punto analizado promedió 12 partes por billón o más. Esa línea es nuestra, no del estado. El estado no tiene un límite propio.",
+   "url": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas/pfas-bureau-water",
+   "link": {
+    "en": "Read the state's page on PFAS",
+    "es": "Leer la página del estado sobre los PFAS"
+   }
+  },
+  {
+   "section": "water",
+   "en": "Want to know if the pipe to your home is lead? Each water system must keep a list of its pipes. We found no one list for the whole state. The list shows what the pipes are made of, not what comes out of your tap. Ask your water company about your address.",
+   "es": "¿Quiere saber si el tubo que llega a su casa es de plomo? Cada sistema de agua debe tener una lista de sus tubos. No encontramos una sola lista para todo el estado. La lista dice de qué son los tubos, no lo que sale de su llave. Pregunte a su compañía de agua por su dirección.",
+   "url": "https://des.sc.gov/programs/bureau-water/drinking-water/lead-drinking-water",
+   "link": {
+    "en": "Read the state's page on lead in water",
+    "es": "Leer la página del estado sobre el plomo en el agua"
+   }
+  },
+  {
+   "section": "well",
+   "en": "The state lab has stopped taking home well samples for metals and minerals until about February 1, 2027. Its germ test ($20) still runs. To test for lead, nitrate or arsenic before then, ask the state's well line for a certified private lab: 1-888-761-5989. Ask the lab its price first.",
+   "es": "El laboratorio del estado dejó de recibir muestras de pozos de casa para metales y minerales hasta cerca del 1 de febrero de 2027. Su prueba de gérmenes ($20) sigue. Para analizar plomo, nitrato o arsénico antes de esa fecha, pida un laboratorio privado certificado a la línea estatal de pozos: 1-888-761-5989. Pregunte antes el precio.",
+   "url": "https://des.sc.gov/programs/bureau-water/residential-wells/well-water-quality-testing-services",
+   "link": {
+    "en": "Read the state's page on well tests",
+    "es": "Leer la página del estado sobre pruebas de pozos"
+   }
+  },
+  {
+   "section": "well",
+   "en": "Home well? You can apply to the state for a free PFAS (forever chemicals) test. The form is on its page, in English and Spanish. Nobody checks a home well unless the owner asks.",
+   "es": "¿Usa un pozo en casa? Puede pedir al estado una prueba gratis de PFAS (químicos eternos). El formulario está en su página, en inglés y español. Nadie revisa un pozo de casa si el dueño no lo pide.",
+   "url": "https://des.sc.gov/programs/bureau-water/and-polyfluoroalkyl-substances-pfas",
+   "link": {
+    "en": "Read the state's page and apply",
+    "es": "Leer la página del estado y pedir la prueba"
+   }
+  },
+  {
+   "section": "nearby",
+   "zips": [
+    "29643",
+    "29672",
+    "29678",
+    "29693"
+   ],
+   "en": "The state has an advisory for toxic algae on part of Lake Hartwell, near the Friendship boat ramp and Coneross Creek in Oconee County. It was still posted on December 30, 2026. Don't swim there, and keep dogs out. It may have ended since. Ask the state: 803-898-3432.",
+   "es": "El estado tiene un aviso por algas tóxicas en una parte del lago Hartwell, cerca de la rampa Friendship y del arroyo Coneross, en el condado de Oconee. Seguía publicado el 30 de diciembre de 2026. No nade ahí, y no deje entrar a los perros. Quizás ya terminó. Pregunte al estado: 803-898-3432.",
+   "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/harmful-algal-blooms",
+   "link": {
+    "en": "See the state's list of algae advisories",
+    "es": "Ver la lista estatal de avisos por algas"
+   }
+  },
+  {
+   "section": "nearby",
+   "zips": [
+    "29105",
+    "29129",
+    "29137",
+    "29164",
+    "29801",
+    "29803",
+    "29805",
+    "29809",
+    "29810",
+    "29812",
+    "29816",
+    "29817",
+    "29826",
+    "29827",
+    "29828",
+    "29829",
+    "29831",
+    "29834",
+    "29836",
+    "29841",
+    "29842",
+    "29849",
+    "29851",
+    "29853",
+    "29856",
+    "29932"
+   ],
+   "en": "The Savannah River Site is a federal nuclear site of about 310 square miles in Aiken, Barnwell and Allendale counties. EPA lists it for cleanup. This report can't tell you if anything from it reaches your home. The state runs its own checks there and posts the results.",
+   "es": "El Savannah River Site es un sitio nuclear federal de unas 310 millas cuadradas en los condados de Aiken, Barnwell y Allendale. La EPA lo tiene en su lista de limpieza. Este informe no puede decirle si algo de ahí llega a su casa. El estado hace sus propias revisiones ahí y publica los resultados.",
+   "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/savannah-river-site",
+   "link": {
+    "en": "Read the state's page on the site",
+    "es": "Leer la página del estado sobre el sitio"
+   }
+  },
+  {
+   "section": "home",
+   "en": "Behind on power or gas? Call the company and ask for a payment plan. A company the state regulates should not cut you off when 48 hours of very cold weather are forecast, or a day with a heat index of 105 or more. No help from it? Call the state's consumer office: 1-800-922-1531. For help paying, dial 2-1-1.",
+   "es": "¿Está atrasado con la luz o el gas? Llame a la compañía y pida un plan de pagos. Una compañía que el estado regula no debe cortarle el servicio cuando se pronostican 48 horas de mucho frío, o un día con índice de calor de 105 o más. ¿No le ayuda? Llame a la oficina estatal del consumidor: 1-800-922-1531. Para ayuda con el pago, marque 2-1-1.",
+   "url": "https://ors.sc.gov/sites/scors/files/Documents/2026/consumers/electric-%26-natural-gas/images/electric-and-natural-gas-safety-net-11122026-updated.pdf",
+   "link": {
+    "en": "Read the state's leaflet",
+    "es": "Leer el folleto del estado"
+   }
+  },
+  {
+   "section": "air",
+   "zips": [
+    "29105",
+    "29129",
+    "29137",
+    "29164",
+    "29801",
+    "29803",
+    "29805",
+    "29809",
+    "29816",
+    "29821",
+    "29824",
+    "29828",
+    "29829",
+    "29831",
+    "29832",
+    "29834",
+    "29838",
+    "29841",
+    "29842",
+    "29847",
+    "29851",
+    "29856",
+    "29860"
+   ],
+   "en": "EPA wrote to the state in September 2026 that it may list Aiken and Edgefield counties, with the Augusta area, as not meeting the 9.0 limit for fine particles (soot). It was not final when we checked in December 2026. EPA has to decide by February 6, 2027. Check AirNow before you exercise outside.",
+   "es": "La EPA escribió al estado en septiembre de 2026 que puede poner a los condados de Aiken y Edgefield, junto con la zona de Augusta, como que no cumplen el límite de 9.0 para las partículas finas (hollín). No era definitivo cuando revisamos en diciembre de 2026. La EPA tiene que decidir antes del 6 de febrero de 2027. Mire AirNow antes de hacer ejercicio afuera.",
+   "url": "https://www.epa.gov/system/files/documents/2026-10/9.29.26-signed-region-4_south-carolina_120-day-letter-2026.pdf",
+   "link": {
+    "en": "Read EPA's letter",
+    "es": "Leer la carta de la EPA"
+   }
+  },
+  {
+   "section": "air",
+   "en": "It is against state law to burn trash, even in a barrel. To burn yard waste outside city limits, tell the Forestry Commission first, and check your county's rules. For smoke or a strong smell from a business, call the state: 803-898-3432. A fire out of control? Call 911.",
+   "es": "La ley del estado prohíbe quemar basura, aun en un barril. Para quemar ramas y hojas fuera de los límites de la ciudad, avise antes a la Comisión Forestal, y revise las reglas de su condado. Por humo o un olor fuerte de un negocio, llame al estado: 803-898-3432. ¿Un fuego fuera de control? Llame al 911.",
+   "url": "https://des.sc.gov/programs/bureau-air-quality/air-pollutants/open-burning",
+   "link": {
+    "en": "Read the burning rules",
+    "es": "Leer las reglas de las quemas"
+   }
+  },
+  {
+   "section": "climate",
+   "zips": [
+    "29082",
+    "29401",
+    "29403",
+    "29404",
+    "29405",
+    "29406",
+    "29407",
+    "29409",
+    "29410",
+    "29412",
+    "29414",
+    "29418",
+    "29420",
+    "29424",
+    "29425",
+    "29426",
+    "29429",
+    "29431",
+    "29434",
+    "29435",
+    "29436",
+    "29437",
+    "29438",
+    "29439",
+    "29440",
+    "29445",
+    "29446",
+    "29448",
+    "29449",
+    "29450",
+    "29451",
+    "29452",
+    "29453",
+    "29455",
+    "29456",
+    "29458",
+    "29461",
+    "29464",
+    "29466",
+    "29468",
+    "29469",
+    "29470",
+    "29471",
+    "29472",
+    "29474",
+    "29475",
+    "29477",
+    "29479",
+    "29481",
+    "29482",
+    "29483",
+    "29485",
+    "29486",
+    "29487",
+    "29488",
+    "29492",
+    "29493",
+    "29511",
+    "29526",
+    "29527",
+    "29544",
+    "29545",
+    "29554",
+    "29566",
+    "29568",
+    "29569",
+    "29572",
+    "29575",
+    "29576",
+    "29577",
+    "29579",
+    "29581",
+    "29582",
+    "29585",
+    "29588",
+    "29902",
+    "29904",
+    "29905",
+    "29906",
+    "29907",
+    "29909",
+    "29910",
+    "29912",
+    "29915",
+    "29920",
+    "29926",
+    "29927",
+    "29928",
+    "29929",
+    "29934",
+    "29935",
+    "29936",
+    "29940",
+    "29941",
+    "29943",
+    "29945"
+   ],
+   "en": "Live near the coast? The state has hurricane zones. Look yours up before a storm, because officials say who must leave by zone. If your zone is told to go, go early.",
+   "es": "¿Vive cerca de la costa? El estado tiene zonas de huracán. Busque la suya antes de una tormenta, porque las autoridades dicen por zona quién debe irse. Si a su zona le dicen que salga, salga temprano.",
+   "url": "https://www.scemd.org/prepare/know-your-zone/",
+   "link": {
+    "en": "Find your hurricane zone",
+    "es": "Buscar su zona de huracán"
+   }
+  },
+  {
+   "section": "moving",
+   "en": "Buying a home? The state's seller form asks about the water supply, sewer or septic, flooding and other problems. A seller can answer \"no representation\", which means they aren't telling you. If you see that, ask in writing, and get your own tests before you sign.",
+   "es": "¿Va a comprar una casa? El formulario estatal del vendedor pregunta por el agua, el drenaje o el sistema séptico, las inundaciones y otros problemas. El vendedor puede contestar \"no representation\", que quiere decir que no le está diciendo. Si ve eso, pregunte por escrito, y haga sus propias pruebas antes de firmar.",
+   "url": "https://llr.sc.gov/re/recpdf/Property-Condition-Disclosure-Statement-06.2025.pdf",
+   "link": {
+    "en": "Open the state's seller form",
+    "es": "Abrir el formulario estatal del vendedor"
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29405",
+    "29414",
+    "29418",
+    "29420",
+    "29485"
+   ],
+   "en": "Do you fish in the Ashley River, from State Road 165 to Highway 526? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Ashley, desde State Road 165 hasta la Highway 526? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of the Ashley River",
+       "es": "de parte del río Ashley"
+      },
+      "zips": [
+       "29405",
+       "29414",
+       "29418",
+       "29420",
+       "29485"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29440"
+   ],
+   "en": "Do you fish in Black Mingo Creek, in Georgetown County? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en Black Mingo Creek, en el condado de Georgetown? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of Black Mingo Creek",
+       "es": "de parte de Black Mingo Creek"
+      },
+      "zips": [
+       "29440"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29001",
+    "29051",
+    "29056",
+    "29102",
+    "29111",
+    "29440",
+    "29510",
+    "29556",
+    "29590"
+   ],
+   "en": "Do you fish in the Black River? The state says no one should eat largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Black? El estado dice que nadie coma lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "largemouth bass",
+       "es": "lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the Black River",
+       "es": "del río Black"
+      },
+      "zips": [
+       "29001",
+       "29051",
+       "29056",
+       "29102",
+       "29111",
+       "29440",
+       "29510",
+       "29556",
+       "29590"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29446",
+    "29916",
+    "29945"
+   ],
+   "en": "Do you fish in the Combahee River, down to U.S. 17? The state says no one should eat bowfin (mudfish), chain pickerel or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Combahee, hasta la U.S. 17? El estado dice que nadie coma bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel or largemouth bass",
+       "es": "bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the Combahee River",
+       "es": "de parte del río Combahee"
+      },
+      "zips": [
+       "29446",
+       "29916",
+       "29945"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29916",
+    "29936",
+    "29945"
+   ],
+   "en": "Do you fish in the Coosawhatchie River, in Jasper County? The state says no one should eat bowfin (mudfish), chain pickerel, largemouth bass or warmouth from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Coosawhatchie, en el condado de Jasper? El estado dice que nadie coma bowfin (mudfish), chain pickerel, lobina negra (largemouth bass) ni warmouth de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel, largemouth bass or warmouth",
+       "es": "bowfin (mudfish), chain pickerel, lobina negra (largemouth bass) ni warmouth"
+      },
+      "from": {
+       "en": "part of the Coosawhatchie River",
+       "es": "de parte del río Coosawhatchie"
+      },
+      "zips": [
+       "29916",
+       "29936",
+       "29945"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29426",
+    "29432",
+    "29435",
+    "29437",
+    "29449",
+    "29452",
+    "29471",
+    "29472",
+    "29474",
+    "29477",
+    "29481",
+    "29488"
+   ],
+   "en": "Do you fish in the Edisto River, down to Willtown Bluff? The state says no one should eat bowfin (mudfish), chain pickerel, channel catfish, flathead catfish or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Edisto, hasta Willtown Bluff? El estado dice que nadie coma bowfin (mudfish), chain pickerel, bagre de canal (channel catfish), bagre flathead ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel, channel catfish, flathead catfish or largemouth bass",
+       "es": "bowfin (mudfish), chain pickerel, bagre de canal (channel catfish), bagre flathead ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the Edisto River",
+       "es": "de parte del río Edisto"
+      },
+      "zips": [
+       "29426",
+       "29432",
+       "29435",
+       "29437",
+       "29449",
+       "29452",
+       "29471",
+       "29472",
+       "29474",
+       "29477",
+       "29481",
+       "29488"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29018",
+    "29030",
+    "29048",
+    "29059",
+    "29436",
+    "29437",
+    "29448",
+    "29472"
+   ],
+   "en": "Do you fish in Four Hole Swamp? The state says no one should eat bowfin (mudfish), chain pickerel or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en Four Hole Swamp? El estado dice que nadie coma bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel or largemouth bass",
+       "es": "bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "Four Hole Swamp",
+       "es": "de Four Hole Swamp"
+      },
+      "zips": [
+       "29018",
+       "29030",
+       "29048",
+       "29059",
+       "29436",
+       "29437",
+       "29448",
+       "29472"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29605",
+    "29607"
+   ],
+   "en": "Do you fish in Lake Conestee? The state says no one should eat largemouth bass or redear sunfish from there, because of mercury and chlordane, an old bug killer. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el lago Conestee? El estado dice que nadie coma lobina negra (largemouth bass) ni redear sunfish de ahí, por el mercurio y el clordano, un insecticida viejo. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "largemouth bass or redear sunfish",
+       "es": "lobina negra (largemouth bass) ni redear sunfish"
+      },
+      "from": {
+       "en": "Lake Conestee",
+       "es": "del lago Conestee"
+      },
+      "zips": [
+       "29605",
+       "29607"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29101",
+    "29550"
+   ],
+   "en": "Do you fish in Lake H.B. Robinson? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el lago H.B. Robinson? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "Lake H.B. Robinson",
+       "es": "del lago H.B. Robinson"
+      },
+      "zips": [
+       "29101",
+       "29550"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29625",
+    "29630",
+    "29631",
+    "29657",
+    "29670",
+    "29671",
+    "29672",
+    "29678",
+    "29682",
+    "29689"
+   ],
+   "en": "Do you fish in the Twelve Mile Creek or Seneca River arm of Lake Hartwell? The state says no one should eat any fish from there, because of PCBs, old factory chemicals. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en los brazos Twelve Mile Creek o Seneca River del lago Hartwell? El estado dice que nadie coma ningún pescado de ahí, por los PCB, químicos viejos de fábricas. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "any fish",
+       "es": "ningún pescado"
+      },
+      "from": {
+       "en": "two arms of Lake Hartwell",
+       "es": "de dos brazos del lago Hartwell"
+      },
+      "zips": [
+       "29625",
+       "29630",
+       "29631",
+       "29657",
+       "29670",
+       "29671",
+       "29672",
+       "29678",
+       "29682",
+       "29689"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29621",
+    "29625",
+    "29626",
+    "29643",
+    "29684",
+    "29689",
+    "29693"
+   ],
+   "en": "Do you fish in Lake Hartwell? The state says no one should eat hybrid bass or striped bass from there, because of PCBs, old factory chemicals. On the Tugaloo arm, Georgia's advice covers the ones over 16 inches. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el lago Hartwell? El estado dice que nadie coma lobina híbrida ni lobina rayada (striped bass) de ahí, por los PCB, químicos viejos de fábricas. En el brazo Tugaloo, el consejo de Georgia es para los de más de 16 pulgadas. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "hybrid bass or striped bass",
+       "es": "lobina híbrida ni lobina rayada (striped bass)"
+      },
+      "from": {
+       "en": "Lake Hartwell",
+       "es": "del lago Hartwell"
+      },
+      "zips": [
+       "29621",
+       "29625",
+       "29626",
+       "29643",
+       "29684",
+       "29689",
+       "29693"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29512"
+   ],
+   "en": "Do you fish in the Diversion Lake at Lake Wallace? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el Diversion Lake del lago Wallace? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "the Diversion Lake at Lake Wallace",
+       "es": "del Diversion Lake del lago Wallace"
+      },
+      "zips": [
+       "29512"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29828",
+    "29834",
+    "29851"
+   ],
+   "en": "Do you fish in Langley Pond? The state says no one should eat channel catfish or largemouth bass from there, because of mercury and PCBs, old factory chemicals. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el estanque Langley? El estado dice que nadie coma bagre de canal (channel catfish) ni lobina negra (largemouth bass) de ahí, por el mercurio y los PCB, químicos viejos de fábricas. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "channel catfish or largemouth bass",
+       "es": "bagre de canal (channel catfish) ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "Langley Pond",
+       "es": "del estanque Langley"
+      },
+      "zips": [
+       "29828",
+       "29834",
+       "29851"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29525",
+    "29527",
+    "29536",
+    "29543",
+    "29544",
+    "29546",
+    "29547",
+    "29563",
+    "29567",
+    "29570",
+    "29571",
+    "29574",
+    "29581"
+   ],
+   "en": "Do you fish in the Little Pee Dee River? The state says no one should eat blue catfish, bowfin (mudfish), chain pickerel, flathead catfish or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Little Pee Dee? El estado dice que nadie coma bagre azul (blue catfish), bowfin (mudfish), chain pickerel, bagre flathead ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "blue catfish, bowfin (mudfish), chain pickerel, flathead catfish or largemouth bass",
+       "es": "bagre azul (blue catfish), bowfin (mudfish), chain pickerel, bagre flathead ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the Little Pee Dee River",
+       "es": "del río Little Pee Dee"
+      },
+      "zips": [
+       "29525",
+       "29527",
+       "29536",
+       "29543",
+       "29544",
+       "29546",
+       "29547",
+       "29563",
+       "29567",
+       "29570",
+       "29571",
+       "29574",
+       "29581"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29003",
+    "29042",
+    "29081",
+    "29082",
+    "29432",
+    "29475",
+    "29481",
+    "29817",
+    "29843",
+    "29929",
+    "29945"
+   ],
+   "en": "Do you fish in the Little Salkehatchie River? The state says no one should eat bowfin (mudfish) or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Little Salkehatchie? El estado dice que nadie coma bowfin (mudfish) ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or largemouth bass",
+       "es": "bowfin (mudfish) ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the Little Salkehatchie River",
+       "es": "del río Little Salkehatchie"
+      },
+      "zips": [
+       "29003",
+       "29042",
+       "29081",
+       "29082",
+       "29432",
+       "29475",
+       "29481",
+       "29817",
+       "29843",
+       "29929",
+       "29945"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29581"
+   ],
+   "en": "Do you fish in the Lumber River? The state says no one should eat bowfin (mudfish), channel catfish, flathead catfish or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Lumber? El estado dice que nadie coma bowfin (mudfish), bagre de canal (channel catfish), bagre flathead ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), channel catfish, flathead catfish or largemouth bass",
+       "es": "bowfin (mudfish), bagre de canal (channel catfish), bagre flathead ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the Lumber River",
+       "es": "del río Lumber"
+      },
+      "zips": [
+       "29581"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29009",
+    "29010",
+    "29069",
+    "29080",
+    "29101",
+    "29114",
+    "29161",
+    "29530",
+    "29541",
+    "29555",
+    "29560",
+    "29583",
+    "29591"
+   ],
+   "en": "Do you fish in the Lynches River, from U.S. 15 to the Great Pee Dee River? The state says no one should eat bowfin (mudfish) or channel catfish from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Lynches, desde la U.S. 15 hasta el río Great Pee Dee? El estado dice que nadie coma bowfin (mudfish) ni bagre de canal (channel catfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or channel catfish",
+       "es": "bowfin (mudfish) ni bagre de canal (channel catfish)"
+      },
+      "from": {
+       "en": "part of the Lynches River",
+       "es": "de parte del río Lynches"
+      },
+      "zips": [
+       "29009",
+       "29010",
+       "29069",
+       "29080",
+       "29101",
+       "29114",
+       "29161",
+       "29530",
+       "29541",
+       "29555",
+       "29560",
+       "29583",
+       "29591"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29909",
+    "29927",
+    "29936"
+   ],
+   "en": "Do you fish in the New River, in Jasper County down to Cook Landing? The state says no one should eat bowfin (mudfish) or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río New, en el condado de Jasper hasta Cook Landing? El estado dice que nadie coma bowfin (mudfish) ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or largemouth bass",
+       "es": "bowfin (mudfish) ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the New River",
+       "es": "de parte del río New"
+      },
+      "zips": [
+       "29909",
+       "29927",
+       "29936"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29038",
+    "29039",
+    "29107",
+    "29112",
+    "29115",
+    "29118",
+    "29133",
+    "29432"
+   ],
+   "en": "Do you fish in the North Fork Edisto River, in Orangeburg County? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río North Fork Edisto, en el condado de Orangeburg? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of the North Fork Edisto River",
+       "es": "de parte del río North Fork Edisto"
+      },
+      "zips": [
+       "29038",
+       "29039",
+       "29107",
+       "29112",
+       "29115",
+       "29118",
+       "29133",
+       "29432"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29426"
+   ],
+   "en": "Do you fish in Penny Creek, in Charleston County? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en Penny Creek, en el condado de Charleston? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of Penny Creek",
+       "es": "de parte de Penny Creek"
+      },
+      "zips": [
+       "29426"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29001",
+    "29056",
+    "29102",
+    "29111",
+    "29150",
+    "29153"
+   ],
+   "en": "Do you fish in the Pocotaligo River, from Sumter to the Black River? The state says no one should eat bowfin (mudfish), chain pickerel or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Pocotaligo, desde Sumter hasta el río Black? El estado dice que nadie coma bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel or largemouth bass",
+       "es": "bowfin (mudfish), chain pickerel ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the Pocotaligo River",
+       "es": "de parte del río Pocotaligo"
+      },
+      "zips": [
+       "29001",
+       "29056",
+       "29102",
+       "29111",
+       "29150",
+       "29153"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29546"
+   ],
+   "en": "Do you fish in Russ Creek, in Marion County? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en Russ Creek, en el condado de Marion? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of Russ Creek",
+       "es": "de parte de Russ Creek"
+      },
+      "zips": [
+       "29546"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29081",
+    "29827",
+    "29843",
+    "29849",
+    "29911",
+    "29924",
+    "29929",
+    "29944"
+   ],
+   "en": "Do you fish in the Salkehatchie River, from U.S. 301 to the Combahee River? The state says no one should eat bowfin (mudfish) from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Salkehatchie, desde la U.S. 301 hasta el río Combahee? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of the Salkehatchie River",
+       "es": "de parte del río Salkehatchie"
+      },
+      "zips": [
+       "29081",
+       "29827",
+       "29843",
+       "29849",
+       "29911",
+       "29924",
+       "29929",
+       "29944"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29810",
+    "29831",
+    "29836",
+    "29841",
+    "29842",
+    "29860",
+    "29918",
+    "29922",
+    "29932"
+   ],
+   "en": "Do you fish in the Savannah River, from Stevens Creek to S.C. 119? The state says no one should eat bowfin (mudfish) from there, because of mercury. Some fish there also hold cesium-137 and strontium-90, which are radioactive. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Savannah, desde Stevens Creek hasta la S.C. 119? El estado dice que nadie coma bowfin (mudfish) de ahí, por el mercurio. Algunos peces de ahí también tienen cesio-137 y estroncio-90, que son radiactivos. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish)",
+       "es": "bowfin (mudfish)"
+      },
+      "from": {
+       "en": "part of the Savannah River",
+       "es": "de parte del río Savannah"
+      },
+      "zips": [
+       "29810",
+       "29831",
+       "29836",
+       "29841",
+       "29842",
+       "29860",
+       "29918",
+       "29922",
+       "29932"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29922",
+    "29927",
+    "29943"
+   ],
+   "en": "Do you fish in the lower Savannah River, from S.C. 119 to U.S. 17? The state says no one should eat bowfin (mudfish) or largemouth bass from there, because of mercury. Some fish there also hold cesium-137 and strontium-90, which are radioactive. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el bajo río Savannah, desde la S.C. 119 hasta la U.S. 17? El estado dice que nadie coma bowfin (mudfish) ni lobina negra (largemouth bass) de ahí, por el mercurio. Algunos peces de ahí también tienen cesio-137 y estroncio-90, que son radiactivos. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or largemouth bass",
+       "es": "bowfin (mudfish) ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the lower Savannah River",
+       "es": "del bajo río Savannah"
+      },
+      "zips": [
+       "29922",
+       "29927",
+       "29943"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29223"
+   ],
+   "en": "Do you fish in the lake at Sesquicentennial State Park? The state says no one should eat largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el lago del parque estatal Sesquicentennial? El estado dice que nadie coma lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "largemouth bass",
+       "es": "lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "the lake at Sesquicentennial State Park",
+       "es": "del lago del parque estatal Sesquicentennial"
+      },
+      "zips": [
+       "29223"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29003",
+    "29038",
+    "29042",
+    "29113",
+    "29137",
+    "29146",
+    "29164",
+    "29817",
+    "29853",
+    "29856"
+   ],
+   "en": "Do you fish in the South Fork Edisto River, from Aiken State Park down? The state says no one should eat bowfin (mudfish), chain pickerel, flathead catfish or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río South Fork Edisto, desde Aiken State Park río abajo? El estado dice que nadie coma bowfin (mudfish), chain pickerel, bagre flathead ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish), chain pickerel, flathead catfish or largemouth bass",
+       "es": "bowfin (mudfish), chain pickerel, bagre flathead ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the South Fork Edisto River",
+       "es": "de parte del río South Fork Edisto"
+      },
+      "zips": [
+       "29003",
+       "29038",
+       "29042",
+       "29113",
+       "29137",
+       "29146",
+       "29164",
+       "29817",
+       "29853",
+       "29856"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29440",
+    "29453",
+    "29458"
+   ],
+   "en": "Do you fish in the South Santee River, down to the U.S. 17/701 bridge? The state says no one should eat bowfin (mudfish) or flathead catfish from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río South Santee, hasta el puente de la U.S. 17/701? El estado dice que nadie coma bowfin (mudfish) ni bagre flathead de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or flathead catfish",
+       "es": "bowfin (mudfish) ni bagre flathead"
+      },
+      "from": {
+       "en": "part of the South Santee River",
+       "es": "de parte del río South Santee"
+      },
+      "zips": [
+       "29440",
+       "29453",
+       "29458"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29440",
+    "29526",
+    "29527",
+    "29566",
+    "29568",
+    "29576",
+    "29585",
+    "29588"
+   ],
+   "en": "Do you fish in the Waccamaw River, from the North Carolina line to U.S. 17? The state says no one should eat bowfin (mudfish) or largemouth bass from there, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el río Waccamaw, desde la línea con Carolina del Norte hasta la U.S. 17? El estado dice que nadie coma bowfin (mudfish) ni lobina negra (largemouth bass) de ahí, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "bowfin (mudfish) or largemouth bass",
+       "es": "bowfin (mudfish) ni lobina negra (largemouth bass)"
+      },
+      "from": {
+       "en": "part of the Waccamaw River",
+       "es": "de parte del río Waccamaw"
+      },
+      "zips": [
+       "29440",
+       "29526",
+       "29527",
+       "29566",
+       "29568",
+       "29576",
+       "29585",
+       "29588"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29082",
+    "29401",
+    "29403",
+    "29404",
+    "29405",
+    "29406",
+    "29407",
+    "29409",
+    "29412",
+    "29414",
+    "29418",
+    "29424",
+    "29425",
+    "29426",
+    "29429",
+    "29435",
+    "29438",
+    "29439",
+    "29440",
+    "29446",
+    "29449",
+    "29451",
+    "29452",
+    "29455",
+    "29456",
+    "29458",
+    "29464",
+    "29466",
+    "29470",
+    "29474",
+    "29475",
+    "29481",
+    "29482",
+    "29487",
+    "29488",
+    "29493",
+    "29511",
+    "29526",
+    "29527",
+    "29544",
+    "29545",
+    "29554",
+    "29566",
+    "29568",
+    "29569",
+    "29572",
+    "29575",
+    "29576",
+    "29577",
+    "29579",
+    "29581",
+    "29582",
+    "29585",
+    "29588",
+    "29902",
+    "29904",
+    "29905",
+    "29906",
+    "29907",
+    "29909",
+    "29910",
+    "29912",
+    "29915",
+    "29920",
+    "29926",
+    "29927",
+    "29928",
+    "29929",
+    "29934",
+    "29935",
+    "29936",
+    "29940",
+    "29941",
+    "29943",
+    "29945"
+   ],
+   "en": "Do you fish in the sea? The state says no one should eat shark, or king mackerel over 39 inches, from the coast here, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Pesca en el mar? El estado dice que nadie coma tiburón, ni king mackerel de más de 39 pulgadas, de esta costa, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   },
+   "fish": {
+    "as_of": "2026-12-30",
+    "none": [
+     {
+      "what": {
+       "en": "shark or king mackerel over 39 inches",
+       "es": "tiburón ni king mackerel de más de 39 pulgadas"
+      },
+      "from": {
+       "en": "the sea",
+       "es": "del mar"
+      },
+      "zips": [
+       "29082",
+       "29401",
+       "29403",
+       "29404",
+       "29405",
+       "29406",
+       "29407",
+       "29409",
+       "29412",
+       "29414",
+       "29418",
+       "29424",
+       "29425",
+       "29426",
+       "29429",
+       "29435",
+       "29438",
+       "29439",
+       "29440",
+       "29446",
+       "29449",
+       "29451",
+       "29452",
+       "29455",
+       "29456",
+       "29458",
+       "29464",
+       "29466",
+       "29470",
+       "29474",
+       "29475",
+       "29481",
+       "29482",
+       "29487",
+       "29488",
+       "29493",
+       "29511",
+       "29526",
+       "29527",
+       "29544",
+       "29545",
+       "29554",
+       "29566",
+       "29568",
+       "29569",
+       "29572",
+       "29575",
+       "29576",
+       "29577",
+       "29579",
+       "29581",
+       "29582",
+       "29585",
+       "29588",
+       "29902",
+       "29904",
+       "29905",
+       "29906",
+       "29907",
+       "29909",
+       "29910",
+       "29912",
+       "29915",
+       "29920",
+       "29926",
+       "29927",
+       "29928",
+       "29929",
+       "29934",
+       "29935",
+       "29936",
+       "29940",
+       "29941",
+       "29943",
+       "29945"
+      ],
+      "short": {
+       "en": "some kinds of fish",
+       "es": "ciertos peces"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "fish",
+   "zips": [
+    "29001",
+    "29003",
+    "29006",
+    "29009",
+    "29010",
+    "29014",
+    "29015",
+    "29016",
+    "29018",
+    "29020",
+    "29030",
+    "29031",
+    "29032",
+    "29033",
+    "29036",
+    "29037",
+    "29038",
+    "29039",
+    "29040",
+    "29042",
+    "29044",
+    "29045",
+    "29046",
+    "29047",
+    "29048",
+    "29051",
+    "29052",
+    "29053",
+    "29054",
+    "29055",
+    "29056",
+    "29058",
+    "29059",
+    "29061",
+    "29062",
+    "29063",
+    "29065",
+    "29067",
+    "29069",
+    "29070",
+    "29072",
+    "29073",
+    "29074",
+    "29075",
+    "29078",
+    "29079",
+    "29080",
+    "29081",
+    "29101",
+    "29102",
+    "29104",
+    "29105",
+    "29107",
+    "29108",
+    "29111",
+    "29112",
+    "29113",
+    "29114",
+    "29115",
+    "29117",
+    "29118",
+    "29122",
+    "29123",
+    "29125",
+    "29126",
+    "29127",
+    "29128",
+    "29129",
+    "29130",
+    "29133",
+    "29135",
+    "29137",
+    "29138",
+    "29142",
+    "29145",
+    "29146",
+    "29148",
+    "29150",
+    "29152",
+    "29153",
+    "29154",
+    "29160",
+    "29161",
+    "29162",
+    "29163",
+    "29164",
+    "29166",
+    "29168",
+    "29169",
+    "29170",
+    "29172",
+    "29175",
+    "29177",
+    "29178",
+    "29180",
+    "29201",
+    "29203",
+    "29204",
+    "29205",
+    "29206",
+    "29207",
+    "29208",
+    "29209",
+    "29210",
+    "29212",
+    "29223",
+    "29225",
+    "29229",
+    "29301",
+    "29302",
+    "29303",
+    "29306",
+    "29307",
+    "29316",
+    "29320",
+    "29321",
+    "29322",
+    "29323",
+    "29324",
+    "29325",
+    "29329",
+    "29330",
+    "29331",
+    "29332",
+    "29333",
+    "29334",
+    "29335",
+    "29338",
+    "29340",
+    "29341",
+    "29346",
+    "29349",
+    "29351",
+    "29353",
+    "29355",
+    "29356",
+    "29360",
+    "29364",
+    "29365",
+    "29368",
+    "29369",
+    "29370",
+    "29372",
+    "29373",
+    "29374",
+    "29375",
+    "29376",
+    "29377",
+    "29378",
+    "29379",
+    "29384",
+    "29385",
+    "29388",
+    "29410",
+    "29420",
+    "29431",
+    "29432",
+    "29434",
+    "29436",
+    "29437",
+    "29445",
+    "29448",
+    "29450",
+    "29453",
+    "29461",
+    "29468",
+    "29469",
+    "29471",
+    "29472",
+    "29477",
+    "29479",
+    "29483",
+    "29485",
+    "29486",
+    "29492",
+    "29501",
+    "29505",
+    "29506",
+    "29510",
+    "29512",
+    "29516",
+    "29518",
+    "29519",
+    "29520",
+    "29525",
+    "29530",
+    "29532",
+    "29536",
+    "29540",
+    "29541",
+    "29543",
+    "29546",
+    "29547",
+    "29550",
+    "29555",
+    "29556",
+    "29560",
+    "29563",
+    "29564",
+    "29565",
+    "29567",
+    "29570",
+    "29571",
+    "29574",
+    "29580",
+    "29583",
+    "29584",
+    "29589",
+    "29590",
+    "29591",
+    "29592",
+    "29593",
+    "29594",
+    "29596",
+    "29601",
+    "29605",
+    "29607",
+    "29609",
+    "29611",
+    "29613",
+    "29614",
+    "29615",
+    "29617",
+    "29620",
+    "29621",
+    "29624",
+    "29625",
+    "29626",
+    "29627",
+    "29628",
+    "29630",
+    "29631",
+    "29634",
+    "29635",
+    "29638",
+    "29639",
+    "29640",
+    "29642",
+    "29643",
+    "29644",
+    "29645",
+    "29646",
+    "29649",
+    "29650",
+    "29651",
+    "29653",
+    "29654",
+    "29655",
+    "29657",
+    "29658",
+    "29659",
+    "29661",
+    "29662",
+    "29664",
+    "29665",
+    "29666",
+    "29667",
+    "29669",
+    "29670",
+    "29671",
+    "29672",
+    "29673",
+    "29676",
+    "29678",
+    "29680",
+    "29681",
+    "29682",
+    "29683",
+    "29684",
+    "29685",
+    "29686",
+    "29687",
+    "29689",
+    "29690",
+    "29691",
+    "29692",
+    "29693",
+    "29696",
+    "29697",
+    "29702",
+    "29704",
+    "29706",
+    "29707",
+    "29708",
+    "29709",
+    "29710",
+    "29712",
+    "29714",
+    "29715",
+    "29717",
+    "29718",
+    "29720",
+    "29724",
+    "29726",
+    "29727",
+    "29728",
+    "29729",
+    "29730",
+    "29732",
+    "29733",
+    "29741",
+    "29742",
+    "29743",
+    "29745",
+    "29801",
+    "29803",
+    "29805",
+    "29809",
+    "29810",
+    "29812",
+    "29816",
+    "29817",
+    "29819",
+    "29821",
+    "29824",
+    "29826",
+    "29827",
+    "29828",
+    "29829",
+    "29831",
+    "29832",
+    "29834",
+    "29835",
+    "29836",
+    "29838",
+    "29840",
+    "29841",
+    "29842",
+    "29843",
+    "29844",
+    "29845",
+    "29847",
+    "29848",
+    "29849",
+    "29851",
+    "29853",
+    "29856",
+    "29860",
+    "29899",
+    "29911",
+    "29916",
+    "29918",
+    "29921",
+    "29922",
+    "29923",
+    "29924",
+    "29932",
+    "29939",
+    "29944"
+   ],
+   "en": "Going to the coast to fish? The state says no one should eat shark, or king mackerel over 39 inches, from the sea off South Carolina, because of mercury. This is in the state's fish table. The table shows no date, but its file was made in April 2020. We read it on December 30, 2026.",
+   "es": "¿Va a pescar a la costa? El estado dice que nadie coma tiburón, ni king mackerel de más de 39 pulgadas, del mar de Carolina del Sur, por el mercurio. Está en la tabla del pescado del estado. La tabla no muestra fecha, pero su archivo se hizo en abril de 2020. La leímos el 30 de diciembre de 2026.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "Pregnant, may get pregnant or nursing, or feeding a child under 14? The state says to eat no fish from any water in its table that has advice for one or more fish. From other fresh waters, one meal a week. From the sea, no king mackerel, shark, swordfish, tilefish or cobia.",
+   "es": "¿Está embarazada, puede quedar embarazada, amamanta o da de comer a un niño menor de 14 años? El estado dice que no coma ningún pescado de las aguas de su tabla que tienen consejo para uno o más peces. De otras aguas dulces, una comida a la semana. Del mar, nada de king mackerel, tiburón, pez espada, tilefish ni cobia.",
+   "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories",
+   "link": {
+    "en": "Read the state's page on eating fish",
+    "es": "Leer la página del estado sobre comer pescado"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "In 2023 the state also tested fish for PFAS (forever chemicals). It suggests that everyone eat less largemouth bass, bluegill, redear sunfish and black crappie, and only the fillets. It says this is not a formal advisory.",
+   "es": "En 2023 el estado también analizó los PFAS (químicos eternos) en el pescado. Sugiere que todos coman menos lobina negra (largemouth bass), bluegill, redear sunfish y black crappie, y solo los filetes. Dice que no es un aviso formal.",
+   "url": "https://des.sc.gov/programs/bureau-water/aquatic-science/fish-consumption-advisories",
+   "link": {
+    "en": "Read the state's page on eating fish",
+    "es": "Leer la página del estado sobre comer pescado"
+   }
+  },
+  {
+   "section": "fish",
+   "en": "On December 30, 2026, we read the state's whole fish table for fish that no one should eat, and matched those waters to ZIP codes ourselves. A match can miss a place, and many waters were never tested. If your water isn't named here, still look for it in the table, or call 1-888-849-7241.",
+   "es": "El 30 de diciembre de 2026 leímos toda la tabla del pescado del estado en busca de pescado que nadie debe comer, y nosotros relacionamos esas aguas con códigos postales. Se nos puede pasar un lugar, y muchas aguas nunca se han analizado. Si su lago o río no aparece aquí, búsquelo de todos modos en la tabla, o llame al 1-888-849-7241.",
+   "url": "https://gis.des.sc.gov/Water_Docs/FishAdvisories/Fish_Advisory_Table.pdf",
+   "link": {
+    "en": "Open the state's fish table",
+    "es": "Abrir la tabla del pescado del estado"
+   }
+  }
+ ]
+}

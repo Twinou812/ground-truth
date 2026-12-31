@@ -1,0 +1,97 @@
+{
+  "where_it_comes_from": "Both are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. In the public records we use, about 230 of 5,140 Idaho wells had more than 250 mg/L of sulfate, the taste guideline. That is about 1 in 22. We counted it ourselves, and many of the tests are old. Iron and manganese, two other natural metals, can turn water rusty or black.",
+  "most_at_risk": "Babies on formula mixed with well water, and visitors or new residents not used to high-sulfate water. Hydrogen sulfide gas can build up in closed spaces like well pits and well houses, so only trained people should go into them.",
+  "limits": [
+    {
+      "label": "EPA secondary level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "Suggested health advisory level for sulfate",
+      "value": "500",
+      "unit": "mg/L",
+      "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "label": "Hydrogen sulfide",
+      "value": "none",
+      "unit": "",
+      "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA advice level for manganese",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days. Stains and taste start lower, at about 0.05 mg/L.",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_magnese_dwreport_0.pdf"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Rotten egg smell in the air or the house, and not only in the water? It could be a gas leak. Leave right away and get everyone out. Don't touch a switch or anything electric, don't use a phone inside, and don't light a match. From a safe distance outside, call 911, then your gas company. If the smell comes only from the water, go on to the next steps.",
+      "cost": "free",
+      "source": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx",
+      "always": true
+    },
+    {
+      "step": "Is your water brown or black, or does it leave dark stains, and do you mix baby formula with it? Use bottled water or ready-to-feed formula until you have a manganese result. EPA says babies under 6 months shouldn't drink water over 0.3 mg/L, in formula either, even for 10 days. For everyone else, 0.3 is its advice for a lifetime.",
+      "cost": "cost of bottled water",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_magnese_dwreport_0.pdf"
+    },
+    {
+      "step": "Smells like rotten eggs? After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+      "cost": "free",
+      "source": "https://health.state.mn.us/communities/environment/water/wells/waterquality/hydrosulfide.html"
+    },
+    {
+      "step": "If the smell is in the well water, test for coliform germs and nitrate to rule out sewage. Ask for sulfate and manganese at the same time. Call the state's lab for bottles and prices: 208-334-2235.",
+      "cost": "varies by lab",
+      "source": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+      "cost": "varies",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "Don't boil water to fix sulfate or manganese. Boiling drives off water and leaves the minerals behind, so it makes them stronger.",
+      "cost": "free",
+      "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+    },
+    {
+      "step": "If the smell comes from the well itself, a carbon filter may work for low levels. Higher levels need other treatment. Chlorine in the well can help, but the smell often comes back. If your well has arsenic, chlorine can raise it, so test again. Never climb into a well pit. The gas is poisonous.",
+      "cost": "varies",
+      "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "Emergency: 911, then your gas company",
+      "why": "If you smell rotten eggs in the air or the house. Leave first, and call from outside.",
+      "url": "https://www.ntsb.gov/advocacy/SafetyIssues/Pages/Natural-Gas-Alarm-Safety-.aspx"
+    },
+    {
+      "name": "Idaho Bureau of Laboratories (208-334-2235)",
+      "why": "Ask which tests to order for a home well, the price, and how to send the sample.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "State health department, wells and pollution (800-445-8647)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://healthandwelfare.idaho.gov/health-wellness/environmental-health/drinking-water-and-private-wells"
+    },
+    {
+      "name": "State drinking water program (208-373-0140)",
+      "why": "It checks the public water systems. Call your water system first.",
+      "url": "https://www.deq.idaho.gov/water-quality/drinking-water/"
+    }
+  ],
+  "honest_limits": "Smell and color are clues, not a test. Clear water can hold manganese, a well can smell fine and still have germs, and a smelly well may still test fine. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. EPA has no legal limit for manganese or sulfate, so the violations in this app's report say nothing about them. The 5,140 wells include wells that aren't for homes, so they don't show what home taps have. We found no Idaho map of smelly wells.",
+  "last_checked": "2026-12-29",
+  "reviewer_notes": "Idaho card written 2026-12-29 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked WY card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 29, 2026 unless said. Well count: 231 of 5,140 over 250 mg/L, from wells-grid.json."
+}

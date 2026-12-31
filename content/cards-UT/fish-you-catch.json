@@ -1,0 +1,98 @@
+{
+  "id": "fish-you-catch",
+  "name": "Fish you catch (mercury, arsenic, PCBs and selenium)",
+  "category": "water",
+  "what_it_is": "Some fish in Utah waters hold chemicals you can't see, smell or taste. The most common one is mercury, a metal that builds up in the meat. In a few places the state also has advice because of selenium (a natural mineral), PCBs (old factory chemicals) or arsenic.",
+  "where_it_comes_from": "Mercury falls from the air with rain and dust, and some comes from rock and old mines. Small living things in the water change it into the kind that builds up in fish. Big, old fish that eat other fish hold the most. The state has advice for 49 lakes, rivers and creeks, almost all because of mercury. Selenium is behind the advice at Stewart Lake and lower Ashley Creek, PCBs at Utah Lake, and arsenic at Silver Creek near Wanship. We read the state's page on December 30, 2026.",
+  "health": [
+    {
+      "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+      "certainty": "moderate",
+      "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+      "sources": [
+        "https://www.epa.gov/mercury/basic-information-about-mercury"
+      ]
+    },
+    {
+      "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+      "certainty": "moderate",
+      "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+      "sources": [
+        "PMID:38615789",
+        "PMID:18941588"
+      ]
+    }
+  ],
+  "most_at_risk": "Babies before birth, children, and women who are pregnant or nursing. The state's advice is strictest for women who are pregnant or nursing and children under 6, then for other women and children from 6 to 16. Also people who fish to feed their family, because they eat the same fish more often.",
+  "limits": [
+    {
+      "label": "Any fish from Stewart Lake or lower Ashley Creek: most adults",
+      "value": 1,
+      "unit": "meal a month",
+      "note": "A 6-ounce meal, because of selenium. The same goes for ducks from there. It is advice, not a law.",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "label": "The same places: women and children",
+      "value": "none",
+      "unit": "",
+      "note": "The state says to eat no fish or ducks from there. That includes anyone pregnant or nursing.",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "label": "Channel catfish from Utah Lake: most adults",
+      "value": 2,
+      "unit": "servings a month",
+      "note": "A serving is 6 ounces, because of PCBs. For women who are pregnant or nursing, and children under 6, the state says none.",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Before you eat your catch, look up your lake or river on the state's fish page. It names the water, the fish, and how often you can eat it. Can't open it? Call the state health department: 801-538-6191.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "step": "Fishing or hunting ducks at Stewart Lake or lower Ashley Creek, near Vernal and Jensen? The state's advice covers all fish and ducks there. Women and children: none. Other adults: one 6-ounce meal a month.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "step": "Pregnant, nursing, or feeding a child under 6? Look before you eat any catch. In 35 of the state's 73 rows, it says none of that fish at all for you. We counted them. Women and older children should also eat no large wiper or smallmouth bass from Newcastle Reservoir, and no northern pike from Recapture Reservoir.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "step": "No advice for your water? The state says that may mean nobody has tested the fish there. We'd eat smaller fish from it, and not the same kind every week. That part is our advice.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "step": "Keep smaller fish to eat, and let the big ones go. Big, old fish have more mercury. It is in the meat, so no way of cleaning or cooking takes it out.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    },
+    {
+      "step": "Pregnant, breastfeeding or feeding a small child? Fish is good food, so don't give it up. Pick smaller fish, mix kinds and waters, and count store fish too. Ask your doctor how much is right for you.",
+      "cost": "free",
+      "source": "https://deq.utah.gov/dwq/fish-advisories"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State environmental health office (801-538-6191)",
+      "why": "Ask about fish from your lake or river, and what the limits mean for your health.",
+      "url": "https://ibis.utah.gov/epht-view/topic/DrinkingWater.html"
+    },
+    {
+      "name": "Your doctor or clinic",
+      "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+      "url": "https://deq.utah.gov/dwq/fish-advisories"
+    }
+  ],
+  "honest_limits": "We read the state's page on December 30, 2026. Its terms allow only whole, unchanged copies, so we don't list every row here. The page has no date for each row. If this report says nothing about your lake or river, that does not mean its fish are safe or were tested. The state's own page is the one to follow. It has separate advice on ducks and geese that we haven't read. We haven't written up what studies say about selenium. This card is about fish you catch, not fish from a store.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Utah card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked CO card (earthquakes: the WA card) or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026. State page read by eye December 30, 2026. Utah.gov allows only whole, unchanged copies, so the rows are not listed."
+}

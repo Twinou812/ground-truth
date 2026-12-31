@@ -1,0 +1,151 @@
+{
+ "id": "uranium",
+ "name": "Uranium, radium and gross alpha",
+ "category": "well",
+ "what_it_is": "Uranium and radium are natural metals found in rock, soil and water. Both give off radiation. With uranium in drinking water, the main worry is the kidneys. With radium, it is cancer. 'Gross alpha' is a test that counts one kind of radiation from several metals at once, so a high number tells you to look closer. Only a lab test can tell you if they are in your water.",
+ "where_it_comes_from": "They come mostly from natural rock and soil. In the old federal and state tests we use, only 16 Iowa wells were tested for uranium, and none was over 30 ppb. That is far too few to say how common it is. In EPA's file, 5 community water systems here have had a violation for radium or gross alpha since December 2021, and none for uranium: Altoona, Grinnell, Kesslers Homeowners Association, Lehigh and Woodlyn Hills (Ground Truth counted them in EPA's file on December 30, 2026). Grinnell, Kesslers and Woodlyn Hills were over from April to June 2026.",
+ "health": [
+  {
+   "statement": "Taking in too much uranium does harm the kidneys. The kidneys are the part of the body most sensitive to it.",
+   "certainty": "strong",
+   "who_studied": "The federal toxic substances agency (ATSDR), based on studies of people and animals, and New Mexico's health department. EPA's drinking water limit also names kidney harm.",
+   "sources": [
+    "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77",
+    "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium",
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "High levels of radium do raise the risk of bone, liver and breast cancer. We don't know how much the lower levels found in drinking water add.",
+   "certainty": "strong",
+   "who_studied": "The federal toxic substances agency (ATSDR), about high levels. EPA counts any radium in water as some cancer risk, and sets its health goal at zero. The 2025 review below looked at radium in drinking water too, and found the evidence too weak to confirm or rule out a higher risk.",
+   "sources": [
+    "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=790&toxid=154",
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+    "PMID:39983494"
+   ]
+  },
+  {
+   "statement": "Drinking well water high in uranium for years may cause small changes in how the kidneys work. Studies don't agree, and it isn't clear that the changes lead to illness. New Mexico's health department says they seem to go away when people stop drinking the water.",
+   "certainty": "low",
+   "who_studied": "Three studies of people who drank from drilled wells. One of 325 people found small changes. One of 193 people and one of 301 people found no clear kidney damage. Some of these wells were far above the U.S. limit.",
+   "sources": [
+    "PMID:11940450",
+    "PMID:16731292",
+    "PMID:19278676",
+    "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/uranium"
+   ]
+  },
+  {
+   "statement": "Lower levels, even below the legal limit, may be linked with kidney disease and high blood pressure. This isn't settled, and these studies can't prove that uranium was the cause.",
+   "certainty": "low",
+   "who_studied": "A study of 88,185 women in California found more kidney disease where tap water had more uranium, starting at about a third of the federal limit. A study of 1,453 American Indian people in several states found more high blood pressure in those with the most uranium in their urine. It measured urine, not water.",
+   "sources": [
+    "PMID:40381930",
+    "PMID:40272946"
+   ]
+  },
+  {
+   "statement": "We don't know whether uranium in drinking water causes cancer. EPA lists a higher risk of cancer as one reason for its limit, and sets its health goal at zero.",
+   "certainty": "unknown",
+   "who_studied": "A 2025 review of all the studies it could find on natural radioactive elements in drinking water. It said the evidence is too weak to confirm or rule out a higher risk. Two 2026 studies followed California teachers. In one, of about 56,000 women, more uranium in tap water went with slightly more ovarian cancer, but the link was weak and could be chance. In the other, of 53,100 women, it did not go with cancer of the uterus.",
+   "sources": [
+    "PMID:39983494",
+    "PMID:42564971",
+    "PMID:42485040",
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "We don't know whether uranium in water harms babies before birth. In Diné (Navajo) families, early births were more common among mothers with high levels of several metals together. The study could not tell what uranium did by itself.",
+   "certainty": "unknown",
+   "who_studied": "The Navajo Birth Cohort Study, begun in 2010 because of community concerns. The early birth study looked at 417 mothers. Another part of it found that mothers' uranium levels were more than twice the U.S. middle level. ATSDR also says it is not known if uranium causes birth defects in people.",
+   "sources": [
+    "PMID:38109118",
+    "PMID:32750552",
+    "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=439&toxid=77"
+   ]
+  }
+ ],
+ "most_at_risk": "People who drink untreated well water high in these metals for years, and babies fed formula mixed with that water. People with kidney disease should ask their doctor what level is fine for them. After a home well is new, no one tests it again unless the owner asks. If a small town's report shows a uranium, radium or gross alpha violation, everyone who drinks that water should know.",
+ "limits": [
+  {
+   "label": "EPA legal limit for uranium (public water)",
+   "value": "30",
+   "unit": "ppb",
+   "note": "EPA's limit for public water systems since December 2003 (30 µg/L, the same as 0.03 mg/L).",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "EPA legal limit for radium-226 and radium-228 together (public water)",
+   "value": "5",
+   "unit": "pCi/L",
+   "note": "pCi/L is picocuries per liter, a measure of radiation.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "EPA legal limit for gross alpha (public water)",
+   "value": "15",
+   "unit": "pCi/L",
+   "note": "Counts radium-226, but not radon or uranium. A home well's lab number may still have uranium in it, so ask the lab.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "EPA health goal for all three",
+   "value": "0",
+   "unit": "",
+   "note": "Goal (MCLG), not enforceable. EPA lists a higher risk of cancer as the reason, and kidney harm for uranium.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Private wells",
+   "value": "none",
+   "unit": "",
+   "note": "Private wells are not regulated by EPA. Use the public limits as a yardstick. Some labs report uranium in micrograms per liter (µg/L). That is the same as ppb.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Is your well, or your water system, over 30 ppb of uranium, 5 pCi/L of radium, or 15 of gross alpha? Use bottled or treated water for drinking, cooking, baby formula and ice. This goes for everyone in the home. It is a risk that builds over years, not an emergency today. For a baby, switch now.",
+   "cost": "cost of bottled water",
+   "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+  },
+  {
+   "step": "Don't boil water to get rid of uranium or radium. Boiling makes them stronger. Showers, baths and laundry are fine at the levels most wells have. The harm comes from drinking it over years.",
+   "cost": "free",
+   "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+  },
+  {
+   "step": "On a well? Uranium and radium usually aren't in a lab's basic set of tests. Ask a certified lab for uranium and for gross alpha, which can point to radium. Questions, or need a lab? Call the State Hygienic Laboratory on a weekday: 800-421-4692.",
+   "cost": "ask the lab first",
+   "source": "https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program"
+  },
+  {
+   "step": "Know what your filter takes out. A water softener can take out radium, but not uranium. A reverse osmosis unit at the kitchen sink can lower both. A filter made only for arsenic may not take out uranium. Look for NSF/ANSI 58. Test the treated water before you drink it, then every year. Softeners add sodium (salt).",
+   "cost": "varies",
+   "source": "https://phdp.doh.nm.gov/health-topics/nm-tracking/drinking-water-quality/private-well-treatment"
+  },
+  {
+   "step": "On public water with a uranium, radium or gross alpha violation? Ask the system for the newest number, when it was last over, and what it plans to do, like a new well or treatment. If the system won't answer, call the state on a weekday: 515-725-8200.",
+   "cost": "free",
+   "source": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report"
+  },
+  {
+   "step": "Test your home's air for radon too. Radium in the ground turns into radon gas, which can build up in a house. You can't see or smell it.",
+   "cost": "varies",
+   "source": "https://hhs.iowa.gov/radon"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "State natural resources department (515-725-8200)",
+   "why": "It checks public drinking water. Ask for the water supply staff. For your own system, call it first.",
+   "url": "https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/annual-compliance-report"
+  }
+ ],
+ "honest_limits": "These metals can be high in one well and low in the next, so only a test of your own well tells you. We found no count of Iowa home wells over the uranium or radium limit. Studies of uranium in people are few and mixed. They have not shown a clear level where harm starts, and most looked only at adults. This card is about drinking water. It does not cover radon gas in the air, which has its own card. EPA marks an ended violation as resolved. That doesn't show if the water got better.",
+ "not_advice": true,
+ "last_checked": "2026-12-30",
+ "reviewer_notes": "Iowa card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked shared, VT, NH, DE, MN or ND card. The Spanish is an AI translation and no Spanish speaker has read it. Old well tests counted in public/data/IA wells-grid.json (squares with 3 or more tested wells; counts are close, not exact)."
+}

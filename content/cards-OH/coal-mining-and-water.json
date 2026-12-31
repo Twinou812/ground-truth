@@ -1,0 +1,184 @@
+{
+  "id": "coal-mining-and-water",
+  "name": "Coal mining and your water",
+  "category": "water",
+  "what_it_is": "Coal mining breaks up rock that was sealed underground. When air and water reach that rock, minerals and metals can wash out into streams and groundwater. Mining and blasting can also change how much water a well has.",
+  "where_it_comes_from": "It can come from working mines, but much of it comes from old ones. Coal was dug in eastern and southeastern Ohio for a long time. When a mine is left, it can fill with water and drain into streams. This water can carry iron, manganese, aluminum and sulfate, and it can be acidic. Orange rocks in a creek are the usual sign. But iron and manganese come from natural rock too.",
+  "health": [
+    {
+      "statement": "Water with a lot of manganese may affect children's learning and attention. The studies don't all agree. Babies are the main worry, so EPA gives a special caution for them.",
+      "certainty": "low",
+      "who_studied": "A study of 362 children in Canada found lower IQ scores as manganese in tap water went up. A second Canadian study of 259 children, at lower levels, found no clear link. A review of 55 studies found that manganese in hair went with lower IQ, but found no clear effect when it combined the studies of water. A study of 643,401 children in Denmark linked water over 100 ppb with more of one type of ADHD. These studies can show a link, not prove a cause.",
+      "sources": [
+        "PMID:20855239",
+        "PMID:28716743",
+        "PMID:33008482",
+        "PMID:32955354",
+        "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+      ]
+    },
+    {
+      "statement": "People in Appalachian coal mining counties die at higher rates than people in other places, even after allowing for age. Scientists disagree about how much of that comes from the mining itself and how much from poverty, smoking and other causes.",
+      "certainty": "contested",
+      "who_studied": "Studies led by a West Virginia University researcher compared death records by county. They found more deaths in the heaviest mining counties, even after counting poverty and smoking. The university paid for two of them. A Yale team used similar records and found mining did not explain it on its own. The National Mining Association, a coal industry group, paid for that study. A University of Pittsburgh team found no link with total deaths, but 4% to 6% more cancer deaths in the counties that mined the most. Its money came from a research group funded by coal companies. All of these compared counties, not people, and none measured anyone's water. A 2026 review led by the American Cancer Society found that all 18 studies of people living near coal work, of any kind, saw more cancer deaths. Studies that counted new cancer cases were mixed.",
+      "sources": [
+        "PMID:19618791",
+        "PMID:18461350",
+        "PMID:22258162",
+        "PMID:25376412",
+        "PMID:42151008",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Scientists disagree about whether living near mountaintop mining raises the risk of birth defects.",
+      "certainty": "contested",
+      "who_studied": "A study of 1.9 million births in four states found 26% more birth defects reported in mountaintop mining counties. A later study of West Virginia births found the gap almost disappeared once it counted which hospital reported the birth. A consulting firm did that study, with money from a research group funded by coal companies. A 2022 study looked at 95,581 births in eastern Kentucky, using distance from the mother's home. It found about twice as many stomach and bowel defects near mines (within about 3 miles), but that rested on 46 babies there. It found no clear rise in other defects. It did not count which hospital reported the birth.",
+      "sources": [
+        "PMID:21689813",
+        "PMID:25388330",
+        "PMID:35951600",
+        "https://cebs.nci.nih.gov/cebs/get_file/accno/4115_8862/file/BoylesAL_EnviroInterntl_2017_Suppl_Data.docx",
+        "https://news.vt.edu/articles/2011/03/033111-research-aries.html"
+      ]
+    },
+    {
+      "statement": "Living close to active surface mining during pregnancy may slightly raise the chance of a baby being born early or small. The clues so far point more to dust in the air than to water.",
+      "certainty": "low",
+      "who_studied": "Virginia Tech scientists matched 194,084 birth records from West Virginia, Kentucky, Virginia and Tennessee to satellite pictures of mines within about 3 miles of the mother's home. The odds of an early birth were about 9% higher with more mining nearby, and of a small baby about 6% higher. When they looked at air and water separately, the link held for air and was weaker for water. In the team's next paper, which looked at wind, 87% of the births were in Kentucky, and it found a small link too. An older study by a consulting firm, paid for by a research group that coal, oil and gas companies fund, compared counties. It said smoking and other causes explained most of the difference in small babies.",
+      "sources": [
+        "PMID:35702501",
+        "PMID:33778360",
+        "PMID:36284528",
+        "PMID:28953269"
+      ]
+    },
+    {
+      "statement": "We don't know whether mountaintop mining makes people living nearby sick through their water. The best review so far said the studies were too weak to decide either way. That is not the same as finding it harmless.",
+      "certainty": "unknown",
+      "who_studied": "A 2017 review by scientists at the National Institutes of Health looked at 33 studies of people. It found serious weak points in all of them. It also noted who paid: 16 of the studies did not say, 5 had money from outside the mining industry, and 7 had money from energy companies, which said they had no role in the work. The only papers that found no harm had energy company money. In August 2017 the U.S. Interior Department told the National Academies to stop a new study of this question. It was never restarted, and no report came out.",
+      "sources": [
+        "PMID:28738262",
+        "https://www.nationalacademies.org/projects/DELS-BESR-16-03/past-events"
+      ]
+    }
+  ],
+  "most_at_risk": "Families on private wells or springs near working or old mines, since no one tests that water for them. Babies on formula made with high-manganese water. People whose homes sit over old mines, because the ground can sink.",
+  "limits": [
+    {
+      "label": "EPA guide level for manganese (taste and stains)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "Secondary level, not enforceable and not based on health.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA health advisory for manganese",
+      "value": "0.3",
+      "unit": "mg/L (300 ppb)",
+      "note": "Advice, not a legal limit, meant to protect the nervous system over a lifetime. For babies under 6 months, EPA says to use this level even for 10 days.",
+      "source": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/EPA%20Manganese%20Advisory.pdf"
+    },
+    {
+      "label": "EPA guide level for iron",
+      "value": "0.3",
+      "unit": "mg/L",
+      "note": "Secondary level for taste, color and stains. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA guide level for sulfate",
+      "value": "250",
+      "unit": "mg/L",
+      "note": "Secondary level for taste. Not enforceable.",
+      "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+    },
+    {
+      "label": "EPA legal limit for selenium (public water)",
+      "value": "0.05",
+      "unit": "mg/L (50 ppb)",
+      "note": "MCL, enforceable for public water systems.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for arsenic (public water)",
+      "value": "10",
+      "unit": "ppb",
+      "note": "MCL. See the arsenic card.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "EPA legal limit for barium (public water)",
+      "value": "2",
+      "unit": "mg/L",
+      "note": "MCL. EPA lists higher blood pressure as the risk of drinking more than this for many years.",
+      "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+    },
+    {
+      "label": "Private wells",
+      "value": "none",
+      "unit": "",
+      "note": "No agency sets limits for private wells. Use the levels above as yardsticks.",
+      "source": "https://epa.gov/privatewells/protect-your-private-well"
+    }
+  ],
+  "what_you_can_do": [
+    {
+      "step": "Did your water turn black, orange or cloudy, or dry up, near a working mine? Don't drink it, and don't boil it. Boiling doesn't take out metals. Use bottled water, above all for a baby. Tell the mine company, then call the state's mining office: 614-265-6633.",
+      "cost": "free to call; cost of bottled water",
+      "source": "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/mineral-resources-management/contact"
+    },
+    {
+      "step": "If coal mining dirties your well or dries it up, Ohio law says the mine's operator must replace your water supply. It must also pay you back for a fair cost of getting water in the meantime. Put your complaint in writing, with dates, and keep a copy.",
+      "cost": "free",
+      "source": "https://codes.ohio.gov/ohio-revised-code/section-1513.162"
+    },
+    {
+      "step": "Will a mine open near you? Test your well before it does, and keep the paper. Ask a certified lab for germs, pH, iron, manganese, aluminum and sulfate. If the company offers a test, ask for the full results.",
+      "cost": "varies by lab",
+      "source": "https://odh.ohio.gov/know-our-programs/private-water-systems-program/water-quality-treatment/quality"
+    },
+    {
+      "step": "Ground sinking, a hole opening, or smoke or steam from the ground near an old mine? Get away, keep others back, and call 911 if anyone is in danger. Then tell the state. Its mining emergency page says who to call, day or night.",
+      "cost": "free",
+      "source": "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-ODNR/mineral-resources-management/emergency-mining"
+    },
+    {
+      "step": "Own a home over old mines? In 26 eastern and southern counties, state law puts mine subsidence cover in every homeowners policy. In 11 more, the insurer must offer it. Ask your insurer, in writing, if you have it. The program's site has a map of old mines.",
+      "cost": "free to ask",
+      "source": "https://codes.ohio.gov/ohio-revised-code/section-3929.56"
+    },
+    {
+      "step": "Does your well water fizz, spit or bubble? It may hold methane, a gas that can burn or explode. Keep flames and sparks away from the well. Have it tested. Over 28 mg/L, act right away. A well driller can put in a vented cap. Hear gas hissing indoors? Go outside and call 911.",
+      "cost": "a vented cap is often under $100",
+      "source": "https://extension.psu.edu/methane-gas-and-its-removal-from-water-wells"
+    }
+  ],
+  "who_to_call": [
+    {
+      "name": "State mining office (614-265-6633)",
+      "why": "Water that changed near a mine, or ground that is sinking. If anyone is in danger, call 911 first.",
+      "url": "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/mineral-resources-management/contact"
+    },
+    {
+      "name": "State private water program (614-644-7558)",
+      "why": "Ask what a well test means and what to do next.",
+      "url": "https://odh.ohio.gov/know-our-programs/private-water-systems-program"
+    },
+    {
+      "name": "State spill hotline (1-800-282-9378)",
+      "why": "Report a spill or a release. If anyone is in danger, call 911 first.",
+      "url": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/contacts"
+    },
+    {
+      "name": "Ohio Mine Subsidence Insurance (614-823-6008)",
+      "why": "Look up old mines near a home, and ask how the cover works.",
+      "url": "https://ohiominesubsidence.com/"
+    }
+  ],
+  "honest_limits": "This card can't tell you if a mine changed your water. Manganese and iron also come from natural rock, so a bad test alone doesn't prove it. A test from before the mining is what shows a change. This app has no map of Ohio's mines. The state has one. We can't tell you if an illness came from mining. This card is not legal advice.",
+  "not_advice": true,
+  "last_checked": "2026-12-30",
+  "reviewer_notes": "Ohio card written 2026-12-30 by an AI helper. NOBODY HAS CALLED ANY NUMBER. General health text comes from the checked PA card or the shared card. The Spanish is an AI translation and no Spanish speaker has read it. Pages were read December 30, 2026 unless said. Counties counted in ORC 3929.56 (A)(1) and (A)(2)(a), read December 30, 2026. A county may change its place on the list by a resolution."
+}
