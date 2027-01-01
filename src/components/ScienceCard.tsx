@@ -80,6 +80,7 @@ export function ScienceCardView({
         <H lang={ui} className="text-xl font-bold">{t("card_where")}</H>
         <p>{words(card.where_it_comes_from)}</p>
       </section>
+      {card.sites && <SitesPart list={card.sites} state={card.maker?.state ?? ""} H={H} />}
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_health")}</H>
         <ul className="space-y-4 mt-2">
@@ -187,28 +188,58 @@ function MakerPart({ maker, H }: { maker: NonNullable<Card["maker"]>; H: "h2" | 
         return sites.length === 0 ? null : (
           <div key={k} className="mt-4">
             <Sub className="font-bold">{t(`maker_${k}`, { state })}</Sub>
-            <ul className="mt-2 space-y-4">
-              {sites.map((s) => (
-                <li key={s.place + s.text} className="rounded-xl border border-stone-200 bg-white p-4">
-                  <p className="font-semibold">{s.place}</p>
-                  <p>{s.text}</p>
-                  <p className="mt-1 text-stone-700">
-                    {t("sources")}:{" "}
-                    {s.sources.map((u, j) => (
-                      <span key={u.url}>
-                        {j > 0 && "; "}
-                        {u.who}, {fullDate(u.date, lang)} (<SourceLink s={u.url} />)
-                      </span>
-                    ))}
-                  </p>
-                </li>
-              ))}
-            </ul>
+            <SiteList sites={sites} />
           </div>
         );
       })}
       {maker.sites.length === 0 && <p className="mt-4">{t("maker_none", { state, date })}</p>}
       <p className="mt-4">{t("maker_more", { date })}</p>
+    </section>
+  );
+}
+
+/** Each site with what is known, who published it and when. */
+function SiteList({ sites }: { sites: NonNullable<Card["sites"]>["sites"] }) {
+  const { t, lang } = useLang();
+  return (
+    <ul className="mt-2 space-y-4">
+      {sites.map((s) => (
+        <li key={s.place + s.text} className="rounded-xl border border-stone-200 bg-white p-4">
+          <p className="font-semibold">{s.place}</p>
+          <p>{s.text}</p>
+          <p className="mt-1 text-stone-700">
+            {t("sources")}:{" "}
+            {s.sources.map((u, j) => (
+              <span key={u.url}>
+                {j > 0 && "; "}
+                {u.who}, {u.read ? t("src_read", { date: fullDate(u.date, lang) }) : fullDate(u.date, lang)} (<SourceLink s={u.url} />)
+              </span>
+            ))}
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** On the data center card: every other company's sites and plans we name in the state, by the same rules (content/DATA-CENTER-RULES.md). */
+function SitesPart({ list, state, H }: { list: NonNullable<Card["sites"]>; state: string; H: "h2" | "h3" | "h4" }) {
+  const { t, lang } = useLang();
+  const Sub = `h${Number(H[1]) + 1}` as "h3" | "h4" | "h5";
+  return (
+    <section data-sites={state}>
+      <H className="text-xl font-bold">{t("sites_h", { state: state ? stateName(state, lang) : t("maker_us") })}</H>
+      <p>{t("sites_intro")}</p>
+      {(["confirmed", "reported"] as const).map((k) => {
+        const sites = list.sites.filter((s) => s.kind === k);
+        return sites.length === 0 ? null : (
+          <div key={k} className="mt-4">
+            <Sub className="font-bold">{t(`sites_${k}`)}</Sub>
+            <SiteList sites={sites} />
+          </div>
+        );
+      })}
+      <p className="mt-4">{t("dcn_checked", { date: fullDate(list.checked, lang) })}</p>
     </section>
   );
 }

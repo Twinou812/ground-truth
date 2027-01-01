@@ -47,7 +47,7 @@ function mapFor(d) {
   return { rotate: r(-(w + e) / 2), parallels: [r(s + (n - s) / 6), r(n - (n - s) / 6)] };
 }
 
-/** The words around a state's lookup, where it isn't a list of test results: a report of the state next door says them too. */
+/** The words around a state's lookup, where it isn't a list of test results or takes a few steps to use: a report of the state next door says them too. */
 function lookupWords(d) {
   const w = maybe(`content/states/${d}/words.json`, {});
   const of = (l) => ({ before: w[l]?.water_tests_before, link: w[l]?.water_tests_link, after: w[l]?.water_tests_after });
@@ -104,11 +104,12 @@ const both = (o, where) => {
 };
 // Data centers tied to Anthropic, for the open part of reports near them (content/DATA-CENTER-RULES.md). A state also gets those close to its line.
 const dcs = read("content/anthropic-data-centers.json");
-const dcMentions = read("content/data-center-mentions.json").states;
-const namedDcs = (d) => {
+// Every other company's, by the same rules.
+const otherDcs = read("content/data-centers.json");
+const namedDcs = (d, list) => {
   const rows = maybe(`public/data/${d}/zcta.json`, {}).rows ?? [];
   const close = ([, , lat, lon]) => rows.some((z) => Math.abs(z.lat - lat) < 0.5 && Math.abs(z.lon - lon) < 0.6);
-  return Object.entries(dcs.states).flatMap(([st, sites]) => sites.filter((s) => s.near && (st === d || s.near.towns.some(close))))
+  return Object.entries(list.states).flatMap(([st, sites]) => sites.filter((s) => s.near && (st === d || s.near.towns.some(close))))
     .map(({ kind, status, place, by, now, sources, mapped, near }) => ({ kind, status, place, by, now, sources, mapped, near }));
 };
 rmSync(at("public/data/local/"), { recursive: true, force: true });
@@ -242,7 +243,7 @@ for (const d of offered) {
   const extra = own.filter((id) => (!baseCards.has(id) || wrote.has(id)) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   const far = farInZip(d);
-  const near = namedDcs(d);
+  const near = namedDcs(d, dcs), others = namedDcs(d, otherDcs);
   // A system from the state next door brings that state's own notes on it, so its advice doesn't stop at the line.
   const beside = new Map((maybe(`public/data/${d}/neighbors.json`, {}).systems ?? []).map((w) => [w.pwsid, w.state]));
   const nextDoor = offered.filter((o) => o !== d).flatMap((o) => (info[o].notes ?? [])
@@ -250,7 +251,7 @@ for (const d of offered) {
     .map(({ zips, counties, not_counties, ...n }) => ({ ...n, next_door: o })));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.contacts ? { contacts: s.contacts } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), ...(near.length ? { named_dc: { checked: dcs.checked, sites: near } } : {}), ...(dcMentions[d] ? { dc_counties: Object.keys(dcMentions[d]) } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.contacts ? { contacts: s.contacts } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), ...(near.length ? { named_dc: { checked: dcs.checked, sites: near } } : {}), ...(others.length ? { other_dc: { checked: otherDcs.checked, sites: others } } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

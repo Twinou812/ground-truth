@@ -1,0 +1,3219 @@
+{
+ "_about": "Data centers and plans that are not known to be tied to Anthropic (those are in anthropic-data-centers.json). Each report near one shows it in the open, and the state's data center card lists them all. kind: confirmed means the company, a partner or a public record says so; reported means only news or another outside source does. status: running, building, planned or paused, with the words in now. by: who says so, and when. sources: read: true means the page has no date, so the date is the day we read it. mapped: true if OpenStreetMap shows it, false if it shows no data center within 5 miles of the town, null if we can't tell. near: counties, and town middles from the Census Bureau's list. Rules: content/DATA-CENTER-RULES.md. Change 'checked' only after looking at every source again.",
+ "checked": "2026-12-31",
+ "states": {
+  "AL": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Meta in Huntsville, Madison County",
+     "es": "Meta en Huntsville, condado de Madison"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Meta says work began in 2018. Cleanview lists it as running.",
+     "es": "Meta dice que la obra empezó en 2018. Cleanview dice que funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "Cleanview, a company that tracks data centers",
+       "es": "Cleanview, una compañía que sigue los centros de datos"
+      },
+      "date": "2026-12-31",
+      "url": "https://cleanview.co/data-centers/alabama"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "AL Madison"
+     ],
+     "towns": [
+      [
+       "AL",
+       "Huntsville",
+       34.6887,
+       -86.6751
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Meta in Montgomery",
+     "es": "Meta en Montgomery"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Meta says work began in 2024. Cleanview lists it as still being built.",
+     "es": "Meta dice que la obra empezó en 2024. Cleanview dice que sigue en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "Cleanview, a company that tracks data centers",
+       "es": "Cleanview, una compañía que sigue los centros de datos"
+      },
+      "date": "2026-12-31",
+      "url": "https://cleanview.co/data-centers/alabama"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AL Montgomery"
+     ],
+     "towns": [
+      [
+       "AL",
+       "Montgomery",
+       32.3463,
+       -86.2686
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Google in Jackson County",
+     "es": "Google en el condado de Jackson"
+    },
+    "by": {
+     "en": "Google says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Google en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It opened in 2018, where a coal power plant used to be.",
+     "es": "Abrió en 2018, donde antes había una planta de electricidad de carbón."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/jackson-county-alabama/",
+      "read": true
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "AL Jackson"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Digi Power X in Columbiana, Shelby County",
+     "es": "Digi Power X en Columbiana, condado de Shelby"
+    },
+    "by": {
+     "en": "Digi Power X, the owner, said so on December 15, 2026",
+     "es": "Lo dijo Digi Power X, la dueña, el 15 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Its first customer could start moving in, the company said. It expected about six weeks of setup and testing before it runs. A second part was still being built.",
+     "es": "La compañía dijo que su primer cliente ya podía empezar a instalarse. Esperaba unas seis semanas de instalación y pruebas antes de que funcione. Una segunda parte seguía en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Digi Power X, the owner",
+       "es": "Digi Power X, la dueña"
+      },
+      "date": "2026-12-15",
+      "url": "https://finviz.com/news/433537/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AL Shelby"
+     ],
+     "towns": [
+      [
+       "AL",
+       "Columbiana",
+       33.1917,
+       -86.6155
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Project Marvel in Bessemer, Jefferson County",
+     "es": "Project Marvel en Bessemer, condado de Jefferson"
+    },
+    "by": {
+     "en": "WBRC reported it on December 21, 2026",
+     "es": "Lo informó WBRC el 21 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The city approved permits for blasting at the site. The developer, QTS, said on December 18, 2026, that the blasting would start that week. The plan covers about 1,600 acres, a law group that opposes it says.",
+     "es": "La ciudad aprobó permisos para usar explosivos en el sitio. La compañía que lo construye, QTS, dijo el 18 de diciembre de 2026 que empezaría esa semana. El plan cubre unos 1,600 acres, según un grupo legal que se opone."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "WBRC",
+       "es": "WBRC"
+      },
+      "date": "2026-12-21",
+      "url": "https://www.wbrc.com/2026/12/22/bessemer-neighbors-frustrated-with-blasting-permits-given-project-marvel-data-center/"
+     },
+     {
+      "who": {
+       "en": "The Southern Environmental Law Center, which opposes it",
+       "es": "El Southern Environmental Law Center, que se opone"
+      },
+      "date": "2026-07-13",
+      "url": "https://www.selc.org/?p=43400"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "AL Jefferson"
+     ],
+     "towns": [
+      [
+       "AL",
+       "Bessemer",
+       33.3709,
+       -86.9722
+      ]
+     ]
+    }
+   }
+  ],
+  "AR": [
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Google in West Memphis, Crittenden County",
+     "es": "Google en West Memphis, condado de Crittenden"
+    },
+    "by": {
+     "en": "Arkansas's economic development office said so on October 2, 2025",
+     "es": "Lo dijo la oficina de desarrollo económico de Arkansas el 2 de octubre de 2025"
+    },
+    "now": {
+     "en": "The state says Google is building it, on more than 1,000 acres. Google lists it as in development.",
+     "es": "El estado dice que Google lo está construyendo, en más de 1,000 acres. Google dice que está en desarrollo."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Arkansas's economic development office",
+       "es": "La oficina de desarrollo económico de Arkansas"
+      },
+      "date": "2025-10-02",
+      "url": "https://www.arkansasedc.com/news-events/newsroom/detail/2025/10/02/google-locating-new-data-center-in-west-memphis--arkansas-with-multi-billion-dollar-investment"
+     },
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/",
+      "read": true
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AR Crittenden"
+     ],
+     "towns": [
+      [
+       "AR",
+       "West Memphis",
+       35.1496,
+       -90.1993
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Serverfarm in Clarksville, Johnson County",
+     "es": "Serverfarm en Clarksville, condado de Johnson"
+    },
+    "by": {
+     "en": "Serverfarm says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Serverfarm en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The plan is for $6.6 billion. KUAR reported in August 2026 that building had begun.",
+     "es": "El plan es de $6,600 millones. KUAR informó en agosto de 2026 que la construcción ya había empezado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Serverfarm",
+       "es": "Serverfarm"
+      },
+      "date": "2026-12-31",
+      "url": "https://www.serverfarmllc.com/wp-content/uploads/2026/10/Clarksville-Data-Center-Campus-Fact-Sheet.pdf",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "KUAR, Little Rock's public station",
+       "es": "KUAR, la emisora pública de Little Rock"
+      },
+      "date": "2026-08-12",
+      "url": "https://www.ualrpublicradio.org/local-regional-news/2026-08-12/outside-of-little-rock-arkansas-counties-and-cities-move-ahead-on-data-center-moratoriums"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AR Johnson"
+     ],
+     "towns": [
+      [
+       "AR",
+       "Clarksville",
+       35.4539,
+       -93.4816
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "AVAIO near Wrightsville, Pulaski County",
+     "es": "AVAIO cerca de Wrightsville, condado de Pulaski"
+    },
+    "by": {
+     "en": "KATV reported it on December 8, 2026",
+     "es": "Lo informó KATV el 8 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan for $6 billion. The company is fighting the county's new rules in court, with a trial expected in June or July 2027.",
+     "es": "Es un plan de $6,000 millones. La compañía pelea en la corte contra las reglas nuevas del condado. Se espera un juicio en junio o julio de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KATV",
+       "es": "KATV"
+      },
+      "date": "2026-12-08",
+      "url": "https://katv.com/news/judge-denies-data-center-developers-request-to-block-new-pulaski-co-regulations"
+     },
+     {
+      "who": {
+       "en": "KUAR, Little Rock's public station",
+       "es": "KUAR, la emisora pública de Little Rock"
+      },
+      "date": "2026-01-12",
+      "url": "https://www.ualrpublicradio.org/local-regional-news/2026-01-12/6-billion-data-center-to-locate-near-little-rock"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AR Pulaski"
+     ],
+     "towns": [
+      [
+       "AR",
+       "Wrightsville",
+       34.6207,
+       -92.2196
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Google at the Port of Little Rock, Pulaski County",
+     "es": "Google en el puerto de Little Rock, condado de Pulaski"
+    },
+    "by": {
+     "en": "KATV reported it on May 12, 2026",
+     "es": "Lo informó KATV el 12 de mayo de 2026"
+    },
+    "now": {
+     "en": "It is a plan for $1 billion. Building had not begun then.",
+     "es": "Es un plan de $1,000 millones. En ese momento la construcción no había empezado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KATV",
+       "es": "KATV"
+      },
+      "date": "2026-05-12",
+      "url": "https://katv.com/news/local/entergy-caw-local-officials-answer-concerns-surrounding-little-rock-data-centers-central-arkansas-water-google-data-center-avaio-wrightsville-port-of-lr-data-centers-facts-regional-chamber-ventrell-thompson-tad-bohannon-xai-elon-musk-water-power-rate"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AR Pulaski"
+     ],
+     "towns": [
+      [
+       "AR",
+       "Little Rock",
+       34.7232,
+       -92.3563
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "A plan in Conway, Faulkner County",
+     "es": "Un plan en Conway, condado de Faulkner"
+    },
+    "by": {
+     "en": "The City of Conway said so on May 5, 2026",
+     "es": "Lo dijo la ciudad de Conway el 5 de mayo de 2026"
+    },
+    "now": {
+     "en": "The city held a meeting on the plan on May 12, 2026. KUAR reported that the company that would use it had not been named.",
+     "es": "La ciudad hizo una reunión sobre el plan el 12 de mayo de 2026. KUAR informó que no se había dicho qué compañía lo usaría."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The City of Conway",
+       "es": "La ciudad de Conway"
+      },
+      "date": "2026-05-05",
+      "url": "https://www.conwayarkansas.gov/?p=13965"
+     },
+     {
+      "who": {
+       "en": "KUAR, Little Rock's public station",
+       "es": "KUAR, la emisora pública de Little Rock"
+      },
+      "date": "2026-05-13",
+      "url": "https://www.ualrpublicradio.org/local-regional-news/2026-05-13/conway-residents-comment-on-possible-data-center"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "AR Faulkner"
+     ],
+     "towns": [
+      [
+       "AR",
+       "Conway",
+       35.0748,
+       -92.4674
+      ]
+     ]
+    }
+   }
+  ],
+  "CA": [
+   {
+    "kind": "reported",
+    "status": "paused",
+    "place": {
+     "en": "A very large plan in Imperial County",
+     "es": "Un plan muy grande en el condado de Imperial"
+    },
+    "by": {
+     "en": "KPBS reported it on September 9, 2026",
+     "es": "Lo informó KPBS el 9 de septiembre de 2026"
+    },
+    "now": {
+     "en": "A judge stopped it until the county studies its effects on the environment. The builder said it would ask for a new trial.",
+     "es": "Un juez lo paró hasta que el condado estudie sus efectos en el medio ambiente. El constructor dijo que pediría un nuevo juicio."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KPBS",
+       "es": "KPBS"
+      },
+      "date": "2026-09-09",
+      "url": "https://www.kpbs.org/news/environment/2026/09/09/court-overturns-approval-of-imperial-county-data-center-orders-environmental-review"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "CA Imperial"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Microsoft in San José, Santa Clara County",
+     "es": "Microsoft en San José, condado de Santa Clara"
+    },
+    "by": {
+     "en": "KQED reported it on September 16, 2026",
+     "es": "Lo informó KQED el 16 de septiembre de 2026"
+    },
+    "now": {
+     "en": "It is being built, with 224 natural gas generators for when the grid fails or is overloaded.",
+     "es": "Está en construcción, con 224 generadores de gas natural para cuando la red eléctrica falle o esté muy cargada."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KQED",
+       "es": "KQED"
+      },
+      "date": "2026-09-16",
+      "url": "https://www.kqed.org/news/12099195/full-on-backlash-against-data-centers-occurring-as-san-jose-courts-them"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "CA Santa Clara"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Google in San José, Santa Clara County",
+     "es": "Google en San José, condado de Santa Clara"
+    },
+    "by": {
+     "en": "KQED reported it on September 16, 2026",
+     "es": "Lo informó KQED el 16 de septiembre de 2026"
+    },
+    "now": {
+     "en": "It is a proposal, for about 250 megawatts.",
+     "es": "Es una propuesta, de unos 250 megavatios."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KQED",
+       "es": "KQED"
+      },
+      "date": "2026-09-16",
+      "url": "https://www.kqed.org/news/12099195/full-on-backlash-against-data-centers-occurring-as-san-jose-courts-them"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "CA Santa Clara"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "ID": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Meta in Kuna, Ada County",
+     "es": "Meta en Kuna, condado de Ada"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "East Idaho News reported that it started running on September 3, 2026.",
+     "es": "East Idaho News informó que empezó a funcionar el 3 de septiembre de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "East Idaho News",
+       "es": "East Idaho News"
+      },
+      "date": "2026-09-04",
+      "url": "https://www.eastidahonews.com/2026/09/meta-turns-on-its-1-2b-idaho-data-center-with-promise-of-water-efficiency/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "ID Ada"
+     ],
+     "towns": [
+      [
+       "ID",
+       "Kuna",
+       43.5248,
+       -116.4036
+      ]
+     ]
+    }
+   }
+  ],
+  "LA": [
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Meta in Richland Parish",
+     "es": "Meta en la parroquia de Richland"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Meta says work began in 2024 and that it is being built.",
+     "es": "Meta dice que la obra empezó en 2024 y que está en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/richland-parish-data-center/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "LA Richland"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "Amazon's three sites in Caddo and Bossier parishes",
+     "es": "Los tres sitios de Amazon en las parroquias de Caddo y Bossier"
+    },
+    "by": {
+     "en": "Louisiana's economic development office said so on August 18, 2026",
+     "es": "Lo dijo la oficina de desarrollo económico de Luisiana el 18 de agosto de 2026"
+    },
+    "now": {
+     "en": "The third, in Shreveport, was new that day. In February 2026 WAFB reported that building would start within weeks at the first two: one northwest of Blanchard, one near Benton. We found no source that says how far along they are.",
+     "es": "El tercero, en Shreveport, se anunció ese día. En febrero de 2026, WAFB informó que en unas semanas empezaría la construcción de los dos primeros: uno al noroeste de Blanchard y otro cerca de Benton. No encontramos una fuente que diga cuánto han avanzado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Louisiana's economic development office",
+       "es": "La oficina de desarrollo económico de Luisiana"
+      },
+      "date": "2026-08-18",
+      "url": "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus"
+     },
+     {
+      "who": {
+       "en": "WAFB",
+       "es": "WAFB"
+      },
+      "date": "2026-02-24",
+      "url": "https://www.wafb.com/2026/02/24/campuses-newly-announced-amazon-data-center-spanning-bossier-caddo-parishes-confirmed/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "LA Caddo",
+      "LA Bossier"
+     ],
+     "towns": [
+      [
+       "LA",
+       "Shreveport",
+       32.4669,
+       -93.7922
+      ],
+      [
+       "LA",
+       "Benton",
+       32.6896,
+       -93.7401
+      ]
+     ]
+    }
+   }
+  ],
+  "MS": [
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Amazon in Clinton, Hinds County",
+     "es": "Amazon en Clinton, condado de Hinds"
+    },
+    "by": {
+     "en": "Amazon said so on April 9, 2026",
+     "es": "Lo dijo Amazon el 9 de abril de 2026"
+    },
+    "now": {
+     "en": "Amazon says it is turning an old factory into a data center, for $1 billion. WLOX reported the same day that it was still being built.",
+     "es": "Amazon dice que convierte una fábrica vieja en un centro de datos, por $1,000 millones. WLOX informó el mismo día que seguía en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Amazon",
+       "es": "Amazon"
+      },
+      "date": "2026-04-09",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers"
+     },
+     {
+      "who": {
+       "en": "WLOX",
+       "es": "WLOX"
+      },
+      "date": "2026-04-09",
+      "url": "https://www.wlox.com/2026/04/09/gov-reeves-local-leaders-announce-amazons-plans-invest-25-billion-across-mississippi/"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "MS Hinds"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Clinton",
+       32.3544,
+       -90.3419
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "Amazon in Warren County, near Vicksburg",
+     "es": "Amazon en el condado de Warren, cerca de Vicksburg"
+    },
+    "by": {
+     "en": "Amazon said so on November 20, 2025",
+     "es": "Lo dijo Amazon el 20 de noviembre de 2025"
+    },
+    "now": {
+     "en": "It is a plan for $3 billion. We found no source that says how far along it is.",
+     "es": "Es un plan de $3,000 millones. No encontramos una fuente que diga cuánto ha avanzado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Amazon",
+       "es": "Amazon"
+      },
+      "date": "2025-11-20",
+      "url": "https://aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MS Warren"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Vicksburg",
+       32.322,
+       -90.8815
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Compass in Meridian, Lauderdale County",
+     "es": "Compass en Meridian, condado de Lauderdale"
+    },
+    "by": {
+     "en": "Mississippi State University said so on January 29, 2025",
+     "es": "Lo dijo la Universidad Estatal de Misisipi (Mississippi State University) el 29 de enero de 2025"
+    },
+    "now": {
+     "en": "Work began on January 28, 2025. Blackridge Research, a market research company, listed it as being built in October 2026.",
+     "es": "La obra empezó el 28 de enero de 2025. Blackridge Research, una compañía de estudios de mercado, lo ponía en construcción en octubre de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Mississippi State University",
+       "es": "La Universidad Estatal de Misisipi (Mississippi State University)"
+      },
+      "date": "2025-01-29",
+      "url": "https://www.meridian.msstate.edu/news/2025/01/msu-other-state-leaders-welcome-high-tech-powerhouse-compass-datacenters-meridian"
+     },
+     {
+      "who": {
+       "en": "Blackridge Research, a market research company",
+       "es": "Blackridge Research, una compañía de estudios de mercado"
+      },
+      "date": "2026-10-23",
+      "url": "https://www.blackridgeresearch.com/project-profiles/compass-meridian-campus-location-mississippi-compass-datacenter-operator-cost-capacity-current-status-details"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MS Lauderdale"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Meridian",
+       32.3842,
+       -88.6894
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "AVAIO in Brandon, Rankin County",
+     "es": "AVAIO en Brandon, condado de Rankin"
+    },
+    "by": {
+     "en": "The City of Brandon says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice la ciudad de Brandon en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan for $6 billion. WLOX reported in November 2026 that building is planned for 2027.",
+     "es": "Es un plan de $6,000 millones. WLOX informó en noviembre de 2026 que la construcción se planea para 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The City of Brandon",
+       "es": "La ciudad de Brandon"
+      },
+      "date": "2026-12-31",
+      "url": "https://brandonms.org/wp-content/uploads/2026/07/Brandon-DC-FAQ-8.5x11revise.pdf",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "WLOX",
+       "es": "WLOX"
+      },
+      "date": "2026-11-17",
+      "url": "https://www.wlox.com/2026/11/18/brandon-residents-voice-concerns-about-6-billion-data-center-planned-2027/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MS Rankin"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Brandon",
+       32.2781,
+       -89.9907
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Eagle Rock Partners near Bassfield, Jefferson Davis County",
+     "es": "Eagle Rock Partners cerca de Bassfield, condado de Jefferson Davis"
+    },
+    "by": {
+     "en": "The Mississippi Free Press reported it on October 7, 2026",
+     "es": "Lo informó The Mississippi Free Press el 7 de octubre de 2026"
+    },
+    "now": {
+     "en": "It is a plan for $6 billion, called Big Woods Technology Park. The company said it was in its early stages.",
+     "es": "Es un plan de $6,000 millones, llamado Big Woods Technology Park. La compañía dijo que estaba en sus primeras etapas."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The Mississippi Free Press",
+       "es": "The Mississippi Free Press"
+      },
+      "date": "2026-10-07",
+      "url": "https://www.mississippifreepress.org/jefferson-davis-county-residents-sound-alarm-over-proposed-6-billion-data-center-fearing-widespread-harms/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MS Jefferson Davis"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Bassfield",
+       31.496,
+       -89.7449
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "CoreWeave in Ellisville, Jones County",
+     "es": "CoreWeave en Ellisville, condado de Jones"
+    },
+    "by": {
+     "en": "WLOX reported it on December 21, 2026",
+     "es": "Lo informó WLOX el 21 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan for $6.1 billion.",
+     "es": "Es un plan de $6,100 millones."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "WLOX",
+       "es": "WLOX"
+      },
+      "date": "2026-12-21",
+      "url": "https://www.wlox.com/2026/12/22/61b-data-center-investment-could-benefit-jones-county-communities-officials-say/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MS Jones"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Ellisville",
+       31.5973,
+       -89.2103
+      ]
+     ]
+    }
+   }
+  ],
+  "MT": [
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Quantica near Broadview, Yellowstone County",
+     "es": "Quantica cerca de Broadview, condado de Yellowstone"
+    },
+    "by": {
+     "en": "NBC Montana reported it on July 1, 2026",
+     "es": "Lo informó NBC Montana el 1 de julio de 2026"
+    },
+    "now": {
+     "en": "It is a proposal.",
+     "es": "Es una propuesta."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "NBC Montana",
+       "es": "NBC Montana"
+      },
+      "date": "2026-07-01",
+      "url": "https://nbcmontana.com/news/working-for-you/debate-over-data-centers-in-montana-could-be-decided-at-ballot-box"
+     },
+     {
+      "who": {
+       "en": "Daily Montanan",
+       "es": "Daily Montanan"
+      },
+      "date": "2026-06-30",
+      "url": "https://dailymontanan.com/?p=37508"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "MT Yellowstone"
+     ],
+     "towns": [
+      [
+       "MT",
+       "Broadview",
+       46.0988,
+       -108.8789
+      ]
+     ]
+    }
+   }
+  ],
+  "NJ": [
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "DataOne and Nebius in Vineland, Cumberland County",
+     "es": "DataOne y Nebius en Vineland, condado de Cumberland"
+    },
+    "by": {
+     "en": "Nebius, the company that will use it, says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Nebius, la compañía que lo usará, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Nebius says it is still being built. WHYY reported in August 2026 that the city had ordered work to stop on some of its power equipment.",
+     "es": "Nebius dice que sigue en construcción. WHYY informó en agosto de 2026 que la ciudad había ordenado parar la obra de parte de su equipo de electricidad."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Nebius, the company that will use it",
+       "es": "Nebius, la compañía que lo usará"
+      },
+      "date": "2026-12-31",
+      "url": "https://nebius.com/vinelandnj",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "WHYY",
+       "es": "WHYY"
+      },
+      "date": "2026-08-14",
+      "url": "https://whyy.org/articles/vineland-data-center-stop-work-orders/"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "NJ Cumberland"
+     ],
+     "towns": [
+      [
+       "NJ",
+       "Vineland",
+       39.465,
+       -74.9971
+      ]
+     ]
+    }
+   }
+  ],
+  "NM": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Meta in Los Lunas, Valencia County",
+     "es": "Meta en Los Lunas, condado de Valencia"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Meta says work began in 2016. The Albuquerque Journal reported in October 2026 that it is running.",
+     "es": "Meta dice que la obra empezó en 2016. El Albuquerque Journal informó en octubre de 2026 que funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "Albuquerque Journal",
+       "es": "Albuquerque Journal"
+      },
+      "date": "2026-10-25",
+      "url": "https://www.abqjournal.com/business/data-center-developers-are-eyeing-new-mexico-will-they-be-welcomed/3147510"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "NM Valencia"
+     ],
+     "towns": [
+      [
+       "NM",
+       "Los Lunas",
+       34.8013,
+       -106.7925
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Project Jupiter in Santa Teresa, Doña Ana County",
+     "es": "Project Jupiter en Santa Teresa, condado de Doña Ana"
+    },
+    "by": {
+     "en": "Albuquerque Journal reported it on November 6, 2026",
+     "es": "Lo informó Albuquerque Journal el 6 de noviembre de 2026"
+    },
+    "now": {
+     "en": "It is being built for Oracle and OpenAI. The state had not yet decided on its air permit.",
+     "es": "Se construye para Oracle y OpenAI. El estado todavía no había decidido sobre su permiso de aire."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Albuquerque Journal",
+       "es": "Albuquerque Journal"
+      },
+      "date": "2026-11-06",
+      "url": "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572"
+     },
+     {
+      "who": {
+       "en": "Albuquerque Journal",
+       "es": "Albuquerque Journal"
+      },
+      "date": "2026-10-25",
+      "url": "https://www.abqjournal.com/business/data-center-developers-are-eyeing-new-mexico-will-they-be-welcomed/3147510"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NM Doña Ana"
+     ],
+     "towns": [
+      [
+       "NM",
+       "Santa Teresa",
+       31.8714,
+       -106.6734
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Google near Hobbs, Lea County",
+     "es": "Google cerca de Hobbs, condado de Lea"
+    },
+    "by": {
+     "en": "Albuquerque Journal reported it on October 25, 2026",
+     "es": "Lo informó Albuquerque Journal el 25 de octubre de 2026"
+    },
+    "now": {
+     "en": "Google was exploring a site about 9 miles northwest of Hobbs. Building could start in 2027.",
+     "es": "Google estudiaba un sitio a unas 9 millas al noroeste de Hobbs. La construcción podría empezar en 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Albuquerque Journal",
+       "es": "Albuquerque Journal"
+      },
+      "date": "2026-10-25",
+      "url": "https://www.abqjournal.com/business/data-center-developers-are-eyeing-new-mexico-will-they-be-welcomed/3147510"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NM Lea"
+     ],
+     "towns": [
+      [
+       "NM",
+       "Hobbs",
+       32.7305,
+       -103.1614
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "E2B4 in Roswell, Chaves County",
+     "es": "E2B4 en Roswell, condado de Chaves"
+    },
+    "by": {
+     "en": "Albuquerque Journal reported it on October 25, 2026",
+     "es": "Lo informó Albuquerque Journal el 25 de octubre de 2026"
+    },
+    "now": {
+     "en": "The company was pitching a plan. Nothing was final.",
+     "es": "La compañía presentaba un plan. Nada era definitivo."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Albuquerque Journal",
+       "es": "Albuquerque Journal"
+      },
+      "date": "2026-10-25",
+      "url": "https://www.abqjournal.com/business/data-center-developers-are-eyeing-new-mexico-will-they-be-welcomed/3147510"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NM Chaves"
+     ],
+     "towns": [
+      [
+       "NM",
+       "Roswell",
+       33.3734,
+       -104.5294
+      ]
+     ]
+    }
+   }
+  ],
+  "NY": [
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Stream at the STAMP park, town of Alabama, Genesee County",
+     "es": "Stream en el parque STAMP, pueblo de Alabama, condado de Genesee"
+    },
+    "by": {
+     "en": "Investigative Post reported it on January 30, 2026",
+     "es": "Lo informó Investigative Post el 30 de enero de 2026"
+    },
+    "now": {
+     "en": "It is a plan. The first version was dropped after the Tonawanda Seneca Nation and the Sierra Club sued in July 2025. The company came back in December 2025 with a bigger one.",
+     "es": "Es un plan. La primera versión se abandonó después de que la Tonawanda Seneca Nation (nación indígena) y el Sierra Club presentaron una demanda en julio de 2025. La compañía volvió en diciembre de 2025 con uno más grande."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Investigative Post",
+       "es": "Investigative Post"
+      },
+      "date": "2026-01-30",
+      "url": "https://www.investigativepost.org/2026/01/30/genesee-ida-has-conflict-of-interest-in-stamp-data-center"
+     },
+     {
+      "who": {
+       "en": "Allies of the Tonawanda Seneca Nation, on OrleansHub",
+       "es": "Aliados de la Tonawanda Seneca Nation, en OrleansHub"
+      },
+      "date": "2025-07-01",
+      "url": "https://orleanshub.com/?p=227301"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "NY Genesee"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "TeraWulf in Lansing, Tompkins County",
+     "es": "TeraWulf en Lansing, condado de Tompkins"
+    },
+    "by": {
+     "en": "TeraWulf, the owner, says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice TeraWulf, la dueña, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The company lists it as waiting for permits.",
+     "es": "La compañía dice que espera permisos."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "TeraWulf, the owner",
+       "es": "TeraWulf, la dueña"
+      },
+      "date": "2026-12-31",
+      "url": "https://terawulf.com/our-sites",
+      "read": true
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NY Tompkins"
+     ],
+     "towns": [
+      [
+       "NY",
+       "Lansing",
+       42.4901,
+       -76.4865
+      ]
+     ]
+    }
+   }
+  ],
+  "OK": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Google in Pryor, Mayes County",
+     "es": "Google en Pryor, condado de Mayes"
+    },
+    "by": {
+     "en": "Google says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Google en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is running.",
+     "es": "Funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/mayes-county-oklahoma/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "OK Mayes"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Pryor Creek",
+       36.2997,
+       -95.3113
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "Google in Stillwater, Payne County",
+     "es": "Google en Stillwater, condado de Payne"
+    },
+    "by": {
+     "en": "Google says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Google en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Google lists it as in development.",
+     "es": "Google dice que está en desarrollo."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "OK Payne"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Stillwater",
+       36.1315,
+       -97.0745
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Project Clydesdale near Owasso, Tulsa County",
+     "es": "Project Clydesdale cerca de Owasso, condado de Tulsa"
+    },
+    "by": {
+     "en": "News On 6 reported it on December 13, 2026",
+     "es": "Lo informó News On 6 el 13 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is being built for Google.",
+     "es": "Se construye para Google."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "OK Tulsa"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Owasso",
+       36.2872,
+       -95.8353
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Meta in east Tulsa, Tulsa County",
+     "es": "Meta en el este de Tulsa, condado de Tulsa"
+    },
+    "by": {
+     "en": "Oklahoma's commerce department said so on April 21, 2026",
+     "es": "Lo dijo el departamento de comercio de Oklahoma el 21 de abril de 2026"
+    },
+    "now": {
+     "en": "Work on it had begun.",
+     "es": "La obra ya había empezado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Oklahoma's commerce department",
+       "es": "El departamento de comercio de Oklahoma"
+      },
+      "date": "2026-04-21",
+      "url": "https://okcommerce.gov/meta-breaks-ground-on-data-center-in-tulsa/"
+     },
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "OK Tulsa"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Tulsa",
+       36.1279,
+       -95.9023
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Project Mustang in Claremore, Rogers County",
+     "es": "Project Mustang en Claremore, condado de Rogers"
+    },
+    "by": {
+     "en": "News On 6 reported it on December 13, 2026",
+     "es": "Lo informó News On 6 el 13 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It was approved in May 2026.",
+     "es": "Se aprobó en mayo de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "OK Rogers"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Claremore",
+       36.3151,
+       -95.6095
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "Google in Muskogee County",
+     "es": "Google en el condado de Muskogee"
+    },
+    "by": {
+     "en": "Google says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Google en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Google lists it as in development.",
+     "es": "Google dice que está en desarrollo."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "OK Muskogee"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "Core Scientific in Muskogee, Muskogee County",
+     "es": "Core Scientific en Muskogee, condado de Muskogee"
+    },
+    "by": {
+     "en": "News On 6 reported it on December 13, 2026",
+     "es": "Lo informó News On 6 el 13 de diciembre de 2026"
+    },
+    "now": {
+     "en": "One is running and two more are being built.",
+     "es": "Uno funciona y otros dos están en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "OK Muskogee"
+     ],
+     "towns": [
+      [
+       "OK",
+       "Muskogee",
+       35.7426,
+       -95.3569
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "IREN's Project Emerald, Pittsburg County",
+     "es": "Project Emerald de IREN, condado de Pittsburg"
+    },
+    "by": {
+     "en": "News On 6 reported it on December 13, 2026",
+     "es": "Lo informó News On 6 el 13 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan.",
+     "es": "Es un plan."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "News On 6",
+       "es": "News On 6"
+      },
+      "date": "2026-12-13",
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/where-are-data-centers-are-being-built-oklahoma-list"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "OK Pittsburg"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "SC": [
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Valara in Spartanburg",
+     "es": "Valara en Spartanburg"
+    },
+    "by": {
+     "en": "South Carolina's environment department said so on October 14, 2026",
+     "es": "Lo dijo el departamento ambiental de Carolina del Sur el 14 de octubre de 2026"
+    },
+    "now": {
+     "en": "The state approved its permit for 11 gas turbines on September 18, 2026. FOX Carolina reported that month that it was being built.",
+     "es": "El estado aprobó su permiso para 11 turbinas de gas el 18 de septiembre de 2026. FOX Carolina informó ese mes que estaba en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "South Carolina's environment department",
+       "es": "El departamento ambiental de Carolina del Sur"
+      },
+      "date": "2026-10-14",
+      "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center"
+     },
+     {
+      "who": {
+       "en": "FOX Carolina",
+       "es": "FOX Carolina"
+      },
+      "date": "2026-09-21",
+      "url": "https://www.foxcarolina.com/2026/09/22/spartanburg-county-leaders-question-pollution-monitoring-valara-data-center-adds-more-turbines/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "SC Spartanburg"
+     ],
+     "towns": [
+      [
+       "SC",
+       "Spartanburg",
+       34.9456,
+       -81.9259
+      ]
+     ]
+    }
+   }
+  ],
+  "SD": [
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "Big Watt Digital in Sully County",
+     "es": "Big Watt Digital en el condado de Sully"
+    },
+    "by": {
+     "en": "Dakota News Now reported it on December 24, 2026",
+     "es": "Lo informó Dakota News Now el 24 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is running. It uses up to 30 megawatts, for cryptocurrency.",
+     "es": "Funciona. Usa hasta 30 megavatios, para criptomonedas."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Dakota News Now",
+       "es": "Dakota News Now"
+      },
+      "date": "2026-12-24",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "SD Sully"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "paused",
+    "place": {
+     "en": "Gemini in Sioux Falls, Minnehaha County",
+     "es": "Gemini en Sioux Falls, condado de Minnehaha"
+    },
+    "by": {
+     "en": "Dakota News Now reported it on December 24, 2026",
+     "es": "Lo informó Dakota News Now el 24 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The 500-megawatt plan was at a standstill.",
+     "es": "El plan, de 500 megavatios, estaba detenido."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Dakota News Now",
+       "es": "Dakota News Now"
+      },
+      "date": "2026-12-24",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "SD Minnehaha"
+     ],
+     "towns": [
+      [
+       "SD",
+       "Sioux Falls",
+       43.5407,
+       -96.732
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "paused",
+    "place": {
+     "en": "Applied Digital near Toronto, Deuel County",
+     "es": "Applied Digital cerca de Toronto, condado de Deuel"
+    },
+    "by": {
+     "en": "Dakota News Now reported it on December 24, 2026",
+     "es": "Lo informó Dakota News Now el 24 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The 430-megawatt plan was paused.",
+     "es": "El plan, de 430 megavatios, estaba en pausa."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Dakota News Now",
+       "es": "Dakota News Now"
+      },
+      "date": "2026-12-24",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "SD Deuel"
+     ],
+     "towns": [
+      [
+       "SD",
+       "Toronto",
+       44.5724,
+       -96.6414
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "A plan near Huron, Beadle County",
+     "es": "Un plan cerca de Huron, condado de Beadle"
+    },
+    "by": {
+     "en": "Dakota News Now reported it on December 24, 2026",
+     "es": "Lo informó Dakota News Now el 24 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a proposal for up to 200 megawatts.",
+     "es": "Es una propuesta de hasta 200 megavatios."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Dakota News Now",
+       "es": "Dakota News Now"
+      },
+      "date": "2026-12-24",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "SD Beadle"
+     ],
+     "towns": [
+      [
+       "SD",
+       "Huron",
+       44.3623,
+       -98.2096
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "paused",
+    "place": {
+     "en": "A plan in Leola, McPherson County",
+     "es": "Un plan en Leola, condado de McPherson"
+    },
+    "by": {
+     "en": "Dakota News Now reported it on December 24, 2026",
+     "es": "Lo informó Dakota News Now el 24 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The 50-megawatt plan was stalled.",
+     "es": "El plan, de 50 megavatios, estaba parado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Dakota News Now",
+       "es": "Dakota News Now"
+      },
+      "date": "2026-12-24",
+      "url": "https://www.dakotanewsnow.com/2026/12/24/local-south-dakota-governments-debate-data-centers/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "SD McPherson"
+     ],
+     "towns": [
+      [
+       "SD",
+       "Leola",
+       45.7211,
+       -98.9385
+      ]
+     ]
+    }
+   }
+  ],
+  "TN": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Frontier supercomputer in Oak Ridge, Anderson County",
+     "es": "La supercomputadora Frontier en Oak Ridge, condado de Anderson"
+    },
+    "by": {
+     "en": "Oak Ridge National Laboratory says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice el Laboratorio Nacional de Oak Ridge en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a supercomputer at a national laboratory. It has run since 2022.",
+     "es": "Es una supercomputadora de un laboratorio nacional. Funciona desde 2022."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Oak Ridge National Laboratory",
+       "es": "El Laboratorio Nacional de Oak Ridge"
+      },
+      "date": "2026-12-31",
+      "url": "https://www.olcf.ornl.gov/frontier/",
+      "read": true
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "TN Anderson"
+     ],
+     "towns": [
+      [
+       "TN",
+       "Oak Ridge",
+       35.9665,
+       -84.2905
+      ]
+     ]
+    }
+   }
+  ],
+  "UT": [
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Stratos near Howell, Box Elder County",
+     "es": "Stratos cerca de Howell, condado de Box Elder"
+    },
+    "by": {
+     "en": "KSL reported it on May 19, 2026",
+     "es": "Lo informó KSL el 19 de mayo de 2026"
+    },
+    "now": {
+     "en": "It is a proposal. The county had paused new data centers for 180 days, KUER reported in October 2026.",
+     "es": "Es una propuesta. El condado había puesto en pausa los centros de datos nuevos por 180 días, informó KUER en octubre de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "KSL",
+       "es": "KSL"
+      },
+      "date": "2026-05-19",
+      "url": "https://www.ksl.com/article/51499628"
+     },
+     {
+      "who": {
+       "en": "KUER",
+       "es": "KUER"
+      },
+      "date": "2026-10-09",
+      "url": "https://www.kuer.org/business-economy/2026-10-09/box-elder-iron-county-data-center-moratoriums-new-regulations"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "UT Box Elder"
+     ],
+     "towns": [
+      [
+       "UT",
+       "Howell",
+       41.7787,
+       -112.448
+      ]
+     ]
+    }
+   }
+  ],
+  "WI": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Microsoft in Mount Pleasant, Racine County",
+     "es": "Microsoft en Mount Pleasant, condado de Racine"
+    },
+    "by": {
+     "en": "Microsoft said so on June 23, 2026",
+     "es": "Lo dijo Microsoft el 23 de junio de 2026"
+    },
+    "now": {
+     "en": "The first one is running. A second is being built and is due in 2028.",
+     "es": "El primero funciona. Un segundo está en construcción y debe estar listo en 2028."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Microsoft",
+       "es": "Microsoft"
+      },
+      "date": "2026-06-23",
+      "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "WI Racine"
+     ],
+     "towns": [
+      [
+       "WI",
+       "Mount Pleasant",
+       42.7088,
+       -87.8849
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "building",
+    "place": {
+     "en": "Vantage in Port Washington, Ozaukee County",
+     "es": "Vantage en Port Washington, condado de Ozaukee"
+    },
+    "by": {
+     "en": "Wisconsin's natural resources department says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice el departamento de recursos naturales de Wisconsin en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The state says it is being built, on 672 acres.",
+     "es": "El estado dice que está en construcción, en 672 acres."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Wisconsin's natural resources department",
+       "es": "El departamento de recursos naturales de Wisconsin"
+      },
+      "date": "2026-12-31",
+      "url": "https://dnr.wisconsin.gov/topic/EIA/PortWashington.html",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "BizTimes",
+       "es": "BizTimes"
+      },
+      "date": "2025-12-17",
+      "url": "https://biztimes.com/groundbreaking-held-as-construction-begins-on-15b-port-washington-data-center/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WI Ozaukee"
+     ],
+     "towns": [
+      [
+       "WI",
+       "Port Washington",
+       43.4015,
+       -87.8757
+      ]
+     ]
+    }
+   }
+  ],
+  "WV": [
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Project Tamarack, Mason County",
+     "es": "Project Tamarack, condado de Mason"
+    },
+    "by": {
+     "en": "West Virginia Public Broadcasting reported it on December 23, 2026",
+     "es": "Lo informó West Virginia Public Broadcasting el 23 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan by Starwood Digital Ventures for $12 billion. The state is taking comments on a water permit for it until January 14, 2027.",
+     "es": "Es un plan de Starwood Digital Ventures, de $12,000 millones. El estado recibe comentarios sobre un permiso de agua para el proyecto hasta el 14 de enero de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-12-23",
+      "url": "https://wvpublic.org/story/energy-environment/public-hearing-scheduled-for-mason-county-data-center-water-permit/"
+     },
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-09-03",
+      "url": "https://wvpublic.org/story/energy-environment/second-certified-data-center-announced-for-mason-county/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "WV Mason"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Ridgeline, between Davis and Thomas, Tucker County",
+     "es": "Ridgeline, entre Davis y Thomas, condado de Tucker"
+    },
+    "by": {
+     "en": "West Virginia Public Broadcasting reported it on December 9, 2026",
+     "es": "Lo informó West Virginia Public Broadcasting el 9 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is a proposal by Fundamental Data. The state approved an air permit, and groups have challenged permits in court.",
+     "es": "Es una propuesta de Fundamental Data. El estado aprobó un permiso de aire, y hay grupos que cuestionan permisos en la corte."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-12-09",
+      "url": "https://wvpublic.org/story/energy-environment/community-conservation-groups-ask-courts-to-properly-review-challenges-to-data-center-permitting/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WV Tucker"
+     ],
+     "towns": [
+      [
+       "WV",
+       "Davis",
+       39.1279,
+       -79.4603
+      ],
+      [
+       "WV",
+       "Thomas",
+       39.1532,
+       -79.4933
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Google near Buffalo, Putnam County",
+     "es": "Google cerca de Buffalo, condado de Putnam"
+    },
+    "by": {
+     "en": "West Virginia Public Broadcasting reported it on June 4, 2026",
+     "es": "Lo informó West Virginia Public Broadcasting el 4 de junio de 2026"
+    },
+    "now": {
+     "en": "It is a plan.",
+     "es": "Es un plan."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-06-04",
+      "url": "https://wvpublic.org/story/economy/google-launches-data-center-website-for-putnam-county-campus/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WV Putnam"
+     ],
+     "towns": [
+      [
+       "WV",
+       "Buffalo",
+       38.612,
+       -81.9807
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Penzance in the Falling Waters area, Berkeley County",
+     "es": "Penzance en la zona de Falling Waters, condado de Berkeley"
+    },
+    "by": {
+     "en": "West Virginia Public Broadcasting reported it on February 26, 2026",
+     "es": "Lo informó West Virginia Public Broadcasting el 26 de febrero de 2026"
+    },
+    "now": {
+     "en": "It is a plan.",
+     "es": "Es un plan."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-02-26",
+      "url": "https://wvpublic.org/story/government/high-impact-intelligence-center-coming-to-berkeley-county/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WV Berkeley"
+     ],
+     "towns": [
+      [
+       "WV",
+       "Falling Waters",
+       39.5638,
+       -77.8875
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Adams Fork, Mingo County",
+     "es": "Adams Fork, condado de Mingo"
+    },
+    "by": {
+     "en": "The West Virginia Highlands Conservancy, a conservation group, reported it on October 11, 2025",
+     "es": "Lo informó West Virginia Highlands Conservancy, un grupo de conservación, el 11 de octubre de 2025"
+    },
+    "now": {
+     "en": "The state approved air permits for it on October 2, 2025. We found no source that says building has begun.",
+     "es": "El estado aprobó sus permisos de aire el 2 de octubre de 2025. No encontramos una fuente que diga que la construcción empezó."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The West Virginia Highlands Conservancy, a conservation group",
+       "es": "West Virginia Highlands Conservancy, un grupo de conservación"
+      },
+      "date": "2025-10-11",
+      "url": "https://www.wvhighlands.org/?p=13563"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "WV Mingo"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Silicon Foundation Energy in the Wheeling area, Ohio County",
+     "es": "Silicon Foundation Energy en la zona de Wheeling, condado de Ohio"
+    },
+    "by": {
+     "en": "West Virginia Public Broadcasting reported it on June 24, 2026",
+     "es": "Lo informó West Virginia Public Broadcasting el 24 de junio de 2026"
+    },
+    "now": {
+     "en": "It is a plan at an old foundry. It would start at 10 megawatts.",
+     "es": "Es un plan en una fundición vieja. Empezaría con 10 megavatios."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "West Virginia Public Broadcasting",
+       "es": "West Virginia Public Broadcasting"
+      },
+      "date": "2026-06-24",
+      "url": "https://wvpublic.org/story/energy-environment/states-sixth-data-center-announced-near-wheeling/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WV Ohio"
+     ],
+     "towns": [
+      [
+       "WV",
+       "Wheeling",
+       40.0749,
+       -80.6934
+      ]
+     ]
+    }
+   }
+  ],
+  "WY": [
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Project Tembo (it was Project Jade), south of Cheyenne, Laramie County",
+     "es": "Project Tembo (antes Project Jade), al sur de Cheyenne, condado de Laramie"
+    },
+    "by": {
+     "en": "Cowboy State Daily reported it on July 8, 2026",
+     "es": "Lo informó Cowboy State Daily el 8 de julio de 2026"
+    },
+    "now": {
+     "en": "The news report says papers filed with the county name Google as the company behind it. Dirt work had begun in June 2026. It is due to be finished in 2031.",
+     "es": "La noticia dice que documentos presentados al condado nombran a Google como la compañía detrás del proyecto. En junio de 2026 ya movían tierra. Debe terminarse en 2031."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Cowboy State Daily",
+       "es": "Cowboy State Daily"
+      },
+      "date": "2026-07-08",
+      "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/"
+     },
+     {
+      "who": {
+       "en": "Cowboy State Daily",
+       "es": "Cowboy State Daily"
+      },
+      "date": "2026-06-11",
+      "url": "https://cowboystatedaily.com/2026/06/11/partner-pulling-out-doesnt-slow-huge-2-7gw-cheyenne-project-jade-data-center/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "WY Laramie"
+     ],
+     "towns": [
+      [
+       "WY",
+       "Cheyenne",
+       41.1283,
+       -104.7992
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Meta in Cheyenne, Laramie County",
+     "es": "Meta en Cheyenne, condado de Laramie"
+    },
+    "by": {
+     "en": "Cowboy State Daily reported it on July 8, 2026",
+     "es": "Lo informó Cowboy State Daily el 8 de julio de 2026"
+    },
+    "now": {
+     "en": "It could open as early as 2027.",
+     "es": "Podría abrir en 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Cowboy State Daily",
+       "es": "Cowboy State Daily"
+      },
+      "date": "2026-07-08",
+      "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "WY Laramie"
+     ],
+     "towns": [
+      [
+       "WY",
+       "Cheyenne",
+       41.1283,
+       -104.7992
+      ]
+     ]
+    }
+   }
+  ],
+  "NV": [
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Google in Storey County",
+     "es": "Google en el condado de Storey"
+    },
+    "by": {
+     "en": "Google says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Google en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Google says it was built in 2021.",
+     "es": "Google dice que se construyó en 2021."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Google",
+       "es": "Google"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.google/locations/storey-county-nevada/",
+      "read": true
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "NV Storey"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "OR": [
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "Amazon in Morrow and Umatilla counties",
+     "es": "Amazon en los condados de Morrow y Umatilla"
+    },
+    "by": {
+     "en": "Oregon Public Broadcasting reported it on December 22, 2026",
+     "es": "Lo informó Oregon Public Broadcasting el 22 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Amazon runs data centers in both. A new $3.6 billion campus in Hermiston can't open while the state's pause on permits lasts.",
+     "es": "Amazon tiene centros de datos en los dos. Un complejo nuevo de $3,600 millones en Hermiston no puede abrir mientras dure la pausa de permisos del estado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Oregon Public Broadcasting",
+       "es": "Oregon Public Broadcasting"
+      },
+      "date": "2026-12-22",
+      "url": "https://www.opb.org/article/2026/12/22/eastern-oregon-pro-data-center-permit-pause/"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "OR Morrow",
+      "OR Umatilla"
+     ],
+     "towns": [
+      [
+       "OR",
+       "Hermiston",
+       45.8331,
+       -119.2847
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Meta in Prineville, Crook County",
+     "es": "Meta en Prineville, condado de Crook"
+    },
+    "by": {
+     "en": "Meta says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Meta en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Meta says work began in 2010. Cleanview lists it as running.",
+     "es": "Meta dice que la obra empezó en 2010. Cleanview dice que funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Meta",
+       "es": "Meta"
+      },
+      "date": "2026-12-31",
+      "url": "https://datacenters.atmeta.com/all-locations/",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "Cleanview, a company that tracks data centers",
+       "es": "Cleanview, una compañía que sigue los centros de datos"
+      },
+      "date": "2026-12-31",
+      "url": "https://cleanview.co/data-centers/oregon/meta-prineville-213"
+     }
+    ],
+    "mapped": true,
+    "near": {
+     "counties": [
+      "OR Crook"
+     ],
+     "towns": [
+      [
+       "OR",
+       "Prineville",
+       44.2985,
+       -120.8607
+      ]
+     ]
+    }
+   }
+  ],
+  "KY": [
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "Core Scientific in Calvert City, Marshall County",
+     "es": "Core Scientific en Calvert City, condado de Marshall"
+    },
+    "by": {
+     "en": "Baxtel, a company that tracks data centers, lists it on a page with no date, which we read on December 31, 2026",
+     "es": "Lo pone Baxtel, una compañía que sigue los centros de datos, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is running. It opened in 2019 in an old steel mill, for bitcoin.",
+     "es": "Funciona. Abrió en 2019 en una acería vieja, para bitcoin."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Baxtel, a company that tracks data centers",
+       "es": "Baxtel, una compañía que sigue los centros de datos"
+      },
+      "date": "2026-12-31",
+      "url": "https://baxtel.com/data-center/core-scientific-calvert-city",
+      "read": true
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Marshall"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Calvert City",
+       37.0464,
+       -88.3955
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "Riot in Calvert City, Marshall County",
+     "es": "Riot en Calvert City, condado de Marshall"
+    },
+    "by": {
+     "en": "Baxtel, a company that tracks data centers, lists it on a page with no date, which we read on December 31, 2026",
+     "es": "Lo pone Baxtel, una compañía que sigue los centros de datos, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is running.",
+     "es": "Funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Baxtel, a company that tracks data centers",
+       "es": "Baxtel, una compañía que sigue los centros de datos"
+      },
+      "date": "2026-12-31",
+      "url": "https://baxtel.com/data-center/riot-calvert-city-blue-steel",
+      "read": true
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Marshall"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Calvert City",
+       37.0464,
+       -88.3955
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "running",
+    "place": {
+     "en": "Riot in Paducah, McCracken County",
+     "es": "Riot en Paducah, condado de McCracken"
+    },
+    "by": {
+     "en": "Riot Platforms, the owner, says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice Riot Platforms, la dueña, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "Its bitcoin sites have run since 2022 and 2024.",
+     "es": "Sus sitios de bitcoin funcionan desde 2022 y 2024."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Riot Platforms, the owner",
+       "es": "Riot Platforms, la dueña"
+      },
+      "date": "2026-12-31",
+      "url": "https://www.riotplatforms.com/bitcoin-mining/kentucky",
+      "read": true
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY McCracken"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Paducah",
+       37.0709,
+       -88.6445
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "Brookfield at the Energy Department's old plant near Paducah, McCracken County",
+     "es": "Brookfield en la vieja planta del Departamento de Energía cerca de Paducah, condado de McCracken"
+    },
+    "by": {
+     "en": "The U.S. Department of Energy said so on July 29, 2026",
+     "es": "Lo dijo el Departamento de Energía de Estados Unidos el 29 de julio de 2026"
+    },
+    "now": {
+     "en": "It is a plan. Building is expected to end in 2031. The state still has to approve the deal for its power.",
+     "es": "Es un plan. Se espera terminar la construcción en 2031. El estado todavía tiene que aprobar el acuerdo de electricidad."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The U.S. Department of Energy",
+       "es": "El Departamento de Energía de Estados Unidos"
+      },
+      "date": "2026-07-29",
+      "url": "https://www.energy.gov/articles/energy-department-announces-partnership-expand-reliable-affordable-energy-access-and-power"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY McCracken"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Paducah",
+       37.0709,
+       -88.6445
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Kentucky Industrial Alliance in Cave City, Barren County",
+     "es": "Kentucky Industrial Alliance en Cave City, condado de Barren"
+    },
+    "by": {
+     "en": "Bowling Green Daily News reported it on June 9, 2026",
+     "es": "Lo informó Bowling Green Daily News el 9 de junio de 2026"
+    },
+    "now": {
+     "en": "It is a plan. The city passed a one-year pause on data centers, and the company sued to end it.",
+     "es": "Es un plan. La ciudad aprobó una pausa de un año para los centros de datos, y la compañía presentó una demanda para terminarla."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Bowling Green Daily News",
+       "es": "Bowling Green Daily News"
+      },
+      "date": "2026-06-09",
+      "url": "https://bgdailynews.com/2026/06/09/lawsuit-filed-over-cave-city-data-center-moratorium/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Barren"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Cave City",
+       37.1368,
+       -85.968
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Murray Industries in Bell County",
+     "es": "Murray Industries en el condado de Bell"
+    },
+    "by": {
+     "en": "WYMT reported it on July 9, 2026",
+     "es": "Lo informó WYMT el 9 de julio de 2026"
+    },
+    "now": {
+     "en": "It is a proposal. The county passed a two-year pause on data centers of any size.",
+     "es": "Es una propuesta. El condado aprobó una pausa de dos años para los centros de datos de cualquier tamaño."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "WYMT",
+       "es": "WYMT"
+      },
+      "date": "2026-07-09",
+      "url": "https://www.wymt.com/2026/07/09/wkyt-investigates-bell-county-family-fights-proposed-data-center/"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "KY Bell"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "TeraWulf at EastPark, near Ashland, Boyd County",
+     "es": "TeraWulf en EastPark, cerca de Ashland, condado de Boyd"
+    },
+    "by": {
+     "en": "TeraWulf, the owner, says so on a page with no date, which we read on December 31, 2026",
+     "es": "Lo dice TeraWulf, la dueña, en una página sin fecha, que leímos el 31 de diciembre de 2026"
+    },
+    "now": {
+     "en": "The company lists it as in planning and waiting for permits. It said the first half should run in 2028, WEKU reported in June 2026.",
+     "es": "La compañía dice que está en planes y espera permisos. Dijo que la primera mitad funcionaría en 2028, informó WEKU en junio de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "TeraWulf, the owner",
+       "es": "TeraWulf, la dueña"
+      },
+      "date": "2026-12-31",
+      "url": "https://terawulf.com/our-sites",
+      "read": true
+     },
+     {
+      "who": {
+       "en": "WEKU",
+       "es": "WEKU"
+      },
+      "date": "2026-06-02",
+      "url": "https://www.weku.org/the-commonwealth/2026-06-02/northeast-kentucky-data-center-draws-resident-questions-on-transparency-jobs"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Boyd"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Ashland",
+       38.4595,
+       -82.6451
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Rubix in Russell, Greenup County",
+     "es": "Rubix en Russell, condado de Greenup"
+    },
+    "by": {
+     "en": "Route Fifty reported it on July 23, 2026",
+     "es": "Lo informó Route Fifty el 23 de julio de 2026"
+    },
+    "now": {
+     "en": "It is a proposal for an old steel mill. The city had paused new data centers in June 2026.",
+     "es": "Es una propuesta para una acería vieja. La ciudad había puesto en pausa los centros de datos nuevos en junio de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Route Fifty",
+       "es": "Route Fifty"
+      },
+      "date": "2026-07-23",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/07/developer-proposes-hyperscale-data-center-former-eastern-kentucky-steel-mill/414960/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Greenup"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Russell",
+       38.513,
+       -82.696
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Poe and PowerHouse in Carroll County",
+     "es": "Poe y PowerHouse en el condado de Carroll"
+    },
+    "by": {
+     "en": "Louisville Public Media reported it on August 24, 2026",
+     "es": "Lo informó Louisville Public Media el 24 de agosto de 2026"
+    },
+    "now": {
+     "en": "The company said it was in the very early stages. A second, smaller one is proposed near Ghent.",
+     "es": "La compañía dijo que estaba en las primeras etapas. Otro más pequeño se propone cerca de Ghent."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Louisville Public Media",
+       "es": "Louisville Public Media"
+      },
+      "date": "2026-08-24",
+      "url": "https://www.lpm.org/news/2026-08-24/neighbors-to-kentucky-hyperscale-data-centers-demand-transparency"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "KY Carroll"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "running",
+    "place": {
+     "en": "North Campbell Land Co. in Hopkinsville, Christian County",
+     "es": "North Campbell Land Co. en Hopkinsville, condado de Christian"
+    },
+    "by": {
+     "en": "Hoptown Chronicle reported it on July 29, 2026",
+     "es": "Lo informó Hoptown Chronicle el 29 de julio de 2026"
+    },
+    "now": {
+     "en": "A 15-megawatt bitcoin mine is running. The company proposes a second site, of 50 megawatts.",
+     "es": "Funciona una mina de bitcoin de 15 megavatios. La compañía propone un segundo sitio, de 50 megavatios."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Hoptown Chronicle",
+       "es": "Hoptown Chronicle"
+      },
+      "date": "2026-07-29",
+      "url": "https://hoptownchronicle.org/?p=98608"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Christian"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Hopkinsville",
+       36.8393,
+       -87.4735
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "paused",
+    "place": {
+     "en": "DartPoints in Lexington, Fayette County",
+     "es": "DartPoints en Lexington, condado de Fayette"
+    },
+    "by": {
+     "en": "WEKU reported it on June 16, 2026",
+     "es": "Lo informó WEKU el 16 de junio de 2026"
+    },
+    "now": {
+     "en": "The company bought an old Lexmark site. The city paused new data centers, and WEKU reported that the company can't run it until it has the city's approval.",
+     "es": "La compañía compró un sitio viejo de Lexmark. La ciudad puso en pausa los centros de datos nuevos, y WEKU informó que la compañía no puede usarlo hasta tener la aprobación de la ciudad."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "WEKU",
+       "es": "WEKU"
+      },
+      "date": "2026-06-16",
+      "url": "https://www.weku.org/lexington-richmond/2026-06-16/lexington-residents-speak-out-against-plans-for-proposed-data-center"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "KY Fayette"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "building",
+    "place": {
+     "en": "Camp Ground Road in Louisville, Jefferson County",
+     "es": "Camp Ground Road en Louisville, condado de Jefferson"
+    },
+    "by": {
+     "en": "Spectrum News 1 reported it on December 18, 2026",
+     "es": "Lo informó Spectrum News 1 el 18 de diciembre de 2026"
+    },
+    "now": {
+     "en": "It is being built.",
+     "es": "Está en construcción."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Spectrum News 1",
+       "es": "Spectrum News 1"
+      },
+      "date": "2026-12-18",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2026/12/18/some-not-satisfied-with-louisvilles-new-data-center-regulations"
+     }
+    ],
+    "mapped": null,
+    "near": {
+     "counties": [
+      "KY Jefferson"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Meta near Maysville, Mason County",
+     "es": "Meta cerca de Maysville, condado de Mason"
+    },
+    "by": {
+     "en": "FOX19 reported it on November 19, 2026",
+     "es": "Lo informó FOX19 el 19 de noviembre de 2026"
+    },
+    "now": {
+     "en": "It is a plan. The county approved it in October 2026.",
+     "es": "Es un plan. El condado lo aprobó en octubre de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "FOX19",
+       "es": "FOX19"
+      },
+      "date": "2026-11-19",
+      "url": "https://www.fox19.com/2026/11/19/planned-meta-data-center-nky-means-mobile-home-park-residents-must-move/"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Mason"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Maysville",
+       38.65,
+       -83.793
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "Panattoni near Harrodsburg and Burgin, Mercer County",
+     "es": "Panattoni cerca de Harrodsburg y Burgin, condado de Mercer"
+    },
+    "by": {
+     "en": "Louisville Public Media reported it on August 24, 2026",
+     "es": "Lo informó Louisville Public Media el 24 de agosto de 2026"
+    },
+    "now": {
+     "en": "It is a proposal.",
+     "es": "Es una propuesta."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Louisville Public Media",
+       "es": "Louisville Public Media"
+      },
+      "date": "2026-08-24",
+      "url": "https://www.lpm.org/news/2026-08-24/neighbors-to-kentucky-hyperscale-data-centers-demand-transparency"
+     },
+     {
+      "who": {
+       "en": "Louisville Public Media",
+       "es": "Louisville Public Media"
+      },
+      "date": "2026-07-10",
+      "url": "https://www.lpm.org/news/2026-07-10/city-council-in-mercer-county-advances-annexation-that-could-clear-way-for-data-center"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Mercer"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Burgin",
+       37.7575,
+       -84.7607
+      ],
+      [
+       "KY",
+       "Harrodsburg",
+       37.7769,
+       -84.85
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "status": "planned",
+    "place": {
+     "en": "MD Squared Power in Pikeville, Pike County",
+     "es": "MD Squared Power en Pikeville, condado de Pike"
+    },
+    "by": {
+     "en": "The City of Pikeville said so on June 5, 2026",
+     "es": "Lo dijo la ciudad de Pikeville el 5 de junio de 2026"
+    },
+    "now": {
+     "en": "The city signed an agreement to talk about a plan. It is not a final contract.",
+     "es": "La ciudad firmó un acuerdo para hablar de un plan. No es un contrato final."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The City of Pikeville",
+       "es": "La ciudad de Pikeville"
+      },
+      "date": "2026-06-05",
+      "url": "https://pikevilleky.gov/wp-content/uploads/2026/06/Pikeville-Press-Release-6.5.26.pdf"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Pike"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Pikeville",
+       37.4769,
+       -82.5288
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "status": "planned",
+    "place": {
+     "en": "TenKey in Franklin, Simpson County",
+     "es": "TenKey en Franklin, condado de Simpson"
+    },
+    "by": {
+     "en": "Louisville Public Media reported it on January 28, 2026",
+     "es": "Lo informó Louisville Public Media el 28 de enero de 2026"
+    },
+    "now": {
+     "en": "It is a plan. The company sued the county over a land rule.",
+     "es": "Es un plan. La compañía demandó al condado por una regla sobre el uso del suelo."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Louisville Public Media",
+       "es": "Louisville Public Media"
+      },
+      "date": "2026-01-28",
+      "url": "https://www.lpm.org/news/2026-01-28/data-center-developer-sues-simpson-county-government-over-land-use-ordinance"
+     }
+    ],
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Simpson"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Franklin",
+       36.7128,
+       -86.5536
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

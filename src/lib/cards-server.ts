@@ -46,9 +46,10 @@ function ready(c: ScienceCard, from?: string, en: ScienceCard = c): ScienceCard 
 }
 
 type Two = { en: string; es: string };
+type Listed = { checked: string; states: Record<string, { kind: MakerKind; place: Two; by: Two; now: Two; sources: (Omit<MakerSource, "who"> & { who: Two })[] }[]> };
 type Tied = { checked: string; filing: string; states: Record<string, { kind: MakerKind; place: Two; text: Two; sources: (Omit<MakerSource, "who"> & { who: Two })[] }[]> };
 
-/** The data center card's own page, before a state is picked: every state's sites tied to Anthropic. With a state, the bundled card has that state's. */
+/** The data center card's own page, before a state is picked: every state's sites, those tied to Anthropic and the rest. With a state, the bundled card has that state's. */
 function withMaker(c: ScienceCard, lang: "en" | "es"): ScienceCard {
   if (c.id !== "data-centers") return c;
   const all = JSON.parse(readFileSync(path.join(root, "content", "anthropic-data-centers.json"), "utf8")) as Tied;
@@ -56,7 +57,12 @@ function withMaker(c: ScienceCard, lang: "en" | "es"): ScienceCard {
     .map(([st, list]) => [stateName(st, lang), list] as const)
     .sort((a, b) => a[0].localeCompare(b[0]))
     .flatMap(([name, list]) => list.map((s) => ({ kind: s.kind, place: `${name}: ${s.place[lang]}`, text: s.text[lang], sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })));
-  return { ...c, maker: { state: "", checked: all.checked, filing: all.filing, sites } };
+  const rest = JSON.parse(readFileSync(path.join(root, "content", "data-centers.json"), "utf8")) as Listed;
+  const others = Object.entries(rest.states)
+    .map(([st, list]) => [stateName(st, lang), list] as const)
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .flatMap(([name, list]) => list.map((s) => ({ kind: s.kind, place: `${name}: ${s.place[lang]}`, text: `${s.by[lang]}. ${s.now[lang]}`, sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })));
+  return { ...c, maker: { state: "", checked: all.checked, filing: all.filing, sites }, sites: { checked: rest.checked, sites: others } };
 }
 
 export function allCards(): ScienceCard[] {

@@ -917,6 +917,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
   // The closed line also counts what the state's own files add here, but only when there is some: wells, old mine areas, the state's cleanup list.
   const wells = report.oilGas?.wells ? t(report.oilGas.outside ? "sum_oilgas_part" : "sum_oilgas", { n: n(report.oilGas.wells) }) : "";
   const nearbyMore = [wells, ...report.facts.filter((f) => f.n > 0 && ["old_mine_areas", "cleanup"].includes(f.key)).map((f) => t(`sum_fact_${f.key}`, { n: n(f.n) }))].filter(Boolean);
+  const dcNamed = report.namedDataCenters.length + report.otherDataCenters.length;
   const nearbyCounts: Record<string, number> = { factories: report.tri.length, cleanup: report.superfund.length, uranium: report.mines.length, dc: report.dataCenters.length };
   const secNearby = nearbyTitle.charAt(0).toUpperCase() + nearbyTitle.slice(1);
   const folded = (x?: PartRating) => {
@@ -955,7 +956,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
     fish: t(fish.found ? "sum_fish_found" : fish.how === "failed" ? "layer_failed_short" : fish.partly ? "sum_fish_partly" : fish.how === "read" ? "sum_fish_none" : fish.some ? "sum_fish_some" : "sum_fish_unread", { date: fullDate(fish.list?.read, lang) }),
     nearby: miss("facilities")
       ? t("layer_failed_short")
-      : nearby.filter((x) => x in nearbyCounts).map((x) => (x === "dc" && report.namedDataCenters.length > 0 ? t("sum_dc_named", { n: nearbyCounts.dc, m: report.namedDataCenters.length }) : t(x === "dc" && report.dataCenterCard ? "sum_dc_map" : `sum_${x}`, { n: nearbyCounts[x] }))).concat(nearbyMore).join(" · "),
+      : nearby.filter((x) => x in nearbyCounts).map((x) => (x === "dc" && dcNamed > 0 ? t("sum_dc_named", { n: nearbyCounts.dc, m: dcNamed }) : t(`sum_${x}`, { n: nearbyCounts[x] }))).concat(nearbyMore).join(" · "),
     home: housingOk
       ? t(hasCard("radon") ? "sum_home_radon" : "sum_home", { p: pct(report.hazards!.housing!.built_before_1980) })
       : t(hasCard("radon") ? "sum_home_none_radon" : "sum_home_none"),
@@ -1708,16 +1709,16 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
             </Nearest>
           </>
         ) : miss("facilities") ? null : (
-          <p>{t(report.namedDataCenters.length > 0 ? "nearby_dc_none_but" : "nearby_dc_none", { mi: MILES_DATA_CENTERS, date: fullDate(report.dataCentersMap, lang) })}</p>
+          <p>{t(dcNamed > 0 ? "nearby_dc_none_but" : "nearby_dc_none", { mi: MILES_DATA_CENTERS, date: fullDate(report.dataCentersMap, lang) })}</p>
         )}
-        {report.namedDataCenters.length > 0 && (
-          <div data-named-dc>
-            <p className="font-semibold">{t("dcn_h")}</p>
+        {([["named", report.namedDataCenters, "dcn_h"], ["other", report.otherDataCenters, report.namedDataCenters.length > 0 ? "odc_h_more" : "odc_h"]] as const).map(([which, sites, head]) => sites.length > 0 && (
+          <div key={which} data-named-dc={which}>
+            <p className="font-semibold">{t(head)}</p>
             <ul className="list-disc pl-6 space-y-2">
-              {report.namedDataCenters.map((s) => (
+              {sites.map((s) => (
                 <li key={s.place.en}>
                   <span className="font-semibold">{s.place[lang]}.</span> {t(s.kind === "confirmed" ? "dcn_confirmed" : "dcn_not")} {s.by[lang]}. {s.now[lang]}{" "}
-                  {!s.mapped && <>{t("dcn_unmapped")} </>}
+                  {s.mapped === false && <>{t("dcn_unmapped")} </>}
                   {"county" in s.how ? t("dcn_county", { county: inText(s.how.county) }) : t("dcn_town", { town: s.how.town, mi: MILES_DATA_CENTERS })}
                   {!s.mapped && <> {t("dcn_far")}</>}
                   <span className="block text-stone-700">
@@ -1725,17 +1726,16 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                     {s.sources.map((u, i) => (
                       <span key={u.url}>
                         {i > 0 && "; "}
-                        {u.who[lang]}, {fullDate(u.date, lang)} (<SourceLink s={u.url} />)
+                        {u.who[lang]}, {u.read ? t("src_read", { date: fullDate(u.date, lang) }) : fullDate(u.date, lang)} (<SourceLink s={u.url} />)
                       </span>
                     ))}
                   </span>
                 </li>
               ))}
             </ul>
-            <p className="text-stone-700">{t("dcn_checked", { date: fullDate(report.dataCentersChecked, lang) })}</p>
           </div>
-        )}
-        {report.dataCenterCard && <p data-dc-card>{t("nearby_dc_card", { county: inText(report.dataCenterCard) })}</p>}
+        ))}
+        {dcNamed > 0 && <p className="text-stone-700">{t("dcn_checked", { date: fullDate(report.dataCentersChecked, lang) })}</p>}
         <CardDisclosure id="data-centers" />
         <StateParts report={report} section="nearby" />
         <div className="space-y-1">

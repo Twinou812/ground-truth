@@ -41,6 +41,12 @@ const tied = (st, lang) => ({
   filing: maker.filing,
   sites: (maker.states[st] ?? []).map((s) => ({ kind: s.kind, place: s.place[lang], text: s.text[lang], sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })),
 });
+// Every other company's sites and plans in the state, by the same rules (content/DATA-CENTER-RULES.md).
+const others = JSON.parse(readFileSync(new URL("../content/data-centers.json", import.meta.url), "utf8"));
+const listed = (st, lang) => others.states[st] && {
+  checked: others.checked,
+  sites: others.states[st].map((s) => ({ kind: s.kind, place: s.place[lang], text: `${s.by[lang]}. ${s.now[lang]}`, sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })),
+};
 const WHOLE = ["name", "category", "what_it_is", "where_it_comes_from", "health", "most_at_risk", "limits", "what_you_can_do", "who_to_call", "honest_limits", "last_checked"];
 for (const st of offered) {
   const from = new URL(`../content/cards-${st}/`, import.meta.url);
@@ -50,7 +56,7 @@ for (const st of offered) {
     const file = (id) => new URL(`${lang === "es" ? "es/" : ""}${id}.json`, from);
     const cards = base.map((c) => (existsSync(file(c.id)) ? urgent(c, { ...c, ...read(file(c.id)), id: c.id }) : texan(c) && st !== "TX" ? { ...c, local_for: "TX" } : c));
     const dc = cards.findIndex((c) => c.id === "data-centers");
-    cards[dc] = { ...cards[dc], maker: tied(st, lang) };
+    cards[dc] = { ...cards[dc], maker: tied(st, lang), ...(listed(st, lang) ? { sites: listed(st, lang) } : {}) };
     for (const id of extra) {
       const c = read(file(id));
       const missing = WHOLE.filter((k) => !c[k]);

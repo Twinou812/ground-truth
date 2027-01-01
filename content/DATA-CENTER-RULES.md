@@ -15,10 +15,15 @@ They hold for every state, every company, and both languages.
    next to the claim, in the open line and in the card. With no source to name and link, the claim doesn't go in.
 
 ## Where each one is checked
-| Rule | Sites tied to Anthropic (`content/anthropic-data-centers.json`) | Other companies' sites (sentences in the cards and state notes) |
-|---|---|---|
-| 1, 2, 3, 8 | `tests/maker.test.ts` | Not checked yet: they are plain sentences, with no list a test can read |
-| 4 | `tests/maker.test.ts`, for every ZIP code area in the site's county or within 10 miles of its town | A pointer only: the open part says that the card names a site or plan in the county, for the counties in `content/data-center-mentions.json` (`tests/maker.test.ts`). Add a county there when a card names a site in it |
-| 5 | `tests/maker.test.ts`, for every state | The same line |
-| 6 | Every state's card has the part on Anthropic: `tests/maker.test.ts` | A person has to judge the rest |
-| 7 | `scripts/check-data.mjs` stops a release when `checked` is more than 30 days old. That someone really looked, a test can't tell | A person has to do it |
+Sites tied to Anthropic are in `content/anthropic-data-centers.json`, every other company's in `content/data-centers.json`. Both show in the open part of
+reports near them and on the state's data center card. To name a site, add it there, never only as a sentence in a card.
+
+| Rule | How |
+|---|---|
+| 1, 2, 3, 8 | `tests/maker.test.ts`, for both lists. A source with `read: true` has no date of its own: the date is the day we read it |
+| 4 | `tests/maker.test.ts`, for both lists and every ZIP code area in the site's county or within 10 miles of its town |
+| 5 | `tests/maker.test.ts`, for every state |
+| 6 | `tests/maker.test.ts` checks that both lists follow the same rules and that every card has the part on Anthropic. A person has to judge the wording |
+| 7 | `scripts/check-data.mjs` stops a release when either `checked` is more than 30 days old. That someone really looked, a test can't tell |
+
+Not in the lists: states whose cards say we didn't look for plans, and smaller sites that only the volunteer map shows.

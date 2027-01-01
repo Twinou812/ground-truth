@@ -1,5 +1,5 @@
 // Claude writes the cards, and Anthropic makes Claude. So every state's data center card says which sites there are tied to Anthropic, with a source and a date,
-// or that we looked and found none. Run: npx jiti tests/maker.test.ts (after npm run prep)
+// or that we looked and found none. Every other company's sites follow the same rules. Run: npx jiti tests/maker.test.ts (after npm run prep)
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import assert from "node:assert/strict";
 import { translate } from "../src/lib/i18n";
@@ -24,8 +24,11 @@ t("every state's data center card says who wrote it, in both languages", () => {
   }
 });
 type Two = { en: string; es: string };
-type Site = { kind: string; status?: string; place: Two; text: Two; by?: Two; now?: Two; mapped?: boolean; near?: { counties: string[]; towns: [string, string, number, number][] }; sources: { who: Two; date: string; url: string }[] };
-const sites = Object.entries(all.states as Record<string, Site[]>).flatMap(([st, l]) => l.map((s) => ({ st, s, who: `${st} ${s.place.en}` })));
+type Site = { kind: string; status?: string; place: Two; text: Two; by?: Two; now?: Two; mapped?: boolean | null; near?: { counties: string[]; towns: [string, string, number, number][] }; sources: { who: Two; date: string; url: string }[] };
+const rest = json("content/data-centers.json");
+const flat = (x: { states: Record<string, Site[]> }) => Object.entries(x.states).flatMap(([st, l]) => l.map((s) => ({ st, s, who: `${st} ${s.place.en}` })));
+/** Those tied to Anthropic, and every other company's. The rules are the same for both. */
+const tied = flat(all), others = flat(rest), sites = [...tied, ...others];
 const years = (x: string) => [...new Set([...x.matchAll(/20\d\d/g)].map((m) => m[0]))].sort();
 
 // The rules are in content/DATA-CENTER-RULES.md.
@@ -35,12 +38,21 @@ t("rules 1 and 8: each site names who published it, the day, and a link", () => 
     for (const x of s.sources) {
       assert.ok(x.who?.en?.trim() && x.who?.es?.trim(), `${who}: a source with no publisher`);
       assert.match(x.date ?? "", /^20\d\d-\d\d-\d\d$/, `${who}: a source with no date`);
-      assert.ok(x.date <= all.checked, `${who}: a source newer than the day we looked`);
+      assert.ok(x.date <= (others.some((o) => o.s === s) ? rest : all).checked, `${who}: a source newer than the day we looked`);
       assert.match(x.url ?? "", /^https:\/\/[^/]+\/./, `${who}: a source with no link`);
     }
-    assert.ok(s.text.en && s.text.es && s.place.es, who);
+    assert.ok(s.place.en && s.place.es, who);
+  }
+  for (const { s, who } of tied) {
+    assert.ok(s.text.en && s.text.es, who);
     assert.ok(years(s.text.en).length > 0, who);
     assert.deepEqual(years(s.text.en), years(s.text.es), who);
+  }
+  for (const { s, who } of others) {
+    assert.ok(["confirmed", "reported"].includes(s.kind), who);
+    assert.match(s.by!.en, s.kind === "reported" ? /(reported|lists) it on/ : /(said so on|says so)/, who);
+    assert.ok(years(s.by!.en).length > 0, `${who}: who says so has no date`);
+    assert.ok(s.near, `${who}: nothing to match it by`);
   }
 });
 t("rules 2 and 3: each site is confirmed or not, and says if it is running", () => {
@@ -51,7 +63,7 @@ t("rules 2 and 3: each site is confirmed or not, and says if it is running", () 
     assert.ok(s.by?.en && s.by.es && s.now?.en && s.now.es, who);
     assert.deepEqual(years(s.by.en), years(s.by.es), who);
     assert.deepEqual(years(s.now.en), years(s.now.es), who);
-    assert.equal(typeof s.mapped, "boolean", who);
+    assert.ok(s.mapped === null || typeof s.mapped === "boolean", who);
     assert.ok(s.near.counties.length + s.near.towns.length > 0, who);
   }
   for (const [l, no] of [["en", /not confirmed/i], ["es", /sin confirmar/i]] as const) {
@@ -68,11 +80,13 @@ t("rule 4: every ZIP code area near a site we name has it in the open part, and 
     const dataCenters = json(`public/data/${st}/facilities.json`).data_centers as DataCenter[];
     const bundle = { state: st, local, zctas, dataCenters, water: [], zctaWater: [], wells: [], tri: [], superfund: [], hazards: [], limits: [], pfas: [], flood: [], grades: [], studies: [], missing: [], meta: {} } as unknown as StateBundle;
     for (const z of zctas) {
-      const want = sites.filter(({ s }) => s.near && (s.near.counties.some((c) => c.slice(0, 2) === st && key(c.slice(3)) === key(z.county_name)) || s.near.towns.some((x) => milesBetween(z.lat, z.lon, x[2], x[3]) <= 10)));
-      if (!want.length && !local.named_dc) continue;
-      const got = buildReport(bundle, { kind: "zip", zip: z.zcta, lat: z.lat, lon: z.lon }).namedDataCenters;
-      assert.deepEqual(got.map((g) => g.place.en).sort(), want.map(({ s }) => s.place.en).sort(), `${st} ${z.zcta}`);
-      for (const w of want) met.set(w.who, (met.get(w.who) ?? 0) + 1);
+      const near = (list: typeof sites) => list.filter(({ s }) => s.near && (s.near.counties.some((c) => c.slice(0, 2) === st && key(c.slice(3)) === key(z.county_name)) || s.near.towns.some((x) => milesBetween(z.lat, z.lon, x[2], x[3]) <= 10)));
+      const want = near(tied), more = near(others);
+      if (!want.length && !more.length && !local.named_dc && !local.other_dc) continue;
+      const got = buildReport(bundle, { kind: "zip", zip: z.zcta, lat: z.lat, lon: z.lon });
+      assert.deepEqual(got.otherDataCenters.map((g) => g.place.en).sort(), more.map(({ s }) => s.place.en).sort(), `${st} ${z.zcta}`);
+      assert.deepEqual(got.namedDataCenters.map((g) => g.place.en).sort(), want.map(({ s }) => s.place.en).sort(), `${st} ${z.zcta}`);
+      for (const w of [...want, ...more]) met.set(w.who, (met.get(w.who) ?? 0) + 1);
     }
   }
   for (const { st, s, who } of sites) if (s.near && offered.includes(st)) assert.ok(met.get(who), `${who}: no ZIP code area matches it`);
@@ -91,28 +105,19 @@ t("rule 4: the two places that showed the hole", () => {
     assert.match(r.namedDataCenters[0].place.en, name);
   }
 });
-t("rule 4: where a card names any company's site in a county, every report there points to the card", () => {
-  const key = (x: string | null) => (x ?? "").toLowerCase().replace(/ county$/, "").trim();
-  const named = json("content/data-center-mentions.json").states as Record<string, Record<string, string>>;
-  let zips = 0;
-  for (const st of offered) {
-    const local = json(`public/data/local/${st}.json`) as StateLocal, zctas = json(`public/data/${st}/zcta.json`).rows as Zcta[];
-    for (const [county, place] of Object.entries(named[st] ?? {})) {
-      for (const l of ["en", "es"]) {
-        const c = json(`public/data/cards/all.${st}.${l}.json`).cards.find((x: { id: string }) => x.id === "data-centers");
-        assert.ok(c.where_it_comes_from.includes(place), `${st} ${l}: the card no longer names ${place} (${county})`);
-      }
-      assert.ok(zctas.some((z) => key(z.county_name) === key(county)), `${st}: no ZIP code area in ${county}`);
-    }
-    for (const z of zctas) {
-      const want = Object.keys(named[st] ?? {}).some((c) => key(c) === key(z.county_name));
-      const r = buildReport({ state: st, local, zctas: [z], dataCenters: [], water: [], zctaWater: [], wells: [], tri: [], superfund: [], hazards: [], missing: [], meta: {} } as unknown as StateBundle, { kind: "zip", zip: z.zcta, lat: z.lat, lon: z.lon });
-      assert.equal(!!r.dataCenterCard, want, `${st} ${z.zcta}`);
-      if (want) zips++;
-    }
+t("every other company's sites are on their state's card, in both languages, with their sources", () => {
+  for (const st of offered) for (const l of ["en", "es"] as const) {
+    const c = json(`public/data/cards/all.${st}.${l}.json`).cards.find((x: { id: string }) => x.id === "data-centers");
+    const want = (rest.states[st] ?? []) as Site[];
+    assert.deepEqual((c.sites?.sites ?? []).map((s: { place: string; text: string; sources: { who: string; url: string }[] }) => [s.place, s.text, s.sources.map((x) => [x.who, x.url])]),
+      want.map((s) => [s.place[l], `${s.by![l]}. ${s.now![l]}`, s.sources.map((x) => [x.who[l], x.url])]), `${st} ${l}`);
+    // A sentence that says a list follows needs the list.
+    assert.equal(/listed next|lista que sigue|one listed next/.test(c.where_it_comes_from), want.length > 0, `${st} ${l}`);
   }
-  console.log(`   ${zips} ZIP code areas`);
-  for (const l of ["en", "es"] as const) assert.match(translate(l, "nearby_dc_card", { county: "PLACE" }, "TX"), /PLACE/);
+});
+t("what was wrong or is over doesn't come back", () => {
+  for (const [st, no] of [["KY", /Oldham/], ["MT", /planned in Butte|se planea en Butte/], ["AL", /Huntsville and Montgomery|Huntsville y Montgomery/]] as const) for (const l of ["en", "es"])
+    assert.doesNotMatch(json(`public/data/cards/all.${st}.${l}.json`).cards.find((x: { id: string }) => x.id === "data-centers").where_it_comes_from, no, st);
 });
 t("rule 5: 'none found' has the map's date and says it isn't proof, in every state", () => {
   assert.match(translate("en", "nearby_dc_none", { mi: 10, date: "DAY" }, "TX"), /DAY.*isn't proof/);
@@ -132,7 +137,7 @@ t("no card still says we didn't look, or tells the same thing a second way", () 
 });
 t("the words around it are there in both languages", () => {
   for (const l of ["en", "es"] as const)
-    for (const k of ["maker_top", "maker_h", "maker_us", "maker_intro", "maker_filing", "maker_confirmed", "maker_reported", "maker_guess", "maker_talks", "maker_none", "maker_more", "sum_dc_named", "nearby_dc_none_but", "dcn_h", "dcn_unmapped", "dcn_county", "dcn_town", "dcn_far", "dcn_checked"] as const)
+    for (const k of ["maker_top", "maker_h", "maker_us", "maker_intro", "maker_filing", "maker_confirmed", "maker_reported", "maker_guess", "maker_talks", "maker_none", "maker_more", "sum_dc_named", "nearby_dc_none_but", "dcn_h", "dcn_unmapped", "dcn_county", "dcn_town", "dcn_far", "dcn_checked", "odc_h", "odc_h_more", "src_read", "sites_h", "sites_intro", "sites_confirmed", "sites_reported"] as const)
       assert.notEqual(translate(l, k, { state: "X", date: "X" }, "TX"), k);
 });
 console.log(n, "passed");

@@ -112,8 +112,8 @@ export interface Report {
   dataCenters: (DataCenter & { miles: number })[];
   /** Data centers tied to Anthropic in this county, or by a town whose middle is within 10 miles, and which of the two matched. */
   namedDataCenters: (import("./types").NamedDataCenter & { how: { county: string } | { town: string } })[];
-  /** This county, when the data center card names a site or plan there. */
-  dataCenterCard: string | null;
+  /** Every other company's, matched the same way. */
+  otherDataCenters: Report["namedDataCenters"];
   /** The day we looked for those, and the day our copy of the volunteer map was made. */
   dataCentersChecked: string | null;
   dataCentersMap: string | null;
@@ -529,6 +529,12 @@ export function buildReport(
   const kindOf = (name: string): LandKind => bundle.lands?.flatMap((l) => l.lands).find((l) => l.name === name)?.kind ?? "land";
   const zip = zcta?.zcta ?? "";
   const here = countyKey(opts.countyName ?? zcta?.county_name);
+  const dcsNear = (sites: import("./types").NamedDataCenter[] = []) => sites.flatMap((s): Report["namedDataCenters"] => {
+    const county = opts.countyName ?? zcta?.county_name ?? "";
+    if (here && s.near.counties.some((c) => c.slice(0, 2) === bundle.state && countyKey(c.slice(3)) === here)) return [{ ...s, how: { county } }];
+    const town = s.near.towns.find((x) => milesBetween(place.lat, place.lon, x[2], x[3]) <= MILES_DATA_CENTERS);
+    return town ? [{ ...s, how: { town: town[1] } }] : [];
+  });
   const noPlace = bundle.missing?.includes("water") ? { unplaced: [], nowhere: [] } : noZip(bundle, zcta);
   // A note on one water system goes with that system, in whichever list it stands.
   const listed = new Set([...water.map((w) => w.system.pwsid), ...[...others, ...noPlace.unplaced, ...noPlace.nowhere].map((x) => x.pwsid)]);
@@ -629,14 +635,9 @@ export function buildReport(
     superfund: within(bundle.superfund, place.lat, place.lon, MILES_NEARBY, inZip),
     nearOutside: [...bundle.tri, ...bundle.superfund, ...(bundle.mines ?? [])].some((x) => !!x.id && nearZip.has(x.id) && milesBetween(place.lat, place.lon, x.lat, x.lon) > MILES_NEARBY),
     dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS),
-    namedDataCenters: (bundle.local?.named_dc?.sites ?? []).flatMap((s): Report["namedDataCenters"] => {
-      const county = opts.countyName ?? zcta?.county_name ?? "";
-      if (here && s.near.counties.some((c) => c.slice(0, 2) === bundle.state && countyKey(c.slice(3)) === countyKey(county))) return [{ ...s, how: { county } }];
-      const town = s.near.towns.find((x) => milesBetween(place.lat, place.lon, x[2], x[3]) <= MILES_DATA_CENTERS);
-      return town ? [{ ...s, how: { town: town[1] } }] : [];
-    }),
-    dataCenterCard: here && bundle.local?.dc_counties?.some((c) => countyKey(c) === here) ? (opts.countyName ?? zcta?.county_name ?? null) : null,
-    dataCentersChecked: bundle.local?.named_dc?.checked ?? null,
+    namedDataCenters: dcsNear(bundle.local?.named_dc?.sites),
+    otherDataCenters: dcsNear(bundle.local?.other_dc?.sites),
+    dataCentersChecked: bundle.local?.named_dc?.checked ?? bundle.local?.other_dc?.checked ?? null,
     dataCentersMap: (bundle.meta?.facilities?.sources ?? []).find((x) => /openstreetmap/i.test(JSON.stringify(x)))?.pulled ?? null,
     hazards: zcta ? (bundle.hazards.find((h) => h.zcta === zcta.zcta) ?? null) : null,
   };

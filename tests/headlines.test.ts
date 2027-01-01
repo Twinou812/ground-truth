@@ -1694,14 +1694,29 @@ t("New York: the city's own number, and its state list isn't called test results
   }
 });
 
+t("Arizona's and Nevada's lookups come with the steps to use them", () => {
+  const gen = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8")).states as Record<string, { waterLookupWords?: Record<string, { after: string }> }>;
+  for (const d of ["AZ", "NV"]) for (const l of ["en", "es"] as const) assert.match(gen[d].waterLookupWords![l].after, /\{id\}.*Water System No\..*Search For Water Systems/, `${d} ${l}`);
+  // The names of the menus and links, as on Phoenix's and Truckee Meadows' pages on December 31, 2026.
+  for (const l of ["en", "es"] as const) {
+    assert.match(gen.AZ.waterLookupWords![l].after, /Sample Results.*TCR Sample Results/);
+    assert.match(gen.NV.waterLookupWords![l].after, /Coliform\/Microbial Sample Results.*Lead And Copper Sample Summary Results.*Chem\/Rad Samples\/Results/);
+  }
+  // What the letters mean: the slides by Texas's water agency on the same kind of lookup (dww-bacteriological.pdf), and the Arizona page as seen on December 31, 2026.
+  assert.match(gen.AZ.waterLookupWords!.en.after, /A means absent \(not found\) and P means present \(found\)/);
+  assert.match(gen.AZ.waterLookupWords!.es.after, /A significa ausente .* P significa presente/);
+});
+
 t("a lookup that isn't a list of test results isn't called one", () => {
   // Utah's numbers start UTAH and some of Delaware's and Washington's have letters in the middle. Their records need the line too.
   assert.match(readFileSync("src/components/ReportView.tsx", "utf8"), /\{s\.pwsid\.startsWith\(report\.state\) && waterLookup && \(/);
   const gen = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8")).states as Record<string, { waterLookup: string | null; waterLookupWords?: Record<string, { before: string; link: string; after: string }> }>;
   // EPA's ECHO has violations and lead and copper only. The others were looked at on December 31, 2026, or come from the research notes.
-  const other = ["AL", "AR", "CT", "MN", "NY", "PA", "SD"].filter((d) => gen[d]);
+  const other = ["AR", "CT", "MN", "NY", "PA", "SD"].filter((d) => gen[d]);
   const echo = Object.keys(gen).filter((d) => gen[d].waterLookup?.startsWith("https://echo.epa.gov"));
   assert.ok(echo.length >= 10);
+  // Alabama's own lookup only says it moved, to an address that didn't answer on December 31, 2026, so its systems get EPA's site.
+  assert.ok(echo.includes("AL"));
   for (const d of [...echo, ...other]) for (const l of ["en", "es"] as const) {
     const w = gen[d].waterLookupWords?.[l];
     assert.ok(w, `${d} ${l}`);

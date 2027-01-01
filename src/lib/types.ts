@@ -379,24 +379,24 @@ export interface StateNote {
 /** How sure a data center's tie to Anthropic is. Only "confirmed" may be shown without the words "not confirmed". */
 export type MakerKind = "confirmed" | "reported" | "guess" | "talks";
 /** Who published a claim, when, and where to read it. */
-export type MakerSource = { who: string; date: string; url: string };
-/** A data center from content/anthropic-data-centers.json that stands in the open part of reports near it. */
+export type MakerSource = { who: string; date: string; url: string; /** The page has no date of its own: this is the day we read it. */ read?: boolean };
+/** A data center from content/anthropic-data-centers.json or content/data-centers.json that stands in the open part of reports near it. */
 export interface NamedDataCenter {
   kind: MakerKind;
   status: "running" | "building" | "planned" | "paused" | "unknown";
   place: { en: string; es: string };
   by: { en: string; es: string };
   now: { en: string; es: string };
-  sources: { who: { en: string; es: string }; date: string; url: string }[];
-  /** OpenStreetMap already shows a data center at that place. */
-  mapped: boolean;
+  sources: { who: { en: string; es: string }; date: string; url: string; read?: boolean }[];
+  /** OpenStreetMap already shows a data center at that place. null: we can't tell if what it shows is this one. */
+  mapped: boolean | null;
   /** Counties ("TX Navarro") and towns (state, name, and the town's middle) it's matched by. */
   near: { counties: string[]; towns: [string, string, number, number][] };
 }
 
 export interface StateLocal {
-  /** Counties where the state's data center card names a site or plan of any company (content/data-center-mentions.json). */
-  dc_counties?: string[];
+  /** Data centers of other companies, close enough that some report in the state names them. */
+  other_dc?: { checked: string; sites: NamedDataCenter[] };
   /** Data centers tied to Anthropic in this state, or close to its line, and the day we looked. */
   named_dc?: { checked: string; sites: NamedDataCenter[] };
   state: string;
@@ -530,6 +530,8 @@ export interface ScienceCard {
   honest_limits: string;
   /** Data center card only: the sites tied to Anthropic, whose AI writes the cards (content/anthropic-data-centers.json). */
   maker?: { state: string; checked: string; filing: string; sites: { kind: MakerKind; place: string; text: string; sources: MakerSource[] }[] };
+  /** Data center card only: every other company's sites and plans we name in the state (content/data-centers.json). */
+  sites?: { checked: string; sites: { kind: MakerKind; place: string; text: string; sources: MakerSource[] }[] };
   last_checked: string;
   reviewer_notes?: string;
 }
