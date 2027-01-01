@@ -1,0 +1,497 @@
+{
+ "pfas_limit": {
+  "en": "The state's limits are 4 parts per trillion each for PFOA and PFOS, but they start in April 2029.",
+  "es": "Los límites del estado son 4 partes por billón para el PFOA y 4 para el PFOS, pero empiezan en abril de 2029."
+ },
+ "systems": {
+  "IL0110850": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 14
+    }
+   ]
+  },
+  "IL0190350": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "haa5",
+     "when": "2026",
+     "v": 50,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0311950": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 13.9
+    }
+   ]
+  },
+  "IL0312100": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 21
+    }
+   ]
+  },
+  "IL0314120": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 1.6
+    }
+   ]
+  },
+  "IL0370150": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-07",
+     "v": 2.8
+    }
+   ]
+  },
+  "IL0375125": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-30",
+     "v": 16.4
+    }
+   ]
+  },
+  "IL0410100": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 109,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0510010": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 72,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0570950": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 80,
+     "avg": "gt"
+    },
+    {
+     "what": "haa5",
+     "when": "2026",
+     "v": 78,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0630650": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-13",
+     "v": 2.6
+    }
+   ]
+  },
+  "IL0750050": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "arsenic",
+     "when": "2026-11-23",
+     "v": 8.2
+    },
+    {
+     "what": "arsenic",
+     "when": "2026",
+     "v": 13.7,
+     "n": 4,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0750650": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 15
+    }
+   ]
+  },
+  "IL0850450": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-11-24",
+     "v": 2.2
+    },
+    {
+     "what": "radium",
+     "when": "2026-02",
+     "v": 14.7
+    }
+   ]
+  },
+  "IL0855050": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-07",
+     "v": 4.3
+    }
+   ]
+  },
+  "IL0890250": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 17
+    }
+   ]
+  },
+  "IL0890500": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-14",
+     "v": 3.8
+    },
+    {
+     "what": "radium",
+     "when": "2026",
+     "v": 7.2,
+     "n": 4,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL0890800": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "barium",
+     "when": [
+      "2026-04",
+      "2026-12"
+     ],
+     "v": [
+      330,
+      970
+     ]
+    }
+   ]
+  },
+  "IL0894380": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 15.2
+    }
+   ]
+  },
+  "IL0950200": {
+   "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2023-10",
+     "v": 5.9
+    }
+   ],
+   "by": {
+    "en": "the state's 2025 list of PFAS",
+    "es": "la lista de PFAS de 2025 del estado"
+   }
+  },
+  "IL0970800": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 36
+    }
+   ]
+  },
+  "IL0990200": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 6.6
+    }
+   ]
+  },
+  "IL0995050": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-04-10",
+     "v": 7.1
+    }
+   ]
+  },
+  "IL0995425": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-13",
+     "v": 9.9
+    }
+   ]
+  },
+  "IL1190250": {
+   "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2024-12",
+     "v": 8.4
+    }
+   ],
+   "by": {
+    "en": "the state's 2025 list of PFAS",
+    "es": "la lista de PFAS de 2025 del estado"
+   }
+  },
+  "IL1195450": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "haa5",
+     "when": "2026",
+     "v": 34,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL1435030": {
+   "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2025-02",
+     "v": 4.5
+    }
+   ],
+   "by": {
+    "en": "the state's 2025 list of PFAS",
+    "es": "la lista de PFAS de 2025 del estado"
+   }
+  },
+  "IL1510100": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 78,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL1515050": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 88,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL1570650": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-10-13",
+     "v": [
+      1.4,
+      4.3
+     ]
+    }
+   ]
+  },
+  "IL1590220": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2020-01",
+      "2020-06"
+     ],
+     "v": 0
+    },
+    {
+     "what": "lead",
+     "when": [
+      "2019-07",
+      "2019-12"
+     ],
+     "v": 0
+    }
+   ]
+  },
+  "IL1610250": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 25
+    }
+   ]
+  },
+  "IL1655300": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 76,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL1675150": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026",
+     "v": 85,
+     "avg": "gt"
+    }
+   ]
+  },
+  "IL1770050": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 0
+    }
+   ]
+  },
+  "IL1770200": {
+   "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/drinking-water/public-water-users/documents/rtk/2025-pfas/PFAS-RTK-Groundwater-Exceedances-Most-Recent-Data-web.pdf",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2025-01",
+     "v": 4.8
+    }
+   ],
+   "by": {
+    "en": "the state's 2025 list of PFAS",
+    "es": "la lista de PFAS de 2025 del estado"
+   }
+  },
+  "IL1874000": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 5.8
+    }
+   ]
+  },
+  "IL2035165": {
+   "url": "https://water.epa.state.il.us/dww/index.jsp",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 0
+    }
+   ]
+  }
+ }
+}

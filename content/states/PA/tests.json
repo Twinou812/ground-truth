@@ -1,0 +1,110 @@
+{
+ "pfas_limit": {
+  "en": "The state's limits are 14 parts per trillion for PFOA and 18 for PFOS.",
+  "es": "Los límites del estado son 14 partes por billón para el PFOA y 18 para el PFOS."
+ },
+ "systems": {
+  "PA1090137": {
+   "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-09",
+     "v": 14.2,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    }
+   ]
+  },
+  "PA3060052": {
+   "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-09",
+     "v": 81.7,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    }
+   ]
+  },
+  "PA3130012": {
+   "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-08",
+     "v": 28.6,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    },
+    {
+     "what": "pfos",
+     "when": "2026-08",
+     "v": 36,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    }
+   ]
+  },
+  "PA3390032": {
+   "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-07",
+     "v": 15.6,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    },
+    {
+     "what": "pfos",
+     "when": "2026-07",
+     "v": 71.4,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of the places where water enters its pipes",
+      "es": "en uno de los puntos donde el agua entra a sus tuberías"
+     }
+    }
+   ]
+  },
+  "PA7360058": {
+   "url": "https://files.dep.state.pa.us/Water/BSDW/DrinkingWaterManagement/Regulations/SDW_Quarterly_PFAS_Results_10102026.xlsx",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-09",
+     "v": 14.4,
+     "q": 4,
+     "avg": "gt",
+     "at": {
+      "en": "at its Conestoga River plant",
+      "es": "en su planta del río Conestoga"
+     }
+    }
+   ]
+  }
+ }
+}

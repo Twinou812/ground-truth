@@ -1,0 +1,585 @@
+{
+ "pfas_limit": {
+  "en": "The state's action levels are 4 parts per trillion each for PFOA and PFOS, and 10 for PFHxS.",
+  "es": "Los niveles de acción del estado son 4 partes por billón para el PFOA y 4 para el PFOS, y 10 para el PFHxS."
+ },
+ "systems": {
+  "WA5303160": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2026-06",
+     "v": 322.7,
+     "through": true,
+     "more": {
+      "en": "sources that the table says are not used now",
+      "es": "fuentes que, según la tabla, ya no se usan"
+     },
+     "avg": "gt",
+     "at": {
+      "en": "at the highest of 3 sources",
+      "es": "en la más alta de 3 fuentes"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5305800": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfhxs",
+     "when": [
+      "2025-08",
+      "2026-08"
+     ],
+     "v": 15.3,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 4 tested sources",
+      "es": "en una de sus 4 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5310800": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 13.5,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 6 tested sources",
+      "es": "en una de sus 6 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5312200": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 5.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 5 tested sources",
+      "es": "en una de sus 5 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5318500": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 5.5,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 9 tested sources",
+      "es": "en una de sus 9 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5324350": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfhxs",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 16.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 2 tested sources",
+      "es": "en una de sus 2 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5326050": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-12",
+      "2026-09"
+     ],
+     "v": 7.7,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 6 tested sources",
+      "es": "en una de sus 6 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5338100": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfhxs",
+     "when": [
+      "2025-09",
+      "2026-09"
+     ],
+     "v": 15.8,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 4 tested sources",
+      "es": "en una de sus 4 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5341650": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-10"
+     ],
+     "v": 4.7,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 4 tested sources",
+      "es": "en una de sus 4 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5341997": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2026-02",
+     "v": 8.0,
+     "at": {
+      "en": "at one of its 23 tested sources",
+      "es": "en una de sus 23 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5345550": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-05",
+      "2025-09"
+     ],
+     "v": 14.2,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 21 tested sources",
+      "es": "en una de sus 21 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5352200": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-12",
+      "2026-09"
+     ],
+     "v": 5.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 9 tested sources",
+      "es": "en una de sus 9 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5354950": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": [
+      "2025-12",
+      "2026-10"
+     ],
+     "v": 4.5,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 7 tested sources",
+      "es": "en una de sus 7 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5355550": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2026-11",
+     "v": 6.0,
+     "at": {
+      "en": "at one of its 7 tested sources",
+      "es": "en una de sus 7 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5356300": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": "2026-01",
+     "v": 27.4,
+     "through": true,
+     "more": {
+      "en": "a source that the table says is not used now",
+      "es": "una fuente que, según la tabla, ya no se usa"
+     },
+     "avg": "gt",
+     "at": {
+      "en": "at one of its sources",
+      "es": "en una de sus fuentes"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5362000": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": [
+      "2026-02",
+      "2026-09"
+     ],
+     "v": 4.3,
+     "avg": "gt",
+     "at": {
+      "en": "at its one tested source",
+      "es": "en su única fuente analizada"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5366200": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-11",
+      "2026-11"
+     ],
+     "v": 12.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 12 tested sources",
+      "es": "en una de sus 12 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5366637": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfhxs",
+     "when": [
+      "2026-02",
+      "2026-11"
+     ],
+     "v": 18.2,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 32 tested sources",
+      "es": "en una de sus 32 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5370550": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfhxs",
+     "when": [
+      "2026-02",
+      "2026-11"
+     ],
+     "v": 40.1,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 6 tested sources",
+      "es": "en una de sus 6 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5371650": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-08",
+      "2026-07"
+     ],
+     "v": 5.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 5 tested sources",
+      "es": "en una de sus 5 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5377050": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2024-09",
+     "v": 6.0,
+     "at": {
+      "en": "at one of its 4 tested sources",
+      "es": "en una de sus 4 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5382850": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 8.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 11 tested sources",
+      "es": "en una de sus 11 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5389250": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-06",
+      "2026-09"
+     ],
+     "v": 7.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 4 tested sources",
+      "es": "en una de sus 4 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5391200": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2025-11",
+      "2026-08"
+     ],
+     "v": 18.4,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 10 tested sources",
+      "es": "en una de sus 10 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5393400": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-05",
+      "2026-09"
+     ],
+     "v": 6.5,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 6 tested sources",
+      "es": "en una de sus 6 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  },
+  "WA5396601": {
+   "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/pfas/dashboard",
+   "rows": [
+    {
+     "what": "pfos",
+     "when": [
+      "2026-01",
+      "2026-10"
+     ],
+     "v": 5.0,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 15 tested sources",
+      "es": "en una de sus 15 fuentes analizadas"
+     }
+    },
+    {
+     "what": "pfoa",
+     "when": [
+      "2026-01",
+      "2026-10"
+     ],
+     "v": 4.2,
+     "avg": "gt",
+     "at": {
+      "en": "at one of its 15 tested sources",
+      "es": "en una de sus 15 fuentes analizadas"
+     }
+    }
+   ],
+   "by": {
+    "en": "the state's table of PFAS tests",
+    "es": "la tabla de pruebas de PFAS del estado"
+   }
+  }
+ }
+}

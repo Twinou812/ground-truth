@@ -394,6 +394,39 @@ export interface NamedDataCenter {
   near: { counties: string[]; towns: [string, string, number, number][] };
 }
 
+/** What a newer test looked for. lead: what 9 in 10 homes had or less. pfas6: the six PFAS a state adds together. */
+export type TestedFor = "lead" | "uranium" | "radium" | "alpha" | "arsenic" | "nitrate" | "tthm" | "haa5" | "barium" | "lindane" | "pfas" | "pfas6" | "pfoa" | "pfos" | "pfhxs" | "pfna";
+/** One result: a number (0 means none found) or a range, or words where a number would say too much. */
+export interface NewerTest {
+  what: TestedFor;
+  /** A day, a month or a year, or the first and last of a stretch. */
+  when: string | [string, string];
+  v?: number | [number, number];
+  en?: string;
+  es?: string;
+  /** An average: our own math (gt), the yearly one the source gives (year), or one the source gives without saying how (said). */
+  avg?: "gt" | "year" | "said";
+  /** How many tests the average is of. */
+  n?: number;
+  /** The average is of the last so many quarters with tests, through "when", or on the day we read the records (read). */
+  q?: number;
+  read?: true;
+  /** The average runs through "when"; the source doesn't say from when. */
+  through?: true;
+  /** The source gives about this number. */
+  about?: true;
+  at?: Words2;
+  more?: Words2;
+}
+export interface NewerTests {
+  url: string;
+  /** Where the numbers come from, when it isn't the state's own records. */
+  by?: Words2;
+  /** The state's own PFAS limits, in one sentence. */
+  pfas_limit?: Words2;
+  rows: NewerTest[];
+}
+
 export interface StateLocal {
   /** Data centers of other companies, close enough that some report in the state names them. */
   other_dc?: { checked: string; sites: NamedDataCenter[] };
@@ -410,6 +443,8 @@ export interface StateLocal {
   records_gap?: { asked: string; heading: { en: string; es: string }; en: string; es: string; links: { url: string; en: string; es: string }[] };
   /** Who to call about one water system, where EPA's file has no number for it. */
   contacts?: { system: string; call: { tel: string; en: string; es: string }[]; url: string; link: { en: string; es: string } }[];
+  /** Test results in our own notes that are newer than EPA's file, by water system (content/states/XX/tests.json). */
+  tests?: Record<string, NewerTests>;
   /** What a well test should also look for, by county, where the state's usual test leaves it out (act_well_also). */
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */

@@ -1,0 +1,52 @@
+{
+ "pfas_limit": {
+  "en": "The state's number is 4 parts per trillion each for PFOA and PFOS, on a yearly average.",
+  "es": "El número del estado es 4 partes por billón para el PFOA y 4 para el PFOS, en un promedio del año."
+ },
+ "systems": {
+  "DE0000552": {
+   "url": "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2025",
+     "v": [
+      0,
+      2.28
+     ]
+    },
+    {
+     "what": "pfoa",
+     "when": "2025",
+     "v": 0.13,
+     "avg": "said"
+    }
+   ],
+   "by": {
+    "en": "the company's own report for 2025",
+    "es": "el informe de la propia compañía sobre 2025"
+   }
+  },
+  "DE0000630": {
+   "url": "https://newarkde.gov/DocumentCenter/View/21715/2026-Newark-Water-Quality-Report",
+   "rows": [
+    {
+     "what": "pfas",
+     "when": [
+      "2024",
+      "2025"
+     ],
+     "v": 0,
+     "at": {
+      "en": "at its South Well Field",
+      "es": "en su campo de pozos South Well Field"
+     }
+    }
+   ],
+   "by": {
+    "en": "the city's June 2026 water report",
+    "es": "el informe de agua de junio de 2026 de la ciudad"
+   }
+  }
+ }
+}

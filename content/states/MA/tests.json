@@ -1,0 +1,401 @@
+{
+ "pfas_limit": {
+  "en": "The state's limit is 20 parts per trillion for six PFAS added together.",
+  "es": "El límite del estado es 20 partes por billón para seis PFAS sumados."
+ },
+ "systems": {
+  "MA1190000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "haa5",
+     "when": "2026-12-30",
+     "v": 60.4,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA1281000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "haa5",
+     "when": "2026-12-30",
+     "v": 67.6,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA2101000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": [
+      "2026-10",
+      "2026-11"
+     ],
+     "v": [
+      16,
+      30
+     ],
+     "at": {
+      "en": "at Well 9",
+      "es": "en el Pozo 9"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": [
+      "2026-10",
+      "2026-11"
+     ],
+     "v": 24,
+     "at": {
+      "en": "at Well 9",
+      "es": "en el Pozo 9"
+     },
+     "n": 3,
+     "avg": "gt"
+    }
+   ]
+  },
+  "MA2304000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-11-18",
+     "v": 18.4,
+     "at": {
+      "en": "at Well 3 on Blackstone Street",
+      "es": "en el Pozo 3 de Blackstone Street"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2025-12-17",
+     "v": 24.2,
+     "at": {
+      "en": "at the Blackstone Street plant",
+      "es": "en la planta de Blackstone Street"
+     }
+    }
+   ]
+  },
+  "MA3056000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-11-03",
+     "v": 17.1,
+     "at": {
+      "en": "at its Crooked Spring plant",
+      "es": "en su planta Crooked Spring"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-12-30",
+     "v": 20.7,
+     "at": {
+      "en": "at its Crooked Spring plant",
+      "es": "en su planta Crooked Spring"
+     },
+     "q": 4,
+     "read": true,
+     "avg": "gt"
+    }
+   ]
+  },
+  "MA3119000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-04-15",
+     "v": 21,
+     "at": {
+      "en": "at the School well",
+      "es": "en el pozo School"
+     }
+    }
+   ]
+  },
+  "MA3198000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-01-07",
+     "v": 38.7,
+     "at": {
+      "en": "at the Morses Pond well",
+      "es": "en el pozo Morses Pond"
+     }
+    }
+   ]
+  },
+  "MA3258001": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026-12-30",
+     "v": 93.5,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA3330000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-12-03",
+     "v": 20.2,
+     "at": {
+      "en": "at the Forge Village plant",
+      "es": "en la planta Forge Village"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-10",
+     "v": 3.6,
+     "at": {
+      "en": "at the Forge Village plant",
+      "es": "en la planta Forge Village"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-12-30",
+     "v": 12.3,
+     "at": {
+      "en": "at the Forge Village plant",
+      "es": "en la planta Forge Village"
+     },
+     "q": 4,
+     "read": true,
+     "avg": "gt"
+    }
+   ]
+  },
+  "MA4042000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-11-18",
+     "v": 20.3,
+     "at": {
+      "en": "at the Carvers Pond plant",
+      "es": "en la planta Carvers Pond"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-12-30",
+     "v": 18.3,
+     "at": {
+      "en": "at the Carvers Pond plant",
+      "es": "en la planta Carvers Pond"
+     },
+     "q": 4,
+     "read": true,
+     "avg": "gt"
+    }
+   ]
+  },
+  "MA4065000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026-12-30",
+     "v": 82.3,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA4072000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": [
+      "2026-04",
+      "2026-05"
+     ],
+     "v": [
+      2.2,
+      2.5
+     ]
+    }
+   ]
+  },
+  "MA4076000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026-12-30",
+     "v": 83,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA4082000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2025-12-02",
+     "v": 112,
+     "at": {
+      "en": "at the Partridge Road well",
+      "es": "en el pozo de Partridge Road"
+     }
+    }
+   ]
+  },
+  "MA4145000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-08-26",
+     "v": 20.6,
+     "at": {
+      "en": "at its Winthrop Street well",
+      "es": "en su pozo de Winthrop Street"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-07-23",
+     "v": 25.8,
+     "at": {
+      "en": "at its Winthrop Street well",
+      "es": "en su pozo de Winthrop Street"
+     }
+    }
+   ]
+  },
+  "MA4219000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-11-17",
+     "v": 15.1,
+     "at": {
+      "en": "at its Washington plant",
+      "es": "en su planta Washington"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-12-30",
+     "v": 21.8,
+     "at": {
+      "en": "at its Washington plant",
+      "es": "en su planta Washington"
+     },
+     "q": 4,
+     "read": true,
+     "avg": "gt"
+    }
+   ]
+  },
+  "MA4238000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026-12-30",
+     "v": 84.4,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  },
+  "MA4245000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "pfas6",
+     "when": "2026-12-01",
+     "v": 23,
+     "at": {
+      "en": "at its Gushee Pond plant",
+      "es": "en su planta Gushee Pond"
+     }
+    },
+    {
+     "what": "pfas6",
+     "when": "2026-11-02",
+     "v": 22,
+     "at": {
+      "en": "at its Gushee Pond plant",
+      "es": "en su planta Gushee Pond"
+     }
+    }
+   ]
+  },
+  "MA4264000": {
+   "url": "https://eeaonline.eea.state.ma.us/portal#!/search/drinking-water",
+   "rows": [
+    {
+     "what": "tthm",
+     "when": "2026-12-30",
+     "v": 89.5,
+     "q": 4,
+     "read": true,
+     "avg": "gt",
+     "at": {
+      "en": "at the highest place",
+      "es": "en el punto más alto"
+     }
+    }
+   ]
+  }
+ }
+}

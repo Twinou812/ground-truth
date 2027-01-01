@@ -11,6 +11,7 @@ import { ADVICE_URL, boxedFor, limitGroups, type LimitItem, READ } from "@/lib/l
 import { leadKept, leadMore, leadOther, leadResult } from "@/lib/lead";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
 import { toPart } from "@/lib/steps";
+import { epaIsOlder, epaOlder, ownParts, rowsFor, testLimits, testLine, type TestPart } from "@/lib/tests";
 import { noPhone, stateInfo, stateName, recordsGap, tribalOverseer, whoseCopy } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
 import type { FilesDiffer, OlderViolation, Level, PartRating, StateNote, WaterSystem } from "@/lib/types";
@@ -616,6 +617,28 @@ function AdviceLines({ report, pwsid }: { report: Report; pwsid: string }) {
     </>
   );
 }
+/** Results newer than EPA's file, newest first, with their source. EPA's older word on the same thing follows them. */
+function NewerRows({ report, pwsid, part, level }: { report: Report; pwsid: string; part: TestPart; /** The action level, for lead. */ level?: number }) {
+  const { t, lang } = useLang();
+  const x = report.local?.tests?.[pwsid], rows = rowsFor(x, part);
+  if (!x || !rows.length) return null;
+  const limits = part !== "lead" && part !== "pfas" ? testLimits(rows, pwsid, t, lang) : part === "pfas" ? x.pfas_limit?.[lang] : null;
+  const v = part === "lead" && typeof rows[0].v === "number" ? rows[0].v : null;
+  return (
+    <div data-newer-tests={part} className="space-y-3">
+      <p><Words>{t("nt_head", { by: x.by?.[lang] ?? t("nt_by") })}</Words></p>
+      <ul className="list-disc space-y-1 pl-6">
+        {rows.map((r, i) => {
+          const { when, said } = testLine(r, t, lang);
+          return <li key={i}><strong>{when}:</strong> <Words>{said}</Words>{i === 0 && v !== null && level !== undefined && <> {v > level ? <strong><Words>{t("nt_over_lead", { level })}</Words></strong> : <Words>{t(v === level ? "nt_at_lead" : "nt_under_lead", { level })}</Words>}</>}</li>;
+        })}
+      </ul>
+      {part === "lead" && <p><Words>{t("nt_note_lead")}</Words></p>}
+      {limits && <p className="text-stone-700"><Words>{limits}</Words>{(part === "rad" || part === "arsenic" || part === "dbp") && <> {t("nt_limit_year")}</>}</p>}
+      <Credit words={t("nt_source")} url={x.url} />
+    </div>
+  );
+}
 /** "No violations", whose record that is, and, where a notice or advice stands above it, where that comes from. */
 function NoneOnRecord({ report, pwsid, since }: { report: Report; pwsid: string; since: string | null }) {
   const { t, lang } = useLang();
@@ -1174,11 +1197,17 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                 const sysAct = flaggedSystem(s);
                 const shareLine =
                   how === "overlap" && inside !== undefined ? t(inside === 0 ? "water_inside_none" : "water_inside", { p: inside < 0.01 ? t("inside_under") : t("inside_about", { p: pct(inside) }) }) : how === "overlap" && typeof share === "number" ? share < 0.01 ? t("water_share_low") : t(WHOLESALERS.has(s.pwsid) ? "water_share_seller" : "water_share", { share: pct(share) }) : null;
+                const tested = report.local?.tests?.[s.pwsid];
+                const own = ownParts(tested);
+                const newLead = rowsFor(tested, "lead");
                 const leadBlock = lc && typeof lc.lead_90th_ppb === "number" && (
                   <>
+                    <NewerRows report={report} pwsid={s.pwsid} part="lead" level={level} />
                     <p>
+                      {newLead.length > 0 && <>{t((lc.period_end ?? "").slice(0, 7) < [newLead[0].when].flat().at(-1)! ? "nt_epa_lead" : "nt_epa_lead_same")} </>}
                       <Words>{leadResult(lc, t, lang)}</Words>{" "}
-                      {lc.lead_90th_ppb > level ? <strong><Words>{t("lead_above", { level })}</Words></strong> : <Words>{t("lead_below", { level })}</Words>}
+                      {/* Where a newer test of the whole system stands above, EPA's older one isn't today's word. */}
+                      {newLead[0]?.v !== undefined ? lc.lead_90th_ppb > level && <Words>{t("nt_epa_lead_was", { level })}</Words> : lc.lead_90th_ppb > level ? <strong><Words>{t("lead_above", { level })}</Words></strong> : <Words>{t("lead_below", { level })}</Words>}
                     </p>
                     {leadMore(lc, level, t, lang).map((x) => <p key={x}><Words>{x}</Words></p>)}
                     <p className="text-stone-700"><Words>{t("lead_system_note")}</Words></p>
@@ -1300,7 +1329,14 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                       <StateViolations system={s} state={report.state} />
                       {since && <OlderLine list={past} since={since} />}
                       {pastNote && <p className="text-stone-700">{t("vio_note_past")}</p>}
+                      {own.length > 0 && <p><Words>{own.length === 1 ? t("nt_see", { part: t(`rec_${own[0]}`) }) : t("nt_see_many", { parts: joinList(lang, own.map((x) => `"${t(`rec_${x}`)}"`)) })}</Words></p>}
                     </RecordPart>
+                    {own.map((x) => (
+                      <RecordPart key={x} title={t(`rec_${x}`)}>
+                        <NewerRows report={report} pwsid={s.pwsid} part={x} />
+                        <p>{t(epaIsOlder(s, rowsFor(tested, x)) ? "nt_epa_older" : "nt_epa_same")}{[...new Set(rowsFor(tested, x).map((r) => r.what))].map((w) => epaOlder(s, w, t, lang)).filter((y) => y !== null).map((y) => <span key={y}> <Words>{y}</Words></span>)}</p>
+                      </RecordPart>
+                    ))}
                     {explains && (
                       <RecordPart title={t("rec_means")}>
                         {(staff > 0 || open.some((v) => isStaffing(v.contaminant))) && <p>{t("staff_note")}</p>}
@@ -1332,6 +1368,8 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
                               : t("pfas_over_one", { found: "PFOS", ppt: o ?? 0, none: "PFOA" });
                         return (
                           <RecordPart title={t("rec_pfas")}>
+                            <NewerRows report={report} pwsid={s.pwsid} part="pfas" />
+                            {rowsFor(tested, "pfas").length > 0 && <p>{t("nt_epa_pfas", { date: fullDate(p.last_sample, lang) })}</p>}
                             <p>
                               <Words>{pfasOver(p)
                                 ? over

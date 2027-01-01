@@ -82,6 +82,19 @@ for (const d of offered) for (const c of info[d].contacts ?? []) {
   if (!c.system || !c.call?.length || c.call.some((x) => !/^(311|\d{10})$/.test(x.tel) || !x.en || !x.es)) throw new Error(`${w} needs a system, and a number (311 or ten digits) with its words in both languages`);
   if (!/^https:\/\//.test(c.url ?? "") || !c.link?.en || !c.link?.es) throw new Error(`${w} needs a link with its words in both languages`);
 }
+/** Test results newer than EPA's file, by state: content/states/XX/tests.json. */
+const TESTED = new Set(["lead", "uranium", "radium", "alpha", "arsenic", "nitrate", "tthm", "haa5", "barium", "lindane", "pfas", "pfas6", "pfoa", "pfos", "pfhxs", "pfna"]);
+const newer = Object.fromEntries(offered.map((d) => [d, maybe(`content/states/${d}/tests.json`, { systems: {} })]));
+for (const d of offered) for (const [p, x] of Object.entries(newer[d].systems)) {
+  const w = `content/states/${d}/tests.json: ${p}`;
+  if (!/^[A-Z0-9]{9}$/.test(p) || !/^https:\/\//.test(x.url ?? "") || !x.rows?.length) throw new Error(`${w} needs a link and its results`);
+  for (const r of x.rows) {
+    if (!TESTED.has(r.what) || ![r.when].flat().every((t) => /^\d{4}(-\d\d){0,2}$/.test(t))) throw new Error(`${w}: a result needs what was tested for, and when`);
+    const words = !!(r.en && r.es), number = [r.v].flat().every((v) => typeof v === "number" && v >= 0);
+    if (words === number) throw new Error(`${w}: a result is a number, or words in both languages`);
+  }
+  for (const y of [newer[d].pfas_limit, x.by, ...x.rows.flatMap((r) => [r.at, r.more])]) if (y && !(y.en && y.es)) throw new Error(`${w} needs its words in both languages`);
+}
 writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except, ...(gaps.length ? { gaps } : {}) }));
 
 // Each state's own wording, links, notes, studies and list of extra layers, in one small file.
@@ -249,9 +262,12 @@ for (const d of offered) {
   const nextDoor = offered.filter((o) => o !== d).flatMap((o) => (info[o].notes ?? [])
     .filter((n) => (n.systems ?? (n.heading ? (n.about ?? n.action?.systems) : []) ?? []).some((p) => beside.get(p) === o))
     .map(({ zips, counties, not_counties, ...n }) => ({ ...n, next_door: o })));
+  // Newer test results than EPA's file has, for this state's systems and for those of the state next door that it lists.
+  const tests = Object.fromEntries(offered.flatMap((o) => Object.entries(newer[o].systems).filter(([p]) => o === d || beside.get(p) === o)
+    .map(([p, x]) => [p, { ...x, ...(newer[o].pfas_limit && x.rows.some((r) => r.what.startsWith("pf")) ? { pfas_limit: newer[o].pfas_limit } : {}) }])));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.contacts ? { contacts: s.contacts } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), ...(near.length ? { named_dc: { checked: dcs.checked, sites: near } } : {}), ...(others.length ? { other_dc: { checked: otherDcs.checked, sites: others } } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.contacts ? { contacts: s.contacts } : {}), ...(Object.keys(tests).length ? { tests } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), ...(near.length ? { named_dc: { checked: dcs.checked, sites: near } } : {}), ...(others.length ? { other_dc: { checked: otherDcs.checked, sites: others } } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

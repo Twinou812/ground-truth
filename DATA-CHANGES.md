@@ -826,3 +826,24 @@ Changes made to the published data files after they were built by the pipeline.
 - Seven were missing and are in: Parkdale Water Company, Laurelwood Water Association, Hiland WC - Illahe Golf Club Estates, Twin Cedars MHP, Oneys Restaurant, Sportsmans Paradise Motel, Whaleshead Beach Resort. Four of them cover only part of the system. The state's map layer, which we read before, leaves those out.
 - Five are no longer on the list: City of Rainier, Hiland WC - Lombard, Cedar Tree Mobile Home Park, Shaniko Water System, Wilderville Country Store. The report says that the list no longer has them, not that the notice ended, because we didn't see the state say so.
 - Every other line of the file is as it was. Made by pipeline-coast/or_notices.py.
+
+## 2027-01-01: water advice read again
+- Acorn Acres, Illinois (IL1590220): the box said 152.8 parts per billion of lead from 2019 and "nothing newer". The state's Drinking Water Watch has two newer rounds, July to December 2019 and January to June 2020, both 0. Our search had left the dates blank, and the site then shows only the last two years. The box is gone, and the system's record gives both numbers with their dates. That line stands first in the record. The page used to say "the newest lead tests on record are from" a year; it now says "in EPA's file", because a state can have newer ones.
+- Morton Grove, Illinois (IL0311950): the state has a newer round, 13.9 for July to December 2026. The two before it were 17.6 and 17.4, over the action level, so the box stays and says so. EPA's file still has 17.4, and water-systems.json keeps it with its date.
+- Vernon Green Nursing Home, Vermont (VT0005532): all four gross alpha tests of 2026 are in, from the state's water search. They are the kind with radon and uranium left out, which is what the limit counts. The average, about 16.1, is our own math, and the line says so.
+- Cedar Springs, Idaho (ID1090101): state page opened by hand January 1, 2027. E. coli was found on September 18, 2026 as well as June 29. The box had called September "other germs". The advice is the same. The state's page also lists a lab or method error for an E. coli test; it doesn't say which test.
+- tools/notice-checker: the water sites of Idaho (dww.deq.idaho.gov) and Georgia (gadrinkingwater.net) bar scripts in their robots files, so they are on the list it never reads.
+
+## 2027-01-01: newer state results listed with the tests they belong to
+
+- New files `content/states/XX/tests.json` (16 states, 197 water systems): test results our own notes already gave that
+  are newer than what EPA's file has of the same kind. Each has its date, its source and whether the average is ours.
+  `scripts/states.mjs` checks them and puts them in `public/data/local/XX.json`. Every number is also in the system's
+  note, in both languages (`tests/newer.test.ts`). EPA's older figure stays under them, with its date.
+- Illinois notes: seven lead notes and five radium notes now give the test's date, and the 2026 averages say they are for
+  2026. Two notes, for IL0190350 and IL1195450, named the wrong chemical: EPA's violations there are for haloacetic
+  acids, so they now give that chemical's 2026 average (about 50 and 34 ppb, limit 60) in place of trihalomethanes.
+- Idaho: King Hill (ID4200026) has arsenic at 12.3 ppb on December 21, 2026, read by the owner by hand on the state's
+  site. Mission Creek (ID1110019): all 25 filter-tap samples of December 3 to 9 were under 1 ppb
+  (it said 22), and one of November 18 was 1.6, also read by hand. It also gives its wells'
+  results of August 2026 (73.3 and 73.7 ppb), which our saved pages had.

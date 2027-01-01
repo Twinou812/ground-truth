@@ -694,6 +694,8 @@ t("Vermont: advice on what to drink leads only where that system is, and the sta
   assert.match(bat[0].en, /0\.4 .*October 7, 2026.*doesn't prove the problem is over/); assert.match(bat[0].es, /0\.4 .*7 de octubre de 2026.*no demuestra que el problema terminó/);
   assert.ok(!first.some((n) => /levels? behind/.test(n.en)));      // on the violation lines instead (tests/levels.test.ts)
   assert.match(bat[1].en, /134 parts per billion/); assert.match(bat[1].es, /134 partes por mil millones/);
+  const green = first.find((n) => n.systems!.includes("VT0005532"))!;
+  assert.match(green.en, /17\.51 .*16\.68 .*18\.81 .*11\.3 .*Ground Truth worked out.*16\.1.*our math, not a finding by the state/); assert.match(green.es, /17\.51 .*16\.68 .*18\.81 .*11\.3 .*Ground Truth calculó.*16\.1.*nuestro cálculo, no una conclusión del estado/);
   // 20 parts per trillion was the old PFAS limit: it is never said to be today's.
   for (const n of notes.filter((m) => /PFAS/.test(m.en))) assert.doesNotMatch(n.en, /\b20 parts per trillion/);
   // No list of boil notices was found, so no line may read as "there are none".
@@ -1044,7 +1046,7 @@ t("Illinois: advice on what to drink leads only where that system is, and the sy
   const boxes = notes.filter((n) => n.heading);
   const kinds: [string[], RegExp, RegExp][] = [
     [["IL1190200", "IL1790400", "IL1970250"], /bottled water, or a filter certified to reduce PFAS[^]*Boiling doesn't help/, /agua embotellada, o un filtro certificado para reducir PFAS[^]*Hervir no ayuda/],
-    [["IL0110500", "IL0111150", "IL0311620", "IL0311950", "IL0312100", "IL0890250", "IL0894070", "IL0894380", "IL0970550", "IL0970800", "IL1590220", "IL1610250"], /1 in 10 taps had[^]*bottled water, or a filter certified for lead[^]*Boiling doesn't take lead out/, /1 de cada 10 llaves[^]*agua embotellada, o un filtro certificado para plomo[^]*Hervir el agua no quita el plomo/],
+    [["IL0110500", "IL0111150", "IL0311620", "IL0311950", "IL0312100", "IL0890250", "IL0894070", "IL0894380", "IL0970550", "IL0970800", "IL1610250"], /1 in 10 taps had[^]*bottled water, or a filter certified for lead[^]*Boiling doesn't take lead out/, /1 de cada 10 llaves[^]*agua embotellada, o un filtro certificado para plomo[^]*Hervir el agua no quita el plomo/],
     [["IL0375125", "IL0890500", "IL0995050", "IL0995425"], /radium[^]*Use bottled water[^]*Boiling doesn't take radium out/, /radio[^]*Use agua embotellada[^]*Hervir el agua no quita el radio/],
     [["IL0750050"], /arsenic[^]*Use bottled water[^]*Don't boil it/, /arsénico[^]*Use agua embotellada[^]*No la hierva/],
   ];
@@ -1060,6 +1062,11 @@ t("Illinois: advice on what to drink leads only where that system is, and the sy
     assert.equal(own.filter((m) => /in the box above/.test(m.en)).length, 1, id);
     for (const m of own) assert.doesNotMatch(m.en, /bottled/, id);
   }
+  // A newer round on the state's site comes before EPA's older number, with both dates. The state's search hides rounds older than two years unless it is given dates.
+  const acorn = notes.filter((n) => n.systems?.includes("IL1590220") && /152/.test(n.en));
+  assert.match(acorn[0].en, /152\.8 .*January to June 2019.*two newer rounds.*came back 0/); assert.match(acorn[0].es, /152\.8 .*enero a junio de 2019.*dos rondas más nuevas.*dieron 0/);
+  const grove = boxes.find((n) => n.action!.systems![0] === "IL0311950")!;
+  assert.match(grove.en, /13\.9 .*just under.*17\.4 from January to June 2026/); assert.match(grove.es, /13\.9 .*apenas por debajo.*17\.4 de enero a junio de 2026/);
   // The notes about eating no fish hold the ZIP codes worked out from the map.
   const made = JSON.parse(readFileSync("pipeline-il/fish-zips.json", "utf8")) as Record<string, string[]>;
   assert.deepEqual(notes.flatMap((n) => n.fish?.none.map((f) => [...f.zips].sort()) ?? []).sort(), Object.values(made).map((z) => [...z].sort()).sort());
@@ -1177,6 +1184,8 @@ t("Idaho: advice on what to drink leads only where that system is, and the syste
   const ties = JSON.parse(readFileSync("public/data/ID/zcta-water.json", "utf8")).rows as ZctaWater[];
   const boxes = notes.filter((n) => n.heading), id = (n: N) => n.about?.[0] ?? n.action!.systems![0];
   assert.deepEqual(boxes.map(id).sort(), ["ID1090101", "ID1110019", "ID1280322", "ID3140193", "ID4010066", "ID4200023", "ID4200026"]);
+  const cedar = boxes.find((n) => id(n) === "ID1090101")!;
+  assert.match(cedar.en, /E\. coli.*June 29, 2026 and again on September 18, 2026.*December 14, 2026 were clean/); assert.match(cedar.es, /E\. coli.*29 de junio de 2026 y otra vez el 18 de septiembre de 2026.*14 de diciembre de 2026 salieron limpias/);
   for (const n of boxes) {
     const p = id(n), where = ties.filter((r) => r.systems.some((s) => s.pwsid === p)).map((r) => r.zcta).sort();
     if (n.about) { assert.deepEqual(where, [], p); assert.equal(n.counties!.length, 1, p); } else { assert.deepEqual(where, n.zips, p); assert.equal(n.action!.priority, -1); }
@@ -1602,9 +1611,9 @@ const DRINK = /bottled water|\bboil(ing)?\b|unboiled|filter certified/i;
 const OPEN = /^(boil|failing|over|pfas)_([A-Z]{2}\d{7}|\d{9})$/;
 const fileOf = (st: string, f: string) => { const p = `public/data/${st}/${f}`; return existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : {}; };
 const localOf = (st: string) => JSON.parse(readFileSync(`public/data/local/${st}.json`, "utf8")) as StateLocal;
-t("only Vermont's notes are marked to stand first in a record, so every other state's records stand as they did", () => {
+t("only Vermont's notes and Acorn Acres' newer lead tests are marked to stand first in a record, so every other record stands as it did", () => {
   assert.ok(localOf("VT").notes.some((n) => n.first));
-  for (const st of STATES) if (st !== "VT") assert.deepEqual(localOf(st).notes.filter((n) => n.first && !n.systems!.every((p) => p.startsWith("VT"))), [], st);
+  for (const st of STATES) if (st !== "VT") assert.deepEqual(localOf(st).notes.filter((n) => n.first && !n.systems!.every((p) => p.startsWith("VT") || p === "IL1590220")), [], st);
 });
 // Named in any state's advice or notices: a system next door is listed over the line too.
 const advisedAnywhere = new Set(STATES.flatMap((st) => [

@@ -1,0 +1,256 @@
+{
+ "pfas_limit": {
+  "en": "New Jersey's limits are 14 parts per trillion for PFOA, and 13 for PFOS and for PFNA, as yearly averages.",
+  "es": "Los límites de New Jersey son 14 partes por billón para el PFOA, y 13 para el PFOS y para el PFNA, como promedios del año."
+ },
+ "systems": {
+  "NJ0242001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-11",
+     "v": 5.5
+    }
+   ]
+  },
+  "NJ0247001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfas",
+     "when": "2026-11",
+     "en": "PFOA, 12.3 parts per trillion at most",
+     "es": "PFOA, 12.3 partes por billón como máximo"
+    }
+   ]
+  },
+  "NJ0248001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "arsenic",
+     "when": "2026-11-18",
+     "v": 4.5
+    },
+    {
+     "what": "arsenic",
+     "when": "2026-10-28",
+     "v": [
+      5.16,
+      5.36
+     ]
+    }
+   ]
+  },
+  "NJ0251001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-10",
+     "v": [
+      15.6,
+      29.3
+     ],
+     "at": {
+      "en": "at 11 places",
+      "es": "en 11 lugares"
+     }
+    }
+   ]
+  },
+  "NJ0315001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-12-02",
+     "v": 20
+    },
+    {
+     "what": "pfoa",
+     "when": "2026-09-03",
+     "v": 12
+    }
+   ]
+  },
+  "NJ0320002": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "lead",
+     "when": "2026",
+     "v": 31.5
+    }
+   ]
+  },
+  "NJ0607001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "alpha",
+     "when": "2026-10-13",
+     "v": 5.24
+    }
+   ]
+  },
+  "NJ0710001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": [
+      "2026-10",
+      "2026-11"
+     ],
+     "v": [
+      14.4,
+      15.8
+     ],
+     "at": {
+      "en": "at one of its places",
+      "es": "en uno de sus puntos"
+     }
+    }
+   ]
+  },
+  "NJ0820001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfna",
+     "when": "2026-10-15",
+     "v": 7.1
+    }
+   ]
+  },
+  "NJ0821001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfna",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 0
+    }
+   ]
+  },
+  "NJ1007002": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "arsenic",
+     "when": "2026-12-16",
+     "v": 5.1
+    }
+   ]
+  },
+  "NJ1009001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "arsenic",
+     "when": "2026-10-19",
+     "v": 6.01
+    }
+   ]
+  },
+  "NJ1216001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-11-23",
+     "v": 15
+    }
+   ]
+  },
+  "NJ1411001": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "pfoa",
+     "when": "2026-12-08",
+     "v": [
+      16.8,
+      17.3
+     ]
+    }
+   ]
+  },
+  "NJ1436004": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 34.3
+    }
+   ]
+  },
+  "NJ1710006": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-11-10",
+     "v": 6.5
+    },
+    {
+     "what": "alpha",
+     "when": "2026-11-10",
+     "v": 25
+    }
+   ]
+  },
+  "NJ1710304": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "radium",
+     "when": "2026-11-23",
+     "v": 4.3
+    },
+    {
+     "what": "nitrate",
+     "when": "2026-11-23",
+     "v": 9.48
+    }
+   ]
+  },
+  "NJ1911002": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "lead",
+     "when": [
+      "2026-07",
+      "2026-12"
+     ],
+     "v": 15.9
+    }
+   ]
+  },
+  "NJ1922015": {
+   "url": "https://waterviewer.nj.gov/",
+   "rows": [
+    {
+     "what": "nitrate",
+     "when": "2026-11-12",
+     "v": 0.45
+    },
+    {
+     "what": "nitrate",
+     "when": "2026-06-24",
+     "v": 11.28
+    }
+   ]
+  }
+ }
+}
