@@ -820,3 +820,9 @@ Changes made to the published data files after they were built by the pipeline.
 
 ## 2026-12-31: a preview for links to the site
 - The front page has a title, a description and a picture (public/link-preview.png) for apps that show a preview of a link. The picture is on our own site. It has no state count and no place's results.
+
+## 2027-01-01: Oregon's boil and do-not-drink notices, read again
+- public/data/OR/local-facts.json: read from the state's page (yourwater.oregon.gov/advisories.php) on January 1, 2027. It had 31 open notices. Ours were from December 27, 2026.
+- Seven were missing and are in: Parkdale Water Company, Laurelwood Water Association, Hiland WC - Illahe Golf Club Estates, Twin Cedars MHP, Oneys Restaurant, Sportsmans Paradise Motel, Whaleshead Beach Resort. Four of them cover only part of the system. The state's map layer, which we read before, leaves those out.
+- Five are no longer on the list: City of Rainier, Hiland WC - Lombard, Cedar Tree Mobile Home Park, Shaniko Water System, Wilderville Country Store. The report says that the list no longer has them, not that the notice ended, because we didn't see the state say so.
+- Every other line of the file is as it was. Made by pipeline-coast/or_notices.py.
