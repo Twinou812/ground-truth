@@ -1,0 +1,96 @@
+{
+ "where_it_comes_from": "Las compañías vienen por la electricidad, el terreno y los sitios industriales viejos. El más grande que conocemos en Nueva York es Lake Mariner, en una vieja planta de carbón junto al lago Ontario, en el condado de Niagara. Está funcionando y creciendo. La prensa del sector dice que buena parte de su capacidad de cómputo ya sirve a Anthropic, la empresa que hace Claude, la inteligencia artificial que ayudó a escribir esta tarjeta. Hay otros planeados: uno en el pueblo de Alabama, condado de Genesee, junto a la tierra de la Tonawanda Seneca Nation (nación indígena), donde la Nación y el Sierra Club pusieron una demanda en julio de 2026; y uno en una vieja planta de carbón en Lansing, en el lago Cayuga. Brookhaven, en Long Island, y East Fishkill, en el condado de Dutchess, pausaron los nuevos. Nueva York pausó los permisos estatales para los centros de datos nuevos más grandes. La gobernadora firmó una ley el 23 de diciembre de 2026, y los legisladores piensan cambiar partes de ella en enero de 2027. La pausa también detiene los permisos ambientales del estado para agrandar uno muy grande. No cierra ni hace más pequeños los que ya funcionan.",
+ "health": [
+  {
+   "statement": "La mayoría de los centros de datos tienen generadores de respaldo grandes, muchas veces de diésel. Respirar el humo del escape de diésel por años sí causa cáncer de pulmón en trabajadores muy expuestos. No sabemos si los generadores de respaldo de los centros de datos afectan la salud de las personas que viven cerca, porque ningún estudio lo ha investigado.",
+   "certainty": "unknown",
+   "who_studied": "La International Agency for Research on Cancer (agencia de cáncer de la Organización Mundial de la Salud, OMS) clasificó en 2012 el humo del escape de diésel como causa conocida de cáncer en humanos, con base sobre todo en estudios de trabajadores muy expuestos, como mineros. No encontramos una cuenta pública de los generadores de respaldo en los centros de datos de Nueva York, ni un estudio de salud de personas que viven cerca de uno.",
+   "sources": [
+    "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+   ]
+  },
+  {
+   "statement": "El ruido fuerte cerca de las casas por muchos años probablemente aumenta un poco el riesgo de enfermedades del corazón. No sabemos qué tan fuerte es el ruido de los centros de datos en las casas cercanas, porque se han medido pocos.",
+   "certainty": "unknown",
+   "who_studied": "Sobre el ruido del tráfico: una revisión para la OMS (Organización Mundial de la Salud) combinó 7 estudios de largo plazo y encontró un riesgo de enfermedades del corazón cerca de 8% más alto por cada aumento de 10 decibeles, y calificó la evidencia como de alta calidad. Sobre los centros de datos: no encontramos un registro público del ruido del sitio grande de Lake Mariner, ni estudios de salud sobre el ruido de los centros de datos. El proyecto de ley que aprobaron los legisladores en 2026 le pide al estado estudiar el ruido hasta media milla.",
+   "sources": [
+    "PMID:29470452",
+    "https://legislation.nysenate.gov/pdf/bills/2025/S10642"
+   ]
+  },
+  {
+   "statement": "No sabemos cuánta agua usan los centros de datos de Nueva York.",
+   "certainty": "unknown",
+   "who_studied": "Buscamos un número público de Lake Mariner, el más grande que conocemos, y no lo encontramos. Un grupo de investigación, Epoch AI, dice que se enfría con 'dry coolers' (enfriadores secos), que usan sobre todo aire. Eso no es una medición del agua.",
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/anthropic-lake-mariner"
+   ]
+  },
+  {
+   "statement": "Hay desacuerdo sobre si los centros de datos suben o bajan las facturas de luz de los hogares. Repartir los costos fijos de la red entre más ventas puede bajar los precios; las nuevas líneas eléctricas y plantas costosas pueden subirlos. Depende de las reglas locales sobre quién paga.",
+   "certainty": "contested",
+   "who_studied": "Una revisión de junio de 2026 de Columbia University sobre estudios de EE. UU. encontró evidencia mixta y dijo que el crecimiento de la demanda de electricidad no fue la causa principal de las subidas recientes de precios. En Nueva York, la comisión de servicios públicos del estado (Public Service Commission) todavía trabaja en reglas para que los centros de datos paguen lo que les toca. No encontramos una regla final.",
+   "sources": [
+    "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+    "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+   ]
+  },
+  {
+   "statement": "Hay desacuerdo sobre lo que se dice de los empleos y del dinero de impuestos, y depende del sitio. No encontramos una cuenta independiente para Nueva York.",
+   "certainty": "contested",
+   "who_studied": "Las noticias del 24 de diciembre de 2026 dicen que la nueva ley del estado les quita a los centros de datos grandes algunas rebajas de impuestos y electricidad barata del estado, y hace que los más grandes le paguen dinero a la comunidad. Las noticias no coinciden en los detalles. Los legisladores piensan cambiar partes de la ley en enero de 2027.",
+   "sources": [
+    "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/",
+    "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+   ]
+  }
+ ],
+ "limits": [],
+ "what_you_can_do": [
+  {
+   "step": "¿Hay uno planeado cerca de usted, en cualquier parte del estado? Vaya a la junta de su pueblo o ciudad. La pausa detiene los permisos estatales de los más grandes que son nuevos, no los permisos locales, así que la junta todavía puede decir sí o no. Pregunte cuándo es la audiencia, cómo puede hablar, y qué dice el plan sobre el ruido, el agua y las líneas de luz.",
+   "cost": "gratis",
+   "source": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops"
+  },
+  {
+   "step": "Pida por escrito a su pueblo, condado o sistema público de agua cuánta agua usa un centro de datos y qué acuerdos de impuestos tiene. Según la ley de acceso a la información (Freedom of Information Law), cualquiera puede pedirlo, sin dar razones. Tienen 5 días hábiles para responder o dar una fecha, casi siempre dentro de 20 días hábiles más. Si dicen que no, apele antes de 30 días. Las compañías privadas no tienen que responder.",
+   "cost": "pedirlo es gratis; las copias pueden costar",
+   "source": "https://opengovernment.ny.gov/frequently-asked-questions-0"
+  },
+  {
+   "step": "¿Le molestan el ruido, el humo o los olores de uno? Lleve un registro con la fecha, la hora y lo que notó. Por humo, olores o agua sucia, llame al estado al 1-844-332-3267, de día o de noche. Por el ruido, llame a la oficina de códigos de su pueblo. En la ciudad de Nueva York, llame al 311 para las dos cosas.",
+   "cost": "gratis",
+   "source": "https://dec.ny.gov/environmental-protection/report-a-problem"
+  },
+  {
+   "step": "Dígale al estado lo que piensa. Está estudiando qué les hacen los centros de datos grandes a la electricidad, al aire y al agua antes de poner reglas nuevas. Vaya a dps.ny.gov, abra Commission Documents (documentos de la comisión) y escriba el número de caso 26-E-0045. El primer periodo para opinar terminó el 20 de octubre de 2026. Para el siguiente, llame al 1-800-342-3377. En ese número también hay ayuda gratis en su idioma.",
+   "cost": "gratis",
+   "source": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+  },
+  {
+   "step": "¿Le preocupa su factura de luz? En cualquier parte del estado, llame al 1-800-342-3377 para quejarse de una compañía de luz, o al 1-800-342-3355 si recibió un aviso de corte. Si un pueblo o una cooperativa le vende la luz, vaya a la reunión de su junta y pregunte cuánto pagan los centros de datos.",
+   "cost": "gratis",
+   "source": "https://dps.ny.gov/system/files/documents/2026/03/your-rights-and-protections-hefpa-brochure-12-25-rv-cropped.pdf"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "La junta de su pueblo o ciudad, y su condado",
+   "why": "Aquí se deciden el terreno, el ruido y los acuerdos locales de impuestos.",
+   "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops"
+  },
+  {
+   "name": "New York State Department of Environmental Conservation, DEC: agencia ambiental del estado (1-844-332-3267)",
+   "why": "Humo, olores y derrames en el agua, las 24 horas. También da los permisos de aire y de agua.",
+   "url": "https://dec.ny.gov/environmental-protection/report-a-problem"
+  },
+  {
+   "name": "New York State Department of Public Service: departamento de servicios públicos del estado (1-800-342-3377)",
+   "why": "Facturas de luz, y el estudio del estado sobre los centros de datos. Ayuda gratis en su idioma.",
+   "url": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+  }
+ ],
+ "honest_limits": "Mucho sobre los centros de datos de Nueva York no es público. No encontramos un número anual de agua, un registro de ruido ni una cuenta de generadores del sitio más grande. La nueva ley del estado tiene pocos días, y tres noticias dieron tres versiones distintas de su límite de tamaño y de su fecha final, así que no ponemos ninguna. Las promesas de las compañías, las acusaciones en una corte y las páginas escritas por un solo lado no son mediciones. Por eso esta tarjeta muchas veces tiene que decir 'no se sabe'. Eso no es señal de daño ni de seguridad. Claude, la inteligencia artificial que ayudó a escribir esta página, es de la empresa Anthropic. Anthropic dijo en noviembre de 2025 que está construyendo centros de datos en Nueva York. La prensa del sector informó el 17 de diciembre de 2026 que tres edificios de Lake Mariner, en Barker, condado de Niagara, dos de ellos ya en funcionamiento, sirven a Anthropic por medio de contratos de otra compañía. Un grupo de investigación, Epoch AI, dice que Anthropic es el usuario probable. Anthropic no ha nombrado el sitio en las páginas que leímos. Tenemos un interés en esto, así que revise lo que decimos. Ground Truth no está a favor ni en contra de los centros de datos.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Spanish version of the New York English card (cards-NY/data-centers.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

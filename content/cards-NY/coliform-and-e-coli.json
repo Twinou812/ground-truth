@@ -1,0 +1,127 @@
+{
+ "where_it_comes_from": "Germs can reach a well from septic systems, animal waste, flood water, or surface water leaking in through a cracked cap or a damaged casing. Floods and well repairs are common times for this. In 2016 federal scientists tested 56 wells around the Mohawk River and in western New York. Seven had coliform, all in western New York, and one had E. coli. City water is treated, but a water system can put out a notice when a pipe breaks or a test goes wrong. New York City does not filter most of its water. It uses chlorine and ultraviolet light to kill germs. In 2025 no tap sample had E. coli. Before treatment, 7 of 105 samples from its two main reservoirs near the city had Cryptosporidium, a germ that chlorine alone doesn't kill well.",
+ "health": [
+  {
+   "statement": "A positive total coliform test is not itself a health threat. It is a warning sign that harmful germs may be able to get into the water.",
+   "certainty": "strong",
+   "who_studied": "EPA's drinking water standards, built on long use of coliform testing in public water systems.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "E. coli in water means waste from people or animals may be getting in. Germs in that waste can cause diarrhea, cramps, nausea and headaches, and are a greater danger for babies, young children and people with weak immune systems.",
+   "certainty": "strong",
+   "who_studied": "EPA's drinking water standards.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "In one state, germs in private wells likely caused almost all the emergency room visits for stomach illness linked to drinking water, even though only about a third of people there use wells. It is not known if the same is true in New York.",
+   "certainty": "moderate",
+   "who_studied": "A North Carolina study that combined emergency room records from all 122 hospitals in the state with test results from 16,138 private well samples and all community water systems. It is a model estimate for one state.",
+   "sources": [
+    "PMID:27203131"
+   ]
+  },
+  {
+   "statement": "Neighborhoods left off city water lines may face more germ-contaminated water. In one study of mostly Black neighborhoods outside city limits, about 3 in 10 well samples had coliform and about 1 in 16 had E. coli, compared with far fewer in nearby city water.",
+   "certainty": "moderate",
+   "who_studied": "Tests of 171 samples from 57 private wells in Wake County, North Carolina, compared with routine tests from nearby city water systems.",
+   "sources": [
+    "PMID:27854523"
+   ]
+  }
+ ],
+ "limits": [
+  {
+   "label": "EPA health goal",
+   "value": "0",
+   "unit": "",
+   "note": "MCLG for total coliform and E. coli is zero. Public systems face an acute violation when repeat samples are positive for E. coli.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "What a well test should show",
+   "value": "absent",
+   "unit": "",
+   "note": "New York's advice for home wells: any positive coliform result is over the line.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "label": "Private wells",
+   "value": "none",
+   "unit": "",
+   "note": "Private wells are not regulated by EPA. The owner is the only one who tests.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Heard there's a boil water notice? Call your water company (the number is on your bill) or your county health department to learn if it covers your home. In New York City, call 311. New York has no public statewide list that we could find, and this app doesn't show live notices.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/boilwater/faq_residents_and_homeowners.htm"
+  },
+  {
+   "step": "Under a boil water notice? Bring water to a full rolling boil for 1 minute, then let it cool. Do this for drinking, cooking, brushing teeth, ice, and washing food. Don't count on a home filter. For a baby, use ready-to-feed formula if you can. You can shower, but don't swallow the water. Give small children a sponge bath.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/boilwater/faq_residents_and_homeowners.htm"
+  },
+  {
+   "step": "A 'do not drink' notice is different. Don't boil. Use bottled water for drinking, cooking, baby formula, ice and brushing teeth. Boiling makes nitrate and arsenic stronger, and it doesn't remove lead or algae toxins.",
+   "cost": "cost of bottled water",
+   "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+  },
+  {
+   "step": "On a well, test for coliform and E. coli every year, and after a flood, a repair, or a change in color, taste or smell. Get the lab's own sterile bottle, let the cold water run 4 to 5 minutes before you fill it, and keep the sample cold on the way.",
+   "cost": "varies, ask the lab",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  },
+  {
+   "step": "Well test positive? Use bottled water until the well is fixed, disinfected and a new test is clean. If you have none, boil it for 1 minute. Don't count on boiling if flood water, fuel or chemicals got in. Never give a baby boiled well water unless a test shows nitrate and arsenic are low.",
+   "cost": "varies",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  },
+  {
+   "step": "After a flood, don't turn on the well pump until someone has checked it, and stay out of water near the well. Use bottled water until a test is clean. The state's sheet shows how to disinfect with plain, unscented bleach. Never mix bleach with ammonia. If fuel or chemicals may be in it, don't use the well: call 800-457-7362.",
+   "cost": "varies",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your county health department (outside New York City)",
+   "why": "Boil water notices, a positive well test, and where to test.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "311 (New York City only; from outside the city, 212-639-9675)",
+   "why": "Boil water notices, cloudy or bad-tasting water, or a dirty roof water tank.",
+   "url": "https://www.nyc.gov/site/doh/business/permits-and-licenses/rooftop-drinking-water-tank-inspection-results.page"
+  },
+  {
+   "name": "New York State Health Department, water supply office (518-402-7650, or free inside the state 1-800-458-1158, extension 27650)",
+   "why": "Questions about a public water system or a home well.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "Suffolk County well testing (631-852-5810)",
+   "why": "The county samples home wells for $100.",
+   "url": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "name": "State list of certified labs (ELAP; 518-485-5570)",
+   "why": "Labs that may test drinking water. Ask the price and drop-off hours first.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "EPA's contact for tribal water systems (or call your nation's own water office)",
+   "why": "EPA, not the state, oversees water systems on the lands of the Seneca, Saint Regis Mohawk and Onondaga nations.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+  }
+ ],
+ "honest_limits": "Germs in a well can come and go, so one clean test doesn't mean the well stays clean. A standard E. coli test doesn't tell you whether the dangerous kinds are there. Area data says nothing about your own well; only testing does. This app doesn't show live notices, and we found no statewide public list of open boil water notices in New York. Your water system or county health department knows first. The 56 wells are a small sample, and almost half were town wells.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, written 2026-12-26 by an AI helper from Oregon's checked card. Pages were read the same day through a fetch tool that summarizes, often from stored copies. Sources and dates per fact: states/NY/SOURCES-EXTRA-WATER.md. State pages were read on healthweb-back.health.ny.gov; the public address www.health.ny.gov has the same paths (some opened there, some failed in our tool: a person should click them). Phones nobody has called: 1-800-458-1158, 518-402-7650 (state), 518-485-5570 (labs, from the highway office's form), 631-852-5810 (Suffolk). EPA lists only one staff member's line for tribal water in Region 2, so no number is printed. GERMS: USGS OFR 2022-1021 (coliform in 7 of 34 western wells, E. coli in 1). NYC 2025 report: E. coli not detected; Cryptosporidium before disinfection at Kensico 5 of 53 and Hillview 2 of 52 (7 of 105); Croton 0 of 4 left out. The report prints EPA's old hotline: not copied. No statewide boil notice list was found in a search; a person should ask the state (518-402-7650) to be sure. Spill hotline 800-457-7362 from the state's flood sheet. SECOND READ: December 27, 2026, by another AI, CHECK-NY-WATER.md; its fixes are in. Where these notes and that file differ, go by that file. County phones: https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm, opened once on December 27, 2026 (a stored copy of November 6). Some state pages were first read at a back-end address that a safety check later refused: open each at www.health.ny.gov. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

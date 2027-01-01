@@ -58,7 +58,14 @@ const states = Object.fromEntries(
     return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null, waterOffice: o ?? null }];
   }),
 );
-writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except }));
+// States whose violations EPA's file mostly lacks: none of their systems may read as clean, in a report of the state next door either.
+const gaps = offered.filter((d) => info[d].records_gap);
+for (const d of gaps) {
+  const g = info[d].records_gap, w = `content/states/${d}/state.json: records_gap`;
+  for (const x of [g, g.heading, ...(g.links ?? [])]) if (!x?.en || !x?.es) throw new Error(`${w} needs a heading, its text and its links in both languages`);
+  if (!g.links?.length || g.links.some((x) => !/^https:\/\//.test(x.url ?? ""))) throw new Error(`${w} needs a link to the state's own list`);
+}
+writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except, ...(gaps.length ? { gaps } : {}) }));
 
 // Each state's own wording, links, notes, studies and list of extra layers, in one small file.
 const WORDS = /^\s*(\w+): "(.*)",$/gm;
@@ -216,7 +223,7 @@ for (const d of offered) {
     .map(({ zips, counties, not_counties, ...n }) => ({ ...n, next_door: o })));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

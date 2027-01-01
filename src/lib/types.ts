@@ -19,7 +19,24 @@ export interface Zcta {
   county_name: string;
 }
 
-export interface Violation {
+/** The level EPA's file has behind a violation of a measured limit, or why there is none (pipeline/levels.py). src/lib/levels.ts puts it in words. */
+export interface Level {
+  /** In the unit of content/violation-limits.json, or lu. Two numbers: the lowest and highest of several. */
+  lv?: number | [number, number];
+  /** Why there is none. n: no number. u: no unit. w: a unit that doesn't fit. h: too high to be right. l: not over the limit. c: California's nitrate before 2016. m: several reasons. */
+  no?: "n" | "u" | "w" | "h" | "l" | "c" | "m";
+  /** Of several violations, how many have no usable level. */
+  miss?: number;
+  lu?: string;
+  /** A limit the state set itself. null: EPA's file doesn't give it. */
+  lm?: number | null;
+  /** From before today's federal limit took effect: all of it, or some. */
+  era?: "old" | "mix";
+  /** For a violation that isn't of a measured limit: which steps of the rule, by EPA's code. The words are st_* in i18n.ts. */
+  s?: string[];
+}
+
+export interface Violation extends Level {
   contaminant: string;
   rule?: string;
   begin: string; // YYYY-MM-DD
@@ -39,7 +56,7 @@ export interface Violation {
 export interface FilesDiffer { kind: "status" | "real"; contaminant: string; begin: string; end: string | null; says: string; letter: string; read: string; pulled: string }
 
 /** One substance or rule, and every violation of it that began before the five years a report lists. */
-export interface OlderViolation {
+export interface OlderViolation extends Level {
   contaminant: string;
   /** Over a measured limit, not a treatment or paperwork rule. */
   limit?: boolean;
@@ -68,7 +85,7 @@ export interface WaterSystem {
   /** Health violations that the state's own yearly reports list and EPA's file doesn't have (pipeline-vt/vt_state_reports.py, pipeline-ia/ia_state_reports.py). They are kept apart from EPA's,
    * so each one names its source. The reports don't say if one was fixed. through: the last day the newest report covers, only where EPA's file lacks the newer ones too.
    * other_kind: EPA's file has it, but as a missed test (pipeline-nv/nv_state_reports.py). notice: for each one the report says the state sent a notice of violation (Iowa). */
-  state_reports?: { through?: string; other_kind?: true; notice?: true; reports: { year: number; url: string; dated?: string }[]; violations: { contaminant: string; begin: string; end: string | null }[] };
+  state_reports?: { through?: string; other_kind?: true; notice?: true; reports: { year: number; url: string; dated?: string }[]; violations: ({ contaminant: string; begin: string; end: string | null } & Level)[] };
   /** How many of all of these come from EPA's Envirofacts database, because its main download leaves them out (pipeline/rule500.py). */
   envirofacts?: number;
   /** Violations that EPA's two public files say something different about (pipeline/rule500.py). The report states each one. */
@@ -367,6 +384,8 @@ export interface StateLocal {
   notes: StateNote[];
   /** The state's own list of fish advice. */
   fish_list?: FishList;
+  /** Said at the top of every report of a state whose violations EPA's file mostly lacks. */
+  records_gap?: { asked: string; heading: { en: string; es: string }; en: string; es: string; links: { url: string; en: string; es: string }[] };
   /** What a well test should also look for, by county, where the state's usual test leaves it out (act_well_also). */
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */

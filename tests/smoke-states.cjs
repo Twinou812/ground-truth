@@ -227,6 +227,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
   // 8. Oregon and California. Each phone number and name comes from a note that content/states/XX/state.json ties to the ZIP code or its county,
   // so it's there whatever the state's numbers say that day.
   const WEST = [
+    ["14303", "en", /844-612-8144/, /checking yards in Niagara and Erie counties/], ["14303", "es", /844-612-8144/, /revisando patios en los condados de Niagara y Erie/], ["10001", "en", /888-982-4748/, /Most of the water isn't filtered/], ["14779", "en", /716-945-1790/, /Do you live on Seneca Nation land\?/],
     ["97838", "en", /541-952-9254/, /Lower Umatilla Basin/], ["97838", "es", /541-952-9254/, /cuenca Lower Umatilla/], ["97761", "en", /503-986-6470/, /Do you live on the Warm Springs Reservation\?/],
     ["90023", "en", /844-225-3887/, /The Exide battery plant in Vernon/], ["90023", "es", /844-225-3887/, /La planta de baterías Exide, en Vernon/], ["93640", "en", /559-802-1285/, /free nitrate \(NO3\) test for a home well/], ["93640", "es", /559-802-1285/, /análisis gratis de nitrato/],
   ];
@@ -296,6 +297,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     ["06042", "found", /Do you fish in Union Pond in Manchester\?.*no one should eat any fish from it/, /¿Pesca en Union Pond, en Manchester\?.*nadie coma ningún pescado de ahí/], ["06488", "found", /Do you fish in Lake Lillinonah, Lake Zoar or Lake Housatonic\?/, /¿Pesca en los lagos Lillinonah, Zoar o Housatonic\?/], ["06103", "read", /We read Connecticut's fish advice on December 29, 2026.*your water isn't named here/, /Leímos los consejos de Connecticut sobre el pescado.*no aparece aquí/],
     ["27560", "partly", /Do you fish near the Raleigh-Durham airport\?/, /¿Pesca cerca del aeropuerto Raleigh-Durham\?/],
     ["28301", "limits", /Do you fish in the Cape Fear River below Fayetteville\?.*haven't checked the rest/, /¿Pesca en el río Cape Fear más abajo de Fayetteville\?.*No hemos revisado el resto/],
+    ["12414", "partly", /Fish from the Hudson River hold PCBs/, /Los peces del río Hudson tienen PCB/],
     ["18603", "found", /Do you fish in Briar Creek\?/, /¿Pesca en Briar Creek\?/],
     ["17101", "read", /We read Pennsylvania's fish advice on December 29, 2026/, /Leímos los consejos de Pensilvania sobre el pescado/],
     ["89406", "found", /Don't eat any fish from the Carson River/, /No coma ningún pescado del río Carson/],
@@ -330,7 +332,7 @@ const text = (d) => d.body.textContent.replace(/\s+/g, " ");
     if (process.env.SHOW === z + lang) console.log(own);
   }
   // 9. A violation that EPA's two public files give another status: its system's record says what each file says.
-  for (const [z, lang] of [["85325", "en"], ["85346", "es"], ["86322", "en"], ["87508", "en"], ["87508", "es"]]) {
+  for (const [z, lang] of [["85325", "en"], ["85346", "es"], ["86322", "en"], ["87508", "en"], ["87508", "es"], ["10512", "en"], ["10512", "es"]]) {
     ({ w, d, errs } = await open());
     if (lang === "es") { [...d.querySelectorAll("button")].find((b) => /Espa/.test(b.textContent)).click(); await wait(500); }
     const box = d.getElementById("zip");

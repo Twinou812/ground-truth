@@ -1,0 +1,112 @@
+{
+ "where_it_comes_from": "Lead usually gets into water from pipes, solder, faucets and the line that joins a home to the street, not from the river or lake. New York has a lot of old lead lines. A review of state data in December 2026 counted about 300,000 known ones and about 1 million more that no one has checked. New York City let plumbers put in lead lines until 1961. In 2025 the city tested 326 homes picked because lead is more likely there. In 9 of 10, the water was at or under 10 ppb. Sixteen were over 15 ppb, and the highest was 155. Syracuse went over the limit in the first half of 2024. In the second half of 2025, 9 of 10 homes with lead lines there were at or under 12 ppb. Private wells can pick up lead from well parts and home plumbing.",
+ "limits": [
+  {
+   "label": "EPA health goal",
+   "value": "0",
+   "unit": "ppb",
+   "note": "Goal (MCLG), not enforceable. EPA set it at zero because lead can harm health even at low levels.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "label": "EPA action level (public water)",
+   "value": "15",
+   "unit": "ppb",
+   "note": "Action level, not a safe level. If more than 1 in 10 home samples in a water system are above it, the system must act. Drops to 10 ppb on November 1, 2027 under the Lead and Copper Rule Improvements, unless a pending court case changes that.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "New York proposal for public water",
+   "value": "10",
+   "unit": "ppb",
+   "note": "Not in force yet. In December 2026 the state proposed lowering its action level from 15 to 10. Public comments were expected to open on December 30, 2026.",
+   "source": "https://www.governor.ny.gov/news/governor-hochul-advances-stronger-drinking-water-protections-statewide"
+  },
+  {
+   "label": "New York rule for school taps",
+   "value": "5",
+   "unit": "ppb",
+   "note": "Public and charter schools must test every tap used for drinking or cooking at least every three years. Over 5 ppb, the tap must be shut and fixed, and the school must give other water. Private schools aren't on the state's list.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/lead_testing_of_school_drinking_water.htm"
+  },
+  {
+   "label": "Private wells",
+   "value": "none",
+   "unit": "",
+   "note": "Private wells are not regulated by EPA. The well owner is the only one who tests.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Use only cold tap water for drinking, cooking and baby formula. If the water has sat for hours, run the tap until it gets colder: at least 30 seconds, often 1 to 2 minutes, and longer if you have a lead line. Boiling does not remove lead. Clean the little screen (aerator) on the faucet every few months.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/"
+  },
+  {
+   "step": "Pregnant, or mixing formula for a baby? Running the tap helps, but it may not be enough. Until a test shows your tap is low, use a filter certified to reduce lead (NSF/ANSI 53). Change the cartridge on time, and never run hot water through it.",
+   "cost": "varies",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "step": "In New York City, get a free lead test kit for your tap. Call 311, or order it on the city's website. Renters can ask too. It's one kit for each home, and it can take a while to come.",
+   "cost": "free",
+   "source": "https://www.nyc.gov/site/dep/water/monitoring-for-lead.page"
+  },
+  {
+   "step": "Outside the city or on a well, use a lab the state certifies. The state says a lead test costs $15 to $50. In Syracuse, call 315-448-8354 to ask for a test. The state says homes with a lead line or lead plumbing should drink bottled water or use a filter certified to remove lead.",
+   "cost": "about $15-$50",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/"
+  },
+  {
+   "step": "Find out if a lead line feeds your home. Ask your water company, which must keep a list. In New York City, look up your address on the city's service line map. The city replaces lead lines for free only for owners who get a letter from it, in chosen areas. If you get one, sign up.",
+   "cost": "free",
+   "source": "https://www.nyc.gov/site/dep/water/lead-service-line-replacement.page"
+  },
+  {
+   "step": "Ask your child's doctor for a blood lead test. In New York State every child must be tested at age 1 and again at age 2. If yours is under 6 and never had one, ask now.",
+   "cost": "varies",
+   "source": "https://www.health.ny.gov/environmental/lead/"
+  },
+  {
+   "step": "Ask your child's school for its lead results. Public schools must test every drinking and cooking tap at least every three years, and act over 5 ppb. In September 2026 New York City said its schools with a tap over 5 ppb will now test every year.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/lead_testing_of_school_drinking_water.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "311 (New York City only; from outside the city, 212-639-9675)",
+   "why": "Free lead test kit, and lead pipe questions.",
+   "url": "https://www.nyc.gov/site/dep/water/monitoring-for-lead.page"
+  },
+  {
+   "name": "Syracuse Water Department (315-448-8354)",
+   "why": "Lead lines, tests and filters in Syracuse.",
+   "url": "https://www.syr.gov/files/sharedassets/public/v/2/departments/water/documents/2025-12-notice-failure-to-replace-lead-service-lines.pdf"
+  },
+  {
+   "name": "Your water company",
+   "why": "Ask what your service line is made of and how to get your water tested. The number is on your bill.",
+   "url": "https://www.osc.ny.gov/state-agencies/audits/2026/01/05/lead-service-line-replacement-program-and-lead-service-line-inventory"
+  },
+  {
+   "name": "Your county health department (outside New York City)",
+   "why": "Lead questions, and a child's blood test.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "State list of certified labs (ELAP; 518-485-5570)",
+   "why": "Labs that may test drinking water for lead.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "New York State Health Department, water supply office (518-402-7650, or free inside the state 1-800-458-1158, extension 27650)",
+   "why": "Questions about lead in water.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  }
+ ],
+ "honest_limits": "Lead almost always comes from the pipes in or near a building, so a water report or a map of your area can't tell you what comes out of your own tap. Only a test of your tap can, and one test can miss lead that comes and goes. The New York City and Syracuse numbers come from homes picked because they are more likely to have lead, so most homes are likely lower. '10' and '12' ppb are the level that 9 in 10 of those homes were at or below, not the highest home. The count of lead lines is a group's reading of the state's lists. An EPA guess from 2023 was higher, 494,000. The state's records of school tests leave out schools that haven't reported.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, written 2026-12-26 by an AI helper from Oregon's checked card. Pages were read the same day through a fetch tool that summarizes, often from stored copies. Sources and dates per fact: states/NY/SOURCES-EXTRA-WATER.md. State pages were read on healthweb-back.health.ny.gov; the public address www.health.ny.gov has the same paths (some opened there, some failed in our tool: a person should click them). Phones nobody has called: 1-800-458-1158, 518-402-7650 (state), 518-485-5570 (labs, from the highway office's form), 631-852-5810 (Suffolk). EPA lists only one staff member's line for tribal water in Region 2, so no number is printed. LEAD: NYC 2025 report table (326 taps, 90th percentile 10, 16 over 15, max 155). The report prints '90% of your levels were less than 10'. Counts of lines: NY League of Conservation Voters, WAMC Dec 22, 2026 (300,000 and one million); State Comptroller audit Jan 5, 2026 (EPA's 494,000; 140 systems without a list in August 2025). Syracuse: city news of March 2, 2026 and notice of December 2025. PROPOSED state action level: governor's announcement as printed by longisland.com Dec 18, 2026: find the governor's own page before launch. Children tested at 1 and 2: read by the land helper (SOURCES-EXTRA-PLACES.md); the URL given is the state's lead program front page, not opened by this writer: check. SECOND READ: December 27, 2026, by another AI, CHECK-NY-WATER.md; its fixes are in. Where these notes and that file differ, go by that file. County phones: https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm, opened once on December 27, 2026 (a stored copy of November 6). Some state pages were first read at a back-end address that a safety check later refused: open each at www.health.ny.gov. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

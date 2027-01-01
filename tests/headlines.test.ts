@@ -8,7 +8,7 @@ import { hasSpanish } from "../src/lib/contaminants";
 import { addWords, translate } from "../src/lib/i18n";
 import { buildReport, communityIntro, COUNTY_MILES, milesBetween } from "../src/lib/lookup";
 import { niceName } from "../src/lib/names";
-import { STATES, whoseCopy } from "../src/lib/states";
+import { recordsGap, STATES, whoseCopy } from "../src/lib/states";
 import { asOpen, currentViolations, isOpen, stateLines, violationLines, weightiestFirst } from "../src/lib/violations";
 import { WHOLESALERS } from "../src/lib/wholesalers";
 import type { LocalFact, StateBundle, StateLocal, WaterSystem, Zcta, ZctaHazards, ZctaWater } from "../src/lib/types";
@@ -411,10 +411,8 @@ t("Delaware: advice on what to drink leads only where that system is, and nothin
   assert.deepEqual(water.filter((s) => (s.lead_copper?.lead_90th_ppb ?? 0) > 15).map((s) => s.pwsid), ["DE0000602"]);
   // Newark and Artesian: their own newer reports read far lower than EPA's tests, and each line gives both. Veolia: the tests are older than the filter.
   assert.ok(notes.some((n) => n.systems?.includes("DE0000630") && /in 2024 and 2025 found no PFAS/.test(n.en) && /en 2024 y 2025 no encontraron PFAS/.test(n.es)));
-  // The radium level behind each violation, from EPA's file. Sussex Manor's unit there is mg/L, which can't be right, so its number stays out.
-  for (const [id, want] of [["DE0000552", /5\.9 .*6\.4 /], ["DE0000438", /5\.7 .*5\.9 /], ["DE0000246", /5\.6 /], ["DE0000841", /6\.42 .*5\.84 .*6\.2 .*6\.365 /]] as [string, RegExp][])
-    assert.ok(notes.some((n) => n.systems?.includes(id) && /radium/i.test(n.en) && want.test(n.en) && want.test(n.es) && /December 22, 2026/.test(n.en)), id);
-  assert.ok(notes.some((n) => n.systems?.includes("DE0000442") && /unit can't be right/.test(n.en)) && !notes.some((n) => /4\.87/.test(n.en + n.es)));
+  // The levels behind EPA's violations stand on the violation lines (tests/levels.test.ts), so no note repeats them.
+  assert.ok(!notes.some((n) => /levels? behind/.test(n.en)));
   assert.ok(notes.some((n) => n.systems?.includes("DE0000552") && /22\.2.*2\.28/.test(n.en) && /22\.2.*2\.28/.test(n.es)));
   for (const id of ["DE0000564"]) assert.ok(notes.some((n) => n.systems?.includes(id) && /the tests are older than the filter/.test(n.en) && /las pruebas son de antes del filtro/.test(n.es)), id);
   const words = JSON.parse(readFileSync("content/states/DE/words.json", "utf8")) as { en: Record<string, string>; es: Record<string, string> };
@@ -693,7 +691,8 @@ t("Vermont: advice on what to drink leads only where that system is, and the sta
   assert.deepEqual([...new Set(first.flatMap((n) => n.systems!))].sort(), ["VT0005304", "VT0005331", "VT0005384", "VT0005397", "VT0005493", "VT0005532", "VT0005589", "VT0020031"]);
   for (const n of first) { assert.match(n.en, /2026/); assert.ok(!n.advice && !n.heading); }
   const bat = first.filter((n) => n.systems!.includes("VT0005397"));
-  assert.match(bat[0].en, /0\.4 .*October 7, 2026.*doesn't prove the problem is over.*7 picocuries per liter in three of the 14 quarters, and 6 in the other 11/); assert.match(bat[0].es, /0\.4 .*7 de octubre de 2026.*no demuestra que el problema terminó.*7 picocurios por litro en tres de los 14 trimestres, y 6 en los otros 11/);
+  assert.match(bat[0].en, /0\.4 .*October 7, 2026.*doesn't prove the problem is over/); assert.match(bat[0].es, /0\.4 .*7 de octubre de 2026.*no demuestra que el problema terminó/);
+  assert.ok(!first.some((n) => /levels? behind/.test(n.en)));      // on the violation lines instead (tests/levels.test.ts)
   assert.match(bat[1].en, /134 parts per billion/); assert.match(bat[1].es, /134 partes por mil millones/);
   // 20 parts per trillion was the old PFAS limit: it is never said to be today's.
   for (const n of notes.filter((m) => /PFAS/.test(m.en))) assert.doesNotMatch(n.en, /\b20 parts per trillion/);
@@ -1651,6 +1650,35 @@ t("one EPA file says resolved, the other open: it is shown as open and says so, 
   assert.deepEqual(asOpen(list, [d("status", "Arsenic", "2022-12-10", "K")]).map(isOpen), [false, false, true]);
   assert.equal(asOpen(list), list);
   for (const l of ["en", "es"] as const) for (const k of ["violation_disputed", "act_water_disputed", "act_water_disputed_if", "differs_real", "differs_resolved"]) assert.ok(!/not fixed|isn't fixed|sin corregir|no se corrige|\bundefined\b/.test(translate(l, k, { what: "x", system: "y" })), k);
+});
+
+t("New York: no system reads as clean while EPA's file misses the state's violations", () => {
+  assert.equal(recordsGap("NY4100050"), "NY");
+  for (const id of ["020000001", "NJ0238001", "CT0150011", "PA2450136"]) assert.equal(recordsGap(id), null, id); // EPA oversees tribal systems, and the file has their records
+  const local = JSON.parse(readFileSync("public/data/local/NY.json", "utf8")) as StateLocal;
+  const g = local.records_gap!;
+  for (const l of ["en", "es"] as const) {
+    assert.ok(g.heading[l] && g[l].includes(l === "en" ? "December 31, 2026" : "31 de diciembre de 2026") && g.links.every((x) => x[l] && /^https:/.test(x.url)));
+    assert.doesNotMatch(g[l], /permission|permiso/i); // the records are missing; that is what we wait for
+    for (const k of ["gap_none", "gap_closed", "gap_names"]) {
+      const line = translate(l, k, { n: 3, state: l === "en" ? "New York" : "Nueva York", since: translate(l, "gap_none_5y") });
+      assert.match(line, l === "en" ? /can't tell/ : /podemos saber/);
+      assert.doesNotMatch(line, /Nothing flagged|\{/);
+    }
+  }
+  // The State Health Department lets people reuse what it publishes if they name it, give the dates and say it gives no warranty.
+  const credit = local.notes!.filter((n) => n.url === "https://www.health.ny.gov/about/data_use.htm");
+  assert.equal(credit.length, 1);
+  assert.ok(!credit[0].zips && !credit[0].counties && !credit[0].systems);
+  // The sentence is the Department's own, word for word (its data use policy, saved December 31, 2026).
+  for (const l of ["en", "es"] as const) assert.ok(credit[0][l].includes("\"The New York State Department of Health makes no representation, warranty or guarantee relating to the data or analyses derived from these data.\""), l);
+  assert.match(credit[0].en, /December 30, 2026.*December 31, 2026/);
+  assert.match(credit[0].es, /30 de diciembre de 2026.*31 de diciembre de 2026/);
+  // No other state says it.
+  for (const st of STATES.filter((x) => x !== "NY")) assert.ok(!(JSON.parse(readFileSync(`public/data/local/${st}.json`, "utf8")) as StateLocal).records_gap, st);
+  // The page chooses these lines by the system's own number, wherever a "nothing on record" line can stand.
+  const view = readFileSync("src/components/ReportView.tsx", "utf8");
+  for (const k of ["sys_nothing_flagged_older", "sys_nothing_flagged", "violations_none", "water_missing_clean"]) for (const m of view.matchAll(new RegExp(`"${k}"`, "g"))) assert.match(view.slice(Math.max(0, m.index - 330), m.index), /gap/, k);
 });
 
 (async () => {

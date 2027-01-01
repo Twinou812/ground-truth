@@ -1,0 +1,82 @@
+{
+ "where_it_comes_from": "En el estado de Nueva York, la mayor parte del arsénico en el agua subterránea es natural. Se disuelve de la roca y del suelo. No es común en los pozos analizados hasta ahora, pero sí aparece. En 2016 científicos federales analizaron 56 pozos cerca del río Mohawk y en el oeste del estado. Uno, en el condado de Orleans, pasaba el límite, con 34 ppb. En 2013, al analizar otros 48 pozos, algunos cerca del río Chemung y en el bajo valle del Hudson también llegaban al límite o lo pasaban. Los registros de la EPA muestran 52 infracciones por arsénico en sistemas de agua de Nueva York desde julio de 2021. Un solo sistema puede tener muchas.",
+ "most_at_risk": "Las personas que toman por muchos años agua de pozo privado sin tratar donde hay mucho arsénico. Los bebés, los niños pequeños y las personas embarazadas deben cambiar a otra agua más pronto. Hay algunas pruebas de que el arsénico puede dañar un embarazo, pero los estudios no lo han resuelto. Si vive en un parque de casas móviles u otro lugar con su propio pozo pequeño, pida al dueño el resultado de arsénico más reciente.",
+ "limits": [
+  {
+   "label": "Límite legal de la EPA (agua pública)",
+   "value": "10",
+   "unit": "ppb",
+   "note": "MCL (nivel máximo de contaminante, 0.010 mg/L), obligatorio para los sistemas de agua pública desde 2006. La meta de salud (MCLG) es 0. \"ppb\" quiere decir partes por mil millones.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Pozos privados",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA no regula los pozos privados. El límite público de 10 ppb es una buena referencia.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "No hierva el agua para quitar el arsénico. Hervirla lo hace más fuerte. Ducharse, bañarse, lavar platos y lavar ropa está bien con los niveles que tiene la mayoría de los pozos, porque por la piel entra poco arsénico. Vigile que los niños pequeños no traguen el agua.",
+   "cost": "gratis",
+   "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+  },
+  {
+   "step": "¿Pasa de 10 ppb? Use agua embotellada para tomar, cocinar y preparar la fórmula del bebé hasta que el agua esté tratada. Los bebés, los niños pequeños y las personas embarazadas deben cambiar hoy. Si pasa de 50 ppb, nadie debe tomarla ni cocinar con ella desde ahora. Si pasa de 500 ppb, tampoco se bañe ni limpie con ella, y llame al departamento de salud de su condado.",
+   "cost": "lo que cueste el agua embotellada",
+   "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+  },
+  {
+   "step": "Si tiene pozo, analice el arsénico si nunca lo ha hecho, y otra vez de vez en cuando. Pregunte a su condado cada cuánto. El estado dice que pregunte al departamento de salud de su condado si se ha encontrado arsénico en pozos cerca de usted. Pida al laboratorio la prueba de arsénico por su nombre, porque una prueba de gérmenes o de nitrato no lo muestra.",
+   "cost": "varía, pregunte al laboratorio",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "step": "En el condado de Suffolk, el condado toma la muestra en su casa y busca gérmenes, metales, solventes, combustible y algunos pesticidas. Cuesta $100 para la mayoría de las casas, y puede ser gratis si su familia gana menos de $25,000 al año. Llame al 631-852-5810. La visita puede tardar seis semanas, y los resultados ocho más.",
+   "cost": "$100, o gratis con bajos ingresos",
+   "source": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "step": "¿Renta una casa con pozo en el condado de Westchester o Rockland? El dueño debe analizarlo al menos cada cinco años y darle los resultados. Si sale mal por gérmenes, nitrato, arsénico o plomo, debe traerle agua para tomar de inmediato y arreglarlo en 60 días, o lo antes posible. En otros condados, pida un análisis antes de firmar.",
+   "cost": "gratis",
+   "source": "https://health.westchestercountyny.gov/images/stories/pdfs/PrivateWellWaterTestLawQA.pdf"
+  },
+  {
+   "step": "Busque una jarra, un filtro bajo el fregadero o un sistema de ósmosis inversa certificado para arsénico. NSF solo certifica para agua con 50 ppb o menos, y solo para una forma de arsénico ('pentavalente'). Si su agua tiene más, siga con agua embotellada y pida ayuda. Los ablandadores y los filtros sencillos de carbón no lo quitan. Analice el agua tratada antes de tomarla.",
+   "cost": "varía",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "El departamento de salud de su condado (fuera de la ciudad de Nueva York)",
+   "why": "Pregunte si se ha encontrado arsénico en pozos cerca de usted.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "Análisis de pozos del condado de Suffolk (631-852-5810)",
+   "why": "El condado analiza pozos de casas por $100. Pregunte si incluye el arsénico.",
+   "url": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "name": "Lista del estado de laboratorios certificados (ELAP; 518-485-5570)",
+   "why": "Laboratorios que pueden analizar agua potable. Pida el arsénico por su nombre.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "Oficina de agua potable del Departamento de Salud del estado (New York State Health Department; 518-402-7650, o gratis dentro del estado 1-800-458-1158, extensión 27650)",
+   "why": "Preguntas sobre el arsénico en un sistema público de agua.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "Contacto de la EPA para sistemas de agua tribales (o llame a la oficina de agua de su nación)",
+   "why": "La EPA, no el estado, supervisa los sistemas de agua en las tierras de las naciones Seneca, Saint Regis Mohawk y Onondaga.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+  }
+ ],
+ "honest_limits": "El arsénico puede estar alto en un pozo y bajo en otro a poca distancia, porque depende de qué tan profundo es el pozo y de qué roca saca el agua. Los números de la zona muestran el riesgo, no su agua. Solo un análisis de su propio pozo se lo puede decir. Las pruebas federales cubrieron unos 100 pozos para una gran parte del estado, y muchos eran pozos de pueblos. No encontramos una lista pública de resultados de pozos de casas por lugar en el estado de Nueva York.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Versión en español de la tarjeta de Nueva York, escrita por una IA el 2026-12-26 y todavía no leída por una persona de habla nativa. Las fuentes y dudas están en el archivo en inglés. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

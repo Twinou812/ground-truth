@@ -1,0 +1,112 @@
+{
+ "id": "radon",
+ "name": "Radon (a gas inside homes)",
+ "category": "home",
+ "what_it_is": "Radon is a radioactive gas that forms in the ground and can build up inside homes. You can't see it, smell it or taste it. The only way to know the level in your home is to test it.",
+ "where_it_comes_from": "Radon forms when natural uranium in soil and rock breaks down. It gets in through cracks and gaps, basements and crawlspaces. New York's state lab estimates that about 18% of homes in the state have a basement above 4, the level where EPA says to fix a home. For rooms people live in, it is about 5%. These are averages of very different places. In Erie County, the lab's estimate for basements is 9% in Amherst and 51% in Aurora. In New York City it is lower: for basements, about 3% in Queens, 4% in Manhattan, 5% on Staten Island, 7% in Brooklyn and 9% in the Bronx. The lab made these tables in 2007, with a model.",
+ "health": [
+  {
+   "statement": "Breathing radon for many years does raise the risk of lung cancer. In the U.S. it is the second leading cause of lung cancer, after smoking.",
+   "certainty": "strong",
+   "who_studied": "EPA, which estimates about 21,000 lung cancer deaths a year (it could be 8,000 to 45,000), a figure CDC also uses. Thirteen European studies of 7,148 people with lung cancer and 14,208 without it found the risk rose steadily as radon at home rose. Seven North American studies pointed the same way.",
+   "sources": [
+    "https://www.epa.gov/radon/health-risk-radon",
+    "https://cdc.gov/radon/about/",
+    "PMID:15613366",
+    "PMID:15703527"
+   ]
+  },
+  {
+   "statement": "Radon is much more dangerous for people who smoke. At 4 pCi/L for a lifetime, EPA estimates that about 62 in 1,000 people who smoke could get lung cancer, and about 7 in 1,000 people who never smoked.",
+   "certainty": "strong",
+   "who_studied": "EPA's risk estimates, which are worked out with a model, not counted. The European studies also found a much higher risk for people who smoke.",
+   "sources": [
+    "https://www.epa.gov/radon/health-risk-radon",
+    "PMID:15613366"
+   ]
+  },
+  {
+   "statement": "We don't know whether children face a higher cancer risk than adults from the same radon level. They may take in a larger dose because they breathe faster.",
+   "certainty": "unknown",
+   "who_studied": "CDC, which says there isn't enough data to say.",
+   "sources": [
+    "https://cdc.gov/radon/about/"
+   ]
+  }
+ ],
+ "most_at_risk": "People who smoke or used to smoke, and people who spend a lot of time in a building with high radon, especially on the lowest floor or in a basement.",
+ "limits": [
+  {
+   "label": "EPA level to fix a home",
+   "value": "4",
+   "unit": "pCi/L or more",
+   "note": "This is advice, not a safe line. EPA says no level is known to be safe, and to think about fixing a home between 2 and 4.",
+   "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+  },
+  {
+   "label": "Average inside U.S. homes",
+   "value": "1.3",
+   "unit": "pCi/L",
+   "note": "Outdoor air averages about 0.4.",
+   "source": "https://epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Order the state's radon test kit. It costs $12.25, and that pays for the kit, the lab and the postage back. It is for homes anywhere in New York, New York City too. Email radon@health.ny.gov and ask for the order form. Questions? Call 518-402-7556.",
+   "cost": "$12.25",
+   "source": "https://www.health.ny.gov/environmental/radon/"
+  },
+  {
+   "step": "Put the kit on the lowest level you live in and follow its directions. Winter is best, because windows and doors stay shut. When the time is up, seal it and mail it right away. If a short test shows 4 or more, test a second time. If the two average 4 or more, have it fixed.",
+   "cost": "free",
+   "source": "https://cdc.gov/radon/testing/index.html"
+  },
+  {
+   "step": "Do you live on an upper floor of a tall building in New York City? Your risk is usually low, so this can wait. A basement or ground-floor home in the city, or a house anywhere in the state, should come first. Towns next door to each other can be very different, so don't go by a neighbor's result.",
+   "cost": "free",
+   "source": "https://wadsworth.org/radon"
+  },
+  {
+   "step": "To fix it, a contractor usually puts in a pipe and a fan that pull radon from under the house and send it outside. Sealing cracks alone isn't enough. The state doesn't license radon fixers, so ask if they are certified, and get more than one price. Wait 24 hours after the fan starts, then test again within 30 days.",
+   "cost": "varies",
+   "source": "https://www.health.ny.gov/environmental/radon/mitigation.htm"
+  },
+  {
+   "step": "Short of money, and you own a home in the country or a small town? The U.S. Department of Agriculture (USDA) has repair loans at 1% interest if your income is very low, and grants for owners 62 or older who can't pay back a loan. Start at rd.usda.gov. It is for rural areas, so New York City homes won't qualify.",
+   "cost": "free to ask",
+   "source": "https://www.health.ny.gov/environmental/radon/mitigation.htm"
+  },
+  {
+   "step": "Renting, buying or selling, anywhere in the state? We found no New York rule that makes a landlord or seller test for radon. The state's form for most house sales, but not condos or co-ops, does ask if a test was done. If it was, ask for the report. Renters can test their own home and show the landlord.",
+   "cost": "free to ask",
+   "source": "https://www.nysenate.gov/legislation/laws/RPP/462"
+  },
+  {
+   "step": "Don't smoke inside. For free help to quit, call 1-800-QUIT-NOW (1-800-784-8669). In Spanish, call 1-855-335-3569.",
+   "cost": "free",
+   "source": "https://cdc.gov/radon/about/"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "New York State radon program (518-402-7556)",
+   "why": "Test kits, what a result means, and how to find someone to fix a home. All of the state. Email: radon@health.ny.gov.",
+   "url": "https://www.health.ny.gov/environmental/radon/"
+  },
+  {
+   "name": "National Radon Helpline (1-800-557-2366)",
+   "why": "Talk to a person about radon. For help with fixing a home, call 1-800-644-6999. We don't know if they answer in Spanish.",
+   "url": "https://www.epa.gov/radon/radon-hotlines-and-information-resources"
+  },
+  {
+   "name": "USDA Rural Development",
+   "why": "Repair loans and grants for homes in rural areas.",
+   "url": "https://www.health.ny.gov/environmental/radon/mitigation.htm"
+  }
+ ],
+ "honest_limits": "A town or borough number can't tell you the level in your home, and neither can a neighbor's test. The state's tables are from 2007, and they are estimates from a model, not a count of homes. Many rest on short tests in basements with the windows shut, so they say more about basements than about bedrooms. Radon goes up and down with the season and the weather, so one short test can miss the yearly average. The numbers of people who could get cancer are estimates, not a prediction for you.",
+ "not_advice": true,
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, complete, written 2026-12-26. what_it_is, health, most_at_risk and limits are word for word the checked card used in Oregon, Mississippi and New Mexico (not reopened here). NEW YORK SOURCES, read 2026-12-26 through a tool that summarizes stored copies: 1) KIT: $12.25 with kit, analysis and return postage, state radon page, no date on it; read twice by the notes' author. Orders go to radon@health.ny.gov; 518-402-7556 is given for other things. HUMAN CHECK: price and order form, and how long the wait is. 2) NUMBERS: state lab (Wadsworth Center) tables of February 2007, https://wadsworth.org/radon ; share of homes above 4 pCi/L, a model estimate with a 68% range. Statewide basement 18%, long-term living area 5%. Erie: https://wadsworth.org/sites/default/files/WebDoc/erie_revised.pdf . City, basement (living area): Manhattan 4 (0.9), Bronx 9 (1.8), Brooklyn 7 (1.3), Queens 3 (0.3), Staten Island 5 (1.2), https://wadsworth.org/sites/default/files/WebDoc/NYC_revised.pdf . 3) UPPER FLOORS: 'usually low' is general knowledge backed by the lab's low living-area numbers. 4) FIXING: state page: 'does not regulate radon services'; sealing alone isn't effective; retest no sooner than 24 hours and within 30 days. The state also has pages of certified testers and fixers, https://www.health.ny.gov/environmental/radon/mitigators.htm (seen, not opened). 5) MONEY: Section 504 loans up to $40,000 at 1% and grants up to $10,000 lifetime for owners 62 or older, very low income, eligible rural areas (same page). 'New York City homes won't qualify' follows from the rural rule. HUMAN CHECK. 6) SELLERS: Real Property Law 462 asks 'HAS A RADON TEST BEEN DONE?'. LANDLORDS: no rule found; not proof there is none. 7) QUIT LINES from the checked card; New York's own quit line was not read. SECOND READ: December 27, 2026, by another AI, CHECK-NY-LAND.md; its fixes are in. Where these notes and that file differ, go by that file. What it could not open is listed at its end. Some state pages were first read at a back-end address that a safety check later refused: a person should open each at www.health.ny.gov."
+}

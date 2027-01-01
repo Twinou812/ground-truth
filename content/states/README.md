@@ -37,6 +37,7 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
   local-sites.json does the same with `fish_as_of` and a `fish` on each place. See src/lib/fish.ts.
   A system from the next state brings that state's notes on it (`scripts/states.mjs`).
 - `some_none: true` on a fish line: some people (like children) are told to eat none of a fish from a water here, but not everyone. The closed section then says so instead of "No match".
+- `records_gap`: only for a state whose violations EPA's file mostly lacks (New York). `heading` and the text stand at the top of every report, `links` go to the state's own lists, `asked` is the day we asked the state. While it's there, none of that state's systems reads as clean, in the state next door either: the lines that say "nothing on record" say that we can't tell yet. Take it out once the state's records are in.
 - `fish_list`: every state has one. `url` is its own fish advice. `read` is the day we read all of it for waters where nobody should eat a fish: leave it out until
   then, and the report says we haven't checked. `miles` when its waters are matched by distance and not by the ZIP code areas they touch.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.

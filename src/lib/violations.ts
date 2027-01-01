@@ -4,7 +4,8 @@
 // The end date only closes that quarter. EPA's own words: "Archived" means "not Resolved", and a violation with an end date
 // can still be one "not returned to compliance" (ECHO's SDWA data dictionary; SDWIS Federal Reports data dictionary).
 // So nothing here is ever called fixed, and quarters in a row read as one run.
-import type { FilesDiffer, OlderViolation, Violation, WaterSystem } from "./types";
+import { joinLevels, levelOf } from "./levels";
+import type { FilesDiffer, Level, OlderViolation, Violation, WaterSystem } from "./types";
 
 export interface VioLine {
   contaminant: string;
@@ -32,6 +33,8 @@ export interface VioLine {
   lastBegin?: string;
   /** How many lines would read exactly like this one, such as one rule broken in two ways in the same months. They are one line. */
   same: number;
+  /** The level behind it, from EPA's file. */
+  level?: Level;
 }
 
 /** The careful side: a violation that EPA's big download has resolved and its Envirofacts database still has open, or as "Known"
@@ -116,8 +119,9 @@ export function isStaffing(contaminant: string) {
 }
 
 /** EPA names some violations by a rule or a word few people know. Which plain line goes with this one: "swt" for the surface water
- * treatment rules, "toc" for total organic carbon ("Carbon, total" in EPA's file), "gwr" for the groundwater rule. Null for the rest. */
-export function plainWords(contaminant: string): "swt" | "toc" | "gwr" | null {
+ * treatment rules, "toc" for total organic carbon ("Carbon, total" in EPA's file), "gwr" for the groundwater rule, "lcr" for the lead and copper rule. Null for the rest. */
+export function plainWords(contaminant: string): "swt" | "toc" | "gwr" | "lcr" | null {
+  if (/^lead and copper \(rule/i.test(contaminant)) return "lcr";
   if (/^groundwater rule\b/i.test(contaminant)) return "gwr";
   if (/^surface water treatment\b/i.test(contaminant)) return "swt";
   return /^carbon, total$/i.test(contaminant.trim()) ? "toc" : null;
@@ -141,7 +145,7 @@ export function violationLines(list: Violation[], newest: string | null, start?:
   const groups = new Map<string, { v: Violation; from: number; to: number }[]>();
   const one = (v: Violation, kind: "open" | "past"): VioLine => ({
     contaminant: v.contaminant, rule: v.rule, kind, begin: v.begin, end: kind === "open" ? null : v.end, quarters: 0, fromStart: false,
-    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1, ...(v.disputed ? { disputed: true as const } : {}),
+    limit: !NOT_A_LIMIT.test(v.contaminant), resolved: v.status === "Resolved", count: 1, same: 1, ...(levelOf(v) ? { level: levelOf(v) } : {}), ...(v.disputed ? { disputed: true as const } : {}),
   });
   // A state can file a missing license as one record for each month, and leave every one of them open. "Not fixed yet, 14 months so far"
   // on each would read as ten troubles, so they are one line with the first and the newest month.
@@ -169,7 +173,7 @@ export function violationLines(list: Violation[], newest: string | null, start?:
       const quarters = quarterOf(first) === null ? 0 : (Math.max(...run.map((r) => r.to)) - run[0].from + 1) / 3;
       const ahead = quarters === 0 && !!newest && last.end > newest && wholeMonths(last)![1] - wholeMonths(last)![0] >= 11;      // one month in a newer quarter is over
       lines.push({
-        ...one(first, "past"), end: last.end, quarters, count: run.length,
+        ...one(first, "past"), end: last.end, quarters, count: run.length, level: joinLevels(run.map((r) => ({ level: levelOf(r.v), count: 1 }))),
         kind: quarters > 0 && !!newest && last.end >= newest || ahead ? "now" : "past",
         ...(ahead ? { ahead } : {}),
         fromStart: quarters > 1 && !!start && run[0].from <= monthsOf(start) + 3,
@@ -196,7 +200,7 @@ export function stateLines(s: Pick<WaterSystem, "state_reports">): (VioLine & { 
   const r = s.state_reports;
   if (!r) return [];
   const none = r.violations.filter((v) => !v.end);
-  const lines = violationLines(r.violations.map((v) => ({ contaminant: v.contaminant, begin: v.begin, end: v.end ?? v.begin, returned_to_compliance: true })), null);
+  const lines = violationLines(r.violations.map((v) => ({ contaminant: v.contaminant, begin: v.begin, end: v.end ?? v.begin, returned_to_compliance: true, ...levelOf(v) })), null);
   return lines
     .map((l) => ({ ...l, end: none.some((v) => v.contaminant === l.contaminant && v.begin === l.begin) ? null : l.end }))
     .map((l) => ({ ...l, now: l.limit && l.quarters > 0 && l.end === r.through }))
@@ -236,6 +240,7 @@ function foldSame(lines: VioLine[]) {
     const seen = out.get(k);
     if (!seen) out.set(k, { ...l });
     else {
+      seen.level = joinLevels([seen, l]);
       seen.count += l.count;
       seen.same += l.same;
       if (l.begin < seen.begin) seen.begin = l.begin;

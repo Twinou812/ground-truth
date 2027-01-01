@@ -1,0 +1,117 @@
+{
+ "id": "fish-you-catch",
+ "name": "Fish you catch (PCBs, mercury and PFAS)",
+ "category": "water",
+ "what_it_is": "Some fish in New York waters hold chemicals you can't see, smell or taste. The main ones are PCBs (old factory chemicals that build up in fat), mercury (a metal that builds up in the meat) and PFAS ('forever chemicals').",
+ "where_it_comes_from": "PCBs came from old factories and still sit in river and lake mud. In the Hudson, EPA says it can't tell yet if its cleanup worked. Mercury falls from the air with rain and dust, and then small living things in the water change it into the kind that builds up in fish. Onondaga Lake has both, and dioxins, from old industry. On April 1, 2026, the state changed its advice. For the first time in 50 years, it says the whole family can eat some fish from the lower Hudson. It also changed the advice because of PFOS, a PFAS chemical, for Lake Ontario, Lake Erie, the upper Niagara River, part of the Mohawk River, Cumberland Bay on Lake Champlain, Lake George, Seneca Lake and Catharine Creek.",
+ "health": [
+  {
+   "statement": "PCBs in a mother's body before birth likely harm a child's thinking and attention later on.",
+   "certainty": "moderate",
+   "who_studied": "A 2024 review of 87 studies found this link in school-age children, but the studies were very different from each other. One of the studies on this followed 156 children in Oswego, New York. Those with more PCBs before birth scored lower on IQ tests at age 9.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "High levels of mercury before birth likely harm a baby's growing brain, and the ability to think and learn. At very high levels, mercury can harm people of any age.",
+   "certainty": "moderate",
+   "who_studied": "EPA's summary of the research. It says most people get this kind of mercury from eating fish and shellfish.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "People who eat more fish they catch in the Great Lakes area likely have more PCBs, mercury and lead in their blood.",
+   "certainty": "moderate",
+   "who_studied": "The state health department tested 409 adults with fishing licences and 206 Burmese refugees in western New York from 2010 to 2015. The link was seen in the group with licences. The study measured blood, not illness.",
+   "sources": [
+    "PMID:35016143"
+   ]
+  },
+  {
+   "statement": "PFOS, one of the PFAS chemicals, may harm a growing baby and the heart. We don't know how much of that risk comes from New York fish, because fish also has fats that are good for you.",
+   "certainty": "low",
+   "who_studied": "The state health department, which used EPA's 2024 review to set new fish advice. It says mercury and PCBs are still behind most of its fish warnings.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Babies before birth, children under 15, and anyone under 50 who could get pregnant. Also people who fish to feed their family, because they eat the same fish more often.",
+ "limits": [
+  {
+   "label": "One meal of fish, as the state counts it",
+   "value": "8",
+   "unit": "ounces",
+   "note": "Half a pound for an adult. Give a small child less.",
+   "source": "https://www.health.ny.gov/press/releases/2026/2026-04-01_advice_for_eating_fish.htm"
+  },
+  {
+   "label": "Most the state advises of any fish you catch, where the water has no advice of its own",
+   "value": "4",
+   "unit": "meals a month",
+   "note": "For the better kinds of fish. For others it is 1 meal or none. This is advice, not a law.",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/statewide.htm"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Look up your water before you eat the catch, anywhere in the state. Go to health.ny.gov/fish, or call 518-402-7530. The advice is in many languages, Spanish too. Is a child under 15 eating, or someone under 50 who could get pregnant? Follow the stricter column, called 'Sensitive Population.'",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/index.htm"
+  },
+  {
+   "step": "Hudson River above Catskill. Corinth to South Glens Falls: no one should eat carp or channel catfish. South Glens Falls to the Troy dam: no one should eat any fish, and from Hudson Falls down you must put every fish back. Troy dam to the Catskill bridge: children under 15, and anyone under 50 who could get pregnant, none. Others, 1 meal a month of yellow perch, rock bass, blueback herring or alewife, and no other fish.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/hudson_river_and_tributaries.htm"
+  },
+  {
+   "step": "Hudson River from Catskill to the tip of Manhattan. Advice changed April 1, 2026; old signs may be wrong. Children under 15, and anyone under 50 who could get pregnant: 1 meal a month of striped bass, yellow perch, white perch or brown bullhead, nothing else. Others: up to 4 a month of striped bass, yellow perch or brown bullhead; 1 of white perch, largemouth bass or bluefish. No one: carp, channel or white catfish, walleye, smallmouth bass, gizzard shad.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/hudson_river_and_tributaries.htm"
+  },
+  {
+   "step": "New York City's East River, Harlem River and Upper Bay, and creeks that feed them, like Newtown Creek and the Gowanus Canal. Children under 15, and anyone under 50 who could get pregnant: no fish or crabs. Others: 1 meal a month of striped bass, bluefish, white perch or carp; never eel, catfish or gizzard shad. Staten Island's Kills? Call 518-402-7530 first. City park lakes: put fish back.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/new_york_city.htm"
+  },
+  {
+   "step": "Onondaga Lake, near Syracuse. Children under 15, and anyone under 50 who could get pregnant: no fish. No one: walleye, largemouth bass, big smallmouth bass, carp, channel catfish or white perch. For other fish the state's papers don't agree: some allow adults a few meals, and one from 2025 says eat none. None is the careful choice. Or call 518-402-7530.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/publications/2768.pdf"
+  },
+  {
+   "step": "Clean it well. Cut off the skin and all the fat. Broil, grill or bake it on a rack so the fat drips off, and don't use the drippings. That cuts PCBs by about half. It does nothing for mercury, which is in the meat. With crabs, throw out the green part and the cooking water.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/tips.htm"
+  },
+  {
+   "step": "Fish is good food, so pick the better ones. In waters with no advice of their own, outside the Adirondacks, the Catskills and New York City, everyone can eat up to 4 meals a month of brook trout, rainbow trout, bluegill or sunfish. Choose smaller fish. A meal is 8 ounces.",
+   "cost": "free",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/statewide.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "New York State Health Department, fish advice (518-402-7530)",
+   "why": "Which fish are fine to eat, where, and how often. All of the state. Email: HRFA@health.ny.gov.",
+   "url": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/index.htm"
+  },
+  {
+   "name": "EPA Region 2 (877-251-4575)",
+   "why": "Questions about the cleanup of the Hudson River, Onondaga Lake or Newtown Creek.",
+   "url": "https://www.epa.gov/aboutepa/epa-region-2"
+  },
+  {
+   "name": "Your doctor or clinic",
+   "why": "You are pregnant, nursing or planning a baby and have eaten a lot of fish from these waters.",
+   "url": "https://www.health.ny.gov/press/releases/2026/2026-04-01_advice_for_eating_fish.htm"
+  }
+ ],
+ "honest_limits": "The advice is an average for a kind of fish in a stretch of water. It can't tell you what is in the fish in your hand. Most small lakes and streams have never had their fish tested, so no warning doesn't mean the fish were checked. We found no state page that says how much cleaning or cooking lowers PFAS, so don't count on it. This card is about fish you catch, not fish from a store. A swim is a different question from a meal, and we didn't look into swimming here.",
+ "not_advice": true,
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "NEW card, New York, written 2026-12-26. Pages read that day through a tool that summarizes, often from stored copies; studies read on PubMed (abstracts only). COMPARE EVERY MEAL LIMIT WITH THE STATE PAGE ONCE BEFORE LAUNCH. 1) HUDSON: state regional page, read today at the www address (copy November 14, 2026) and by the notes' author at the healthweb-back address (copy December 22, 2026): the two reads agree. Not on the card for the lower stretch, adults only: 1 meal a month of white perch, rainbow smelt, largemouth bass, freshwater drum, goldfish, bluefish, needlefish; blue crab meat up to 4. News release of April 1, 2026 confirms the change, the 8-ounce meal and about half the PCBs lost by cleaning and draining fat. 2) NEW YORK CITY WATERS: state city page, one read (healthweb-back, copy December 18, 2026): Upper Bay, East River, Harlem River, the Kills share a table; adults also 1 a month of white perch, carp, smelt, goldfish; blue crab 4; all other fish 4; for the sensitive group none. Bays, ocean and Sound: striped bass, bluefish, eel 4 and 1. Park lakes: catch and release only. The Hudson beside Manhattan follows the Hudson table, the East River side the stricter one. HUMAN CHECK. 3) ONONDAGA LAKE, CONFLICT: county listing (healthweb-back by_county.htm, copy November 20, 2026) allows adults up to 4 meals of pumpkinseed or brown bullhead and 1 of yellow perch, small smallmouth bass and all others; the regional guide 6807, dated 7/25, puts every Onondaga Lake site under 'Don't Eat Any Fish' for everyone. So no meal number is printed. CALL 518-402-7530. EPA said on December 30, 2025 it can't yet judge if the cleanup made the fish safe enough, https://semspub.epa.gov/src/document/02/765905 . 4) STATEWIDE: 'Best Choice' group also has white sucker and some smaller trout and perch; the Adirondack and Catskill regions have their own mercury advice (not read). 5) TIPS page revised January 2023. 6) PFOS: state question page revised May 2025; 'may harm' is our reading of 'human developmental and cardiovascular outcomes'. 7) HEALTH: PMID 38615789 (87 studies, very mixed; no clear link to ADHD or autism); PMID 18941588 (156 children); PMID 35016143 (409 and 206 adults); EPA mercury page. The Oswego study is on PCBs from any food, not only fish; we didn't check that it is inside the 2024 review. 8) PHONE: 518-402-7530 on the state's fish page revised March 2026. 9) 'Most small lakes and streams never tested' and 'give a small child less' are general statements: HUMAN CHECK. 10) By-county and New York City www addresses failed to open today; the same pages opened on healthweb-back.health.ny.gov: TEST THE LINKS. Hudson flood plain soil and swimming are not covered. SECOND READ: December 27, 2026, by another AI, CHECK-NY-LAND.md; its fixes are in. Where these notes and that file differ, go by that file. What it could not open is listed at its end. Some state pages were first read at a back-end address that a safety check later refused: a person should open each at www.health.ny.gov."
+}

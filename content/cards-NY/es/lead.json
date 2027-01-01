@@ -1,0 +1,112 @@
+{
+ "where_it_comes_from": "El plomo normalmente llega al agua desde las tuberías, la soldadura, las llaves y la tubería que une la casa con la calle (tubería de servicio), no desde el río o el lago. El estado de Nueva York tiene muchas tuberías de servicio viejas de plomo. Una revisión de datos del estado en diciembre de 2026 contó unas 300,000 conocidas y cerca de 1 millón más que nadie ha revisado. La ciudad de Nueva York permitió poner tuberías de plomo hasta 1961. En 2025 la ciudad analizó 326 casas elegidas porque es más probable que tengan plomo. En 9 de cada 10, el agua tenía 10 ppb o menos. Dieciséis pasaron de 15 ppb, y la más alta tuvo 155. Syracuse pasó el límite en la primera mitad de 2024. En la segunda mitad de 2025, 9 de cada 10 casas con tuberías de plomo ahí tenían 12 ppb o menos. Los pozos privados pueden recibir plomo de partes del pozo y de la plomería de la casa.",
+ "limits": [
+  {
+   "label": "Meta de salud de la EPA",
+   "value": "0",
+   "unit": "ppb",
+   "note": "Meta (MCLG), no obligatoria. La EPA la fijó en cero porque el plomo puede dañar la salud aun en niveles bajos. \"ppb\" quiere decir partes por mil millones.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "label": "Nivel de acción de la EPA (agua pública)",
+   "value": "15",
+   "unit": "ppb",
+   "note": "Es un nivel de acción, no un nivel seguro. Si más de 1 de cada 10 muestras de casas en un sistema de agua pasan de este nivel, el sistema tiene que actuar. Baja a 10 ppb el 1 de noviembre de 2027 según la regla Lead and Copper Rule Improvements (mejoras a la regla de plomo y cobre), a menos que un caso pendiente en la corte cambie eso.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Propuesta del estado de Nueva York para el agua pública",
+   "value": "10",
+   "unit": "ppb",
+   "note": "Todavía no está en vigor. En diciembre de 2026 el estado propuso bajar su nivel de acción de 15 a 10. Se esperaba que el público pudiera opinar desde el 30 de diciembre de 2026.",
+   "source": "https://www.governor.ny.gov/news/governor-hochul-advances-stronger-drinking-water-protections-statewide"
+  },
+  {
+   "label": "Regla del estado de Nueva York para las llaves de las escuelas",
+   "value": "5",
+   "unit": "ppb",
+   "note": "Las escuelas públicas y las chárter deben analizar cada llave para tomar o cocinar al menos cada tres años. Si pasa de 5 ppb, la llave se debe cerrar y arreglar, y la escuela debe dar otra agua. Las escuelas privadas no están en la lista del estado.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/lead_testing_of_school_drinking_water.htm"
+  },
+  {
+   "label": "Pozos privados",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA no regula los pozos privados. El dueño del pozo es el único que hace las pruebas.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Use solo agua fría de la llave para tomar, cocinar y preparar la fórmula del bebé. Si el agua ha estado quieta por horas, deje correr la llave hasta que salga más fría: al menos 30 segundos, muchas veces 1 o 2 minutos, y más si tiene una tubería de plomo. Hervirla no quita el plomo. Limpie la mallita (aireador) de la llave cada pocos meses.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/"
+  },
+  {
+   "step": "¿Está embarazada o prepara fórmula para un bebé? Dejar correr el agua ayuda, pero puede no bastar. Hasta que una prueba muestre poco plomo en su llave, use un filtro certificado para reducir el plomo (NSF/ANSI 53). Cambie el cartucho a tiempo y nunca le pase agua caliente.",
+   "cost": "varía",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water"
+  },
+  {
+   "step": "En la ciudad de Nueva York, pida un kit gratis para analizar el plomo de su llave. Llame al 311 o pídalo en el sitio web de la ciudad. Los inquilinos también pueden pedirlo. Es un kit por casa, y puede tardar en llegar.",
+   "cost": "gratis",
+   "source": "https://www.nyc.gov/site/dep/water/monitoring-for-lead.page"
+  },
+  {
+   "step": "Fuera de la ciudad, o si tiene pozo, use un laboratorio certificado por el estado. El estado dice que un análisis de plomo cuesta de $15 a $50. En Syracuse, llame al 315-448-8354 para pedir un análisis. El estado dice que las casas con tuberías o plomería de plomo deben tomar agua embotellada o usar un filtro certificado para quitar el plomo.",
+   "cost": "unos $15-$50",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/"
+  },
+  {
+   "step": "Averigüe si una tubería de plomo llega a su casa. Pregunte a su compañía de agua, que debe tener una lista. En la ciudad de Nueva York, busque su dirección en el mapa de tuberías de servicio de la ciudad. La ciudad cambia las tuberías de plomo gratis solo a los dueños que reciben una carta suya, en zonas elegidas. Si le llega una, inscríbase.",
+   "cost": "gratis",
+   "source": "https://www.nyc.gov/site/dep/water/lead-service-line-replacement.page"
+  },
+  {
+   "step": "Pida al médico de su hijo una prueba de plomo en la sangre. En el estado de Nueva York, todos los niños deben hacérsela al año de edad y otra vez a los 2 años. Si su hijo es menor de 6 años y nunca se la han hecho, pídala ahora.",
+   "cost": "varía",
+   "source": "https://www.health.ny.gov/environmental/lead/"
+  },
+  {
+   "step": "Pida a la escuela de su hijo los resultados de plomo. Las escuelas públicas deben analizar cada llave para tomar o cocinar al menos cada tres años, y actuar si pasa de 5 ppb. En septiembre de 2026 la ciudad de Nueva York dijo que sus escuelas con una llave de más de 5 ppb ahora harán la prueba cada año.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/lead/lead_testing_of_school_drinking_water.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "311 (solo en la ciudad de Nueva York; desde fuera de la ciudad, 212-639-9675)",
+   "why": "Kit gratis para analizar el plomo, y preguntas sobre tuberías de plomo.",
+   "url": "https://www.nyc.gov/site/dep/water/monitoring-for-lead.page"
+  },
+  {
+   "name": "Departamento de Agua de Syracuse (315-448-8354)",
+   "why": "Tuberías de plomo, análisis y filtros en Syracuse.",
+   "url": "https://www.syr.gov/files/sharedassets/public/v/2/departments/water/documents/2025-12-notice-failure-to-replace-lead-service-lines.pdf"
+  },
+  {
+   "name": "Su compañía de agua",
+   "why": "Pregunte de qué es su tubería de servicio y cómo analizar su agua. El número está en su recibo.",
+   "url": "https://www.osc.ny.gov/state-agencies/audits/2026/01/05/lead-service-line-replacement-program-and-lead-service-line-inventory"
+  },
+  {
+   "name": "El departamento de salud de su condado (fuera de la ciudad de Nueva York)",
+   "why": "Preguntas sobre el plomo y la prueba de sangre de un niño.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "Lista del estado de laboratorios certificados (ELAP; 518-485-5570)",
+   "why": "Laboratorios que pueden analizar el plomo en el agua.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "Oficina de agua potable del Departamento de Salud del estado (New York State Health Department; 518-402-7650, o gratis dentro del estado 1-800-458-1158, extensión 27650)",
+   "why": "Preguntas sobre el plomo en el agua.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  }
+ ],
+ "honest_limits": "El plomo casi siempre viene de las tuberías dentro o cerca de un edificio, así que un informe del agua o un mapa de su zona no puede decirle qué sale de su propia llave. Solo un análisis de su llave puede, y una sola prueba puede no ver el plomo que va y viene. Los números de la ciudad de Nueva York y de Syracuse vienen de casas elegidas porque es más probable que tengan plomo, así que es probable que la mayoría de las casas tenga menos. '10' y '12' ppb son el nivel que 9 de cada 10 de esas casas no pasaron, no la casa más alta. El conteo de tuberías de plomo es la lectura que hizo un grupo de las listas del estado. Un cálculo de la EPA de 2023 era más alto, 494,000. Los registros del estado sobre las escuelas no incluyen las que no han reportado.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Versión en español de la tarjeta de Nueva York, escrita por una IA el 2026-12-26 y todavía no leída por una persona de habla nativa. Las fuentes y dudas están en el archivo en inglés. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

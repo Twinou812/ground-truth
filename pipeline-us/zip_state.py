@@ -24,7 +24,7 @@ CRS = "EPSG:5070"
 STRONG = 2 / 3          # so many of the people have to live there for a ZIP area to stay in a state its mail doesn't go to
 LAND = 0.05
 GO = HERE / "places" / "zip_go.csv"      # ZIP areas of a live state whose move goes on: zcta, day, why
-HELD = {*LIVE, "OK", "AK", "AZ", "AR", "WV", "OR", "NV", "KY", "CA", "MS", "SD", "AL", "WY", "PA", "NC", "CT", "ID", "NJ", "MT", "OH", "IL", "MA", "SC", "WI", "TN", "RI", "CO", "MO", "GA", "ME", "FL", "VT", "MD", "KS", "WA", "UT", "NH", "DE", "MN", "ND", "IA"}      # states whose files are in the app: a ZIP area moves in or out of them only with a row in zip_go.csv
+HELD = {*LIVE, "OK", "AK", "AZ", "AR", "WV", "OR", "NV", "KY", "CA", "NY", "MS", "SD", "AL", "WY", "PA", "NC", "CT", "ID", "NJ", "MT", "OH", "IL", "MA", "SC", "WI", "TN", "RI", "CO", "MO", "GA", "ME", "FL", "VT", "MD", "KS", "WA", "UT", "NH", "DE", "MN", "ND", "IA"}      # states whose files are in the app: a ZIP area moves in or out of them only with a row in zip_go.csv
 FEWEST = 50             # people in the whole ZIP area
 
 

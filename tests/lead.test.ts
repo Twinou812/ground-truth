@@ -24,7 +24,7 @@ t("the seven Texas systems whose newest result was skipped show it, with the old
   }
 });
 t("in every state, a result for a period that isn't over is in, and says so", () => {
-  for (const st of ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DE", "FL", "GA", "IA", "ID", "IL", "KS", "KY", "LA", "MA", "MD", "ME", "MN", "MO", "MS", "MT", "NC", "ND", "NH", "NJ", "NM", "NV", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "WA", "WI", "WV", "WY"]) {
+  for (const st of ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DE", "FL", "GA", "IA", "ID", "IL", "KS", "KY", "LA", "MA", "MD", "ME", "MN", "MO", "MS", "MT", "NC", "ND", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "WA", "WI", "WV", "WY"]) {
     if (!existsSync(`public/data/${st}/water-systems.json`)) continue;
     const lead = rows(st).map((r) => r.lead_copper).filter((l): l is Lead => !!l);
     const inFile = JSON.parse(readFileSync(`public/data/${st}/water-systems.json`, "utf8")).meta.lead.systems_with_open; // as pipeline/lead.py counts them in EPA's own rows

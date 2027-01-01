@@ -350,6 +350,7 @@ t("a ZIP picks its state, and Louisiana says parish", () => {
   assert.equal(stateForZip("76537"), "TX");
   assert.equal(stateForZip("88510"), "TX");
   // A ZIP code of a state that is not on yet still says which one it is in.
+  assert.equal(stateForZip("10001"), "NY");
   assert.equal(stateForZip("00901"), "PR");
   assert.equal(stateForZip("73960"), "TX");
   assert.equal(translate("en", "county", { county: "St. James" }, "LA"), "St. James Parish");
@@ -669,6 +670,7 @@ t("states built from their own files: ZIP codes, boroughs, and steps that name n
   for (const z of ["83201", "83301", "83401", "83501", "83703", "83814", "83876"]) assert.equal(stateForZip(z), "ID", z);
   assert.equal(stateForZip("83414"), "WY"); // Alta
   for (const z of ["06001", "06103", "06423", "06604", "06830", "06902"]) assert.equal(stateForZip(z), "CT", z);
+  assert.equal(stateForZip("06390"), "NY"); // Fishers Island
   for (const z of ["27006", "27401", "28202", "28719", "28909"]) assert.equal(stateForZip(z), "NC", z);
   assert.notEqual(stateForZip("29401"), "NC"); // South Carolina
   assert.notEqual(stateForZip("19701"), "PA"); // Delaware
@@ -824,6 +826,9 @@ t("states built from their own files: ZIP codes, boroughs, and steps that name n
   }
   assert.equal(stateForZip("86515"), "AZ");
   assert.equal(stateForZip("87328"), "NM"); // Navajo, New Mexico
+  assert.equal(stateForZip("10001"), "NY");
+  assert.equal(stateForZip("06390"), "NY"); // Fishers Island, New York, with a Connecticut ZIP code
+  for (const l of ["en", "es"] as const) assert.match(translate(l, "act_radon", {}, "NY"), /518-402-7556/);
   assert.equal(stateForZip("97838"), "OR");
   for (const l of ["en", "es"] as const) assert.match(translate(l, "act_well_test", {}, "OR"), /541-952-9254/);
   assert.equal(stateForZip("93640"), "CA");

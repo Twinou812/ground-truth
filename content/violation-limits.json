@@ -1,0 +1,258 @@
+{
+ "note": "Federal limits for the levels on violation lines, by the name EPA's violation has in the app. limit and unit are from the column FEDERAL_MCL of EPA's own file, pulled December 22, 2026 (1 mg/L = 1,000 ppb); nitrate with nitrite is 40 CFR 141.62. since: the day this limit took effect, where an older federal limit or none came before it: a level from before that day isn't compared with it. was: the limit before that day. Total trihalomethanes: 100 ppb until large systems on lakes and rivers changed to 80 in January 2002 and the others in January 2004 (40 CFR 141.64, read December 31, 2026); large: the first of those days. Read by pipeline/levels.py, which puts the levels in the data, and by src/lib/levels.ts, which prints them.",
+ "limits": {
+  "1,1,1-Trichloroethane": {
+   "limit": 200,
+   "unit": "ppb"
+  },
+  "1,1-Dichloroethylene": {
+   "limit": 7,
+   "unit": "ppb"
+  },
+  "1,2-Dichloroethane": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "1,2-Dichloropropane": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "1,2-dibromo-3-chloropropane": {
+   "limit": 0.2,
+   "unit": "ppb"
+  },
+  "2,4,5-tp": {
+   "limit": 50,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "2,4-d": {
+   "limit": 70,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Antimony, Total": {
+   "limit": 6,
+   "unit": "ppb"
+  },
+  "Arsenic": {
+   "limit": 10,
+   "unit": "ppb",
+   "was": 50,
+   "since": "2006-01-23",
+   "year": "2006"
+  },
+  "Asbestos": {
+   "limit": 7,
+   "unit": "MFL"
+  },
+  "Atrazine": {
+   "limit": 3,
+   "unit": "ppb"
+  },
+  "Barium": {
+   "limit": 2,
+   "unit": "mg/L",
+   "since": "1993-01-01"
+  },
+  "Benzene": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "Benzo(a)pyrene": {
+   "limit": 0.2,
+   "unit": "ppb"
+  },
+  "Beryllium, Total": {
+   "limit": 4,
+   "unit": "ppb"
+  },
+  "Bhc-gamma": {
+   "limit": 0.2,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Bromate": {
+   "limit": 10,
+   "unit": "ppb"
+  },
+  "Cadmium": {
+   "limit": 5,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Carbon tetrachloride": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "Chloramine": {
+   "limit": 4,
+   "unit": "mg/L"
+  },
+  "Chlorine (disinfectant)": {
+   "limit": 4,
+   "unit": "mg/L"
+  },
+  "Chlorine dioxide": {
+   "limit": 0.8,
+   "unit": "mg/L"
+  },
+  "Chlorite": {
+   "limit": 1,
+   "unit": "mg/L"
+  },
+  "Chlorobenzene": {
+   "limit": 100,
+   "unit": "ppb"
+  },
+  "Chromium": {
+   "limit": 100,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Cyanide": {
+   "limit": 200,
+   "unit": "ppb"
+  },
+  "Di(2-ethylhexyl) phthalate": {
+   "limit": 6,
+   "unit": "ppb"
+  },
+  "Dichloromethane": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "Endothall": {
+   "limit": 100,
+   "unit": "ppb"
+  },
+  "Endrin": {
+   "limit": 2,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Ethylbenzene": {
+   "limit": 0.7,
+   "unit": "mg/L"
+  },
+  "Ethylene dibromide": {
+   "limit": 0.05,
+   "unit": "ppb"
+  },
+  "Fluoride": {
+   "limit": 4,
+   "unit": "mg/L",
+   "since": "1987-10-02"
+  },
+  "Gross alpha radioactivity": {
+   "limit": 15,
+   "unit": "pCi/L"
+  },
+  "Haloacetic acids (disinfection byproduct)": {
+   "limit": 60,
+   "unit": "ppb"
+  },
+  "Heptachlor epoxide": {
+   "limit": 0.2,
+   "unit": "ppb"
+  },
+  "Mercury": {
+   "limit": 2,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Methoxychlor": {
+   "limit": 40,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Nitrate": {
+   "limit": 10,
+   "unit": "mg/L"
+  },
+  "Nitrate + nitrite": {
+   "limit": 10,
+   "unit": "mg/L"
+  },
+  "Nitrite": {
+   "limit": 1,
+   "unit": "mg/L"
+  },
+  "Pentachlorophenol": {
+   "limit": 1,
+   "unit": "ppb"
+  },
+  "Radium-226 and -228 (radioactive)": {
+   "limit": 5,
+   "unit": "pCi/L"
+  },
+  "Selenium": {
+   "limit": 50,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Simazine": {
+   "limit": 4,
+   "unit": "ppb"
+  },
+  "Styrene": {
+   "limit": 100,
+   "unit": "ppb"
+  },
+  "Tetrachloroethylene": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "Thallium, Total": {
+   "limit": 2,
+   "unit": "ppb"
+  },
+  "Toluene": {
+   "limit": 1,
+   "unit": "mg/L"
+  },
+  "Total Polychlorinated Biphenyls (PCB)": {
+   "limit": 0.5,
+   "unit": "ppb"
+  },
+  "Total trihalomethanes (disinfection byproduct)": {
+   "limit": 80,
+   "unit": "ppb",
+   "was": 100,
+   "since": "2004-01-01",
+   "year": "2002 or 2004",
+   "large": "2002-01-01",
+   "year_es": "2002 o 2004"
+  },
+  "Toxaphene": {
+   "limit": 3,
+   "unit": "ppb",
+   "since": "1992-07-30"
+  },
+  "Trichloroethylene": {
+   "limit": 5,
+   "unit": "ppb"
+  },
+  "Uranium": {
+   "limit": 30,
+   "unit": "ppb",
+   "since": "2003-12-08"
+  },
+  "Vinyl chloride": {
+   "limit": 2,
+   "unit": "ppb"
+  },
+  "Xylenes, Total": {
+   "limit": 10,
+   "unit": "mg/L"
+  },
+  "cis-1,2-Dichloroethylene": {
+   "limit": 70,
+   "unit": "ppb"
+  },
+  "p-Dichlorobenzene": {
+   "limit": 75,
+   "unit": "ppb"
+  }
+ }
+}

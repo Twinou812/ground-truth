@@ -1,0 +1,148 @@
+{
+ "id": "algae-toxins",
+ "name": "Toxinas de algas verdeazuladas",
+ "category": "water",
+ "what_it_is": "Las algas verdeazuladas son seres vivos muy pequeños llamados cianobacterias. Crecen en lagos, estanques y ríos lentos, y algunos tipos producen venenos (cianotoxinas). Cuando crecen mucho se llama floración. Puede verse como espuma, nata, pintura derramada o una capa sobre las rocas. A simple vista no se puede saber si una floración está produciendo veneno.",
+ "where_it_comes_from": "Las floraciones son más comunes en los meses cálidos, pero no solo entonces. El estado de Nueva York las tiene en lagos, estanques y ríos lentos por todo el estado, desde los Finger Lakes (una región de lagos) hasta parques de la ciudad de Nueva York, y en 2025 en el río Hudson. Las toxinas pueden llegar al agua de la llave cuando un sistema de agua toma agua de un lago con una floración. En 2016 una cantidad pequeña de toxina del lago Owasco llegó al agua ya tratada de dos plantas del condado de Cayuga. El pueblo de Owasco tuvo 0.16 ppb, cerca de la mitad del nivel que la EPA aconseja para niños pequeños. En 2018 el agua de la llave en Rushville, que viene del lago Canandaigua, tenía 0.66 ppb de microcistina. Eso pasa el nivel recomendado para niños menores de 6 años. El estado pidió a todos ahí que no la tomaran, y levantó el aviso unos días después. El lago Owasco da agua a unas 45,000 personas, según un grupo que puso una demanda para protegerlo. En julio de 2025 un tribunal ordenó al estado trabajar con los gobiernos locales en reglas para el lago. No encontramos consejos del estado sobre pozos de casa cerca de una floración. Si su pozo es poco profundo y está cerca de la orilla, pregunte al departamento de salud de su condado.",
+ "health": [
+  {
+   "statement": "Estas toxinas pueden matar a los perros, a veces en minutos, horas o días. Los perros se enferman al tomar el agua, al comer capas de algas o al lamerse el pelo después de nadar.",
+   "certainty": "strong",
+   "who_studied": "El departamento de medio ambiente del estado de Nueva York y los CDC advierten sobre esto. Una revisión de informes de todo el mundo encontró que los perros y los animales de granja son la mayoría de los envenenamientos de animales que se conocen. En un caso en Inglaterra, pruebas de laboratorio confirmaron la toxina en un perro que murió 45 minutos después del contacto en un lago.",
+   "sources": [
+    "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms",
+    "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+    "PMID:26995270",
+    "PMID:36422978"
+   ]
+  },
+  {
+   "statement": "Tragar o tocar agua con una floración probablemente enferma a algunas personas por poco tiempo, con dolor de estómago, vómito, diarrea, sarpullido, tos, dolor de garganta o dolor de cabeza.",
+   "certainty": "moderate",
+   "who_studied": "Los CDC mencionan estos síntomas. Un estudio de 1,331 personas en lagos y ríos de Australia y Florida encontró que quienes estuvieron cerca de la mayor cantidad de algas verdeazuladas tenían 1.7 veces la probabilidad de reportar síntomas, casi todos leves. De 2016 a 2018, 18 estados reportaron 389 casos de enfermedad en personas y 413 en animales por algas dañinas de todo tipo.",
+   "sources": [
+    "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+    "PMID:16606468",
+    "PMID:33332289"
+   ]
+  },
+  {
+   "statement": "Una dosis grande de una de estas toxinas, la microcistina, sí daña el hígado.",
+   "certainty": "strong",
+   "who_studied": "La EPA menciona el daño al hígado y a los riñones como riesgos de tomar agua por encima de sus niveles recomendados. El peor caso fue en Brasil en 1996. Una clínica de diálisis usó agua de un lago sin tratar. 101 pacientes tuvieron falla del hígado y 50 de ellos murieron. En la diálisis el agua entra en contacto directo con la sangre, lo que es mucho más peligroso que tomarla.",
+   "sources": [
+    "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+    "PMID:9516222"
+   ]
+  },
+  {
+   "statement": "Recibir cantidades pequeñas durante años puede dañar el hígado. Las pruebas en personas son escasas.",
+   "certainty": "low",
+   "who_studied": "Una revisión de 2026 encontró 34 estudios de personas, pero solo dos eran lo bastante buenos para combinarlos sobre el hígado. En ellos, los problemas del hígado eran más o menos el doble de comunes en personas con más microcistina. Los dos estudios midieron cosas distintas. Los resultados para los riñones y el metabolismo (cómo el cuerpo usa la comida) fueron todavía más débiles.",
+   "sources": [
+    "PMID:42784297"
+   ]
+  }
+ ],
+ "most_at_risk": "Los perros, porque tragan agua y se lamen el pelo. Entre las personas: los niños menores de 6 años, los bebés que toman fórmula, las personas embarazadas o que amamantan, las personas mayores y las personas con enfermedad del hígado o en diálisis. Las personas que sacan el agua de su casa directamente de un lago o río también tienen riesgo, porque nadie la analiza por ellas.",
+ "limits": [
+  {
+   "label": "Consejo de la EPA para el agua de la llave, microcistinas: niños pequeños",
+   "value": "0.3",
+   "unit": "ppb",
+   "note": "Es un nivel recomendado para 10 días, para niños menores de 6 años. Si se pasa este nivel, el aviso modelo del estado pide a todos los que usan esa agua que no la tomen. \"ppb\" quiere decir partes por mil millones.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "Consejo de la EPA para el agua de la llave, microcistinas: las demás personas",
+   "value": "1.6",
+   "unit": "ppb",
+   "note": "Es un nivel recomendado para 10 días.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: niños pequeños",
+   "value": "0.7",
+   "unit": "ppb",
+   "note": "La cilindrospermopsina es otra toxina que producen las algas verdeazuladas.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "Consejo de la EPA para el agua de la llave, cilindrospermopsina: las demás personas",
+   "value": "3",
+   "unit": "ppb",
+   "note": "Es un nivel recomendado para 10 días.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "Límite legal de la EPA (agua pública)",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA da niveles recomendados, no un límite legal. Por eso las infracciones en el reporte de esta aplicación no dicen nada sobre estas toxinas.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "De mayo a otoño, mire el mapa de floraciones del estado antes de ir a un lago, estanque o río. Solo muestra las reportadas, y en invierno no está. Si el agua tiene espuma, nata, color raro o parece pintura, que no entren personas ni perros. Si la tocó, enjuáguese con agua limpia. Reporte una floración: HABsInfo@dec.ny.gov.",
+   "cost": "gratis",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms/notifications"
+  },
+  {
+   "step": "¿Su perro entró al agua? Enjuáguelo de inmediato con agua limpia de la llave y no deje que se lama el pelo. Si vomita, babea, tropieza, se ve débil o tiene una convulsión, vaya al veterinario enseguida. Las señales pueden empezar en 30 minutos. La atención rápida puede salvarle la vida.",
+   "cost": "enjuagarlo es gratis; el veterinario varía",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  },
+  {
+   "step": "Nunca hierva el agua para quitar estas toxinas. El estado dice que hervirla, el cloro, la luz ultravioleta y los filtros de casa no las quitan.",
+   "cost": "gratis",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  },
+  {
+   "step": "¿Recibió un aviso de no tomar el agua por toxinas de algas? El aviso del estado cubre a todos los que usan esa agua, no solo a los niños. No la hierva. Use agua embotellada para tomar, cocinar, hacer hielo, preparar fórmula, cepillarse los dientes y llenar un CPAP o nebulizador. Bañarse está bien si no la tragan. ¿Está en diálisis? Llame ya a su clínica.",
+   "cost": "lo que cueste el agua embotellada",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/bluegreenalgae/docs/drinkingwaternotificationhabs.pdf"
+  },
+  {
+   "step": "¿Saca el agua de su casa de un lago, estanque o río? El estado dice que nunca tome, cocine ni haga hielo con agua de la superficie sin tratar. Durante una floración, use agua embotellada aunque la trate. A largo plazo, pregunte cómo conectarse a un sistema público de agua o perforar un pozo.",
+   "cost": "varía",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "El departamento de salud de su condado (fuera de la ciudad de Nueva York)",
+   "why": "Reporte que una persona o un animal se enfermó, o pregunte por una playa.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "Centro de control de envenenamientos (Poison control; 1-800-222-1222)",
+   "why": "Si alguien se siente mal después de tragar o tocar agua con una floración. Llame al 911 si le cuesta respirar o tiene una convulsión.",
+   "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+  },
+  {
+   "name": "ASPCA Animal Poison Control Center (centro de envenenamiento de animales; 1-888-426-4435)",
+   "why": "Ayuda para una mascota enferma si no puede comunicarse con un veterinario. Cobran una tarifa.",
+   "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+  },
+  {
+   "name": "Su sistema de agua (el número está en su factura de agua)",
+   "why": "Pregunte si usa un lago o río, si analiza estas toxinas y cuál fue el resultado más reciente.",
+   "url": "https://www.epa.gov/ccr"
+  },
+  {
+   "name": "Oficina de agua potable del Departamento de Salud del estado (New York State Health Department; 518-402-7650, o gratis dentro del estado 1-800-458-1158, extensión 27650)",
+   "why": "Oficina estatal para los sistemas públicos de agua. Preguntas de salud sobre floraciones, por correo: harmfulalgae@health.ny.gov.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "311 (solo en la ciudad de Nueva York; desde fuera de la ciudad, 212-639-9675)",
+   "why": "Si se siente mal después de tocar agua con una floración en un parque de la ciudad. Para reportar la floración, escriba al estado: HABsInfo@dec.ny.gov.",
+   "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  }
+ ],
+ "honest_limits": "Esta aplicación no muestra las floraciones en vivo, y pueden cambiar en un día. El mapa del estado muestra solo las floraciones que alguien reportó, así que un lago que no está en el mapa puede tener una. Un reporte sobre un lago trata de nadar, no del agua de la llave. La EPA y el estado tienen niveles de consejo para estas toxinas, no un límite legal, así que las infracciones en el reporte de esta aplicación no dicen nada sobre ellas. No encontramos una lista pública de pruebas de toxinas en el agua tratada del estado. Su sistema de agua puede decirle si hace la prueba.",
+ "not_advice": true,
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Versión en español de la tarjeta de Nueva York, escrita por una IA el 2026-12-26 y todavía no leída por una persona de habla nativa. Las fuentes y dudas están en el archivo en inglés. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

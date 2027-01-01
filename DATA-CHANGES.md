@@ -268,6 +268,18 @@ Changes made to the published data files after they were built by the pipeline.
 - Three military records that EPA's file has in the wrong town now stand where public papers show them: San Clemente Island, and Barstow's Nebo range and Yermo Annex.
 - 93592 (Trona) opens no town area: Trona's people live in 93562, and the Census place it would open has nobody in it (pipeline-us/places/box_skip.csv).
 
+## 2026-12-28 (JOB115): New York added
+- Built by pipeline-us/ and pipeline-ny/, not by hand. 2,253 community water systems (7 of them on tribal land), 260 of them told by county because nothing ties them to a ZIP code (259 by the county EPA's record gives, 1 with no county, named on every New York report).
+- The county and the point of a ZIP code follow its people (pipeline-us/by_people.py).
+- Brentwood and Wyandanch: the Census Bureau left both towns out of its newest survey because of a fault in how it collected 2020's answers there (its errata note 148). For their 14 Census tracts we use the 2020 Census's count, 76,492 people. 11717 and 11798 have no numbers on the age of homes.
+- FEMA's ratings come from where people live (pipeline-us/risk_by_people.py --count): 1,097 ratings in 582 ZIP areas differ from the ones by land. 1 tiny, full ZIP area (12977) goes by the people of its tracts. 97 with hardly anyone in them stay by land.
+- 1,481 systems show no phone number of their own; the report names the state's water supply office (1,476 of them; the other 5 are on tribal land and the report points to EPA).
+- 4,930 older health violations at 1,061 systems, 9 of them still open at 7 systems (pipeline/older.py).
+- 830 violations of limits that aren't EPA's national ones, PFOA and PFOS among them, and 496 older ones come from EPA's Envirofacts, read 2026-12-28 (pipeline/rule500.py).
+- New York has its own limits for chloride, iron, manganese, sulfate, zinc, odor and color, and EPA marks them health-based. pipeline-ny/ny.py names says in the name what each is for: 717 violations at 143 systems (347 since 2021-12-28, 370 older).
+- 10044 (Roosevelt Island) has New York City's water system, which EPA's map leaves out there.
+- The state's cleanup sites by class, old wells of unknown condition, children's lead tests by ZIP code (not New York City; only 30 or more tested and 10 or more at 5 or higher) and the city's own heat ranking, from tables of 2026-12-27.
+
 ## 2026-12-28 (JOB92p): the water system of the Marine Corps base at Twentynine Palms
 - EPA's service map draws CA3610703 (USMC - 29 Palms, 16,067 people) only as a small area about 5 and a half miles northwest of the base's main side, so ZIP code 92278, the base's own, had no water system. That outline isn't used now (pipeline-us/places/map_wrong-CA.csv), and the system is tied to 92278 by its address in EPA's record, and to 92277, which holds much of the base's land (places/CA.csv). No other system changed.
 - 95104 isn't a ZIP code of Cupertino's. It no longer opens 95014 (places/box_skip.csv).
@@ -741,3 +753,33 @@ Changes made to the published data files after they were built by the pipeline.
 - EPA's drinking water file is still the one of October 14, 2026. The lead and violation boxes were compared with EPA's live database.
 - Maine: the state's list of water alerts was read again on December 31, 2026, the day it was last changed. The same 21 orders are on it. The boil order at Marshwood Estates in Eliot is now dated December 31, not December 29.
 - The lists of orders in Washington, New Hampshire, Massachusetts, Missouri and Rhode Island were read again the same day. Nothing in this report changed.
+
+## 2026-12-31: the level on each violation line, every state
+- Asked for ZIP code 19801, where the report said "over the limit" for radium and not by how much. EPA's file has the level, and pipeline/levels.py now copies it, with the limit and the unit, for recent and older violations.
+- A level is left out, and the line says so, where EPA's file has no number, no unit, a unit that can't be right, or a number that is too high or not over the limit. Nothing is guessed.
+- The limits are in content/violation-limits.json, from EPA's file. Arsenic (50 ppb until 2006) and trihalomethanes (100 ppb until 2002 or 2004) had a higher limit before, and older lines say which one counted.
+- California's nitrate from before 2016 stays out: it was counted another way, with a limit of 45, and would read four times too high.
+- For limits a state sets itself, the levels come from EPA's Envirofacts, read December 31, 2026.
+- The hand-written notes with radium levels in Delaware and at Battleground, Vermont, came out, because the lines say it.
+
+## 2026-12-31: New York, with EPA's records and a notice
+- EPA's file is missing many of New York's violations. For 2024 the state's report counts 296 times over a limit at 115 systems that serve homes; EPA's file of October 13, 2026 has 18 at 7. Some of the 296 may be for limits only New York has, so the size of the gap in federal limits isn't settled. Every New York report says so at the top, with links to the state's own lists (records_gap in content/states/NY/state.json). The state was asked for its records on December 31, 2026.
+- Until then no New York system reads as clean, in the reports of Connecticut, New Jersey and Pennsylvania either (Forest Park, Veolia Water New York and Blue Ridge Park). The lines say that we can't tell yet. Systems on tribal land keep the usual lines: EPA oversees them.
+- 12 lead boxes: every system tied to a ZIP code whose newest lead test in EPA's database is over 15 ppb and ended in 2023 or later (Troy, 110 ppb, January to June 2026). Victor (5,800) and Preble Mobile Home Park (297) are so far from their last results that the box says it may be a mistake. All were compared with EPA's live database on December 31, 2026. Older results over 15, like Ilion's and Herkimer's of 2020, have the usual lead advice and no box.
+- 12 PFAS boxes from EPA's file of violations: over the state's limit since July 2025, at 12 ppt or more, and not marked resolved. 2 more from EPA's own tests, for PFNA averaging 12 or more at one place (Locust Valley, Fallsburg). 12 is our line, as in the other states.
+- Suffolk County Water Authority and Veolia Water New York have a dated line and no box: they have many wells, and only a few were over.
+- Not in a box, because nothing ties them to a ZIP code: Pabst Water District and Yeshiva Kehileth Yakov (PFAS), and N.Y.U. Housing (lead, 15.1 ppb). Reports for their county name them with what's on record.
+- The Hudson River fish advice was compared with the state's page as a person saved it on December 31, 2026. Nothing had changed. One line was missing and is in now: no carp or channel catfish between Corinth and South Glens Falls. No script opens health.ny.gov.
+- Terms checked December 31, 2026. The state's four data tables are under OPEN-NY's terms (last modified March 8, 2013), which ask for no approval and no credit. New York City's open data has no restrictions on use. The State Health Department's data policy lets people reproduce what it publishes, if they name the Department and the dates and say that it gives no warranty, so every New York report now has a note that does. The policy was read in full as a person saved it on December 31, 2026: the note has its required sentence word for word. It also says that copies may not be changed. Nothing is copied here: the facts are in our own words. The children's lead table is on health.data.ny.gov, which links to the same OPEN-NY terms. The state's environment department (DEC) asks for written permission to use its website's text for anything but education. Nothing of its text is copied: facts are in our own words, with a link.
+
+## 2026-12-31 (which step, on every violation with no level)
+
+### public/data/*/water-systems.json and neighbors.json
+- Every violation that isn't of a measured limit now has `s`: which step of the rule it
+  was, by the violation code in EPA's file (pulled 2026-12-22). pipeline/levels.py puts it
+  there. Asked for the lead and copper violation at Monroe County, New York (14564, code
+  58), which had no number and stood above a lead test of 5 ppb.
+- What codes 57 to 65 cover is from EPA's "Final State Reporting Requirements for LCRMR",
+  Appendix B, October 2001, Table 7. The others follow the names in EPA's own code list.
+- The late pipe list and the operator license have none: their names say it.
+- Vermont's and Iowa's own reports: `s` on the 22 violations that aren't of a limit.

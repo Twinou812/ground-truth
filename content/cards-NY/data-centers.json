@@ -1,0 +1,96 @@
+{
+ "where_it_comes_from": "Builders come for power, land and old industrial sites. The biggest one we know of in New York is Lake Mariner, at an old coal plant on Lake Ontario in Niagara County. It is running and growing. Trade press says much of its computer power now serves Anthropic, the company that makes Claude, the AI that helped write this card. Others are planned: one in the town of Alabama, Genesee County, next to the Tonawanda Seneca Nation's land, where the Nation and the Sierra Club sued in July 2026; and one at an old coal plant in Lansing on Cayuga Lake. Brookhaven on Long Island and East Fishkill in Dutchess County have paused new ones. New York has paused state permits for the largest new data centers. The governor signed a law on December 23, 2026, and lawmakers plan to change parts of it in January 2027. The pause also holds up state environmental permits to make a very large one bigger. It doesn't close or shrink the ones already running.",
+ "health": [
+  {
+   "statement": "Most data centers keep large backup generators, often diesel. Breathing diesel exhaust over years does cause lung cancer in heavily exposed workers. We don't know whether backup generators at data centers affect the health of people living nearby, because no studies have looked.",
+   "certainty": "unknown",
+   "who_studied": "The International Agency for Research on Cancer (WHO) rated diesel exhaust a known human carcinogen in 2012, based mainly on studies of highly exposed workers such as miners. We found no public count of backup generators at New York data centers, and no health study of people who live near one.",
+   "sources": [
+    "https://www.iarc.who.int/wp-content/uploads/2018/07/pr213_E.pdf"
+   ]
+  },
+  {
+   "statement": "Loud noise around homes over many years likely raises heart disease risk a little. We don't know how loud data centers are at nearby homes, because few have been measured.",
+   "certainty": "unknown",
+   "who_studied": "For traffic noise: a review for the WHO pooled 7 long-term studies and found about 8% higher heart disease risk for each 10-decibel rise, rated high-quality evidence. For data centers: we found no public noise record for the big site at Lake Mariner and no health studies of data center noise. The bill lawmakers passed in 2026 tells the state to study the noise out to half a mile.",
+   "sources": [
+    "PMID:29470452",
+    "https://legislation.nysenate.gov/pdf/bills/2025/S10642"
+   ]
+  },
+  {
+   "statement": "We don't know how much water New York's data centers use.",
+   "certainty": "unknown",
+   "who_studied": "We looked for a public number for Lake Mariner, the biggest one we know of, and couldn't find one. A research group, Epoch AI, says its cooling uses dry coolers, which cool mostly with air. That is not a water reading.",
+   "sources": [
+    "https://epoch.ai/data/ai-data-centers/directory/anthropic-lake-mariner"
+   ]
+  },
+  {
+   "statement": "Whether data centers raise or lower household electric bills is disputed. Spreading fixed grid costs over more sales can lower prices; costly new power lines and plants can raise them. It depends on local rules for who pays.",
+   "certainty": "contested",
+   "who_studied": "A June 2026 Columbia University review of U.S. studies found mixed evidence and said load growth was not the main driver of recent price rises. In New York, the state's Public Service Commission is still working on rules meant to make data centers pay their fair share. We found no final rule.",
+   "sources": [
+    "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
+    "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+   ]
+  },
+  {
+   "statement": "Claims about jobs and tax money are disputed and depend on the site. We found no independent count for New York.",
+   "certainty": "contested",
+   "who_studied": "News reports from December 24, 2026 say the new state law takes some tax breaks and cheap state power away from large data centers, and makes the biggest pay money to the community. The reports don't agree on the details. Lawmakers plan to change parts of the law in January 2027.",
+   "sources": [
+    "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/",
+    "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+   ]
+  }
+ ],
+ "limits": [],
+ "what_you_can_do": [
+  {
+   "step": "Is one planned near you, anywhere in the state? Go to your town, village or city board. The pause holds back state permits for the largest new ones, not local permits, so the board can still say yes or no. Ask when the hearing is, how you can speak, and what the plan says about noise, water and power lines.",
+   "cost": "free",
+   "source": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops"
+  },
+  {
+   "step": "Ask your town, county or public water system in writing for a data center's water use and tax deals. Under the Freedom of Information Law, anyone can ask, with no reason. They have 5 business days to answer or give a date, usually within 20 more business days. If they say no, appeal within 30 days. Private companies don't have to answer.",
+   "cost": "free to ask; copies may cost",
+   "source": "https://opengovernment.ny.gov/frequently-asked-questions-0"
+  },
+  {
+   "step": "Bothered by noise, smoke or smells from one? Keep a log with the date, time and what you noticed. For smoke, smells or dirty water, call the state at 1-844-332-3267, day or night. For noise, call your town's code office. In New York City, call 311 for both.",
+   "cost": "free",
+   "source": "https://dec.ny.gov/environmental-protection/report-a-problem"
+  },
+  {
+   "step": "Tell the state what you think. It is studying what big data centers do to power, air and water before new rules. Go to dps.ny.gov, open Commission Documents, and type case number 26-E-0045. The first comment period ended October 20, 2026. For the next one, call 1-800-342-3377. Free language help is on that number too.",
+   "cost": "free",
+   "source": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+  },
+  {
+   "step": "Worried about your power bill? Anywhere in the state, call 1-800-342-3377 to complain about a power company, or 1-800-342-3355 if you got a shutoff notice. If a village or a co-op sells you power, go to its board meeting and ask what data centers pay.",
+   "cost": "free",
+   "source": "https://dps.ny.gov/system/files/documents/2026/03/your-rights-and-protections-hefpa-brochure-12-25-rv-cropped.pdf"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your town, village or city board, and your county",
+   "why": "Land, noise and local tax deals are decided here.",
+   "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops"
+  },
+  {
+   "name": "New York State Department of Environmental Conservation, DEC (1-844-332-3267)",
+   "why": "Smoke, smells and spills into water, 24 hours a day. It also gives air and water permits.",
+   "url": "https://dec.ny.gov/environmental-protection/report-a-problem"
+  },
+  {
+   "name": "New York State Department of Public Service (1-800-342-3377)",
+   "why": "Power bills, and the state's study of data centers. Free language help.",
+   "url": "https://content.govdelivery.com/attachments/NYSDPSPO/2026/09/17/file_attachments/3784596/pr26085-PSC%20Adopts%20Draft%20Scope%20for%20Environmental%20Review%20Of%20Data%20Centers%20and%20Large%20Electric%20Loads%20.pdf"
+  }
+ ],
+ "honest_limits": "Much about data centers in New York is not public. We found no yearly water number, noise record or generator count for the biggest site. The new state law is days old, and three news reports gave three different versions of its size limit and end date, so we print none. Company promises, claims in court and pages written by one side are not measurements. So this card often has to say 'unknown.' That is not a sign of harm or of safety. Claude, the AI that helped write this page, is made by Anthropic. Anthropic said in November 2025 that it is building data centers in New York. Trade press reported on December 17, 2026 that three buildings at Lake Mariner in Barker, Niagara County, two of them already running, serve Anthropic through another company's leases. A research group, Epoch AI, says Anthropic is the likely user. Anthropic has not named the site on the pages we read. We have an interest here, so check us. Ground Truth takes no side for or against data centers.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York overlay written 2026-12-26; pages read that day through a tool that summarizes, often from stored copies. THIS CARD AGES FAST: recheck after the January 2027 vote. Certainty labels of the five base statements unchanged; statements 3 and 5 reworded because they held Texas numbers. limits is an EMPTY list on purpose: the base card's two limits are Texas laws, and no New York size limit is printed. The app must let an empty list replace the base one. DISCLOSURE FOR THE OWNER: Claude, made by Anthropic, wrote this card; the disclosure in honest_limits is the notes' wording, unchanged. Sources for it: https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure (November 12, 2025, 'building data centers with Fluidstack in Texas and New York'); https://datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus (December 17, 2026); Epoch AI, October 31, 2026 ('likely used by Anthropic'). A separate Anthropic lease with the same owner is in Kentucky. 1) PAUSE: Executive Order 62, July 14, 2026: state environment permits only; 'not affected' for town and city permits is a paraphrase. 2) LAW: S10642; WAMC, the Washington Times and Newsweek (December 24, 2026) give 36 or 20 megawatts and different end dates; the bill as passed says 20 and one year; the Senate page didn't show the signing yet. HUMAN CHECK: read the signed text and memo. The half-mile noise study is in the bill as passed. 3) PLACES: Alabama (STAMP): Sierra Club page, one side of the lawsuit, https://www.sierraclub.org/atlantic/niagara/blog/2026/07/sierra-club-and-tonawanda-seneca-nation-file-lawsuit . Lansing, Brookhaven, East Fishkill: https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860 . 'The biggest we know of' is our reading, not a ranking. 'Builders come for power, land' is general. 4) DRY COOLERS: Epoch AI; 'cool mostly with air' is our gloss. 5) RATES: state release of September 17, 2026, case 26-E-0045; 'fair share' is the state's goal, no final rule seen. 6) RECORDS LAW: state committee's questions page; fees per page not read. 7) NOISE: town code offices: general practice, no page read. Phone 1-800-342-3377: brochure and release; the brochure doesn't say if it takes comments on the study: HUMAN CHECK. IARC, noise and Columbia citations come from the base card, not re-read. Some of the base card's most_at_risk text stays and fits New York. SECOND READ: December 27, 2026, by another AI, CHECK-NY-LAND.md; its fixes are in. Where these notes and that file differ, go by that file. What it could not open is listed at its end. Some state pages were first read at a back-end address that a safety check later refused: a person should open each at www.health.ny.gov."
+}

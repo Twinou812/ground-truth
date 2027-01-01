@@ -21,6 +21,8 @@ REPORTS = {
 NAMES = {("02", "2456"): "Haloacetic acids (disinfection byproduct)", ("02", "2950"): "Total trihalomethanes (disinfection byproduct)",
          ("1A", "3014"): "E. coli bacteria (total coliform rule)", ("2C", "8000"): "Coliform bacteria (total coliform rule)",
          ("45", "0700"): "Groundwater rule (treatment/source problems)", ("59", "5000"): "Lead and copper (rule requirements)"}
+# Which step it was, as pipeline/levels.py says it for EPA's codes: 1A, 2C, 45 and 59
+STEP = {"E. coli bacteria (total coliform rule)": "germ", "Coliform bacteria (total coliform rule)": "fix", "Groundwater rule (treatment/source problems)": "defect", "Lead and copper (rule requirements)": "readings"}
 PFAS = "PFAS (the state's own limit)"
 day = lambda s: "%s-%02d-%02d" % (s.split("/")[2], int(s.split("/")[0]), int(s.split("/")[1]))
 
@@ -62,7 +64,7 @@ def missing():
         else: continue
         out[(r["id"], name, r["begin"], r["end"])] = r["year"]     # the reports print one row twice (Rutland City, January 2024)
     by = collections.defaultdict(list)
-    for (i, name, b, e), y in sorted(out.items(), key=lambda x: (x[0][0], x[0][2], x[0][1])): by[i].append({"contaminant": name, "begin": b, "end": e, "year": y})
+    for (i, name, b, e), y in sorted(out.items(), key=lambda x: (x[0][0], x[0][2], x[0][1])): by[i].append({"contaminant": name, "begin": b, "end": e, "year": y, **({"s": [STEP[n]]} if n in STEP else {})})
     return by
 
 if __name__ == "__main__":
@@ -79,7 +81,7 @@ if __name__ == "__main__":
             if r["pwsid"] in by:
                 l = by[r["pwsid"]]
                 r["state_reports"] = {"through": "2025-12-31", "reports": [{"year": y, "url": REPORTS[y][0], **({"dated": REPORTS[y][1]} if REPORTS[y][1] else {})} for y in sorted({v["year"] for v in l})],
-                                      "violations": [{k: v[k] for k in ("contaminant", "begin", "end")} for v in l]}
+                                      "violations": [{k: v[k] for k in ("contaminant", "begin", "end", "s") if k in v} for v in l]}
         j["meta"]["state_reports"] = {"name": "Vermont DEC, Annual Report on Public Water System Violations, 2021 to 2025", "read": "2026-12-30", "systems": len(by), "violations": sum(map(len, by.values()))}
         p.write_text(json.dumps(j, ensure_ascii=False, indent=1 if raw.startswith("{\n") else None, separators=None if raw.startswith("{\n") else ((",", ":") if '":"' in raw[:400] or '":{' in raw[:60] else None)))
         print("written", p)

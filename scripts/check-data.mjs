@@ -6,6 +6,7 @@ const { offered, names, zip3, except } = JSON.parse(readFileSync("src/lib/states
 const problems = [];
 /** Violations that EPA's two public files say something different about, for each state (written by pipeline/rule500.py). The report has to state each one. */
 const differences = JSON.parse(readFileSync("pipeline/status-differences.json", "utf8"));
+const limits = JSON.parse(readFileSync("content/violation-limits.json", "utf8")).limits;
 /** What every state's report is made of. */
 const CORE = ["zcta.json", "zcta-shapes.json", "counties.json", "towns.json", "water-systems.json", "zcta-water.json", "water-boundaries.json", "wells-grid.json", "facilities.json", "zcta-hazards.json", "water-limits.json", "pfas.json", "flood-claims.json"];
 const notes = [];
@@ -161,6 +162,24 @@ for (const [f, rows] of [["water-systems.json", "rows"], ["neighbors.json", "sys
     if (quiet.length) problems.push(`${st}/${f}: ${quiet.length} over a federal limit in the newest records, and nothing says what to drink (${quiet.slice(0, 5).join(", ")}): run pipeline/limits.py again`);
     const odd = (j[rows] ?? []).filter((r) => r.over?.some((o) => !FOUR[o.what] || !/^\d{4}-\d\d-\d\d$/.test(o.begin) || (o.end !== null && !/^\d{4}-\d\d-\d\d$/.test(o.end)) || (o.v !== undefined && !(o.v > { nitrate: 10, arsenic: 10, uranium: 30, radium: 5, alpha: 15 }[o.what]))));
     if (odd.length) problems.push(`${st}/${f}: ${odd.length} systems with an odd entry in "over" (${odd.slice(0, 3).map((r) => r.pwsid).join(", ")})`);
+  }
+  // The level behind each violation of a measured limit, or why there is none. The words are in src/lib/levels.ts.
+  if (!j.meta?.levels) problems.push(`${st}/${f}: the violations don't say their levels: run pipeline/levels.py release/public/data ${st} --write, after older.py and rule500.py`);
+  else {
+    const all = (j[rows] ?? []).flatMap((r) => [...(r.violations_5y ?? []), ...(r.older?.open ?? []), ...(r.older?.past ?? [])].map((v) => [r.pwsid, v]));
+    const wrong = all.filter(([, v]) => {
+      const [lo, hi] = [v.lv].flat().length === 2 ? v.lv : [v.lv, v.lv];
+      const L = limits[v.contaminant];
+      return (v.lv !== undefined && v.no !== undefined) || (v.no !== undefined && !"nuwhlcm".includes(v.no)) || (v.lv === undefined && v.miss !== undefined) || (v.lv !== undefined && !(lo > 0 && hi >= lo)) ||
+        // A number that isn't over its limit, in the limit's own unit, must not be on a line that says "over the limit".
+        (v.lv !== undefined && (v.lu === undefined ? !L || !(lo > (v.era === "old" ? L.was : L.limit)) : v.lm !== undefined ? v.lm !== null && !(lo > v.lm) : !(v.contaminant === "Uranium" && v.lu === "pCi/L" && lo >= 20)));
+    });
+    if (wrong.length) problems.push(`${st}/${f}: ${wrong.length} violations with an odd level (${wrong.slice(0, 3).map(([id, v]) => `${id} ${v.contaminant} ${JSON.stringify(v.lv ?? v.no)}`).join(", ")})`);
+    const silent = all.filter(([, v]) => limits[v.contaminant] && v.limit !== false && v.lv === undefined && v.no === undefined && !(v.limit === undefined && /treatment/i.test(v.rule ?? "")));
+    // Every other violation says which step of the rule it was, except the two whose names say it all.
+    const mute = all.filter(([, v]) => v.lv === undefined && v.no === undefined && !v.s?.length && !/^(pipe list|operator license)/i.test(v.contaminant));
+    if (mute.length) problems.push(`${st}/${f}: ${mute.length} violations give no level and no step (${mute.slice(0, 3).map(([id, v]) => `${id} ${v.contaminant} ${v.begin ?? v.from}`).join(", ")})`);
+    if (silent.length) problems.push(`${st}/${f}: ${silent.length} violations of a measured limit give no level and no reason (${silent.slice(0, 3).map(([id, v]) => `${id} ${v.contaminant} ${v.begin ?? v.from}`).join(", ")})`);
   }
   if (!j.meta?.older) problems.push(`${st}/${f}: no older violations: run pipeline/older.py release/public/data ${st}`);
   const odd = (j[rows] ?? []).filter((r) => [...(r.older?.open ?? []), ...(r.older?.past ?? [])].some((v) => typeof v.contaminant !== "string" || !(v.n > 0) || (v.from && !/^(19[789]|20)\d+-\d\d-\d\d$/.test(v.from))));

@@ -42,7 +42,7 @@ def app(data):
     j = json.loads(p.read_text(encoding="utf-8"))
     by = {}
     for i, name, b, e, ns in ROWS:
-        by.setdefault(i, []).extend({"contaminant": name, "begin": b, "end": e} for _ in ns)
+        by.setdefault(i, []).extend({"contaminant": name, "begin": b, "end": e, **({"s": ["check"]} if name == TCR else {})} for _ in ns)
     assert set(by) <= {r["pwsid"] for r in j["rows"]}
     for r in j["rows"]:
         r.pop("state_reports", None)

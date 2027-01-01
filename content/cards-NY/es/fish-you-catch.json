@@ -1,0 +1,117 @@
+{
+ "id": "fish-you-catch",
+ "name": "El pescado que usted pesca (PCB, mercurio y PFAS)",
+ "category": "water",
+ "what_it_is": "Algunos peces de las aguas de Nueva York tienen químicos que no se ven, no huelen y no tienen sabor. Los principales son los PCB (químicos viejos de fábricas que se juntan en la grasa), el mercurio (un metal que se junta en la carne) y los PFAS ('químicos eternos').",
+ "where_it_comes_from": "Los PCB vinieron de fábricas viejas y todavía están en el lodo de ríos y lagos. En el Hudson, la EPA dice que todavía no puede saber si su limpieza funcionó. El mercurio cae del aire con la lluvia y el polvo, y luego seres vivos muy pequeños en el agua lo cambian al tipo que se junta en los peces. El lago Onondaga tiene los dos, y dioxinas, por la industria vieja. El 1 de abril de 2026, el estado cambió sus consejos. Por primera vez en 50 años, dice que toda la familia puede comer algo de pescado de la parte baja del Hudson. También cambió los consejos por el PFOS, un químico PFAS, en el lago Ontario, el lago Erie, la parte alta del río Niagara, parte del río Mohawk, Cumberland Bay en el lago Champlain, el lago George, el lago Seneca y Catharine Creek.",
+ "health": [
+  {
+   "statement": "Los PCB en el cuerpo de la madre antes del parto probablemente dañan el pensamiento y la atención del niño más adelante.",
+   "certainty": "moderate",
+   "who_studied": "Una revisión de 2024 de 87 estudios encontró esta relación en niños de edad escolar, pero los estudios eran muy distintos entre sí. Uno de los estudios sobre esto siguió a 156 niños de Oswego, Nueva York. Los que tuvieron más PCB antes de nacer sacaron puntajes más bajos en pruebas de IQ (coeficiente intelectual) a los 9 años.",
+   "sources": [
+    "PMID:38615789",
+    "PMID:18941588"
+   ]
+  },
+  {
+   "statement": "Los niveles altos de mercurio antes del parto probablemente dañan el cerebro del bebé que crece, y su capacidad de pensar y aprender. En niveles muy altos, el mercurio puede dañar a personas de cualquier edad.",
+   "certainty": "moderate",
+   "who_studied": "El resumen de la EPA sobre los estudios. Dice que la mayoría de las personas recibe este tipo de mercurio al comer pescado y mariscos.",
+   "sources": [
+    "https://www.epa.gov/mercury/basic-information-about-mercury"
+   ]
+  },
+  {
+   "statement": "Las personas que comen más pescado que ellas mismas pescan en la zona de los Grandes Lagos probablemente tienen más PCB, mercurio y plomo en la sangre.",
+   "certainty": "moderate",
+   "who_studied": "El departamento de salud del estado hizo pruebas a 409 adultos con licencia de pesca y a 206 refugiados birmanos en el oeste de Nueva York de 2010 a 2015. La relación se vio en el grupo con licencia. El estudio midió la sangre, no las enfermedades.",
+   "sources": [
+    "PMID:35016143"
+   ]
+  },
+  {
+   "statement": "El PFOS, uno de los químicos PFAS, puede dañar al bebé que crece y al corazón. No sabemos cuánto de ese riesgo viene del pescado de Nueva York, porque el pescado también tiene grasas que le hacen bien.",
+   "certainty": "low",
+   "who_studied": "El departamento de salud del estado, que usó la revisión de la EPA de 2024 para sus nuevos consejos sobre el pescado. Dice que el mercurio y los PCB siguen siendo la causa de la mayoría de sus advertencias.",
+   "sources": [
+    "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/pfas_faq.htm"
+   ]
+  }
+ ],
+ "most_at_risk": "Los bebés antes de nacer, los niños menores de 15 años y las personas menores de 50 que podrían quedar embarazadas. También las personas que pescan para dar de comer a su familia, porque comen el mismo pescado más seguido.",
+ "limits": [
+  {
+   "label": "Una comida de pescado, como la cuenta el estado",
+   "value": "8",
+   "unit": "ounces",
+   "note": "Media libra para un adulto. A un niño pequeño dele menos.",
+   "source": "https://www.health.ny.gov/press/releases/2026/2026-04-01_advice_for_eating_fish.htm"
+  },
+  {
+   "label": "Lo máximo que aconseja el estado de lo que usted pesca, donde el agua no tiene su propio consejo",
+   "value": "4",
+   "unit": "meals a month",
+   "note": "Para los mejores tipos de pescado. Para otros es 1 comida o nada. Es un consejo, no una ley.",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/statewide.htm"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Busque su lago o río antes de comer lo que pescó, en cualquier parte del estado. Vaya a health.ny.gov/fish, o llame al 518-402-7530. Los consejos están en muchos idiomas, también en español. ¿Va a comer un niño menor de 15 años, o una persona menor de 50 que podría quedar embarazada? Siga la columna más estricta, 'Sensitive Population' (población sensible).",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/index.htm"
+  },
+  {
+   "step": "Río Hudson arriba de Catskill. De Corinth a South Glens Falls: nadie debe comer carpa ni 'channel catfish' (bagre). De South Glens Falls a la represa de Troy: nadie debe comer nada de pescado, y desde Hudson Falls hay que devolver cada pez. De la represa de Troy al puente de Catskill: los niños menores de 15 años, y las personas menores de 50 que podrían quedar embarazadas, nada. Los demás, 1 comida al mes de 'yellow perch', 'rock bass', 'blueback herring' o 'alewife', y ningún otro pescado.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/hudson_river_and_tributaries.htm"
+  },
+  {
+   "step": "Río Hudson desde Catskill hasta la punta de Manhattan. Los consejos cambiaron el 1 de abril de 2026; los letreros viejos pueden estar mal. Niños menores de 15 años, y personas menores de 50 que podrían quedar embarazadas: 1 comida al mes de 'striped bass' (lobina rayada), 'yellow perch', 'white perch' o 'brown bullhead', y nada más. Los demás: hasta 4 al mes de 'striped bass', 'yellow perch' o 'brown bullhead'; 1 de 'white perch', 'largemouth bass' o 'bluefish'. Nadie: carpa, bagre 'channel catfish' o 'white catfish', 'walleye', 'smallmouth bass' ni 'gizzard shad'.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/hudson_river_and_tributaries.htm"
+  },
+  {
+   "step": "East River, Harlem River y Upper Bay, en la ciudad de Nueva York, y los arroyos que llegan a ellos, como Newtown Creek y el canal Gowanus. Niños menores de 15 años, y personas menores de 50 que podrían quedar embarazadas: nada de pescado ni cangrejos. Los demás: 1 comida al mes de 'striped bass' (lobina rayada), 'bluefish', 'white perch' o carpa; nunca anguila, bagre (catfish) ni 'gizzard shad'. ¿Los 'Kills' de Staten Island? Llame primero al 518-402-7530. Lagos de los parques: devuelva los peces.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/new_york_city.htm"
+  },
+  {
+   "step": "Lago Onondaga, cerca de Syracuse. Niños menores de 15 años, y personas menores de 50 que podrían quedar embarazadas: nada de pescado. Nadie: 'walleye', 'largemouth bass', 'smallmouth bass' grande, carpa, 'channel catfish' ni 'white perch'. Sobre otros peces, los papeles del estado no coinciden: algunos permiten a los adultos unas pocas comidas, y uno de 2025 dice que ninguna. Ninguna es lo más prudente. O llame al 518-402-7530.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/publications/2768.pdf"
+  },
+  {
+   "step": "Límpielo bien. Quite la piel y toda la grasa. Cocínelo en la parrilla o en el horno sobre una rejilla para que la grasa escurra, y no use ese jugo. Eso baja los PCB más o menos a la mitad. No hace nada contra el mercurio, que está en la carne. Con los cangrejos, tire la parte verde y el agua donde se cocinaron.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/tips.htm"
+  },
+  {
+   "step": "El pescado es buena comida, así que elija los tipos más sanos. En aguas que no tienen su propio consejo, fuera de las zonas de Adirondack y Catskill y de la ciudad de Nueva York, todos pueden comer hasta 4 comidas al mes de 'brook trout' (trucha de arroyo), 'rainbow trout' (trucha arcoíris), 'bluegill' o 'sunfish'. Elija peces más pequeños. Una comida son 8 onzas.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/regional/statewide.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "New York State Health Department: departamento de salud del estado, consejos sobre pescado (518-402-7530)",
+   "why": "Qué pescado se puede comer, dónde y con qué frecuencia. Todo el estado. Correo electrónico: HRFA@health.ny.gov.",
+   "url": "https://www.health.ny.gov/environmental/outdoors/fish/health_advisories/index.htm"
+  },
+  {
+   "name": "EPA Región 2 (877-251-4575)",
+   "why": "Preguntas sobre la limpieza del río Hudson, el lago Onondaga o Newtown Creek.",
+   "url": "https://www.epa.gov/aboutepa/epa-region-2"
+  },
+  {
+   "name": "Su médico o clínica",
+   "why": "Está embarazada, da pecho o planea tener un bebé y ha comido mucho pescado de estas aguas.",
+   "url": "https://www.health.ny.gov/press/releases/2026/2026-04-01_advice_for_eating_fish.htm"
+  }
+ ],
+ "honest_limits": "El consejo es un promedio para un tipo de pez en una parte del agua. No le puede decir qué tiene el pez que usted trae en la mano. En la mayoría de los lagos y arroyos pequeños nunca se han analizado los peces, así que no ver una advertencia no quiere decir que los hayan revisado. No encontramos una página del estado que diga cuánto bajan los PFAS al limpiar o cocinar el pescado, así que no cuente con eso. Esta tarjeta es sobre el pescado que usted pesca, no el de la tienda. Nadar es otra pregunta distinta de comer, y aquí no vimos lo de nadar.",
+ "not_advice": true,
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Spanish version of the New York English card (cards-NY/fish-you-catch.json); see its reviewer_notes for sources, conflicts and open questions. AI translation, not yet read by a native speaker."
+}

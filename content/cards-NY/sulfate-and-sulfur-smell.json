@@ -1,0 +1,111 @@
+{
+ "where_it_comes_from": "All of these are common in groundwater because they come from natural rock. The rotten egg smell is usually made by harmless bacteria that live in low-oxygen wells and pipes, or by a metal rod inside the water heater if only the hot water smells. Two other natural metals, iron and manganese, can turn water rusty or dark and leave stains. They are very common here. In 2016 federal scientists tested 56 wells around the Mohawk River and in western New York. In 28 of them iron was over the level that stains, and in 27 manganese was over its staining level. New York sets legal limits for iron and manganese in public water, where EPA only gives advice, so you may see one of them on your water system's record. Since July 2021, EPA's list has 148 iron and 113 manganese violations in New York.",
+ "limits": [
+  {
+   "label": "New York limit for sulfate (public water)",
+   "value": "250",
+   "unit": "mg/L",
+   "note": "A legal limit for public water in New York. The state gives a laxative effect as the reason.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "label": "EPA secondary level for sulfate",
+   "value": "250",
+   "unit": "mg/L",
+   "note": "Secondary (guideline for taste), not enforceable and not a health limit.",
+   "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+  },
+  {
+   "label": "Suggested health advisory level for sulfate",
+   "value": "500",
+   "unit": "mg/L",
+   "note": "Suggested in 2003 by an EPA/CDC expert panel to prevent diarrhea in infants. Not a legal limit.",
+   "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+  },
+  {
+   "label": "Hydrogen sulfide",
+   "value": "none",
+   "unit": "",
+   "note": "No federal drinking water standard. EPA's odor guideline (3 threshold odor number) covers rotten-egg and other smells.",
+   "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+  },
+  {
+   "label": "EPA advice level for manganese",
+   "value": "0.3",
+   "unit": "mg/L",
+   "note": "For bottle-fed babies under 6 months, this is the level for 10 days of drinking. It is also the lifetime advice level for everyone. Advice, not a legal limit. Staining and taste start lower, at about 0.05 mg/L.",
+   "source": "https://oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/OPERATIONS/Documents/gw/FeMnInGroundwater.pdf"
+  },
+  {
+   "label": "New York limit for iron (public water)",
+   "value": "0.3",
+   "unit": "mg/L",
+   "note": "A limit for rusty color and stains, not a health limit. Iron and manganese together: 0.5 mg/L. The state can allow a system to go higher, so a system over 0.3 may not show as a violation.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "label": "New York limit for manganese (public water)",
+   "value": "0.3",
+   "unit": "mg/L",
+   "note": "The state gives black stains and possible harm to the nervous system as the reasons.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Find where the smell comes from. After a few hours away, smell the cold tap, then the hot tap. If only the hot water smells, the water heater is likely the cause. A plumber can change the metal rod inside it.",
+   "cost": "free",
+   "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+  },
+  {
+   "step": "If the smell is in the well water, test for coliform bacteria and nitrate to rule out sewage. The state also suggests a test for hydrogen sulfide, pH and metals. A gasoline or fuel oil smell is different: don't drink the water. Call the state spill hotline, 800-457-7362, and ask a lab to test for volatile organic compounds (VOCs).",
+   "cost": "varies, ask the lab",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "step": "Is your water brown or black, or does it leave stains? Ask a lab, or your water company, for iron and manganese. Over 0.3 mg/L of manganese, don't give the water to a baby under 1 or use it for formula. Over 1 mg/L, everyone should drink other water. Don't boil it: that makes manganese stronger. Bathing is fine.",
+   "cost": "varies",
+   "source": "https://www.mass.gov/info-details/manganese-in-drinking-water"
+  },
+  {
+   "step": "If sulfate is over 500 mg/L, use bottled water or ready-to-feed formula for a baby. Do the same for powdered nutrition drinks for someone who is sick or older. If a baby has diarrhea, call the doctor. Babies can dry out fast.",
+   "cost": "varies",
+   "source": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_sulfate_dwreport.pdf"
+  },
+  {
+   "step": "If the smell comes from the well itself, a carbon filter may work for low levels (under about 1 mg/L). Higher levels need other treatment. Shock chlorinating the well can help, but the smell often comes back. Never climb into a well pit. The gas is poisonous.",
+   "cost": "varies",
+   "source": "https://extension.psu.edu/hydrogen-sulfide-rotten-egg-odor-in-water-wells"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your county health department (outside New York City)",
+   "why": "Questions about smell, stains or metals in a home well.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "State list of certified labs (ELAP; 518-485-5570)",
+   "why": "Labs that may test drinking water. Ask for coliform, nitrate, sulfate, iron or manganese by name, and ask the price first.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "311 (New York City only; from outside the city, 212-639-9675)",
+   "why": "Brown water or a bad smell from a city tap.",
+   "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  },
+  {
+   "name": "New York State Health Department, water supply office (518-402-7650, or free inside the state 1-800-458-1158, extension 27650)",
+   "why": "State office for public water systems, if your town's water is brown or smells and you can't get answers.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "Suffolk County well testing (631-852-5810)",
+   "why": "The county tests home wells for metals and more, $100.",
+   "url": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  }
+ ],
+ "honest_limits": "Smell and color are clues, not a test. A well can smell fine and still have germs or other problems, and a smelly well can be fine to drink from. Hydrogen sulfide escapes from water quickly, so a lab sample has to be handled specially; ask the lab how. In this app's report, EPA's list marks iron and manganese violations as health rules, but the iron limit is about color and stains. The 56 wells are a small sample, and almost half were town wells. We found no map of smelly or high-sulfate wells in New York. None of those 56 wells was over the limit for sulfate.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, written 2026-12-26 by an AI helper from Oregon's checked card. Pages were read the same day through a fetch tool that summarizes, often from stored copies. Sources and dates per fact: states/NY/SOURCES-EXTRA-WATER.md. State pages were read on healthweb-back.health.ny.gov; the public address www.health.ny.gov has the same paths (some opened there, some failed in our tool: a person should click them). Phones nobody has called: 1-800-458-1158, 518-402-7650 (state), 518-485-5570 (labs, from the highway office's form), 631-852-5810 (Suffolk). EPA lists only one staff member's line for tribal water in Region 2, so no number is printed. SULFATE/IRON/MANGANESE: USGS OFR 2022-1021 (iron over 300 ppb in 28, manganese over 50 ppb in 27 of 56 wells). State numbers from Fact Sheet 3, whose table calls them 'recommended' for wells; the public water limits are in 10 NYCRR 5-1.52, not opened: check that manganese 0.3 is the public limit and that notices can apply below 0.5 with a state waiver. EPA counts: Envirofacts, all system types, live December 26, 2026. SECOND READ: December 27, 2026, by another AI, CHECK-NY-WATER.md; its fixes are in. Where these notes and that file differ, go by that file. County phones: https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm, opened once on December 27, 2026 (a stored copy of November 6). Some state pages were first read at a back-end address that a safety check later refused: open each at www.health.ny.gov. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

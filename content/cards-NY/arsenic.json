@@ -1,0 +1,82 @@
+{
+ "where_it_comes_from": "In New York, most arsenic in groundwater is natural. It dissolves out of rock and soil. It isn't common in the wells tested so far, but it does turn up. In 2016 federal scientists tested 56 wells around the Mohawk River and in western New York. One, in Orleans County, was over the limit, at 34 ppb. In 2013, in tests of 48 other wells, some near the Chemung River and in the lower Hudson Valley were at or over the limit too. EPA's records list 52 arsenic violations at New York water systems since July 2021. One system can have many of them.",
+ "most_at_risk": "People who drink untreated private well water for many years where arsenic is high. Babies, young children and pregnant people should switch to other water sooner. There is some evidence that arsenic can harm a pregnancy, but studies haven't settled it. If you live in a mobile home park or another place with its own small well, ask the owner for the newest arsenic result.",
+ "limits": [
+  {
+   "label": "EPA legal limit (public water)",
+   "value": "10",
+   "unit": "ppb",
+   "note": "MCL (0.010 mg/L), enforceable for public water systems since 2006. Health goal (MCLG) is 0.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Private wells",
+   "value": "none",
+   "unit": "",
+   "note": "Private wells are not regulated by EPA. The 10 ppb public limit is a useful yardstick.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "Don't boil water to get rid of arsenic. Boiling makes it stronger. Showers, baths, dishes and laundry are fine at the levels most wells have, because little arsenic gets through skin. Watch that small children don't swallow the water.",
+   "cost": "free",
+   "source": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/arsenic.html"
+  },
+  {
+   "step": "Over 10 ppb? Use bottled water for drinking, cooking and baby formula until the water is treated. Babies, small children and pregnant people should switch today. Over 50 ppb, no one should drink it or cook with it, starting now. Over 500 ppb, don't bathe or clean with it either, and call your county health department.",
+   "cost": "cost of bottled water",
+   "source": "https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well"
+  },
+  {
+   "step": "On a well, test for arsenic if you never have, and again from time to time. Ask your county how often. The state says to ask your county health department if arsenic has been found in wells near you. Ask the lab for arsenic by name, because a germ or nitrate test won't show it.",
+   "cost": "varies, ask the lab",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "step": "In Suffolk County, the county takes the sample at your home and tests for germs, metals, solvents, fuel and some pesticides. It costs $100 for most homes, and can be free if your family makes under $25,000 a year. Call 631-852-5810. It can take six weeks to get a visit and eight more for results.",
+   "cost": "$100, or free with a low income",
+   "source": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "step": "Renting a home with a well in Westchester or Rockland County? The owner must test it at least every five years and give you the results. If it fails for germs, nitrate, arsenic or lead, the owner must bring you drinking water right away and fix it within 60 days, or as soon as practical. Elsewhere, ask for a test before you sign.",
+   "cost": "free",
+   "source": "https://health.westchestercountyny.gov/images/stories/pdfs/PrivateWellWaterTestLawQA.pdf"
+  },
+  {
+   "step": "For one tap, get a pitcher, under-sink filter or reverse osmosis system certified for arsenic. NSF certifies only for water with 50 ppb or less, and only for one form of arsenic ('pentavalent'). If yours is higher, stay on bottled water and ask for help. Softeners and plain carbon filters don't take it out. Test the treated water before you drink it.",
+   "cost": "varies",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your county health department (outside New York City)",
+   "why": "Ask if wells near you have had arsenic.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "Suffolk County well testing (631-852-5810)",
+   "why": "The county samples home wells for $100. Ask if arsenic is included.",
+   "url": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "name": "State list of certified labs (ELAP; 518-485-5570)",
+   "why": "Labs that may test drinking water. Ask for arsenic by name.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "New York State Health Department, water supply office (518-402-7650, or free inside the state 1-800-458-1158, extension 27650)",
+   "why": "Questions about arsenic in a public water system.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "EPA's contact for tribal water systems (or call your nation's own water office)",
+   "why": "EPA, not the state, oversees water systems on the lands of the Seneca, Saint Regis Mohawk and Onondaga nations.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+  }
+ ],
+ "honest_limits": "Arsenic can be high in one well and low in a well down the road, because it depends on how deep the well is and which rock it draws from. Area numbers show risk, not your water. Only a test of your own well tells you. The federal tests covered about 100 wells for a large part of the state, and many were town wells. We found no public list of home well results by place in New York.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, written 2026-12-26 by an AI helper from Oregon's checked card. Pages were read the same day through a fetch tool that summarizes, often from stored copies. Sources and dates per fact: states/NY/SOURCES-EXTRA-WATER.md. State pages were read on healthweb-back.health.ny.gov; the public address www.health.ny.gov has the same paths (some opened there, some failed in our tool: a person should click them). Phones nobody has called: 1-800-458-1158, 518-402-7650 (state), 518-485-5570 (labs, from the highway office's form), 631-852-5810 (Suffolk). EPA lists only one staff member's line for tribal water in Region 2, so no number is printed. ARSENIC: USGS OFR 2022-1021 (one well over, OL 356, 34.1 ppb) and the Chemung, eastern Lake Ontario and lower Hudson report (48 wells, no count given). Do NOT use USGS SIR 2007-5213's New York summary: its table and text disagree. Bathing and 50/500 ppb steps are California's checked steps (Minnesota, Washington State). SECOND READ: December 27, 2026, by another AI, CHECK-NY-WATER.md; its fixes are in. Where these notes and that file differ, go by that file. County phones: https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm, opened once on December 27, 2026 (a stored copy of November 6). Some state pages were first read at a back-end address that a safety check later refused: open each at www.health.ny.gov. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

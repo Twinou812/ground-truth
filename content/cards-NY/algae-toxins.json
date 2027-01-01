@@ -1,0 +1,148 @@
+{
+ "id": "algae-toxins",
+ "name": "Toxins from blue-green algae",
+ "category": "water",
+ "what_it_is": "Blue-green algae are tiny living things called cyanobacteria. They grow in lakes, ponds and slow rivers, and some kinds make poisons (cyanotoxins). A thick growth is called a bloom. It can look like foam, scum, spilled paint, or a mat on rocks. You can't tell by looking if a bloom is making poison.",
+ "where_it_comes_from": "Blooms are most common in warm months, but not only then. New York has them in lakes, ponds and slow rivers across the state, from the Finger Lakes to New York City parks, and in 2025 in the Hudson River. Toxins can get into tap water when a water system draws from a lake with a bloom. In 2016 a small amount of toxin from Owasco Lake reached treated tap water at two plants in Cayuga County. The town of Owasco had 0.16 ppb, about half of EPA's advice level for young children. In 2018 the tap water in Rushville, which comes from Canandaigua Lake, had 0.66 ppb of microcystin. That is over the advice level for children under 6. The state told everyone there not to drink it, and lifted the advice days later. Owasco Lake gives water to about 45,000 people, says a group that sued to protect it. In July 2025 a court told the state to work with local governments on rules for the lake. We found no state advice on home wells close to a bloom. If your well is shallow and near the shore, ask your county health department.",
+ "health": [
+  {
+   "statement": "These toxins can kill dogs, sometimes within minutes to days. Dogs get sick from drinking the water, eating algae mats, or licking their fur after a swim.",
+   "certainty": "strong",
+   "who_studied": "New York's environment department and CDC warn about this. A review of reports from around the world found that dogs and farm animals make up most of the known animal poisonings. In one case in England, lab tests confirmed the toxin in a dog that died 45 minutes after contact at a lake.",
+   "sources": [
+    "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms",
+    "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html",
+    "PMID:26995270",
+    "PMID:36422978"
+   ]
+  },
+  {
+   "statement": "Swallowing or touching water with a bloom likely makes some people sick for a short time, with stomach pain, vomiting, diarrhea, rash, cough, sore throat or headache.",
+   "certainty": "moderate",
+   "who_studied": "CDC lists these symptoms. A study of 1,331 people at lakes and rivers in Australia and Florida found that those around the most blue-green algae were 1.7 times as likely to report symptoms, mostly mild ones. From 2016 to 2018, 18 states reported 389 cases of illness in people and 413 in animals from harmful algae of all kinds.",
+   "sources": [
+    "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html",
+    "PMID:16606468",
+    "PMID:33332289"
+   ]
+  },
+  {
+   "statement": "A large dose of one of these toxins, microcystin, does damage the liver.",
+   "certainty": "strong",
+   "who_studied": "EPA lists liver and kidney damage as risks of drinking water above its advice levels. The worst case was in Brazil in 1996. A dialysis clinic used untreated lake water. 101 patients had liver failure and 50 of them died. In dialysis the water meets the blood directly, which is far more dangerous than drinking it.",
+   "sources": [
+    "https://www.epa.gov/sites/default/files/2016-11/documents/harmful_algal_blooms_and_drinking_water_factsheet.pdf",
+    "PMID:9516222"
+   ]
+  },
+  {
+   "statement": "Taking in small amounts for years may harm the liver. The evidence in people is thin.",
+   "certainty": "low",
+   "who_studied": "A 2026 review found 34 studies of people, but only two were good enough to combine for the liver. In those, liver problems were about twice as common in people with more microcystin. The two studies measured different things. The findings for kidneys and metabolism (how the body uses food) were weaker still.",
+   "sources": [
+    "PMID:42784297"
+   ]
+  }
+ ],
+ "most_at_risk": "Dogs, because they swallow water and lick their fur. Among people: children under 6, babies fed with formula, people who are pregnant or nursing, older people, and people with liver disease or on dialysis. People who draw their household water straight from a lake or river are also at risk, because no one tests it for them.",
+ "limits": [
+  {
+   "label": "EPA advice for tap water, microcystins: young children",
+   "value": "0.3",
+   "unit": "ppb",
+   "note": "A 10-day advice level, for children under 6. Over this level, New York's model notice tells everyone on the system not to drink the water. \"ppb\" means parts per billion.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "EPA advice for tap water, microcystins: everyone else",
+   "value": "1.6",
+   "unit": "ppb",
+   "note": "A 10-day advice level.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "EPA advice for tap water, cylindrospermopsin: young children",
+   "value": "0.7",
+   "unit": "ppb",
+   "note": "Cylindrospermopsin is another toxin made by blue-green algae.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "EPA advice for tap water, cylindrospermopsin: everyone else",
+   "value": "3",
+   "unit": "ppb",
+   "note": "A 10-day advice level.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  },
+  {
+   "label": "EPA legal limit (public water)",
+   "value": "none",
+   "unit": "",
+   "note": "EPA gives advice levels, not a legal limit. So the violations in this app's report say nothing about these toxins.",
+   "source": "https://www.epa.gov/habs/epa-drinking-water-health-advisories-cyanotoxins"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "From May to fall, look at the state's bloom map before you go to a lake, pond or river. It shows only reported blooms, and it is off in winter. If the water looks foamy, scummy, discolored or like paint, keep people and dogs out. Rinse off with clean water if you touched it. Report a bloom: HABsInfo@dec.ny.gov.",
+   "cost": "free",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms/notifications"
+  },
+  {
+   "step": "Did your dog go in? Rinse it with clean tap water right away and don't let it lick its fur. If it vomits, drools, stumbles, seems weak or has a seizure, go to a vet at once. Signs can start within 30 minutes. Fast care can save its life.",
+   "cost": "free to rinse; vet costs vary",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  },
+  {
+   "step": "Never boil water to get rid of these toxins. The state says boiling, chlorine, ultraviolet light and home filters don't remove them.",
+   "cost": "free",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  },
+  {
+   "step": "Did you get a do-not-drink notice for algae toxins? The state's notice covers everyone on that water, not only children. Don't boil the water. Use bottled water to drink, cook, make ice, mix baby formula, brush teeth and fill a CPAP or nebulizer. Bathing is fine if no one swallows the water. On dialysis? Call your clinic now.",
+   "cost": "cost of bottled water",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/bluegreenalgae/docs/drinkingwaternotificationhabs.pdf"
+  },
+  {
+   "step": "Do you draw your home's water from a lake, pond or river? The state says never to drink, cook with or make ice from untreated surface water. During a bloom, use bottled water even if you treat it. For the long run, ask about joining a public water system or drilling a well.",
+   "cost": "varies",
+   "source": "https://dec.ny.gov/environmental-protection/water/water-quality/harmful-algal-blooms"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "Your county health department (outside New York City)",
+   "why": "Report that a person or animal got sick, or ask about a beach.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "Poison control (1-800-222-1222)",
+   "why": "If someone feels sick after swallowing or touching water with a bloom. Call 911 for trouble breathing or a seizure.",
+   "url": "https://www.cdc.gov/harmful-algal-blooms/signs-symptoms/index.html"
+  },
+  {
+   "name": "ASPCA Animal Poison Control Center (1-888-426-4435)",
+   "why": "Help for a sick pet if you can't reach a vet. There is a fee.",
+   "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/veterinarians/index.html"
+  },
+  {
+   "name": "Your water system (number on your water bill)",
+   "why": "Ask if it uses a lake or river, if it tests for these toxins, and what the newest result was.",
+   "url": "https://www.epa.gov/ccr"
+  },
+  {
+   "name": "New York State Health Department, water supply office (518-402-7650, or free inside the state 1-800-458-1158, extension 27650)",
+   "why": "State office for public water systems. Bloom health questions by email: harmfulalgae@health.ny.gov.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "311 (New York City only; from outside the city, 212-639-9675)",
+   "why": "If you feel sick after touching water with a bloom in a city park. To report the bloom itself, write to the state: HABsInfo@dec.ny.gov.",
+   "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  }
+ ],
+ "honest_limits": "This app doesn't show live blooms, and they can change in a day. The state's map shows only blooms that someone reported, so a lake that isn't on it may still have one. A report about a lake is about swimming, not about tap water. EPA and New York have advice levels for these toxins, not a legal limit, so the violations in this app's report say nothing about them. We didn't find one public list of toxin tests in New York's treated tap water. Your water system can tell you if it tests.",
+ "not_advice": true,
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "New York card, written 2026-12-26 by an AI helper from Oregon's checked card. Pages were read the same day through a fetch tool that summarizes, often from stored copies. Sources and dates per fact: states/NY/SOURCES-EXTRA-WATER.md. State pages were read on healthweb-back.health.ny.gov; the public address www.health.ny.gov has the same paths (some opened there, some failed in our tool: a person should click them). Phones nobody has called: 1-800-458-1158, 518-402-7650 (state), 518-485-5570 (labs, from the highway office's form), 631-852-5810 (Suffolk). EPA lists only one staff member's line for tribal water in Region 2, so no number is printed. ALGAE: DEC's bloom page (copy Dec 24, 2026): boiling, chlorine, UV and filters don't remove HAB toxins; dogs, 30 minutes to a few hours; Hudson River blooms August and September 2025. State FAQ revised June 2024. RUSHVILLE 2018 0.66 ppb and the use of 0.3 and 1.6; OWASCO court order July 2025 and 45,000 people; AUBURN/OWASCO 2016: from news summaries (SOURCES-EXTRA-WATER.md section 9), the 2016 one not opened: check before launch. Step 4 is Oregon's step and Oregon's sheet: good general advice, but a New York or CDC page would be better. 311 for park ponds: not read on a 311 page. SECOND READ: December 27, 2026, by another AI, CHECK-NY-WATER.md; its fixes are in. Where these notes and that file differ, go by that file. County phones: https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm, opened once on December 27, 2026 (a stored copy of November 6). Some state pages were first read at a back-end address that a safety check later refused: open each at www.health.ny.gov. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

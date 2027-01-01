@@ -64,6 +64,10 @@ export function tribalOverseer(pwsid: string): { by: "nnepa" } | { by: "epa"; re
  * Navajo Nation EPA for its own, so no state reported those. For a list with both kinds, the line that is true of all of them. */
 export const whoseCopy = (pwsids: string[]) => (pwsids.some((id) => id.startsWith("WY") || tribalOverseer(id)) ? "violations_copy_epa" : "violations_copy");
 
+const gaps = (gen as { gaps?: string[] }).gaps ?? [];
+/** The state of a system whose violations EPA's file mostly lacks (records_gap in its state.json), or null. "Nothing on record" says nothing about such a system. */
+export const recordsGap = (pwsid: string): StateCode | null => gaps.find((g) => pwsid.startsWith(g)) ?? null;
+
 /** Very small systems often list an owner's own phone, so the app shows none. */
 export const tooSmall = (people: number) => people <= 500;
 /** Numbers in EPA's file that aren't shown, because nothing shows they are the system's own. (757) 274-7904, a Virginia number, stands for the City of Jackson's two

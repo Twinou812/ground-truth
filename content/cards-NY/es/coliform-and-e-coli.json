@@ -1,0 +1,127 @@
+{
+ "where_it_comes_from": "Los gérmenes pueden llegar a un pozo desde sistemas sépticos, desechos de animales, agua de inundaciones o agua de la superficie que se filtra por una tapa agrietada o un revestimiento (casing) dañado. Las inundaciones y las reparaciones del pozo son momentos comunes para esto. En 2016 científicos federales analizaron 56 pozos cerca del río Mohawk y en el oeste del estado de Nueva York. Siete tenían coliformes, todos en el oeste del estado, y uno tenía E. coli. El agua pública recibe tratamiento, pero un sistema de agua puede publicar un aviso cuando se rompe una tubería o una prueba sale mal. La ciudad de Nueva York no filtra la mayor parte de su agua. Usa cloro y luz ultravioleta para matar los gérmenes. En 2025 ninguna muestra de la llave tenía E. coli. Antes del tratamiento, 7 de 105 muestras de sus dos embalses principales cerca de la ciudad tenían Cryptosporidium, un germen que el cloro solo no mata bien.",
+ "health": [
+  {
+   "statement": "Un resultado positivo de coliformes totales no es, por sí solo, una amenaza para la salud. Es una señal de advertencia de que gérmenes dañinos pueden llegar a entrar al agua.",
+   "certainty": "strong",
+   "who_studied": "Las normas de agua potable de la EPA, basadas en el largo uso de las pruebas de coliformes en los sistemas de agua pública.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "La E. coli en el agua quiere decir que pueden estar entrando desechos de personas o animales. Los gérmenes en esos desechos pueden causar diarrea, cólicos, náuseas y dolores de cabeza, y son un peligro mayor para los bebés, los niños pequeños y las personas con el sistema inmunitario débil.",
+   "certainty": "strong",
+   "who_studied": "Las normas de agua potable de la EPA.",
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   ]
+  },
+  {
+   "statement": "En un estado, los gérmenes en los pozos privados probablemente causaron casi todas las visitas a la sala de emergencias por enfermedades del estómago relacionadas con el agua potable, aunque solo más o menos un tercio de la gente allí usa pozos. No se sabe si pasa lo mismo en el estado de Nueva York.",
+   "certainty": "moderate",
+   "who_studied": "Un estudio de Carolina del Norte que combinó los registros de las salas de emergencias de los 122 hospitales del estado con los resultados de 16,138 muestras de pozos privados y de todos los sistemas de agua comunitarios. Es un cálculo hecho con un modelo para un solo estado.",
+   "sources": [
+    "PMID:27203131"
+   ]
+  },
+  {
+   "statement": "Los vecindarios que quedaron fuera de las líneas de agua de la ciudad pueden tener más agua contaminada con gérmenes. En un estudio de vecindarios de mayoría afroamericana fuera de los límites de la ciudad, cerca de 3 de cada 10 muestras de pozo tenían coliformes y cerca de 1 de cada 16 tenía E. coli, comparado con muchas menos en el agua de la ciudad cercana.",
+   "certainty": "moderate",
+   "who_studied": "Análisis de 171 muestras de 57 pozos privados en el condado de Wake, Carolina del Norte, comparados con las pruebas de rutina de los sistemas de agua de la ciudad cercanos.",
+   "sources": [
+    "PMID:27854523"
+   ]
+  }
+ ],
+ "limits": [
+  {
+   "label": "Meta de salud de la EPA",
+   "value": "0",
+   "unit": "",
+   "note": "La MCLG (meta de salud) para coliformes totales y E. coli es cero. Los sistemas públicos tienen una infracción aguda cuando las muestras repetidas salen positivas para E. coli.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Lo que debe mostrar un análisis de pozo",
+   "value": "absent",
+   "unit": "",
+   "note": "El consejo del estado de Nueva York para pozos de casas: cualquier resultado positivo de coliformes quiere decir que hay un problema.",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "label": "Pozos privados",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA no regula los pozos privados. El dueño es el único que hace las pruebas.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ],
+ "what_you_can_do": [
+  {
+   "step": "¿Oyó que hay un aviso de hervir el agua? Llame a su compañía de agua (el número está en su recibo) o al departamento de salud de su condado para saber si incluye su casa. En la ciudad de Nueva York, llame al 311. No encontramos una lista pública estatal, y esta aplicación no muestra avisos en vivo.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/boilwater/faq_residents_and_homeowners.htm"
+  },
+  {
+   "step": "¿Hay un aviso de hervir el agua? Hierva el agua a borbotones durante 1 minuto y déjela enfriar. Hágalo para tomar, cocinar, cepillarse los dientes, hacer hielo y lavar alimentos. No confíe en un filtro de casa. Para un bebé, use fórmula lista para tomar si puede. Puede ducharse, pero no trague el agua. A los niños pequeños, límpielos con una esponja en vez de bañarlos.",
+   "cost": "gratis",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/boilwater/faq_residents_and_homeowners.htm"
+  },
+  {
+   "step": "Un aviso de 'do not drink' (no tomar) es distinto. No hierva el agua. Use agua embotellada para tomar, cocinar, preparar fórmula de bebé, hacer hielo y cepillarse los dientes. Hervirla hace más fuertes el nitrato y el arsénico, y no quita el plomo ni las toxinas de algas.",
+   "cost": "lo que cueste el agua embotellada",
+   "source": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+  },
+  {
+   "step": "Si tiene pozo, analice los coliformes y la E. coli cada año, y después de una inundación, una reparación o un cambio de color, sabor u olor. Pida la botella estéril del laboratorio, deje correr el agua fría de 4 a 5 minutos antes de llenarla y mantenga fría la muestra en el camino.",
+   "cost": "varía, pregunte al laboratorio",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  },
+  {
+   "step": "¿Su pozo salió positivo? Use agua embotellada hasta que esté arreglado, desinfectado y una prueba nueva salga limpia. Si no tiene, hiérvala 1 minuto. No confíe en hervirla si entró agua de inundación, combustible o químicos. Nunca dé a un bebé agua de pozo hervida, a menos que una prueba muestre poco nitrato y arsénico.",
+   "cost": "varía",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  },
+  {
+   "step": "Después de una inundación, no encienda la bomba del pozo hasta que alguien la revise, y no pise el agua cerca del pozo. Use agua embotellada hasta que una prueba salga limpia. La hoja del estado explica cómo desinfectar con cloro común, sin perfume. Nunca mezcle cloro con amoníaco. Si pudo entrar combustible o químicos, no use el pozo: llame al 800-457-7362.",
+   "cost": "varía",
+   "source": "https://www.health.ny.gov/publications/6562/index.htm"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "El departamento de salud de su condado (fuera de la ciudad de Nueva York)",
+   "why": "Avisos de hervir el agua, un pozo que salió positivo y dónde hacer el análisis.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "311 (solo en la ciudad de Nueva York; desde fuera de la ciudad, 212-639-9675)",
+   "why": "Avisos de hervir el agua, agua turbia o con mal sabor, o un tanque de agua sucio en la azotea.",
+   "url": "https://www.nyc.gov/site/doh/business/permits-and-licenses/rooftop-drinking-water-tank-inspection-results.page"
+  },
+  {
+   "name": "Oficina de agua potable del Departamento de Salud del estado (New York State Health Department; 518-402-7650, o gratis dentro del estado 1-800-458-1158, extensión 27650)",
+   "why": "Preguntas sobre un sistema público de agua o un pozo de casa.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  },
+  {
+   "name": "Análisis de pozos del condado de Suffolk (631-852-5810)",
+   "why": "El condado analiza pozos de casas por $100.",
+   "url": "https://suffolkcountyny.gov/Departments/HealthServices/EnvironmentalQuality/WaterResources/PrivateWellWaterTestingProgram.aspx"
+  },
+  {
+   "name": "Lista del estado de laboratorios certificados (ELAP; 518-485-5570)",
+   "why": "Laboratorios que pueden analizar agua potable. Pregunte primero el precio y el horario.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "Contacto de la EPA para sistemas de agua tribales (o llame a la oficina de agua de su nación)",
+   "why": "La EPA, no el estado, supervisa los sistemas de agua en las tierras de las naciones Seneca, Saint Regis Mohawk y Onondaga.",
+   "url": "https://www.epa.gov/tribaldrinkingwater/regional-tribal-drinking-water-coordinators"
+  }
+ ],
+ "honest_limits": "Los gérmenes en un pozo pueden aparecer y desaparecer, así que una prueba limpia no significa que el pozo siga limpio. Una prueba normal de E. coli no le dice si están los tipos peligrosos. Los datos de la zona no dicen nada sobre su propio pozo; solo las pruebas lo hacen. Esta aplicación no muestra los avisos en vivo, y no encontramos una lista pública estatal de avisos de hervir el agua en Nueva York. Su sistema de agua o el departamento de salud de su condado es el primero en saberlo. Los 56 pozos son una muestra pequeña, y casi la mitad eran pozos de pueblos.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Versión en español de la tarjeta de Nueva York, escrita por una IA el 2026-12-26 y todavía no leída por una persona de habla nativa. Las fuentes y dudas están en el archivo en inglés. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions."
+}

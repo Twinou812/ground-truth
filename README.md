@@ -2,7 +2,7 @@
 
 A free, private, plain-language report on what's in your water, air and ground,
 in English and Spanish. Type a ZIP code or tap the map. No ads, no tracking,
-no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona, Arkansas, West Virginia, Oregon, Nevada, Kentucky, California, Mississippi, South Dakota, Alabama, Wyoming, Pennsylvania, North Carolina, Connecticut, Idaho, New Jersey, Montana, Ohio, Illinois, Massachusetts, South Carolina, Wisconsin, Tennessee, Rhode Island, Colorado, Missouri, Georgia, Maine, Florida, Vermont, Maryland, Kansas, Washington State, Utah, New Hampshire, Delaware, Minnesota, North Dakota and Iowa.
+no account. Texas, Louisiana, New Mexico, Oklahoma, Alaska, Arizona, Arkansas, West Virginia, Oregon, Nevada, Kentucky, California, New York, Mississippi, South Dakota, Alabama, Wyoming, Pennsylvania, North Carolina, Connecticut, Idaho, New Jersey, Montana, Ohio, Illinois, Massachusetts, South Carolina, Wisconsin, Tennessee, Rhode Island, Colorado, Missouri, Georgia, Maine, Florida, Vermont, Maryland, Kansas, Washington State, Utah, New Hampshire, Delaware, Minnesota, North Dakota and Iowa.
 
 Live at https://ground-truth.onthehousesoftware.com
 

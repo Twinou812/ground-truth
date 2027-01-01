@@ -1,0 +1,97 @@
+{
+ "where_it_comes_from": "El flúor llega al agua subterránea desde los minerales de la roca, así que algunos pozos tienen más que otros. No encontramos ningún mapa ni informe del estado de Nueva York que muestre dónde hay pozos con mucho flúor, así que una prueba es la única forma de saberlo. En un estudio nacional de 11,032 pozos de casa, el 2.6 por ciento pasaba de 2 mg/L, y los niveles altos importan más en partes del oeste. Muchas ciudades del estado agregan flúor al agua. El estado dijo en abril de 2025 que unos 13 millones de personas aquí reciben agua con flúor cerca del nivel aconsejado, 0.7 mg/L. La ciudad de Nueva York es una de ellas: lo más que tuvo su agua en 2025 fue 0.8 mg/L.",
+ "what_you_can_do": [
+  {
+   "step": "Si tiene agua pública, pregunte a su compañía de agua el nivel de flúor, natural y agregado, o búsquelo en su informe anual. En la ciudad de Nueva York, el informe está en el sitio web de la ciudad, o llame al 311.",
+   "cost": "gratis",
+   "source": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  },
+  {
+   "step": "Dígale al dentista de su hijo el nivel de flúor de su agua, sea alto o bajo, para que le aconseje sobre la pasta de dientes y otros productos con flúor.",
+   "cost": "gratis",
+   "source": "https://cdc.gov/oral-health/about/about-dental-fluorosis.html"
+  },
+  {
+   "step": "Si tiene pozo, pida la prueba de flúor por su nombre, sobre todo si tiene un niño de 8 años o menos. Las pruebas anuales de gérmenes y nitrato no lo muestran, y no está en la lista del estado de pruebas básicas para pozos.",
+   "cost": "varía, pregunte al laboratorio",
+   "source": "https://www.health.ny.gov/environmental/water/drinking/regulations/fact_sheets/fs3_water_quality.htm"
+  },
+  {
+   "step": "Si su pozo pasa de 2 mg/L, dé otra agua para tomar a los niños de 8 años o menos. El agua embotellada que dice 'purified' (purificada), 'distilled' (destilada), 'de-ionized' (desionizada) o 'demineralized' (desmineralizada) tiene poco o nada de flúor. Para un bebé, use fórmula lista para tomar, o mezcle el polvo con ese tipo de agua. Con 4 mg/L o más, los adultos también deben usar un filtro que quite el flúor, u otra agua.",
+   "cost": "varía",
+   "source": "https://www.cdc.gov/fluoridation/faq"
+  },
+  {
+   "step": "No confíe en hervir el agua. Eso no le quita el flúor.",
+   "cost": "gratis",
+   "source": "https://www.quebec.ca/en/agriculture-environnement-et-ressources-naturelles/eau-potable/qualite-eau-potable/contaminants/effets-sante-contaminants/fluoride"
+  },
+  {
+   "step": "Para tratar el agua de pozo en una sola llave, un sistema de ósmosis inversa certificado para reducir el flúor es el tipo que NSF tiene en su lista. Vuelva a analizar el agua después de instalarlo.",
+   "cost": "varía",
+   "source": "https://www.nsf.org/consumer-resources/articles/contaminant-reduction-claims-guide"
+  }
+ ],
+ "who_to_call": [
+  {
+   "name": "El departamento de salud de su condado (fuera de la ciudad de Nueva York)",
+   "why": "Pregunte si los pozos cerca de usted han tenido mucho flúor.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/ctyadd1.htm"
+  },
+  {
+   "name": "311 (solo en la ciudad de Nueva York; desde fuera de la ciudad, 212-639-9675)",
+   "why": "El informe del agua de la ciudad de Nueva York.",
+   "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  },
+  {
+   "name": "Lista del estado de laboratorios certificados (ELAP; 518-485-5570)",
+   "why": "Laboratorios que pueden analizar agua potable. Pida el flúor por su nombre.",
+   "url": "https://www.wadsworth.org/labcert/elap/elap.html"
+  },
+  {
+   "name": "Oficina de agua potable del Departamento de Salud del estado (New York State Health Department; 518-402-7650, o gratis dentro del estado 1-800-458-1158, extensión 27650)",
+   "why": "Preguntas sobre un sistema público de agua o un pozo de casa.",
+   "url": "https://www.health.ny.gov/environmental/water/drinking/violations/2024/2024_compliance_report.htm"
+  }
+ ],
+ "honest_limits": "Esta tarjeta trata del flúor que está alto de forma natural en el agua de pozo. Si las ciudades deben agregar flúor al agua es otro debate, y esta tarjeta no toma partido. En 2016 científicos federales analizaron 56 pozos cerca del río Mohawk y en el oeste del estado, y ninguno pasó el límite legal de flúor. Es una muestra pequeña, y casi la mitad eran pozos de pueblos. No encontramos nada para el resto del estado. Los pueblos pueden empezar o dejar de agregar flúor, así que pregunte a su compañía de agua. El flúor también viene de la pasta de dientes, la comida y las bebidas, así que el agua es solo una parte. Los dientes manchados o picados tienen muchas causas y por sí solos no quieren decir que el agua tenga la culpa.",
+ "last_checked": "2026-12-26",
+ "reviewer_notes": "Versión en español de la tarjeta de Nueva York, escrita por una IA el 2026-12-26 y todavía no leída por una persona de habla nativa. Las fuentes y dudas están en el archivo en inglés. Called December 31, 2026, number is right: 1-800-458-1158 (extension 27650, state water office). Only the number was checked, not the open questions.",
+ "limits": [
+  {
+   "label": "Límite legal del estado de Nueva York (agua pública)",
+   "value": "2.2",
+   "unit": "mg/L",
+   "note": "Es más estricto que el límite de la EPA, que es 4. Es el que su sistema de agua debe cumplir.",
+   "source": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2025-drinking-water-supply-quality-report.pdf"
+  },
+  {
+   "label": "Límite legal de la EPA (agua pública)",
+   "value": "4",
+   "unit": "mg/L",
+   "note": "MCL (nivel máximo de contaminante), obligatorio para los sistemas de agua pública, fijado para proteger contra enfermedades de los huesos.",
+   "source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  {
+   "label": "Nivel secundario de la EPA",
+   "value": "2",
+   "unit": "mg/L",
+   "note": "Secundario (guía), fijado para proteger contra las manchas en los dientes. No es obligatorio, pero los sistemas de agua comunitarios que tienen entre 2 y 4 mg/L deben avisar a sus clientes. La EPA aconseja usar otra agua para los niños de 8 años o menos cuando pasa de este nivel.",
+   "source": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals?lang=en"
+  },
+  {
+   "label": "Guía de la World Health Organization (Organización Mundial de la Salud)",
+   "value": "1.5",
+   "unit": "mg/L",
+   "note": "Valor guía; es el nivel que la revisión del NTP de 2024 usó como punto de referencia.",
+   "source": "https://doi.org/10.22427/NTP-MGRAPH-8"
+  },
+  {
+   "label": "Pozos privados",
+   "value": "none",
+   "unit": "",
+   "note": "La EPA no regula los pozos privados. Use los niveles públicos de arriba como referencia.",
+   "source": "https://epa.gov/privatewells/protect-your-private-well"
+  }
+ ]
+}
