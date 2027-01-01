@@ -3,6 +3,7 @@ import { stateName } from "@/lib/states";
 import type { ScienceCard as Card } from "@/lib/types";
 import { CertaintyBadge } from "./Certainty";
 import { useLang } from "./LangProvider";
+import { fullDate } from "@/lib/dates";
 import { SourceLink, sourceHref } from "./SourceLink";
 import { InCard, Words } from "./Terms";
 
@@ -73,6 +74,7 @@ export function ScienceCardView({
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_what")}</H>
         <p>{words(card.what_it_is)}</p>
+        {card.maker && <p className="mt-2">{t("maker_top")}</p>}
       </section>
       <section>
         <H lang={ui} className="text-xl font-bold">{t("card_where")}</H>
@@ -154,6 +156,7 @@ export function ScienceCardView({
           </ul>
         </section>
       )}
+      {card.maker && <MakerPart maker={card.maker} H={H} />}
       <section className="rounded-xl bg-stone-100 p-4">
         <H lang={ui} className="text-xl font-bold">{t("card_honest")}</H>
         <p>{words(card.honest_limits)}</p>
@@ -161,5 +164,51 @@ export function ScienceCardView({
       <p className="text-stone-700">{t("last_checked", { date: card.last_checked })}</p>
     </article>
     </InCard.Provider>
+  );
+}
+
+const KINDS = ["confirmed", "reported", "guess", "talks"] as const;
+
+/** On the data center card: Claude wrote it, Anthropic makes Claude, and which sites in the state are tied to Anthropic. On the card's own page, before a state is picked, it lists every state's. */
+function MakerPart({ maker, H }: { maker: NonNullable<Card["maker"]>; H: "h2" | "h3" | "h4" }) {
+  const { t, lang } = useLang();
+  const Sub = `h${Number(H[1]) + 1}` as "h3" | "h4" | "h5";
+  const state = maker.state ? stateName(maker.state, lang) : t("maker_us");
+  const date = fullDate(maker.checked, lang);
+  return (
+    <section data-maker={maker.state}>
+      <H className="text-xl font-bold">{t("maker_h")}</H>
+      <p>{t("maker_intro")}</p>
+      <p className="mt-1 text-stone-700">
+        {t("maker_filing")}: <SourceLink s={maker.filing} />
+      </p>
+      {KINDS.map((k) => {
+        const sites = maker.sites.filter((s) => s.kind === k);
+        return sites.length === 0 ? null : (
+          <div key={k} className="mt-4">
+            <Sub className="font-bold">{t(`maker_${k}`, { state })}</Sub>
+            <ul className="mt-2 space-y-4">
+              {sites.map((s) => (
+                <li key={s.place + s.text} className="rounded-xl border border-stone-200 bg-white p-4">
+                  <p className="font-semibold">{s.place}</p>
+                  <p>{s.text}</p>
+                  <p className="mt-1 text-stone-700">
+                    {t("sources")}:{" "}
+                    {s.sources.map((u, j) => (
+                      <span key={u.url}>
+                        {j > 0 && "; "}
+                        {u.who}, {fullDate(u.date, lang)} (<SourceLink s={u.url} />)
+                      </span>
+                    ))}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        );
+      })}
+      {maker.sites.length === 0 && <p className="mt-4">{t("maker_none", { state, date })}</p>}
+      <p className="mt-4">{t("maker_more", { date })}</p>
+    </section>
   );
 }

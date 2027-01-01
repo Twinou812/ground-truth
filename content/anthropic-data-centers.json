@@ -1,0 +1,978 @@
+{
+ "_about": "Which data centers are tied to Anthropic, the company that makes Claude, which writes the cards. The data center card in every state shows this. confirmed: Anthropic, a company it works with, or a public record says so. reported: only news or researchers say so. guess: only what a writer thinks. talks: Anthropic says it is talking about it. status: running, building, planned, paused or unknown, with the words in now. by: who says so, and when. sources: who published it, the date, and the link; for the Comptroller's list, the date of the entry, and for Epoch AI, the day its page was updated. mapped: OpenStreetMap already shows a data center at that place. near: the counties and town middles (from the Census Bureau's list) where the report names the site in the open. No near means the source names no place. Rules: content/DATA-CENTER-RULES.md. A state that isn't listed shows that we looked and found none. Change 'checked' only after looking again in every state.",
+ "checked": "2026-12-31",
+ "filing": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "how_checked": "December 31, 2026: news searches for every state, Epoch AI's and Baxtel's lists, SEC filings, and the Texas Comptroller's list. Anthropic's filing was searched for state names, not read whole. Left out because no place is tied: IREN and CoreWeave in Texas; Fluidstack's Glendale lease in Arizona; Google and Fluidstack in Sullivan County, Indiana. Georgia: the county of the Maysville site was not checked. North Carolina: the article turns scripts away; it was read on a saved PDF. Corsicana, Odessa and the rest: what is running was read on the sources above, and for Barber Lake, Abernathy, Canton and Berwick on Epoch AI's pages.",
+ "states": {
+  "TX": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "No town named",
+     "es": "Sin nombrar el lugar"
+    },
+    "text": {
+     "en": "On November 12, 2025, Anthropic said it is building data centers in Texas with a company called Fluidstack. It didn't say where.",
+     "es": "El 12 de noviembre de 2025, Anthropic dijo que construye centros de datos en Texas con una compañía llamada Fluidstack. No dijo dónde."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Anthropic",
+       "es": "Anthropic"
+      },
+      "date": "2025-11-12",
+      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
+     }
+    ]
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Corsicana, Navarro County",
+     "es": "Corsicana, condado de Navarro"
+    },
+    "text": {
+     "en": "The owner, Riot Platforms, told its investors that Anthropic signed a lease on October 28, 2026, for 910 megawatts. It comes in three parts. The last is due in July 2028.",
+     "es": "La dueña, Riot Platforms, les dijo a sus inversionistas que Anthropic firmó un contrato de alquiler el 28 de octubre de 2026, por 910 megavatios. Se entrega en tres partes. La última debe estar lista en julio de 2028."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Riot Platforms",
+       "es": "Riot Platforms"
+      },
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001167419/000110465926122417/riot-20260930x10q.htm"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It isn't running yet. The first part is due in June 2027.",
+     "es": "Todavía no funciona. La primera parte debe estar lista en junio de 2027."
+    },
+    "by": {
+     "en": "The owner, Riot Platforms, says so in its report of November 4, 2026",
+     "es": "Lo dice la dueña, Riot Platforms, en su informe del 4 de noviembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Navarro"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Corsicana",
+       32.0824,
+       -96.4667
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Rockdale, Milam County",
+     "es": "Rockdale, condado de Milam"
+    },
+    "text": {
+     "en": "The same Riot Platforms report, filed November 4, 2026, says Anthropic has a 20-year lease here for 191 megawatts. The first part is due in December 2027.",
+     "es": "El mismo informe de Riot Platforms, presentado el 4 de noviembre de 2026, dice que Anthropic tiene aquí un contrato de alquiler de 20 años por 191 megavatios. La primera parte debe estar lista en diciembre de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Riot Platforms",
+       "es": "Riot Platforms"
+      },
+      "date": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001167419/000110465926122417/riot-20260930x10q.htm"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "Anthropic's part isn't running yet. It is due to start in December 2027.",
+     "es": "La parte de Anthropic todavía no funciona. Debe empezar en diciembre de 2027."
+    },
+    "by": {
+     "en": "The owner, Riot Platforms, says so in its report of November 4, 2026",
+     "es": "Lo dice la dueña, Riot Platforms, en su informe del 4 de noviembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Milam"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Rockdale",
+       30.6557,
+       -97.0085
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Barber Lake, Colorado City, Mitchell County",
+     "es": "Barber Lake, Colorado City, condado de Mitchell"
+    },
+    "text": {
+     "en": "The Texas Comptroller's list of data centers with a state sales tax exemption names Anthropic as the occupant. The entry is dated November 7, 2025. In September 2026, Anthropic and two partners also pledged $10 million to repair and expand the city's water system.",
+     "es": "La lista del Contralor de Texas de centros de datos con una exención del impuesto estatal sobre las ventas nombra a Anthropic como ocupante. El registro tiene fecha del 7 de noviembre de 2025. En septiembre de 2026, Anthropic y dos socios también prometieron $10 millones para reparar y ampliar el sistema de agua de la ciudad."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Texas Comptroller, entry dated",
+       "es": "Contralor de Texas, registro del"
+      },
+      "date": "2025-11-07",
+      "url": "https://comptroller.texas.gov/taxes/data-centers/data-center-lists.php"
+     },
+     {
+      "who": {
+       "en": "Epoch AI",
+       "es": "Epoch AI"
+      },
+      "date": "2026-08-26",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-barber-lake"
+     },
+     {
+      "who": {
+       "en": "Cipher Digital",
+       "es": "Cipher Digital"
+      },
+      "date": "2026-09-14",
+      "url": "https://finviz.com/news/391841/cipher-digital-fluidstack-and-anthropic-commit-10-million-to-repair-and-expand-colorado-citys-water-system"
+     }
+    ],
+    "status": "unknown",
+    "now": {
+     "en": "We don't know if it's running yet. It was still being built in July 2026.",
+     "es": "No sabemos si ya funciona. En julio de 2026 todavía estaba en construcción."
+    },
+    "by": {
+     "en": "The Texas Comptroller's list names Anthropic as the occupant, in an entry dated November 7, 2025",
+     "es": "La lista del Contralor de Texas nombra a Anthropic como ocupante, en un registro del 7 de noviembre de 2025"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Mitchell"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Colorado City",
+       32.3995,
+       -100.8583
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Hubbard, Hill County",
+     "es": "Hubbard, condado de Hill"
+    },
+    "text": {
+     "en": "The Comptroller's list names Anthropic as the occupant of the Nexus data centers here. The entry is dated July 21, 2025. News reports in July and August 2026 said it was being built and that Anthropic had leased it. Anthropic declined to comment to them.",
+     "es": "La lista del Contralor nombra a Anthropic como ocupante de los centros de datos de Nexus aquí. El registro tiene fecha del 21 de julio de 2025. Noticias de julio y agosto de 2026 dijeron que estaba en construcción y que Anthropic lo había alquilado. Anthropic no quiso hacerles comentarios."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Texas Comptroller, entry dated",
+       "es": "Contralor de Texas, registro del"
+      },
+      "date": "2025-07-21",
+      "url": "https://comptroller.texas.gov/taxes/data-centers/data-center-lists.php"
+     },
+     {
+      "who": {
+       "en": "The Next Web",
+       "es": "The Next Web"
+      },
+      "date": "2026-08-20",
+      "url": "https://thenextweb.com/news/eagle-point-nexus-anthropic-texas-data-center-loan"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It was being built in August 2026.",
+     "es": "En agosto de 2026 estaba en construcción."
+    },
+    "by": {
+     "en": "The Texas Comptroller's list names Anthropic as the occupant, in an entry dated July 21, 2025",
+     "es": "La lista del Contralor de Texas nombra a Anthropic como ocupante, en un registro del 21 de julio de 2025"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Hill"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Hubbard",
+       31.8468,
+       -96.8
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Abernathy, Hale County",
+     "es": "Abernathy, condado de Hale"
+    },
+    "text": {
+     "en": "The Comptroller's list names Anthropic as the occupant of Fluidstack's data center here. The entry is dated January 20, 2026.",
+     "es": "La lista del Contralor nombra a Anthropic como ocupante del centro de datos de Fluidstack aquí. El registro tiene fecha del 20 de enero de 2026."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Texas Comptroller, entry dated",
+       "es": "Contralor de Texas, registro del"
+      },
+      "date": "2026-01-20",
+      "url": "https://comptroller.texas.gov/taxes/data-centers/data-center-lists.php"
+     },
+     {
+      "who": {
+       "en": "Epoch AI",
+       "es": "Epoch AI"
+      },
+      "date": "2026-11-27",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-abernathy"
+     }
+    ],
+    "status": "unknown",
+    "now": {
+     "en": "We don't know if it's running yet. It was still being built in May 2026.",
+     "es": "No sabemos si ya funciona. En mayo de 2026 todavía estaba en construcción."
+    },
+    "by": {
+     "en": "The Texas Comptroller's list names Anthropic as the occupant, in an entry dated January 20, 2026",
+     "es": "La lista del Contralor de Texas nombra a Anthropic como ocupante, en un registro del 20 de enero de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Hale"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Abernathy",
+       33.8268,
+       -101.8509
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Odessa",
+     "es": "Odessa"
+    },
+    "text": {
+     "en": "The builder, ChronoScale, said in a December 2026 filing that its computers here will do work for Anthropic. It is being built. The first part, 65 megawatts, is due in the first half of 2027.",
+     "es": "La compañía que lo construye, ChronoScale, dijo en un documento oficial de diciembre de 2026 que sus computadoras aquí trabajarán para Anthropic. Está en construcción. La primera parte, de 65 megavatios, debe estar lista en la primera mitad de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "ChronoScale",
+       "es": "ChronoScale"
+      },
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056423/form424b3.htm"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It is being built. The first part is due in the first half of 2027.",
+     "es": "Está en construcción. La primera parte debe estar lista en la primera mitad de 2027."
+    },
+    "by": {
+     "en": "The builder, ChronoScale, says so in a filing of December 11, 2026",
+     "es": "Lo dice la compañía que lo construye, ChronoScale, en un documento del 11 de diciembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [],
+     "towns": [
+      [
+       "TX",
+       "Odessa",
+       31.8805,
+       -102.3453
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "place": {
+     "en": "Beacon Point, Nueces County",
+     "es": "Beacon Point, condado de Nueces"
+    },
+    "text": {
+     "en": "News reports on September 1, 2026, from people who weren't named, said Anthropic will use computers here through a company called Lambda. Anthropic's own filing confirms a deal with Lambda, but names no place.",
+     "es": "Noticias del 1 de septiembre de 2026, de personas sin nombrar, dijeron que Anthropic usará computadoras aquí por medio de una compañía llamada Lambda. El documento oficial de Anthropic confirma un acuerdo con Lambda, pero no nombra ningún lugar."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The Next Web",
+       "es": "The Next Web"
+      },
+      "date": "2026-09-01",
+      "url": "https://thenextweb.com/news/anthropic-lambda-35bn-cloud-deal"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It was being built in September 2026.",
+     "es": "En septiembre de 2026 estaba en construcción."
+    },
+    "by": {
+     "en": "News reports of September 1, 2026, say so, from people they didn't name",
+     "es": "Lo dicen noticias del 1 de septiembre de 2026, de personas sin nombrar"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Nueces"
+     ],
+     "towns": []
+    }
+   },
+   {
+    "kind": "talks",
+    "place": {
+     "en": "Cedar Creek, Bastrop County",
+     "es": "Cedar Creek, condado de Bastrop"
+    },
+    "text": {
+     "en": "A spokesperson for Anthropic told CBS Austin that it was in talks about a data center here but had not signed a lease (November 19, 2026).",
+     "es": "Una persona que habla por Anthropic le dijo a CBS Austin que había conversaciones sobre un centro de datos aquí, pero que no se había firmado un contrato (19 de noviembre de 2026)."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "CBS Austin",
+       "es": "CBS Austin"
+      },
+      "date": "2026-11-19",
+      "url": "https://cbsaustin.com/newsletter-daily/cedar-creek-neighbors-fear-noise-and-heat-as-data-center-gas-plant-plan-advances"
+     }
+    ],
+    "status": "planned",
+    "now": {
+     "en": "It is only planned, and still needed permits in November 2026.",
+     "es": "Es solo un plan, y en noviembre de 2026 todavía le faltaban permisos."
+    },
+    "by": {
+     "en": "Anthropic told CBS Austin it was in talks but had not signed a lease (November 19, 2026)",
+     "es": "Anthropic le dijo a CBS Austin que había conversaciones, pero ningún contrato firmado (19 de noviembre de 2026)"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "TX Bastrop"
+     ],
+     "towns": [
+      [
+       "TX",
+       "Cedar Creek",
+       30.0823,
+       -97.5111
+      ]
+     ]
+    }
+   }
+  ],
+  "LA": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "River Bend, near St. Francisville, West Feliciana Parish",
+     "es": "River Bend, cerca de St. Francisville, parroquia de West Feliciana"
+    },
+    "text": {
+     "en": "The owner, Hut 8, said on December 17, 2025, that it is building this campus with Fluidstack for Anthropic, and an Anthropic executive is quoted. The first part is 245 megawatts for computers. It isn't running yet. Hut 8's target for the first hall is spring 2027.",
+     "es": "La dueña, Hut 8, dijo el 17 de diciembre de 2025 que construye este complejo con Fluidstack para Anthropic, y cita a una persona directiva de Anthropic. La primera parte es de 245 megavatios para computadoras. Todavía no funciona. La meta de Hut 8 para la primera sala es la primavera de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Hut 8",
+       "es": "Hut 8"
+      },
+      "date": "2025-12-17",
+      "url": "https://canada.hut8.com/resources/press-releases/hut-8-announces-ai-infrastructure-partnership-with-anthropic-and-fluidstack"
+     },
+     {
+      "who": {
+       "en": "Epoch AI",
+       "es": "Epoch AI"
+      },
+      "date": "2026-11-27",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-river-bend"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It is being built. The owner's target for the first hall is spring 2027.",
+     "es": "Está en construcción. La meta de la dueña para la primera sala es la primavera de 2027."
+    },
+    "by": {
+     "en": "The owner, Hut 8, said so on December 17, 2025",
+     "es": "Lo dijo la dueña, Hut 8, el 17 de diciembre de 2025"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "LA West Feliciana"
+     ],
+     "towns": [
+      [
+       "LA",
+       "St. Francisville",
+       30.7842,
+       -91.3764
+      ]
+     ]
+    }
+   }
+  ],
+  "TN": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Colossus and Colossus II, Memphis",
+     "es": "Colossus y Colossus II, Memphis"
+    },
+    "text": {
+     "en": "These are running. Anthropic said on May 6, 2026, that it will use all the computing power of Colossus 1. The owner, SpaceX, says in its June 2026 stock filing that Anthropic has agreed to use computing power at both, through May 2029. Either side can end it with 90 days' notice.",
+     "es": "Estos ya funcionan. Anthropic dijo el 6 de mayo de 2026 que usará toda la capacidad de cómputo de Colossus 1. La dueña, SpaceX, dice en su documento de la bolsa de junio de 2026 que Anthropic acordó usar capacidad de cómputo en los dos, hasta mayo de 2029. Cualquiera de las dos partes puede terminar el acuerdo avisando 90 días antes."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Anthropic",
+       "es": "Anthropic"
+      },
+      "date": "2026-05-06",
+      "url": "https://www.anthropic.com/news/higher-limits-spacex"
+     },
+     {
+      "who": {
+       "en": "SpaceX",
+       "es": "SpaceX"
+      },
+      "date": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+     }
+    ],
+    "status": "running",
+    "now": {
+     "en": "They are running.",
+     "es": "Ya funcionan."
+    },
+    "by": {
+     "en": "Anthropic said so on May 6, 2026, and the owner, SpaceX, in its June 2026 stock filing",
+     "es": "Lo dijo Anthropic el 6 de mayo de 2026, y la dueña, SpaceX, en su documento de la bolsa de junio de 2026"
+    },
+    "mapped": true,
+    "near": {
+     "counties": [
+      "TN Shelby"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "MS": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Colossus II, Southaven, DeSoto County",
+     "es": "Colossus II, Southaven, condado de DeSoto"
+    },
+    "text": {
+     "en": "The owner, SpaceX, says in its June 2026 stock filing that Anthropic has agreed to use computing power at Colossus II, and that Colossus II has buildings in Memphis and in Southaven. It doesn't say which buildings do Anthropic's work.",
+     "es": "La dueña, SpaceX, dice en su documento de la bolsa de junio de 2026 que Anthropic acordó usar capacidad de cómputo en Colossus II, y que Colossus II tiene edificios en Memphis y en Southaven. No dice qué edificios trabajan para Anthropic."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "SpaceX",
+       "es": "SpaceX"
+      },
+      "date": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+     }
+    ],
+    "status": "unknown",
+    "now": {
+     "en": "We don't know if the Southaven buildings are running.",
+     "es": "No sabemos si los edificios de Southaven ya funcionan."
+    },
+    "by": {
+     "en": "The owner, SpaceX, says so in its June 2026 stock filing, but not which buildings do Anthropic's work",
+     "es": "Lo dice la dueña, SpaceX, en su documento de la bolsa de junio de 2026, pero no dice qué edificios trabajan para Anthropic"
+    },
+    "mapped": true,
+    "near": {
+     "counties": [
+      "MS DeSoto"
+     ],
+     "towns": [
+      [
+       "MS",
+       "Southaven",
+       34.9519,
+       -89.9768
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "reported",
+    "place": {
+     "en": "Amazon's sites in Madison County",
+     "es": "Los sitios de Amazon en el condado de Madison"
+    },
+    "text": {
+     "en": "Semafor, a news site, reported on October 29, 2025, from a person it didn't name, that Mississippi is part of the Amazon project that runs Claude. Amazon has named only Indiana.",
+     "es": "Semafor, un sitio de noticias, informó el 29 de octubre de 2025, según una persona sin nombrar, que Misisipi es parte del proyecto de Amazon donde funciona Claude. Amazon solo ha nombrado a Indiana."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Semafor",
+       "es": "Semafor"
+      },
+      "date": "2025-10-29",
+      "url": "https://www.semafor.com/article/10/29/2025/aws-massive-multi-state-ai-data-center-is-powering-anthropics-claude"
+     },
+     {
+      "who": {
+       "en": "Epoch AI",
+       "es": "Epoch AI"
+      },
+      "date": "2026-07-15",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/amazon-madison-mega-site"
+     }
+    ],
+    "status": "running",
+    "now": {
+     "en": "The one in Canton is running, and more are being built.",
+     "es": "El de Canton ya funciona, y hay más en construcción."
+    },
+    "by": {
+     "en": "Semafor, a news site, said so on October 29, 2025, from a person it didn't name",
+     "es": "Lo dijo Semafor, un sitio de noticias, el 29 de octubre de 2025, según una persona sin nombrar"
+    },
+    "mapped": true,
+    "near": {
+     "counties": [
+      "MS Madison"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "IN": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "St. Joseph County",
+     "es": "Condado de St. Joseph"
+    },
+    "text": {
+     "en": "Amazon says Claude runs on its Project Rainier data centers, and that its site here is one of them (October 29, 2025).",
+     "es": "Amazon dice que Claude funciona en sus centros de datos del Project Rainier, y que su sitio aquí es uno de ellos (29 de octubre de 2025)."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Amazon",
+       "es": "Amazon"
+      },
+      "date": "2025-10-29",
+      "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster"
+     }
+    ],
+    "status": "running",
+    "now": {
+     "en": "It is running.",
+     "es": "Ya funciona."
+    },
+    "by": {
+     "en": "Amazon says so (October 29, 2025)",
+     "es": "Lo dice Amazon (29 de octubre de 2025)"
+    },
+    "mapped": true,
+    "near": {
+     "counties": [
+      "IN St. Joseph"
+     ],
+     "towns": []
+    }
+   }
+  ],
+  "NY": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Lake Mariner, Barker, Niagara County",
+     "es": "Lake Mariner, Barker, condado de Niagara"
+    },
+    "text": {
+     "en": "The owner, TeraWulf, said on December 16, 2026, that three buildings here serve Anthropic, through leases with Fluidstack. Together they are 378 megawatts. Two are finished, and the third is due by the end of March 2027.",
+     "es": "La dueña, TeraWulf, dijo el 16 de diciembre de 2026 que tres edificios de aquí sirven a Anthropic, por medio de contratos con Fluidstack. Juntos suman 378 megavatios. Dos están terminados, y el tercero debe estar listo a fines de marzo de 2027."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "TeraWulf",
+       "es": "TeraWulf"
+      },
+      "date": "2026-12-16",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million"
+     }
+    ],
+    "status": "running",
+    "now": {
+     "en": "Part of it is running, and it is growing.",
+     "es": "Una parte ya funciona, y sigue creciendo."
+    },
+    "by": {
+     "en": "The owner, TeraWulf, said so on December 16, 2026",
+     "es": "Lo dijo la dueña, TeraWulf, el 16 de diciembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NY Niagara"
+     ],
+     "towns": [
+      [
+       "NY",
+       "Barker",
+       43.3283,
+       -78.5535
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "No town named",
+     "es": "Sin nombrar el lugar"
+    },
+    "text": {
+     "en": "On November 12, 2025, Anthropic said it is building data centers in New York with Fluidstack. It didn't say where.",
+     "es": "El 12 de noviembre de 2025, Anthropic dijo que construye centros de datos en Nueva York con Fluidstack. No dijo dónde."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Anthropic",
+       "es": "Anthropic"
+      },
+      "date": "2025-11-12",
+      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure"
+     }
+    ]
+   }
+  ],
+  "KY": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Hawesville, Hancock County",
+     "es": "Hawesville, condado de Hancock"
+    },
+    "text": {
+     "en": "The owner, TeraWulf, said on July 6, 2026, that Anthropic has leased this data center for 20 years, and that the rent is worth about $19 billion. It is being built and isn't running yet.",
+     "es": "La dueña, TeraWulf, dijo el 6 de julio de 2026 que Anthropic alquiló este centro de datos por 20 años, y que el alquiler vale unos $19 mil millones. Está en construcción y todavía no funciona."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "TeraWulf",
+       "es": "TeraWulf"
+      },
+      "date": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926080583/tm2619468d1_ex99-1.htm"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It is being built. The first part is due in the second half of 2027.",
+     "es": "Está en construcción. La primera parte debe estar lista en la segunda mitad de 2027."
+    },
+    "by": {
+     "en": "The owner, TeraWulf, said so on July 6, 2026",
+     "es": "Lo dijo la dueña, TeraWulf, el 6 de julio de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "KY Hancock"
+     ],
+     "towns": [
+      [
+       "KY",
+       "Hawesville",
+       37.8912,
+       -86.757
+      ]
+     ]
+    }
+   }
+  ],
+  "WV": [
+   {
+    "kind": "confirmed",
+    "place": {
+     "en": "Monarch campus, Mason County",
+     "es": "Complejo Monarch, condado de Mason"
+    },
+    "text": {
+     "en": "The builder, Nscale, says in its stock filing that it agreed on August 25, 2026, to run computers for Anthropic here, for up to about $44.6 billion. Anthropic's own filing confirms the agreements. Work stopped in December 2026 until Nscale has the money secured.",
+     "es": "La compañía que lo construye, Nscale, dice en su documento de la bolsa que el 25 de agosto de 2026 acordó operar aquí computadoras para Anthropic, por hasta unos $44.6 mil millones. El documento de Anthropic confirma los acuerdos. La obra se detuvo en diciembre de 2026 hasta que Nscale tenga el dinero asegurado."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Nscale",
+       "es": "Nscale"
+      },
+      "date": "2026-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
+     },
+     {
+      "who": {
+       "en": "TechCrunch",
+       "es": "TechCrunch"
+      },
+      "date": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+     }
+    ],
+    "status": "paused",
+    "now": {
+     "en": "Work on it stopped in December 2026, until the builder has the money secured.",
+     "es": "La obra se detuvo en diciembre de 2026, hasta que la compañía tenga el dinero asegurado."
+    },
+    "by": {
+     "en": "The builder, Nscale, says so in its stock filing of September 18, 2026",
+     "es": "Lo dice la compañía que lo construye, Nscale, en su documento de la bolsa del 18 de septiembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "WV Mason"
+     ],
+     "towns": [
+      [
+       "WV",
+       "Point Pleasant",
+       38.8502,
+       -82.132
+      ]
+     ]
+    }
+   }
+  ],
+  "GA": [
+   {
+    "kind": "reported",
+    "place": {
+     "en": "Maysville",
+     "es": "Maysville"
+    },
+    "text": {
+     "en": "News reports on September 15, 2026, said Anthropic will use computing power from a data center RUM Group is developing here. Neither company confirmed the place. A filing by RUM Group shows the two do business, but names no site.",
+     "es": "Noticias del 15 de septiembre de 2026 dijeron que Anthropic usará capacidad de cómputo de un centro de datos que RUM Group desarrolla aquí. Ninguna de las dos compañías confirmó el lugar. Un documento oficial de RUM Group muestra que las dos hacen negocios, pero no nombra ningún sitio."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The Next Web",
+       "es": "The Next Web"
+      },
+      "date": "2026-09-15",
+      "url": "https://thenextweb.com/news/anthropic-rum-group-13-7bn-compute-deal"
+     },
+     {
+      "who": {
+       "en": "RUM Group",
+       "es": "RUM Group"
+      },
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1830081/000121390026118479/ea031140501ex4-1.htm"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It was still being developed in September 2026.",
+     "es": "En septiembre de 2026 todavía se estaba desarrollando."
+    },
+    "by": {
+     "en": "News reports of September 15, 2026, say so",
+     "es": "Lo dicen noticias del 15 de septiembre de 2026"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [],
+     "towns": [
+      [
+       "GA",
+       "Maysville",
+       34.2551,
+       -83.5531
+      ]
+     ]
+    }
+   }
+  ],
+  "PA": [
+   {
+    "kind": "reported",
+    "place": {
+     "en": "Amazon's site in Salem Township, near Berwick, Luzerne County",
+     "es": "El sitio de Amazon en Salem Township, cerca de Berwick, condado de Luzerne"
+    },
+    "text": {
+     "en": "Semafor, a news site, reported on October 29, 2025, from a person it didn't name, that Pennsylvania is part of the Amazon project that runs Claude. A research group, Epoch AI, lists this site as a guess. Amazon has named only Indiana.",
+     "es": "Semafor, un sitio de noticias, informó el 29 de octubre de 2025, según una persona sin nombrar, que Pensilvania es parte del proyecto de Amazon donde funciona Claude. Un grupo de investigación, Epoch AI, pone este sitio como una suposición. Amazon solo ha nombrado a Indiana."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "Semafor",
+       "es": "Semafor"
+      },
+      "date": "2025-10-29",
+      "url": "https://www.semafor.com/article/10/29/2025/aws-massive-multi-state-ai-data-center-is-powering-anthropics-claude"
+     },
+     {
+      "who": {
+       "en": "Epoch AI",
+       "es": "Epoch AI"
+      },
+      "date": "2026-08-12",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/aws-berwick"
+     }
+    ],
+    "status": "running",
+    "now": {
+     "en": "Part of it was running in May 2026, a research group says from satellite pictures, and more is being built.",
+     "es": "Una parte ya funcionaba en mayo de 2026, según un grupo de investigación que miró fotos de satélite, y hay más en construcción."
+    },
+    "by": {
+     "en": "Semafor, a news site, named Pennsylvania on October 29, 2025, from a person it didn't name. That it's this site is a research group's guess",
+     "es": "Semafor, un sitio de noticias, nombró a Pensilvania el 29 de octubre de 2025, según una persona sin nombrar. Que sea este sitio es una suposición de un grupo de investigación"
+    },
+    "mapped": true,
+    "near": {
+     "counties": [
+      "PA Luzerne"
+     ],
+     "towns": [
+      [
+       "PA",
+       "Berwick",
+       41.055,
+       -76.251
+      ]
+     ]
+    }
+   }
+  ],
+  "NC": [
+   {
+    "kind": "guess",
+    "place": {
+     "en": "Amazon's Energy Way site, Richmond County",
+     "es": "El sitio Energy Way de Amazon, condado de Richmond"
+    },
+    "text": {
+     "en": "A writer at The Next Platform, a tech news site, said on June 5, 2025, \"we think\" a lot of Amazon's chips in North Carolina will do work for Anthropic. That is the writer's guess. We found no statement from Amazon or Anthropic that says so. The article puts the site in Rockingham. The state's air permit of August 2026 puts it in Hamlet.",
+     "es": "Una persona que escribe para The Next Platform, un sitio de noticias de tecnología, dijo el 5 de junio de 2025 que cree que muchos de los chips de Amazon en Carolina del Norte trabajarán para Anthropic. Es una suposición de quien lo escribió. No encontramos ninguna declaración de Amazon ni de Anthropic que lo diga. El artículo pone el sitio en Rockingham. El permiso de aire del estado, de agosto de 2026, lo pone en Hamlet."
+    },
+    "sources": [
+     {
+      "who": {
+       "en": "The Next Platform",
+       "es": "The Next Platform"
+      },
+      "date": "2025-06-05",
+      "url": "https://www.nextplatform.com/compute/2025/06/05/aws-plunks-down-10-billion-for-datacenters-in-north-carolina/1644300"
+     },
+     {
+      "who": {
+       "en": "Inside Climate News",
+       "es": "Inside Climate News"
+      },
+      "date": "2026-08-04",
+      "url": "https://insideclimatenews.org/news/04082026/north-carolina-amazon-data-center-secret-deal/"
+     },
+     {
+      "who": {
+       "en": "North Carolina's environment department",
+       "es": "Departamento ambiental de Carolina del Norte"
+      },
+      "date": "2026-08-28",
+      "url": "https://www.deq.nc.gov/news/press-releases/2026/08/28/ncdeqs-division-air-quality-requires-additional-monitoring-testing-final-air-quality-permits-amazon"
+     }
+    ],
+    "status": "building",
+    "now": {
+     "en": "It was being built in August 2026.",
+     "es": "En agosto de 2026 estaba en construcción."
+    },
+    "by": {
+     "en": "A writer at The Next Platform, a tech news site, guessed on June 5, 2025, that it will do work for Anthropic. We found no statement from either company that says so",
+     "es": "Una persona que escribe para The Next Platform, un sitio de noticias de tecnología, supuso el 5 de junio de 2025 que trabajará para Anthropic. No encontramos ninguna declaración de las dos compañías que lo diga"
+    },
+    "mapped": false,
+    "near": {
+     "counties": [
+      "NC Richmond"
+     ],
+     "towns": [
+      [
+       "NC",
+       "Hamlet",
+       34.8892,
+       -79.7106
+      ],
+      [
+       "NC",
+       "Rockingham",
+       34.9384,
+       -79.7615
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

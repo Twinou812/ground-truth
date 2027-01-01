@@ -376,7 +376,29 @@ export interface StateNote {
 }
 
 /** What a state has of its own, from content/states/XX (made by scripts/states.mjs). */
+/** How sure a data center's tie to Anthropic is. Only "confirmed" may be shown without the words "not confirmed". */
+export type MakerKind = "confirmed" | "reported" | "guess" | "talks";
+/** Who published a claim, when, and where to read it. */
+export type MakerSource = { who: string; date: string; url: string };
+/** A data center from content/anthropic-data-centers.json that stands in the open part of reports near it. */
+export interface NamedDataCenter {
+  kind: MakerKind;
+  status: "running" | "building" | "planned" | "paused" | "unknown";
+  place: { en: string; es: string };
+  by: { en: string; es: string };
+  now: { en: string; es: string };
+  sources: { who: { en: string; es: string }; date: string; url: string }[];
+  /** OpenStreetMap already shows a data center at that place. */
+  mapped: boolean;
+  /** Counties ("TX Navarro") and towns (state, name, and the town's middle) it's matched by. */
+  near: { counties: string[]; towns: [string, string, number, number][] };
+}
+
 export interface StateLocal {
+  /** Counties where the state's data center card names a site or plan of any company (content/data-center-mentions.json). */
+  dc_counties?: string[];
+  /** Data centers tied to Anthropic in this state, or close to its line, and the day we looked. */
+  named_dc?: { checked: string; sites: NamedDataCenter[] };
   state: string;
   words: StateWords;
   /** boil, radon, pfas: the state's own pages. */
@@ -386,6 +408,8 @@ export interface StateLocal {
   fish_list?: FishList;
   /** Said at the top of every report of a state whose violations EPA's file mostly lacks. */
   records_gap?: { asked: string; heading: { en: string; es: string }; en: string; es: string; links: { url: string; en: string; es: string }[] };
+  /** Who to call about one water system, where EPA's file has no number for it. */
+  contacts?: { system: string; call: { tel: string; en: string; es: string }[]; url: string; link: { en: string; es: string } }[];
   /** What a well test should also look for, by county, where the state's usual test leaves it out (act_well_also). */
   well_ask?: { counties: string[]; for: WellAsk[] }[];
   /** False where systems matched by town don't change the line above the list (Texas and Louisiana). */
@@ -504,6 +528,8 @@ export interface ScienceCard {
   what_you_can_do: { step: string; cost: string; source?: string; always?: boolean }[];
   who_to_call: { name: string; why: string; url?: string }[];
   honest_limits: string;
+  /** Data center card only: the sites tied to Anthropic, whose AI writes the cards (content/anthropic-data-centers.json). */
+  maker?: { state: string; checked: string; filing: string; sites: { kind: MakerKind; place: string; text: string; sources: MakerSource[] }[] };
   last_checked: string;
   reviewer_notes?: string;
 }

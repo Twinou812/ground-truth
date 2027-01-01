@@ -47,6 +47,17 @@ function mapFor(d) {
   return { rotate: r(-(w + e) / 2), parallels: [r(s + (n - s) / 6), r(n - (n - s) / 6)] };
 }
 
+/** The words around a state's lookup, where it isn't a list of test results: a report of the state next door says them too. */
+function lookupWords(d) {
+  const w = maybe(`content/states/${d}/words.json`, {});
+  const of = (l) => ({ before: w[l]?.water_tests_before, link: w[l]?.water_tests_link, after: w[l]?.water_tests_after });
+  const both = { en: of("en"), es: of("es") };
+  const all = [both.en, both.es].flatMap(Object.values);
+  if (!both.en.before && !both.es.before) return null;
+  if (!all.every(Boolean)) throw new Error(`content/states/${d}/words.json: water_tests_before needs water_tests_link and water_tests_after beside it, in both languages`);
+  return both;
+}
+
 const states = Object.fromEntries(
   offered.map((d) => {
     const s = { ...info[d], map: info[d].map ?? mapFor(d) };
@@ -55,7 +66,7 @@ const states = Object.fromEntries(
     const o = s.water_office;
     if (!o) console.log(`content/states/${d}/state.json: no water_office, so a water system with no phone number has no state office to call in its place`);
     else if (!/^\d{10}$/.test(o.phone ?? "") || (o.free && !/^\d{10}$/.test(o.free)) || !o.en || !o.es) throw new Error(`content/states/${d}/state.json: water_office needs phone (ten digits), en and es`);
-    return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null, waterOffice: o ?? null }];
+    return [d, { rotate: s.map.rotate, parallels: s.map.parallels, waterLookup: s.water_lookup ?? null, waterOffice: o ?? null, ...(lookupWords(d) ? { waterLookupWords: lookupWords(d) } : {}) }];
   }),
 );
 // States whose violations EPA's file mostly lacks: none of their systems may read as clean, in a report of the state next door either.
@@ -64,6 +75,12 @@ for (const d of gaps) {
   const g = info[d].records_gap, w = `content/states/${d}/state.json: records_gap`;
   for (const x of [g, g.heading, ...(g.links ?? [])]) if (!x?.en || !x?.es) throw new Error(`${w} needs a heading, its text and its links in both languages`);
   if (!g.links?.length || g.links.some((x) => !/^https:\/\//.test(x.url ?? ""))) throw new Error(`${w} needs a link to the state's own list`);
+}
+// Who to call about one water system, where EPA's file has no number for it.
+for (const d of offered) for (const c of info[d].contacts ?? []) {
+  const w = `content/states/${d}/state.json: contacts`;
+  if (!c.system || !c.call?.length || c.call.some((x) => !/^(311|\d{10})$/.test(x.tel) || !x.en || !x.es)) throw new Error(`${w} needs a system, and a number (311 or ten digits) with its words in both languages`);
+  if (!/^https:\/\//.test(c.url ?? "") || !c.link?.en || !c.link?.es) throw new Error(`${w} needs a link with its words in both languages`);
 }
 writeFileSync(at("src/lib/states.gen.json"), JSON.stringify({ offered, states, names: us, zip3, except, ...(gaps.length ? { gaps } : {}) }));
 
@@ -84,6 +101,15 @@ const LAYERS = { fires: "fires.json", oilgas: "oil-gas.json", lands: "lands.json
 const SECTIONS = ["water", "well", "nearby", "home", "safe", "climate", "air", "moving", "fish"];
 const both = (o, where) => {
   for (const l of ["en", "es"]) if (!o?.[l]) throw new Error(`${where}: needs both en and es`);
+};
+// Data centers tied to Anthropic, for the open part of reports near them (content/DATA-CENTER-RULES.md). A state also gets those close to its line.
+const dcs = read("content/anthropic-data-centers.json");
+const dcMentions = read("content/data-center-mentions.json").states;
+const namedDcs = (d) => {
+  const rows = maybe(`public/data/${d}/zcta.json`, {}).rows ?? [];
+  const close = ([, , lat, lon]) => rows.some((z) => Math.abs(z.lat - lat) < 0.5 && Math.abs(z.lon - lon) < 0.6);
+  return Object.entries(dcs.states).flatMap(([st, sites]) => sites.filter((s) => s.near && (st === d || s.near.towns.some(close))))
+    .map(({ kind, status, place, by, now, sources, mapped, near }) => ({ kind, status, place, by, now, sources, mapped, near }));
 };
 rmSync(at("public/data/local/"), { recursive: true, force: true });
 mkdirSync(at("public/data/local/"), { recursive: true });
@@ -216,6 +242,7 @@ for (const d of offered) {
   const extra = own.filter((id) => (!baseCards.has(id) || wrote.has(id)) && !placed.has(id)).map((id) => ({ id, category: read(`${cardDir}${id}.json`).category }));
   const layers = Object.keys(LAYERS).filter((k) => existsSync(at(`public/data/${d}/${LAYERS[k]}`)));
   const far = farInZip(d);
+  const near = namedDcs(d);
   // A system from the state next door brings that state's own notes on it, so its advice doesn't stop at the line.
   const beside = new Map((maybe(`public/data/${d}/neighbors.json`, {}).systems ?? []).map((w) => [w.pwsid, w.state]));
   const nextDoor = offered.filter((o) => o !== d).flatMap((o) => (info[o].notes ?? [])
@@ -223,7 +250,7 @@ for (const d of offered) {
     .map(({ zips, counties, not_counties, ...n }) => ({ ...n, next_door: o })));
   writeFileSync(
     at(`public/data/local/${d}.json`),
-    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
+    JSON.stringify({ state: d, words, links: s.links ?? {}, notes: [...(s.notes ?? []), ...nextDoor], fish_list: s.fish_list, ...(s.records_gap ? { records_gap: s.records_gap } : {}), ...(s.contacts ? { contacts: s.contacts } : {}), ...(s.well_ask ? { well_ask: s.well_ask } : {}), ...(s.county_miles ? { county_miles: s.county_miles } : {}), ...(s.own_place_only ? { own_place_only: s.own_place_only } : {}), ...(near.length ? { named_dc: { checked: dcs.checked, sites: near } } : {}), ...(dcMentions[d] ? { dc_counties: Object.keys(dcMentions[d]) } : {}), community_intro: s.community_intro !== false, layers, cards: own, extra_cards: extra, studies, in_zip: far.in, near_zip: far.near, box_zips: boxZips(d) }),
   );
 }
 writeFileSync(at("public/data/us-states.json"), JSON.stringify(topo));

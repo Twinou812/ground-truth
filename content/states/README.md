@@ -16,7 +16,7 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `map`: `rotate` (degrees west) and two `parallels` to draw it with. Leave it out and the state's own outline decides.
 - `zip3`: the first three digits of its ZIP codes, as ranges. `content/zip-state.json` holds every state's, and wins; `zips` below wins over both.
 - `zips`: single ZIP codes in this state that its ranges miss.
-- `water_lookup`: the state's page for any water system's test results.
+- `water_lookup`: the state's page for any water system's test results. If the page shows something else, such as broken rules, a map or a yearly report, `words.json` has to say so with `water_tests_before`, `water_tests_link` and `water_tests_after`, in both languages.
 - `water_office`: the state's drinking water office, for a system with no phone number of its own in the report: `phone` and, if there is one,
   `free` (toll-free), ten digits each and read on the office's own page, never a person's line. `en` and `es` follow "call" and "llame": "the ...", "al ..." or "a la ...".
 - `links`: `boil`, `radon`, `pfas`: the state's own pages. The report shows each only when it's here.
@@ -41,6 +41,8 @@ with a plain message when one is wrong. `scripts/check-data.mjs` (part of `npm r
 - `fish_list`: every state has one. `url` is its own fish advice. `read` is the day we read all of it for waters where nobody should eat a fish: leave it out until
   then, and the report says we haven't checked. `miles` when its waters are matched by distance and not by the ZIP code areas they touch.
 - `must_have`: what a data refresh must not lose: `tribal` (system numbers), `towns` ([system, ZIP code]), `files`, `mines`.
+
+Naming a data center, in a card or a note? The rules are in `content/DATA-CENTER-RULES.md`.
 
 ## words.json: write at least these for a new state
 `water_tests_link`, `boil_notices_note`, `act_well_test`, `act_lead_paint`, `act_tri`, `moving_flood`, and with a radon card

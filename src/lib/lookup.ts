@@ -110,6 +110,13 @@ export interface Report {
   nearOutside: boolean;
   superfund: (Superfund & { miles: number })[];
   dataCenters: (DataCenter & { miles: number })[];
+  /** Data centers tied to Anthropic in this county, or by a town whose middle is within 10 miles, and which of the two matched. */
+  namedDataCenters: (import("./types").NamedDataCenter & { how: { county: string } | { town: string } })[];
+  /** This county, when the data center card names a site or plan there. */
+  dataCenterCard: string | null;
+  /** The day we looked for those, and the day our copy of the volunteer map was made. */
+  dataCentersChecked: string | null;
+  dataCentersMap: string | null;
   hazards: ZctaHazards | null;
   mines: (UraniumMine & { miles: number })[];
   /** The state has a list of old uranium mines, so the report can speak of them even where none is near. */
@@ -622,6 +629,15 @@ export function buildReport(
     superfund: within(bundle.superfund, place.lat, place.lon, MILES_NEARBY, inZip),
     nearOutside: [...bundle.tri, ...bundle.superfund, ...(bundle.mines ?? [])].some((x) => !!x.id && nearZip.has(x.id) && milesBetween(place.lat, place.lon, x.lat, x.lon) > MILES_NEARBY),
     dataCenters: within(bundle.dataCenters, place.lat, place.lon, MILES_DATA_CENTERS),
+    namedDataCenters: (bundle.local?.named_dc?.sites ?? []).flatMap((s): Report["namedDataCenters"] => {
+      const county = opts.countyName ?? zcta?.county_name ?? "";
+      if (here && s.near.counties.some((c) => c.slice(0, 2) === bundle.state && countyKey(c.slice(3)) === countyKey(county))) return [{ ...s, how: { county } }];
+      const town = s.near.towns.find((x) => milesBetween(place.lat, place.lon, x[2], x[3]) <= MILES_DATA_CENTERS);
+      return town ? [{ ...s, how: { town: town[1] } }] : [];
+    }),
+    dataCenterCard: here && bundle.local?.dc_counties?.some((c) => countyKey(c) === here) ? (opts.countyName ?? zcta?.county_name ?? null) : null,
+    dataCentersChecked: bundle.local?.named_dc?.checked ?? null,
+    dataCentersMap: (bundle.meta?.facilities?.sources ?? []).find((x) => /openstreetmap/i.test(JSON.stringify(x)))?.pulled ?? null,
     hazards: zcta ? (bundle.hazards.find((h) => h.zcta === zcta.zcta) ?? null) : null,
   };
 }

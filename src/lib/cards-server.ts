@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
-import { STATES } from "./states";
-import type { ScienceCard } from "./types";
+import { STATES, stateName } from "./states";
+import type { ScienceCard, MakerKind, MakerSource } from "./types";
 
 const root = process.cwd();
 const dir = path.join(root, "public", "data", "cards");
@@ -45,6 +45,20 @@ function ready(c: ScienceCard, from?: string, en: ScienceCard = c): ScienceCard 
   return from || texan(general) ? { ...general, local_for: from ?? "TX" } : general;
 }
 
+type Two = { en: string; es: string };
+type Tied = { checked: string; filing: string; states: Record<string, { kind: MakerKind; place: Two; text: Two; sources: (Omit<MakerSource, "who"> & { who: Two })[] }[]> };
+
+/** The data center card's own page, before a state is picked: every state's sites tied to Anthropic. With a state, the bundled card has that state's. */
+function withMaker(c: ScienceCard, lang: "en" | "es"): ScienceCard {
+  if (c.id !== "data-centers") return c;
+  const all = JSON.parse(readFileSync(path.join(root, "content", "anthropic-data-centers.json"), "utf8")) as Tied;
+  const sites = Object.entries(all.states)
+    .map(([st, list]) => [stateName(st, lang), list] as const)
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .flatMap(([name, list]) => list.map((s) => ({ kind: s.kind, place: `${name}: ${s.place[lang]}`, text: s.text[lang], sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })));
+  return { ...c, maker: { state: "", checked: all.checked, filing: all.filing, sites } };
+}
+
 export function allCards(): ScienceCard[] {
   return cardFiles(dir)
     .map((f) => ready(read(path.join(dir, f))))
@@ -53,7 +67,8 @@ export function allCards(): ScienceCard[] {
 }
 
 export function getCard(id: string): ScienceCard | null {
-  return allCards().find((c) => c.id === id) ?? null;
+  const c = allCards().find((x) => x.id === id);
+  return c ? withMaker(c, "en") : null;
 }
 
 /** The Spanish card, or null when it hasn't been translated yet. */
@@ -61,7 +76,7 @@ export function getCardEs(id: string): ScienceCard | null {
   try {
     const x = extras().get(id);
     const from = x?.dir ?? dir;
-    return ready(read(path.join(from, "es", `${id}.json`)), x?.state, read(path.join(from, `${id}.json`)));
+    return withMaker(ready(read(path.join(from, "es", `${id}.json`)), x?.state, read(path.join(from, `${id}.json`))), "es");
   } catch {
     return null;
   }

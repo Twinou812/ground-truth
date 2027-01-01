@@ -10,6 +10,8 @@ type Info = {
   parallels: [number, number];
   /** The state's own lookup for every public water system's test results. */
   waterLookup: string | null;
+  /** What to say around that lookup, where it isn't a list of test results (New York's is a list of broken rules). */
+  waterLookupWords?: Record<"en" | "es", { before: string; link: string; after: string }>;
   /** The state's drinking water office, for a system whose own number isn't here. phone, and free (toll-free): ten digits. */
   waterOffice: { phone: string; free?: string; en: string; es: string } | null;
 };

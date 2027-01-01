@@ -261,8 +261,8 @@
       "counties": [
         "Hancock"
       ],
-      "en": "A very large data center is being built in Hawesville. Anthropic, the company that makes Claude, has leased it for 20 years, and Claude helped write this report. It isn't running yet: the first part is due in the second half of 2027. The data center card has the questions to ask about water, noise and power.",
-      "es": "En Hawesville se está construyendo un centro de datos muy grande. Anthropic, la compañía que hace a Claude, lo rentó por 20 años, y Claude ayudó a escribir este informe. Todavía no funciona: la primera parte debe estar lista en la segunda mitad de 2027. La tarjeta sobre centros de datos tiene las preguntas que conviene hacer sobre el agua, el ruido y la luz.",
+      "en": "A very large data center is being built in Hawesville. The data center card has the questions to ask about water, noise and power.",
+      "es": "En Hawesville se está construyendo un centro de datos muy grande. La tarjeta sobre centros de datos tiene las preguntas que conviene hacer sobre el agua, el ruido y la luz.",
       "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf/",
       "link": {
         "en": "Read about the lease",
@@ -372,7 +372,9 @@
       }
     }
   ],
-  "fish_list": {"url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/Fish-Advisories.aspx"},
+  "fish_list": {
+    "url": "https://eec.ky.gov/Environmental-Protection/Water/Monitor/Pages/Fish-Advisories.aspx"
+  },
   "must_have": {
     "files": [
       "oil-gas.json",

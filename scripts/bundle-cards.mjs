@@ -33,6 +33,14 @@ const urgent = (shared, c) => {
   if (!always.length || c.what_you_can_do.some((s) => s.always) || /\b911\b/.test(c.what_you_can_do[0]?.step ?? "")) return c;
   return { ...c, what_you_can_do: [...always, ...c.what_you_can_do] };
 };
+// Claude writes the cards, and Anthropic makes Claude. So every state's data center card says which sites there are tied to Anthropic, or that we looked and found none.
+const maker = JSON.parse(readFileSync(new URL("../content/anthropic-data-centers.json", import.meta.url), "utf8"));
+const tied = (st, lang) => ({
+  state: st,
+  checked: maker.checked,
+  filing: maker.filing,
+  sites: (maker.states[st] ?? []).map((s) => ({ kind: s.kind, place: s.place[lang], text: s.text[lang], sources: s.sources.map((x) => ({ ...x, who: x.who[lang] })) })),
+});
 const WHOLE = ["name", "category", "what_it_is", "where_it_comes_from", "health", "most_at_risk", "limits", "what_you_can_do", "who_to_call", "honest_limits", "last_checked"];
 for (const st of offered) {
   const from = new URL(`../content/cards-${st}/`, import.meta.url);
@@ -41,6 +49,8 @@ for (const st of offered) {
   for (const [lang, base] of [["en", en], ["es", es]]) {
     const file = (id) => new URL(`${lang === "es" ? "es/" : ""}${id}.json`, from);
     const cards = base.map((c) => (existsSync(file(c.id)) ? urgent(c, { ...c, ...read(file(c.id)), id: c.id }) : texan(c) && st !== "TX" ? { ...c, local_for: "TX" } : c));
+    const dc = cards.findIndex((c) => c.id === "data-centers");
+    cards[dc] = { ...cards[dc], maker: tied(st, lang) };
     for (const id of extra) {
       const c = read(file(id));
       const missing = WHOLE.filter((k) => !c[k]);

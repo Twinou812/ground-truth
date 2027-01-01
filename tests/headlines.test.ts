@@ -1681,6 +1681,36 @@ t("New York: no system reads as clean while EPA's file misses the state's violat
   for (const k of ["sys_nothing_flagged_older", "sys_nothing_flagged", "violations_none", "water_missing_clean"]) for (const m of view.matchAll(new RegExp(`"${k}"`, "g"))) assert.match(view.slice(Math.max(0, m.index - 330), m.index), /gap/, k);
 });
 
+t("New York: the city's own number, and its state list isn't called test results", () => {
+  const local = JSON.parse(readFileSync("public/data/local/NY.json", "utf8")) as StateLocal;
+  const city = local.contacts!.find((x) => x.system === "NY7003493")!;
+  assert.deepEqual(city.call.map((x) => x.tel), ["311", "2126399675"]);
+  const gen = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8")).states as Record<string, { waterLookupWords?: Record<string, { before: string; after: string }> }>;
+  for (const l of ["en", "es"] as const) {
+    const w = gen.NY.waterLookupWords![l];
+    assert.doesNotMatch(w.before, /test results|resultados/i);
+    assert.match(w.after, l === "en" ? /no test results.*yearly water quality report/ : /no trae resultados de pruebas.*informe anual/);
+    assert.ok(w.after.includes("{id}"));
+  }
+});
+
+t("a lookup that isn't a list of test results isn't called one", () => {
+  // Utah's numbers start UTAH and some of Delaware's and Washington's have letters in the middle. Their records need the line too.
+  assert.match(readFileSync("src/components/ReportView.tsx", "utf8"), /\{s\.pwsid\.startsWith\(report\.state\) && waterLookup && \(/);
+  const gen = JSON.parse(readFileSync("src/lib/states.gen.json", "utf8")).states as Record<string, { waterLookup: string | null; waterLookupWords?: Record<string, { before: string; link: string; after: string }> }>;
+  // EPA's ECHO has violations and lead and copper only. The others were looked at on December 31, 2026, or come from the research notes.
+  const other = ["AL", "AR", "CT", "MN", "NY", "PA", "SD"].filter((d) => gen[d]);
+  const echo = Object.keys(gen).filter((d) => gen[d].waterLookup?.startsWith("https://echo.epa.gov"));
+  assert.ok(echo.length >= 10);
+  for (const d of [...echo, ...other]) for (const l of ["en", "es"] as const) {
+    const w = gen[d].waterLookupWords?.[l];
+    assert.ok(w, `${d} ${l}`);
+    assert.doesNotMatch(w.before, /latest|más recientes/i, d);
+    assert.match(w.after, l === "en" ? /yearly water quality report|past year/ : /informe anual|año pasado/, d);
+    if (echo.includes(d)) assert.match(w.after, l === "en" ? /lead and copper tests.*doesn't show other test results/ : /plomo y cobre.*No muestra otros resultados/, d);
+  }
+});
+
 (async () => {
   // Each real difference in a state's log is open in the report the app builds, and its system is marked.
   const { loadState } = await import("../src/lib/data");

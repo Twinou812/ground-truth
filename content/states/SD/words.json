@@ -1,6 +1,8 @@
 {
   "en": {
-    "water_tests_link": "find your system's yearly report on the state's page",
+    "water_tests_before": "Yearly water quality report:",
+    "water_tests_link": "open South Dakota's page on these reports",
+    "water_tests_after": "and choose \"Your Water System Information\". This system's number is {id}. The report covers a past year, so it may not have the newest tests. For those, ask the system.",
     "boil_notices_note": "South Dakota has no public statewide list of boil water notices that we could find, so this report can't show them. Your water system has to tell you. Call the number on your bill, then the state's Drinking Water Program at 605-773-3754. On a tribal system, call the tribe's water office. If you get a notice, bring water to a hard boil for 1 minute, or 3 minutes above 6,500 feet. That kills germs. It doesn't take out nitrate, lead or uranium, and it can make them stronger.",
     "link_boil": "Open the state's drinking water page",
     "act_well_test": "If you're on a well, get it tested every year for germs and nitrate, and after any flood. At least once, ask for arsenic too: the state's list of tests for a new well doesn't include it. {also} The state lab sends bottles: 605-773-3368.",
@@ -24,7 +26,9 @@
     "water_missing_zip_1": "This system may also serve part of this ZIP code. It's here because EPA's map shows it here, or only because its name, its own pages or public records place it here. That can be just a mailing address. If EPA has a map of its area, go back to the map and tap your spot to see its record."
   },
   "es": {
-    "water_tests_link": "busque el informe anual de su sistema en la página del estado",
+    "water_tests_before": "Informe anual de calidad del agua:",
+    "water_tests_link": "abra la página de Dakota del Sur sobre estos informes",
+    "water_tests_after": "y elija \"Your Water System Information\" (información de su sistema de agua). El número de este sistema es {id}. El informe cubre un año pasado, así que puede no traer las pruebas más nuevas. Para eso, pregunte al sistema.",
     "boil_notices_note": "No encontramos una lista pública de avisos de hervir el agua para todo Dakota del Sur, así que este informe no puede mostrarlos. Su sistema de agua tiene que avisarle. Llame al número de su recibo y luego al Programa de Agua Potable del estado, 605-773-3754. Si su sistema es tribal, llame a la oficina de agua de la tribu. Si recibe un aviso, hierva el agua a borbotones por 1 minuto, o 3 minutos a más de 6,500 pies de altura. Eso mata los gérmenes. No quita nitrato, plomo ni uranio, y puede dejarlos más concentrados.",
     "link_boil": "Abrir la página del agua potable del estado",
     "act_well_test": "Si usa un pozo, mande analizar el agua cada año, y después de cualquier inundación, para ver si tiene gérmenes o nitrato. Al menos una vez, pida también arsénico: no está en la lista de análisis que el estado hace a un pozo nuevo. {also} El laboratorio del estado manda los frascos: 605-773-3368.",

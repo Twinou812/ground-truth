@@ -305,6 +305,9 @@ for (const g of read("water-grades.json")?.rows ?? []) {
   if (typeof g?.pwsid !== "string" || !/^[A-F]$/.test(g?.grade ?? "")) { problems.push(`${st}/water-grades.json: a row without a system id or an A–F grade`); break; }
 }
 }
+// The sites tied to Anthropic are looked at again before each release (content/DATA-CENTER-RULES.md, rule 7).
+const dcChecked = JSON.parse(readFileSync("content/anthropic-data-centers.json", "utf8")).checked;
+if (!(Date.now() - Date.parse(dcChecked) < 30 * 86400000)) problems.push(`content/anthropic-data-centers.json: last looked at on ${dcChecked}, more than 30 days ago. Look again in every state, then change "checked"`);
 if (problems.length) {
   console.error("Not shipping:\n" + problems.join("\n"));
   process.exit(1);
