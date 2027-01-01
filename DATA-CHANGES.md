@@ -783,3 +783,40 @@ Changes made to the published data files after they were built by the pipeline.
   Appendix B, October 2001, Table 7. The others follow the names in EPA's own code list.
 - The late pipe list and the operator license have none: their names say it.
 - Vermont's and Iowa's own reports: `s` on the 22 violations that aren't of a limit.
+
+## 2026-12-31: how a water system's record reads (live that night)
+- Each record is in parts with small headings: violations, what this means, lead tests, PFAS tests, more about this system, and who to call. The phone number and the state's lookup moved from the top to the end. Older violations are a list. No figure changed and no line came out.
+- New York City's record gives the city's own numbers, 311 and (212) 639-9675, and a link to its yearly water quality report.
+- New York's lookup link opens the state's list of broken water rules. The line called it "Latest test results" before.
+
+## 2026-12-31: the lookup link says what it opens
+- In 16 states the line said "Latest test results" over a page that has none, or not all of them. It says what the page shows now: Alabama, Arkansas, Colorado, Connecticut, Iowa, Kansas, Minnesota, Missouri, North Carolina, New Hampshire, North Dakota, Pennsylvania, Rhode Island, South Dakota, Utah and Washington.
+- Utah's systems, and some in Delaware and Washington, had no lookup line at all, because of how their numbers are written. They have one now.
+- Alabama: the link opened a page that only says the state's lookup moved, and the new address didn't answer on December 31, 2026. It goes to EPA's site, ECHO, now.
+- Arizona and Nevada: the line has the steps to use the state's lookup, with the names of its menus and links as they were on December 31, 2026. Arizona's also says what A and P mean in the germ results.
+
+## 2026-12-31: who writes the data center cards, and the sites tied to Anthropic
+- Claude writes the cards, and Anthropic, the company that makes Claude, uses data centers. Every state's data center card says so now, and names the sites there that are tied to Anthropic, or says that we looked on December 31, 2026 and found none.
+- The sites are in content/anthropic-data-centers.json, each with who said it, the date, a link, and whether it is confirmed. Reports near one name it in the open part. Before, some reports said the volunteer map showed no data centers, right above a card that named one.
+- The rules for every state and every company are in content/DATA-CENTER-RULES.md.
+
+## 2026-12-31: other companies' data centers, with a source for each
+- 75 sites and plans in 21 states, in content/data-centers.json: 31 confirmed by the company, a partner or a public record, and 44 that only news or another outside source reports. Each has who said it, the date, a link, and if it is running, being built, planned or paused. Before, they were sentences in the cards and local notes.
+- Corrected:
+  - Montgomery, Alabama (Meta): the card said it runs. Meta says work began in 2024, and a tracker lists it as still being built.
+  - Columbiana, Alabama (Digi Power X): the card said it runs. On December 15, 2026 the company said its first customer could start moving in, with about six weeks of setup and testing to go.
+  - Kuna, Idaho (Meta): the card and the local note said it was being built. It started running on September 3, 2026, a news report says.
+  - Mount Pleasant and Port Washington, Wisconsin: the card said both were planned. Microsoft's first one in Mount Pleasant is running, and Port Washington is being built.
+  - Cheyenne, Wyoming: the card and the local note said Project Jade was planned. It is called Project Tembo now, and it is being built.
+  - Town of Alabama, New York: the card said a lawsuit was filed in July 2026. The one we could confirm is from July 2025. That plan was dropped, and a bigger one came back in December 2025.
+- Taken out, because the plan ended: Oldham County, Kentucky (the company withdrew it in July 2025) and Butte, Montana (news reports say the company backed out for now in 2026).
+- Taken out, because we couldn't open or find a source on December 31, 2026:
+  - Mississippi: "seven campuses being built, worth over $55 billion", and that Amazon's site in Canton is running. The sentences on xAI's gas turbines and two more buildings in Southaven came out too. Southaven, and Amazon's sites in Madison County, are in the list of sites tied to Anthropic.
+  - Alabama: smaller data centers in Huntsville, Birmingham and Montgomery, and for Project Marvel in Bessemer, "18 buildings" and that the company said it would go ahead.
+  - Pennsylvania: about 8,000 acres for four developments in Salem Township.
+- California: the card said the city of Santa Clara has about 55 to 60. It says 60 now, from a KQED report of September 2026.
+- New Jersey: the neighbors' complaint of a hum in Vineland came off the card. It is still in the local note, with its link.
+- Not reopened: counts and local pauses elsewhere on the cards. Nobody has proofread the Spanish yet.
+
+## 2026-12-31: a preview for links to the site
+- The front page has a title, a description and a picture (public/link-preview.png) for apps that show a preview of a link. The picture is on our own site. It has no state count and no place's results.
