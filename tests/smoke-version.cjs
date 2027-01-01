@@ -55,7 +55,7 @@ async function report(lang, saved) {
   const ok = same.said === "nothing" && /was updated/.test(en.said) && /se actualizó/.test(es.said) && again.said === "nothing" && none.said === "nothing";
   console.log(ok ? "new version: ok" : "new version: FAILED");
   const live = await report("en", false), copy = await report("en", true), copia = await report("es", true);
-  const fine = live === "nothing" && /saved on this device\. The copy's data was put together on \w+ \d+, 20\d\d\. Notices/.test(copy) && /guardada en este aparato\. Los datos de esa copia se reunieron el \d+ de \w+ de 20\d\d\. Puede/.test(copia);
+  const fine = live === "nothing" && /saved on this device\. Most of the copy's data was put together on \w+ \d+, 20\d\d\. Notices/.test(copy) && /guardada en este aparato\. La mayoría de los datos de esa copia se reunieron el \d+ de \w+ de 20\d\d\. Puede/.test(copia);
   console.log(fine ? "saved copy: ok" : "saved copy: FAILED");
   process.exit(ok && fine ? 0 : 1);
 })();

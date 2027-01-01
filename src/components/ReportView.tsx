@@ -10,6 +10,7 @@ import { hasWords, joinList, orList, pct, type Lang } from "@/lib/i18n";
 import { ADVICE_URL, boxedFor, limitGroups, type LimitItem, READ } from "@/lib/limits";
 import { leadKept, leadMore, leadOther, leadResult } from "@/lib/lead";
 import { communityIntro, leadActionLevel, MILES_CLOSE, MILES_DATA_CENTERS, MILES_NEARBY, wellsOver, type NamedSystem, type Report } from "@/lib/lookup";
+import { toPart } from "@/lib/steps";
 import { noPhone, stateInfo, stateName, recordsGap, tribalOverseer, whoseCopy } from "@/lib/states";
 import { higherPart, namedPart } from "@/lib/ratings";
 import type { FilesDiffer, OlderViolation, Level, PartRating, StateNote, WaterSystem } from "@/lib/types";
@@ -392,9 +393,10 @@ function Section({
 type NavItem = { id: string; title: string; act: boolean };
 
 /** Opens a folded section and brings it into view, for the menu's links. */
-function goTo(id: string) {
+function goTo(id: string, from: Element) {
   const sec = document.getElementById(id);
   if (!sec) return;
+  toPart(from);
   const d = sec.querySelector("details[data-section]") as HTMLDetailsElement | null;
   if (d) d.open = true;
   sec.scrollIntoView({ block: "start" });
@@ -422,7 +424,7 @@ function SectionMenu({
             href={`#${it.id}`}
             onClick={(e) => {
               e.preventDefault();
-              goTo(it.id);
+              goTo(it.id, e.currentTarget);
             }}
             className="flex min-h-11 items-center gap-2 rounded-lg px-2 py-1 text-lg underline-offset-4 hover:bg-stone-100 hover:underline"
           >
@@ -801,7 +803,7 @@ function FishLine({ a }: { a: Action }) {
   return (
     <>
       <Words>{t(fishLineKey(a.params?.as_of), { fish: a.params?.[`fish_${lang}`] ?? "", date: fullDate(a.params?.as_of, lang) ?? "" })}</Words>{" "}
-      <a href="#sec-fish" onClick={(e) => { e.preventDefault(); goTo("sec-fish"); }} className="font-semibold underline">{t("act_fish_more")}</a>
+      <a href="#sec-fish" onClick={(e) => { e.preventDefault(); goTo("sec-fish", e.currentTarget); }} className="font-semibold underline">{t("act_fish_more")}</a>
     </>
   );
 }
@@ -1974,7 +1976,7 @@ export function ReportView({ report, onReset }: { report: Report; onReset: () =>
 
       <SaveState state={report.state} />
 
-      {report.dataBuilt && <p className="text-lg text-stone-700">{t("data_as_of", { date: fullDate(report.dataBuilt, lang) })}</p>}
+      {report.dataBuilt && <p className="text-lg text-stone-700">{t("data_as_of", { date: fullDate(report.dataBuilt.most, lang) })}{report.dataBuilt.newer && ` ${t(report.dataBuilt.newer === "notices" ? "data_newer_notices" : "data_newer")}`}</p>}
       <p className="text-lg text-stone-700 border-t border-stone-300 pt-4">{t("not_advice")}</p>
 
       <div className="print:hidden" data-no-read>

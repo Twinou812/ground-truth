@@ -1,6 +1,8 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { cardIn, LINE, hasTermCard, pickNames, termPieces, termRuns, type TermPiece } from "@/lib/terms";
+import { useRouter } from "next/navigation";
+import { toPart } from "@/lib/steps";
 import { CardDisclosure } from "./CardDisclosure";
 import { useLang } from "./LangProvider";
 
@@ -74,6 +76,7 @@ function openCard(from: HTMLElement, id: string) {
   };
   const card = find(from.closest("[data-term-block]")) ?? find(from.closest("section")) ?? find(document.getElementById(REPORT));
   if (!card) return false;
+  toPart(from);
   for (let d: HTMLDetailsElement | null | undefined = card; d; d = d.parentElement?.closest("details")) d.open = true;
   card.scrollIntoView({ block: "start" });
   card.querySelector("summary")?.focus({ preventScroll: true });
@@ -85,6 +88,7 @@ function Name({ piece, run, title }: { piece: TermPiece; run?: string; title?: b
   const ctx = useContext(TermsContext);
   const changed = ctx?.changed;
   const { st } = useLang();
+  const router = useRouter();
   const { key, text, abbr, tail } = piece;
   const own = useContext(InCard);
   const main = piece.card && cardIn(piece.card, st);
@@ -111,7 +115,9 @@ function Name({ piece, run, title }: { piece: TermPiece; run?: string; title?: b
           onClick={(e) => {
             // With a key held down it opens the card's own page in a new tab, like any link.
             if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-            if (openCard(e.currentTarget, card)) e.preventDefault();
+            e.preventDefault();
+            // Without loading the whole site again, which would forget the report that Back leads to.
+            if (!openCard(e.currentTarget, card)) router.push(`/science/${card}/`);
           }}
         >
           {words}

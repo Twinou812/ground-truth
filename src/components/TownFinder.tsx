@@ -10,6 +10,7 @@ import { featureContains } from "@/lib/inside";
 import type { StateCode } from "@/lib/states";
 import type { Town } from "@/lib/types";
 import { useLang } from "./LangProvider";
+import { useKept } from "./useKept";
 
 type Counties = FeatureCollection<Geometry, { fips: string; name: string }>;
 export type TownPick = Town & { county: string };
@@ -42,8 +43,8 @@ export const TownFinder = forwardRef<
   const [counties, setCounties] = useState<Counties | null>(null);
   const [towns, setTowns] = useState<Town[]>([]);
   const [failed, setFailed] = useState(false);
-  const [townKey, setTownKey] = useState("");
-  const [zipPick, setZipPick] = useState("");
+  const [townKey, setTownKey] = useKept(`town-${st}`, "");
+  const [zipPick, setZipPick] = useKept(`zip-${st}`, "");
   // A new county (picked here or on the map) clears the town and ZIP below it.
   const [lastCounty, setLastCounty] = useState(county);
   if (county !== lastCounty) {

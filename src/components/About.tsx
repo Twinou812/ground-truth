@@ -4,7 +4,7 @@ import { useDocTitle, useLang } from "./LangProvider";
 import { fullDate } from "@/lib/dates";
 import { OPENING } from "@/lib/opening";
 
-export function About({ sources: list, built }: { sources: SourceLine[]; built: string | null }) {
+export function About({ sources: list, built }: { sources: SourceLine[]; built: { from: string; to: string } | null }) {
   const { t, lang } = useLang();
   useDocTitle(t("about_title"));
   const x = {
@@ -71,7 +71,7 @@ export function About({ sources: list, built }: { sources: SourceLine[]; built: 
       <section>
         <h2 className="text-2xl font-bold">{x.data_h}</h2>
         <p>{x.data_intro}</p>
-        {built && <p className="text-stone-700">{t("about_data_built", { date: fullDate(built, lang) })}</p>}
+        {built && <p className="text-stone-700">{t("about_data_built", { from: fullDate(built.from, lang), to: fullDate(built.to, lang) })}</p>}
         {sources.size > 0 && (
           <ul className="list-disc pl-6 space-y-1 mt-2">
             {[...sources.values()].map((s) => (

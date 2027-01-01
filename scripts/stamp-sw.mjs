@@ -41,7 +41,10 @@ for (const st of offered) {
   console.log(`${st}: ${rows.length} files, ${(sent / 1e6).toFixed(1)} MB to save, ${(bytes / 1e6).toFixed(1)} MB on the device`);
 }
 
-const keep = files.filter((f) => (f.startsWith("/_next/static/") && /\.(js|css)$/.test(f)) || f === "/data/us-states.json" || f === "/icon.svg" || f === "/manifest.webmanifest");
+const keep = files.filter((f) => (f.startsWith("/_next/static/") && /\.(js|css)$/.test(f)) || f === "/data/us-states.json" || /^\/(about|science)\/([^/]+|[^/]+\/index)\.txt$/.test(f) || f === "/icon.svg" || f === "/manifest.webmanifest");
+// The text files are what a link to About, the science list or a science card loads. Without them a press with no signal
+// loads the whole site again, or shows the browser's error page for a card that was never opened,
+// and the report that Back leads to is gone.
 const hash = createHash("sha256");
 for (const f of keep.sort()) hash.update(f).update(readFileSync(join(out, f)));
 hash.update(readFileSync(join(out, "sw.js")));

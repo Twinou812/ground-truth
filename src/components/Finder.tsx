@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { OPENING } from "@/lib/opening";
 import {
   loadAllCards,
@@ -16,6 +16,7 @@ import { typedZip } from "@/lib/box";
 import { featureContains } from "@/lib/inside";
 import { buildReport, countyAt, zipsInCounty, type Report } from "@/lib/lookup";
 import { refreshSaved, savedStates } from "@/lib/saved";
+import { forgetPicks, here, settle, toFirstPage, toReport, watchSteps, type Step } from "@/lib/steps";
 import { ONE_STATE, STATES, stateForZip, stateFromFips, stateName, type StateCode } from "@/lib/states";
 import type { StateBundle } from "@/lib/types";
 import { joinList, stateList } from "@/lib/i18n";
@@ -24,6 +25,7 @@ import { ReportView } from "./ReportView";
 import { SavedStates, SaveHint } from "./SaveState";
 import { StateMap } from "./StateMap";
 import { TownFinder, type TownPick } from "./TownFinder";
+import { useKept } from "./useKept";
 
 /** Accepts "76537", "76537-1234", "76537 1234" or stray spaces, and returns the 5-digit ZIP. */
 function cleanZip(text: string): string | null {
@@ -45,13 +47,13 @@ async function whyNot(e: unknown, state: StateCode): Promise<Msg> {
 
 export function Finder() {
   const { t, lang, st, setSt } = useLang();
-  const [zip, setZip] = useState("");
-  const [townFocus, setTownFocus] = useState<TownPick | null>(null);
+  const [zip, setZip] = useKept("zip", "");
+  const [townFocus, setTownFocus] = useKept<TownPick | null>("focus", null);
   // The county picked in the finder or by a tap on the map, and whether it came from a tap.
-  const [county, setCounty] = useState("");
-  const [tapped, setTapped] = useState(false);
+  const [county, setCounty] = useKept("county", "");
+  const [tapped, setTapped] = useKept("tapped", false);
   const townHeading = useRef<HTMLHeadingElement>(null);
-  const [pin, setPin] = useState<{ lat: number; lon: number } | null>(null);
+  const [pin, setPin] = useKept<{ lat: number; lon: number } | null>("pin", null);
   const [bundle, setBundle] = useState<StateBundle | null>(null);
   const [busy, setBusy] = useState<Busy>(st ? "data" : null);
   const [loadError, setLoadError] = useState<Msg | null>(null);
@@ -60,9 +62,14 @@ export function Finder() {
   const [placeError, setPlaceError] = useState<Msg | null>(null);
   // Each lookup gets a number; a slow one that finishes after a newer one is dropped.
   const seq = useRef(0);
-  const [report, setReport] = useState<Report | null>(null);
+  // The step to show: after Back or Forward, or on coming back here from another page. `top`: a new start, not a way back.
+  const [step, setStep] = useState<{ to: Step; top?: boolean } | null>(() => {
+    const to = here();
+    return to && { to };
+  });
+  const [report, setReport] = useState<Report | null>(() => here()?.report ?? null);
   const zipRef = useRef<HTMLInputElement>(null);
-  const cameBack = useRef(false);
+  const startOver = useRef(false);
 
   useDocTitle(report ? "" : t("doc_title_home"));
 
@@ -101,6 +108,7 @@ export function Finder() {
     if (pickTimer.current) clearTimeout(pickTimer.current);
     setPicked(null);
     if (state !== st) {
+      forgetPicks(`town-${state}`, `zip-${state}`, `map-${state}`);
       setSt(state);
       setBundle(null);
       setBusy((x) => (x === "report" || x === "location" ? x : "data"));
@@ -137,14 +145,51 @@ export function Finder() {
     if (st) loadAllCards(lang, st).catch(() => {});
   }, [lang, st]);
 
-  // After "Look up another place", go back to the top and put the cursor in the ZIP box.
+  /** Each report is a step of its own, so Back leads from it to this page (src/lib/steps.ts). */
+  function open(r: Report) {
+    toReport(r);
+    setStep(null);
+    setReport(r);
+  }
+  function arrive(to: Step) {
+    // A lookup still running must not open its report over what the person went back to.
+    seq.current++;
+    setBusy((b) => (b === "data" ? b : null));
+    // The report's words and cards are its state's.
+    if (to.report) show(to.report.state);
+    setReport(to.report);
+    setStep({ to, top: startOver.current && !to.report });
+    startOver.current = false;
+  }
+  /** "Look up another place", and the site's name in the header. */
+  function goHome() {
+    startOver.current = true;
+    if (toFirstPage()) return;
+    startOver.current = false;
+    window.scrollTo(0, 0);
+  }
+  const act = useRef({ arrive, goHome });
   useEffect(() => {
-    if (!report && cameBack.current) {
-      cameBack.current = false;
-      window.scrollTo(0, 0);
-      zipRef.current?.focus();
-    }
-  }, [report]);
+    act.current = { arrive, goHome };
+  });
+  // A layout effect, because leaving has to note what is open while it is still on the page.
+  useLayoutEffect(() => {
+    const at = here();
+    const watch = watchSteps((s) => act.current.arrive(s), () => act.current.goHome());
+    if (at?.report) act.current.arrive(at);
+    const lookups = seq;
+    return () => {
+      watch.stop();
+      lookups.current++;
+    };
+  }, []);
+  // Back to the same spot, with the same cards open. After "Look up another place": the top, with the cursor in the ZIP box.
+  useEffect(() => {
+    if (!step) return;
+    if (step.top) zipRef.current?.focus({ preventScroll: true });
+    else if (!step.to.report) document.getElementById("main")?.focus({ preventScroll: true });
+    return settle(step.to, step.top);
+  }, [step]);
 
   /** The newest data for a state. When part of it didn't load last time this tries those parts again, so "look up the
    * place again" really does, and keeps what loaded if it fails again. */
@@ -190,7 +235,7 @@ export function Finder() {
       show(state, b);
       const hit = typedZip(b, z, own);
       if (!hit) fail({ key: "zip_no_area" });
-      else if ("place" in hit) setReport(buildReport(b, hit.place));
+      else if ("place" in hit) open(buildReport(b, hit.place));
       else fail({ key: `box_${hit.far ? "far_" : ""}${hit.zips.length ? "pick" : "none"}`, state, fill: { zip: z, town: hit.town }, zips: hit.zips });
     } catch (e) {
       const m = await whyNot(e, state);
@@ -226,7 +271,7 @@ export function Finder() {
         setPlaceError({ key: "outside_state", state });
         return;
       }
-      setReport(
+      open(
         buildReport(
           b,
           { kind: "pin", lat, lon },
@@ -244,7 +289,7 @@ export function Finder() {
   /** A tap on the map picks the county; the person then picks a town or ZIP in it. */
   async function mapPick(lat: number, lon: number) {
     if (!st) return;
-    seq.current++;
+    const mine = ++seq.current;
     setPin({ lat, lon });
     setZipError(null);
     setPlaceError(null);
@@ -264,7 +309,7 @@ export function Finder() {
       });
     } catch {
       // Without the county outlines, show the report for the spot as before.
-      showPin(lat, lon, st);
+      showPin(lat, lon, st, mine);
     }
   }
 
@@ -315,12 +360,7 @@ export function Finder() {
     return (
       <ReportView
         report={report}
-        onReset={() => {
-          seq.current++;
-          setBusy((b) => (b === "data" ? b : null));
-          cameBack.current = true;
-          setReport(null);
-        }}
+        onReset={goHome}
       />
     );
 

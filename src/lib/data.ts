@@ -32,6 +32,7 @@ import type {
   OlderViolation,
   FilesDiffer,
 } from "./types";
+import { mostDay } from "./built";
 import { asOpen } from "./violations";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature as topoFeature } from "topojson-client";
@@ -54,10 +55,10 @@ async function getJson<T>(path: string): Promise<T> {
   return body;
 }
 
-/** Whether any of this state's data came from the saved copy, and the newest day that data was put together. */
+/** Whether any of this state's data came from the saved copy, and the day most of that data was put together. */
 function savedCopy(state: string): { built: string | null } | null {
   const days = [...savedFiles].filter(([p]) => p.startsWith(`/data/${state}/`)).map(([, d]) => d);
-  return days.length ? { built: days.filter((d): d is string => !!d && /^\d{4}-\d{2}-\d{2}/.test(d)).sort().pop() ?? null } : null;
+  return days.length ? { built: mostDay(days) } : null;
 }
 
 /** Fetch a file, or return a fallback when it is missing (so one missing layer

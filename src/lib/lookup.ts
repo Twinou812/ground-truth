@@ -1,5 +1,6 @@
 // Turns a ZIP code or a map pin into the facts for a report. Runs only in the
 // visitor's browser: the ZIP and the pin never leave their device.
+import { dataDays } from "./built";
 import { fishHere, type FishHere } from "./fish";
 import { featureContains } from "./inside";
 import { newestQuarterEnd } from "./violations";
@@ -90,8 +91,8 @@ export interface Report {
   pfas: Record<string, import("./types").PfasResult>;
   /** Flood insurance claims for this ZIP area (ZIP lookups and pins inside a ZIP area only). */
   floodClaims: import("./types").FloodClaims | null;
-  /** Newest build date across the data files (YYYY-MM-DD), shown so people can judge how fresh it is. */
-  dataBuilt: string | null;
+  /** The day most of the state's files were put together (YYYY-MM-DD), and whether notices or other items are newer. */
+  dataBuilt: ReturnType<typeof dataDays>;
   /** Where each data layer came from (sources, dates), for the source lines. */
   meta: Record<string, import("./types").Meta>;
   countyName: string | null;
@@ -618,12 +619,7 @@ export function buildReport(
     ) as Record<string, import("./types").WaterGrade>,
     floodClaims: zcta ? ((bundle.flood ?? []).find((f) => f.zcta === zcta.zcta) ?? null) : null,
     meta: bundle.meta ?? {},
-    dataBuilt:
-      Object.values(bundle.meta ?? {})
-        .map((m) => m?.built ?? m?.date_built ?? null)
-        .filter((x): x is string => typeof x === "string" && /^\d{4}-\d{2}-\d{2}/.test(x))
-        .sort()
-        .pop() ?? null,
+    dataBuilt: dataDays(bundle.meta ?? {}, bundle.local, bundle.facts),
     well,
     arsenicModelP: model,
     tri: within(bundle.tri, place.lat, place.lon, MILES_NEARBY, inZip),

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "
 import { joinList } from "@/lib/i18n";
 import { canSave, keepFromBefore, removeState, savedStates, saveSize, saveState, savingShare, watchSaving, type Saved, type SavedList as FileList } from "@/lib/saved";
 import { stateName } from "@/lib/states";
+import { toPart } from "@/lib/steps";
 import { useLang } from "./LangProvider";
 
 const button = "min-h-12 rounded-xl border-2 border-stone-600 bg-white px-5 py-2 text-lg font-semibold";
@@ -70,13 +71,22 @@ export function SaveTop({ state, className, quiet = false }: { state: string; cl
     here.current?.focus({ preventScroll: true });
   }
 
+  function toBox(e: React.MouseEvent<HTMLAnchorElement>) {
+    const box = document.getElementById("gt-save");
+    if (!box) return;
+    e.preventDefault();
+    toPart(e.currentTarget);
+    box.scrollIntoView({ block: "start" });
+    box.querySelector("h2")?.focus({ preventScroll: true });
+  }
+
   return (
     <div id="gt-save-top" ref={here} tabIndex={-1} className="w-full space-y-2 text-lg">
       {kept ? (
         <p>
           <span aria-hidden="true">✓ </span>
           {t("save_done", name)}{" "}
-          <a href="#gt-save" className="inline-block min-h-11 py-2 font-semibold underline">
+          <a href="#gt-save" onClick={toBox} className="inline-block min-h-11 py-2 font-semibold underline">
             {t("save_where_remove")}
           </a>
         </p>
@@ -120,7 +130,7 @@ export function SaveState({ state }: { state: string }) {
       {kept && (
         <>
           <p>
-            {t("save_done", name)} {t("save_done_update")}
+            {t("save_done", name)} {t("save_done_update")} {t("saved_miss")}
           </p>
           <button type="button" className={button} onClick={() => removeState(state).then(() => (setRemoved(true), changed(), heading.current?.focus({ preventScroll: true })))}>
             {t("save_remove", name)}
@@ -171,6 +181,7 @@ export function SavedStates({ before = false }: { before?: boolean }) {
         {t("saved_title")}
       </h2>
       <p>{t(old ? "saved_kept" : "saved_intro")}</p>
+      <p>{t("saved_miss")}</p>
       <ul className="space-y-3">
         {list.map((s) => (
           <li key={s.state} className="flex flex-wrap items-center justify-between gap-3">

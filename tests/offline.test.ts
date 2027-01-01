@@ -244,6 +244,7 @@ async function main() {
       build({ TX: { "/data/TX/zcta.json": zips, "/data/TX/water-systems.json": JSON.stringify({ meta: { built: "2026-01-02" }, rows: [] }), "/data/local/TX.json": "{}" } });
       const none = JSON.stringify({ rows: [] });
       for (const f of ["zcta-water", "wells-grid", "facilities", "zcta-hazards", "water-limits", "pfas", "flood-claims"]) files[`/data/TX/${f}.json`] = none;
+      files["/data/TX/pfas.json"] = JSON.stringify({ meta: { built: day }, rows: [] }); // the day most of the files carry is the copy's day
       const all = Object.keys(files).filter((f) => /\/data\/(TX\/|local\/TX\.json|cards)/.test(f)).map((f) => ({ f, h: print(files[f]), b: files[f].length }));
       files["/data/local/TX.files.json"] = JSON.stringify({ state: "TX", version: print(JSON.stringify(all)), bytes: 9, sent: 9, files: all });
     };

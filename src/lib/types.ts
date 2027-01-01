@@ -503,7 +503,7 @@ export interface StateBundle {
   meta: Record<string, Meta>;
   /** Layers that didn't load: "water", "wells", "facilities", "hazards", "limits", "pfas", "flood". */
   missing: string[];
-  /** Set when any of it came from the copy saved on this device, with the newest day that copy's data was put together. */
+  /** Set when any of it came from the copy saved on this device, with the day most of that copy's data was put together. */
   saved?: { built: string | null } | null;
   sample: boolean;
 }

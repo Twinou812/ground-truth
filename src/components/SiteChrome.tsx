@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { showHome } from "@/lib/steps";
 import { useLang } from "./LangProvider";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -13,12 +14,27 @@ export function Header() {
     <header className="border-b border-stone-300 bg-[var(--panel)] print:hidden">
       <a
         href="#main"
+        onClick={(e) => {
+          // Not a step of its own: Back would seem to do nothing.
+          e.preventDefault();
+          const main = document.getElementById("main");
+          main?.scrollIntoView({ block: "start" });
+          main?.focus({ preventScroll: true });
+        }}
         className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:text-lg focus:font-semibold"
       >
         {t("skip_to_content")}
       </a>
       <div className="mx-auto max-w-3xl flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-2">
-        <Link href="/" className="inline-flex min-h-11 items-center text-2xl font-bold text-emerald-900" lang="en">
+        <Link
+          href="/"
+          onClick={(e) => {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // opens in another tab or window
+            if (showHome()) e.preventDefault();
+          }}
+          className="inline-flex min-h-11 items-center text-2xl font-bold text-emerald-900"
+          lang="en"
+        >
           {t("site_name")}
         </Link>
         <nav aria-label={t("nav_label")} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-lg">

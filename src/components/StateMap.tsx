@@ -10,6 +10,7 @@ import { loadCounties, loadTowns } from "@/lib/data";
 import { stateInfo, type StateCode } from "@/lib/states";
 import type { Town } from "@/lib/types";
 import { useLang } from "./LangProvider";
+import { useKept } from "./useKept";
 
 const W = 600;
 const H = 560;
@@ -31,7 +32,7 @@ export function StateMap({
 }) {
   const { t } = useLang();
   const [counties, setCounties] = useState<Counties | null>(null);
-  const [view, setView] = useState({ k: 1, x: 0, y: 0 });
+  const [view, setView] = useKept(`map-${st}`, { k: 1, x: 0, y: 0 });
   // A new state starts zoomed out.
   const [lastSt, setLastSt] = useState(st);
   if (st !== lastSt) {
@@ -89,7 +90,8 @@ export function StateMap({
   const focusXY = focus && counties ? projection([focus.lon, focus.lat]) : null;
 
   // Move to a town picked from the list (React's "adjust state when a prop changes" pattern).
-  const [seenFocus, setSeenFocus] = useState<typeof focus>(null);
+  // Coming back to this page, the map is still where the person left it.
+  const [seenFocus, setSeenFocus] = useState<typeof focus>(view.k > 1 ? focus : null);
   if (focus !== seenFocus && counties) {
     setSeenFocus(focus);
     const xy = focus ? projection([focus.lon, focus.lat]) : null;

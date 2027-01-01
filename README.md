@@ -18,6 +18,8 @@ Claude proposed it. A person steered it.
 - The language and light/dark choices are saved in the phone's own storage, and so are the site's own pages
   (`public/sw.js`), so it opens with a weak signal. A state's data is saved only when the person presses
   the button to save it (`src/lib/saved.ts`), and they can remove it.
+- The Back button goes one step back and leaves the app only from the first page (`src/lib/steps.ts`). The browser's
+  history holds a made-up number for each step, never the place. `tests/smoke-back.cjs` checks it in a real browser.
 
 ## Run it
 

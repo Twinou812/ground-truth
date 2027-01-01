@@ -141,7 +141,8 @@ self.addEventListener("fetch", (e) => {
     return;
   }
   // Pages are looked up without any ?query, so nothing typed ever becomes a cache key.
-  const key = req.mode === "navigate" ? url.origin + url.pathname : req;
+  // Nor is the mark Next.js puts on the text it asks for when a link is pressed: with it, a saved copy was never found again.
+  const key = req.mode === "navigate" || url.pathname.endsWith(".txt") ? url.origin + url.pathname : req;
 
   // Built code never changes once published: use the saved copy first.
   if (url.pathname.startsWith("/_next/static/")) {
